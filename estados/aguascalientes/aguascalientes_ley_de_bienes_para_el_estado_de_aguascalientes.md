@@ -335,9 +335,9 @@ Los bienes inmuebles del Estado, considerados como monumentos históricos o art�
 
 Los particulares sólo podrán adquirir sobre el uso, aprovechamiento y explotación de los bienes de dominio público, los derechos regulados en esta Ley y en las demás que dicte el Poder Legislativo.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Los bienes inmuebles que se encuentren a nombre del Gobierno del Estado se entenderán sujetos al régimen del dominio público, asimismo, bastará que los bienes inmuebles se hayan adquirido legalmente, se encuentren al cuidado o que su utilidad fuese a favor de Gobierno del Estado para considerarlos bajo el régimen de dominio público.
 
@@ -345,9 +345,9 @@ Los bienes inmuebles que se encuentren a nombre del Gobierno del Estado se enten
 
 Los bienes inmuebles de las Entidades Paraestatales no están sujetos al régimen de dominio público, salvo aquellos bienes inmuebles propiedad de los Organismos Públicos Descentralizados.
 
-*ADICIONADO, P.O 25 DE FEBRERO DE 2026*
-
 ##### Sección Segunda · Bienes de Dominio Privado
+
+*ADICIONADO, P.O 25 DE FEBRERO DE 2026*
 
 ###### Artículo 24.
 
@@ -387,9 +387,9 @@ Los bienes inmuebles de dominio privado del Estado pueden ser objeto de todos lo
 
 Para efectos del presente artículo, en el caso de bienes de dominio público se requerirá previamente el acuerdo de desafectación para disponer de ellos en actos de dominio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2025*
 
 Los actos de dominio, incluyendo las ventas, permutas, cuyo objeto sea el desarrollo de instalaciones educativas, de salud, de infraestructura hidrosanitaria, acciones urbanísticas, de vivienda, de cultura, eventos deportivos, ferias y demás actividades artísticas, así como el otorgamiento de las prestaciones de seguridad y servicios sociales para los servidores públicos del Estado, siempre que sean ejecutados por los organismos públicos descentralizados del Poder Ejecutivo en ejercicio de sus atribuciones, de manera directa o indirecta sobre sus bienes inmuebles de dominio privado, estarán sujetos al siguiente procedimiento:
 
@@ -861,9 +861,9 @@ Los Comités de Bienes de las Entidades Paraestatales ejercerán las atribucione
 
 #### CAPÍTULO I · Concesiones, Permisos y Autorizaciones
 
-*REFORMADO, P.O 25 DE FEBRERO DE 2026*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O 25 DE FEBRERO DE 2026*
 
 El Titular del Ejecutivo podrá otorgar concesiones para el uso, aprovechamiento o explotación de bienes de dominio público cuando concurran causas de interés público. El procedimiento para el otorgamiento de concesiones se llevará a cabo de manera concurrente entre las Autoridades Administradoras o licitantes en los términos de la presente ley, las cuales tendrán a su cargo el desarrollo de los procedimientos de selección y la persona titular del Poder Ejecutivo, quien deberá ocurrir en la formalización del título de concesión.
 
@@ -973,9 +973,9 @@ D) Cuando el particular no cumpla con lo establecido en la fracción anterior, p
 
 Las concesiones se otorgarán, por regla general, a través de licitaciones públicas, a fin de asegurar a la Entidad Federativa las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes.
 
-(ADICIANO, P.O 25 DE FEBRERO DE 2026)
-
 ###### Artículo 67.
+
+(ADICIANO, P.O 25 DE FEBRERO DE 2026)
 
 Para el otorgamiento de concesiones, se deberá atender lo siguiente:
 
@@ -995,9 +995,9 @@ V. Que del uso, aprovechamiento o explotación de un bien no resulte una posible
 
 Las concesiones únicamente podrán otorgarse a ciudadanos mexicanos o personas morales constituidas conforme a las leyes mexicanas, con cláusula de exclusión de extranjeros.
 
-*ADICIONADO, P.O 25 DE FEBRERO DE 2026*
-
 ###### Artículo 67 Bis.
+
+*ADICIONADO, P.O 25 DE FEBRERO DE 2026*
 
 El procedimiento para el otorgamiento de concesiones de infraestructura para la explotación del derecho de vía o para la construcción y explotación de carreteras de competencia estatal, se sujetará a lo siguiente:
 
@@ -1101,9 +1101,9 @@ IV. Se trate de la sustitución de un concesionario por revocación o extinción
 
 La excepción a la licitación que realice deberá autorizarse de manera fundada y motivada, según las circunstancias que concurran en cada caso, en criterios de economía, eficacia, eficiencia, imparcialidad y honradez que aseguren las mejores condiciones para la Entidad Federativa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE FEBRERO DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE FEBRERO DE 2026*
 
 Las concesiones sobre inmuebles de dominio público y para la construcción y explotación de carreteras, salvo excepciones previstas en otras leyes, podrán otorgarse por un período mínimo de 5 años y hasta por un período máximo de 30 años, el cual podrá ser prorrogado una o varias veces sin exceder el citado período, atendiendo tanto para su otorgamiento como para sus prórrogas, a lo siguiente:
 
@@ -1155,9 +1155,9 @@ Para la prórroga de concesiones no podrán exigirse requisitos adicionales a lo
 
 La persona titular del Poder Ejecutivo no estará obligada a prorrogar en caso de que el titular de la concesión hubiese incumplido alguno de los requisitos originalmente establecidos.
 
-*REFORMADO PRIMER PARRAFO, P.O 25 DE FEBRERO DE 2026*
-
 ###### Artículo 72.
+
+*REFORMADO PRIMER PARRAFO, P.O 25 DE FEBRERO DE 2026*
 
 Las concesiones sobre inmuebles del Poder Ejecutivo o para la construcción y explotación de carreteras, se extinguen por cualquiera de las causas siguientes:
 
@@ -1179,9 +1179,9 @@ VII. Cualquiera otra prevista en las leyes, en las disposiciones administrativas
 
 Es causa de caducidad de las concesiones, no iniciar el uso, aprovechamiento o explotación del inmueble concesionado dentro del plazo señalado en las mismas. Las Autoridades Administradoras informarán a la persona titular del Poder Ejecutivo de dicha situación.
 
-*REFORMADO PRIMER PARRAFO, P.O 25 DE FEBRERO DE 2026*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PARRAFO, P.O 25 DE FEBRERO DE 2026*
 
 Las concesiones sobre inmuebles del Poder Ejecutivo o para la construcción y operación de carreteras, podrán ser revocadas por cualquiera de las causas siguientes:
 
@@ -1219,9 +1219,9 @@ II. Ceder en forma parcial los derechos y obligaciones derivados de las concesio
 
 A los concesionarios les quedará prohibido realizar los actos jurídicos a que se refieren las fracciones anteriores, sin que previamente obtengan la autorización de la persona titular del Poder Ejecutivo. Cualquier operación que se realice en contravención de este artículo será nula. La persona titular del Poder Ejecutivo podrá revocar la misma, en los términos establecidos por el artículo anterior. Lo anterior, sin demérito de las responsabilidades en que incurran los responsables de dichas operaciones.
 
-*REFORMADO PRIMER PARRAFO. P.O 25 DE FEBRERO DE 2026*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PARRAFO. P.O 25 DE FEBRERO DE 2026*
 
 Las concesiones sobre bienes inmuebles de dominio público o para la construcción y operación de carreteras, podrán rescatarse mediante indemnización, por causa de utilidad, de interés público o de seguridad, cuando así proceda.
 
@@ -1265,9 +1265,9 @@ Los permisos administrativos y las autorizaciones no podrán ser objeto de cesi�
 
 #### CAPÍTULO II · Recuperación de Bienes Inmuebles por Vía Administrativa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 83.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Sin perjuicio del ejercicio de las acciones que en la vía judicial correspondan, las Dependencias y las Entidades Paraestatales en coordinación con la Consejería Jurídica, podrán llevar a cabo el procedimiento administrativo a que se refiere este Capítulo para recuperar la posesión de los bienes inmuebles, se deberá considerar lo establecido en la fracción V del artículo 46.
 
@@ -1437,9 +1437,9 @@ Si los recursos destinados para la adquisición de bienes inmuebles son de proce
 
 #### CAPÍTULO IV · Disposición de Bienes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 102.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Los bienes que no se encuentren sujetos al régimen del dominio público y no sean útiles para destinarlos al servicio público o para el ejercicio de una función pública, podrán ser objeto de disposición mediante actos de dominio, ya sea traslativos de propiedad o de uso de conformidad con el presente Capítulo y de las disposiciones que para tal efecto emita la Secretaría de Administración y las Entidades Paraestatales. Los procedimientos para formalización de los actos de disposición de bienes, se establecen en el Capítulo V de este Título de la Ley, con excepción de los actos traslativos de dominio de muebles y actos traslativos de uso que se sujetaran a lo dispuesto en la Sección Segunda y Tercera de este Capítulo, respectivamente.
 
@@ -1499,9 +1499,9 @@ Los procedimientos por los actos a que se refiere este artículo, podrán inicia
 
 En la donación de bienes inmuebles a que se refieren las fracciones V y X de este artículo, la Dependencias y Entidades Paraestatales, según corresponda, vigilará el uso y aprovechamiento de los mismos, y en caso procedente, informarán al Poder Ejecutivo para que se ejerza el derecho de reversión sobre los bienes donados.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 De los actos previstos en el artículo 103 de la presente Ley, los de dominio requerirán autorización del Poder Legislativo, en términos del artículo 27 fracción VI de la Constitución Política del Estado de Aguascalientes y de conformidad con el Artículo 27 de esta Ley; con excepción de los supuestos previstos en el artículo 28. Para la ejecución de los traslados de dominio se atenderá lo siguiente:
 
@@ -1515,9 +1515,9 @@ El valor base mínimo de enajenación, será el que determine el avalúo que sol
 
 El Organismo Público Descentralizado decretará la recisión administrativa cuando por causas no imputables a este, el particular no haya iniciado las obras objeto de la permuta ciento ochenta días naturales despúes de celebrado el respectivo contrato.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 104 Bis.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Si realizada una licitación pública, el bien inmueble del Estado de que se trate, no se enajena, la Secretaría de Administración o la Entidad Paraestatal a fin de asegurar al Estado las mejores condiciones en cuanto a precio, oportunidad y demás circunstancias pertinentes, deberá realizar las siguientes acciones, en el orden que se precisan:
 
@@ -1563,9 +1563,9 @@ Salvo lo previsto en los artículos 107 y 108 anteriores, todas las enajenacione
 
 Para llevar a cabo alguno de los actos traslativos de dominio, señalados en el artículo 103 de esta Ley, la Secretaría de Administración emitirá el lineamiento respectivo donde señalará los requisitos y procedimientos respectivos.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Las Entidades Paraestatales podrán realizar cualquier acto jurídico traslativo de dominio sobre bienes inmuebles de su propiedad, sujetándose a las normas y bases que establezcan sus órganos de gobierno en los términos de la Ley de Entidades Paraestatales, previo Análisis de Conveniencia. Las normas y bases deberán prever, entre otras cuestiones, la obtención del valor base mínimo de enajenación, que determine el avalúo que solicite la Entidad Paraestatal al Instituto Registral y Catastral del Estado, o a las instituciones de crédito, o a los corredores públicos, o a los especialistas en materia de valuación con cédula profesional expedida por autoridad competente.
 
@@ -1573,9 +1573,9 @@ Las Entidades Paraestatales podrán realizar cualquier acto jurídico traslativo
 
 En la enajenación de los bienes inmuebles propiedad de las Entidades Paraestatales, sus Titulares procederán a firmar, en nombre y representación del Ejecutivo, la escritura pública correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Los bienes de dominio privado de Gobierno del Estado podrán gravarse cuando a criterio fundado, sea conveniente para el mejor financiamiento de las obras o servicios a su cargo, asimismo podrán aplicarse a bonos u obligaciones que, en ambos casos, se regirán por las disposiciones legales respectivas, previo Dictamen de Viabilidad o Análisis de Convenciencia, emitidos por el Comité de Bienes que corresponda, y la posterior aprobación del Poder Legislativo.
 
@@ -1585,15 +1585,15 @@ Otorgada la aprobación a que se refiere el párrafo anterior, los bienes quedar
 
 Los bienes inmuebles propiedad de las Entidades Paraestatales, excepto por los que sean inalienables, sólo podrán gravarse con autorización expresa de su órgano de gobierno, cuando a juicio de éste, así convenga para el mejor financiamiento de las obras o servicios a cargo del organismo público descentralizado de que se trate y se sigan los procedimientos que establezcan las disposiciones legales respectivas, con la previa aprobación del Poder Legislativo.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Para la enajenación de aquellos bienes inmuebles propiedad de los organismos públicos descentralizados del Poder Ejecutivo que no sean utilizados directamente en el cumplimiento de su objeto, se requerirá acuerdo administrativo de desafectación, siempre que previamente el organismo de que se trate, dictamine por conducto de su Comité de Bienes la no utilidad del bien para el cumplimiento de su objeto y cuente con la autorización de su órgano de gobierno para llevar a cabo la enajenación.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Los bienes inmuebles propiedad de los organismos públicos descentralizados del Poder Ejecutivo, sólo podrán ser desincorporados y removidos del régimen del dominio público para su disposición, previa autorización legislativa y mediante acuerdo administrativo de desafectación de la Secretaría de Administración.
 
@@ -1671,9 +1671,9 @@ La Secretaría de Administración o la Entidad Paraestatal, llevará y mantendr�
 
 ##### Sección Tercera · Actos Traslativos de Uso
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Las Dependencias y Entidades Paraestatales podrán arrendar, dar en comodato o en usufructo aquellos bienes inmuebles del dominio privado del Poder Ejecutivo, a personas físicas o morales, públicas Federales, Estatales o Municipales, o privadas, sin necesidad de llevarse a cabo el procedimiento de autorización ante el Poder Legislativo, debiendo informar por escrito a la Secretaría de Administración de la celebración del contrato, para efectos de control, registro y seguimiento.
 
@@ -1683,9 +1683,9 @@ En cuanto a los actos descritos en el artículo anterior, respecto de los bienes
 
 En cuanto a los bienes propiedad de las Entidades Paraestatales, estas realizarán las actuaciones respectivas, debiendo informar, a la Secretaría de Administración, para efectos de registrarlo en el Inventario de Bienes.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 El arrendamiento, comodato y usufructo de bienes inmuebles de dominio privado de las Dependencias y Entidades Paraestatales será regulado por las disposiciones respectivas del derecho común.
 
@@ -1865,9 +1865,9 @@ En caso de oposición entre los asientos registrales del Registro Público de la
 
 Los encargados de las oficinas del Registro Público de la Propiedad y del Instituto Catastral y Registral, ambos del Estado, tendrán como función la de atender los requerimientos que le formule el Registro Estatal.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 150.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Para la inscripción de los títulos y documentos a que se refiere el artículo 146 de esta Ley, la Secretaría de Administración a través del Registro Estatal, asignará una clave patrimonial a cada inmueble del inventario, la cual contendrá los datos de identificación de cada inmueble, tales como, el folio real asignado por el Instituto Registral y Catastral, la procedencia de los bienes, su naturaleza, sus características de identificación, su ubicación, su superficie y linderos en caso de inmuebles, los datos relativos a los mencionados títulos y documentos, así como la situación jurídica y administrativa de cada bien. Los anteriores datos se capturarán, almacenarán, procesarán e imprimirán mediante un sistema informático.
 

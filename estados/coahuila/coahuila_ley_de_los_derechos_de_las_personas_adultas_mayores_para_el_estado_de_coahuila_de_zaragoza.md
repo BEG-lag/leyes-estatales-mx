@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024*
 
 La presente ley es de orden público, de interés social y de observancia general en el Estado de Coahuila de Zaragoza. Tiene por objeto reconocer, garantizar y proteger el pleno goce y ejercicio, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales de las personas adultas mayores, con perspectiva de género, establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza, los tratados y convenciones Internacionales en materia de derechos humanos de los que el Estado Mexicano sea parte, a efecto de elevar su calidad de vida y contribuir a su plena inclusión, integración y participación en la sociedad y en el desarrollo social, económico, político y cultural de la entidad, así como establecer las bases y disposiciones para su cumplimiento, a través de:
 
@@ -52,15 +52,15 @@ VII. Los ciudadanos y la sociedad civil organizada, cualquiera que sea su forma 
 
 Las dependencias y entidades Estatales y de los Municipios, así como, en su caso, las organizaciones de los sectores social y privado cuyas actividades incidan a favor de las personas adultas mayores, dentro de sus planes, proyectos y programas que lleven a cabo, deberán incluir de manera expresa el apoyo a las personas adultas mayores.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2020*
 
 Las dependencias y entidades encargadas de la aplicación, seguimiento y vigilancia de ésta Ley, en los términos de las disposiciones conducentes, organizarán, operarán, supervisarán y evaluarán la prestación de los servicios básicos de asistencia que se proporcionen a las personas adultas mayores, así como, en los términos previstos por esta Ley, aquellos que realicen las personas físicas o morales de los sectores social y privado, para lo cual deberán, en su caso, desarrollar programas de apoyo financiero y social, adaptar la infraestructura urbana de los municipios que componen el Estado de Coahuila, así como fomentar la participación de la sociedad en acciones a favor de las personas adultas mayores.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Inclusión y Desarrollo Social coordinará el diseño, instrumentación y ejecución de las acciones que realice a favor de las personas adultas mayores con aquellas que lleven a cabo las dependencias y entidades del Estado y de los municipios, a efecto de que los programas que estos diseñen y ejecuten para las personas adultas mayores resulten congruentes con las políticas públicas estatales, los principios contenidos en esta ley y tiendan a los objetivos previstos en la misma. Para tal efecto, propiciará la intervención de los sectores social y privado en los servicios de asistencia a este sector de la población.
 
@@ -178,9 +178,9 @@ XXX. Negligencia: Error involuntario o falta no deliberada, incluido entre otros
 
 XXXI. Vejez: Construcción social de la última etapa del curso de vida.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 ###### Artículo 5 Bis.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 Los tipos de violencia contra las Personas Adultas Mayores son:
 
@@ -200,9 +200,9 @@ VI. Violencia estructural: Es todo acto u omisión que afecta los derechos de la
 
 VI. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertas de las personas adultas mayores.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 ###### Articulo 5 Ter.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 Las modalidades de la violencia contra las personas adultas mayores son:
 
@@ -248,17 +248,17 @@ X. Los demás que se establezcan en la presente Ley.
 
 Los integrantes de grupos u organizaciones sociales y privadas tienen la obligación de dar aviso a las instancias competentes cuando conozcan de los casos en que personas adultas mayores requieran de asistencia social, y que se encuentren impedidas para solicitar auxilio por sí mismas.
 
-*REFORMADO, P.O. 08 DE AGOSTO DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 08 DE AGOSTO DE 2017*
 
 Ninguna persona adulta mayor podrá ser socialmente marginada o discriminada en ningún espacio público o privado por razón de su origen étnico o nacional, el género, la edad, las discapacidades, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar sus derechos y libertades.
 
 La Comisión de los Derechos Humanos del Estado de Coahuila de Zaragoza, en el ámbito de su competencia, promoverá y difundirá la cultura de respeto a los derechos de las personas adultas mayores.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019) (REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8 bis.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019) (REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Todas las instituciones de orden público y privado del Estado se asegurarán de que en sus instalaciones existan las condiciones de infraestructura necesarias para el fácil acceso, breve permanencia y libre movilidad de las personas adultas mayores, para lo cual se les deberá proveer, en cada caso, suficientes sillas de espera, dentro de un espacio techado y bien ventilado, así como un botiquín, agua potable, una fila preferencial y, de ser necesario, un módulo de orientación que permita otorgárseles un trato digno, eficiente, expedito y primordial al momento de realizar pagos, cobros o cualquier otra gestión ante entidades del sector gubernamental, privado o paraestatal.
 
@@ -564,15 +564,15 @@ IX. Participar en la toma de decisiones, con pleno conocimiento y responsabilida
 
 Los hospitales, las clínicas y los centros de salud, públicos o privados, estarán obligados a valorar inmediatamente a toda persona adulta mayor que se presuma víctima de abuso o maltrato y tomarán en resguardo su integridad y estarán obligados a denunciar ante el Ministerio Público o ante las autoridades que correspondan cualquier sospecha razonable de maltrato o abuso cometido en contra de ellas. Igual obligación tendrán las autoridades y el personal de centros educativos, estancias, o cualquier otro sitio en donde permanezcan, se atiendan o se preste algún servicio a las personas adultas mayores.
 
-*REFORMADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
 A falta del obligado preferente, de conformidad con la Ley para la Familia de Coahuila de Zaragoza, las personas adultas mayores maltratadas o en condiciones de pobreza tendrán derecho a una atención integral por parte del Estado en la medida de lo posible, a través de los programas de las instituciones afines. Para gozar de este beneficio, deberán participar en los programas de capacitación que, para tal efecto desarrollen las instituciones competentes.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 29 DE AGOSTO DE 2025*
 
 Los centros de salud, públicos y privados, llevarán a cabo las siguientes acciones:
 
@@ -598,9 +598,9 @@ De igual forma, la Comisión Estatal de los Derechos Humanos, en el ámbito de s
 
 El Instituto, en el ámbito de su competencia, velará por el respeto a los derechos de las personas adultas mayores bajo los principios de protección previstos en esta Ley y garantizará, en el ámbito de sus atribuciones, la tutela de los derechos de dicho grupo social.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2017*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2017*
 
 Las medidas de protección a las personas adultas mayores a que se refiere esta Ley se aplicarán por el Instituto siempre que exista algún conflicto que ponga en riesgo sus derechos por una acción u omisión de la sociedad; por una falta, omisión o abuso de los descendientes o responsables, y por acciones u omisiones contra sí mismos. De esas acciones u omisiones cualquier persona podrá notificar al Instituto.
 
@@ -756,9 +756,9 @@ VI. Atender las necesidades psicoemocionales, cuando el adulto mayor se encuentr
 
 El Instituto deberá tomar, en los términos previstos en esta Ley y demás disposiciones aplicables, las medidas de protección y/o de prevención o provisión para que la familia participe en la atención de las personas adultas mayores en situación de riesgo o desamparo en que se encuentren o llegaren a encontrarse.
 
-*REFORMADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
 Las personas adultas mayores tendrán derecho a ser cuidados por su familia, según las disposiciones de la Ley para la Familia de Coahuila de Zaragoza, quien estará obligada a velar por su estado físico, emocional, intelectual, moral, afectivo, espiritual y social y será obligación de ellos mismos, así como de sus descendientes, representantes legales o de las personas encargadas de ellos, cumplir con las instrucciones y los controles médicos que se prescriban para velar por la salud de aquéllas que tengan bajo su cuidado y, además, serán responsables de dar el uso correcto a los alimentos que ellas reciban como suplemento nutritivo de la dieta.
 
@@ -766,15 +766,15 @@ Las personas adultas mayores tendrán derecho a ser cuidados por su familia, seg
 
 Las personas adultas mayores tendrán derecho a permanecer en el seno de una familia, y se les asegurará la convivencia familiar y comunitaria. Cuando el cumplimiento de este derecho peligre por razones socioeconómicas, ambientales y de salud, las instituciones públicas competentes procurarán las oportunidades que se requieran para superar la problemática familiar, así como la capacitación y orientación a los descendientes para hacer frente a dichas circunstancias.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 31 bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2021*
 
 La persona adulta mayor podrá solicitar, por decisión personal, su ingreso en alguna institución de asistencia social, dedicada al cuidado de personas adultas mayores.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE DICIEMBRE DE 2017*
 
 La medida de protección tendiente a remover temporalmente del seno familiar a una persona adulta mayor, sólo se aplicará cuando la conducta que la originó sea atribuible a alguien que conviva con ella y no exista otra alternativa y para su ubicación temporal, deberá tenerse en cuenta, en primer término, al deseo de la persona adulta mayor, en caso de no haber sido declarado incapaz y podrá ubicarse con la familia en línea descendente o colateral; o con las personas con quienes mantenga lazos afectivos y, en caso contrario, se situará en otro lugar que le sea apto y digno, bien sea en alguna institución asistencial pública o privada dedicada al cuidado de personas adultas mayores o en alguno otro que reúna tales condiciones.
 
@@ -784,9 +784,9 @@ Siempre deberá informarse a la persona adulta mayor, en forma adecuada, sobre l
 
 Las personas adultas mayores que no vivan con su familia tienen derecho a tener contacto con su círculo familiar y afectivo, tomando en cuenta su interés personal en esta decisión.
 
-*REFORMADO, P.O. 05 DE JULIO DE 2019*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
 El derecho a percibir alimentos se garantizará en los términos previstos en la Ley para la Familia de Coahuila de Zaragoza vigente en el Estado.
 
@@ -794,9 +794,9 @@ El derecho a percibir alimentos se garantizará en los términos previstos en la
 
 Si no existen obligados al cumplimiento de la obligación alimenticia o los mismos se ausentaran o existe incapacidad probada y suficiente para cumplir con ese deber, las dependencias y entidades del Estado y de los Municipios encargados de las personas adultas mayores deberán brindar supletoriamente los alimentos por medio de la incorporación de éstas a procesos de promoción social y desarrollo humano, mediante programas interinstitucionales.
 
-*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
 Cuando los familiares ejerzan sobre las personas adultas mayores abusos físico, emocional y/o psicológico, negligencia en el cuidado, trato vejatorio y discriminatorio, o violen sus derechos o bien omitan brindar a la persona adulta mayor los cuidados requeridos, serán sancionados conforme a las disposiciones previstas en esta Ley y demás aplicables, según corresponda. De igual forma se sancionará a los ciudadanos o instituciones lucrativas o no, públicas o privadas que cometan las conductas mencionadas anteriormente.
 
@@ -886,9 +886,9 @@ V. Vigilar y promover que los estacionamientos públicos cuenten con espacios ne
 
 VI. Las demás que les confiera esta Ley y otros ordenamientos legales y reglamentarios sobre la materia.
 
-*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 Los Ayuntamientos tendrán un enlace municipal de las Personas Adultas Mayores, cuyo objeto será coordinar, promover, gestionar, fomentar, vigilar y evaluar las acciones municipales en materia de protección a las personas adultas mayores, estará representada por los titulares de los Sistemas Municipales para el Desarrollo Integral de la Familia y tendrán las siguientes facultades:
 
@@ -1100,9 +1100,9 @@ VI. Adoptar, a través de la Subsecretaría de Protección Civil, las medidas de
 
 VII. Las demás que le confiera esta Ley u otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponderá a la Secretaría de Inclusión y Desarrollo Social en la esfera de su competencia:
 
@@ -1148,9 +1148,9 @@ De igual forma, promoverá ante la Secretaría de Educación y Cultura la coordi
 
 El Instituto Coahuilense de Cultura en coordinación con el Instituto, diseñará programas para promover el esparcimiento y la participación de las personas adultas en las diversas manifestaciones de la cultura. Asimismo para efectuar concursos en los que participen exclusivamente personas adultas mayores, otorgando a los ganadores los reconocimientos y premios correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ENERO DE 2024) (REFORMADO PRIMER P´RRAFO, P.O. 01 DE DICIEMBRE DE 2017) (REFORMADO, P.O. 26 DE ENERO DE 2007*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ENERO DE 2024) (REFORMADO PRIMER P´RRAFO, P.O. 01 DE DICIEMBRE DE 2017) (REFORMADO, P.O. 26 DE ENERO DE 2007*
 
 La Secretaria de Turismo del Estado promoverá actividades de recreación y turísticas diseñadas para las personas adultas mayores y realizará acciones a fin de que en lugares públicos destinados a la recreación se cuente con los espacios y actividades que faciliten la integración de las personas adultas mayores, difundiendo permanentemente a través de los medios masivos de comunicación, las actividades, que se realicen a su favor para lo cual promoverá:
 
@@ -1180,15 +1180,15 @@ En todo momento, las personas adultas mayores tienen la libre opción de integra
 
 En la formulación y ejecución de los programas que implementen las dependencias y entidades públicas se observarán las prevenciones que determinen en la materia los Planes Estatal y Municipales de Desarrollo, por lo que aquellos deberán ser congruentes con los principios, objetivos e instrumentos señalados en esos Planes, así como a los que determine el Programa Estatal de las Personas Adultas Mayores en congruencia con esta Ley.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Inclusión y Desarrollo Social del Estado fomentará la participación de los sectores social y privado en la creación, promoción, seguimiento y financiamiento de los programas de atención a las personas adultas mayores y suscribirá convenios de colaboración con instituciones y organismos sociales y privados para el establecimiento de acciones dirigidas a la atención de las personas adultas mayores.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ENERO DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ENERO DE 2007*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ENERO DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ENERO DE 2007*
 
 La Secretaria de Educación garantizará a las personas adultas mayores:
 
@@ -1296,9 +1296,9 @@ El órgano rector en materia de promoción y defensa de los derechos de las pers
 
 Para el cumplimiento de su objeto, el Instituto promoverá la integración de Unidades de Coordinación Municipal de las Personas Adultas Mayores. Estas unidades de coordinación estarán representadas por Coordinadores Municipales, quienes serán los titulares de los Sistemas Municipales para el Desarrollo Integral de la Familia, los cuales desempeñarán el cargo de manera honorífica y llevarán a cabo funciones de asesoría, auxilio y apoyo en la realización de los programas que se implementen a favor de las personas adultas mayores.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las Unidades de Coordinación Municipal, conjuntamente con la Secretaría de Inclusión y Desarrollo Social y el Sistema para el Desarrollo Integral de la Familia, coordinarán acciones a favor de las personas adultas mayores, promoviendo la unificación de los criterios de las instituciones que les den servicio social, elaborando conjuntamente planes, proyectos y programas para brindarles apoyo integral, evitando la duplicidad de servicios con otras instituciones y procurando siempre una correcta aplicación de los recursos públicos que se destinen para este fin.
 
@@ -1494,9 +1494,9 @@ Los establecimientos que presten servicios a las personas adultas mayores deber�
 
 Las instituciones públicas y privadas que atiendan a las personas adultas mayores, ajustarán su funcionamiento a lo dispuesto por esta Ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2007*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2007*
 
 El incumplimiento de las disposiciones a que se refiere el Artículo anterior será sancionado por las autoridades administrativas competentes, de conformidad con los ordenamientos legales aplicables. En todo caso, el incumplimiento será sancionado con multa de 10 a 240 días de salario mínimo vigente en la Capital del Estado, fijándose sobre la base de la gravedad de la falta, el daño causado, la reincidencia y el dolo o negligencia con que se hubiera cometido la infracción.
 

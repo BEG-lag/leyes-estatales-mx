@@ -313,9 +313,9 @@ V. Unidad Especializada para Adolescentes y Adultos Jóvenes; y,
 
 VI. Directores de los Centros de Internamiento para Adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Los agentes del Ministerio Público para Adolescentes se encuentran adscritos a la Fiscalía General del Estado. Sus atribuciones y funciones serán reguladas por su Ley Orgánica.
 

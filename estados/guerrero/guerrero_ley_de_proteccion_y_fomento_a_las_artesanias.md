@@ -16,17 +16,17 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 1o.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El objeto de esta Ley es la Protección e Impulso a las actividades artesanales y la artesanía guerrerense en lo Económico, Cultural, Educativo, Comercial y Turístico; comprendiendo la producción, distribución y comercialización y la creación del Sistema Estatal de las artesanías.
 
 La Ley número 239 Para el Fomento y Desarrollo de la Cultura y las Artes del Estado de Guerrero es supletoria de esta Ley.
 
-*ADICIONADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 ###### Articulo 1 Bis.
+
+*ADICIONADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -40,9 +40,9 @@ III.- Artesana o Artesano: toda persona que, usando ingenio y destreza, trasform
 
 IV.- Producto Artesanal: La obra creada mediante la intervención del trabajo manual del artesano, que es considerada como una manifestación cultural y tradicional, que no forma parte de producciones en serie equiparables a las del sector industrial.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 2o.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Gobierno del Estado, en los términos de la Ley Número 944 de planeación del Estado Libre y Soberano de Guerrero, elaborará y ejecutará el programa de protección y fomento a las artesanías fundándose en el plan de Desarrollo de mediano plazo, en el cual se definirán los objetivos, metas, políticas, estrategias, acciones, recursos y plazos en que se aseguren su cumplimiento.
 
@@ -76,9 +76,9 @@ VI. Establecer programas para la promoción de artesanías en los destinos turí
 
 #### CAPITULO II · DE LA PROTECCION Y FOMENTO
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 5o.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Gobierno del Estado llevará a cabo diversas actividades para proteger y promover en lo económico, cultural, educativo, comercial, y turístico el impulso a las artesanías teniendo las siguientes facultades.
 
@@ -166,9 +166,9 @@ El sistema educativo en el Estado, junto con las dependencias competentes y las 
 
 Para la promoción de las artesanías guerrerenses, el Gobierno del Estado podrá organizar directamente, junto con el Gobierno Federal o con los Ayuntamientos o bien con la participación de los artesanos y de otros grupos sociales, ferias, exposiciones, tianguis, muestras, y todo tipo de eventos dirigidos al conocimiento, difusión y comercialización de artesanías guerrerenses.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, 30 DE ABRIL DE 2024*
 
 En Congruencia con la Ley Número 239 Para el Fomento y Desarrollo de la Cultura y las artes del Estado de Guerrero, el Gobierno del Estado, con la intervención de los Ayuntamientos y la participación de los artesanos, organizará los siguientes eventos:
 
@@ -200,21 +200,21 @@ El Gobierno del Estado integrará una colección oficial de trajes típicos, reg
 
 #### CAPITULO III · DEL CENTRO GUERRERENSE DE ARTESANIAS
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 12.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 Se crea el Centro Guerrerense de Artesanías como órgano Administrativo desconcentrado de la Secretaría de Fomento y Desarrollo Económico, con autonomía técnica, y cuyo objeto será la protección y Fomento de las Artesanías Guerrerenses.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 13.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 Para su Administración, el Centro contará con un Consejo Técnico, una Dirección General. Así mismo, el centro contará con un consejo consultivo.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 14.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Consejo Técnico se integrará por la Persona Titular de la Secretaría de Fomento y Desarrollo Económico, quien lo presidirá; así como las Titularidades de las Secretarías de Finanzas y Administración, de Turismo, de Bienestar, de Agricultura, Ganadería, Pesca y Desarrollo Rural, de Educación, de la Mujer, de Cultura y la Dirección General del Centro Guerrerense de Artesanías.
 
@@ -272,9 +272,9 @@ XVII. Fomentar y apoyar la celebración de eventos estatales, regionales y Munic
 
 XVIII. Las demás que sean afines a las anteriores y contribuyan a la realización y objeto de la presente Ley.
 
-*ADICIONADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 ###### Artículo 15 bis.
+
+*ADICIONADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 El Centro Guerrerense de Artesanías, será el encargado de elaborar, actualizar y operar el Padrón de Artesanos del Estado de Guerrero, el cual contendrá la siguiente información:
 
@@ -334,23 +334,23 @@ XII. Conocer y aprobar los presupuestos para las muestras itinerantes en los pri
 
 XIII. Las que sean necesarias para el ejercicio de las anteriores.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 17.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Consejo Técnico celebrará bimestralmente reuniones ordinarias de trabajo, y extraordinarias cuando convoque la Persona Titular de la Presidencia o lo solicite el Consejo de Vigilancia.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### Artículo 17 bis.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La convocatoria deberá ser enviada a los miembros del Consejo Técnico y de Vigilancia con no menos de cinco días hábiles de anticipación, acompañado del Orden del Día, la información y documentación que permita el conocimiento de los asuntos que se vayan a tratar, para el adecuado ejercicio de sus funciones. Para sesionar, el quórum se formará con la mitad más uno e (sic.) sus integrantes y los acuerdos se tomarán por mayoría de votos.
 
 En caso de empate, la Presidencia tendrá voto de calidad.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 18.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Consejo Consultivo estará presidido por la Persona Titular de la Secretaría de Fomento y Desarrollo Económico, fungiendo como secretaria o secretario del mismo, la Dirección General del Centro.
 
@@ -360,9 +360,9 @@ El Consejo Consultivo estará presidido por la Persona Titular de la Secretaría
 
 #### CAPITULO III bis · DEL CONSEJO DE VIGILANCIA
 
-*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 ###### Articulo 18 bis.
+
+*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 El Concejo de Vigilancia es el órgano encargado de vigilar y supervisar el funcionamiento interno del Centro Guerrerense de Artesanías y de la actuación de los integrantes del Consejo Técnico.
 
@@ -370,17 +370,17 @@ El Concejo de Vigilancia es el órgano encargado de vigilar y supervisar el func
 
 Artículo 18 bis 1 El Consejo de Vigilancia se integrará por una Presidencia, una secretaría y dos vocalías, quienes deberán ser electos de entre las asociaciones u organizaciones de artesanos registrados en el padrón, a excepción de los vocales quienes serán la Persona Titular de la Comisión de Artesanías del Congreso del Estado y la comisaria o comisario designado por la Contraloría General del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### Artículo 18 bis 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 Para la elección de la Presidencia y la Secretaría, el Consejo Técnico expedirá la convocatoria respectiva, debiendo proponer los candidatos las asociaciones y organizaciones de artesanos registrados en el padrón de artesanos, quienes serán designados por mayoría de votos de los presentes el día de la elección los integrantes del Consejo de Vigilancia, duraran en su cargo tres años, pudiendo ser ratificados; la vocalía será renovada de acuerdo al cambio de legislatura.
 
 Los Integrantes del Consejo de Vigilancia, no tendrán el carácter de servidores públicos.
 
-*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 ###### Artículo 18bis 3.
+
+*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 El consejo de Vigilancia tendrá las siguientes funciones y atribuciones:
 
@@ -410,15 +410,15 @@ X.- Coadyuvar al mejoramiento de la organización y funcionamiento del Centro; y
 
 XI.- Las demás que sean necesarias para el ejercicio de las anteriores.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La Dirección General será nombrada y removida libremente por la Persona Titular del Gobierno del Estado, debiendo ser ciudadano mexicano con antecedentes de honorabilidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La Persona Titular de la Dirección general tendrá las siguientes facultades.
 
@@ -440,25 +440,25 @@ VI. Las demás que sean necesarias para el ejercicio de las anteriores o que le 
 
 #### CAPITULO III bis 1 · DE LA PROMOCIÓN ARTESANAL EN LA EDUCACIÓN
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### Articulo 20 bis.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La Persona Titular del Gobierno del Estado a través de la Secretaria de Educación Guerrero, considerará en sus planes y programas de estudio, se establezcan asignaturas que promuevan el conocimiento y la preservación de las tradiciones artesanales en la entidad, con la finalidad de dignificar social y culturalmente esa actividad. Así mismo, el Centro Guerrerense de Artesanías promoverá la adopción de lo establecida en el párrafo anterior, entre las demás instituciones educativas del sector público y privado, de todos los niveles.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### Artículo 20 bis 1.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La persona Titular de la Dirección General podrá invitar a los Representantes de las Instituciones Educativas de la Entidad a participar a las sesiones del mismo, con la finalidad de que o informen sobre la actualización de sus planes y programas de estudio.
 
-*ADICIONADO CON SUS ARTÍCULOS, P. O. NÚM. 16, DE FECHA 24 DE FEBRERO DE 2009.*
-
 #### CAPITULO III bis 2 · DE LA PROMOCIÓN TURÍSTICA ARTESANAL
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
+*ADICIONADO CON SUS ARTÍCULOS, P. O. NÚM. 16, DE FECHA 24 DE FEBRERO DE 2009.*
 
 ###### Articulo 20 bis 2.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La Persona Titular del Gobierno del Estado por conducto de la Secretaría de Turismo, promoverá que, en cada desarrollo turístico en la entidad, que se ubique un espacio permanente para la venta y exhibición de artesanías guerrerenses, preferentemente de la localidad o región de que se trate. Para lo cual, se celebrarán convenios con las organizaciones o con los artesanos en lo particular cuya finalidad será brindar todas las facilidades y apoyos para este efecto.
 
@@ -466,37 +466,37 @@ La Persona Titular del Gobierno del Estado por conducto de la Secretaría de Tur
 
 El Centro Guerrerense de Artesanías, proporcionará la asesoría, capacitación y apoyo logístico necesario para montar espacios de exhibición y venta de artesanías, asimismo gestionará lo propio, en su caso, ante los Ayuntamientos y demás autoridades que correspondan.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### Artículo 20 bis 3.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 La Secretaría de Turismo del Estado con el apoyo del Centro Guerrerense de Artesanías, propiciara que, sin excepción, en cada evento de promoción turística de los atractivos estatales, se enaltezcan y promocionen las tradiciones artesanales guerrerenses y, en su caso se coadyuven en la comercialización de los productos.
 
-*ADICIONADO CON SUS ARTÍCULOS, P. O. No. 16, DE FECHA 24 DE FEBRERO DE 2009.*
-
 #### CAPITULO III bis 3 · DE LA ACTIVIDAD ARTESANAL Y EL ENTORNO ECOLÓGICO
 
-*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
+*ADICIONADO CON SUS ARTÍCULOS, P. O. No. 16, DE FECHA 24 DE FEBRERO DE 2009.*
 
 ###### Artículo 20 bis 4.
 
-El Centro Guerrerense de Artesanías, promoverá entre las organizaciones y los artesanos, en lo particular, el aprovechamiento sustentable de los recursos naturales susceptibles de ser utilizados como materias primas para la elaboración de artesanías. Para tal efecto solicitará el apoyo de las dependencias, entidades competentes y Ayuntamientos, a fin de crear una cultura ecológica en el sector.
-
 *ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
+
+El Centro Guerrerense de Artesanías, promoverá entre las organizaciones y los artesanos, en lo particular, el aprovechamiento sustentable de los recursos naturales susceptibles de ser utilizados como materias primas para la elaboración de artesanías. Para tal efecto solicitará el apoyo de las dependencias, entidades competentes y Ayuntamientos, a fin de crear una cultura ecológica en el sector.
 
 ###### Artículo 20 bis 5.
 
-El Centro Guerrerense de Artesanías, en coordinación con las dependencias, entidades competentes y Ayuntamientos, fomentarán la utilización de insumos artesanales alternos en las zonas en que, de conformidad con los criterios ecológicos, disposiciones administrativas, normas oficiales y/o disposiciones jurídicas aplicables, ya no sea posible la explotación de recursos naturales.
-
 *ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
+
+El Centro Guerrerense de Artesanías, en coordinación con las dependencias, entidades competentes y Ayuntamientos, fomentarán la utilización de insumos artesanales alternos en las zonas en que, de conformidad con los criterios ecológicos, disposiciones administrativas, normas oficiales y/o disposiciones jurídicas aplicables, ya no sea posible la explotación de recursos naturales.
 
 ###### Artículo 20 bis 6.
 
+*ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
+
 Para el caso en que los productos artesanales sean elaborados a base de maderas o plantas, el Centro Guerrerense de Artesanías, las dependencias afines y los Ayuntamientos, proveerán de apoyo técnico a las organizaciones de artesanos para la promoción de campañas permanentes para la siembra y cultivo de árboles y plantas que serán utilizadas como materiales primarios.
 
-*DEROGADO, P.O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 ###### Artículo 21.
+
+*DEROGADO, P.O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 (Se deroga)
 
@@ -508,19 +508,19 @@ El Centro propiciará la organización de los artesanos para la representación 
 
 Las relaciones del Centro con sus trabajadores se sujetarán a la Ley del Trabajo de los Servidores Públicos, quienes serán protegidos en los términos de la Ley de Seguridad Social de los Servidores Públicos del Estado.
 
-*DEROGADO, P.O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
-
 #### CAPITULO IV · (Se Deroga) DEL FONDO DE GARANTIA Y CREDITO PARA LOS ARTESANOS
 
-*REFORMADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009.*
+*DEROGADO, P.O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
 ###### ARTICULO 24.
 
+*REFORMADO P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009.*
+
 Para otorgamiento de financiamientos, créditos y garantías de financiamientos para los artesanos y organizaciones de artesanos del Estado de Guerrero, se estará a lo señalado en la Ley de Fomento Económico, inversión y Desarrollo del Estado de Guerrero.
 
-*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
-
 ###### ARTICULO 25.
+
+*REFORMADO P.O. EDICIÓN No. 35 ALCANCE I, MARTES 30 DE ABRIL DE 2024*
 
 El Fondo se operará por un Comité Técnico, integrado por la Persona Titular de la Secretaría de Fomento y Desarrollo Económico, quien lo presidirá; así como los titulares de las secretarías de Bienestar, de Agricultura Ganadería Pesca y Desarrollo Rural, de Turismo, de la Mujer, de Finanzas y Administración, de Planeación y Desarrollo Regional, de Cultura y la Dirección General del Centro Guerrerense de Artesanías.
 

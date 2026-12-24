@@ -21,9 +21,9 @@ congress_last_reform: '2015-03-23'
 
 Se crea el Colegio de Educación Profesional Técnica del Estado de Aguascalientes, como Organismo Público Descentralizado del Gobierno del Estado, con personalidad jurídica y patrimonio propios.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 2º.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El Colegio de Educación Profesional Técnica del Estado de Aguascalientes, en adelante el "CONALEP Aguascalientes", forma parte del Sistema Nacional de Colegios de Educación Profesional Técnica, en adelante el "Sistema CONALEP".
 
@@ -33,23 +33,23 @@ I. El estatal, constituido por los Organismos Públicos Descentralizados creados
 
 II. El federal, representado por el Colegio Nacional de Educación Profesional Técnica, en adelante el "CONALEP" que tiene como principal objetivo estandarizar y coordinar en el país, la educación profesional técnica y profesional técnica bachiller.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 3°.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El domicilio del CONALEP Aguascalientes estará en la ciudad de Aguascalientes, capital del Estado del mismo nombre, pudiendo establecer planteles en cualquier Municipio o localidad, dentro del Estado, contando en todo momento con la aprobación que emita la Secretaría de Educación Pública del Gobierno Federal y la opinión técnica del CONALEP.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El CONALEP Aguascalientes tendrá por objeto impartir educación de tipo medio superior a nivel Profesional Técnico, con la finalidad de satisfacer la demanda de personal técnico calificado para el sistema productivo del país, así como a nivel Profesional Técnico Bachiller el cual, refrenda la formación profesional técnica e incorpora las (sic) formación básica y propedéutica que sus egresados requieren para continuar sus estudios en instituciones de educación superior, o bien logren su pronta inserción en el mercado laboral.
 
 Asimismo, podrá prestar servicios educativos complementarios, de capacitación, evaluación y certificación de competencias laborales y servicios tecnológicos, contribuyendo a elevar la productividad y competitividad del país.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El CONALEP Aguascalientes para el logro de su objeto tiene las siguientes facultades:
 
@@ -107,9 +107,9 @@ XXVI. Las demás que se requieran para el cumplimiento de su objeto o que se der
 
 #### CAPITULO II · Del Patrimonio
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 El patrimonio del CONALEP Aguascalientes estará constituido por lo siguiente:
 
@@ -125,17 +125,17 @@ V.- Los subsidios que le otorguen el Gobierno del Estado y los Municipios, y;
 
 VI.- Los demás ingresos, derechos y bienes que adquiera por cualquier título legal.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Los bienes inmuebles que formen parte del patrimonio del CONALEP Aguascalientes serán inalienables e imprescriptibles y en ningún caso podrán constituirse gravámenes sobre ellos.
 
 #### CAPITULO III · De la Organización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 Para su administración el CONALEP Aguascalientes contará con:
 
@@ -143,9 +143,9 @@ I.- Una Junta Directiva;
 
 II.- Un Director Estatal.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 9°.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 La Junta Directiva será el Órgano de Gobierno del CONALEP Aguascalientes y se integrará de la siguiente manera:
 
@@ -171,9 +171,9 @@ El Presidente de la Junta Directiva, propondrá y removerá a las personas que f
 
 En ningún caso la Junta directiva podrá tener más de nueve titulares.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 La Junta Directiva tendrá las siguientes atribuciones y facultades:
 
@@ -221,9 +221,9 @@ XXI. Acordar con sujeción a las disposiciones legales relativas los donativos o
 
 XXII. Las demás que con este carácter le confiera la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes y las demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Las sesiones de la Junta Directiva se verificarán conforme a las reglas siguientes:
 
@@ -239,9 +239,9 @@ V. Las resoluciones se tomarán por la mayoría de los miembros presentes; en ca
 
 VI. De cada reunión se levantará acta, misma que se firmará por los asistentes y se asentará en el libro de registros que se lleve para tal efecto.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El Director Estatal y los servidores públicos del primer nivel jerárquico inferior al de aquel serán designados y removidos por el Gobernador Constitucional del Estado.
 
@@ -251,9 +251,9 @@ El Director Estatal deberá ser ciudadano mexicano, contar con título profesion
 
 El Director Estatal será suplido en ausencias temporales o accidentales menores a 30 días por el Director que el mismo designe. En ausencias mayores será suplido por quien designe el Gobernador Constitucional del Estado.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El Director Estatal tendrá las facultades siguientes:
 
@@ -289,9 +289,9 @@ XV. Proporcionar a la (sic) instancias de control y vigilancia las facilidades y
 
 XVI. Las demás que le asigne la Junta Directiva o se deriven de las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 En el CONALEP Aguascalientes funcionará un Comité de Vinculación Estatal, y uno por cada Plantel, integrados por representantes de los sectores productivos, público, social y privado.
 
@@ -299,35 +299,35 @@ Los Comités de Vinculación además de ser los encargados de la vinculación co
 
 Las acciones de vinculación de estos órganos, incluirán programas de investigación e innovación tecnológica al desarrollo de estudios de prospección y evaluación e innovación educativa.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El CONALEP Aguascalientes contará con las instancias y mecanismos de vigilancia, fiscalización y control previstos en la normatividad aplicable.
 
 Al efecto se designará a un titular del Órgano de Control Interno y a un Comisario, quienes tendrán las facultades y obligaciones que se establecen en la Ley para el Control de la (sic) Entidades Paraestatales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO IV · De los Planteles
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTICULO 16.
 
-Para el desarrollo y cumplimiento de sus objetivos, el CONALEP Aguascalientes operará por medio de planteles, los cuales serán encargados de impartir la Educación Profesional Técnica y Profesional Técnica Bachiller, los servicios de capacitación, evaluación y certificación de competencias laborales y servicios tecnológicos, así como los servicios de apoyo y atención a la comunidad.
-
 *REFORMADO, P.O. 23 DE MARZO DE 2015*
 
+Para el desarrollo y cumplimiento de sus objetivos, el CONALEP Aguascalientes operará por medio de planteles, los cuales serán encargados de impartir la Educación Profesional Técnica y Profesional Técnica Bachiller, los servicios de capacitación, evaluación y certificación de competencias laborales y servicios tecnológicos, así como los servicios de apoyo y atención a la comunidad.
+
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Cada plantel será administrado por un Director, quien será nombrado y removido de acuerdo a lo establecido en la Ley General del Servicio Profesional Docente.
 
 En ausencias temporales de los directores de área y de plantel, así como del demás personal administrativo, será por el Director Estatal o por la persona que éste designe, según se establezca en el Reglamento Interior.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Los planteles tendrán las siguientes atribuciones:
 
@@ -353,9 +353,9 @@ X. Proporcionar servicios profesionales de apoyo y asesoría a entidades y organ
 
 XI. Las demás que sean afines a su naturaleza o que se deriven de este instrumento o de otras disposiciones legales.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Los Directores de los Planteles tendrán las atribuciones siguientes:
 

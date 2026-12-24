@@ -39,9 +39,9 @@ III.- Por familiar derecho-habiente, aquél a quienes esta Ley le conceda tal ca
 
 Quedan excluidos de este Ordenamiento, las personas que presten sus servicios al Gobierno de la Entidad, organismos descentralizados y municipios, mediante contrato sujeto a obra o a plazo fijo, a lista de raya, los que desempeñen actividades eventuales o emergentes, y los que perciben sus emolumentos exclusivamente con cargo a la partida de honorarios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 4º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE AGOSTO DE 2015*
 
 Los servidores públicos a que se refiere esta ley y sus familiares tendrán derecho en los casos y con los requisitos que establece ésta, a los siguientes beneficios y prestaciones:
 
@@ -209,15 +209,15 @@ n) Convocar a sesión ordinaria de la Junta y extraordinaria, cuando a su juicio
 
 o) Realizar todos aquellos actos que fueren convenientes para el debido funcionamiento de la Dirección de Pensiones.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Las dependencias de cada uno de los poderes en que se divide el ejercicio del gobierno del estado, encargadas de los funcionarios, empleados, trabajadores y maestros a su servicio, así como de los organismos descentralizados y municipios sujetos a esta ley, comunicarán a la dirección de pensiones los movimientos de altas y bajas de su personal, en el término de quince días naturales.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Los encargados de cubrir sueldos a los servidores públicos comprendidos en este ordenamiento, están obligados a realizar los descuentos que la dirección de pensiones ordene, siendo civil, administrativa y penalmente responsables en caso de no hacerlo.
 
@@ -243,9 +243,9 @@ En dicha cédula se anotarán los nombres y datos que establezca el Reglamento.
 
 Para que los beneficiarios puedan percibir las prestaciones que les correspondan, deberán cumplir los requisitos que esta Ley establece y los del o los reglamentos que se expidan con apoyo en la misma.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Las controversias que surjan sobre la aplicación de esta ley, entre la Dirección de Pensiones, las entidades públicas y sus servidores, serán resueltas en primer término por la Junta Directiva, oyendo a las partes, quienes dispondrán de los medios de impugnación que la citada ley y otros ordenamientos expresamente señalen.
 
@@ -271,9 +271,9 @@ VII.- Los muebles, inmuebles y aportaciones extraordinarias que el Gobierno de l
 
 VIII.- Cualquier otra percepción o ingreso que se obtenga a título legal con lo que resulte beneficiado el fondo de la Dirección.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Las aportaciones obligatorias que deberán cubrir los servidores públicos a la dirección de pensiones civiles del estado, serán del once por ciento del sueldo base de cotización.
 
@@ -291,9 +291,9 @@ No se podrán desviar dichas retenciones para otros fines, más los que señale 
 
 El fondo constituido es inembargable.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Aquellos servidores públicos que desempeñen dos o más empleos, cubrirán el descuento establecido en el artículo anterior por cada uno de sus sueldos.
 
@@ -363,15 +363,15 @@ V. Los jubilados o pensionados tendrán derecho a préstamos personales a corto 
 
 VI. El monto del préstamo lo constituirá el capital y los intereses correspondientes al plazo señalado para el pago del mismo.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Los préstamos serán de tal manera que los abonos para reintegrar la cantidad prestada y sus intereses, sumados a los descuentos por préstamos hipotecarios y a los que deban hacerse por cualquier otro adeudo a favor de la Dirección de Pensiones, no excedan del cincuenta por ciento del sueldo del interesado, salvo autorización expresa de su parte, comprobando además que cuenta con ingresos adicionales fijos.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 El plazo para la devolución o el pago de los préstamos otorgados al trabajador será de un plazo de hasta veinticuatro meses a elección del interesado.
 
@@ -393,9 +393,9 @@ No se concederá nuevo préstamo mientras permanezca insoluto el anterior. Solam
 
 Los servidores públicos contribuyentes al fondo que tengan más de un año continuo de servicio, tendrán derecho a obtener préstamos con garantía hipotecaria en primer lugar sobre inmuebles urbanos.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 1986*
 
 Los préstamos hipotecarios se destinarán, en orden de prioridad, a los siguientes fines:
 
@@ -407,9 +407,9 @@ III.- Redención de gravámenes que soporten los inmuebles a que se refiere este
 
 IV.- Adquisición de terreno en el que deberá construirse la habitación del servidor público, cuando carezca de ésta en propiedad.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 El otorgamiento de préstamos hipotecarios en los términos de esta ley, lo autorizará la Junta Directiva previo análisis y se efectuará de conformidad con el programa (sic) presupuesto anual de la Dirección, atendiendo a su disponibilidad de recursos.
 
@@ -421,9 +421,9 @@ La Dirección formulará tablas para determinar las cantidades máximas que pued
 
 En los casos en que el servidor público justifique tener otros ingresos permanentes que puedan computarse para la amortización del préstamo, éste podrá sobrepasar el máximo fijado para su sueldo en forma proporcional, pero en ningún caso rebasará el importe de aquél.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Los préstamos hipotecarios se cubrirán mediante amortizaciones quincenales que incluirán capital, intereses, seguro hipotecario y el plazo, para la redención total del crédito podrá ser hasta por quince años a elección del trabajador.
 
@@ -441,9 +441,9 @@ Los préstamos hipotecarios que se hagan a servidores públicos causarán un int
 
 Este tipo de interés se incrementará automáticamente en un cincuenta por ciento, cuando el servidor público se separe voluntariamente de su empleo, si esto ocurre en la primera mitad del plazo al que haya sido pactado el crédito.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 La Dirección constituirá un fondo especial con el seguro hipotecario, que tendrá por objeto liquidar los créditos por préstamo (sic) hipotecarios o derivados de los contratos a que se refieren los artículos 31 y 37 de esta ley, que quedaren insolutos al fallecer el servidor público a quien se hubiere otorgado.
 
@@ -453,9 +453,9 @@ La Junta Directiva reglamentará la forma de constituir el fondo y los términos
 
 En ningún caso habrá lugar a la devolución de las aportaciones que los acreditados hagan para constituir el fondo a que se refiere este precepto. Se informará de manera anual el destino de este fondo en los informes financieros contables.
 
-*ADICIONADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 44 Bis.
+
+*ADICIONADO, P.O. 25 DE AGOSTO DE 2015*
 
 La Dirección constituirá un fondo especial que tendrá por objeto liquidar los créditos por préstamo (sic) hipotecarios otorgados a jubilados y pensionados, derivados de los contratos a que se refieren los artículos 31 y 37 de esta ley, que quedaren insolutos al fallecer el jubilado o pensionado a quien se hubiere otorgado.
 
@@ -465,9 +465,9 @@ La Junta Directiva reglamentará la forma de constituir el fondo y los términos
 
 En ningún caso habrá lugar a la devolución de las aportaciones que los acreditados hagan para constituir el fondo a que se refiere este precepto.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Si por baja u otras causas graves a juicio de la Dirección el servidor público no pudiere cubrir los abonos provenientes del préstamo hipotecario, de corto plazo o del contrato de venta con garantía hipotecaria, o con reserva de dominio o de promesa de venta, podrá concedérsele, previa solicitud por escrito a la Dirección de Pensiones, un plazo de espera de seis meses, al término del cual deberá reanudar sus pagos; el adeudo del lapso de espera lo pagará en el plazo y condiciones que señale la Junta Directiva.
 
@@ -507,15 +507,15 @@ Las casas serán inembargables en tanto se conserven dentro del patrimonio del b
 
 El arrendamiento de casas de la Dirección de servidores públicos se regirá por el Código Civil y las normas generales que sobre esta materia dicte la Junta Directiva.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Tienen preferencia las operaciones a que refieren los artículos 31 y 37. La Junta Directiva podrá autorizar la inversión de los fondos excedentes en la construcción de inmuebles, adquisición de casas, terrenos, portafolios de inversión o bonos financieros para incrementar su patrimonio siempre y cuando no ponga en riesgo el capital de inversión, y sólo a petición de manera unánime de la Junta Directiva, el H. Congreso del Estado mediante Decreto podrá autorizar cualquier otro tipo de inversión que esté debidamente garantizada.
 
-*REFORMADO, P.O. 31 DE ENERO DE 1983*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 31 DE ENERO DE 1983*
 
 Cuando no sea posible atender todas las solicitudes, que presenten los servidores públicos para las operaciones comprendidas en los artículos 31 y 37, se considerará como preferente en igualdad de las demás condiciones, al que tenga mayor tiempo de contribuir al fondo.
 
@@ -537,9 +537,9 @@ Esta franquicia quedará insubsistente si los inmuebles fueren enajenados por lo
 
 El derecho a jubilación se adquiere cuando el servidor público se encuentra dentro de los supuestos consignados en esta Ley y satisfaga los requisitos que la misma establece.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2018*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2018*
 
 Tienen derecho a la jubilación los servidores públicos que tengan treinta años o más de servicio e igual tiempo de contribuir al fondo en los términos de la presente Ley, contando con 60 años de edad o más y dejen de trabajar.
 
@@ -549,27 +549,27 @@ La jubilación dará derecho al pago de una cantidad equivalente al salario regu
 
 En el otorgamiento de jubilaciones y pensiones, se atenderá lo dispuesto en el reglamento que para tal efecto expida la Junta Directiva de la Dirección de Pensiones, para calcular el monto de las jubilaciones y pensiones se considerará el salario con el cual se cotiza a la Dirección de Pensiones.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 54 Bis.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 La jubilación será forzosa cuando los servidores públicos tengan treinta años o más de contribuir al fondo de pensiones y sesenta años o más de edad, pudiendo continuar en el trabajo cuando así convenga al servicio público, previo acuerdo de las entidades públicas, organismos descentralizados y municipios de la entidad que se acojan a los beneficios de esta ley.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 55.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Tienen derecho a pensión por vejez los servidores públicos que habiendo cumplido sesenta y cinco años de edad, tuviesen quince años de servicio como mínimo e igual tiempo de contribución al fondo.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Para calcular el monto de las cantidades que correspondan por jubilación o pensión, se tomará en cuenta el salario con el cual se cotiza a la Dirección de Pensiones.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 La pensión a que se refiere el artículo 55, será hasta por los porcentajes del sueldo base de cotización que se especifican a continuación:
 
@@ -607,17 +607,17 @@ La pensión a que se refiere el artículo 55, será hasta por los porcentajes de
 
 Toda fracción de más de seis meses de servicio se considerara como año completo, para los efectos del otorgamiento de la pensión.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Cuando el servidor público sufra una incapacidad física o mental, temporal o permanente que le impida desempeñar su trabajo, generada por causas del servicio o a consecuencia de él, será acreedor a una pensión del setenta y cinco por ciento del sueldo base de cotización.
 
 Al servidor público que se inhabilite física o mental, temporal o permanente que le impida desempeñar su trabajo por causas ajenas al desempeño de su cargo o empleo, si tiene por lo menos siete años de servicio e igual tiempo de contribuir al fondo, se calculará aplicando la tabla porcentual señalada en el artículo 57 para determinar el pago de la pensión por invalidez, considerando el sueldo base de cotización, en el caso de los trabajadores que al momento de la inhabilitación tengan de siete años a quince años de servicio e igual tiempo de contribuir al fondo, el monto del pago será del cincuenta por ciento del sueldo base de cotización.
 
-*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 59 Bis.
+
+*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 1986*
 
 Ningún pago mensual por jubilación será inferior al salario mínimo general vigente en la capital del Estado. Tanto las jubilaciones como las pensiones se verán incrementadas en la fecha y proporción en que aumente el salario mínimo general vigente en la misma plaza.
 
@@ -641,9 +641,9 @@ La pensión por invalidez será revocada cuando el servidor público recupere su
 
 Si el servidor público no fuere restituido a su empleo o no se le asignare otro en los términos del párrafo anterior por causa imputable al Gobierno del Estado, organismo público descentralizado o municipio al que hubiera prestado sus servicios, seguirá percibiendo la pensión, pero ésta será a cargo de la institución correspondiente.
 
-*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 62 Bis.
+
+*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 1986*
 
 Cuando el servidor público, jubilado o pensionado falleciere, los familiares derechohabientes gozarán de una pensión en los términos del Reglamento que para el efecto expida la Junta Directiva. Lo anterior será procedente sólo en los casos en que tal prestación no esté incluida en la seguridad social que se otorga a través de la institución respectiva con que hubieren convenido las entidades públicas o la Dirección.
 
@@ -659,9 +659,9 @@ La misma norma será aplicada en los casos de servidores públicos jubilados o p
 
 El derecho a jubilación y a pensión es imprescriptible, siempre que se, cumpla con lo dispuesto por esta Ley. Las prestaciones económicas a favor o en contra de la Dirección prescribirán los términos y formas establecidas en la Ley Civil vigente en el Estado.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 65.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Es procedente la obtención de una jubilación o pensión otorgada por la Dirección de Pensiones Civiles del Estado, con la percepción de cualquiera otra concedida en su beneficio por un régimen distinto de seguridad social. Es improcedente la percepción de una pensión otorgada por la Dirección de Pensiones Civiles del Estado, con el desempeño de cualquier cargo, empleo o comisión remunerado por las entidades sujetas al régimen de esta ley.
 
@@ -671,23 +671,23 @@ El infractor estará obligado a reintegrar las cantidades percibidas indebidamen
 
 #### CAPITULO OCTAVO · SERVICIO MEDICO, SEGURO DE VIDA Y OTRAS PRESTACIONES
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 El servicio de protección médica y social se prestará en los términos de los convenios celebrados y que suscriban las entidades públicas o la Dirección de Pensiones con el Instituto Mexicano del Seguro Social o Instituto de Seguridad Social al Servicio de los Trabajadores del Estado, estableciendo la obligatoriedad de la Dirección de Pensiones para proporcionar este servicio.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 67.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Los servidores públicos gozarán de un seguro de vida, cuyo fondo se integrará con las aportaciones de éstos y de las entidades públicas, el que se regirá conforme al reglamento que apruebe la Junta Directiva.
 
 Para los jubilados y pensionados se constituirá un fondo el cual se integrará con las aportaciones voluntarias de éstos y de la Dirección de Pensiones Civiles del Estado, para gozar de un seguro de vida, el que se regirá conforme al reglamento que apruebe la Junta Directiva.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 1986*
 
 Cuando fallezca un servidor público, pensionista o jubilado, la Dirección de Pensiones entregará a sus deudos o a quien se hubiere hecho cargo de la inhumación el importe de cuatro meses de sueldo o pensión que venía devengando, por concepto de ayuda para gastos de funeral, sin más trámites que la presentación del certificado de defunción. Si no tuviere parientes o quien se encarguen de la inhumación, lo hará el Sindicato respectivo o la Dirección, en su caso.
 
@@ -697,9 +697,9 @@ Esta prestación será cubierta íntegra y oportunamente a la Dirección por las
 
 Cuando fallezca un servidor público en servicio sus beneficiarios tendrán derecho, por una sola vez, a una cuota de ayuda que fijará la Junta Directiva de acuerdo a las posibilidades económicas de la Dirección de Pensiones, tomando en consideración el tiempo que el contribuyente aportó al fondo.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2015*
 
 Al servidor público que sin tener derecho a jubilación o pensión se separe definitivamente del servicio se le entregará una indemnización equivalente al monto total de las aportaciones personales con que hubiere contribuido al fondo.
 
@@ -717,9 +717,9 @@ II.- Cuando el servidor público se le impute la comisión de algún delito con 
 
 En los establecimientos comerciales de la Dirección de Pensiones se otorgarán descuentos especiales a los servidores públicos, los cuales no serán menores al quince por ciento de los precios de venta ordinaria.
 
-*ADICIONADO, P.O. 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 73.
+
+*ADICIONADO, P.O. 25 DE AGOSTO DE 2015*
 
 Los servidores públicos que dejen de cumplir con las obligaciones que les impone esta ley, se harán acreedores a las sanciones establecidas en la Ley de Responsabilidades y Registro Patrimonial de los Servidores Públicos del Estado de Michoacán y sus Municipios.
 

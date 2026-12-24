@@ -250,9 +250,9 @@ IX. Tratar con respeto a los particulares y facilitarles el ejercicio de sus der
 
 X. Dictar resolución expresa sobre cuantas peticiones le formulen; así como en los procedimientos iniciados de oficio, cuya instrucción y resolución afecte a terceros, debiendo dictarla dentro del plazo fijado por la ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Salvo que en otra disposición legal o administrativa de carácter general se establezca otro plazo para algún supuesto en particular, la dependencia, entidad u organismo descentralizado, desconcentrado, paraestatal o paramunicipal deberá resolver lo conducente en un plazo no mayor a treinta días hábiles. Transcurrido el plazo aplicable, sin que se haya dictado resolución, ésta se entenderá en sentido positivo al promovente, a menos que en otra disposición legal o administrativa se prevea lo contrario. A petición del interesado, se deberá expedir constancia de tal circunstancia dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante quien deba resolver. Igual constancia deberá expedirse cuando otras disposiciones prevean que transcurrido el plazo aplicable la resolución deba entenderse en sentido negativo.
 
@@ -382,9 +382,9 @@ Los interesados podrán solicitar que les sea expedida, a su costa, copia certif
 
 #### CAPITULO SEXTO · DE LAS NOTIFICACIONES
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2013*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2013*
 
 Las notificaciones, citatorios, emplazamientos, requerimientos, solicitud de informes o documentos, las resoluciones administrativas definitivas podrán realizarse:
 
@@ -398,9 +398,9 @@ Tratándose de actos distintos a los señalados anteriormente, las notificacione
 
 Salvo cuando exista impedimento jurídico para hacerlo, la resolución administrativa definitiva podrá notificarse al interesado por medio de correo certificado o mensajería, en ambos casos con acuse de recibo, siempre y cuando los solicitantes hayan adjuntado al promover el trámite el comprobante de pago del servicio respectivo.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2013*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2013*
 
 Las notificaciones personales se harán en el domicilio del interesado o en su caso en aquel que haya señalado el interesado en el lugar donde se encuentren las Autoridades Administrativas o bien, personalmente en el recinto oficial de éstas, cuando comparezcan voluntariamente a recibirlas.
 
@@ -414,9 +414,9 @@ De las diligencias en que conste la notificación, el notificador tomará razón
 
 Cuando las leyes respectivas así lo determinen o se desconozca el domicilio de los titulares de los derechos afectados, tendrá efectos de notificación personal la segunda publicación del acto respectivo en el Periódico Oficial del Gobierno del Estado y en uno de los periódicos de mayor circulación en el lugar donde se deba de efectuar dicha notificación.
 
-*ADICIONADO, P.O. 2 DE AGOSTO DE 2013*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 2 DE AGOSTO DE 2013*
 
 Los particulares deberán señalar domicilio en la ciudad en la que se encuentre la autoridad administrativa correspondiente, misma que deberá así requerirlo al interesado, para que en él se hagan las notificaciones personales indicadas en esta ley así como notificar a la autoridad el cambio del mismo. En caso de no cumplir con esta obligación, las notificaciones que deban ser personales se harán por cualquier medio señalado en el artículo 43 fracción II de la presente Ley.
 
@@ -898,9 +898,9 @@ Cuando hayan de tenerse en cuenta nuevos hechos o documentos que no obren en el 
 
 No se tomarán en cuenta en la resolución del recurso, hechos, documentos o alegatos del recurrente, cuando pudiendo aportarlos durante el procedimiento administrativo no lo haya hecho.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2026*
-
 ### TÍTULO SEXTO · PROCEDIMIENTOS DE LOS ÓRGANOS COLEGIADOS
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2026*
 
 #### CAPÍTULO PRIMERO · OBJETIVO, CONCEPTOS Y SUPLETORIEDAD
 

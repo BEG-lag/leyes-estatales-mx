@@ -21,9 +21,9 @@ congress_last_reform: '2024-06-10'
 
 Las disposiciones de la presente Ley son de orden público e interés general y tienen por objeto regular a los prestadores de servicios de seguridad privada que operen en el Estado.
 
-*REFORMADO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 23 DE OCTUBRE DE 2023*
 
 Corresponde a la persona titular del Poder Ejecutivo del Estado de Aguascalientes la aplicación de la presente Ley a través de la Secretaría, teniendo los siguientes fines:
 
@@ -43,9 +43,9 @@ VII. La aplicación de políticas, lineamientos y acciones, mediante la suscripc
 
 Para efectos del presente artículo, las disposiciones de esta Ley se aplicarán atendiendo lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional de Seguridad Pública, la Ley Federal de Armas de Fuego y Explosivos, la Ley Federal de Seguridad Privada, la Constitución Política del Estado de Aguascalientes, la Ley del Sistema Estatal de Seguridad Pública de Aguascalientes, la Ley Orgánica de la Administración Pública Estatal de Aguascalientes, la Ley de Movilidad del Estado de Aguascalientes, así como las demás disposiciones jurídicas y normativas aplicables a la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
 
 Para efectos de la presente Ley se entenderá por:
 
@@ -115,9 +115,9 @@ IX. En general, toda persona física o moral que realice actividades similares y
 
 Los prestadores de servicios se regirán, además, de lo establecido en la presente Ley, por los principios previstos en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 23 DE OCTUBRE DE 2023*
 
 Son atribuciones de la Secretaría:
 
@@ -153,9 +153,9 @@ XV. Establecer un sistema de evaluación, certificación y verificación del pre
 
 XVI. Las demás que le confiere la presente Ley y otros ordenamientos jurídicos y normativos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
 
 Corresponde a la Universidad el ejercicio de las siguientes atribuciones:
 
@@ -187,9 +187,9 @@ XI. Concertar con los prestadores del servicio acuerdos para la instrumentación
 
 XII. Las demás que le confieran las disposiciones legales y reglamentarias aplicables y las que sean necesarias para cumplir con sus facultades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
 
 Corresponde al C5i el ejercicio de las siguientes atribuciones:
 
@@ -333,9 +333,9 @@ Una vez cubiertos todos los requisitos, la Secretaría emitirá el diagnóstico 
 
 La persona solicitante contará con un término de treinta días hábiles para exhibir ante la Secretaría los originales correspondientes del pago de derechos respecto a la autorización otorgada para la prestación de servicios de seguridad privada, que contenga la Ley de Ingresos del Estado del ejercicio fiscal correspondiente; en caso de no presentar oportunamente el pago de derechos en el término establecido, la Secretaría hará constar esa circunstancia y ordenará archivar el expediente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
 
 Ninguna persona que funja como elemento operativo en activo de los Cuerpos de Seguridad Pública, ya sean de la Federación, Estados o Municipios o que haya sido destituida o cesada de dichos cuerpos, podrá ser socia o propietaria por sí o por interpósita persona del prestador de servicios de seguridad privada, ni desempeñarse como personal directivo, administrativo u operativo de los prestadores de servicio.
 
@@ -345,9 +345,9 @@ Las personas físicas o morales que hubieren sido prestadores de servicios con a
 
 En caso de resultar procedente la expedición de la autorización, la Secretaría contará con treinta días hábiles para comunicarlo al interesado y previo el pago de los derechos correspondientes, que señalan las. leyes fiscales y financieras del Estado, otorgarla. Si la solicitud presentada no cumple con los requisitos señalados en el artículo anterior, dentro del mismo plazo, la Secretaría prevendrá al solicitante, señalando un plazo improrrogable de cinco días hábiles, para subsanar las deficiencias, en el supuesto de que en el término señalado no se subsane la irregularidad, la Secretaría resolverá que se tiene por no presentada dicha solicitud. Si transcurrido el plazo de treinta días hábiles, no existiere respuesta de la Secretaría, se entenderá negada la autorización.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2023*
 
 La autorización que se otorgue mediante resolución emitida por la Secretaría, será personal e intransferible y contendrá los datos, tales como el nombre o razón social, en su caso, el nombre del representante legal y el nombre de los socios, el número de autorización, modalidades que se autorizan y condiciones a que se sujeta la prestación de los servicios de seguridad privada.
 
@@ -359,9 +359,9 @@ La vigencia será de un año a partir de la fecha de autorización y para ello s
 
 Los prestadores del servicio que hayan obtenido la autorización y pretendan ampliar o modificar las modalidades autorizadas, deberán presentar ante la Secretaría solicitud por escrito. Una vez realizado lo anterior, la Secretaría, dentro del término de treinta días hábiles, deberá acordar si procede o no dicha ampliación o modificación. En caso de que no exista respuesta de la Secretaría, se entenderá negada.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 8 DE JULIO DE 2019*
 
 Para la revalidación de la autorización bastará que los prestadores del servicio, cuando menos con treinta días hábiles previos a la conclusión de la vigencia de la autorización, mediante los formatos que le proporcione la Secretaría, manifiesten bajo protesta de decir verdad, que las condiciones en que se les otorgó no han variado y que se siguen cubriendo los requisitos necesarios para prestar el servicio, o en su caso actualice aquellas documentales que así lo ameriten, tales como inventarios, movimientos de personal, pago de derechos, póliza de fianza, modificaciones al acta constitutiva de la empresa y representación de la misma, planes y programas de capacitación y adiestramiento, y demás requisitos que por su naturaleza lo requieran.
 
@@ -377,9 +377,9 @@ II. Existir deficiencias comprobadas en la prestación del servicio.
 
 Si fuere procedente la revalidación el interesado estará obligado a pagar los derechos que determinen las leyes del Estado.
 
-*ADICIONADO, P.O. 8 DE JULIO DE 2019*
-
 ###### Artículo 13-A.
+
+*ADICIONADO, P.O. 8 DE JULIO DE 2019*
 
 Los servicios de seguridad privada son auxiliares a la función de Seguridad Pública. Sus integrantes coadyuvarán con las autoridades y las Instituciones de Seguridad Pública en situaciones de urgencia, desastre o cuando así lo solicite la autoridad competente del Estado y los municipios, de acuerdo a los requisitos y condiciones que establezca la autorización respectiva.
 
@@ -405,9 +405,9 @@ VI. Los datos relativos a las altas y bajas del inventario del armamento, vehíc
 
 VII. Cualquier otro dato que sea necesario, a juicio de la Secretaría para la supervisión, control, vigilancia y evaluación del prestador de servicios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE JUNIO DE 2024*
 
 El Registro del personal operativo, es un sistema a cargo de la Secretaría que contiene la información necesaria para la supervisión, control, vigilancia y evaluación del personal operativo que llevará a cabo la Secretaría, así como todo aquella información relativa a las funciones e identificación de dicha personal, el domicilio particular, el lugar de adscripción; la actividad que desempeña, el armamento, vehículos y equipo utilizado para la prestación del servicio, las referencias personales, la capacitación recibida, las habilidades y aptitudes, el nivel de estudios, los antecedentes laborales, las sanciones y recomendaciones laborales y administrativas, las resoluciones ministeriales y judiciales dictadas en su contra en materia penal, la media filiación, señas particulares y ficha fotográfica, así como el registro decadactilar, los estímulos y reconocimientos a que se haya hecho acreedor y las razones por las cuales se dedica a esa actividad y el resultado de las evaluaciones de conocimiento físicas, toxicológicas y psicológicas.
 
@@ -437,9 +437,9 @@ IX. Cualquier otro dato que sea necesario, a juicio de la Secretaría o del C5i,
 
 #### CAPITULO CUARTO · De los Requisitos para Desempeñar las Funciones de Personal Operativo en el Servicio de Seguridad Privada y de lo Principios de Actuación
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2024*
 
 Previamente a la contratación del personal operativo, los prestadores del servicio deberán presentar por escrito, ante el C5i, la relación de aspirantes, conteniendo nombre completo, la CURP (Clave Única de Registro Poblacional) y en su caso la CUIP (Clave Única de Identificación Permanente) para que haga las consultas indispensables a la Fiscalía General del Estado, Fiscalía General de la República, al Sistema Nacional de Información en Seguridad Pública y a la Secretaría de Seguridad Pública Federal, sobre la información de los antecedentes de los aspirantes.
 
@@ -607,9 +607,9 @@ X. En su caso, acatar las disposiciones establecidas en la Ley de Video Vigilanc
 
 XI. Las demás que ésta u otras leyes dispongan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2009*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2009*
 
 Para el cumplimiento de la Fracción VIII del artículo anterior, los montos de las garantías se calcularán conforme al salario mínimo general vigente en el Estado, considerando las modalidades señaladas en el Artículo 8° de esta Ley, para lo cual, en las modalidades señaladas en los incisos c), d) y g), así como a las personas morales cuyo objeto social sea prestar los servicios en las modalidades señaladas en los incisos a), b) y e), el monto de la garantía será mínimo de 385 días de salario y hasta 5000 días de salario.
 
@@ -621,9 +621,9 @@ Para las personas físicas o morales, locales o foráneas que presten servicios 
 
 #### CAPITULO SEXTO · De las Visitas de Verificación
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 La Secretaría, con el objeto de comprobar el cumplimiento de esta Ley y ordenamientos jurídicos aplicables, podrá llevar a cabo visitas de verificación y vigilancia, a los prestadores de servicios que se dediquen a las actividades que regula la presente Ley, las que serán ordinarias y extraordinarias; las primeras se efectuarán en días y horas hábiles y las segundas, en cualquier tiempo. Dichas visitas se sujetarán a los principios de unidad, funcionalidad, coordinación, profesionalización, simplificación, agilidad, precisión, legalidad, transparencia e imparcialidad.
 
@@ -713,9 +713,9 @@ Tratándose de actividades de video vigilancia, los órganos competentes podrán
 
 #### CAPITULO SEPTIMO · De las Sanciones
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2024*
 
 La imposición de las sanciones por incumplimiento de las disposiciones contenidas en la presente Ley, será independiente de las penas que correspondan por acciones u omisiones constitutivas de delito o de la responsabilidad civil.
 
@@ -747,23 +747,23 @@ V. El monto del beneficio obtenido, daño o perjuicio económico que se hayan ca
 
 Para efectos de esta Ley se entiende por reincidencia la comisión de dos o más infracciones en un período no mayor de seis meses.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE JUNIO DE 2024*
 
 En caso de que una persona física o moral preste servicios de seguridad privada sin contar con la autorización de la Secretaría, o cuando el prestador no hubiere obtenido la revalidación, se procederá a la clausura del establecimiento mercantil y se impondrá al infractor una multa hasta por el equivalente a cinco mil veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 Las demás causas que constituyan infracción a los ordenamientos jurídicos que regulen los servicios materia de esta Ley, así como las sanciones aplicables a cada una de ellas, serán determinadas por el Reglamento.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 39 A.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
 
 La difusión pública a las sanciones, se hará a costa del infractor, en el periódico oficial del Estado y en uno de los diarios de mayor circulación estatal, identificando claramente al infractor, el tipo de sanción, el número de su autorización y el domicilio de su establecimiento en su caso. La sanción servirá de antecedente para considerarse en un nuevo trámite de solicitud de autorización.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### Artículo 39 B.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
 
 En caso de que el Prestador del Servicio no dé cumplimiento a las resoluciones que impongan alguna de las sanciones previstas en el presente capítulo, se procederá a hacer efectiva la fianza otorgada para garantizar el cumplimiento de los servicios autorizados.
 

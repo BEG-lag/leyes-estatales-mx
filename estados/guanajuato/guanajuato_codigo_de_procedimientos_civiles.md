@@ -4675,9 +4675,9 @@ III. Si la sentencia de primer instancia fuere declaratoria de estado, proveerá
 
 IV. Luego que cause ejecutoria la sentencia de interdicción se proveerá a discernir el cargo al tutor propietario, en los términos de ley.
 
-*REFORMADA SU NUMERACIÓN, P.O. 13 DE AGOSTO DE 2004*
-
 ### TITULO SEXTO · (ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+*REFORMADA SU NUMERACIÓN, P.O. 13 DE AGOSTO DE 2004*
 
 P.O. 19 DE NOVIEMBRE DE 2002)
 
@@ -5325,9 +5325,9 @@ Mientras el acreedor no acepte la consignación, o no se pronuncie resolución s
 
 Para que el deudor pueda retirar la cosa del depósito después de haberse dictado resolución aprobando la consignación, se necesitará el consentimiento del acreedor, pero entonces perderá éste cualquier derecho de preferencia que tenga sobre ella, y quedarán los codeudores y fiadores libres de la obligación si la cosa no ha sido retirada con su consentimiento.
 
-*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 14 DE FEBRERO DE 1971*
-
 #### CAPITULO IV · De la cancelación de las inscripciones hipotecarias
+
+*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 14 DE FEBRERO DE 1971*
 
 ###### Artículo 762.
 
@@ -5893,9 +5893,9 @@ El tribunal que conozca de juicios orales, podrá integrarse por uno o varios ju
 
 En el tribunal que se conforme por varios jueces, éstos ejercerán unipersonalmente la potestad jurisdiccional en las etapas del procedimiento en que tengan intervención. El que conozca de la audiencia de juicio, deberá ser quien emita la sentencia, salvo causa justificada. En las demás etapas podrán intervenir indistintamente cualquiera de sus integrantes.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 27 DE DICIEMBRE DE 2011*
-
 ##### SECCIÓN SEGUNDA · De los Centros de Convivencia
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 27 DE DICIEMBRE DE 2011*
 
 ###### Artículo 821.
 

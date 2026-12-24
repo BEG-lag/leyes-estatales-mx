@@ -50,9 +50,9 @@ Son Autoridades de la Escuela Normal Superior de Nayarit, en el siguiente orden 
 
 3o. Los Sub-Directores Técnico y Administrativo.
 
-*REFORMADO, P.O.16 DE MAYO DE 1987*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O.16 DE MAYO DE 1987*
 
 La Asamblea de Gobierno estará integrada por el Director de la Escuela Normal Superior de Nayarit, quien será su Presidente, por los Subdirectores Técnico y Administrativo, que fungirán como Secretarios, así como de dos Representantes de Maestros y Alumnos por cada Especialidad y Area correspondiente. Por cada propietario se elegirá su suplente.
 

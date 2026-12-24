@@ -113,9 +113,9 @@ IV. Psicosocial.
 
 ##### SECCIÓN PRIMERA · ÁMBITO SOCIAL
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 8.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 La prevención en el ámbito social comprende la implementación de políticas públicas para reducir los factores y condiciones sociales, la cual se llevará a cabo mediante:
 
@@ -161,9 +161,9 @@ VII. La participación de observatorios ciudadanos.
 
 ##### SECCIÓN TERCERA · ÁMBITO SITUACIONAL
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 La prevención en el ámbito situacional consiste en modificar el entorno para propiciar la convivencia y la cohesión social, así como, disminuir los factores de riesgo que facilitan fenómenos de violencia y de incidencia delictiva, mediante:
 
@@ -201,9 +201,9 @@ IV. El fortalecimiento de las capacidades institucionales que asegure la sosteni
 
 #### CAPÍTULO SEGUNDO · DE LA ATENCIÓN A LAS VÍCTIMAS
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 El acceso a la justicia y la atención integral a las víctimas de la violencia o la delincuencia, debe considerar la asistencia, protección, reparación del daño y prevención de la doble victimización, a través de:
 
@@ -555,9 +555,9 @@ XXII. Las demás que instruya el Comité Estatal y las disposiciones legales de 
 
 El Programa Estatal es el documento programático que articula las estrategias institucionales y líneas de acción de la Federación, Estado y los municipios que inciden en la prevención social de la violencia y la delincuencia.
 
-*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO-DE 2024*
 
 El Programa Estatal deberá contribuir al objetivo general de proveer a las personas libertad, seguridad y justicia, con base en metas establecidas precisas, claras y medibles, a través de:
 

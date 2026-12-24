@@ -85,13 +85,13 @@ XVI. Expedir las disposiciones necesarias a fin de hacer efectivas las atribucio
 
 XVII. Las demás que establece la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes, y las autoridades educativas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO II · Del Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### Sección Primera · El Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTÍCULO 6°.
 
@@ -117,21 +117,21 @@ Los bienes inmuebles que formen parte del patrimonio de la Universidad, tendrán
 
 El Consejo Directivo podrá solicitar a la autoridad estatal competente, de conformidad con las disposiciones normativas aplicables, la desafectación de algún inmueble patrimonio de la Universidad, cuando éste deje de estar sujeto a la prestación del servicio propio de su objeto, a fin de que sea inscrita su desafectación en el Registro Público de la Propiedad correspondiente, en cuyo caso el inmueble desafectado será considerado bien del dominio privado de la Universidad y sujeto a las disposiciones de derecho común.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### Sección Segunda · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTÍCULO 8° A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### ARTÍCULO 8° B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 

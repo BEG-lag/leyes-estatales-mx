@@ -253,9 +253,9 @@ XXVII.Regular la entrega para transportación, carga o traslado del consumidor f
 
 XXVIII. Las demás atribuciones que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 5.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
 
 Los Ayuntamientos, de conformidad con lo dispuesto por la Ley Orgánica del Municipio Libre, esta Ley, demás leyes del Estado, Normas Oficiales Mexicanas y Normas Técnicas Ambientales, prestarán directamente, a través de sus correspondientes Organismos Operadores o de concesionarios, los servicios públicos de limpia, recolección, traslado, tratamiento, disposición final y remediación del sitio por residuos de su competencia; y al efecto tendrán las siguientes facultades:
 
@@ -403,9 +403,9 @@ Para la aplicación de sanciones a concesionarios y a usuarios del servicio púb
 
 ##### SECCIÓN CUARTA · CONVENIOS DE COORDINACIÓN
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 16.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 El Gobierno Estatal, por conducto de la Secretaría, podrá suscribir convenios o acuerdos de coordinación y colaboración administrativa con la Federación, otros Estados y los Municipios, con la participación de grupos y organizaciones sociales, públicos o privados, respecto de programas en materia de residuos sólidos urbanos y de manejo especial, siempre que se garantice la seguridad, la capacidad técnica, económica y la operatividad de la parte que asuma funciones en la materia.
 
@@ -519,9 +519,9 @@ Cada Ayuntamiento se ajustará a la clasificación de residuos señalada en la l
 
 Las autoridades correspondientes en materia de residuos sólidos urbanos y de manejo especial promoverán y aplicarán incentivos al cumplimiento de las disposiciones contenidas en este ordenamiento, de conformidad con la Ley Estatal de Protección Ambiental y demás ordenamientos aplicables.
 
-*ADICIONADO, G.O. 28 DE MAYO DE 2018*
-
 ###### Artículo 23 bis.
+
+*ADICIONADO, G.O. 28 DE MAYO DE 2018*
 
 Además de las atribuciones establecidas en el artículo 4, la Secretaría tendrá a su cargo la implementación de un programa adecuado de sustitución y alternativas viables para reemplazar las bolsas de plástico por bolsas degradables o biodegradables, bajo el siguiente esquema de seguimiento:
 
@@ -533,9 +533,9 @@ III. Promover campañas de concientización entre los propietarios de establecim
 
 IV. Promover el otorgamiento de estímulos e incentivos a quienes realicen acciones tendientes a la sustitución y aportación de alternativas viables para reemplazar las bolsas de plástico por bolsas degradables o biodegradables con el fin de procurar la protección, aprovechamiento sustentable, preservación y restauración del equilibrio ecológico.
 
-*ADICIONADO, G.O. 28 DE MAYO DE 2018*
-
 ###### Artículo 23 Ter.
+
+*ADICIONADO, G.O. 28 DE MAYO DE 2018*
 
 La utilización de bolsas de plástico sólo se permitirá en caso de que sean creadas bajo procedimientos tecnológicos que les den la calidad de biodegradables.
 
@@ -549,15 +549,15 @@ Los establecimientos mercantiles y comerciales podrán utilizar las bolsas de pl
 
 La identificación, acopio, almacenamiento y transporte de residuos sólidos urbanos y de manejo especial se llevará a cabo conforme a lo que establezca esta Ley, la legislación federal de la materia, las Normas Oficiales Mexicanas y las normas técnicas ambientales, así como las disposiciones que establezcan los municipios.
 
-*REFORMADA, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 25.
+
+*REFORMADA, G.O. 29 DE NOVIEMBRE DE 2018*
 
 En la realización de sus actividades, los responsables de la identificación, acopio, almacenamiento y transporte de residuos sólidos urbanos y de manejo especial deberán observar medidas para prevenir, controlar y solucionar mediante la remediación de manera segura y ambientalmente adecuada cualquier anomalía.
 
-*REFORMADA, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADA, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
 
 El transporte de residuos sólidos urbanos, de manejo especial o peligrosos, a través del territorio del Estado, se realizará con previa autorización de las autoridades estatales y municipales correspondientes, así como sus respectivos reglamentos y tomando en cuenta:
 
@@ -719,9 +719,9 @@ Las personas físicas o morales que sean autorizadas a brindar servicios a terce
 
 Las personas responsables de establecimientos cuyas actividades involucren la generación, manejo y disposición final de residuos sólidos urbanos o de manejo especial están obligadas a prevenir la contaminación de sitios por sus actividades y a llevar a cabo las acciones de remediación que correspondan conforme a lo dispuesto en el presente Título.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 41 BIS.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Establecer las condiciones bajo las normas oficiales vigentes, la cuales deberán cumplirse para el cierre de estaciones de transferencia, plantas de selección, tratamiento y rellenos sanitarios, de manera que sea independiente de cualquier liberación al ambiente, ulterior al cierre, con plazos no menores a diez años posteriores a su clausura.
 
@@ -741,9 +741,9 @@ I. Tomar las acciones inmediatas necesarias para remediar el daño ambiental y r
 
 II. Remediar el daño patrimonial ocasionado conforme a las disposiciones respectivas.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 43 BIS.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Cada Ayuntamiento tendrá que informar a la Secretaría de los sitios contaminados existentes por un mal manejo de los rellenos sanitarios y tiraderos a cielo abierto, para incluirse al del sistema de información relativa a la generación y gestión integral de los residuos sólidos urbanos y de manejo especial, los sitios contaminados y remediados, así como su plan de remediación, costos, duración y licitaciones para la contratación de terceros.
 
@@ -797,9 +797,9 @@ La Secretaría y los municipios, conforme lo dispongan los ordenamientos aplicab
 
 La Secretaría determinará, junto con las partes interesadas, otros residuos sólidos urbanos y de manejo especial que serán sujetos a planes de manejo, siguiendo procedimientos establecidos para tal fin y hechos del conocimiento público a través de la Gaceta Oficial del Estado y de medios periodísticos de cobertura estatal.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
-
 ###### Artículo 50.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
 
 Las autoridades estatales y de los municipios correspondientes publicarán periódicamente, en su órgano de difusión oficial, en su portal oficial y en los diarios de circulación local, una relación de los residuos clasificados como sujetos a planes de manejo para los efectos de esta Ley.
 
@@ -845,9 +845,9 @@ VII. Costo Económico del Plan de Remediación, después de su clausura y monito
 
 En ningún caso los planes podrán plantear formas de manejo contrarias a los objetos y principios en los que se basa la normatividad aplicable a la prevención y reducción de riesgos del residuo de que se trate, ni realizarse a través de empresas que no estén registradas ante las autoridades competentes; sólo podrán establecer formas o mecanismos alternativos para lograr los fines que persiguen las disposiciones jurídicas aplicables, de manera más viable, efectiva y, eventualmente, menos costosa.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Los planes de manejo serán presentados por los particulares a la Secretaría, la que contará con un plazo de treinta días, a partir de la recepción, para someter la propuesta a la aprobación del Ayuntamiento correspondiente, a fin de que ambas autoridades realicen comentarios u observaciones sobre su contenido. Las autoridades consultarán grupos interdisciplinarios, interinstitucionales y consejos asesores, así como a las poblaciones cercanas al proyecto, para la evaluación de los planes de manejo sujetos a aprobación.
 
@@ -869,9 +869,9 @@ Las autoridades estatales y municipales competentes podrán promover el desarrol
 
 #### CAPÍTULO II · SISTEMAS DE MANEJO AMBIENTAL
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 58.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Los Sistemas de Manejo Ambiental tendrán por objeto prevenir y minimizar la generación de residuos, así como incentivar su aprovechamiento dentro de las instalaciones de los Gobiernos Estatal y Municipales. Estos Sistemas se configurarán con estrategias organizacionales que propicien la gestión integral de los residuos, como su separación, clasificación y disposición, fomentando el aprovechamiento de los mismos y la protección al ambiente, y su implantación será obligatoria, en términos de la presente Ley y demás disposiciones aplicables, para:
 
@@ -1003,9 +1003,9 @@ Las personas que realicen actividades de generación, manejo y disposición fina
 
 En los casos en que el Gobierno Federal transfiera al Gobierno del Estado la realización de inspecciones en las materias de su competencia, conforme a lo dispuesto en las legislaciones federal y local de la materia, o en el convenio delegatorio de facultades, las autoridades estatales se apegarán a las normas jurídicas de la Federación.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 75 BIS.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 La Secretaría y la Procuraduría Estatal de Protección al Medio Ambiente de Veracruz, diseñarán programas dirigidos a fomentar la realización de auditorías ambientales, supervisando su ejecución con la finalidad de verificar, analizar o evaluar los planes de manejo, sistemas de manejo ambiental, que a su vez funjan como herramientas internas de administración para evaluar el desempeño de cualquier generador de residuos, microgeneradores y compañías relacionadas en el manejo de los residuos sólidos urbanos y de manejo especial.
 

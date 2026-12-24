@@ -522,9 +522,9 @@ Nadie tiene derecho a pastar ganado en terrenos ajenos. La autoridad municipal p
 
 #### CAPITULO CUARTO · DE LA POLICIA RURAL
 
-*REFORMADO, P.O. 23 DE MAYO DE 1994*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 23 DE MAYO DE 1994*
 
 La Policía Rural depende de la Secretaría General de Gobierno, y su organización y funciones se sujetaran a lo previsto por el Capitulo X, Artículos 52 al 56 de la Ley Orgánica de los Cuerpos de Seguridad Pública del Estado.
 
@@ -1008,21 +1008,21 @@ Para el control sanitario y la movilización de las aves, productos y subproduct
 
 Para la introducción o salida del Estado de aves, sus productos y subproductos en estado natural, refrigerado, congelado o industrializado, se observará lo establecido en el capítulo relativo a la introducción y salida de ganado, sus productos y subproductos, en lo que sea compatible.
 
-*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
-
 ### TITULO IX
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
+*DEROGADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
 
 #### CAPITULO PRIMERO
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
 
 ###### Artículo 165.
 
 (DEROGADO .PO. 07 DE DICIEMBRE DE 2007)
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
-
 #### CAPITULO SEGUNDO
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
 
 ###### Artículo 166.
 
@@ -1040,9 +1040,9 @@ Para la introducción o salida del Estado de aves, sus productos y subproductos 
 
 (DEROGADO .PO. 07 DE DICIEMBRE DE 2007)
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
-
 #### CAPITULO TERCERO
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
 
 ###### Artículo 170.
 
@@ -1088,9 +1088,9 @@ Para la introducción o salida del Estado de aves, sus productos y subproductos 
 
 (DEROGADO .PO. 07 DE DICIEMBRE DE 2007)
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
-
 #### CAPITULO CUARTO
+
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 07 DE DICIEMBRE DE 2007*
 
 ###### Artículo 181.
 

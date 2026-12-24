@@ -67,9 +67,9 @@ El Poder Ejecutivo constituirá el Mecanismo Estatal, como la instancia máxima 
 
 Las resoluciones que emita el Mecanismo Estatal serán obligatorias para las autoridades estatales y municipales, cuya intervención sea necesaria para satisfacer las medidas de protección previstas en la presente Ley.
 
-*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0639*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO P.O. 18 DE NOVIEMBRE DE 2026. DC. 0639*
 
 El Mecanismo Estatal, se integrará con diez miembros permanentes, que serán las y los titulares de las siguientes dependencias, entidades, órganos, e instituciones:
 

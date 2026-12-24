@@ -17,9 +17,9 @@ congress_last_reform: '2021-08-16'
 
 #### CAPÍTULO PRIMERO · DEL OBJETO DE LA LEY Y SUS PRINCIPIOS RECTORES
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 La presente Ley es de orden público e interés social y tiene por objeto regular la organización, funcionamiento, competencia y administración del sistema de defensa pública del Estado de Nuevo León, así como la prestación de sus servicios de acuerdo con las disposiciones de esta Ley, de su Reglamento y de las demás normas aplicables en la materia.
 
@@ -27,9 +27,9 @@ La presente Ley es de orden público e interés social y tiene por objeto regula
 
 El servicio de defensoría pública se brindará a través de un organismo público descentralizado denominado “Instituto de Defensoría Pública de Nuevo León” que se crea mediante esta Ley.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Instituto contará con personalidad jurídica, patrimonio propio y autonomía financiera, técnica, operativa y de gestión, con el propósito de garantizar la tutela judicial efectiva del derecho a la defensa y el acceso a la justicia como parte del debido proceso.
 
@@ -37,9 +37,9 @@ El Instituto contará con personalidad jurídica, patrimonio propio y autonomía
 
 Para cumplir con esta finalidad deberá dirigir, operar, coordinar y controlar el sistema de defensa pública del Estado, de acuerdo con las disposiciones de esta Ley, su normatividad interna y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Instituto prestará sus servicios profesionales en materia penal a que tiene derecho todo individuo en los términos de los artículos 17 y 20 de la Constitución Política de los Estados Unidos Mexicanos y 19 de la Constitución Política del Estado Libre y Soberano de Nuevo León, consistentes en una defensa integral, ininterrumpida, oportuna, técnica, adecuada y eficiente.
 
@@ -159,9 +159,9 @@ VII. Privilegiar la gestión de mecanismos alternativos en la solución de confl
 
 VIII. Las demás que le otorguen esta Ley, otros ordenamientos legales y el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Instituto podrá celebrar convenios de colaboración tanto con personas físicas, morales, públicas, privadas, nacionales y extranjeras, y con Dependencias y Entidades de los tres órdenes de gobierno para el cumplimiento de su objeto.
 
@@ -177,17 +177,17 @@ Igualmente, promoverá la concertación de convenios con Colegios y Asociaciones
 
 Los servicios que se realicen por prestadores de servicio social en todo momento estarán supervisados por un defensor público.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 Todas las dependencias oficiales, así como las encargadas de archivos, libros y registros, deberán proporcionar la información y expedirán gratuitamente las certificaciones o constancias que sean solicitadas por el Instituto, y que estén relacionadas con la defensa o patrocinio encomendadas a éste.
 
 ##### SECCIÓN SEGUNDA · DE LA JUNTA DE GOBIERNO
 
-*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
 
 La Junta de Gobierno será la autoridad máxima del Instituto y se integrará por los siguientes miembros con derecho de voz y voto:
 
@@ -271,9 +271,9 @@ VI. Las demás que le correspondan.
 
 ##### SECCIÓN TERCERA · DEL CONSEJO CONSULTIVO
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Instituto contará con un Consejo Consultivo, que será de carácter honorífico y preponderantemente ciudadano, el cual se desempeñará como un órgano de asesoría y consulta para la planeación, evaluación y seguimiento de los programas y proyectos para mejorar el sistema de defensa pública.
 
@@ -307,9 +307,9 @@ X. El Presidente de la Comisión Estatal de Derechos Humanos.
 
 El Consejo determinará lo correspondiente a la organización y funcionamiento del mismo. Su Presidente y Secretario de Actas serán designados por sus propios integrantes, quienes durarán un año en el cargo pudiendo ser reelectos.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Consejo autónomamente decidirá por mayoría, la conformación de los Comités y sus funciones, debiendo al menos integrar los siguientes:
 
@@ -327,9 +327,9 @@ IV. Comité de Transparencia y Rendición de Cuentas.
 
 El Instituto será dirigido por un Director General que será su representante legal, el cual será designado y removido por el Gobernador del Estado.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Director General del Instituto tendrá las siguientes atribuciones:
 
@@ -389,15 +389,15 @@ Para ser Director General del Instituto se requieren los mismos requisitos que p
 
 El Director General podrá contratar en los términos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado de Nuevo León, los servicios profesionales que eventualmente se requieran para atender un mayor volumen de trabajo de carácter temporal; por situaciones de emergencia o por implicar la necesaria utilización de una especialidad.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 La remuneración del Director General será igual a la de un Magistrado del Tribunal Superior de Justicia.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 El Subdirector General será nombrado por el Director General, quien será suplido por aquel en sus ausencias temporales.
 
@@ -447,9 +447,9 @@ Las facultades del Comisario se señalan sin perjuicio de las que le otorguen ot
 
 El Director General del Instituto para el mejor desempeño de sus funciones se auxiliará de la estructura administrativa y operativa que se establezca en el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
 
 El Instituto contará con la siguiente estructura administrativa:
 
@@ -593,15 +593,15 @@ VI. Patrocinar asuntos que no le correspondan o no estén expresamente autorizad
 
 ##### SECCIÓN TERCERA · DE LAS EXCUSAS Y LA PRESTACIÓN DEL SERVICIO
 
-*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 05 DE AGOSTO DE 2011*
 
 Una vez designado Defensor Público en la materia penal o tratándose de justicia para adolescentes no podrá excusarse de asumir la representación del imputado o sentenciado salvo impedimento legal.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 Los Defensores Públicos adscritos a las Direcciones respectivas, deberán excusarse de aceptar o continuar los servicios al usuario, en los casos y en los términos previstos en esta Ley y en su Reglamento.
 
@@ -655,9 +655,9 @@ En el supuesto de este artículo, el servicio de defensoría será prestado, en 
 
 ##### SECCIÓN CUARTA · DEL APOYO TÉCNICO A LOS DEFENSORES PÚBLICOS
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2013*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2013*
 
 En caso de que el Instituto carezca de peritos propios, solicitará los servicios de especialistas externos. Será obligatorio para las Dependencias o Entidades de la Administración Pública del Estado, así como para las Universidades Públicas, apoyar al Instituto de forma gratuita cuando se requiera de especialistas que pudieran desempeñar cargos de peritos según la materia de que se trate.
 

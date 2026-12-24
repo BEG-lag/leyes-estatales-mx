@@ -57,9 +57,9 @@ XIII. Transversalidad: Es el proceso que permite garantizar la incorporación de
 
 La Ley se sustenta en el reconocimiento de los derechos fundamentales establecidos en la Constitución Política de los Estados Unidos Mexicanos, en los instrumentos internacionales y en la Constitución del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2019*
-
 ###### Artículo 4º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2019*
 
 Los derechos que establece esta Ley, protegen a las mujeres y a los hombres que se encuentren en el territorio del Estado, que por razón de su sexo, edad, estado civil, profesión, cultura, remuneración económica, origen étnico o nacional, condición social, salud, religión, opinión, discapacidad, entre otros se encuentren con algún tipo de desventaja ante la violación del principio de igualdad.
 
@@ -157,9 +157,9 @@ VII. Fomentar la participación de la sociedad civil en la igualdad entre mujere
 
 VIII. Las demás que se requieran para el cumplimiento de los objetivos de esta Ley, del Sistema Estatal y las que determinen las disposiciones generales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2019*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2019*
 
 Corresponde a los titulares de las dependencias de la Administración Pública Estatal Centralizada y organismos autónomos, así como todo aquel que administre recursos públicos, en el ejercicio de sus atribuciones y para el cumplimiento de la Ley, lo siguiente:
 

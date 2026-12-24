@@ -23,21 +23,21 @@ congress_last_reform: '2025-01-17'
 
 El ejercicio de la función del Notariado en el Estado de Nuevo León es de orden público. Está a cargo del Ejecutivo de la Entidad y por delegación, se encomienda a Profesionales del Derecho, en virtud de la patente que para tal efecto les otorga el propio Ejecutivo.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En la demarcación notarial que corresponde al primer distrito registral habrá un Notario por cada cuarenta mil habitantes y en las demás, un Notario por cada veinte mil habitantes. No obstante lo dispuesto en este artículo, el Ejecutivo del Estado tendrá la facultad de crear nuevas Notarías cuando a su juicio lo exija el incremento de los negocios.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El cargo de Notario es permanente. A los Notarios actualmente en ejercicio, así como a los que en el futuro fueren designados, podrá suspendérseles o revocárseles la patente en los términos previstos por esta Ley.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2011*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2011*
 
 El conjunto de Notarios Titulares y Suplentes con adscripción vigente de la Entidad constituirá el Colegio de Notarios del Estado, el cual desempeñará las funciones que esta Ley asigna.
 
@@ -45,9 +45,9 @@ El conjunto de Notarios Titulares y Suplentes con adscripción vigente de la Ent
 
 Habrá en la Capital del Estado una Dirección de Archivo General de Notarías, que dependerá del Ejecutivo del Estado, en los términos previstos por la Ley Orgánica de la Administración Pública. Esta Dirección se regirá conforme a las disposiciones de esta Ley y del Reglamento que para tal efecto dicte el Ejecutivo del Estado.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Ejecutivo del Estado, por conducto del Secretario General de Gobierno nombrará los inspectores de Notarías, para los efectos que se indican en el Capítulo relativo de esta Ley y dictará todas las medidas que estime pertinentes para el fiel cumplimiento de la función notarial.
 
@@ -61,15 +61,15 @@ Quien carezca de patente de Notario no podrá ostentarse de manera alguna como t
 
 #### CAPITULO SEGUNDO · NOTARIAS Y DEMARCACIONES NOTARIALES
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Las demarcaciones notariales corresponderán a las de los Distritos en que se divide el Estado, conforme a la Ley Reglamentaria del Registro Público de la Propiedad y del Comercio para el Estado de Nuevo León, sin perjuicio de las salvedades establecidas en la Ley. La oficina del Notario se establecerá dentro de la demarcación notarial y precisamente en el Municipio que se señale al otorgarse la patente.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La oficina de los Notarios se denominará "Notaría Pública", estará abierta al público de lunes a viernes por lo menos ocho horas y será optativo para el Notario abrir su Notaría los sábados, domingos y días inhábiles. En lugar visible ostentará un letrero con el número progresivo que le corresponda, el nombre y apellidos del Notario Titular, así como el nombre y apellidos del Notario Asociado si lo hubiere; y el nombre y apellidos del Notario Suplente en el supuesto de haberse designado.
 
@@ -93,9 +93,9 @@ El Ejecutivo creará el número de Notarías que se requiera en cada demarcació
 
 Cada Notaría será atendida por su Notario Titular o por quien deba substituirlo en su función.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Ejecutivo del Estado podrá ampliar la jurisdicción territorial notarial, atendiendo siempre al interés de mejorar el servicio público inherente a esta institución y para el cumplimiento de las Leyes electorales y cualesquiera otro ordenamiento de naturaleza similar. Bajo los mismos supuestos anteriores, el Director del Archivo General de Notarías podrá habilitar la jurisdicción territorial notarial.
 
@@ -105,9 +105,9 @@ El Ejecutivo del Estado podrá ampliar la jurisdicción territorial notarial, at
 
 Notario es la persona investida por el Estado, de fe pública para hacer constar la autenticidad de los actos y hechos que la requieran, ya sea por disposición de la Ley o atendiendo a su naturaleza.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Notario residirá en uno de los Municipios que corresponda a su demarcación notarial. Sin embargo, cuando ello no afecte el desempeño de sus funciones, el Notario previa autorización del Secretario General de Gobierno, podrá establecer su domicilio en otro Municipio del Estado, fuera de la jurisdicción territorial correspondiente.
 
@@ -115,9 +115,9 @@ El Notario residirá en uno de los Municipios que corresponda a su demarcación 
 
 Los Notarios no serán remunerados por el Gobierno del Estado, sino que tendrán derecho de cobrar a los interesados, en cada caso, los honorarios correspondientes conforme a las reglas que señale el Arancel correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
 
 Para ser Notario se requiere:
 
@@ -151,9 +151,9 @@ IX.- No haber sido separado del ejercicio del Notariado por las causas a que se 
 
 X.- No ser Ministro de culto religioso.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los requisitos que fija el artículo anterior se comprobarán de la siguiente forma:
 
@@ -181,9 +181,9 @@ Cuando estuviere vacante una Notaría o cuando fuere creada por el Ejecutivo del
 
 Para los efectos del artículo anterior, el solicitante de la patente notarial, deberá presentar su solicitud al Ejecutivo del Estado y sujetarse a un examen teórico y práctico, que versará sobre cuestiones de derecho que tengan relación y sean de aplicación al ejercicio de la función notarial.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El examen para obtener la patente de notario, se desarrollará en los términos previstos por esta Ley, previo el acreditamiento de los demás requisitos a que se refiere el Artículo 18 de esta Ley. El solicitante deberá cubrir la cuota o derecho que por concepto de examen fije la Ley de Hacienda del Estado.
 
@@ -267,9 +267,9 @@ Quedará sin efecto la designación de Notario, si dentro del término de novent
 
 #### CAPITULO CUARTO · NOTARIOS ASOCIADOS
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Dos o más Notarios Titulares podrán asociarse por el tiempo que estimen conveniente, siempre que sus Notarías correspondan al mismo Municipio. Los Notarios Asociados podrán actuar indistintamente en el mismo Protocolo, que será el del Notario más antiguo y en caso de disolución del convenio de asociación, cada Notario seguirá actuando en su propio Protocolo. Cada uno de los Notarios Asociados tendrá la misma capacidad funcional y usará su propio sello.
 
@@ -319,9 +319,9 @@ En caso de que el Notario Suplente no sea nuevamente adscrito a otra Notaría co
 
 Las personas que hayan sido designadas como Notario Suplente de un Notario Titular, no podrán mientras tengan esta calidad suplir a ningún otro de los demás Titulares.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La designación de Notario Suplente será registrada y publicada en los términos que en lo conducente establecen los Artículos 31, 33, 34 y demás relativos de esta Ley.
 
@@ -371,9 +371,9 @@ En cualesquiera de estos supuestos, dicha circunstancia deberá comunicarse por 
 
 NOTARIOS Y CLAUSURA DE PROTOCOLOS
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los Notarios podrán separarse del ejercicio de sus funciones o ausentarse del lugar de su residencia hasta quince días naturales por cada trimestre, hasta treinta días naturales por cada semestre y hasta sesenta días naturales por cada año, sucesivos o alternados, dando aviso por escrito a la Dirección del Archivo General de Notarías.
 
@@ -449,9 +449,9 @@ Tanto los encargados de las Oficialías del Registro Civil, como los Inspectores
 
 Cuando un Notario dejare de prestar sus servicios en forma definitiva, se publicará esa circunstancia por una sola vez en el Periódico Oficial del Estado y en uno de los Diarios de mayor circulación que se editen en la Entidad.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La declaración de que el cargo de Notario termina, la hará el Ejecutivo del Estado previa comprobación de alguna de las causas señaladas en el artículo 62 y siguiendo el procedimiento señalado en esta Ley.
 
@@ -471,15 +471,15 @@ De la diligencia a que se refieren los dos artículos anteriores se levantará a
 
 Si la vacante es por causa de delito proveniente de actuación del Notario, intervendrá también en la diligencia el Agente del Ministerio Público que designe el Procurador General de Justicia del Estado.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La revocación de la patente de un Notario Titular, será declarada por el Ejecutivo del Estado, quien ordenará el cierre del Libro o Libros de Protocolo, del Libro de Actas Fuera de Protocolo, así como la entrega de los mismos, de los folios utilizados, folios sin utilizar de los índices, sello de autorizar y archivo de la Notaría, diligencia que se practicará en los términos de esta Ley.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En caso que el Notario que cesare definitivamente en sus funciones hubiere estado asociado en los términos de esta Ley, no se clausurará el Protocolo, el cual seguirá a cargo del Notario o demás Notarios Asociados, quien o quienes asentarán en el cierre del libro que tuviere en uso, la razón de haber dejado de actuar el Notario faltante, en la que se expresará la fecha y la causa de ello.
 
@@ -499,9 +499,9 @@ En cualquier caso en que el Protocolo no quede regularizado por los Notarios sus
 
 Una vez clausurado un Protocolo, se remitirá a la Dirección de Archivo General de Notarías con sus Apéndices y demás documentos que integren el Archivo de la Notaría, incluyendo el Sello de Autorizar, quedando facultado el titular de dicha dependencia para tramitar los Instrumentos ya autorizados y para expedir los testimonios, copias y certificaciones que se soliciten por parte interesada. La falta del Titular de la dependencia citada, será suplida por el Director del Registro Público de la Propiedad y del Comercio en el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Secretario General de Gobierno, acordará la cancelación de la garantía constituida por el Notario, si se llenan previamente los requisitos siguientes:
 
@@ -549,9 +549,9 @@ VI.- Cuando hubiere alguna circunstancia que le impida actuar con la imparcialid
 
 Las prohibiciones previstas en este artículo, son también aplicables al Notario Asociado, al Notario Titular Suplente y al Notario Suplente, cuando tenga interés o intervenga el cónyuge o los parientes del Notario que actúe en la suplencia o del Notario suplido.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Notario puede excusarse de actuar si su intervención en la autenticación del acto o del hecho, ponen en peligro su vida, su salud o sus intereses, o el de las personas a que se refiere la fracción II del Artículo anterior.
 
@@ -601,15 +601,15 @@ El Ejecutivo del Estado o la dependencia que tenga delegada dicha facultad en lo
 
 En el ejercicio de su función, el Notario orientará y explicará a los otorgantes y comparecientes, el valor y las consecuencias legales del acto o de los actos jurídicos que él vaya a autorizar. Fungirá como asesor de los comparecientes y expedirá los testimonios, copias o certificaciones a los interesados conforme lo establezcan las Leyes. Igualmente, deberá inscribir en el Registro Público de la Propiedad y del Comercio, los instrumentos correspondientes, dentro de los treinta días siguientes a la autorización de los mismos. Los testimonios de las escrituras, así como los demás documentos auténticos ya inscritos, en caso de no recogerlos los interesados en la notaría en un término de quince días después de su registro, se les harán llegar a su domicilio en otro lapso de tiempo que tampoco podrá ser mayor de quince días; contados a partir de los ya antes señalados.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2008*
-
 ###### Artículo 83 Bis.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2008*
 
 Cuando se tramite una sucesión ante notario público se deberá recabar el informe de la existencia o inexistencia de alguna disposición testamentaria mediante la solicitud de búsqueda a la Dirección de Archivo General de Notarías y al Registro Público de la Propiedad y del Comercio, y éstos a su vez solicitaran vía internet el reporte de búsqueda al Registro Nacional de Avisos de Testamento e incluir en su informe el resultado de la solicitud.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Los Notarios, en el ejercicio de su profesión, deben guardar reserva sobre lo pasado ante ellos y están sujetos a las disposiciones del Código Penal sobre violación al secreto profesional, salvo los informes que obligatoriamente establezcan las Leyes respectivas.
 
@@ -617,25 +617,25 @@ Los Notarios, en el ejercicio de su profesión, deben guardar reserva sobre lo p
 
 Asimismo, deberán utilizar la Alerta Registral y Catastral del Instituto Registral y Catastral del Estado de Nuevo León cuando den fe de cualquier acto u hecho jurídico que deba ser inscrito o del cual se le deba notificar a dicha institución.
 
-*REFORMADA SU DENOMINACIÓN Y REUBICADO, P.O. 13 DE OCTUBRE DE 2000*
-
 #### CAPITULO SEGUNDO · DEL PROTOCOLO ABIERTO, SU APENDICE E INDICE
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
+*REFORMADA SU DENOMINACIÓN Y REUBICADO, P.O. 13 DE OCTUBRE DE 2000*
 
 ###### Artículo 85.
 
-Protocolo es el conjunto de libros formados por folios numerados y sellados en los que el Notario, observando las formalidades que establece la presente Ley, asienta y autoriza las escrituras, que se otorgan ante su fe con sus respectivos apéndices, índices, así como por el Libro de Actas fuera de Protocolo.
-
 *REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
+
+Protocolo es el conjunto de libros formados por folios numerados y sellados en los que el Notario, observando las formalidades que establece la presente Ley, asienta y autoriza las escrituras, que se otorgan ante su fe con sus respectivos apéndices, índices, así como por el Libro de Actas fuera de Protocolo.
 
 ###### Artículo 86.
 
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
+
 El Notario asentará los instrumentos en folios. Cuando hubiere completado doscientos formará un libro, el cual se integrará con una hoja al principio para los efectos del artículo 90 y otra al final destinada al cierre en términos del artículo 95 de esta Ley. Los libros deberán numerarse progresivamente.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Los folios son las hojas numeradas, selladas y autorizadas que serán cronológicamente utilizadas y ordenadas y sólidamente empastadas para constituir los libros. Cada folio se utilizará por ambas caras, constituyéndose por dos páginas.
 
@@ -649,15 +649,15 @@ Los folios serán adquiridos previo pago de los derechos correspondientes en la 
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 17 DE ENERO DE 2025*
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La formación del libro, debe hacerse por el orden riguroso de la numeración de las escrituras, de acuerdo con el orden de su presentación en el tiempo. La numeración de las escrituras será progresiva desde el primer libro, aun cuando no pase alguno de dichos instrumentos.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los folios tendrán las dimensiones que determine la Dirección del Archivo General de Notarías. Al escribirse en ellas se dejará en blanco un margen suficiente para ser encuadernado. Las razones o anotaciones que legalmente deban insertarse, se asentarán al pie de la escritura. Si en el último folio donde conste el instrumento no hay espacio para dichas razones o anotaciones, se podrán agregar en el folio siguiente al último del instrumento o se pondrá razón de que las mismas se continuarán en hoja por separado, la cual se agregará al Apéndice.
 
@@ -665,39 +665,39 @@ Se dejará siempre en blanco una faja de por lo menos un centímetro y medio de 
 
 Se podrá reducir el margen externo de la página izquierda del mismo, en un centímetro y medio más, aumentando en igual extensión el margen interno.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En la formación de un libro, el Notario hará constar su nombre, número y lugar donde esté situada la Notaría, la fecha en que se inicia y el número del libro que le corresponde dentro de la serie de los que sucesivamente se han formado en la Notaría a su cargo. La hoja en la que se asiente la razón a que se refiere este artículo no irá foliada y se encuadernará antes del primer folio del libro, y deberá ser firmada por el Notario o por quien lo sustituya en sus funciones e imprimirá el sello de autorizar.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Cuando por cualquier circunstancia no actúe el Titular de la Notaría, el que va a actuar asentará, a continuación del último instrumento utilizado por el Titular, su nombre, apellidos, firma y sello de autorizar, así como la razón de su actuación.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los Instrumentos deberán asentarse en los folios que integran el Protocolo, manuscritos, a máquina, o por cualquier procedimiento mecánico, electrónico o de reproducción legible e indeleble, y no deberá por ningún concepto una vez asentado un acto en el folio correspondiente, borrarse o sustituirse por otro. La Dirección del Archivo General de Notarías establecerá el máximo de líneas que debe llevar cada folio y deberán quedar a igual distancia unas de otras, salvo el caso de los entrerrenglonados que deban hacerse.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Todo instrumento deberá iniciar en el anverso del folio. Entre un instrumento y otro no habrá más espacio que el indispensable para las firmas, autorizaciones y sellos. Si quedare después de lo anterior algún espacio en blanco, éste deberá inutilizarse con líneas trazadas con tinta que eviten el uso de dicho espacio.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En caso de extravío o destrucción total o parcial de los folios, el Notario o quien lo sustituya en sus funciones, deberá presentar la denuncia correspondiente ante el Ministerio Público dentro de los tres días hábiles siguientes al en que tenga conocimiento del hecho. En caso de inutilización total o parcial de los folios, así como en el supuesto anterior, en el mismo plazo, deberá presentar un aviso a la Dirección del Archivo General de Notarías. Encontrándose en los anteriores supuestos el Notario o quién lo sustituya en funciones deberá hacer la aclaración en el cierre del libro correspondiente y sustituirá los folios dañados con los que le sigan progresivamente.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Cuando el Notario advierta que ha asentado el último instrumento que conformará el libro, cerrará el mismo dentro (sic) un plazo de noventa días naturales contados a partir de la fecha del último instrumento. El cierre expresará el lugar, día y hora en que se realiza, el número del libro, el número de folios utilizados, las aclaraciones a que se refiere el artículo anterior, el número de instrumentos autorizados y el de los que no pasaron, así como los que quedan pendientes de autorización relacionando aquellos y expresando el motivo de estar pendientes estos, haciendo referencia de la fecha y número ordinal de la última escritura del libro objeto del cierre y autorizará con su firma y sello.
 
@@ -707,21 +707,21 @@ Dentro de los cinco días hábiles siguientes a la fecha en que deba estar encua
 
 En caso de que el Notario no cumpla con el cierre o envío del libro a la Dirección del Archivo General de Notarías, en los términos establecidos en el párrafo que antecede, será motivo para no autorizarle nuevos folios, hasta en tanto no regularice tal situación.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los requisitos establecidos en el artículo que antecede, deberán cumplirse por el Notario Titular o en su defecto por la persona que lo substituya en sus funciones en el momento en que se haga necesario tanto el cierre del Protocolo, como la autorización para la utilización de nuevos folios.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Solo el Notario o la persona que lo sustituya en sus funciones podrá sacar de la Notaría los Folios, Libros o sus Apéndices, ya sea que los mismos estén en uso o ya concluidos, exclusivamente en los casos determinados por la presente Ley o para recabar firmas de las partes dentro de su jurisdicción, cuando éstas no puedan asistir a la Notaría y el Notario o la persona que lo sustituya en sus funciones esté en disponibilidad de salir a recabarlas. Si alguna autoridad, con facultades legales, ordena la inspección de uno o más Libros del Protocolo, el acto se efectuará en la misma Oficina del Notario y siempre en presencia de éste, de la persona que lo sustituya en sus funciones o con cualquier empleado de la Notaría que se encuentre presente en el momento de la diligencia.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Notario llevará una carpeta por cada libro en donde quedarán depositados los documentos que se refieran a los actos jurídicos que en ellos autorizan. El contenido de estas carpetas se llama "Apéndice", el cual se considera como parte integrante del Protocolo.
 
@@ -729,9 +729,9 @@ El Notario llevará una carpeta por cada libro en donde quedarán depositados lo
 
 Los documentos del Apéndice se arreglarán por legajos, poniéndose en cada uno de éstos el número que corresponda al de la escritura a que se refiere y en cada uno de los documentos se pondrá una letra que los señale y distinga de los otros que formen el legajo.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 A más tardar seis meses después de la fecha del cierre del libro del protocolo a que pertenezcan, las carpetas o apéndices se encuadernarán ordenadamente y se empastarán en uno o más volúmenes por cada libro a juicio del Notario, en atención al número de hojas que contengan. Estos apéndices seguirán a su libro cuando éste sea entregado a la Dirección del Archivo General de Notarías.
 
@@ -739,15 +739,15 @@ A más tardar seis meses después de la fecha del cierre del libro del protocolo
 
 No pueden desglosarse los documentos del Apéndice, de los cuales el Notario sólo podrá expedir las copias certificadas que procedan.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los Notarios tendrán obligación de llevar un Índice de todos los Instrumentos que autoricen. Los Índices se formarán por duplicado de cada libro del Protocolo y se llevarán por orden alfabético de apellidos o denominación de cada otorgante y de su representado, en su caso, con expresión del número del Instrumento, naturaleza del acto o contrato, folio, libro y fecha. Llegada la ocasión de entregar el libro del Protocolo y sus Apéndices a la Dirección del Archivo General de Notarías, se acompañarán de un ejemplar de dichos Índices y el otro lo conservará el Notario.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Los Notarios guardarán en su archivo los libros en los que conste la razón de cierre en los términos del artículo 95 y sus Apéndices e Índice, durante un periodo de un año contado a partir de la fecha de la certificación relativa a la mencionada razón de cierre.
 
@@ -757,9 +757,9 @@ Asimismo, junto con la documentación a que hace referencia el párrafo anterior
 
 #### CAPITULO TERCERO · DE LAS ESCRITURAS
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Escritura Pública es el Instrumento que el Notario asienta en su protocolo y autoriza con su firma y sello para hacer constar el o los actos jurídicos que en el mismo se contienen.
 
@@ -771,9 +771,9 @@ Escritura Pública es el Instrumento que el Notario asienta en su protocolo y au
 
 (DEROGADO, P.O. 17 DE ENERO DE 2025)
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Las escrituras se asentarán con letra clara, sin abreviaturas, salvo el caso de inserción de documentos y sin guarismos, a no ser que la misma cantidad aparezca asentada con Letras. Los blancos o huecos, si los hubiere, se cubrirán con líneas de tinta, precisamente antes de que se firme la escritura.
 
@@ -863,9 +863,9 @@ Tratándose de bienes inmuebles propiedad del organismo promotor de la vivienda 
 
 El organismo promotor de la vivienda y la regularización en el Estado tendrá 5 días hábiles contado a partir de haber recibido la vista para hacer las observaciones correspondientes en caso de que existan, dejando en todo caso a salvo los derechos reales que correspondan.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 El notario hará constar la identidad de los comparecientes con documentos de identificación oficial vigentes que las acrediten, que tengan fotografía, nombre y apellidos de la o las personas de quien se trate o el documento de identidad que llegaren a autorizar las autoridades competentes, los cuales en ambos casos examinará y agregará en copia al apéndice, mismos que deberán ser validados a través de biométricos ante las instituciones que emitieron dichos documentos, debiendo dejar constancia de ello en el apéndice de la dicha escritura.
 
@@ -929,9 +929,9 @@ Si los que aparecen como otorgantes en una escritura no se presentan a firmarla 
 
 Si la escritura fue firmada dentro del término a que se refiere la fracción anterior, pero no se acredita ante el Notario el pago de los impuestos correspondientes dentro de los plazos que para estos pagos concedan las leyes de la materia, el Notario pondrá la razón de "NO PASO" al pie de la escritura, dejando en blanco el espacio destinado a la autorización definitiva para utilizarse en caso de revalidación.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Si la escritura contuviere varios actos jurídicos y dentro del término que se establece en el artículo anterior se firmare por los otorgantes de uno o de varios de dichos actos, y dejare de firmarse por los otorgantes de otro u otros actos, el Notario pondrá la razón "Ante mi" en lo concerniente a los actos cuyos otorgantes han firmado, al igual que su firma y su sello e inmediatamente despúes, (sic) pondrá la nota de "No pasó", solo respecto del acto o actos no firmados, el cual o los cuales quedarán sin efecto. Esta última razón se asentará al pie de la escritura.
 
@@ -939,27 +939,27 @@ Si la escritura contuviere varios actos jurídicos y dentro del término que se 
 
 El Notario exigirá a la parte o partes obligadas a pagar los Impuestos que éste deba retener por expresa disposición de las Leyes que así lo determinen, la entrega del importe de los mismos en el momento de firma del instrumento.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Cada escritura llevará al pie de la misma de ser posible, los datos de inscripción en el Registro Público que le corresponda.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Todas las razones o anotaciones llevarán la rúbrica del Notario o de quien lo substituya en sus funciones.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 120.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Se prohíbe a los Notarios consignar revocaciones, rescisiones o modificaciones al contenido de una escritura por simple razón al pie de la misma. En estos casos debe extenderse nueva escritura y hacerse referencia de ella, al pie de la antigua, salvo disposición expresa de la Ley en sentido contrario.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Notario que autorice un instrumento que afecte o modifique otro u otros anteriores extendidos en su protocolo, cuidará de que se haga al pie de estos instrumentos la anotación correspondiente.
 
@@ -975,9 +975,9 @@ Si el instrumento a que se hace mención en este artículo se otorgó en el Prot
 
 Las escrituras extendidas en el Protocolo por un Notario, podrán ser firmadas preventiva o definitivamente según el caso, por quien lo sustituya en sus funciones o suceda.
 
-*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2017*
 
 Las enajenaciones de bienes inmuebles y la constitución o transmisiones de derechos reales, se sujetarán a lo dispuesto por esta Ley, el Código Civil y el Código de Procedimientos Civiles, según sea el caso.
 
@@ -989,9 +989,9 @@ Los interesados podrán presentar al Notario los documentos que estimen convenie
 
 Los Instrumentos públicos extranjeros sólo deberán protocolizarse en el Estado, en virtud de mandamiento judicial que así lo ordene.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Cuando ante su fe se otorgue, revoque, modifique, termine o renuncie un poder o mandato para actos de dominio, de actos de administración para dar en arrendamiento o comodato bienes inmuebles, así como de actos de administración otorgados por personas morales, cuando entre el objeto social de éstas, se encuentre la administración y/o enajenación de bienes inmuebles el Notario deberá de inscribir el aviso en la Plataforma del Registro Nacional de Avisos de Poderes Notariales, perteneciente a la Secretaría de Gobernación, dentro de los cinco días hábiles posteriores. Debiendo dejar constancia de ello con una anotación al pie de la escritura en los casos aplicables, así como en el apéndice de dicho instrumento notarial.
 
@@ -1001,9 +1001,9 @@ Para la inscripción de trámites ante la dirección del Instituto Registral y C
 
 Los poderes otorgados fuera de la República una vez legalizados deberán protocolizarse con arreglo a la Ley, debiéndose inscribir en la Plataforma del Registro Nacional de Avisos de Poderes Notariales, perteneciente a la Secretaría de Gobernación, dentro de los cinco días hábiles posteriores, para que surtan sus efectos, excepto los otorgados directamente ante los Cónsules Mexicanos en funciones de Notario, en los que basta la legalización.
 
-*REFORMADO P.O. 15 DE DICIEMBRE DE 2008*
-
 ###### Artículo 127.
+
+*REFORMADO P.O. 15 DE DICIEMBRE DE 2008*
 
 Cuando ante un notario público, se otorgue un testamento público o cerrado, éste dará aviso a la Dirección de Archivo General de Notarías, al Registro Público de la Propiedad y del Comercio y al Registro Nacional de Avisos de Testamentos, dentro de los cinco días hábiles siguientes en que se otorgó la voluntad testamentaria; esto deberá realizarse en el formato único aprobado por las citadas Dependencias y en el que proporcionarán los datos indicados en el artículo 1199 Bis del Código Civil para el Estado de Nuevo León.
 
@@ -1035,9 +1035,9 @@ Sólo a los otorgantes y a sus causahabientes, en su caso, podrán expedirse tes
 
 El Notario utilizará el sistema que estime más conveniente, a fin de obtener que la copia expedida resulte exacta, clara, firme o indeleble, pudiendo integrar el testimonio por transcripción, reproducción o incorporación de documentos o sirviéndose simultáneamente de tales sistemas.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Las hojas del testimonio tendrán las dimensiones que esta Ley fija para las del Protocolo y contendrán el número de renglones que fije el Director del Archivo General de Notarías. Cada hoja del testimonio llevará el sello y rúbrica del Notario al margen.
 
@@ -1063,9 +1063,9 @@ c).- La firma y sello del Notario, con los que también deberá autorizarse la r
 
 d).- Al terminar la razón de expedición, se salvarán las testaduras y lo entrerrenglonado de la manera prescrita para las escrituras.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En cada caso de expedición de testimonios, el Notario pondrá razón de ello al pie de la escritura correspondiente; expresando la fecha, el número que en orden le corresponda y para quien se expida.
 
@@ -1081,9 +1081,9 @@ Los preceptos del capítulo anterior relativos a las escrituras, serán aplicabl
 
 Cuando se solicite al Notario que dé fe de varios hechos relacionados entre sí, que tengan lugar en diversos sitios o momentos, el Notario podrá asentarlos en una sola acta, una vez que todos se hayan realizado.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 Los Notarios llevarán un libro abierto con 300 páginas autorizado por el Ejecutivo del Estado o por el funcionario que tenga delegada dicha facultad en el que se registrarán con numeración progresiva y por orden cronológico todas las actas que autoricen fuera de Protocolo mediante un asiento debidamente explicativo que contenga cuando menos la denominación del hecho o acto jurídico, la descripción del documento que se ratifica, el nombre completo de cada una de las partes comparecientes y la fecha, el cual por ningún concepto deberá borrarse o alterarse. Este libro se cerrará cada año con la anotación correspondiente, autorizada por el Notario y formará parte del Archivo de la Notaría. Una vez que se agote la capacidad del libro de que se trate, se remitirá a la Dirección del Archivo General de Notarías para su revisión y en su caso, se asentará la anotación de cierre correspondiente, procediendo a su resguardo definitivo en dicha Dirección.
 
@@ -1091,9 +1091,9 @@ Cuando el Notario advierta que ha utilizado 270 páginas del Libro de Actas, dar
 
 Los Notarios remitirán al Archivo General de Notarías durante el mes de agosto un respaldo electrónico de los asientos del Libro de Control de Actas fuera de Protocolo, realizadas durante el primer semestre del año y otro respaldo electrónico durante el mes de febrero de las actas generadas durante el segundo semestre del año previo.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2025*
-
 ###### Artículo 138 Bis.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2025*
 
 El titular de la Notaría llevará una carpeta en donde quedarán depositados ejemplares originales y cotejos en digital de la totalidad de los documentos certificados en Actas Fuera de Protocolo y los relacionados con este, ordenada con numeración progresiva y por orden cronológico en relación con estos. El contenido de estas carpetas se denominará "Apéndice de Libro de Actas Fuera de Protocolo", el cual se considerará como parte integrante de dicho libro.
 
@@ -1221,9 +1221,9 @@ Las copias certificadas y certificaciones notariales carecerán de validez en lo
 
 #### CAPITULO PRIMERO · COLEGIO DE NOTARIOS
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2011*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2011*
 
 En el Estado de Nuevo León, habrá un Colegio de Notarios integrado por todos los Notarios Titulares y Suplentes con adscripción vigente que ejerzan sus funciones en la Entidad. El Colegio de Notarios tendrá personalidad propia para la realización de sus funciones, actuará como Asociación Civil; tendrá las funciones que se deriven de la presente Ley, de sus disposiciones reglamentarias y se regirá por dichos ordenamientos y además por sus Estatutos, los que regularán sus relaciones internas, que serán elaborados o reformados en su caso por el propio Colegio.
 
@@ -1263,9 +1263,9 @@ IX.- Las demás que le confieren esta Ley, sus reglamentos y los Estatutos del C
 
 #### CAPITULO SEGUNDO · DE LA INSPECCION DE NOTARIAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE OCTUBRE DE 2000*
 
 El Ejecutivo del Estado, para vigilar que los servicios notariales funcionen con sujeción a lo dispuesto en esta Ley, sus Reglamentos y demás disposiciones aplicables, se auxiliará de Inspectores de Notarías que serán nombrados y removidos libremente por el Secretario General de Gobierno.
 
@@ -1281,9 +1281,9 @@ Los Inspectores practicarán visitas de inspección a quienes presten servicios 
 
 Las Inspecciones se practicarán en las oficinas donde se presten los servicios notariales en días y horas hábiles. Si la visita fuere general, el Notario deberá ser notificado con setenta y dos horas de anticipación y si la Inspección fuere especial, con veinticuatro horas antes de que la misma se efectúe.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Cuando el Ejecutivo del Estado, o las Dependencias que tengan delegada dicha facultad en los términos de la Ley Orgánica de la Administración Pública o de la presente Ley, tengan conocimiento de que en una Notaría se ha cometido alguna contravención a la Ley o a sus Reglamentos, el Director del Archivo General de Notarías o en su caso el inspector o inspectores instruidos por éste, podrán realizar conjunta o separadamente la investigación en la Notaría de que se trate, o en cualquier Dependencia que resulte procedente, mediante la visita de inspección correspondiente, constriñéndose a los hechos que la motiven, y si lo estima conveniente se hará saber al Colegio de Notarios, a fin de que si se le requiere, emita su opinión.
 
@@ -1299,9 +1299,9 @@ Las visitas de inspección se llevarán a cabo por el Inspector o Inspectores de
 
 Al presentarse ante la Notaría en que se vaya a practicar la inspección, se identificará(n) ante el Notario. En caso de no estar presente éste, se hará constar esta circunstancia y se entenderá la diligencia con su Suplente o en su caso, con su Asociado y, en ausencia de éstos, con cualquier empleado de la Notaría que se encuentre presente en el momento de la diligencia, a quien se le mostrará la orden escrita que autorice la inspección.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En las inspecciones o investigaciones se deberán dar las facilidades que requieran los inspectores, para que cumplan la comisión encomendada. En caso de que no se dieran tales facilidades, el Inspector de Notarías lo hará del conocimiento del Ejecutivo del Estado o de quien tenga delegada esta facultad en los términos de la Ley Orgánica de la Administración Pública o de la presente Ley, quien impondrá al Notario la sanción que corresponda.
 
@@ -1359,9 +1359,9 @@ II.- Con los sellos de los Notarios y de quienes ejerzan esta función que deban
 
 III.- Con los demás documentos entregados a su custodia, o que sean utilizados para la prestación del servicio del archivo.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 171.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 En los casos de clausura de Protocolo, se asentará en el libro la anotación de recibo después del cierre definitivo interviniendo directamente el titular de la Dirección del Archivo General de Notarías quien en su oportunidad procederá, en su caso, a entregarlos al Notario que fuere designado para substituir al Notario faltante.
 
@@ -1391,9 +1391,9 @@ El Director del Archivo General de Notarías usará un sello con las mismas cara
 
 La Dirección de Archivo General de Notarías expedirá, cuando proceda legalmente, a los otorgantes o a sus causahabientes, los testimonios, copias y certificaciones que pidieren de las escrituras asentadas y autorizadas en los Protocolos, cuyo depósito y conservación le encomienda la presente Ley, exceptuando aquellos documentos sobre los que la misma imponga limitación o prohibición, sujetándose para ello a las reglas establecidas respecto de los Notarios por este Ordenamiento.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2008*
-
 ###### Artículo 178.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2008*
 
 El Director del Archivo General de Notarías, será responsable de la custodia y conservación de los Protocolos, Apéndices, Índices, Sellos y demás documentos que integren y se hallen en el Archivo, de remitir los avisos de testamento otorgados o depositados ante Notario Público a la Dirección de Registro Nacional de Testamentos de la Secretaría de Gobernación. Asimismo tendrá la misma responsabilidad que los Notarios Públicos en que respecta a la función que se indica en el artículo 177, independientemente de la que incurra por infracciones, faltas o irregularidades que cometa en el ejercicio de su cargo, las que serán sancionadas de la manera que se determina en la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Nuevo León.
 
@@ -1409,9 +1409,9 @@ Los servicios prestados por el Archivo General de Notarías causarán los derech
 
 El Notario incurrirá en responsabilidad administrativa por cualquier violación a esta Ley, a sus disposiciones reglamentarias o de carácter administrativo o a otras leyes, si la infracción cometida no constituye delito.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 181.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Las sanciones administrativas por faltas a lo dispuesto en esta Ley se impondrán a los Notarios tomando en cuenta la gravedad, reincidencia de la acción u omisión y las demás circunstancias que concurran en el caso de que se trate, conforme a lo siguiente:
 
@@ -1481,15 +1481,15 @@ IV.- Cuando en el ejercicio de su función incurra en faltas de probidad o reite
 
 La aplicación de estas sanciones son sin perjuicio de las demás sanciones señaladas en esta Ley o en cualesquier otro ordenamiento legal.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 Las multas que se impongan como sanciones administrativas se considerarán créditos fiscales a favor del Estado y podrán hacerse efectivas mediante el procedimiento Administrativo de Ejecución que establece el Código Fiscal del Estado.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
-
 ###### Artículo 183.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 2000*
 
 La Secretaría General de Gobierno por conducto de la Dirección del Archivo General de Notarías determinará la responsabilidad administrativa de los Notarios, correspondiendo al Secretario General de Gobierno, conforme a las bases establecidas en el artículo 181 de este ordenamiento, la aplicación de las sanciones señaladas en este capítulo, con excepción de aquéllas que conforme a esta Ley u otra disposición legal, deban ser aplicadas por el Ejecutivo del Estado, para lo cual, se seguirá el siguiente procedimiento:
 

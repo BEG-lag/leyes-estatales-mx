@@ -137,9 +137,9 @@ Para modificar los hábitos de sedentarismo laboral y propiciar la salud de los 
 
 En el desarrollo de las acciones enunciadas deberá establecerse la debida coordinación con la Secretaría de Salud en Nayarit.
 
-*ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 13 BIS.
+
+*ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2015*
 
 En coordinación con la Secretaría de Salud de la entidad, las instituciones educativas y las dependencias de la administración pública estatal, en los ámbitos de sus respectivas competencias promoverán campañas contra la obesidad, el sobrepeso y los trastornos alimenticios, mediante la realización de jornadas deportivas, conferencias sobre sana alimentación y monitoreo constante de la salud, debiendo en todo momento procurar las practicas del ejercicio, así como la alimentación sana y balanceada.
 
@@ -161,9 +161,9 @@ IV. Las demás que le confiera el presente ordenamiento.
 
 Para el desarrollo de las acciones comprendidas en las fracciones I y II de este artículo, se convocará a colaborar a las instituciones de educación, así como a las organizaciones de la sociedad civil en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE SEPTIEMBRE DE 2015*
 
 Corresponde a la secretaría de Educación del Estado:
 
@@ -187,9 +187,9 @@ VI. Supervisar en el ámbito de su competencia y en coordinación con las autori
 
 VII. Las demás establecidas en el presente ordenamiento y otras leyes aplicables.
 
-*REFORMADO, P.O. 5 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 5 DE SEPTIEMBRE DE 2015*
 
 La Secretaría de Salud, en coordinación con la Secretaría de Educación del Estado, así como del Sindicato Nacional de Trabajadores de la Educación, implementará campañas de información intensiva, para prevenir y erradicar cualquier tipo de discriminación hacia las personas que padecen sobrepeso, obesidad o trastornos alimenticios, dirigida especialmente a la población infantil y adolescentes.
 
@@ -201,9 +201,9 @@ El Instituto Nayarita de Cultura Física y Deporte, promoverá la realización d
 
 En el ámbito de su competencia, los Gobiernos Municipales realizarán actividades de acceso libre y gratuito en instalaciones deportivas, recreativas y culturales a su cargo, asimismo promoverán acciones orientadas a la prevención y atención del sobrepeso, la obesidad y los trastornos alimenticios, con especial atención a los niños y adolescentes.
 
-*ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 19 BIS.
+
+*ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2015*
 
 En el ámbito de su competencia, los gobiernos municipales, las autoridades educativas y demás instancias correspondientes promoverán acciones encaminadas a regular el comercio ambulante próximo a las escuelas vigilando en su caso que durante los horarios escolares, así como en las horas próximas a la entrada y salida de las instituciones educativas, se evite la venta de alimentos bajos en contenido nutricional que propicien la obesidad, el sobrepeso o los trastornos alimenticios.
 

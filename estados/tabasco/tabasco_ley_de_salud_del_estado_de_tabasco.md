@@ -297,9 +297,9 @@ V. Definición de cuotas y fuentes de financiamiento por servicio.
 
 La competencia de las autoridades sanitarias en la planeación, regulación, organización y funcionamiento del sistema estatal de salud, se regirá por las disposiciones de esta Ley y demás normas generales aplicables.
 
-*Adicionada P.O. 7174 SPTO. D De fecha 08 de junio de 2011*
-
 ###### ARTÍCULO 11 BIS.
+
+*Adicionada P.O. 7174 SPTO. D De fecha 08 de junio de 2011*
 
 Con objeto de garantizar el pleno acceso a la salud de toda la población indígena del Estado, de acuerdo a su disposición presupuestal, la Secretaría de Salud asignará traductores de las lenguas étnicas que prevalecen en el Estado y las zonas limítrofes con los Estados vecinos, para que apoyen en los hospitales de segundo y tercer nivel.
 
@@ -679,9 +679,9 @@ IX. Otras actividades que coadyuven a la protección de la salud.
 
 Las acciones a que se refiere el presente artículo serán estrictamente voluntarias y no genera derecho laboral a quienes la presten.
 
-*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 54.
+
+*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 La Secretaría de Salud del Estado y demás instituciones de salud estatales, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual y colectiva, así como en los de prevención de enfermedades y accidentes, de prevención de invalidez y de rehabilitación de personas con discapacidad, y de cuidados paliativos.
 
@@ -703,9 +703,9 @@ La acción popular podrá ejercitarse por cualquier persona, con el sólo señal
 
 #### CAPÍTULO V · ATENCIÓN MATERNO-INFANTIL
 
-*Reformada en su totalidad P.O. 8355 SPTO. E De fecha 01-Oct-2022*
-
 ###### ARTÍCULO 58.
+
+*Reformada en su totalidad P.O. 8355 SPTO. E De fecha 01-Oct-2022*
 
 La atención materno-infantil tiene carácter prioritario y comprende las siguientes acciones:
 
@@ -735,9 +735,9 @@ La Secretaría de Salud revisará anualmente la política pública a que se refi
 
 Todas las mujeres en Tabasco tienen derecho a la atención institucional del parto, independientemente de la condición de afiliación o su capacidad de pago, es obligación de todas las instituciones de salud pública o privada en el Estado, prestar servicios médicos a las madres que acudan en periodo expulsivo o con complicaciones graves del embarazo, parto o puerperio. Si las condiciones lo permiten, una vez admitidas y evaluadas, podrán ser trasladadas al servicio de salud que les corresponda.
 
-*Reformada P.O. 8466 25 de octubre de 2023*
-
 ###### ARTÍCULO 60.
+
+*Reformada P.O. 8466 25 de octubre de 2023*
 
 En los servicios de salud se promoverá la organización institucional de los comités de prevención de la mortalidad materna, fetal, perinatal e infantil, a efecto de conocer, registrar, sistematizar y evaluar el problema y adoptar las medidas conducentes, en términos que establezca la Secretaría de Salud.
 
@@ -809,13 +809,13 @@ Las dependencias e instituciones públicas, sociales y privadas, deben garantiza
 
 Los programas de fomento a la salud mental en menores de edad, deben contemplar en todo tiempo el principio del interés superior de niñas, niños y adolescentes, atendiendo a los instrumentos internacionales de derechos humanos en la materia.
 
-*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
-
 #### CAPÍTULO VI · SERVICIOS DE SALUD SEXUAL Y REPRODUCTIVA
 
 *Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
 
 ###### ARTÍCULO 66.
+
+*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
 
 La salud sexual y reproductiva tiene carácter prioritario y es la capacidad de disfrutar de una vida sexual, satisfactoria y sin riesgos y de tomar todas las decisiones concernientes favorables a la procreación. Esta última condición lleva implícito el derecho de mujeres y hombres a obtener información y acceso a los métodos de planificación familiar de su elección, seguros, efectivos, asequibles, y aceptables, así como a otros métodos legales para la regulación de la fecundidad, y el derecho a recibir servicios adecuados de atención de la salud que permitan los embarazos y los partos sin riesgos y den a las parejas las máximas posibilidades de tener hijos sanos. La salud sexual y reproductiva tiene carácter prioritario en el Sistema Nacional de Salud.
 
@@ -827,9 +827,9 @@ Toda persona en edad fértil tiene derecho a utilizar medidas de control de la f
 
 En la utilización de las medidas de control de la fertilidad se deberá observar lo dispuesto en la normatividad aplicable y a la prescripción médica.
 
-*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
-
 ###### ARTÍCULO 68.
+
+*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
 
 Los Servicios de Salud Sexual y Reproductiva comprenden:
 
@@ -849,15 +849,15 @@ VI. La recopilación, sistematización y actualización de la información neces
 
 Los comités de Salud a que se refiere el artículo 55 de esta Ley, promoverán que en las poblaciones y comunidades semiurbanas y rurales del Estado se impartan pláticas de orientación en materia de planificación familiar y educación sexual, las instituciones de salud y educativa brindarán al efecto el apoyo necesario.
 
-*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
-
 ###### ARTÍCULO 70.
+
+*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
 
 En materia de salud sexual y reproductiva las actividades de promoción y orientación a las comunidades indígenas deberán llevarse a cabo en español y en la lengua o lenguas indígenas en uso en la región o comunidad de que se trate.
 
-*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
-
 ###### ARTÍCULO 71.
+
+*Reformada P.O. 7125 SPTO. D De fecha 18 de diciembre de 2010*
 
 El Gobierno del Estado, coadyuvará con la Secretaría de Salud Federal, en las acciones del Programa Nacional de Planificación Familiar que formule el Consejo Nacional de Población y del Programa de Planificación Familiar del Sector Salud y cuidará que se incorporen en los programas estatales de salud.
 
@@ -865,9 +865,9 @@ La Secretaría de Salud, con base en las políticas establecidas por el Consejo 
 
 #### CAPÍTULO VII · SALUD MENTAL
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 72.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 Para los efectos de esta Ley, se entiende por salud mental un estado de bienestar físico, mental, emocional y social determinado por la interacción del individuo con la sociedad y vinculado al ejercicio pleno de los derechos humanos; y por adicción a la enfermedad física y psico-emocional que crea una dependencia o necesidad hacia una sustancia, actividad o relación.
 
@@ -875,11 +875,11 @@ La salud mental y la prevención de las adicciones tendrán carácter prioritari
 
 Toda persona tiene derecho a gozar del más alto nivel posible de salud mental, sin discriminación por motivos de origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad, la expresión de género, la filiación política, el estado civil, el idioma, los antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
+###### ARTÍCULO 73.
+
 *Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 *Reformada P.O. 8052 SPTO. C 6 de noviembre de 2019*
-
-###### ARTÍCULO 73.
 
 El propósito último de los servicios de salud mental es la recuperación y el bienestar, el despliegue óptimo de sus potencialidades individuales para la convivencia, el trabajo y la recreación.
 
@@ -887,15 +887,15 @@ La recuperación varía de persona a persona, de acuerdo con las preferencias in
 
 La atención a la salud mental deberá brindarse con un enfoque comunitario, de recuperación y con estricto respeto a los derechos humanos de los usuarios de estos servicios, en apego a los principios de interculturalidad, interdisciplinariedad, integralidad, intersectorialidad, perspectiva de género y participación social.
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 74.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 La atención de la salud mental y las adicciones del comportamiento comprende todas las acciones a las que se refiere el artículo 33 de la Ley General y las que establece el presente ordenamiento.
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 75.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 Los servicios y programas en materia de salud mental y adicciones deberán privilegiar la atención comunitaria, integral, interdisciplinaria, intercultural, intersectorial, con perspectiva de género y participativa de las personas desde el primer nivel de atención y los hospitales generales.
 
@@ -925,9 +925,9 @@ XI. El desarrollo de acciones y programas para detectar, atender y prevenir el s
 
 XII. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención, recuperación y fomento de la salud mental de la población.
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 76.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 Las instituciones públicas del Sistema Estatal de Salud, deberán coordinarse para brindar acceso a los servicios de atención de salud mental y por consumo de sustancias psicoactivas, y de adicciones en cumplimiento con los principios siguientes:
 
@@ -947,9 +947,9 @@ VII. Acceso y atención integral continua e interdisciplinaria que requiera la p
 
 VIII. Participación de los familiares y de las organizaciones de usuarios de ayuda mutua para la atención.
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 77.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 Para combatir los estereotipos u otras ideas o imágenes ampliamente difundidas, sobresimplificadas y con frecuencia equivocadas sobre la población que requiere de los servicios de salud mental y adicciones, las autoridades de salud mental y proveedores de servicio, de acuerdo con la disponibilidad presupuestal, llevarán a cabo:
 
@@ -961,11 +961,11 @@ III. En coordinación con la Secretaría de Educación, programas educativos en 
 
 IV. Programas en los medios de comunicación masiva en lenguaje claro, formatos accesibles y con pertinencia lingüística.
 
+###### ARTÍCULO 78.
+
 *Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 *Reformada P.O. 8052 SPTO. C 6 de noviembre de 2019*
-
-###### ARTÍCULO 78.
 
 La población usuaria de los servicios de salud mental tendrán los derechos siguientes:
 
@@ -989,9 +989,9 @@ IX. Derecho a tener acceso y disponibilidad a servicios de salud mental y adicci
 
 X. Los derechos establecidos en la legislación nacional, local y los tratados y convenciones internacionales, vinculantes, de los que México forma parte.
 
-*Reformada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### ARTÍCULO 79.
+
+*Reformada P.O. 8671 Spto. C 11-Oct-2025*
 
 El internamiento de la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos, la dignidad de la persona, así como los requisitos que determine la Secretaría de Salud y las disposiciones jurídicas aplicables.
 
@@ -1001,23 +1001,23 @@ Por ningún motivo el internamiento puede ser indicado o prolongado, si tiene el
 
 En el caso de que exista la justificación clínica para el internamiento de niñas, niños o adolescentes se recabará su opinión y se dejará registro en la historia clínica. En caso de no estar de acuerdo con el internamiento la institución, junto con la madre, el padre o tutor, deberán valorar otras alternativas de atención.
 
-*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### Artículo 79 Bis.
+
+*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
 
 Todo tratamiento e internamiento de la población usuaria de los servicios de salud mental y las personas con consumo de sustancias psicoactivas, y de adicciones, deberá prescribirse previo consentimiento informado.
 
 La persona con trastornos mentales y por consumo de sustancias psicoactivas, y de adicciones, es quien ostenta el derecho a consentir o denegar el permiso para cualquier tratamiento o internamiento, por lo que deberá presumirse que todos los pacientes tienen capacidad de discernir y deberán agotarse los esfuerzos para permitir que una persona acepte voluntariamente el tratamiento o el internamiento.
 
-*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### Artículo 79 Ter.
+
+*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
 
 En previsión de requerir en el futuro servicios de atención médica, las personas tienen derecho a elaborar su voluntad anticipada en la que podrán determinar el tipo de acciones que desean sean tomadas para su tratamiento, o su negativa a recibir un tratamiento. En dicha manifestación de voluntad anticipada se establecerá, en su caso, la forma, alcance, duración y directrices de dicho apoyo, así como el momento o circunstancias en que su designación de apoyos a futuro surtirá eficacia. La persona podrá revocar en cualquier tiempo el contenido de la voluntad anticipada previamente adoptada.
 
-*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
-
 ###### Artículo 79 Quater.
+
+*Adicionada P.O. 8671 Spto. C 11-Oct-2025*
 
 En el marco del Sistema Nacional de Salud, se observarán o elaborarán programas para la atención de los familiares y el círculo social cercano de las personas que experimentan dificultades psicoemocionales o condiciones de salud mental, sin que puedan traducirse en la afectación de la voluntad y preferencias de estas últimas. Los programas podrán versar sobre canalizaciones a servicios, psicoterapias breves, promoción de apoyos grupales, entre otros.
 
@@ -1063,12 +1063,12 @@ La Secretaría de Salud establecerá campañas que promuevan el consumo de alime
 
 La Secretaría de Salud, en coordinación con la Secretaría de Educación, desarrollarán acciones tendientes a desalentar en los niños el consumo de alimentos poco nutritivos como: golosinas, frituras y alimentos de bajo valor nutricional, fomentando el consumo de verduras y frutas, mediante la recomendación a la población en general y a los padres de familia durante las asambleas ordinarias que se lleven a cabo en las escuelas.
 
+###### ARTÍCULO 87.
+
 *Reformado P.O. Extraordinario 175 21-Agosto-2020*
 
 *Reformado P.O. 8011 SPTO. J De fecha 15-Junio-2019*
 
-###### ARTÍCULO 87.
-
 En el estado de Tabasco está prohibida:
 
 I. La venta, distribución, donación, dádiva y suministro de bebidas azucaradas preenvasadas, bebidas azucaradas carbonatadas, golosinas y alimentos preparados con predominio de carbohidratos refinados y grasas vegetales en su forma sólida que contengan ácidos grasos hidrogenados en su forma trans, a menores de edad.
@@ -1104,10 +1104,10 @@ En el caso de que se contravenga lo dispuesto en el párrafo anterior, el propie
 Los propietarios, encargados, colaboradores y empleados de los establecimientos en donde se expendan bebidas azucaradas preenvasadas, bebidas azucaradas carbonatadas, golosinas y alimentos preparados con predominio de carbohidratos refinados y grasas vegetales en su forma sólida que contengan ácidos grasos hidrogenados en su forma trans, que contravengan lo dispuesto en el presente artículo se harán acreedores a las sanciones que correspondan en los términos de esta Ley, con independencia de las demás que resulten aplicables conforme a la disposiciones legales y administrativas en la materia.
 
 Para efectos de lo establecido en el presente artículo, se entenderá por bebida azucarada preenvasada, a la bebida que cuando es colocada en un envase de cualquier naturaleza, no se encuentra presente el consumidor y la cantidad de producto contenido en él no puede ser alterada, a menos que el envase sea abierto o modificado perceptiblemente.
-
-*Reformado P.O. Extraordinario 175 21-Agosto-2020*
 
 ###### ARTÍCULO 88.
+
+*Reformado P.O. Extraordinario 175 21-Agosto-2020*
 
 Las escuelas de educación básica, centros de educación inicial, de cuidados infantiles, guarderías, centros de desarrollo infantil, y cualquier otro establecimiento escolar que se encargue de la enseñanza, educación y cuidados de lactantes, preescolares, niñas, niños y adolescentes, deberán fomentar la adopción de hábitos de alimentación saludable, así como el deporte al aire libre todos los días en las escuelas, cuando menos durante 20 minutos diarios.
 
@@ -1167,19 +1167,19 @@ La vigilancia, prevención y control del Síndrome de Inmunodeficiencia Adquirid
 
 La Secretaría de Salud, deberá informar adecuada y oportunamente a la población en general y particularmente a los sectores más vulnerables, sobre la problemática del Síndrome de Inmunodeficiencia Adquirida con datos científicos actualizados y en cuanto a las formas de prevenir esta enfermedad, entre las que figura el uso del condón.
 
-*Adicionado P.O. 7994 SPTO. C 17 de abril de 2019*
-
 #### CAPÍTULO XI BIS · EJERCICIO ESPECIALIZADO DE LA CIRUGÍA PLÁSTICA, ESTÉTICA Y RECONSTRUCTIVA
 
 *Adicionado P.O. 7994 SPTO. C 17 de abril de 2019*
 
 ###### Artículo 101 Bis.
 
-La cirugía plástica, estética y reconstructiva relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, deberá efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por profesionales de la salud especializados en dichas materias, que cuenten con cédula de especialista y certificado de especialidad vigente, en los términos que establecen los artículos 272 Bis y 272 Bis 1 de la Ley General de Salud.
-
 *Adicionado P.O. 7994 SPTO. C 17 de abril de 2019*
 
+La cirugía plástica, estética y reconstructiva relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, deberá efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por profesionales de la salud especializados en dichas materias, que cuenten con cédula de especialista y certificado de especialidad vigente, en los términos que establecen los artículos 272 Bis y 272 Bis 1 de la Ley General de Salud.
+
 ###### Artículo 101 Ter.
+
+*Adicionado P.O. 7994 SPTO. C 17 de abril de 2019*
 
 La oferta de los servicios que se haga a través de medios informativos, ya sean impresos, electrónicos u otros, por profesionistas que ejerzan cirugía plástica, estética o reconstructiva; así como, los establecimientos o unidades médicas en que se practiquen dichas cirugías, deberán prever y contener con claridad en su publicidad el nombre y número de la cédula del especialista, así como el nombre de la institución competente que le expidió el título, diploma y certificado de especialidad vigente, y en su caso, el registro correspondiente.
 
@@ -1571,9 +1571,9 @@ Los establecimientos que expendan alimentos preparados ricos en carbohidratos, g
 
 La Secretaría de Salud, difundirá, capacitará y dará a conocer los alimentos preparados que predominantemente contengan grasas trans.
 
-*Derogado P.O. Extraordinario 175 21-Agosto-2020*
-
 ###### ARTÍCULO 163.
+
+*Derogado P.O. Extraordinario 175 21-Agosto-2020*
 
 Se deroga.
 
@@ -2181,19 +2181,19 @@ Se prohíbe la venta en cualquier presentación comercial, a menores de edad, de
 
 La Secretaría de Salud en coordinación con las autoridades en materia de Seguridad Pública y con la Procuraduría General de la República y del Estado, a fin de prevenir y combatir el uso por inhalación de las substancias con efectos psicotrópicos, mediante los convenios correspondientes, podrá promover o implementar, según corresponda, en los establecimientos que produzcan, utilicen o expendan substancias tóxicas peligrosas o que tengan algún efecto psicotrópico, las medidas que para su control sean necesarias, de acuerdo con la legislación en la materia y demás disposiciones legales aplicables.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011*
-
 #### CAPITULO IV · DE LOS CENTROS DE TRATAMIENTO Y REHABILITACIÓN CONTRA LAS ADICCIONES
 
-*Reformada P.O. 7174 SPTO. C De fecha 08 de junio de 2011*
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011*
 
 ###### ARTÍCULO 238.
 
+*Reformada P.O. 7174 SPTO. C De fecha 08 de junio de 2011*
+
 La Secretaría de Salud, en coordinación con la Secretaría de Salud federal, promoverá el establecimiento y operación de centros certificados públicos, sociales y privados, para el Tratamiento y la Rehabilitación de personas con adicción al alcohol, tabaco, o que usen habitualmente estupefacientes, substancias psicotrópicas u otro tipo de drogas.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 Bis-1.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Para los efectos de esta Ley se entiende por:
 
@@ -2203,39 +2203,39 @@ II. Grupo de Ayuda Mutua.- Es la agrupación que ofrece servicios, integrada por
 
 III. Grupo de Alto Riesgo.- Es aquél en el que se ha demostrado, a través de diversas investigaciones y estudios, que, por sus características biopsicosociales y de vulnerabilidad social, tiene mayor probabilidad de uso, abuso o dependencia a sustancias psicoactivas, niñas, niños y adolescentes, menores en situación de calle, madres adolescentes, entre otros.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-2.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 El responsable del establecimiento especializado en adicciones, para el efecto se estará a lo dispuesto en la Ley General de Salud y en el Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica. Por lo que se refiere a los grupos de ayuda mutua, éste podrá ser un grupo de adictos en recuperación, que tenga dos años como mínimo de abstinencia en el consumo de sustancias psicoactivas y en su proceso de rehabilitación.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-3.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Los sectores sociales y privados, podrán prestar los servicios de tratamiento y rehabilitación para personas con adicción al alcohol, tabaco o que usen habitualmente estupefacientes, substancia psicotrópicas u otro tipo de drogas; para lo cual deberá tramitar la autorización o aviso según corresponda de dicho centro ante la Secretaría de Salud del Estado.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-4.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 El ingreso de los usuarios a los establecimientos especializados en adicciones con modelos profesional y mixto podrá ser voluntario, involuntario u obligatorio, y en el de ayuda mutua será estrictamente voluntario, pudiendo darse el ingreso obligatorio en los establecimientos que operen bajo este modelo que estén reconocidos por el Consejo Nacional contra las Adicciones (CONADIC), debiéndose ajustar a los procedimientos que este requiera.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-5.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Los Centros de Tratamiento y Rehabilitación contra las Adicciones que ofrezcan tratamiento ambulatorio de ayuda mutua deberán cubrir los requisitos que establece la Norma Oficial Mexicana.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-6.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 El tratamiento bajo la modalidad residencial, se llevará a cabo en los establecimientos profesionales, de ayuda mutua o mixtos.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238-BIS-7.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 El tratamiento bajo la modalidad residencial en los establecimientos de ayuda mutua, se llevará a cabo a través de las siguientes acciones:
 
@@ -2247,9 +2247,9 @@ III. El ingreso y la permanencia del usuario en el establecimiento deberán ser 
 
 Asimismo al ingreso de cada usuario el responsable del establecimiento debe cumplir con lo establecido en la Norma Oficial Mexicana.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### Artículo 238 Bis-8.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Para operar un Centro de Tratamiento y Rehabilitación contra las Adicciones a los que se refiere el artículo anterior, sin perjuicio de lo que establezca la Ley General de Salud y la presente Ley, así como la Normas Oficiales Mexicanas, para el tratamiento y control de las adicciones, deberá cumplir con los siguientes requisitos:
 
@@ -2269,71 +2269,71 @@ y
 
 VII. Los demás que establezca esta Ley y otras disposiciones aplicables.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-9.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 El número de usuarios que pueden ser admitidos, dependerá de la capacidad del establecimiento, según las disposiciones legales vigentes.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-10.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Si el que ingresa es menor de edad, se debe obtener
 
 *adicionalmente el consentimiento por escrito de quienes ejerzan la patria potestad, del representante legal o tutor. En caso de que el menor se encuentre en situación de abandono, el encargado del establecimiento debe dar aviso al Ministerio Público y al Desarrollo Integral para la Familia más cercano.*
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-11.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 En los establecimientos no se deben admitir personas distintas a las que requieran el servicio para el cual fue creado (trastornos relacionados con consumo de sustancias psicoactivas); pero no se negará el ingreso a personas con alguna comorbilidad que ingieran medicamentos y que tengan una condición médica y/o psiquiátrica controlada.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-12.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Durante la estancia se debe cumplir con todo lo establecido en la normatividad sanitaria vigente.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-13.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Al egreso se debe llenar la hoja de egreso con los datos que establece la Norma Oficial Mexicana
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-14.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Los establecimientos que practiquen tratamientos alternativos y/o complementarios, deberán cubrir los requisitos establecidos en la normatividad sanitaria vigente, así como estar registrados y avalados por el Consejo Nacional contra las Adicciones (CONADIC), además de contar con el aviso de funcionamiento respectivo.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-15.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Los Centros de Tratamiento y Rehabilitación Contra las Adicciones tendrán la obligación de informar a la Secretaría de Salud, la relación de los usuarios sujetos a rehabilitación informando mensualmente las observaciones en torno a los avances que presenten los mismos.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-16.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 La Secretaría de Salud, a través del área correspondientes y de las Jurisdicciones Sanitarias de los municipios, deberán verificar por lo menos trimestralmente las áreas físicas de los Centros de Tratamiento y Rehabilitación Contra las Adicciones y supervisar la implementación de los programas de tratamiento y rehabilitación de los adictos, coadyuvando a salvaguarda de sus derechos humanos.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-17.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 La Secretaría de Salud, previo el procedimiento establecido en este ordenamiento, podrá emitir opiniones técnicas legales, aplicar sanciones, o decretar suspensión parcial o total y la clausura de los Centros de Tratamiento y Rehabilitación contra las Adicciones que no cumplan con lo dispuesto en la presente Ley, independiente de las sanciones que disponga la normatividad aplicable para el caso.
 
-*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 238 BIS-18.
+
+*Adicionada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 La Secretaría de Salud, Secretaría de Seguridad Publica, Instituto de Desarrollo Social de Tabasco, Procuraduría General de Justicia del Estado, Dirección General de Protección Civil, Desarrollo Integral de la Familia, Centro Integración Juvenil, Consejo Estatal contra las Adicciones, Comisión Estatal de Derechos Humanos, Organizaciones no Gubernamentales, Asociaciones Civiles afines y Autoridades Municipales, contribuirán desde su ámbito de competencia y atribuciones correspondientes a que estos Centros de Tratamiento y Rehabilitación cumplan con las disposiciones legales vigentes.
 
-*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ### TÍTULO DÉCIMO CUARTO · DONACION, TRANSPLANTES, PÉRDIDA DE VIDA, SUSPENSIÓN DE TRATAMIENTO Y CUIDADOS PALIATIVOS A PACIENTES TERMINAL
+
+*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
@@ -2519,19 +2519,19 @@ Los profesionales de las disciplinas para la salud que intervengan en la extracc
 
 Cuando no exista urgencia o razón médica para asignar preferentemente un órgano o tejido, ésta se sujetará estrictamente a listas que se integrarán con los datos de los mexicanos en espera, y que estarán a cargo del Centro Nacional de Trasplantes.
 
-*Adicionada P.O. 7648 SPTO. Ñ de fecha 23 de diciembre de 2015*
-
 #### CAPÍTULO II BIS · DEL CENTRO ESTATAL DE TRASPLANTES
 
 *Adicionada P.O. 7648 SPTO. Ñ de fecha 23 de diciembre de 2015*
 
 ###### ARTÍCULO 250 BIS.
 
-Se crea el Centro Estatal de Trasplantes, como un órgano desconcentrado, dependiente de la Secretaría de Salud, el cual tendrá por objeto promover, apoyar y coordinar las acciones en materia de trasplantes y donación de órganos, tejidos y células que realizan las instituciones y centros de salud con fines terapéuticos, así como la difusión de la cultura de la donación y la capacitación de recursos humanos en la materia, dentro del marco de la Ley General de Salud y la Ley de Salud para el Estado de Tabasco.
-
 *Adicionada P.O. 7648 SPTO. Ñ de fecha 23 de diciembre de 2015*
 
+Se crea el Centro Estatal de Trasplantes, como un órgano desconcentrado, dependiente de la Secretaría de Salud, el cual tendrá por objeto promover, apoyar y coordinar las acciones en materia de trasplantes y donación de órganos, tejidos y células que realizan las instituciones y centros de salud con fines terapéuticos, así como la difusión de la cultura de la donación y la capacitación de recursos humanos en la materia, dentro del marco de la Ley General de Salud y la Ley de Salud para el Estado de Tabasco.
+
 ###### Artículo 250 Bis 1.
+
+*Adicionada P.O. 7648 SPTO. Ñ de fecha 23 de diciembre de 2015*
 
 El Centro Estatal de Trasplantes, para el desarrollo y operación de sus funciones, administrará y ejercerá desconcentradamente los recursos que se le autoricen en el Presupuesto General de Egresos del Estado a la Secretaría de Salud; sujetándose, en su aplicación, a las disposiciones jurídicas y administrativas correspondientes.
 
@@ -2663,13 +2663,13 @@ III. Apnea después de elevar la pco2 por arriba de 60 mmhg.
 
 No existirá impedimento alguno para que a solicitud o autorización de las siguientes personas: el o la cónyuge, el concubinario, la concubina, los descendientes, los hermanos, el adoptado o el adoptante; conforme al orden expresado; se prescinda de los medios artificiales que evitan que en aquel que presenta muerte cerebral comprobada se manifiesten los demás signos de muerte a que se refiere la fracción II del artículo 251 de esta Ley.
 
-*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 #### CAPÍTULO IV · DE LOS CUIDADOS PALIATIVOS Y SUSPENSIÓN DE TRATAMIENTOS A LOS ENFERMOS EN SITUACIÓN TERMINAL
 
 *Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 ###### ARTÍCULO 254.
+
+*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 El presente capítulo tiene por objeto:
 
@@ -2687,15 +2687,15 @@ VI. Establecer los límites entre la defensa de la vida del enfermo en situació
 
 VII. Establecer la corresponsabilidad de los cuidados paliativos a los enfermos en estado terminal, al enfermo, sus familiares y las instituciones.
 
-*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 255.
+
+*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Corresponde al Sistema Estatal de Salud garantizar el pleno, libre e informado ejercicio de los derechos que señalan para los enfermos en situación terminal, esta Ley y demás ordenamientos aplicables.
 
-*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 256.
+
+*Reformada P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los pacientes enfermos en situación terminal tienen los siguientes derechos:
 
@@ -2727,15 +2727,15 @@ XIII. El paciente en situación terminal tiene derecho al inicio del tratamiento
 
 XIV. Los demás que las leyes señalen.
 
-*Derogado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 257.
+
+*Derogado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Derogado.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 258.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 La suspensión voluntaria del tratamiento es la cancelación de todo medicamento que busque contrarrestar la enfermedad terminal del paciente y el inicio de tratamientos enfocados de manera exclusiva a la disminución del dolor o malestar del paciente.
 
@@ -2743,21 +2743,21 @@ La suspensión voluntaria del tratamiento es la cancelación de todo medicamento
 
 En este caso, el médico especialista en el padecimiento del paciente terminal interrumpe, suspende o no inicia el tratamiento, la administración de medicamentos, el uso de instrumentos o cualquier procedimiento que contribuya a la prolongación de la vida del paciente en situación terminal dejando que su padecimiento evolucione naturalmente.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 259.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 El paciente en situación terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento, ratificando su decisión por escrito ante el personal médico correspondiente.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 260.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los cuidados paliativos se proporcionarán desde el momento en que se diagnostica el estado terminal de la enfermedad, por el médico especialista.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 261.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Toda persona mayor de edad, en pleno uso de sus facultades mentales, puede en cualquier momento e independientemente de su estado de salud, expresar su voluntad por escrito ante un notario público, con dos testigos y un representante personal, de recibir o no cualquier tratamiento, para que en el caso de que llegase a padecer una enfermedad y estar en situación terminal y no le sea posible manifestar dicha voluntad, ésta haya sido expresada con anterioridad. Dicho documento podrá ser revocado en cualquier momento por el paciente, en pleno uso de sus facultades.
 
@@ -2771,9 +2771,9 @@ El cargo de representante es voluntario y gratuito, pero el que lo acepte se con
 
 El representante que presente excusas, deberá hacerlo al momento en que tenga noticia de su designación.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 262.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Son obligaciones del representante:
 
@@ -2787,33 +2787,33 @@ IV. La defensa del documento de voluntad anticipada, en juicio y fuera de él, a
 
 V. Las demás que le imponga la ley.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 263.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Si el enfermo en situación terminal es menor de edad, o se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este capítulo, serán asumidos por los padres o el tutor y a falta de éstos por su representante legal o persona de su confianza mayor de edad, de conformidad con las disposiciones aplicables.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 264.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los familiares del enfermo en situación terminal tienen la obligación de respetar la decisión que de manera voluntaria tome éste, de conformidad con lo establecido en este capítulo.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 265.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 En casos de urgencia médica, y que exista incapacidad del enfermo en situación terminal para expresar su consentimiento, y en ausencia de familiares, representante legal, tutor o persona de confianza, la decisión de aplicar un procedimiento médico quirúrgico o tratamiento necesario, será tomada por el médico especialista, en su caso, o por el Comité de Bioética de la institución, en los términos previstos por el Reglamento.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 266.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Todos los documentos y disposiciones a que se refiere este capítulo, se regirán de acuerdo a lo que se establezca en esta Ley, el Reglamento y demás ordenamientos aplicables.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 267.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Las instituciones del Sistema Estatal de Salud:
 
@@ -2839,15 +2839,15 @@ IX. Fomentar la creación de unidades ambulatorias de cuidados paliativos, que f
 
 Dichas unidades ambulatorias contarán con equipo multidisciplinario integrado por un médico general, una enfermera, un psicólogo, una trabajadora social y un chofer, y con los insumos médicos y los medicamentos necesarios para realizar su labor;
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 268.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los médicos tratantes y el equipo sanitario que presten los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar acreditados por instituciones autorizadas para ello y que demuestren su capacitación humana y técnica.
 
-*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 269.
+
+*Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los médicos tratantes de todos los niveles de atención médica, tendrán las siguientes obligaciones:
 
@@ -2873,9 +2873,9 @@ X. Solicitar una segunda opinión a otro médico especialista, cuando su diagnó
 
 XI. Las demás que le señalen ésta y otras leyes.
 
-*Adicionado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
-
 ###### ARTÍCULO 269 Bis 1.
+
+*Adicionado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
 Los médicos tratantes podrán suministrar fármacos paliativos a dosis recomendada, a un enfermo en situación terminal, aun cuando con ello se pierda estado de alerta o se acorte la vida del paciente, siempre y cuando se suministren dichos fármacos paliativos con el objeto de aliviar el dolor del paciente.
 
@@ -3295,9 +3295,9 @@ DE 2011)
 
 #### CAPÍTULO XI · BAÑOS PÚBLICOS Y SPA
 
-*REFORMADA P.O. 7169 SPTO. C DE FECHA 21 DE MAYO DE 2011*
-
 ###### ARTÍCULO 335.
+
+*REFORMADA P.O. 7169 SPTO. C DE FECHA 21 DE MAYO DE 2011*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -3313,9 +3313,9 @@ Para abrir al servicio público estos establecimientos, así como para el desarr
 
 La actividad de estos establecimientos estará sujeta a lo dispuesto por la Ley, otras disposiciones legales aplicables y las normas correspondientes que dicte la Secretaría de Salud, y se requiere para su operación, dar aviso de funcionamiento a la autoridad sanitaria en un plazo de quince días hábiles a partir de la apertura.
 
-*ADICIONADA P.O. 7169 SPTO. C DE FECHA 21 DE MAYO DE 2011*
-
 ###### ARTÍCULO 337 BIS.
+
+*ADICIONADA P.O. 7169 SPTO. C DE FECHA 21 DE MAYO DE 2011*
 
 Queda prohibido en los establecimientos comprendidos en este capítulo; ofertar y aplicar cualquier tipo de procedimiento de riesgo y de medicamentos o substancias administradas por vía intramuscular, intravenosa, oral, ótica, oftálmica, intratecal, intradérmica y subcutánea con fines terapéuticos, estéticos o de cualquier otra índole.
 
@@ -3923,29 +3923,29 @@ IV. La calidad de reincidente del infractor; y
 
 V. El beneficio obtenido por el infractor como resultado de la infracción.
 
+###### ARTÍCULO 416.
+
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 *Reformada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
-###### ARTÍCULO 416.
-
 Se sancionará con multa de hasta mil veces el valor diario de la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 49, 59, 61, 78, 88, 123, 131, 167, 177, 205, 238-bis 8, 249, 272, 274, 283, 289, 293, 295, 296, 311, 318, 320, 334, 335, 340, 355, 360, 363, 364 y 369 de esta Ley; pero la autoridad sancionadora, podrá conmutar la multa por una y hasta diez horas de terapia de rehabilitación en las instalaciones de salud pública del Estado, cuyo acreditamiento se realizará en los términos reglamentarios.
-
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 ###### ARTÍCULO 417.
 
-Se sancionará con multa equivalente de mil hasta diez mil veces el valor diario de la Unidad de Medida y Actualización la violación a las disposiciones contenidas en los artículos 83, 87, 142, 162, 168, 175, 176, 179, 190, 225, 226, 233, 236, 277, 298, 302, 303, 314, 316, 324, 328, 392, 343 y 345 de esta Ley.
-
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
+
+Se sancionará con multa equivalente de mil hasta diez mil veces el valor diario de la Unidad de Medida y Actualización la violación a las disposiciones contenidas en los artículos 83, 87, 142, 162, 168, 175, 176, 179, 190, 225, 226, 233, 236, 277, 298, 302, 303, 314, 316, 324, 328, 392, 343 y 345 de esta Ley.
 
 ###### ARTÍCULO 418.
 
-Se sancionará con multa equivalente de cuatro mil hasta diez mil veces el valor diario de la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 141, 146, 147, 174, 242, 261 de esta Ley.
-
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
+Se sancionará con multa equivalente de cuatro mil hasta diez mil veces el valor diario de la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 141, 146, 147, 174, 242, 261 de esta Ley.
+
 ###### ARTÍCULO 419.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Las infracciones a esta Ley, no señaladas en los artículos anteriores de este capítulo, serán sancionadas con multa equivalentes de una y hasta por diez mil veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -3955,21 +3955,21 @@ En caso de reincidencia se duplicará el monto de la multa que corresponda.
 
 Para los efectos de este capítulo se entiende por reincidencia que el infractor cometa la misma violación a las disposiciones de esta Ley o sus reglamentos dos o más veces dentro de un período de dos años, contando a partir de la fecha en que se hubiera notificado la sanción inmediata anterior.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 421.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 A quien adultere, contamine, altere o permita la adulteración contaminación o alteración de alimentos, bebidas no alcohólicas, bebidas alcohólicas, medicamentos o cualquier otra sustancia o producto de uso o consumo humano, con inminente peligro para la salud, se le aplicará multa equivalente de cuatro mil a diez mil veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las penas a que se haga acreedor.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 422.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Al que por si o por interpósita persona, teniendo conocimiento o a sabiendas de ello, autorice u ordene, por razón de su cargo en las instituciones alimentarías a que se refiere el artículo 162 de este ordenamiento, la distribución de alimentos en descomposición o mal estado o medicamentos caducos, que ponga en peligro la salud de otro; se le impondrá multa de cuatro a diez mil veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las penas a que fuera acreedor conforme a otras disposiciones legales, para lo cual en su caso, la autoridad sanitaria dará vista al Ministerio Público respectivo.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 423.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Al que induzca o propicie que menores de edad o incapaces consuman, mediante cualquier forma, substancias que produzcan efectos psicotrópicos, serán sancionados con multa de hasta de diez mil veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las penas a que fuera acreedor conforme a otras disposiciones legales, para lo cual en su caso, la autoridad sanitaria dará vista al Ministerio Público respectivo.
 
@@ -3977,9 +3977,9 @@ Al que induzca o propicie que menores de edad o incapaces consuman, mediante cua
 
 La aplicación de las multas serán sin perjuicio de que se dicten las medidas de seguridad sanitarias que procedan, hasta en tanto se subsanen las irregularidades.
 
-*Reformada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
-
 ###### ARTÍCULO 425.
+
+*Reformada P.O. 7174 SPTO. C De fecha 08 de junio de 2011.*
 
 Se procederá a la clausura temporal o definitiva, parcial o total según la gravedad de la infracción y las características de la actividad o establecimiento, en los siguientes casos:
 

@@ -1421,9 +1421,9 @@ VIII. Hacer del conocimiento de las autoridades competentes los aspectos relacio
 
 La Dirección General contará con el Casillero Judicial del Estado, donde se llevará el registro pormenorizado de todas aquellas personas a quienes se les haya iniciado una causa penal y, en consecuencia, la resolución que haya puesto fin al proceso, así como la resolución en segunda instancia y, en su caso, la resolución en un juicio de amparo. Esta información será resguardada y manejada con absoluta confidencialidad.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2016*
-
 ###### ARTÍCULO 145.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2016*
 
 A solicitud de la persona interesada, se otorgará la Carta de No Antecedentes Penales, basada en los datos contenidos en el casillero judicial.
 

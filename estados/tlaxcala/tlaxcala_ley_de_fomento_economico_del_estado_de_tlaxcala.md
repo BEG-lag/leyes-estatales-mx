@@ -368,9 +368,9 @@ VIII. Las que determine el Consejo Municipal en sus objetivos y estrategias de d
 
 Se crea el Centro Integral de Atención Empresarial del Estado de Tlaxcala, como instancia integrada a la Secretaría para facilitar la gestión de trámites empresariales, así como vincular al empresario con los programas que permitan el aumento de la competitividad y su óptimo desarrollo.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 El Centro Integral de Atención Empresarial del Estado de Tlaxcala brindará servicios de gestión, asesoría, tramitación, información, orientación y acompañamiento en trámites presenciales y de carácter digital, de competencia federal, estatal y municipal, así como de todos los servicios y programas que ofrecen las entidades y dependencias de la Administración Pública del Estado o ayuntamientos a los empresarios, a particulares y a las diversas instancias de los sectores público y privado.
 

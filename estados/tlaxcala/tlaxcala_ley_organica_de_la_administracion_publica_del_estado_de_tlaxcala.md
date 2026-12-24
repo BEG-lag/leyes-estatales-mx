@@ -37,9 +37,9 @@ El Poder Ejecutivo deberá residir en la capital del Estado. Sus órganos subsid
 
 El ejercicio del Poder Ejecutivo del Estado se deposita en un sólo ciudadano denominado "Gobernador o Gobernadora", quien tendrá las facultades y obligaciones que marcan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, reglamentos y demás disposiciones jurídicas vigentes.
 
-*ADICIONADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, P.O. 09 DE JULIO DE 2024*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -71,9 +71,9 @@ Para el ejercicio de la función pública, la Persona Titular del Ejecutivo se a
 
 Los servicios jurídicos y de representación legal del Poder Ejecutivo, así como las funciones de control, auditoria, fiscalización, procedimientos relacionados con responsabilidades de los servidores públicos y desarrollo administrativo de la Administración Pública del Estado, así como de Gobernanza Digital se realizarán por las instancias o unidades administrativas que determine la persona titular del Poder Ejecutivo en términos de las leyes aplicables, conforme a lo previsto en el artículo 7 de la presente Ley y en los reglamentos y acuerdos administrativos que emita el titular del Ejecutivo en ejercicio de sus atribuciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2026*
 
 Cuando se trate de definir o evaluar la política del Gobierno Estatal en materia de administración pública, la Persona Titular del Ejecutivo en cualquier momento efectuará reuniones de gabinete ampliado en la que se convocarán a todos los titulares de la administración pública centralizada y si fuere necesario a los titulares de la administración pública descentralizada, así como de los organismos desconcentrados que estime pertinentes, con el carácter de órgano colegiado de consulta y coordinación en las tareas de planeación, ejecución, modernización y desarrollo administrativo.
 
@@ -91,9 +91,9 @@ Las Dependencias y Entidades de la Administración Pública Estatal conducirán 
 
 Asimismo, los titulares de las Dependencias y Entidades de la Administración Pública Estatal son responsables de la planeación, programación, registro, comprobación, control y ejercicio del presupuesto de los programas a su cargo, así como de la presentación de informes, supervisión y evaluación del cumplimiento de metas y gasto, trámite de prórrogas y cierre de programas, de los recursos estatales y federales que se encuentren a su cargo, conforme a las disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2025*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2025*
 
 Las personas titulares de las dependencias y entidades de la Administración Pública, el personal servidor público de mandos medíos y aquellos que por la naturaleza e importancia de las funciones que realicen, corresponderá a la Secretaría Anticorrupción y Buen Gobierno determinar cuando sean relevados de su cargo, deberá hacer entrega del despacho a la persona servidora pública que lo sustituya, mediante acta de entrega-recepción con intervención de una persona representante de la Secretaría Anticorrupción y Buen Gobierno y una representante del Órgano Interno de Control correspondiente, dicha acta de entrega-recepción deberá levantarse y firmarse en ese acto, de conformidad con los términos establecidos en las disposiciones legales aplicables.
 
@@ -117,9 +117,9 @@ En caso de que la persona servidora pública entrante detecte irregularidades du
 
 Con independencia de la causa o motivo que origine la separación del empleo, cargo o comisión; el servidor público saliente, no quedará liberado de las obligaciones que establezcan las disposiciones legales aplicables en la materia, ni de las responsabilidades en que pudiese haber incurrido durante el mismo.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Corresponde a la persona titular del Poder Ejecutivo, la rectoría y conducción de la política estatal en materia de gobernanza digital, en términos de lo que establece la legislación en la materia y demás normatividad aplicable.
 
@@ -135,9 +135,9 @@ EN LA ADMINISTRACIÓN PÚBLICA
 
 CON RESPECTO A LA ADMINISTRACIÓN PÚBLICA
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 La Administración Pública del Estado de Tlaxcala desempeñará sus funciones sobre la base del respeto a los derechos humanos de los ciudadanos del Estado y transeúntes, contenidos en la Constitución Federal, la Constitución y los Tratados Internacionales de los que el Estado Mexicano sea parte.
 
@@ -209,9 +209,9 @@ base al reconocimiento que de éste haga la ley correspondiente, y
 
 XXII. Exigir el cumplimiento de las responsabilidades del personal al servicio de la administración pública y de los particulares que cumplan funciones administrativas.
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 Las personas en situación de discapacidad, niñas, niños, adolescentes, mujeres en periodo de gestación o lactancia, adultos mayores y, en general, las personas en estado de indefensión, situación de vulnerabilidad o de atención prioritaria, tienen derecho a recibir una atención especial y preferente.
 
@@ -251,9 +251,9 @@ ADMINISTRACIÓN PÚBLICA
 
 CENTRALIZADA
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
 
 Para el estudio, planeación y despacho de los asuntos de los diversos ramos de la Administración Pública Centralizada del Estado, la Persona Titular del Ejecutivo se auxiliará de las dependencias siguientes:
 
@@ -299,9 +299,9 @@ XX. Coordinación de Comunicación, y
 
 XXI. Consejería Jurídica del Ejecutivo.
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 Las personas titulares de las secretarías, de la Oficialía Mayor, de las Coordinaciones y de la Consejería Jurídica del Ejecutivo tendrán igual rango y entre ellas no habrá preeminencia alguna; ejerciendo las funciones de su competencia en los términos de la presente Ley, y de sus respectivos reglamentos interiores.
 
@@ -309,9 +309,9 @@ Las personas titulares de las secretarías, de la Oficialía Mayor, de las Coord
 
 Los titulares de las Dependencias de la Administración Pública antes de tomar posesión de su cargo, rendirán la protesta a la que se refiere la Constitución Política del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2026*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2026*
 
 Los titulares de las dependencias y entidades de la Administración Pública formularán, respecto de los asuntos de su competencia, reglamentos, decretos y acuerdos remitiéndolos a la Persona Titular del Ejecutivo, por conducto de la Secretaría de Gobierno, para su aprobación y publicación correspondiente en el Periódico Oficial del Gobierno del Estado.
 
@@ -327,9 +327,9 @@ Los reglamentos, decretos y acuerdos expedidos por el Titular del Ejecutivo del 
 
 Al frente de cada dependencia habrá un titular del ramo, quien, para el despacho de los asuntos de su competencia, se auxiliará de los servidores públicos que establezcan la plantilla de plazas y puestos correspondientes en los organigramas autorizados por la Persona Titular del Ejecutivo.
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 Corresponde originalmente a los titulares de las Dependencias el trámite y resolución de los asuntos de su competencia; sin embargo, para la mejor organización del trabajo y el ejercicio de sus funciones, tareas, obras y servicios públicos, podrán delegar en los servidores públicos subalternos cualquiera de sus facultades, excepto aquellas que, por disposición de la Ley o del Reglamento Interior respectivo, deban ser ejercidas por los titulares.
 
@@ -353,9 +353,9 @@ Para ser titular de la Secretaría de Gobierno deberán cumplirse los requisitos
 
 La Persona Titular de la Secretaría de Finanzas deberá contar con título y cédula profesional en alguna licenciatura afín al área de las ciencias económico administrativas, así como con experiencia mínima de seis años en la materia.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
 El reglamento interior de cada dependencia y entidad será expedido por la Persona Titular del Ejecutivo, en él se determinarán las atribuciones de sus unidades orgánicas administrativas y se precisará la forma en que los titulares podrán ser suplidos en sus ausencias, determinando quién deberá realizar la función correspondiente.
 
@@ -395,9 +395,9 @@ Las dependencias centralizadas y los organismos descentralizados, deberán desar
 
 #### CAPÍTULO II · DE LAS ATRIBUCIONES GENÉRICAS DE LOS SECRETARIOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
 
 Sin perjuicio de las que esta Ley prevé para cada una de las Dependencias, las personas titulares de las mismas tendrán las atribuciones genéricas siguientes:
 
@@ -465,15 +465,15 @@ XXII. Las demás que se les confiera en esta Ley y otros ordenamientos legales o
 
 #### CAPÍTULO III · DE LA SECRETARÍA DE GOBIERNO
 
-*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
 
 La Secretaría de Gobierno es la encargada de conducir, por delegación del Ejecutivo, la política interna del Estado.
 
-*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
 
 Corresponde a la Secretaría de Gobierno, además de las atribuciones que expresamente le confiere la Constitución, el despacho de los siguientes asuntos:
 
@@ -553,19 +553,19 @@ El Secretario de Gobierno no podrá desempeñar otro puesto o empleo, cargo o co
 
 Las faltas temporales del Secretario de Gobierno que no excedan de quince días, serán cubiertas por el Oficial Mayor de Gobierno, con las facultades legales que le corresponden.
 
-*ADICIONADO, P.O. 09 DE FEBRERO DE 2022*
-
 #### CAPÍTULO III BIS · DE LA SECRETARÍA DE SEGURIDAD CIUDADANA
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026*
+*ADICIONADO, P.O. 09 DE FEBRERO DE 2022*
 
 ###### Artículo 38 Bis.
 
-La Secretaría de Seguridad Ciudadana es la dependencia encargada de planear, organizar, ejecutar y controlar los programas, proyectos y acciones tendentes a garantizar la seguridad pública, la cual, es una función a cargo del Estado, tendiente a salvaguardar la integridad y los derechos de las personas, así como preservar las libertades, el orden y la paz sociales y comprende la prevención de los delitos, la investigación y persecución para hacerla efectiva, la sanción de las infracciones administrativas y la reinserción social en términos de esta Ley, en las respectivas competencias establecidas en el artículo 21 de la Constitución Federal y demás disposiciones aplicables.
-
 *REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
+La Secretaría de Seguridad Ciudadana es la dependencia encargada de planear, organizar, ejecutar y controlar los programas, proyectos y acciones tendentes a garantizar la seguridad pública, la cual, es una función a cargo del Estado, tendiente a salvaguardar la integridad y los derechos de las personas, así como preservar las libertades, el orden y la paz sociales y comprende la prevención de los delitos, la investigación y persecución para hacerla efectiva, la sanción de las infracciones administrativas y la reinserción social en términos de esta Ley, en las respectivas competencias establecidas en el artículo 21 de la Constitución Federal y demás disposiciones aplicables.
+
 ###### Artículo 38 Ter.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
 A la Secretaría de Seguridad Ciudadana le corresponde el despacho de los asuntos siguientes:
 
@@ -643,9 +643,9 @@ XXXVI. Las demás que le confiera la Persona Titular del Ejecutivo, esta Ley y d
 
 #### CAPÍTULO IV · DE LA SECRETARÍA DE FINANZAS
 
-*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
 
 La Secretaría de Finanzas es la encargada de la administración de la Hacienda Pública Estatal, así como de dirigir, coordinar, controlar y evaluar la política en materia fiscal, presupuestaria, financiera y de deuda pública del Estado.
 
@@ -653,9 +653,9 @@ La Secretaría de Finanzas es la encargada de la administración de la Hacienda 
 
 En materia de gobernanza digital, la Secretaría será la encargada de la coordinación y administración del Autentificador Digital Único, así como de la emisión de los lineamientos para el desarrollo de la herramienta digital.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
 
 Corresponde a la Secretaría de Finanzas, además de las atribuciones que expresamente se le confieren en la Constitución, las siguientes:
 
@@ -845,15 +845,15 @@ XI. Las demás que se le confieran en esta Ley y otros ordenamientos legales o p
 
 #### CAPÍTULO V · DE LA SECRETARÍA DE DESARROLLO ECONÓMICO
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 La Secretaría de Desarrollo Económico es la encargada de conducir por sí, o en coordinación con las autoridades federales del ramo, las políticas y programas de desarrollo económico que comprendan lo relacionado a la inversión, la producción, la distribución de la industria, su fomento y consolidación en el Estado de Tlaxcala.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
 
 A la Secretaría de Desarrollo Económico le corresponde el despacho de los
 
@@ -1053,9 +1053,9 @@ XIV. Las demás que establezcan esta Ley, la Ley de Salud del Estado, los reglam
 
 #### CAPÍTULO IX · DE LA SECRETARÍA DE MOVILIDAD Y TRANSPORTE
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
 La Secretaría de Movilidad y Transporte es la dependencia encargada de establecer, conducir y operar la política estatal en materia de movilidad, seguridad vial, comunicaciones y transporte, en función de las necesidades del Estado y el interés público en alineación al Plan Estatal de Desarrollo, criterios y normas fijados por las autoridades federales.
 
@@ -1177,19 +1177,19 @@ XXVIII.Registrar y administrar el padrón de prestadores de servicios para emiti
 
 XXIX. Las demás que se le confieran en esta Ley y otros ordenamientos legales o por indicación de la Persona Titular del Ejecutivo.
 
-*REFORMADA DENOMINACIÓN, P.O. 09 DE FEBRERO DE 2022*
-
 #### CAPÍTULO X · DE LA SECRETARÍA DE IMPULSO AGROPECUARIO
 
-*REFORMADA, P.O. 13 DE ABRIL DE 2026*
+*REFORMADA DENOMINACIÓN, P.O. 09 DE FEBRERO DE 2022*
 
 ###### Artículo 51.
 
+*REFORMADA, P.O. 13 DE ABRIL DE 2026*
+
 La Secretaría de Impulso Agropecuario es la encargada de planear, organizar, dirigir, coordinar y evaluar las políticas, programas y acciones orientadas a impulsar el desarrollo agropecuario, acuícola y rural del Estado de Tlaxcala, a fin de elevar la producción, productividad, competitividad y sustentabilidad, promoviendo la inclusión y el bienestar integral de la población productora, mediante programas de corto, mediano y largo plazo.
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 Corresponde a la Secretaría de Impulso Agropecuario el despacho de los asuntos siguientes:
 
@@ -1527,9 +1527,9 @@ TERRITORIAL Y VIVIENDA
 
 La Secretaría de Ordenamiento Territorial y Vivienda es la dependencia encargada de establecer la política estatal de desarrollo urbano, vivienda y ordenamiento territorial, en coordinación con las demás dependencias y entidades de la administración pública y con las autoridades municipales y en marco de la política nacional en la materia, en apego a la legislación vigente que resulte aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
 
 A la Secretaría de Ordenamiento Territorial y Vivienda le corresponde el despacho de los asuntos siguientes:
 
@@ -1805,21 +1805,21 @@ XXVII. Coordinar y supervisar con las dependencias interesadas la emisión de la
 
 XXVIII. Las demás que le confiera el Ejecutivo del Estado, esta Ley y demás ordenamientos legales.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 27 DE AGOSTO DE 2025*
-
 #### CAPÍTULO XVII · DE LA SECRETARÍA ANTICORRUPCIÓN
+
+*REFORMADO SU DENOMINACIÓN, P.O. 27 DE AGOSTO DE 2025*
 
 Y BUEN GOBIERNO
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno es la encargada de planear, coordinar y organizar el sistema de control y evaluación gubernamental, transparencia en la gestión pública, rendición de cuentas, fiscalización, anticorrupción e inspeccionar el ejercicio del gasto público del Estado y su congruencia con el Presupuesto de Egresos, impulsar la modernización de la Administración Pública Estatal, así como ejercer las atribuciones que le correspondan en materia de transparencia, acceso a la información pública y protección de datos personales.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
 
 A la Secretaría Anticorrupción y Buen Gobierno le corresponde el despacho de los asuntos siguientes:
 
@@ -1929,9 +1929,9 @@ Los órganos internos de control, en ejercicio de su función de fiscalización,
 
 #### CAPÍTULO XVII BIS · DE LA SECRETARÍA DE LAS MUJERES
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
-
 ###### Artículo 66 Bis-1.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2025*
 
 La Secretaría de las Mujeres es la dependencia encargada de las materias relativas al pleno goce, promoción y difusión de los derechos humanos de las mujeres; la igualdad sustantiva entre mujeres y hombres; la transversalización de la perspectiva de género en la Administración Pública del Estado; la erradicación de la discriminación y todo tipo de violencia contra las mujeres, el impulso al sistema público de cuidados y las acciones de protección como parte integrante del Sistema Estatal que Garantiza el Acceso de las Mujeres a una Vida Libre de Violencia en el Estado.
 
@@ -2071,19 +2071,19 @@ XXVIII. Fungir como instancia dictaminadora de los proyectos de inversión públ
 
 XXIX. Las demás que le confiera la Persona Titular del Ejecutivo, esta Ley y demás ordenamientos legales.
 
-*REFORMADA DENOMINANCIÓN, P.O. 09 DE FEBRERO DE 2022*
-
 #### CAPÍTULO XIX · DE LA COORDINACIÓN DE COMUNICACIÓN
 
-*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
+*REFORMADA DENOMINANCIÓN, P.O. 09 DE FEBRERO DE 2022*
 
 ###### Artículo 69.
 
+*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
+
 La Coordinación de Comunicación, es la dependencia encargada de formular, operar y evaluar la política de comunicación del gobierno del Estado, así como normar la actividad comunicativa de las dependencias y entidades de la administración pública a fin de unificar la comunicación institucional del gobierno y atender las prioridades en la materia a través de programas y campañas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE FEBRERO DE 2022*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE FEBRERO DE 2022*
 
 A la Coordinación de Comunicación le corresponde el despacho de los asuntos siguientes:
 
@@ -2143,19 +2143,19 @@ XXIII. Las demás que le confiera la persona titular del Poder Ejecutivo del Est
 
 (DEROGADO, P.O. 09 DE JULIO DE 2024)
 
-*REFORMADA DENOMINACIÓN, P.O. 09 DE FEBRERO DE 2022*
-
 #### CAPÍTULO XXI · OFICIALÍA MAYOR DE GOBIERNO
 
-*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
+*REFORMADA DENOMINACIÓN, P.O. 09 DE FEBRERO DE 2022*
 
 ###### Artículo 72.
 
+*REFORMADO, P.O. 09 DE FEBRERO DE 2022*
+
 La Oficialía Mayor de Gobierno, es la encargada de proporcionar el apoyo administrativo que requieren las dependencias y entidades del Poder Ejecutivo del Estado, además de proponer programas, proyectos o acciones que impulsen el desarrollo y mejora, que a su vez aseguren y contribuyan al eficiente funcionamiento de la administración pública.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 73.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 09 DE JULIO DE 2024*
 
 Además de las atribuciones que expresamente le confiere la Constitución, corresponde a la Oficialía Mayor el despacho de los asuntos siguientes:
 
@@ -2363,9 +2363,9 @@ XXII. Proponer a la Persona Titular del Ejecutivo observaciones para devolver lo
 
 XXIII. Las demás que le atribuyan expresamente las leyes, reglamentos o que sean asignadas por la Persona Titular del Ejecutivo.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO XXII BIS · DE LA AGENCIA ESTATAL DE GOBERNANZA DIGITAL
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2023*
 
 ###### Artículo 75 Bis.
 
@@ -2493,9 +2493,9 @@ La Administración Pública Centralizada al igual que los organismos que integra
 
 Deberán instrumentarse acciones específicas de administración y desarrollo de personal de la administración pública descentralizada, de conformidad con el esquema de profesionalización y ética de los servidores públicos, coordinado por la Oficialía Mayor.
 
-*REFORMADO, P.O. 09 DE JULIO DE 2024*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 09 DE JULIO DE 2024*
 
 Las dependencias de la administración pública centralizada del Estado, en coordinación con las entidades de la administración pública descentralizada estatal, establecerán los sistemas de adquisiciones, inventarios, almacenes y de servicios auxiliares, respetando la naturaleza jurídica de cada una.
 

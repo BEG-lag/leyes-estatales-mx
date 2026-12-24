@@ -199,17 +199,17 @@ Cuando en las manifestaciones o avisos exigidos no se expresen los datos o no se
 
 Si transcurrido dicho plazo no se expresan los datos o no se presentan los documentos o planos requeridos, la Tesorería Municipal no tomará en cuenta las manifestaciones o avisos, sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 #### CAPITULO II · Del Impuesto Sobre Adquisición de Inmuebles
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 ##### SECCION PRIMERA · Del Objeto
 
-*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
+*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
 
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
 
 Será objeto de este impuesto:
 
@@ -253,9 +253,9 @@ En la constitución, adquisición o extinción del usufructo o de la nuda propie
 
 DE LOS SUJETOS
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 Están obligados al pago de este impuesto, las personas físicas o morales que adquieran inmuebles que consistan en el suelo y las construcciones adheridas a él, ubicados en el Municipio, por cualesquiera de figuras enumeradas en el Artículo 22 de esta Ley.
 
@@ -263,9 +263,9 @@ Están obligados al pago de este impuesto, las personas físicas o morales que a
 
 DE LA BASE
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 Será base para el pago de este impuesto, el valor más alto entre el avalúo catastral, comercial o el avalúo de la operación, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo no podrá ser a elección del contribuyente, sino de acuerdo a lo expresado en el presente párrafo.
 
@@ -303,9 +303,9 @@ Para los fines de esta Ley se considera que el usufructo y la nuda propiedad tie
 
 DE LA TASA
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas que para tal efecto señale la Ley de Ingresos del Municipio.
 
@@ -313,9 +313,9 @@ Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas q
 
 DEL PAGO
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 El pago de este impuesto se hará dentro del plazo de treinta días, contados a partir de la fecha en que se hubiere celebrado el acto o contrato, protocolizado las diligencias o causado ejecutoria la resolución por virtud de la cual se adjudiquen los bienes. Si la operación se efectúa fuera del Estado, el plazo para el pago del impuesto será de sesenta días.
 
@@ -333,9 +333,9 @@ En caso de rescisión del acto jurídico, el contribuyente tendrá derecho a la 
 
 DE LAS EXENCIONES
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 No se pagará el impuesto establecido en esta ley:
 
@@ -351,9 +351,9 @@ II.- En las transmisiones de bienes y derechos que por rescisión del contrato v
 
 DE LA RESPONSABILIDAD SOLIDARIA
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El pago del impuesto deberá hacerse dentro de los quince días siguientes a aquél en el que se realice cualquiera de los supuestos que a continuación se señalan:
 
@@ -373,15 +373,15 @@ El contribuyente podrá pagar el impuesto por anticipado.
 
 DE LAS OBLIGACIONES DE TERCEROS.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 Para los efectos del Artículo 26, los notarios públicos o quienes hagan sus veces y los funcionarios públicos deberán dar aviso a la Secretaría de Finanzas y Administración de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos a que se refiere el artículo anterior, se harán en las formas aprobadas por las autoridades fiscales, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -389,9 +389,9 @@ Tratándose de operaciones sobre inmuebles se acompañarán el plano catastral c
 
 Estos documentos deberán contener los datos actualizados hasta el mes en que los jueces y notarios autoricen la Escritura, actos o contratos.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos deberán presentarse ante la autoridad fiscal dentro de los treinta días siguientes a la fecha del documento en que se haga constar el acto o contrato.
 
@@ -399,9 +399,9 @@ Cuando en los avisos o manifestaciones no se acompañe la documentación requeri
 
 Si transcurrido dicho término no se presenta la documentación requerida, se tendrán por no presentadas dichas manifestaciones o avisos; sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los notarios o quienes hagan sus veces, los registradores y las autoridades competentes, no expedirán testimonio, ni registrarán o darán trámite a actos o contratos en que intervengan, o documentos que se les presenten si no se les comprueba el pago de este impuesto.
 
@@ -679,17 +679,17 @@ Este impuesto se causará y pagará de conformidad con lo que al efecto señale 
 
 ### TITULO SEGUNDO · DE LOS DERECHOS
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2018*
-
 ##### SECCION PRIMERA · Disposiciones Generales
+
+*REFORMADA, P.O. 24 DE DICIEMBRE DE 2018*
 
 ###### ARTICULO 68.
 
 Los derechos por la prestación de servicios públicos que presten las diversas dependencias municipales, se causarán en el momento que el particular reciba la prestación del servicio o en el momento en que se provoque por parte del Municipio, el gasto que deba ser remunerado por aquél, salvo el caso que la disposición que fije el Derecho, señale cosa distinta.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 68 A.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2017*
 
 Quedarán exentos del pago de derechos generados por el uso de la pensión a cargo del municipio, los propietarios que tengan el carácter de víctimas u ofendidos de un delito, de los vehículos asegurados por la autoridad ministerial, judicial o administrativa; siempre que dichos vehículos hayan sido el objeto de apropiamiento de dicho delito.
 
@@ -709,33 +709,33 @@ El funcionario o empleado público que preste algún servicio por el que se caus
 
 En caso de discrepancia acerca de la procedencia o cuantía del derecho, cuando de su pago dependa la prestación del servicio o del desarrollo de una actividad, la consignación del importe fijado por el órgano recaudador en los términos establecidos por las leyes fiscales, dará lugar a la prestación de dicho servicio, o al desarrollo de la actividad.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 24 DE DICIEMBRE DE 2018*
-
 ##### SECCION SEGUNDA · Del derecho de alumbrado público
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 24 DE DICIEMBRE DE 2018*
 
 ###### ARTICULO 72 A.
 
-El objeto de este derecho será el servicio de alumbrado público que se preste por parte del Municipio, en las vías públicas, calles callejones, parques, plazas, jardines y todos aquellos lugares de uso común, y los ingresos que se perciban por su recaudación se destinarán al pago de dicho servicio y en su caso, a su mantenimiento y mejoramiento, en colaboración con los contribuyentes beneficiados.
-
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
+
+El objeto de este derecho será el servicio de alumbrado público que se preste por parte del Municipio, en las vías públicas, calles callejones, parques, plazas, jardines y todos aquellos lugares de uso común, y los ingresos que se perciban por su recaudación se destinarán al pago de dicho servicio y en su caso, a su mantenimiento y mejoramiento, en colaboración con los contribuyentes beneficiados.
 
 ###### ARTICULO 72 B.
 
-Serán sujetos del pago de derecho de alumbrado público, los propietarios o poseedores de predios que se encuentren en el territorio del Municipio de Calvillo, Aguascalientes, consumidores de energía eléctrica clasificados en las Categorías Tarifas DB1, DB2, PDBT, GDBT, GDMTH, GDMTO, DIST y DIT.
-
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
 
+Serán sujetos del pago de derecho de alumbrado público, los propietarios o poseedores de predios que se encuentren en el territorio del Municipio de Calvillo, Aguascalientes, consumidores de energía eléctrica clasificados en las Categorías Tarifas DB1, DB2, PDBT, GDBT, GDMTH, GDMTO, DIST y DIT.
+
 ###### ARTICULO 72 C.
+
+*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 El Ayuntamiento está facultado para determinar la forma del cobro de este derecho, previéndose en la correspondiente Ley de Ingresos o mediante el convenio que establezca con la Comisión Federal de Electricidad.
 
 (NOTA: EL 30 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VI, PARTE FINAL, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2019, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 3 DE OCTUBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 72 D.
+
+*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2018*
 
 El derecho de alumbrado público se cubrirá en un 10% del importe del consumo de energía eléctrica de los sujetos obligados al pago de este derecho.
 

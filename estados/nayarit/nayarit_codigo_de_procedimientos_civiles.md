@@ -4872,9 +4872,9 @@ La declinatoria de jurisdicción se propondrá ante el juez que se considere inc
 
 SER RESUELTOS UNA VEZ SUSTANCIADOS
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 629], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 630.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 629], P.O. 9 DE DICIEMBRE DE 2000)
 
 Esta clase de incidentes tendrá lugar en cualquiera de los casos siguientes:
 
@@ -4916,9 +4916,9 @@ XIV.- Las demás previstas por la Ley.
 
 #### CAPITULO III · QUE SE RESUELVEN AL DICTAR SENTENCIA
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 630], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 631.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 630], P.O. 9 DE DICIEMBRE DE 2000)
 
 Se resolverán en sentencia definitiva los siguientes incidentes:
 
@@ -4938,9 +4938,9 @@ VI.- Los demás que indique la Ley.
 
 #### CAPITULO IV · QUE SE TRAMITAN PARA LOGRAR LA EJECUCIÓN DE SENTENCIA
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 631], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 632.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 631], P.O. 9 DE DICIEMBRE DE 2000)
 
 Se tramitarán en ejecución de sentencia, los siguientes:
 
@@ -4996,21 +4996,21 @@ XI.- Aprobando el remate o declarando la adjudicación de bienes embargados.
 
 #### CAPITULO I · REVOCACION
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 633], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 634.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 633], P.O. 9 DE DICIEMBRE DE 2000)
 
 Las resoluciones que no sean irrecurribles ni apelables, podrán ser revocadas por el Juez que las dicte o por el que lo sustituya en el conocimiento del asunto.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 634], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 635.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 634], P.O. 9 DE DICIEMBRE DE 2000)
 
 Los autos que se dicten en segunda instancia, aún aquellos que en primera instancia serían apelables, pueden ser revocados por la sala o por la que la sustituya.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 635], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 636.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 635], P.O. 9 DE DICIEMBRE DE 2000)
 
 La revocación debe pedirse dentro de las veinticuatro horas siguientes a la notificación, por escrito, del que se ordenará correr traslado a la contraria por igual término, y transcurrido el mismo se resolverá dentro de los tres días siguientes.
 
@@ -5018,15 +5018,15 @@ La revocación debe pedirse dentro de las veinticuatro horas siguientes a la not
 
 #### CAPITULO II · APELACION
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 636], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 637.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 636], P.O. 9 DE DICIEMBRE DE 2000)
 
 El recurso de apelación tiene por objeto que en segunda instancia se reparen, en su caso, las violaciones cometidas en las resoluciones contra las cuales sea admisible.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 637], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 638.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 637], P.O. 9 DE DICIEMBRE DE 2000)
 
 Son casos de improcedencia de la apelación:
 
@@ -5040,15 +5040,15 @@ IV.- Que la resolución haya sido combatidas por otro medio de impugnación; y
 
 V.- Haber obtenido todo lo que se pidió.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 638], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 639.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 638], P.O. 9 DE DICIEMBRE DE 2000)
 
 Las resoluciones apelables distintas a la sentencia de fondo, lo serán a condición de que ésta también fuere apelable.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 639], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 640.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 639], P.O. 9 DE DICIEMBRE DE 2000)
 
 Pueden apelar todos los interesados a quienes perjudique la resolución judicial, pero no el que obtuvo todo lo que pidió.
 
@@ -5058,15 +5058,15 @@ Pueden apelar todos los interesados a quienes perjudique la resolución judicial
 
 La apelación puede interponerse por escrito dentro de nueve días improrrogables, si se trata de sentencia definitiva, o dentro de cinco días si fuere auto o sentencia interlocutoria, y en el mismo escrito deberá expresarse los agravios, sin lo cual no será procedente.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 641], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 642.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 641], P.O. 9 DE DICIEMBRE DE 2000)
 
 El litigante al interponer la apelación debe usar la moderación, absteniéndose de denostar al Juez, de lo contrario se aplicará en su contra lo dispuesto en los artículos 54 y 55.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 642], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 643.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 642], P.O. 9 DE DICIEMBRE DE 2000)
 
 El recurso de apelación procede en uno o en ambos efectos. En el primer caso no suspende el procedimiento ni la ejecución del auto o sentencia y en el segundo sí, hasta que sea resuelto.
 
@@ -5084,9 +5084,9 @@ En los escritos de agravios y contestación, las partes señalarán domicilio en
 
 ##### SECCION PRIMERA · UN SOLO EFECTO: DEVOLUTIVO
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 644], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 645.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 644], P.O. 9 DE DICIEMBRE DE 2000)
 
 Se admitirán en el efecto devolutivo las apelaciones que se hagan valer impugnando:
 
@@ -5116,17 +5116,17 @@ XII.- La declaratoria de herederos y el reconocimiento o desconocimiento de esa 
 
 XIII.- Las demás resoluciones contra las que expresamente así lo señala la ley.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 645], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 646.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 645], P.O. 9 DE DICIEMBRE DE 2000)
 
 No obstante lo dispuesto por el artículo anterior, si el apelante en un plazo que no exceda de tres días, presta garantía a satisfacción del tribunal de alzada para responder, en su caso, de las costas, daños y perjuicios que pueda ocasionar a la parte contraria, se admitirá la apelación en ambos efectos, excepto cuando se trate de alimentos.
 
 Si el tribunal confirmase la resolución apelada, condenará al apelante al pago de dichas indemnizaciones, además de lo que importen las costas.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 646], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 647.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 646], P.O. 9 DE DICIEMBRE DE 2000)
 
 Admitida la apelación en el efecto devolutivo, no se ejecutará la resolución impugnada si no se otorga previamente la garantía que podrá consistir en:
 
@@ -5136,21 +5136,21 @@ II.- Hipoteca sobre bienes inmuebles bastantes a juicio del tribunal, ubicados d
 
 III.- Fianza en la que deberán renunciarse los beneficios de orden y excusión.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 647], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 648.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 647], P.O. 9 DE DICIEMBRE DE 2000)
 
 La garantía otorgada por el ejecutante deberá ser suficiente para responder de la devolución o entrega de la cosa que haya de serlo, sus frutos y la indemnización de daños y perjuicios. El ministerio Público y el acreedor alimentario no están obligados a prestarla.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 648], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 649.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 648], P.O. 9 DE DICIEMBRE DE 2000)
 
 El condenado podrá otorgar la contragarantía para evitar la ejecución de la resolución, la que comprenderá el pago de lo juzgado y sentenciado y gastos erogados por el ejecutante. Este derecho no lo tendrá el deudor alimentista.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 649], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 650.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 649], P.O. 9 DE DICIEMBRE DE 2000)
 
 En los juicios relativos a cuestiones no pecuniarias, el señalamiento quedará a criterio del tribunal.
 
@@ -5158,9 +5158,9 @@ En los juicios relativos a cuestiones no pecuniarias, el señalamiento quedará 
 
 ##### SECCION SEGUNDA · AMBOS EFECTOS: DEVOLUTIVO Y SUSPENSIVO
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 650], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 651.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 650], P.O. 9 DE DICIEMBRE DE 2000)
 
 Además de los casos determinados expresamente en la ley, se admitirán en ambos efectos las apelaciones que se interpongan en contra de:
 
@@ -5190,9 +5190,9 @@ X.- La resolución que apruebe la partición, siempre y cuando exceda de dos mil
 
 XI.- Resoluciones dictadas en incidentes de liquidación o similares.
 
-(SE RECORRE EN SU ORDEN [N. DE E. ANTES 651], P.O. 9 DE DICIEMBRE DE 2000)
-
 ###### Artículo 652.
+
+(SE RECORRE EN SU ORDEN [N. DE E. ANTES 651], P.O. 9 DE DICIEMBRE DE 2000)
 
 La apelación admitida en ambos efectos suspende desde luego la ejecución de las resoluciones recurridas y entretanto se decide, solo podrán dictarse las que se refieran a la administración, custodia y conservación de los bienes embargados o intervenidos judicialmente, siempre que la apelación no versare sobre uno de estos actos.
 

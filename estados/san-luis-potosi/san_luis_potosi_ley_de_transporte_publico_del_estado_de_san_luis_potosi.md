@@ -17,9 +17,9 @@ congress_last_reform: '2025-11-14'
 
 ### TITULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Las disposiciones de esta Ley son de orden público e interés social; tienen como objeto regular la prestación del servicio de transporte público y los servicios auxiliares del mismo en el Estado de San Luis Potosí; y establecer las bases para la protección, la movilidad y la seguridad de la población en la materia.
 
@@ -153,9 +153,9 @@ V. Los sistemas de transporte público, en coordinación con las autoridades cor
 
 VI. La promoción e implementación de medidas que propicien el respeto a los principios de continuidad, regularidad, accesibilidad, perspectiva de derechos humanos y de género, no discriminación e igualdad sustantiva para las y los usuarios.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2018*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2018*
 
 Se entiende como formación del elemento humano, la capacitación para la prestación del servicio de transporte público de pasajeros, y las acciones que tengan como fin impulsar el desarrollo de los conocimientos, habilidades y destrezas, dirigidas a los concesionarios, permisionarios, operadores, usuarios y ciudadanos en general, con perspectiva de género, bajo los siguientes lineamientos:
 
@@ -193,19 +193,19 @@ IV. Las autoridades correspondientes, estatales y municipales, deberán implemen
 
 V. Las autoridades de transporte público, los concesionarios y permisionarios deben implementar en sus cursos de capacitación, la sensibilización acerca de las personas con discapacidad y, en general, sobre las personas que se encuentren en estado de vulnerabilidad.
 
+###### ARTÍCULO 7°.
+
 *REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
-###### ARTÍCULO 7°.
 
 La prestación del servicio público de transporte corresponde al Estado, el que podrá prestarlo por sí mismo, a través de la administración pública descentralizada; u otorgar a personas físicas o morales mediante concesiones o permisos, el derecho de explotación, de conformidad con lo establecido por la presente Ley.
 
 También podrá prestarlo a través de las entidades de la administración pública paraestatal creadas al efecto por el propio titular del Ejecutivo del Estado, de conformidad con lo establecido en la presente Ley y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 El titular del Ejecutivo del Estado deberá emitir el Programa Sectorial de Transporte Público, dentro del Plan Estatal de Desarrollo del Estado, en donde se especificarán los objetivos, metas, estrategias, y líneas de acción en materia de transporte público, en el cual se deben considerar todas las medidas administrativas y operativas, que garanticen el adecuado funcionamiento del transporte público de, pasajeros, carga, y mixto, en función del máximo aprovechamiento del diseño de vialidades, tomando siempre en cuenta la obligación de proporcionar tanto al usuario, como al peatón, las condiciones e infraestructura para su libre tránsito, en óptimas condiciones de seguridad y accesibilidad.
 
@@ -215,11 +215,11 @@ El Programa Sectorial de Transporte Público a que se refiere el artículo anter
 
 Los ayuntamientos, conforme a las disposiciones de esta Ley, participarán en la elaboración y aplicación del programa a que alude el artículo anterior, en lo que afecte al ámbito territorial del municipio correspondiente, presentándole sus proyectos al titular del Ejecutivo del Estado.
 
+###### ARTICULO 10.
+
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
-
-###### ARTICULO 10.
 
 El titular del Ejecutivo del Estado, a través de la Secretaría de Comunicaciones y Transportes, atendiendo al interés público y tomando en cuenta la opinión del Consejo Estatal de Transporte, los consejos municipales o, en su caso, de los ayuntamientos, establecerá conforme a esta Ley y su Reglamento, los siguientes elementos del sistema de transporte público: itinerarios, horarios, frecuencias, sitios, terminales, bahías, centros de transferencia, lanzaderas, tipos de vehículos, desplazamientos, enlaces, enrolamientos, fusiones y escisiones o cualquier otra especificación del servicio, así como la normatividad de los servicios auxiliares.
 
@@ -227,11 +227,11 @@ El titular del Ejecutivo del Estado, a través de la Secretaría de Comunicacion
 
 Cuando se presenten circunstancias de caso fortuito o de fuerza mayor, la Secretaría de Comunicaciones y Transportes dictará las disposiciones que considere necesarias, para prestar el servicio y resguardar la seguridad de la población en materia de transporte.
 
+###### ARTÍCULO 12.
+
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 15 DE JULIO DE 2021*
-
-###### ARTÍCULO 12.
 
 Para la aplicación e interpretación de esta Ley se entiende por:
 
@@ -409,11 +409,11 @@ XLVII. Vialidad: al conjunto integrado de vías de comunicación terrestre, fede
 
 XLVIll. Vías públicas: a las avenidas, calzadas, plazas, calles, parques, andadores, caminos, bulevares, caminos de acceso, ciclopistas y banquetas; así como los caminos vecinales, carreteras, brechas, desviaciones, veredas, senderos, sus acotamientos, los puentes que unan a las vías públicas y a las zonas de protección de ambos, destinados al tránsito de vehículos, peatones y semovientes.
 
+###### ARTICULO 13.
+
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 28 DE JULIO DE 2018*
-
-###### ARTICULO 13.
 
 La Secretaría coordinará y llevará a cabo, en los términos de esta Ley, programas de información, orientación y asesorías a transportistas, permisionarios, concesionarios y usuarios del transporte público, en todas sus modalidades, en relación con los servicios del transporte, así como sobre los derechos y obligaciones de unos y otros; asimismo, realizará campañas con perspectivas de género, orientación y de concientización a usuarios, personas con discapacidad, y prestadores del servicio, para la prevención de accidentes.
 
@@ -473,9 +473,9 @@ VIII. Convocar a la participación de las organizaciones de la sociedad civil y 
 
 IX. Las demás atribuciones que le otorgan esta Ley y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 Es atribución del Secretario General de Gobierno, además de las que le señala la Ley Orgánica de la Administración Pública del Estado de San Luis Potosí, cumplir y hacer cumplir los acuerdos y disposiciones que dicte el titular del Ejecutivo del Estado, en materia de movilidad sustentable, y transporte público, de conformidad con la presente Ley y su Reglamento.
 
@@ -553,9 +553,9 @@ XV BIS. Implementar políticas y medidas conducentes a garantizar la participaci
 
 XVI. Las demás que le encomiende el titular del Ejecutivo del Estado, así como las establecidas por las disposiciones jurídicas y administrativas aplicables.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 17 BIS.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
 
 El titular de la Secretaría, además de las atribuciones señaladas en el artículo anterior, en materia de movilidad y seguridad vial, tiene las siguientes atribuciones:
 
@@ -719,9 +719,9 @@ A fin de satisfacer las necesidades y la demanda de los usuarios del servicio de
 
 Tratándose del servicio de transporte mixto de carga y pasaje, cuando por las condiciones de los caminos por los que se deba transitar, sea imprescindible utilizar vehículos de carga adaptados, éstos serán autorizados únicamente cuando las condiciones de las vías así lo requieran, y exclusivamente donde no operen cualquiera de los servicios a que se refieren las fracciones I, II y III del artículo 21 de esta Ley.
 
-*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Los propietarios o conductores de vehículos particulares no podrán por sí o por conducto de terceros, directa o indirectamente prestar servicio de transporte a terceros a título oneroso en contravención a esta Ley o a las disposiciones de carácter general aplicables.
 
@@ -729,9 +729,9 @@ Los propietarios o conductores de vehículos particulares no podrán por sí o p
 
 #### Capítulo I · De las Concesiones
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 Para efectos de la presente Ley se entenderá por concesión, el acto administrativo del titular del Poder Ejecutivo, para otorgar a personas físicas o morales, el derecho para explotar el servicio público de transporte, o los servicios auxiliares de transporte, en los términos que en la misma se señala.
 
@@ -755,31 +755,31 @@ III. (DEROGADA, P.O. 16 DE ABRIL DE 2016)
 
 *DEROGADO, P.O. 16 DE ABRIL DE 2016*
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 Para efectos de esta Ley y sus ordenamientos reglamentarios, constituye servicio público de transporte de pasajeros o de carga, exclusivamente el que realizan las personas físicas o morales al amparo de una concesión o de un permiso temporal expedidos por las autoridades competentes, en los términos que en la misma se señalan.
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 Para el otorgamiento de concesiones de servicio público de transporte en las modalidades de Urbano, Interurbano, Foráneo y automóvil de alquiler, el titular del Ejecutivo con la asistencia de la Secretaría, deberá elaborar y publicar en el Periódico Oficial del Estado, conjuntamente con la convocatoria, la declaratoria de necesidades respectiva, que justifique el incremento de las concesiones existentes de acuerdo con la modalidad de que se trate.
 
 En la elaboración de la declaratoria de necesidades, el titular del Ejecutivo por conducto de la Secretaria, deberá tomar en cuenta la propuesta de los ayuntamientos involucrados, en lo que corresponda al ámbito de la jurisdicción territorial de los municipios respectivos.
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 El titular del Ejecutivo del Estado otorgará las concesiones de las modalidades a que se refieren las fracciones I, II y III del artículo 21 de la presente Ley, mediante el procedimiento de concurso establecido en este mismo Ordenamiento y su Reglamento.
 
 *DEROGADO, P.O. 16 DE ABRIL DE 2016*
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 Las concesiones y permisos para explotar los servicios públicos de transporte son personalísimas e inembargables; los permisos son intransferibles y no enajenables; las concesiones se podrán enajenar en los casos que a continuación se indican, y en los términos del Capítulo VII del presente Título:
 
@@ -811,11 +811,11 @@ Cualquier tipo de operación que se realice sin previa autorización del Ejecuti
 
 Los concesionarios que sean autorizados para ceder sus derechos de acuerdo a lo establecido en la fracción III de este artículo, no podrán, en ningún caso, volver a ser sujetos para el otorgamiento de otra concesión.
 
+###### ARTÍCULO 36.
+
 *REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 *REFORMADO, P.O. 16 DE ABRIL DE 2016*
-
-###### ARTÍCULO 36.
 
 La declaratoria de necesidades para el otorgamiento de concesiones contendrá como mínimo lo siguiente:
 
@@ -885,9 +885,9 @@ VIII. Una vez concluida la etapa de evaluación de la documentación a que se re
 
 IX. Concluidas las etapas a que se refieren las fracciones que anteceden, se emitirá el fallo del concurso, mismo que se publicará en el Periódico Oficial del Gobierno del Estado “Plan de San Luis”, y en el portal de internet de la Secretaría.
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 Las concesiones o permisos temporales de transporte público, según la modalidad de que se trate, únicamente se otorgarán a personas físicas o morales de nacionalidad mexicana, conforme a las leyes del país.
 
@@ -931,9 +931,9 @@ e) Cuando se trate de entidades que con anterioridad hayan prestado el servicio 
 
 En ningún caso se otorgarán concesiones a quienes habiéndolas tenido se les hayan anulado o revocado, o las hayan enajenado bajo cualquier figura jurídica, o hayan cedido o transferido sus derechos bajo cualquier forma o denominación, en contravención a lo dispuesto por esta Ley.
 
-*REFORMADO, P.O. 17 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 17 DE DICIEMBRE DE 2017*
 
 Las concesiones se otorgarán a los concursantes que garanticen la prestación del servicio en las mejores condiciones, atendiendo a los siguientes criterios:
 
@@ -979,13 +979,13 @@ V. Justificación de su solicitud con estudio técnico.
 
 Tratándose de ampliación de ruta o rutas, los interesados deberán cumplir con los requisitos que establecen los artículos 38 y 39 de este Ordenamiento y, en igualdad de circunstancias, tendrán prioridad los titulares de las mismas. La Secretaria, por si, o a través de la Dirección General competente, con acuerdo del titular del Ejecutivo y según corresponda, previo análisis y recomendación del ayuntamiento respectivo, autorizará, en su caso, la ampliación, conforme al estudio técnico que al efecto realice; y propondrá la convocatoria para concurso de concesiones.
 
+###### ARTÍCULO 44.
+
 *REFORMADO, P.O. 29 DE ABRIL DE 2010*
 
 *REFORMADO, P.O. 18 DE OCTUBRE DE 2016*
 
 *REFORMADO, P.O. 15 DE JULIO DE 2021*
-
-###### ARTÍCULO 44.
 
 Para asegurar el acceso de las personas al transporte público urbano en las modalidades de, colectivo, colectivo de primera clase, y colectivo masivo; así como a los sitios, terminales, bahías, centros de transferencia y vehículos, en condiciones de igualdad, se implementarán las siguientes acciones:
 
@@ -1055,11 +1055,11 @@ Queda prohibido el cambio de modalidad, así como el cambio de área geográfica
 
 La modificación de los elementos de la concesión será resuelta por el titular de la Secretaría y, en caso de resultar procedente, éste expedirá el título de novación correspondiente.
 
+###### ARTÍCULO 46.
+
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 *REFORMADO, P.O. 21 DE MARZO DE 2019*
-
-###### ARTÍCULO 46.
 
 Los vehículos que se utilicen para los sistemas de transporte de pasajeros a que se refieren las fracciones I, II, y III, del artículo 21 de esta Ley, serán de carrocería, chasis y motor con antigüedad máxima de diez años; preferentemente con sistema híbrido o eléctrico; de fabricación nacional, o que hayan sido ingresados legalmente al país.
 
@@ -1121,11 +1121,11 @@ III. No existe conflicto respecto a la personalidad del órgano directivo en el 
 
 #### Capítulo IV · De la. Expedición de Permisos
 
+###### ARTÍCULO 51.
+
 *REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 *REFORMADO, P.O. 16 DE ABRIL DE 2016*
-
-###### ARTÍCULO 51.
 
 El titular de la Secretaría tendrá la facultad indelegable para expedir permisos temporales para la prestación del servicio público de transporte, en las modalidades que establecen las fracciones IV, y V del artículo 21 de esta Ley, y todas las que comprende el artículo 22 de la presente Ley.
 
@@ -1363,9 +1363,9 @@ La misma declaratoria señalará la forma, condiciones y plazos en que deba ejec
 
 #### Capitulo VII · De la Cesión de Derechos de las Concesiones
 
-*REFORMADO, P.O. 15 DE JULIO DE 2014*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2014*
 
 Los derechos derivados de una concesión o permiso temporal para la prestación del servicio público de transporte no podrán cederse, salvo en los casos contemplados para las concesiones en el artículo 35 de esta Ley. Cualquier tipo de operación que se realice sin cumplir con dicho requisito será nula, no surtirá efecto legal alguno y será causa de la revocación de la concesión o permiso temporal.
 
@@ -1561,9 +1561,9 @@ a) Utilizar los esquemas, aditamentos y equipamiento auxiliar que, previa opini�
 
 b) Aplicar en estricto apego las tarifas vigentes.
 
-*REFORMADO P.O.03 DE ABRIL DE 2012*
-
 ###### ARTICULO 69.
+
+*REFORMADO P.O.03 DE ABRIL DE 2012*
 
 Los automóviles de alquiler deberán llevar en lugar visible las tarifas autorizadas, y el equipo en buenas condiciones de funcionamiento y sin alteración aprobado por la Secretaría, que registre el precio por el servicio.
 
@@ -1571,15 +1571,15 @@ Los automóviles de alquiler deberán llevar en lugar visible las tarifas autori
 
 Queda a cargo de la Secretaría desarrollar e implementar un sistema de calidad para las modalidades de servicio urbano colectivo de primera y segunda clase, así como automóvil de alquiler en sitio y ruleteo, mediante el cual se certificará el cumplimiento a los estándares de calidad señalados en artículos precedentes, quedando facultada la propia Secretaría para emitir la certificación correspondiente, en caso de resultar procedente.
 
-*REFORMADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 14 DE JUNIO DE 2024*
 
 A fin de preservar el medio ambiente y evitar el desequilibrio ecológico que pueda derivarse de la emisión de humos, ruidos y gases de los vehículos del servicio público del transporte, la Secretaría podrá convenir con las autoridades competentes, para tomar las medidas necesarias para dicho fin; asimismo, a efecto de mejorar la calidad ambiental y disminuir los riesgos de siniestros de tránsito, las autoridades competentes podrán promover mecanismos y programas para la conservación, mantenimiento, modernización y renovación del parque vehicular de los prestadores del servicio de transporte público de pasajeros y de carga.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 17 DE DICIEMBRE DE 2016*
-
 #### Capitulo III · De las Empresas de Redes de Transporte
+
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 17 DE DICIEMBRE DE 2016*
 
 ###### ARTÍCULO 71 BIS.
 
@@ -1609,11 +1609,11 @@ IV. Informar a la Secretaría los estándares de calidad y operación con que lo
 
 *Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad, publicada POE 26-06-2024.*
 
+###### ARTÍCULO 71 TER.
+
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 *REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
-
-###### ARTÍCULO 71 TER.
 
 Recibida la solicitud, la Secretaría podrá requerir de la solicitante la información que crea necesaria; asimismo, podrá llevar a cabo todos los actos que estime pertinentes, a fin de verificar la información proporcionada, o bien, realizar las pruebas suficientes para constatar que la plataforma que se presenta a registro, funcione de manera adecuada.
 
@@ -1625,11 +1625,11 @@ Las renovaciones otorgadas tendrán vigencia de un año.
 
 Tanto la expedición de la autorización para operar, como su renovación, estarán condicionadas al pago de derechos que determine la Ley de Hacienda para el Estado de San Luis Potosí.
 
+###### ARTÍCULO 71 QUÁTER.
+
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 *REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
-
-###### ARTÍCULO 71 QUÁTER.
 
 Para iniciar operaciones cualquier vehículo adherido a una Empresa de Redes de Transporte, deberá previamente ser dado de alta ante la Secretaría; de igual forma, los operadores deberán solicitar su alta y registro. Lo anterior de acuerdo con lo siguiente:
 
@@ -1669,11 +1669,11 @@ b) Acreditar haber cumplido en forma satisfactoria con el curso de capacitación
 
 Previo pago de los derechos correspondientes, se les expedirá un gafete de identificación para cada operador, el que deberá tener de manera permanente, a la vista de los usuarios de ese servicio, cuyo incumplimiento será sancionado en los términos del presente Capítulo.
 
+###### ARTÍCULO 71 QUINQUE.
+
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 *REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
-
-###### ARTÍCULO 71 QUINQUE.
 
 Los vehículos dados de alta por las Empresas de Redes de Transporte, en los términos de esta Ley, previo pago de derechos que determine la Ley de Hacienda para el Estado de San Luis Potosí, deberán cumplir de manera anual con el programa de revisión que lleve a cabo la Secretaría, en las fechas que dé a conocer, debiendo cumplir para ello los requisitos que determine la misma.
 
@@ -1681,15 +1681,15 @@ De igual forma, deberán portar la identificación u hologramas que, en su caso,
 
 El incumplimiento de estas obligaciones, será sancionada en los términos de este Capítulo.
 
-*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 71 SEXTIES.
+
+*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Las Empresas de Redes de Transporte a que se refiere esta Ley serán obligados solidarios de los prestadores del servicio registrados ante su plataforma, o la que en todo caso promueva, por la responsabilidad civil frente a terceros, que pudiera surgir con motivo de la prestación de dicho servicio, únicamente durante el tiempo de la prestación de dicho servicio y en caso que dicho vehículo no cuente con seguro vigente que cubra dicha responsabilidad civil frente a terceros y sólo hasta por un monto igual a las sumas aseguradas que debió haber contratado el propietario del vehículo para tal riesgo.
 
-*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 71 SEPTIES.
+
+*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Queda estrictamente prohibido a las Redes de Transporte, sus afiliados, socios, operadores, conductores, asociados o propietarios de los vehículos o quienes presten el servicio, recibir pagos en efectivo, en especie, a través de tarjetas prepagadas no bancarias, o sistemas de pago en tiendas de conveniencia mediante monederos electrónicos.
 
@@ -1705,9 +1705,9 @@ Asimismo, queda prohibido el subarrendamiento de los vehículos.
 
 El incumplimiento de estas obligaciones será sancionado en los términos de este Capítulo.
 
-*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 71 OCTIES.
+
+*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
 Los prestadores del servicio de transporte por medio de aplicaciones previstos en el presente capítulo, no podrán realizar oferta directa en la vía pública sin que ésta se perfeccione a través de una solicitud iniciada por el usuario en la plataforma; ni podrán hacer sitio, matriz, base o similares, en las zonas de influencia de los automóviles de alquiler incluyendo terminales de transporte y zonas hoteleras.
 
@@ -1717,9 +1717,9 @@ El servicio de transporte por medio de aplicaciones no estará sujeto a itinerar
 
 El incumplimiento de estas obligaciones, será sancionada en los términos de este Capítulo.
 
-*ADICIONADO, P.O. 08 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 71 NONIES.
+
+*ADICIONADO, P.O. 08 DE NOVIEMBRE DE 2019*
 
 Con independencia de las sanciones previstas en el Código Penal para el Estado, la Secretaría sancionará las infracciones a las disposiciones contenidas en el presente Capítulo, mediante el retiro de la circulación, multa y, en su caso, suspensión temporal o cancelación.
 
@@ -2027,11 +2027,11 @@ Queda prohibido a los operadores del transporte público producir con sus vehíc
 
 Por ningún motivo se transportarán pasajeros en los estribos de ascenso y descenso de las unidades de transporte público, o con las puertas de la unidad abiertas.
 
+###### ARTÍCULO 86 BIS.
+
 *ADICIONADO, P.O. 30 DE AGOSTO DE 2018*
 
 *REFORMADO, P.O. 07 DE MAYO DE 2020*
-
-###### ARTÍCULO 86 BIS.
 
 Queda prohibido a los operadores del transporte público de cualquier modalidad, obstaculizar, impedir o negar el servicio público de transporte a adultos mayores, niños, personas con discapacidad, y mujeres embarazadas. Por ningún motivo se podrá negar el servicio a la persona debido a la presencia de un perro de asistencia.
 
@@ -2085,13 +2085,13 @@ Las tarifas y su aplicación responderán siempre a un criterio técnico uniform
 
 En la formulación y aplicación de las tarifas, horarios e itinerarios, se observará siempre igualdad de tratamiento para todos los que se encuentren en las mismas condiciones, procurando satisfacer especialmente las necesidades del usuario.
 
+###### ARTICULO 92.
+
 *REFORMADO, P.O. 20 DE JULIO DE 2010*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
 
 *REFORMADO, P.O. 06 DE JULIO DE 2013*
-
-###### ARTICULO 92.
 
 Los prestadores del servicio deberán exhibir permanentemente, en lugares visibles de sus vehículos, en las terminales y demás infraestructura con acceso a los usuarios, la tarifa aprobada y publicada en el Periódico Oficial del Estado.
 
@@ -2099,11 +2099,11 @@ Los prestadores del servicio deberán exhibir permanentemente, en lugares visibl
 
 (DEROGADO, P.O. 06 DE JULIO DE 2013)
 
+###### ARTÍCULO 94.
+
 *REFORMADO, P.O. 06 DE JULIO DE 2013*
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
-###### ARTÍCULO 94.
 
 La Secretaría autorizara los incrementos a las tarifas, siempre y cuando cada modalidad haya cumplido con los principios rectores y estándares de calidad establecidos en los artículos, 2°, 67, y 68 de la presente ley, en cuyo caso, se incrementarán anualmente a razón del Índice Nacional de Precios al Consumidor acumulado en el año inmediato anterior que resulte, de acuerdo a la publicación que realice el Instituto Nacional de Estadística y Geografía –INEGI-, en el Diario Oficial de la Federación.
 
@@ -2115,9 +2115,9 @@ Cuando del incremento resulten tarifas cuyo importe comprendan fracciones de la 
 
 Una vez calculados los incrementos que resulten a las tarifas, la Secretaría de Comunicaciones y Transportes los remitirá para su publicación en el Periódico Oficial del Estado. La nueva tarifa comenzará a aplicarse el quince de enero de cada año.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTICULO 95.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 La Secretaría establecerá los sistemas para el cobro de tarifas del servicio público, y los sistemas de prepago, incorporando, en lo posible, los avances tecnológicos existentes. En la aplicación de tarifas, los sistemas de prepago son obligatorios para los concesionarios del servicio urbano colectivo de primera y segunda clase, e interurbano.
 
@@ -2163,21 +2163,21 @@ El Gobierno del Estado será propietario de las llaves del sistema, y del Mapa d
 
 La Secretaría promoverá la celebración de convenios entre los proveedores del servicio de prepago y las cadenas comerciales establecidas en el Estado, para multiplicar los puntos de recarga de tarjetas u otros dispositivos similares.
 
+###### ARTÍCULO 96.
+
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
-###### ARTÍCULO 96.
-
 Tomando en cuenta el interés social, la Secretaría podrá autorizar el establecimiento de tarifas especiales, que se aplicarán de manera general e impersonal a sectores específicos de la población, en beneficio de los menores de doce años de edad, estudiantes, personas con discapacidad, adultos mayores, y jubilados.
+
+###### ARTÍCULO 97.
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 *REFORMADO, P.O. 30 DE AGOSTO DE 2018*
-
-###### ARTÍCULO 97.
 
 Se considera tarifa especial aquella que aplica a los usuarios que, por sus condiciones particulares, son sujetos de tratamiento específico, a los que deberá aplicarse todos los días del año el cincuenta por ciento de descuento sobre la tarifa genérica autorizada para el servicio de transporte colectivo urbano de primera y segunda clase, colectivo de ruta, y mixto, así como para el servicio interurbano; y, exclusivamente para los adultos mayores, el de automóvil de alquiler de sitio, y automóvil de alquiler de ruleteo que se hayan incorporado al “programa voluntario de descuento a adultos mayores,” está prestación únicamente se otorgará mediante esquemas de prepago, salvo en las zonas rurales donde se puede pagar en efectivo tratándose de automóvil de alquiler de sitio, y automóvil de alquiler de ruleteo; al efecto, el solicitante del servicio deberá presentar en el momento, credencial oficial expedida por la autoridad competente en materia de adultos mayores. La Secretaría llevará a cabo permanentemente un programa voluntario de descuento para adultos mayores, al cual podrán incorporarse concesionarios de automóvil de alquiler de sitio, y automóvil de alquiler de ruleteo, que así lo soliciten.
 
@@ -2217,11 +2217,11 @@ VIII. El boletaje, y
 
 IX. La publicidad.
 
+###### ARTÍCULO 99.
+
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
-
-###### ARTÍCULO 99.
 
 Es competencia del Ejecutivo del Estado, el otorgamiento, regulación, modificación o revocación de las concesiones o permisos para el uso, aprovechamiento y explotación de los servicios auxiliares del transporte público, en los casos y modalidades que la presente Ley establece, así como señalar el destino que deberán tener los bienes afectos, al término de la concesión o permiso.
 
@@ -2257,11 +2257,11 @@ El uso de torniquetes o pasarelas queda restringido única y exclusivamente al c
 
 En los vehículos destinados al servicio de transporte público y los servicios auxiliares del mismo, podrá exhibirse publicidad y propaganda, cuyas características, en cuanto a sus dimensiones y forma, serán autorizados expresamente por la Secretaria, de conformidad con los respectivos ordenamientos vigentes en la materia.
 
+###### ARTICULO 101.
+
 *REFORMADO, P.O. 06 DE DICIEMBRE DE 2012*
 
 *REFORMADO, P.O. 05 DE NOVIEMBRE DE 2015*
-
-###### ARTICULO 101.
 
 Queda prohibido en los vehículos destinados al servicio de transporte público, y en los servicios auxiliares del mismo, todo tipo de publicidad, o promoción de productos y sustancias que causen adicciones, o de los establecimientos donde se expendan las mismas para su consumo inmediato.
 
@@ -2275,9 +2275,9 @@ Lo dispuesto en el párrafo precedente no exime a los concesionarios o permision
 
 #### Capítulo Unico
 
-*REFORMADO, P.O. 12 DE JULIO DE 2012*
-
 ###### ARTICULO 103.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 La Secretaría, mediante la celebración de convenios con las autoridades municipales, organismos privados e instituciones educativas, promoverá en forma permanente las acciones necesarias en materia de educación vial para peatones, personas con discapacidad, conductores, usuarios y población en general, haciendo uso de los avances tecnológicos y de los medios de comunicación.
 
@@ -2285,9 +2285,9 @@ La Secretaría, mediante la celebración de convenios con las autoridades munici
 
 La Secretaria coordinará con las dependencias y entidades correspondientes, el diseño e instrumentación de programas permanentes de seguridad en el transporte, educación vial y prevención de accidentes, que tengan como propósito fundamental crear en los habitantes del Estado, conciencia, hábitos y cultura de respeto a los ordenamientos legales en materia de transporte y vialidad.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 Además de las políticas precisadas en los artículos, 103, y 104 de esta Ley, la Secretaría, en coordinación con la institución u organismo que esta designe, instrumentará las acciones tendientes a hacer efectivos los programas y cursos de capacitación y actualización que se impartan en el mismo, el cual tendrá, entre otras, las siguientes facultades:
 
@@ -2303,9 +2303,9 @@ La Secretaria establecerá los programas y cursos de capacitación a los cuales 
 
 #### Capítulo Unico
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 En caso de las acciones u omisiones de los concesionarios, permisionarios, operadores del servicio público del transporte, y personas que prestan el servicio de transporte público sin la debida autorización expedida por el Poder Ejecutivo del Estado, que pongan en riesgo la seguridad de las personas o el interés público, la Secretaría dictará las medidas de seguridad de inmediata ejecución, mismas que se aplicarán sin perjuicio de las sanciones que, en su caso, correspondan.
 
@@ -2389,15 +2389,15 @@ El Gobierno del Estado podrá indemnizar a los concesionarios afectados, previo 
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 Corresponde a la Secretaría por sí, o a través de su Dirección General, o de la Dirección General de Transporte Colectivo Metropolitano, controlar, regular, vigilar, inspeccionar y vigilar la prestación del servicio público de transporte, imponiendo las medidas de seguridad y sanciones en los términos que establece la presente Ley, por el incumplimiento de las disposiciones que ésta y su reglamento establecen.
 
-*ADICIONADO, P.O. 15 DE JULIO DE 2022*
-
 ###### ARTÍCULO 112 BIS.
+
+*ADICIONADO, P.O. 15 DE JULIO DE 2022*
 
 La Secretaría implementará inspecciones y revisiones mecánicas, de manera aleatoria, para verificar que las unidades operen bajo los esquemas pertinentes de seguridad para los usuarios. En un periodo de un año deberá inspeccionar al menos un cinco por ciento del total de las unidades que prestan servicio.
 
@@ -2427,15 +2427,15 @@ La Secretaria publicitará ampliamente el número telefónico en el que puedan h
 
 #### Capitulo I · De la Integración del Consejo Estatal de Transporte Público
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
 
 El Consejo Estatal de Transporte Público es un órgano auxiliar del titular del Ejecutivo y del Congreso del Estado, y tendrá a su cargo el estudio y discusión de los problemas de transporte público de la Entidad, y recomendar las acciones conducentes para su mejoramiento.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 118 BIS.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 El Consejo Estatal y Municipal funcionará en Pleno o Comisiones.
 
@@ -2445,9 +2445,9 @@ El reglamento respectivo debe contener la integración de las comisiones, las cu
 
 Las comisiones tendrán un coordinador nombrado por el Pleno a propuesta de su Presidente. Tomarán sus decisiones por mayoría de votos y deberán contar, para que éstas tengan validez, con el refrendo del Presidente del Consejo. Las comisiones rendirán informes sobre los avances de los trabajos al Presidente del Consejo.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2018*
-
 ###### ARTÍCULO 118 TER.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
 Las comisiones podrán ser ordinarias y especiales.
 
@@ -2467,9 +2467,9 @@ Las comisiones especiales tendrán carácter temporal, y serán nombradas por el
 
 Las comisiones podrán solicitar al presidente del Consejo, por acuerdo de la mayoría de sus miembros, la convocatoria a reunión extraordinaria del Pleno.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2024*
 
 El Consejo estará integrado por:
 
@@ -2503,9 +2503,9 @@ El reglamento respectivo debe contener el procedimiento para organizar, entre la
 
 La persona que sea titular de la presidencia del Consejo implementará mecanismos que promuevan la participación de las mujeres en la integración del mismo.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
-
 ###### ARTICULO 120.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
 
 El Consejo será presidido por el Secretario de Comunicaciones y Transportes; en el mismo fungirá como secretario, el Director General de Comunicaciones y Transportes, o el de Transporte Colectivo Metropolitano, según la materia del asunto o asuntos a tratar en la sesión del Consejo.
 
@@ -2559,9 +2559,9 @@ IV. Fungir como relator de los proyectos, solicitudes y demás asuntos que se pr
 
 Cada municipio integrará, obligatoriamente, en su ámbito territorial, dentro del primer trimestre del primer año de gobierno, el Consejo Municipal de Transporte Público, como un órgano que conocerá de los aspectos técnicos y económicos, inherentes al servicio de transporte público en todas sus modalidades, con el fin de emitir a las autoridades las opiniones correspondientes en dicha materia.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2024*
 
 El Consejo Municipal de Transporte Público se integrará por:
 
@@ -2689,9 +2689,9 @@ V. La condición socioeconómica del infractor.
 
 En el caso de los operadores del servicio de transporte público, se ordenará además la reevaluación de sus aptitudes físicas y psicológicas, así como la capacitación específica para el acto u omisión de que se trate.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2012*
-
 ###### ARTICULO 129.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 La aplicación de multas por incumplimiento de las obligaciones de los, concesionarios, permisionarios, y operadores, se ajustará a los tabuladores siguientes:
 
@@ -2909,27 +2909,27 @@ En el caso de concesionarios y operadores afectos a las modalidades de transport
 
 En la comisión de las infracciones establecidas en la presente Ley, se considera solidariamente responsable al titular de la concesión, permiso o autorización de que se trate.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2012*
-
 ###### ARTICULO 130.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 La comisión de infracciones por parte de los operadores del servicio de transporte público, generará un aviso a los titulares de las concesiones, permisos y autorizaciones correspondientes, que deberá ser notificado de manera personal. Las sanciones que se señalan en este capítulo, se aplicarán sin perjuicio de las causas de remisión de unidades a los depósitos vehiculares, la revocación de la concesión, el permiso o la autorización, y la responsabilidad civil o penal que resulten de la comisión de la infracción.
 
 En caso de reincidencia, se podrá imponer una multa que oscilará entre el cincuenta por ciento y el cien por ciento adicional de las cuantías señaladas, de acuerdo con la gravedad de la infracción, las circunstancias de ejecución, y las condiciones del infractor.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2012*
-
 ###### ARTICULO 131.
 
+*REFORMADO, P.O. 12 DE JULIO DE 2012*
+
 EI mal uso comprobado fehacientemente de las tarifas especiales a que hacen referencia los artículos, 96, y 97 de la presente Ley, dará lugar en primera instancia, a la suspensión del infractor del goce de las mismas durante noventa días; la reincidencia se sancionará con la revocación del beneficio de las tarifas especiales.
+
+###### ARTÍCULO 132.
 
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 *REFORMADO, P.O. 13 DE ABRIL DE 2017*
-
-###### ARTÍCULO 132.
 
 Se hará acreedor a multa de trescientas a quinientas unidades de medida y actualización vigente, quien ofrezca o preste el servicio de transporte público de cualquier modalidad, y carezca de concesión o permiso otorgados por el Ejecutivo del Estado. Asimismo, la Secretaría estará facultada para retirar de la circulación y remitir a la pensión que determine, los vehículos que sean utilizados para ese fin.
 
@@ -2939,13 +2939,13 @@ Se hará acreedor a multa de trescientas a quinientas unidades de medida y actua
 
 #### Capitulo II · Del Procedimiento para la Aplicación de las Sanciones
 
+###### ARTÍCULO 133.
+
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
 *REFORMADO, P.O. 23 DE OCTUBRE DE 2019*
 
 *REFORMADO, P.O. 14 DE JUNIO DE 2024*
-
-###### ARTÍCULO 133.
 
 Las autoridades competentes establecerán unidades de información y quejas para que las personas usuarias denuncien cualquier irregularidad en la prestación del servicio de transporte público. Para ello, se observarán los principios de accesibilidad, prontitud, imparcialidad, integridad y gratuidad, otorgando de forma expedita atención a la persona quejosa y se le deberá informar sobre las resoluciones adoptadas.
 
@@ -2967,9 +2967,9 @@ En caso de que se haya retirado de la circulación el vehículo destinado al ser
 
 De igual forma, las personas que presten el servicio de transporte en cualquiera de las modalidades y formas establecidas en esta Ley, sin la concesión, permiso o autorización correspondiente, serán acreedores a las sanciones y medidas de seguridad prescritas en este Ordenamiento.
 
-*ADICIONADO, P.O. 23 DE OCTUBRE DE 2019*
-
 ###### ARTICULO 133 BIS.
+
+*ADICIONADO, P.O. 23 DE OCTUBRE DE 2019*
 
 Las sanciones, según corresponda, se aplicarán de acuerdo con lo siguiente:
 
@@ -2997,9 +2997,9 @@ Para todo lo no previsto por la presente Ley, se aplicará de manera supletoria 
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 23 DE OCTUBRE DE 2019*
-
 ###### ARTICULO 134.
+
+*REFORMADO, P.O. 23 DE OCTUBRE DE 2019*
 
 Las resoluciones y acuerdos que en materia de transporte público emitan el Ejecutivo del Estado, la Secretaría de Comunicaciones y Transportes, así como las direcciones generales de, Transporte Colectivo Metropolitano, y de Comunicaciones y Transportes, podrán ser modificados, revocados o anulados por las propias autoridades, previa presentación del recurso de revisión que se interponga ante las mismas, dentro del plazo de quince días hábiles siguientes al que surta efectos su notificación, en los términos del Código Procesal Administrativo del Estado de San Luis Potosí o, en su defecto, mediante el juicio de nulidad ante el Tribunal Estatal de Justicia Administrativa, de acuerdo a lo establecido en la Ley Orgánica del Tribunal Estatal de Justicia Administrativa.
 

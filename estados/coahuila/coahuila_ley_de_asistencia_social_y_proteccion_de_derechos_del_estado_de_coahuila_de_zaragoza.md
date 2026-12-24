@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Las disposiciones de la presente ley son de orden público e interés social y tienen por objeto establecer las bases para la prestación de los servicios de asistencia social pública y privada, así como regular y promover la protección, asistencia e integración social de las personas, familias o grupos que carecen de capacidad para su desarrollo autónomo o de los apoyos y condiciones para valerse por sí mismas, a fin de proteger los derechos de las personas en situación de vulnerabilidad y sus familias.
 
@@ -72,17 +72,17 @@ IX. Integración social: es el proceso de desarrollo de capacidades y creación 
 
 PROTECCIÓN DE DERECHOS
 
-*REFORMADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2014*
 
 El Sistema Estatal de Asistencia Social y Protección de Derechos se integra por las dependencias y entidades de la administración pública, tanto estatal como municipal, y por las personas físicas o morales de los sectores social y privado que presten servicios de asistencia social.
 
 El Organismo actuara como entidad rectora del Sistema Estatal de Asistencia Social y Protección de Derechos para garantizar el cumplimiento de las disposiciones de la presente ley.
 
-*ADICIONADO, P.O. 18 DE MARZO DE 2014*
-
 ###### Artículo 4 bis.
+
+*ADICIONADO, P.O. 18 DE MARZO DE 2014*
 
 Con el objetivo de mejorar las acciones encaminadas a la asistencia social, se crea la Unidad de Evaluación y Seguimiento para la Protección de Derechos como auxiliar del Organismo, que a través de su titular tendrá las siguientes facultades:
 
@@ -246,9 +246,9 @@ XVI. Las víctimas, en los términos del artículo 3º de la Ley de Víctimas pa
 
 XVII. Las demás personas en condición de especial vulnerabilidad consideradas en otras disposiciones jurídicas.
 
-*REFORMADO, P.O. 24 DE ENERO DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2017*
 
 El Estado asume la atención y protección de niños, niñas y adolescentes en sus aspectos físico, mental y moral, como coadyuvante de los deberes y derechos de la patria potestad o la tutela, sin perjuicio de las disposiciones previstas sobre la materia en los ordenamientos e instrumentos aplicables.
 
@@ -390,39 +390,39 @@ Los servicios de salud para la asistencia social que se presten a personas en si
 
 DE SERVICIOS DE ASISTENCIA SOCIAL
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Se entiende como usuarios y usuarias de los programas y servicios de asistencia social, a toda persona que acceda a los programas y servicios de asistencia social que prestan los sectores públicos, privado y social en los términos de la presente ley.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Las y los usuarios tienen derecho a los servicios y programas de asistencia social y protección de derechos, a través de una atención individualizada, de calidad y proporcionada por personal profesional, en circunstancias de igualdad y equidad, independientemente de su origen étnico, género, edad, religión, capacidad física y mental, condición cultural, condición social, condiciones de salud, religión u orientación sexual.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 A las y los usuarios en todo momento se les garantizará el respeto a sus derechos humanos, integridad física y mental, dignidad, cultura y valores, durante su estancia en cualquier centro de asistencia social pública o privada.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Las y los usuarios tendrán derecho a que se guarde reserva y confidencialidad de sus datos de acuerdo a lo establecido en la Ley de Acceso a la Información Pública y Protección de Datos Personales para el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 El usuario o la usuaria recibirá información apropiada a su edad, condición socioeducativa, cultural y etnia sobre los programas y acciones de asistencia social y protección de derechos.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 Las y los usuarios de los servicios de asistencia social y protección de derechos tienen la obligación de:
 
@@ -526,9 +526,9 @@ De igual manera podrá diseñar, aplicar o difundir las normas técnicas que se 
 
 El gobierno del estado, a propuesta del organismo, dictaminará el otorgamiento de estímulos fiscales para fomentar las acciones de los sectores social y privado, en la prestación de servicios de asistencia social, de conformidad con lo dispuesto en la legislación aplicable.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 27 bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2021*
 
 El gobierno del Estado fomentará, de acuerdo con sus capacidades presupuestales, el apoyo directo a proyectos de atención a grupos específicos en el reconocimiento y ejercicio de sus derechos, la atención de sus necesidades básicas, la promoción de la equidad, el respeto a los derechos humanos, la construcción de una cultura de la igualdad y la diversidad, el logro de la equidad de género, así como el apoyo concreto a proyectos de producción, construcción, comercialización, financiamiento, abasto, dotación de servicios básicos y capacitación que tiendan a innovar las concepciones, acciones y estrategias de asistencia social realizadas por asociaciones y organizaciones de la sociedad civil.
 
@@ -676,9 +676,9 @@ VI. Los ingresos que por concepto de sanciones pecuniarias reciba, y
 
 VII. En general, los demás bienes, derechos e ingresos que obtenga por cualquier título lícito.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 La vigilancia financiera y administrativa, así como la práctica de auditorías en el Organismo, estará a cargo de la Secretaría de Fiscalización y Rendición de Cuentas, sin perjuicio de la intervención que corresponda a la Auditoría Superior del Estado de Coahuila de Zaragoza.
 
@@ -702,9 +702,9 @@ El organismo contará además con un Consejo Consultivo que emitirá opiniones y
 
 La integración, funcionamiento y atribuciones del Consejo Consultivo serán aquellas que prevea el reglamento que la Junta de Gobierno emita.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 La Junta de Gobierno será el órgano superior del organismo y estará integrada por:
 
@@ -756,9 +756,9 @@ XV. Aprobar el reglamento interior del organismo y los manuales de organización
 
 XVI. Las demás previstas en ésta u otras disposiciones aplicables y que sean necesarias para el ejercicio de las facultades anteriores.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 La Junta de Gobierno deberá celebrar sesiones ordinarias trimestralmente.
 
@@ -854,9 +854,9 @@ XII. Otorgar a las personas que juzgue conveniente poderes especiales y generale
 
 XIII. Las demás que por acuerdo de la Junta de Gobierno se le atribuyan, así como las que le competan conforme al reglamento interior del organismo y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2012*
-
 ###### Artículo 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2012*
 
 El titular de la Secretaría de Fiscalización y Rendición de Cuentas designará a quien deba ostentar el cargo de Comisario, que tendrá las facultades siguientes:
 
@@ -882,17 +882,17 @@ IX. Las demás previstas en esta ley y otras disposiciones aplicables.
 
 Quien ocupe el cargo de Comisario, para el debido cumplimiento de sus atribuciones se podrá auxiliar del personas técnico que requiera.
 
-*ADICIONADO, P.O. 23 DE JUNIO DE 2017*
-
 #### CAPÍTULO TERCERO BIS · DEL CENTRO DE INVESTIGACIÓN Y ATENCIÓN DEL AUTISMO
+
+*ADICIONADO, P.O. 23 DE JUNIO DE 2017*
 
 ###### Artículo 46-A.
 
 El Sistema para el Desarrollo Integral de la Familia y Protección de Derechos del Estado de Coahuila de Zaragoza, contará con un órgano desconcentrado, con autonomía técnica y de gestión, denominado Centro de Investigación y Atención del Autismo, con domicilio en la ciudad de Saltillo, Coahuila de Zaragoza, sin perjuicio de que pueda establecer en otros municipios del estado los centros que estime necesarias para la realización de sus actividades.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 46-B.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 El Centro de Investigación y Atención del Autismo, tendrá por objeto brindar atención y seguimiento a las personas diagnosticadas con trastornos del espectro autista, así como la investigación de los mecanismos biológicos y de los factores predisponentes de la condición, para brindar una atención profesional y altamente especializada a dichas personas y a sus familias.
 
@@ -1026,15 +1026,15 @@ II. Una Dirección General, cuyo titular será designado por la Junta de Gobiern
 
 La Junta de Gobierno podrá designar un Presidente Honorario que no formará parte de la misma para los efectos de las atribuciones y obligaciones que las disposiciones legales le asignen, el cual no percibirá remuneración alguna, pero podrá participar en las sesiones y eventos especiales que se verifiquen, con voz pero sin voto.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE MARZO DE 2014*
-
 ### TÍTULO TERCERO · DE LA PROCURADURÍA PARA NIÑOS, NIÑAS Y LA FAMILIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE MARZO DE 2014*
 
 #### CAPÍTULO PRIMERO · DEL OBJETO Y ATRIBUCIONES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría para Niños, Niñas y la Familia es el organismo público descentralizado de la administración pública del Estado cuyo objeto y atribuciones, además de lo establecido en la Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza, son brindar orientación, asistencia jurídica, defensa, protección y vigilancia para garantizar los derechos de las personas sujetas a asistencia social conforme a la presente Ley.
 
@@ -1214,9 +1214,9 @@ DE SOLUCIÓN DE CONTROVERSIAS
 
 ##### SECCIÓN CUARTA · PROCESO ADMINISTRATIVO DE ADOPCIONES DE MENORES INSTITUCIONALIZADOS
 
-*REFORMADO, P.O. 24 DE ENERO DE 2017*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2017*
 
 Es facultad del organismo, a través del Consejo Técnico de Adopciones, conocer de las solicitudes de adopción que se presenten en relación con los niños, niñas y adolescentes que se encuentren institucionalizados y en aptitud legal de ser adoptados, así como de emitir su opinión respecto de las promovidas ante el Poder Judicial sobre menores no institucionalizados o, en su caso, de nombrarles un hogar sustituto, de conformidad con lo dispuesto en el Código Civil y Procesal Civil para el Estado de Coahuila de Zaragoza y demás disposiciones aplicables.
 
@@ -1228,15 +1228,15 @@ Es facultad del organismo, a través del Consejo Técnico de Adopciones, conocer
 
 (DEROGADO, P.O. 18 DE MARZO DE 2014)
 
-*REFORMADO, P.O. 24 DE ENERO DE 2017*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2017*
 
 Cuando un niño, niña o adolescente sea susceptible de ser adoptado, el área correspondiente analizará de manera interdisciplinaria las características del mismo, así como los expedientes de las familias que desean adoptar, a fin de proponer ante el Consejo Técnico de Adopciones las opciones más adecuadas de empatamiento para armonizar las condiciones especiales del niño, niñas o adolescente y de las familias propuestas.
 
-*REFORMADO, P.O. 24 DE ENERO DE 2017*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 24 DE ENERO DE 2017*
 
 El Consejo Técnico de Adopciones, atendiendo al interés superior del niño, niña o adolescente y protegiendo el derecho del mismo a vivir en familia, en base a los estudios que señala el artículo que antecede asignará una familia adecuada a sus necesidades, garantizando un desarrollo humano integral y una vida digna, que le genere las condiciones materiales que le permitan vivir plenamente y alcanzar el máximo bienestar personal, familiar y social posible.
 

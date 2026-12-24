@@ -1245,9 +1245,9 @@ Para los efectos de los nombramientos antes citados, éstos deberán de recaer e
 
 1\. El titular del Poder Ejecutivo del Estado expedirá las normas reglamentarias necesarias para la integración y funcionamiento de la CEAAD. Asimismo, proporcionará anualmente el presupuesto para su funcionamiento.
 
-*FE DE ERRATAS P.O. 08 MAYO 2021*
-
 ### TÍTULO DÉCIMO · DEL RECONOCIMIENTO A LA CULTURA FÍSICA Y EL DEPORTE
+
+*FE DE ERRATAS P.O. 08 MAYO 2021*
 
 #### CAPÍTULO ÚNICO · DÍA DEL DEPORTISTA COLIMENSE
 

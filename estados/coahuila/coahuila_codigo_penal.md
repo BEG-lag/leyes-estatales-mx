@@ -4755,9 +4755,9 @@ Asimismo, se extinguirá la acción, o no se impondrá pena alguna o no se ejecu
 
 ### Título Décimo · Delitos contra los seres sintientes que afectan al derecho de una vida libre de violencia
 
-*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
-
 #### Capítulo Único · Delitos de crueldad y violencia contra seres sintientes
+
+*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
 

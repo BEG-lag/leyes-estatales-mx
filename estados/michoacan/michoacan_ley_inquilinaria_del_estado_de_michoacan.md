@@ -23,9 +23,9 @@ Esta Ley tiene por objeto regir dentro del territorio del Estado, el arrendamien
 
 Se declaran de orden público las disposiciones de esta Ley e irrenunciables los beneficios que consagra.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 El contrato de arrendamiento, para su validez deberá otorgarse por escrito, cuando la renta pase de quinientas veces el valor diario de la Unidad de Medida y Actualización anual, pudiendo las partes registrarlo ante la Oficina Rentística del lugar, salvo cuando el periodo del arrendamiento sea mayor a seis años o cuando hubiere anticipos de rentas por más de tres, en cuyo caso será obligatoria su inscripción en el Registro Público de la Propiedad del distrito registral que corresponda, en los términos del Código Civil para el Estado de Michoacán. En él deberá constar el monto de la renta en moneda nacional y contener cuando menos las siguientes estipulaciones:
 
@@ -57,27 +57,27 @@ VI. El término del contrato; y
 
 VII. Las obligaciones que arrendador y arrendatario contraigan adicionalmente a las establecidas en la Ley.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 4o.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 El monto de la renta mensual, al inicio del contrato, será estipulado libremente por los contratantes. La renta sólo podrá incrementarse anualmente, salvo convenio en contrario, pero siempre hasta en un diez por ciento del monto anterior de la renta.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 Para darse en arrendamiento un inmueble, éste deberá reunir las condiciones de higiene y salubridad exigidas por la Ley de la materia.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 El arrendador que no haga las obras que ordene la autoridad sanitaria correspondiente, como necesarias para que un inmueble sea habitable e higiénico, es responsable de los daños y perjuicios que los inquilinos sufran por esta causa.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 7o.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 El arrendamiento de fincas destinadas a la habitación no termina por la muerte del arrendador ni por la del arrendatario, sino sólo por los motivos establecidos en las Leyes.
 
@@ -87,9 +87,9 @@ En el caso de la muerte del arrendatario, y de no existir convenio o acuerdo en 
 
 No es aplicable lo dispuesto en el párrafo anterior a las personas que ocupen el inmueble como subarrendatarias, cesionarias o por otro título semejante que no sea la situación prevista en este artículo.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 8o.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 El arrendatario, si está al corriente en el pago de la renta ha respondido, en su caso, de los perjuicios que la cosa arrendada sufra por su culpa o negligencia, la de sus familiares, sirvientes o subarrendatarios y ha utilizado el inmueble solamente para el uso convenido o conforme a la naturaleza y destino de ella, de manera licita y pacífica, tendrá derecho a que, en igualdad de condiciones, se le prefiera a cualquier otro interesado en el nuevo arrendamiento del inmueble. En cualquier otro caso el arrendador estará en libertad de solicitar la desocupación de la finca sin necesidad de desahucio.
 
@@ -105,9 +105,9 @@ El arrendador estará obligado a otorgar al inquilino los recibos de pago corres
 
 (DEROGADO, P.O. 9 DE NOVIEMBRE DE 2010)
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 La renta deberá pagarse en el lugar y plazos señalados en el contrato, a falta de señalamiento, se pagará en la finca arrendada y por mes adelantado. Si el arrendador, correspondiéndole hacerlo, no se presenta a cobrarla o se rehusara a recibirla sin causa justificada, el arrendatario se liberará de su obligación, depositando o consignando el importe de la misma ante el Juez competente.
 
@@ -115,9 +115,9 @@ La renta deberá pagarse en el lugar y plazos señalados en el contrato, a falta
 
 Cuando se arriende una finca amueblada, o cuando la finca cuente con algún local anexo que se destine a uso distinto del de habitación, las disposiciones de esta ley sólo serán aplicables respecto de la finca en si misma considerada, debiendo ser objeto de contrato por separado y regirse por las disposiciones del Código Civil, en sus respectivos casos, el arrendamiento de los Inmuebles o de los locales anexos.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 La duración mínima de todo contrato de arrendamiento de fincas destinadas a la habitación será de un año forzoso para el arrendador y potestativo para el arrendatario, salvo que cometa infracción a lo convenido o a sus obligaciones de ley, en cuyo caso el arrendador tendrá el derecho de rescindir el contrato. En estos casos las partes podrán darlo por terminado previo aviso que hagan a la contraparte, con dos meses de anticipación, e interviniendo dos testigos, un fedatario público o mediante diligencias de jurisdicción voluntaria.
 
@@ -135,9 +135,9 @@ En ningún caso podrá exigirse al arrendatario más de un mes de depósito en g
 
 El arrendatario tendrá el derecho al tanto cuando el arrendador desee vender la finca arrendada.
 
-*REFORMADO PRIMER PARRAFO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PARRAFO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 Cuando el arrendador promueva la acción que tenga por objeto únicamente obtener el pago de rentas insolutas, el juicio se dará por terminado si en cualquier tiempo y hasta antes de la citación para sentencia, el inquilino exhibe su importe o presenta los comprobantes de pago, y el actor no los objeta de falsos.
 
@@ -145,9 +145,9 @@ En el primer caso, se condenará en costas al inquilino, y en el segundo, al arr
 
 Si la acción sobre pago de rentas procede, la sentencia no se ocupará del desahucio si éste no se demandó.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 El arrendador deberá entregar la finca con expresa descripción de las partes de que se compone y el inquilino al concluir el arrendamiento, la devolverá tal como la recibió, salvo lo que hubiera menoscabado por el uso normal o por causas inevitables. La ausencia de este requisito en cualquiera de los dos momentos, no invalidará el arrendamiento sino que equivaldrá a la tácita satisfacción de las partes.
 
@@ -155,21 +155,21 @@ El arrendador deberá entregar la finca con expresa descripción de las partes d
 
 (DEROGADO, P.O. 9 DE NOVIEMBRE DE 2010)
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 Para todos los efectos legales derivados de los contratos de arrendamiento de fincas destinadas a la habitación, las partes deberán exhibir necesariamente el contrato de arrendamiento.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 La sentencia definitiva que decrete el desahucio, señalará el plazo que para el efecto establece el Código de Procedimientos Civiles para el Estado de Michoacán.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 Lo dispuesto en el artículo 22 no eximirá al arrendatario de la obligación de pagar las rentas correspondientes a los plazos que con base en dicho precepto se le concedan.
 
@@ -179,15 +179,15 @@ Al practicarse la diligencia de requerimiento o la de lanzamiento, en su caso, n
 
 Lo dispuesto en este artículo es aplicable al embargo precautorio.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 En las oficinas rentísticas habrá un registro de contratos de arrendamiento, al que tendrán acceso todas las personas interesadas.
 
-*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 9 DE NOVIEMBRE DE 2010*
 
 Los arrendadores, dentro de los treinta días siguientes a la firma del contrato, deberán presentarlo, cuando sea el caso, para su registro ante la oficina rentística correspondiente.
 
@@ -195,15 +195,15 @@ Los arrendadores, dentro de los treinta días siguientes a la firma del contrato
 
 Para los efectos de los artículos 25 y 26 los contratos de arrendamiento serán presentados por cuadruplicado; debiendo la oficina registradora devolver sellados el original y el duplicado al arrendador y conservar en sus archivos los otros dos tantos. El arrendador estará obligado a entregar sellado el duplicado al arrendatario, a más tardar en un mes después de su registro.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 Una vez cumplido el requisito del registro, el arrendador entregará al arrendatario, una copia registrada del contrato.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 1986*
 
 El arrendatario tendrá acción para demandar el registro mencionado y la entrega de la copia del contrato.
 

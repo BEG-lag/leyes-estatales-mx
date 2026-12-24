@@ -55,9 +55,9 @@ II. La ejecución de obras destinadas a la conservación, protección y generaci
 
 III. La protección y conservación de los suelos con el propósito de evitar su erosión y de las zonas que sirvan de refugio a la fauna y flora silvestres amenazadas, raras o en peligro de extinción.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
 
 En lo no previsto en ésta Ley, se aplicará en forma supletoria y en lo conducente las disposiciones de la Ley General del Equilibrio Ecológico y Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley Ambiental para el Desarrollo Sustentable del Estado de Michoacán, la Ley del Cambio Climático del Estado de Michoacán de Ocampo y las demás disposiciones vigentes en la materia.
 
@@ -169,9 +169,9 @@ I. Al Titular del Poder Ejecutivo del Estado, a través del Organismo Público D
 
 II. A los ayuntamientos del Estado, en la esfera de competencia que establece la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE FEBRERO DE 2022*
 
 Corresponde al Titular del Poder Ejecutivo de conformidad con lo dispuesto en la Ley General y la Ley para la Conservación y Sustentabilidad Ambiental del Estado de Michoacán de Ocampo, las siguientes atribuciones y obligaciones:
 
@@ -629,9 +629,9 @@ La Comisión integrará y operará el Padrón Forestal del Estado.
 
 El Padrón tiene por objeto el control y actualización permanente de la información y estadística del sector forestal en la Entidad, con la finalidad de apoyar las políticas, medidas, programas e instrumentos de regulación, planeación y fomento forestal.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 El contenido y la determinación del funcionamiento del Padrón, se establecerán en las disposiciones que para tal efecto emita la Comisión. Será obligatoria la inscripción en el Padrón Forestal del Estado de los centros de transformación y almacenamiento forestales, de los prestadores de servicios técnicos, los programas de manejo, de los viveros que utilicen tierra de monte y de hoja, y otros actos señalados en la presente Ley.
 
@@ -639,9 +639,9 @@ El contenido y la determinación del funcionamiento del Padrón, se establecerá
 
 La Comisión recabará entre las personas físicas o morales vinculadas al sector forestal del Estado, los datos, estadística y otros elementos complementarios a los que obren en los archivos de las dependencias y entidades para integrarlos al Padrón Forestal del Estado.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 La Comisión, por conducto de su Director General, en base al Padrón Forestal del Estado, podrá expedir y revalidar certificados de inscripción, autorizaciones y revalidaciones de libros de registro de centros de almacenamiento y transformación de materias primas forestales y de los viveros que utilicen tierra de monte y de hoja, que de acuerdo a la presente Ley y su Reglamento se tengan que realizar, así como de constancias de datos que tengan en sus archivos, previa solicitud por escrito de los interesados y del pago de cuotas de recuperación de gastos, de conformidad con lo que se establezca en el Reglamento de la presente Ley. Las personas físicas o morales, dueños o encargados de estos centros, deberán tener dicha documentación en lugares visibles y disponibles en todo tiempo.
 
@@ -1103,15 +1103,15 @@ El funcionamiento de las Unidades de Manejo Forestal será sustentado económica
 
 ##### SECCIÓN 5 · DE LAS AUDITORIAS TECNICAS FORESTALES
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 En el marco de la coordinación institucional, el ejecutivo por conducto de la Comisión y con el auxilio en su caso del Ayuntamiento, deberán realizar auditorías técnicas forestales y/o ambientales de carácter obligatorio que tendrán por objeto auditar el cumplimiento de las disposiciones legales en materia ambiental y forestal de las actividades productivas que en su proceso pudieran generar impactos negativos al ambiente.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 Conforme a los resultados de las auditorias, la Comisión podrá emitir un certificado que haga constar el correcto cumplimiento de la normatividad ambiental y forestal.
 
@@ -1145,9 +1145,9 @@ La Comisión difundirá con el apoyo de la Comisión Nacional Forestal, de los a
 
 Los propietarios o poseedores de terrenos forestales o de aptitud preferentemente forestal, así como los titulares de aprovechamientos de recursos forestales y los prestadores de servicios técnicos forestales, cuando detecten la existencia de una plaga o enfermedad en sus predios, deberán informarlo inmediatamente a la Comisión a efecto que ésta emita la notificación de saneamiento de manera emergente. La misma Comisión hará la supervisión técnica y el seguimiento a los trabajos que se realicen.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
 
 Cuando por motivos de sanidad forestal sea necesario realizar el derribo de arbolado para el tratamiento profiláctico, deberá implementarse un programa que permita la reforestación, restauración y conservación de suelos, estando obligados los propietarios, poseedores o usufructuarios a restaurar mediante inducción de la regeneración natural o la plantación en un plazo no mayor de dos años garantizando el establecimiento de la vegetación forestal que se restaure.
 
@@ -1201,9 +1201,9 @@ En todas las áreas forestales afectadas por incendios en las que resulte arbola
 
 Si al vencimiento de la vigencia de la notificación, no se han realizado los trabajos mencionados, la Comisión en acuerdo con los dueños o poseedores de los terrenos, tendrá la facultad de realizar la extracción y comercialización del arbolado muerto, comprometiéndose el producto de esto último, a la protección y restauración del área siniestrada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 120.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE FEBRERO DE 2022*
 
 Los propietarios, poseedores legales y usufructuarios de terrenos de uso forestal están obligados a llevar a cabo la reforestación en caso de incendio en un plazo máximo de 1 año y la restauración del área dañada en un máximo de 2 años, debiendo ser restaurada la cubierta vegetal afectada hasta su total restablecimiento, mediante la reforestación y restauración, poniendo especial atención en la prevención control y combate ecológico de plagas y enfermedades, así como en las prácticas de conservación y control de suelos.
 
@@ -1241,9 +1241,9 @@ La reforestación que se realice con propósitos de conservación y restauració
 
 La Comisión así como los ayuntamientos en ámbito de su competencia, promoverán programas tendentes a la forestación y reforestación de los terrenos forestales y preferentemente forestales. Para tal efecto la Comisión, así como los ayuntamientos podrán celebrar convenios y contratos con instituciones públicas y privadas, Unidades de Manejo Forestal, así como las Dependencias y Entidades Federales.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 18 DE FEBRERO DE 2022*
 
 Será obligatorio tanto para el Ejecutivo como para los ayuntamientos, incluir en sus Planes de Desarrollo respectivos, programas tendientes a la reforestación y forestación. Tomando en consideración la compensación ambiental en la cual, por cada hectárea reconvertida a cultivos comerciales, deberá reforestarse un equivalente al veinte por ciento con especies forestales nativas.
 
@@ -1525,9 +1525,9 @@ La Comisión a efecto de hacer cumplir lo ordenado, aplicará los medios de apre
 
 En los casos en que proceda, la autoridad correspondiente hará del conocimiento del Ministerio Público competente la realización y omisión de hechos que pudieran configurar uno o más delitos.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
-
 ###### Artículo 159.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2016*
 
 En todo lo no dispuesto por la presente Ley y su Reglamento serán de aplicación supletoria a los procedimientos administrativos el Código de Justicia Administrativa del Estado de Michoacán de Ocampo y el Código de Procedimientos Civiles para el Estado de Michoacán de Ocampo.
 
@@ -1657,15 +1657,15 @@ V. Las condiciones económicas, sociales y culturales del infractor; y,
 
 VI. La reincidencia.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 165.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 2018*
 
 Cuando proceda como sanción la clausura, la cancelación temporal o definitiva, total o parcial de los centros de transformación, el desmantelamiento o remoción de los objetos y vegetación inducida en las áreas forestales o preferentemente forestales, el personal comisionado para ejecutarla procederá a levantar acta administrativa detallada de la diligencia, cumpliendo para ello los lineamientos generales establecidos en la presente Ley para las inspecciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### Artículo 166.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2018*
 
 Cuando de las visitas de inspección que contempla esta Ley, se presuma que existe riesgo inminente de daños o deterioro grave al ambiente, o cuando se detecte por la autoridad competente la flagrancia en la Comisión de un delito o infracción administrativa grave, la Comisión podrá ordenar cualquiera de las siguientes medidas de seguridad:
 

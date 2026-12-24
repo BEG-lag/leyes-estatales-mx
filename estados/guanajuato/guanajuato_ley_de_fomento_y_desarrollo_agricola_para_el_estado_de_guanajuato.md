@@ -63,9 +63,9 @@ I. Las personas físicas o morales que se dediquen de manera directa o indirecta
 
 II. Los usuarios de agroquímicos.
 
-*ADICIONADO, P.O. 09 DE ABRIL DE 2025*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, P.O. 09 DE ABRIL DE 2025*
 
 En la formulación y conducción de la política agropecuaria que se desarrollará con enfoque productivo, así como en el cumplimiento de esta Ley, se observarán los principios siguientes:
 
@@ -299,9 +299,9 @@ XII. Realizar el registro de maquinaria e implementos agrícolas para el desarro
 
 XIII. Las demás que esta Ley u otros ordenamientos legales le confieran.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Son atribuciones de la Secretaría del Agua y Medio Ambiente:
 
@@ -319,9 +319,9 @@ VI. Coordinar con la Secretaría, el control y reducción de los impactos al amb
 
 VII. Las demás que esta Ley u otros ordenamientos legales le confieran.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Son atribuciones de la Secretaría de Economía:
 
@@ -359,9 +359,9 @@ IV. Proponer medidas, acciones y estrategias para atender y proteger los derecho
 
 V. Las demás que esta Ley u otros ordenamientos legales le confieran.
 
-*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE JULIO DE 2024*
-
 ### Título Segundo · Comité Estatal Agrícola y Consejo Estatal del Agave
+
+*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE JULIO DE 2024*
 
 #### Capítulo Único
 
@@ -369,15 +369,15 @@ V. Las demás que esta Ley u otros ordenamientos legales le confieran.
 
 El Poder Ejecutivo, en el Reglamento de la Ley, establecerá un órgano de consulta, asesoría, opinión y colaboración denominado Comité Estatal Agrícola, con el objeto de promover y estimular el desarrollo rural sustentable en la entidad, y atender de manera adecuada y con oportunidad los problemas sanitarios.
 
-*ADICIONADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 08 DE JULIO DE 2024*
 
 El Consejo Estatal del Agave será el órgano de consulta, asesoría, opinión y colaboración, con el objeto de promover y estimular el desarrollo en materia de agave de manera sustentable en la entidad.
 
-*ADICIONADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 15 Ter.
+
+*ADICIONADO, P.O. 08 DE JULIO DE 2024*
 
 El Consejo Estatal del Agave tendrá las siguientes funciones:
 
@@ -457,9 +457,9 @@ Los productores agrícolas observarán el uso de las buenas prácticas agrícola
 
 La Secretaría coadyuvará con las autoridades sanitarias en la supervisión, control y uso de plaguicidas, fertilizantes y sustancias tóxicas en el ámbito de su competencia.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La Secretaría en coordinación con la Secretaría de Salud, la Secretaría del Agua y Medio Ambiente, el Comité Estatal de Sanidad Vegetal, los municipios, productores y asociaciones de productores locales, establecerán un programa de buen uso y manejo de plaguicidas, así como de certificación y aprobación técnica para la profesionalización del uso y manejo de plaguicidas químicos, biológicos y extractos vegetales.
 
@@ -467,9 +467,9 @@ La Secretaría en coordinación con la Secretaría de Salud, la Secretaría del 
 
 La Secretaría en coordinación con los municipios, unidades de producción y asociaciones de productores locales, fomentarán el uso de métodos de control biológico para el combate de plagas y enfermedades en los cultivos agrícolas establecidos en el estado.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La Secretaría en coordinación con la Secretaría de Salud, la Secretaría de Agua y Medio Ambiente, los municipios, las universidades, fundaciones, institutos de investigación y la iniciativa privada, fomentarán en todas las regiones del estado, proyectos de investigación y estudios de suelos, aguas, plantas, semillas y residuos de plaguicidas en trabajadores agrícolas que estén en contacto permanente con agroquímicos, y establecerán medidas de mitigación de riesgos.
 
@@ -519,9 +519,9 @@ VI. Promover la participación de los municipios, de las organizaciones sociales
 
 #### Capítulo I · Comercialización
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La Secretaría en coordinación con la Secretaría de Economía, tendrá a su cargo:
 
@@ -603,9 +603,9 @@ Los agricultores en coordinación con sus organizaciones y las instituciones pú
 
 La Secretaría promoverá el acceso a sistemas de financiamiento para el establecimiento o mejoramiento de centros de almacenaje y conservación de productos y subproductos agrícolas, que permitan a su poseedor mantenerlos en condiciones naturales óptimas.
 
-*CAPITULO ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN 38 Bis, 38 Ter, 38 Quater, P.O. 08 DE JULIO DE 2024*
-
 #### Capítulo III · Distintivos Comerciales
+
+*CAPITULO ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN 38 Bis, 38 Ter, 38 Quater, P.O. 08 DE JULIO DE 2024*
 
 ###### Artículo 38 Bis.
 

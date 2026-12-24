@@ -31,9 +31,9 @@ El Ministerio Público del Estado, tiene como función representar a la sociedad
 
 Para la investigación de los hechos delictivos, competencia del Ministerio Público, las policías actuarán en los términos señalados en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, bajo su conducción y mando.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 El Ministerio Público se organizará en una Fiscalía General del Estado, como órgano público autónomo, dotado de personalidad jurídica y de patrimonio propios.
 
@@ -285,11 +285,11 @@ V. Las demás que señale el Reglamento.
 
 El nombramiento y remoción de los titulares de las Fiscalías de Combate a la Corrupción y de Delitos Electorales, podrán ser objetados por el voto de las dos terceras partes de los miembros del Congreso del Estado, de conformidad con el artículo 93 de la Constitución Local, en el plazo de diez días hábiles contados a partir de la notificación que haga el Fiscal General al Congreso del Estado.
 
+###### Artículo 9.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 9.
 
 La Fiscalía General contará con Fiscales del Ministerio Público, Agentes de Investigación y Peritos, así como con el personal profesional, técnico y administrativo necesario para la realización de sus funciones, en términos de las disposiciones jurídicas aplicables.
 
@@ -469,15 +469,15 @@ VI. La formulación de acusación o no acusación.
 
 VII. El acuerdo para el desistimiento total o parcial del ejercicio de la acción penal, por parte del Ministerio Público.
 
-(SE DEROGA MEDIANTE P. O. NO. 294, 2ª. SECCIÓN DE FECHA 10 DE MAYO DE 2017)
-
 ###### Artículo 15.
+
+(SE DEROGA MEDIANTE P. O. NO. 294, 2ª. SECCIÓN DE FECHA 10 DE MAYO DE 2017)
 
 Se deroga.
 
-(SE DEROGA MEDIANTE P. O. NO. 294, 2ª. SECCIÓN DE FECHA 10 DE MAYO DE 2017)
-
 ###### Artículo 16.
+
+(SE DEROGA MEDIANTE P. O. NO. 294, 2ª. SECCIÓN DE FECHA 10 DE MAYO DE 2017)
 
 Se deroga.
 
@@ -549,9 +549,9 @@ Para el ingreso de los servidores públicos a la Fiscalía General, además de l
 
 #### CAPÍTULO II · DEL SERVICIO PROFESIONAL DE CARRERA MINISTERIAL, POLICIAL Y PERICIAL
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 ###### Artículo 25.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 El Servicio Profesional de Carrera, comprende lo relativo a Fiscales del Ministerio Público, Agentes de Investigación y Peritos, y se sujetará a las bases siguientes:
 
@@ -629,11 +629,11 @@ i) No incurrir en actos u omisiones que causen la pérdida de confianza o afecte
 
 j) Los demás requisitos que establezcan las disposiciones aplicables.
 
+###### Artículo 28.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 28.
 
 Para ingresar y permanecer como Agentes de Investigación, se requiere:
 
@@ -753,19 +753,19 @@ g) Cumplir las órdenes de comisión, rotación y cambio de adscripción.
 
 h) Cumplir con las obligaciones que les impongan las leyes respectivas.
 
+###### Artículo 30.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 30.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos, serán de designación especial, cuando el Fiscal General los nombre, aunque no forman parte del Servicio Profesional de Carrera, en los términos de lo dispuesto en el artículo siguiente.
 
+###### Artículo 31.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 31.
 
 Tratándose de personas con amplia experiencia profesional, el Fiscal General, de conformidad con el Reglamento, y lo que establezcan las disposiciones relativas al Servicio Profesional de Carrera, podrá en casos excepcionales, llevar a cabo la designación especial de Fiscales del Ministerio Público, Agentes de Investigación y Peritos, dispensado la presentación de los concursos correspondientes.
 
@@ -823,9 +823,9 @@ Los procesos de evaluación a que se refieren los dos artículos anteriores tend
 
 El proceso de evaluación de competencias profesionales tiene por objeto determinar que los servidores públicos cuentan con los conocimientos, las habilidades, destrezas y aptitudes necesarias para desempeñar su función de forma eficiente, de conformidad con los estándares establecidos para ello.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 38.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 El Fiscal General, los Fiscales de Distrito, Fiscales de Materia, el titular del Órgano Interno de Control y el Coordinador General de Administración y Finanzas, podrán requerir que cualquier servidor público se presente a las evaluaciones de control de confianza, del desempeño y de competencia profesional cuando lo estimen pertinente de acuerdo con las necesidades del servicio.
 
@@ -841,9 +841,9 @@ Los servidores públicos de la Fiscalía General serán citados a la práctica d
 
 Los resultados de los procesos de evaluación y los expedientes que se formen con los mismos serán confidenciales, salvo en aquellos casos en que deban presentarse en procedimientos administrativos o judiciales y se mantendrán en reserva en los términos de las disposiciones aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 Ante el incumplimiento de uno o más de los exámenes que integran los procesos de evaluación de control de confianza, del desempeño y de competencias profesionales por parte de los servidores públicos de la Fiscalía General, los órganos competentes deberán presentar denuncia fundada y motivada ante el Órgano Interno de Control, señalando los requisitos que presuntamente hayan incumplido, adjuntando los documentos y demás pruebas que considere pertinentes.
 
@@ -859,11 +859,11 @@ Para efectos de revalidación de la certificación y el registro, seis meses ant
 
 #### CAPÍTULO IV · DE LAS PROMOCIONES
 
+###### Artículo 44.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 44.
 
 Para la promoción en el servicio de la Fiscalía General, como Ministerio Público, Agentes de Investigación y Peritos, dentro del Servicio Profesional de Carrera, los interesados deberán participar en los programas que con ese fin determine y convoque la Fiscalía General.
 
@@ -895,49 +895,49 @@ I. Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos, se
 
 II. Los demás servidores públicos y personal administrativo de la Fiscalía General, se regirán, en lo conducente, por la Ley del Servicio Civil del Estado y los Municipios de Chiapas, serán considerados trabajadores de confianza en razón de la naturaleza de las funciones propias de la Institución.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 ###### Artículo 49.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos se designarán por un período de dos años, al término del cual serán sometidos a una nueva evaluación y, en caso de resultar satisfactoria, se les expedirá el nombramiento por otro periodo igual. El mismo procedimiento procederá en los años subsecuentes.
 
+###### Artículo 50.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 50.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos, serán adscritos por los titulares de los órganos desconcentrados y unidades administrativas de la Fiscalía General, a las diversas áreas de la Institución, tomando en consideración su experiencia, categoría y especialidad.
 
+###### Artículo 51.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 51.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos, dejarán de prestar sus servicios en la Fiscalía General, si no cumplen con los requisitos de permanencia establecidos en la presente Ley y demás disposiciones aplicables, o removidos por incurrir en responsabilidad en el desempeño de sus funciones. Si la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio fue injustificada, la Fiscalía General sólo estará obligada a pagar la indemnización y demás prestaciones a que tenga derecho, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido.
 
+###### Artículo 52.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 52.
 
 El Reglamento y demás disposiciones aplicables establecerán sistemas de estímulos económicos derivados del desempeño y antigüedad de los Fiscales del Ministerio Público, Agentes de Investigación y Peritos.
 
+###### Artículo 53.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 53.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos que estén sujetos a proceso penal, como probables responsables de delitos dolosos o culposos calificados como graves por la legislación penal, serán suspendidos desde que se dicte el auto de vinculación a proceso.
 
+###### ARTÍCULO 54.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### ARTÍCULO 54.
 
 LOS FISCALES DEL MINISTERIO PÚBLICO, AGENTES DE INVESTIGACIÓN Y PERITOS, NO PODRÁN DURANTE EL PERIODO QUE OCUPEN EL PUESTO:
 
@@ -955,10 +955,6 @@ V. Ejercer o desempeñar los demás empleos, cargos, comisiones o actividades qu
 
 Los Fiscales del Ministerio Público deberán excusarse o podrán ser recusados del conocimiento de los asuntos en que intervengan, cuando exista alguna de las causas señaladas en el Código Nacional de Procedimientos Penales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 #### CAPÍTULO II · DE LOS DERECHOS DEL MINISTERIO PÚBLICO, AGENTES DE INVESTIGACIÓN Y PERITOS
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
@@ -966,6 +962,10 @@ Los Fiscales del Ministerio Público deberán excusarse o podrán ser recusados 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 ###### Artículo 56.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos, tendrán los derechos siguientes:
 
@@ -997,21 +997,21 @@ XI. Los demás que establezcan las disposiciones aplicables.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos de designación especial, participarán en los programas de capacitación, actualización y especialización, y gozarán de los derechos a que se refiere este artículo, salvo los contenidos en las fracciones V y X.
 
+#### CAPÍTULO III · DE LAS OBLIGACIONES DE LOS FISCALES DEL MINISTERIO PÚBLICO, AGENTES DE INVESTIGACIÓN Y PERITOS
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-#### CAPÍTULO III · DE LAS OBLIGACIONES DE LOS FISCALES DEL MINISTERIO PÚBLICO, AGENTES DE INVESTIGACIÓN Y PERITOS
 
 ###### Artículo 57.
 
 En el ejercicio de sus funciones, el personal de la Fiscalía General, observará las obligaciones inherentes a su calidad de servidor público y actuarán con la diligencia necesaria para la pronta, completa y debida procuración de justicia.
 
+###### Artículo 58.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 58.
 
 Los Fiscales del Ministerio Público, Agentes de Investigación, Peritos y en lo conducente, los demás servidores públicos de la Fiscalía General tendrán las siguientes obligaciones:
 
@@ -1083,13 +1083,13 @@ XXXII. Las demás que establezcan las disposiciones aplicables.
 
 El incumplimiento a las obligaciones señaladas en esta Ley, la legislación en materia de responsabilidades de los servidores públicos y el Reglamento, darán lugar al procedimiento y a la sanción que corresponda, en términos de las disposiciones que resulten aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 #### CAPÍTULO IV · DE LA RESPONSABILIDAD ADMINISTRATIVA
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 ###### Artículo 59.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 El Órgano Interno de Control, será competente para iniciar, substanciar y resolver los procedimientos de responsabilidad administrativa en los términos previstos en la legislación que en materia de responsabilidad de los servidores públicos en el Estado de Chiapas sea aplicable. En el procedimiento de responsabilidad administrativa, deberán observarse los principios de legalidad, presunción de inocencia, imparcialidad, objetividad, congruencia, exhaustividad, verdad material y respeto a los derechos humanos.
 
@@ -1311,9 +1311,9 @@ XXXI. Las demás que le otorgue la presente Ley, el Reglamento y otras disposici
 
 Las Fiscalías de Materia son órganos ministeriales de la Fiscalía General, encargados de la persecución e investigación de los delitos, así como de temas específicos para consolidar la Institución del Ministerio Público, y tendrán a su cargo las atribuciones precisadas en la Constitución Local, la presente Ley y el Reglamento.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 72.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 Las Fiscalías de Materia dependerán directamente del Fiscal General, y actuarán en todo el territorio del Estado, en coordinación con las Fiscalías de Distrito, y demás unidades u órganos de la Fiscalía General.
 
@@ -1391,10 +1391,6 @@ I. La Agencia de Investigación e Inteligencia Ministerial.
 
 II. La Dirección General de Servicios Periciales.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 ##### SECCIÓN PRIMERA · DE LA AGENCIA DE INVESTIGACIÓN E INTELIGENCIA MINISTERIAL
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
@@ -1403,13 +1399,17 @@ II. La Dirección General de Servicios Periciales.
 
 ###### Artículo 78.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
+
 La Agencia de Investigación e Inteligencia Ministerial, es un órgano Auxiliar Directo del Ministerio Público, a cargo de un Director General que dependerá directamente del Fiscal General y tendrá la obligación de vigilar el cumplimiento de la presente Ley, así como lo establecido en la Ley General del Sistema Nacional de Seguridad Pública, la Ley del Sistema Estatal de Seguridad Pública y demás normatividad aplicable.
 
 Las y los Agentes de Investigación podrán recibir denuncias de hechos que puedan constituir delitos, e informar al Ministerio Público por cualquier medio y de forma inmediata las diligencias practicadas, para que éste instruya las actuaciones y dirija la investigación de los hechos.
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
 ###### Artículo 79.
+
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 Además de las obligaciones contenidas en el artículo anterior, las y los Agentes de Investigación tendrán las obligaciones:
 
@@ -1441,19 +1441,19 @@ XIII. Emitir el informe policial y demás documentos, de conformidad con las dis
 
 XIV. Las demás que determine la presente Ley, su Reglamento, y demás disposiciones de la materia.
 
+###### Artículo 80.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 80.
 
 A efecto de atender eficientemente cada una de las regiones de la Entidad, la Agencia de Investigación e Inteligencia Ministerial, contará con una Comandancia Regional en cada sede distrital.
 
+###### Artículo 81.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 81.
 
 La Agencia de Investigación e Inteligencia Ministerial, deben realizar sus actuaciones apegadas al pleno respeto de los derechos humanos, que son reconocidos por las normas constitucionales y los tratados internacionales suscritos y ratificados por el estado mexicano, absteniéndose en todo momento de aplicar métodos de compulsión o tortura o cualquier otro que ofenda la dignidad de los detenidos, presentados o aprehendidos.
 
@@ -1465,19 +1465,19 @@ De igual modo, se procederá contra el Fiscal del Ministerio Público que ordene
 
 La organización, funcionamiento y atribuciones específicas, así como los protocolos de actuación de las corporaciones que integran la Agencia de Investigación e Inteligencia Ministerial se establecerán en el Reglamento, y demás disposiciones aplicables.
 
+###### Artículo 81 Bis.
+
 (ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
 
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
-
-###### Artículo 81 Bis.
 
 Sin perjuicio de otras sanciones en las cuales pudiesen incurrir, de conformidad con el régimen disciplinario previsto en la Ley General del Sistema Nacional de Seguridad Pública, se podrán aplicar correctivos disciplinarios a los elementos de la Agencia de Investigación e Inteligencia Ministerial, cuando falten a los principios de actuación previstos en la presente ley, su reglamento y demás disposiciones aplicables.
 
 ##### SECCIÓN SEGUNDA · DE LOS SERVICIOS PERICIALES
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 82.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 Los Servicios Periciales, serán proporcionados por la Dirección General de Servicios Periciales durante la investigación y en la persecución de los delitos, encargándose de buscar, obtener, preservar y analizar, conforme a los principios técnico-científicos apropiados, los indicios y elementos de prueba tendentes al esclarecimiento de los hechos y de la probable responsabilidad de los imputados, así como de emitir los dictámenes pertinentes.
 
@@ -1541,9 +1541,9 @@ El titular de la Dirección General de Servicios Periciales podrá habilitar a c
 
 Son órganos auxiliares indirectos del Ministerio Público, las Corporaciones de Seguridad Pública Estatal y Municipal, los Servicios Médicos del Estado y en general, las demás autoridades que prevengan las leyes.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 87.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 En los lugares en donde no haya personal de la Fiscalía General, serán también Auxiliares Indirectos del Ministerio Público los Síndicos Municipales, Agentes Municipales, Jueces Municipales, Jueces de Paz y Conciliación, de Paz y Conciliación Indígena, quienes actuarán con dos testigos de asistencia, debiendo de practicar y remitir las primeras diligencias a la brevedad posible a la Agencia del Ministerio Público más próximo a su jurisdicción.
 
@@ -1575,25 +1575,25 @@ La Unidad de Control y Seguimiento Documental tiene la función de recibir todos
 
 Las atribuciones específicas de la Unidad de Control y Seguimiento Documental, se establecerán en el Reglamento.
 
-(SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
-
 ##### SECCIÓN CUARTA · Se deroga
 
 (SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
 
 ###### Artículo 91.
 
+(SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
+
 Se deroga.
 
 ### TÍTULO NOVENO · DE LOS ÓRGANOS SUSTANTIVOS DE CONTROL INTERNO
-
-(SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
 
 #### CAPÍTULO I · Se deroga
 
 (SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
 
 ###### Artículo 92.
+
+(SE DEROGA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022)
 
 Se deroga.
 

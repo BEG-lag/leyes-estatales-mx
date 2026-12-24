@@ -28,9 +28,9 @@ Los procedimientos de mediación y conciliación estarán a cargo del Centro de 
 
 También podrán proporcionar servicios de mediación y conciliación los Jueces Menores Mixtos, las dependencias del Poder Ejecutivo y las Municipales que lo requieran para la mejor solución de los conflictos que ante ellas se presenten, de acuerdo con sus funciones, las instituciones privadas constituidas para tal efecto y las personas físicas.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 3º.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 Todos los mediadores y conciliadores deberán someterse a la presente Ley y contar con certificación y registro del Centro de Mediación; además de contar con la capacitación que se requiera en materia de violencia y perspectiva de género, independientemente de que presten sus servicios para instituciones públicas o privadas, de conformidad con la presente Ley.
 
@@ -38,9 +38,9 @@ Todos los mediadores y conciliadores deberán someterse a la presente Ley y cont
 
 Podrán someterse a mediación o conciliación los derechos y obligaciones susceptibles de transacción o convenio entre particulares, los que se relacionen con conductas que pudieran constituir delitos perseguibles por querella o en los cuales sea admisible el perdón de la víctima u ofendido para extinguir la acción penal y la facultad de ejecutar penas y/o medidas de seguridad, así como los relativos a la reparación del daño en los demás delitos.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 5º.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 Los procedimientos de mediación y conciliación se sujetarán a los principios de rapidez, neutralidad, imparcialidad, confidencialidad y equidad; serán proporcionados por personas aptas y capacitadas para tal efecto, quienes acreditarán contar con las actitudes idóneas desde la perspectiva de género, para substanciar dichos procedimientos, libres de estereotipos, prejuicios o conceptos de subordinación de un género hacia otro. Además, serán gratuitos cuando se impartan por el Centro de Mediación del Poder Judicial, Juzgados Menores Mixtos, dependencias del Poder Ejecutivo, instancias municipales o universidades.
 
@@ -62,9 +62,9 @@ La conciliación es el procedimiento voluntario en el cual un tercero llamado co
 
 Los mediadores y conciliadores podrán ser oficiales y privados. Oficiales son aquellos que se encuentren adscritos al Centro de Mediación, Juzgados Menores Mixtos, dependencias del Poder Ejecutivo, instancias municipales o universidades. Privados son las personas físicas que hayan sido autorizadas mediante una certificación y registro del Centro de Mediación para desempeñar estas funciones, las cuales podrán realizar en forma individual o como integrantes de una institución de mediación o conciliación privada.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 9º.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 Para ser mediador o conciliador se requiere:
 
@@ -116,9 +116,9 @@ Habiéndose declarado procedente la queja sin haber sido ésta recurrida, o tras
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 La cancelación del registro que se realice antes de la publicación anual de la lista correspondiente, se dará a conocer por el Poder Judicial, mediante publicación en el Periódico Oficial y en los estrados del Supremo Tribunal de Justicia.
 
@@ -126,9 +126,9 @@ La cancelación del registro que se realice antes de la publicación anual de la
 
 La cancelación del registro a un mediador o conciliador, o la negativa de su refrendo, no lo exime de las responsabilidades en que haya incurrido, las cuales, en ningún caso podrán hacerse extensivas al Centro de Mediación o al Poder Judicial del Estado.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 Las instituciones de mediación y conciliación privadas deberán cumplir los siguientes requisitos:
 
@@ -176,9 +176,9 @@ Los mediadores y conciliadores oficiales estarán sujetos a la responsabilidad a
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial estará a cargo de un Director y contará con los mediadores, conciliadores y demás personal de apoyo que se establezca en el Reglamento.
 
@@ -232,17 +232,17 @@ X. Recibir las quejas que se presenten en contra de los mediadores o conciliador
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 25 DE MARZO DE 2013*
 
 El Supremo Tribunal de Justicia del Estado elaborará en la tercera semana del mes de enero de cada año, una lista de los mediadores y conciliadores que hayan sido certificados y registrados o cuyo registro haya sido refrendado por el Director de Mediación y la mandará publicar en el Periódico Oficial.
 
 #### CAPITULO CUARTO · Del Procedimiento ante el Centro de Mediación del Poder Judicial
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 La mediación y conciliación ante el Centro de Mediación del Poder Judicial, podrá iniciarse a petición de parte interesada con capacidad para obligarse, mediante solicitud verbal o escrita. En el primer caso, se llenarán los formatos de control interno establecidos para ello.
 
@@ -296,9 +296,9 @@ Posteriores a la inicial, se llevarán a cabo las sesiones necesarias, de acuerd
 
 Cuando los mediados lleguen a la solución de la controversia, de acuerdo con las características de la misma, podrán optar por un compromiso de cumplir los acuerdos alcanzados, sin sujetarlo a formalidad alguna, o por la elaboración de un convenio escrito.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 El mediador auxiliará a los mediados en la elaboración del convenio al que llegaren, cuidando siempre que no se afecten intereses de orden público y que prevalezca la igualdad sustantiva entre las partes.
 
@@ -320,9 +320,9 @@ La suspensión a que se refiere este artículo sólo podrá concederse en una oc
 
 El procedimiento de mediación o conciliación no interrumpe los términos de prescripción y caducidad respecto de los derechos y obligaciones que sean materia del mismo, a menos que así lo señale expresamente la legislación aplicable a la materia de que se trate.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2008*
 
 Los convenios celebrados para poner fin a un procedimiento de mediación o conciliación, tendrán carácter de títulos ejecutivos civiles y serán obligatorios para las partes mediadas, quienes estarán vinculadas a su cumplimiento.
 
@@ -334,23 +334,23 @@ Tampoco podrá considerarse como reparación del daño, el apoyo psicoemocional 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
-
 #### CAPITULO SEXTO · De la Justicia Restaurativa
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 33.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Por mecanismos de justicia restaurativa, se entenderá todo procedimiento no jurisdiccional al cual pueden recurrir las partes en búsqueda de una solución acordada para poner fin a su controversia, mediante la utilización de técnicas o instrumentos específicos aplicados por especialistas.
 
 El pacto entre la víctima u ofendido y el imputado, tiene como finalidad la solución del conflicto, ya se refiera a la reparación, restitución o resarcimiento del daño y/o perjuicios ocasionados por el delito. Así mismo, se extenderá a la realización o abstención de determinada conducta, prestación de servicio a la propia víctima u ofendido o a la comunidad, e incluso el pedimento de una disculpa o del perdón, mediante cualquier mecanismo idóneo para concluir el procedimiento.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 La justicia restaurativa se regirá por los principios rectores que a continuación se definen:
 
@@ -370,33 +370,33 @@ VII.- Honestidad: Los Intervinientes y el Facilitador deberán conducir su parti
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 35.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten servicios alternativos de solución de conflictos, podrán conocer de aquellos asuntos que puedan resolverse mediante acuerdos reparatorios o suspensión condicional del procedimiento a que se refiere el Código de Procedimientos Penales para el Estado de Aguascalientes.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 36.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten medios alternativos de solución de conflictos, intervendrán en aquellos asuntos en que el Ministerio Público o Juez haya ordenado la intervención de un especialista en mediación o conciliación con la finalidad de resolver el conflicto buscando un resultado restaurativo, para lo cual remitirá los antecedentes del caso.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 37.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Recibida la solicitud, se turnará a quien corresponda para que califique el conflicto, lo turne al especialista correspondiente que se ocupará del asunto, quien invitará a la víctima u ofendido y al imputado a una sesión que puede ser conjunta, o separada, que tendrá como finalidad clarificar el procedimiento y los efectos del mismo, para que una vez que hayan manifestado su voluntad de participar, puedan iniciar la búsqueda de acuerdos que permitan la elaboración del convenio.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Si la víctima u ofendido no desea participar o decide no continuar con el procedimiento, se levantará el acta respectiva, se archivará el expediente y se informará a la autoridad que haya remitido el asunto, dejando a salvo los derechos de las partes, a fin de que los hagan valer conforme a derecho. Lo mismo ocurrirá si el imputado se niega a participar o decide no continuar con el procedimiento de justicia restaurativa.
 
@@ -404,9 +404,9 @@ Se entiende que hay negativa a someterse a la justicia restaurativa, cuando la v
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 En los casos que sea procedente, el especialista se encargará de realizar las sesiones necesarias según amerite el caso, para que las partes puedan construir el convenio que resuelva la controversia.
 
@@ -414,57 +414,57 @@ Las fechas, horarios y duración de las sesiones serán acordadas por las partes
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Los especialistas podrán solicitar en cualquier momento el auxilio de un asesor en psicología para que atienda el caso, cuando el conflicto emotivo impida llegar a un acuerdo, o para que sirva de especialista adjunto, a fin de facilitar la comunicación entre las partes.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten medios alternativos de solución de conflictos, están obligados a remitir a la autoridad que haya turnado el caso, y a las partes que intervinieron, un tanto del convenio celebrado.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El especialista deberá registrar de un modo fidedigno o por escrito el convenio en el que se establezcan las obligaciones que se contraen, entre las cuales estarán, la reparación, restitución o resarcimiento del daño y/o perjuicios ocasionados por el hecho punible.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 43.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Los convenios que hayan sido resultado de la aplicación de mecanismos alternativos de solución de controversia en materia penal en los cuales se establezcan obligaciones a futuro a cargo del imputado para cumplir con la reparación, restitución o resarcimiento del daño y/o perjuicios ocasionados a la víctima u ofendido, deberán ser sometidos a supervisión judicial.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 44.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 La supervisión judicial de los mecanismos alternativos de solución de controversias, tendrá como finalidad verificar que se trata de derechos susceptibles de someterse a dichos mecanismos y que se cubra la reparación del daño.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 45.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 La supervisión judicial estará a cargo del Juez encargado de la etapa en que se emita el convenio, para lo cual el Centro Estatal deberá remitir dentro de los dos días siguientes a la celebración del convenio respectivo, un ejemplar del mismo al Juez, quien implementará todas las medidas necesarias para verificar el cumplimiento o incumplimiento de los acuerdos tomados.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2013*
-
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 En caso de que el Juez advierta que el convenio sujeto a supervisión judicial no se ha cumplido en los plazos establecidos, se procederá en los términos de lo dispuesto por el Código de Procedimientos Penales para el Estado de Aguascalientes. En caso de que los acuerdos celebrados se cumplan, se procederá a decretar el sobreseimiento en términos del mismo Código de Procedimientos Penales para el Estado de Aguascalientes.
 

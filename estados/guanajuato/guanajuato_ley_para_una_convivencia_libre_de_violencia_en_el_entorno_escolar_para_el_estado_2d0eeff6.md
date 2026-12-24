@@ -43,9 +43,9 @@ VI. Establecer mecanismos de participación y seguimiento en el diseño e instru
 
 Para lograr estos fines a los que se refiere la presente Ley, se implementará el modelo para la prevención, atención y erradicación de la violencia escolar elaborado por el Consejo Estatal para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, en los términos que dispone esa ley.
 
-*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Glosario
 
@@ -171,9 +171,9 @@ Deber de protección de las autoridades
 
 Las autoridades, en el ámbito de su competencia, deberán adoptar las medidas que garanticen a las personas integrantes de la Comunidad Educativa la protección y el cuidado necesarios para preservar su integridad física, psicológica y social, sobre la base del respeto a su dignidad.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 9 bis.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2020*
 
 Medidas de protección reforzada
 
@@ -185,9 +185,9 @@ Deber de difusión
 
 Las autoridades, en el ámbito de su competencia, desarrollarán e impulsarán campañas de difusión que transmitan la importancia de una convivencia armónica y libre de violencia en los ámbitos familiar, escolar, comunitario y social.
 
-*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Deber de denunciar
 
@@ -443,9 +443,9 @@ Colaboración de padres de familia y tutores
 
 Los padres de familia, tutores o quienes ejercen la guarda o custodia de los alumnos, sin menoscabo de los derechos establecidos en otras disposiciones legales, estarán obligados a colaborar con las autoridades, a fin de alcanzar con ello, los objetivos contemplados en la presente Ley.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 29-1.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Acciones preventivas
 
@@ -549,13 +549,13 @@ Seguimiento del Órgano Escolar
 
 El organismo escolar deberá presentar y dar seguimiento a las denuncias de casos de violencia en el entorno escolar por conducto del director o responsable de la escuela. Asimismo, dará seguimiento a las acciones que las autoridades educativas emprendan dentro del entorno escolar en materia de prevención de la violencia escolar.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 3 DE NOVIEMBRE DE 2017*
-
 #### CAPÍTULO V · PROTOCOLOS
 
-*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE NOVIEMBRE DE 2017*
 
 ###### Artículo 37.
+
+*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Los Protocolos
 
@@ -581,9 +581,9 @@ VI. El tratamiento e integración a la Comunidad Educativa.
 
 Objetivos del Protocolo
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 3 DE NOVIEMBRE DE 2017*
 
 Los protocolos tienen como objetivos.
 
@@ -677,17 +677,17 @@ P.O. 3 DE NOVIEMBRE DE 2017)
 
 #### CAPÍTULO VI · FOMENTO A LA CULTURA DE LA PAZ EN EL ENTORNO ESCOLAR
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 45.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Fomento a la Cultura de la Paz
 
 El Órgano Estatal para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, integrará un capítulo para el Fomento a la Cultura de la Paz en el Entorno Escolar, dentro del modelo para la prevención, atención y erradicación de la violencia escolar, basado en el desarrollo de habilidades socio-emocionales y la prevención de conflictos interpersonales, a través de los cuales se presentarán actividades orientadas al fomento a la cultura de la paz.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Información y capacitación
 
@@ -695,9 +695,9 @@ Se establecerán y ofrecerán instrumentos de información y capacitación a los
 
 Se promoverán acciones para eliminar la discriminación e impulsar la resolución pacífica de conflictos, a través del desarrollo e implementación de estrategias de educación y sensibilización de la Comunidad Educativa para promover la cultura de la paz.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 47.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Convenios de colaboración
 
@@ -705,9 +705,9 @@ La Secretaría podrá celebrar convenios de colaboración a efecto de desarrolla
 
 Para la ejecución de los convenios a que se refiere el párrafo anterior, la Secretaría podrá coordinarse con las dependencias y entidades de la Administración Pública Estatal cuyas funciones incidan en la prevención social de la violencia en el entorno escolar y el fomento de la cultura de la paz.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 48.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Campañas de prevención social
 
@@ -717,9 +717,9 @@ I. La prevención y erradicación de prácticas de hostigamiento, intimidación,
 
 II. Prácticas innovadoras para el fomento a la cultura de la paz a través de mecanismos que concienticen a la Comunidad Educativa orientados a la modificación de sus conductas en beneficio de la sociedad.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 49.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Contenido de las campañas de prevención social
 
@@ -731,9 +731,9 @@ P.O. 3 DE NOVIEMBRE DE 2017)
 
 #### CAPÍTULO VII · RESPONSABILIDADES
 
-*REFORMADO Y REUBICADO [N. DE E. ANTES ARTÍCULO 45], P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 50.
+
+*REFORMADO Y REUBICADO [N. DE E. ANTES ARTÍCULO 45], P.O. 3 DE NOVIEMBRE DE 2017*
 
 Responsabilidad e incorporación
 
@@ -741,9 +741,9 @@ Los miembros de la Comunidad Educativa que incurran en violencia escolar serán 
 
 De igual manera, los padres, tutores o quienes ejerzan la patria potestad deberán participar en la estrategia de atención que se establezca para el caso específico. En caso de existir negativa o falta de atención, la misma se hará del conocimiento a las autoridades competentes.
 
-*REFORMADO Y REUBICADO [N. DE E. ANTES ARTÍCULO 46], P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 51.
+
+*REFORMADO Y REUBICADO [N. DE E. ANTES ARTÍCULO 46], P.O. 3 DE NOVIEMBRE DE 2017*
 
 Responsabilidad administrativa
 
@@ -757,9 +757,9 @@ Responsabilidad de particulares
 
 Los particulares que infrinjan las disposiciones de esta Ley, se harán acreedores a las sanciones previstas en las leyes que resulten aplicables a la conducta.
 
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 53.
+
+*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2017*
 
 Talleres de capacitación
 

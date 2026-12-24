@@ -27,9 +27,9 @@ Son sujetos de la presente Ley, las personas físicas o morales que instalen est
 
 Los sujetos de la presente Ley deberán contar con el permiso correspondiente, de conformidad con lo establecido en la presente Ley.
 
-*Reforma publicada mediante P.O. número 006 de fecha 01 de enero de 2025*
-
 ###### Artículo 3.
+
+*Reforma publicada mediante P.O. número 006 de fecha 01 de enero de 2025*
 
 La interpretación y aplicación de las disposiciones contenidas en esta Ley, corresponde a la Secretaría de Finanzas.
 

@@ -147,9 +147,9 @@ Cuando se reproduzcan total o parcialmente materiales periodísticos de otros me
 
 #### CAPÍTULO VI · De las Sanciones
 
-*Reforma publicada mediante decreto 039 en el P.O. 152 de fecha 27 de noviembre de 2014*
-
 ###### Artículo 21.
+
+*Reforma publicada mediante decreto 039 en el P.O. 152 de fecha 27 de noviembre de 2014*
 
 El Fiscal del Ministerio Público o la autoridad judicial del fuero común no podrán, en ningún caso, citar a los periodistas ni a los colaboradores periodísticos como testigos con el propósito de que revelen sus fuentes de información, de conformidad con lo dispuesto en el Código de Procedimientos Penales aplicable.
 
@@ -157,9 +157,9 @@ El Fiscal del Ministerio Público o la autoridad judicial del fuero común no po
 
 El servidor público que contravenga lo dispuesto en esta Ley, será sancionado de conformidad a lo dispuesto por la Ley de Responsabilidades de los Servidores Públicos del Estado de Chiapas y por el Código Penal para el Estado de Chiapas.
 
-*Reforma publicada mediante decreto 039 en el P.O. 152 de fecha 27 de noviembre de 2014*
-
 ###### Artículo 23.
+
+*Reforma publicada mediante decreto 039 en el P.O. 152 de fecha 27 de noviembre de 2014*
 
 Los periodistas y colaboradores periodísticos solo estarán obligados a revelar la identidad de la fuente en los términos señalados por los artículos 195 Bis del Código de Procedimientos Penales para el Estado de Chiapas de 1938, 413 del Código de Procedimientos Penales para el Estado de Chiapas de corte acusatorio y oral, y 362 del Código Nacional de Procedimientos Penales.
 

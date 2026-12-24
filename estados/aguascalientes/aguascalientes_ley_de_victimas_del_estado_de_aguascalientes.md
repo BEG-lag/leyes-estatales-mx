@@ -22,9 +22,9 @@ numbering_gaps:
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2023*
-
 ###### Artículo 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2023*
 
 La presente Ley es de orden público, interés social y de observancia general en el Estado de Aguascalientes, en términos de lo dispuesto por los artículos 1° párrafo tercero, 17 y 20 de la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales celebrados en materia de Derechos Humanos y ratificados por el Estado Mexicano, de la Constitución Política del Estado de Aguascalientes, la Ley General de Victimas y demás legislación aplicable en la materia, aplicando siempre la que más favorezca a las personas víctimas.
 
@@ -1516,15 +1516,15 @@ Si las autoridades obligadas por esta Ley no pudieran hacer efectiva, total o pa
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 3 DE JULIO DE 2023*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2023*
 
 Las personas servidoras públicas del Estado de Aguascalientes, sus poderes públicos, sus dependencias, organismos constitucionales autónomos y sus Municipios competentes en la materia, prestarán sus servicios bajo los criterios y principios establecidos en la presente Ley, además de los de disciplina, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, integridad, rendición de cuentas, eficacia y eficiencia. En el ámbito de sus respectivas competencias, realizaran las acciones necesarias para brindar atención inmediata, preservar la vida e integridad de las víctimas, como principal objetivo en sus actuaciones.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2023*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2023*
 
 Las personas servidoras públicas que incumplan con lo previsto en la presente Ley, serán sancionadas de conformidad con la normatividad vigente en materia de responsabilidades administrativas, civiles o penales aplicables.
 

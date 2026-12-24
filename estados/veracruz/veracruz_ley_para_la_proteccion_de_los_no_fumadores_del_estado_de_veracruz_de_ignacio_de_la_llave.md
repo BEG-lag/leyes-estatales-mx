@@ -429,9 +429,9 @@ II. De mil hasta cuatro mil veces la Unidad de Medida y Actualización vigente, 
 
 III. De cuatro mil hasta diez mil veces la Unidad de Medida y Actualización vigente, por el incumplimiento de lo previsto en el artículo 30 de esta Ley.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 47.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa de hasta cien veces la Unidad de Medida y Actualización vigente, atendiendo las reglas de calificación que se establecen en el artículo 45 de esta Ley.
 

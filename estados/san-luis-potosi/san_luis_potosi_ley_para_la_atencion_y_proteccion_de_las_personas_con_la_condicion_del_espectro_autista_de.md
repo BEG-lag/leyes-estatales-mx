@@ -93,9 +93,9 @@ XXV. Transversalidad: diversas formas de coordinación no jerárquica utilizadas
 
 Corresponde a las autoridades en materia de su competencia, asegurar el respeto y ejercicio de los derechos que les asisten a las personas con la condición del espectro autista.
 
-*REFORMADO P.O. 03 DICIEMBRE 2026*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO P.O. 03 DICIEMBRE 2026*
 
 Las autoridades estatales y municipales en el ámbito de su competencia, con el objeto de dar cumplimiento a la presente Ley, deberán implementar de manera progresiva las políticas y acciones correspondientes conforme a los programas aplicables y con perspectiva de género, de derechos humanos, de interseccionalidad e interculturalidad.
 
@@ -103,9 +103,9 @@ Las autoridades estatales y municipales en el ámbito de su competencia, con el 
 
 Los principios y derechos fundamentales que deberán contener las políticas públicas en materia del espectro autista, serán los contenidos en la Ley General para la atención y protección a personas con la condición del espectro autista.
 
-*REFORMADO P.O. 03 DICIEMBRE 2026*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO P.O. 03 DICIEMBRE 2026*
 
 Para el cumplimiento de lo dispuesto en esta Ley, las dependencias y entidades de la administración pública estatal y municipal, formularán, respecto de los asuntos de su competencia, las propuestas de programas, objetivos, metas, estrategias y acciones con perspectiva de género, de derechos humanos, de interseccionalidad e interculturalidad, así como sus previsiones presupuestarias.
 
@@ -131,9 +131,9 @@ VIII. El Código Civil del Estado de San Luis Potosí.
 
 #### CAPÍTULO II · De la Coordinación Interinstitucional
 
-*REFORMADO P.O. 03 DICIEMBRE 2026*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO P.O. 03 DICIEMBRE 2026*
 
 El Estado cuenta con una Coordinación Interinstitucional, conformada por diversas instituciones de la administración pública. Esta Coordinación tiene como objetivo aglutinar y garantizar la ejecución de los programas en materia de atención a las personas con la condición del espectro autista que se realice de forma coordinada y con perspectiva de género, de derechos humanos, de interseccionalidad e interculturalidad. Los acuerdos adoptados en el seno de la coordinación serán obligatorios, por lo que las autoridades deberán cumplirlos a fin de lograr los objetivos de la presente Ley.
 
@@ -165,11 +165,11 @@ h) La Universidad Autónoma de San Luis Potosí.
 
 i) El Sistema para el Desarrollo Integral de la Familia del Estado.
 
+###### ARTÍCULO 10 BIS.
+
 *PÁRRAFO DEROGADO P.O. 24 DE NOVIEMBRE DE 2026*
 
 *ADICIONADO P.O. 24 DE NOVIEMBRE DE 2026*
-
-###### ARTÍCULO 10 BIS.
 
 Se crea el Consejo Consultivo Auxiliar en materia de Personas con la Condición del Espectro Autista del Estado de San Luis Potosí, el cual será un órgano auxiliar de la Coordinación, y estará conformado por cuando menos ocho representantes de organizaciones de la sociedad civil o de personas con la condición del espectro autista, los cuales serán integrados por la Coordinación a través de una convocatoria abierta.
 
@@ -185,9 +185,9 @@ La convocatoria a las sesiones deberá hacerse con cuando menos una semana de an
 
 El Consejo mantendrá una constante comunicación con la Coordinación a través de su presidencia, a fin de coadyuvar con el mismo como órgano auxiliar, y ejercer las facultades que le otorga esta ley.
 
-*ADICIONADO P.O. 24 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 10 TER.
+
+*ADICIONADO P.O. 24 DE NOVIEMBRE DE 2026*
 
 El Consejo Consultivo Auxiliar tendrá las siguientes facultades:
 
@@ -317,9 +317,9 @@ III. Tercer nivel: son acciones direccionadas a las personas con la condición d
 
 IV. Cuarto nivel: son acciones que tienen la finalidad de atender a las personas con el espectro de la condición autista, y que presenten incapacidad física o mental irreversible, que ameritan tratamiento médico o psicológico de ámbito médico hospitalario. La atención en éste se dará a través de centros especializados que formen parte del sistema de salud.
 
-*REFORMADO P.O. 03 DICIEMBRE 2026*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 03 DICIEMBRE 2026*
 
 Los servicios que garantizan los derechos de las personas con la condición del espectro autista, deben ser acordes con estos, con perspectiva de género, de derechos humanos, de interseccionalidad e interculturalidad y con las necesidades que se generen.
 

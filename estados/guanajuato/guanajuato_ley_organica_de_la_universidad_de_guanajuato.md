@@ -741,19 +741,19 @@ VII. Proponer al Consejo General Universitario sobre la enajenación, arrendamie
 
 VIII. Las demás que se le asignen en la presente Ley, sus reglamentos y las disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2016*
-
 #### CAPÍTULO II · ÓRGANO INTERNO DE CONTROL DE LA UNIVERSIDAD
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2016*
 
 ###### Artículo 60.
 
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
+
 La Universidad contará con un Órgano Interno de Control con autonomía técnica y de gestión que tendrá a su cargo la fiscalización de los ingresos y egresos de la misma.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 60 Bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El Órgano Interno de Control de la Universidad será responsable del control, evaluación y desarrollo administrativo de la Universidad, así como de la prevención de conductas constitutivas de responsabilidad administrativa y, en su caso, de la aplicación del derecho disciplinario; por lo cual, le competen las siguientes atribuciones:
 
@@ -787,9 +787,9 @@ XIV. Recibir y dar seguimiento a las sugerencias, quejas y denuncias ciudadanas,
 
 XV. Las demás que establezcan otras disposiciones legales.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 Para ocupar la titularidad del Órgano Interno de Control de la Universidad se requiere:
 
@@ -805,9 +805,9 @@ V. Gozar de buena reputación y no haber sido condenado por delito intencional q
 
 VI. No ser o haber sido dirigente de partido político o asociación política a nivel nacional, estatal o municipal o candidato a puesto de elección popular, ni ministro de ningún culto religioso, en los cinco años anteriores a su designación.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61 Bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 Quien detente la titularidad del Órgano Interno de Control de la Universidad durará en su cargo un periodo de cinco años, sin posibilidad de reelección.
 
@@ -815,15 +815,15 @@ La designación del titular del Órgano Interno de Control se hará mediante la 
 
 Dicha consulta deberá ser emitida con sesenta días hábiles de anticipación al vencimiento del periodo en el cual se desempeñe el titular del órgano de control.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61 Ter.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 En caso de falta absoluta, renuncia o remoción del titular del Órgano Interno de Control, se procederá de conformidad con el artículo 61 Bis de esta ley.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61 Quáter.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 Quien detente la titularidad del Órgano Interno de Control, durante el ejercicio de su cargo, no podrá:
 
@@ -833,9 +833,9 @@ I. Desempeñar otro empleo, cargo o comisión, excepto las actividades docentes;
 
 II. Hacer del conocimiento de terceros o difundir de cualquier forma, la información confidencial o reservada que tenga bajo su custodia, la que sólo deberá utilizarse para los fines de control interno.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61 Quinquies.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 Son causas graves de remoción del titular del Órgano Interno de Control:
 
@@ -855,9 +855,9 @@ Ante la actualización de alguna de las causales previstas en el presente artíc
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2016*
 
 El Consejo General Universitario, con base a lo establecido en la Ley de la materia, incluirá en el Estatuto Orgánico un apartado sobre la responsabilidad del personal administrativo de la Universidad, el cual contendrá sus obligaciones específicas. El órgano interno de control de la Universidad será la (sic) responsable de tramitar el procedimiento y, en su caso, aplicar las sanciones correspondientes.
 

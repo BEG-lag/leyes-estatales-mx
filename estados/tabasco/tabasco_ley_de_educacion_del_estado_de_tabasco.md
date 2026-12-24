@@ -33,9 +33,9 @@ La educación es medio fundamental para adquirir, transmitir y acrecentar la cul
 
 La aplicación y vigilancia del cumplimiento de la presente Ley compete a las autoridades educativas estatal y municipales, en los términos que la propia Ley establezca.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 4.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Todo individuo tiene derecho a recibir educación de calidad y por lo tanto, todos los habitantes de la entidad tienen las mismas oportunidades de acceso, permanencia y promoción en el sistema educativo estatal, con sólo satisfacer los requisitos que establezcan las disposiciones aplicables.
 
@@ -43,19 +43,19 @@ Todo individuo tiene derecho a recibir educación de calidad y por lo tanto, tod
 
 En el sistema educativo estatal deberá asegurarse la participación activa de todos los involucrados en el proceso educativo, con sentido de responsabilidad social, privilegiando la participación de los educandos, padres de familias y docentes, para alcanzar los fines a que se refiere el artículo 9 de esta Ley.
 
+###### Artículo 5.
+
 *Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. Spto. Extraordinario No. 87 14-Nov-2013*
 
 *Reformado P.O. 6962 Spto. E 27-Mayo-2009*
 
-###### Artículo 5.
-
 El Estado está obligado a prestar servicios de calidad que garanticen el máximo logro de aprendizaje de los educandos, para que toda la población de la entidad pueda cursar la educación preescolar, la primaria, la secundaria y la media superior; así como la especial destinada a individuos con alguna discapacidad, transitoria o permanente. Dichos servicios se ofrecerán en el marco del federalismo y la concurrencia previstos en la Constitución Política de los Estados Unidos Mexicanos, las leyes generales correspondientes y conforme a la distribución de la función social educativa establecida en la presente Ley. Asimismo, está obligado a regular, supervisar y sancionar el proceso de educación inicial y cuidados infantiles, de acuerdo a las leyes específicas en esa materia.
 
-*Reformado P.O. Spto. Extraordinario No. 87 14-Nov-2013*
-
 ###### Artículo 6.
+
+*Reformado P.O. Spto. Extraordinario No. 87 14-Nov-2013*
 
 Todos los habitantes de la entidad deben cursar la educación preescolar, la primaria, la secundaria y la media superior, como mínimo.
 
@@ -67,9 +67,9 @@ Es obligación de los padres o tutores radicados en Tabasco, hacer que sus hijos
 
 La educación que impartan el Estado, los Municipios y los organismos descentralizados será laica y, por lo tanto, ajena a cualquier doctrina religiosa.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 8.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación que imparta el Estado será gratuita. Las donaciones y/o cuotas voluntarias destinadas a la educación en ningún caso se entenderán como contraprestaciones por el servicio educativo. Las autoridades educativas en el Estado establecerán, en el ámbito de su competencia, los mecanismos para la regulación, destino, correcta aplicación, vigilancia y transparencia, de las donaciones y/o cuotas voluntarias.
 
@@ -77,9 +77,9 @@ Queda prohibido el cobro de cualquier concepto que impida o condicione la presta
 
 En ningún caso se podrán condicionar la inscripción, el acceso a la escuela, la aplicación de evaluaciones o exámenes, la entrega de documentación a los educandos o afectar en cualquier sentido la igualdad en el trato a los alumnos al pago de contraprestación alguna.
 
-*Adicionado P.O. 8770 Spto. H 23-Sep-2026*
-
 ###### Artículo 8 Bis.
+
+*Adicionado P.O. 8770 Spto. H 23-Sep-2026*
 
 La educación que impartan el Estado, los municipios, los organismos descentralizados y los particulares con autorización o con reconocimiento de validez oficial de estudios, será inclusiva, con perspectiva de género y de derechos humanos, eliminando toda forma de discriminación, exclusión y violencias, así como las demás condiciones estructurales que puedan implicar barreras para el aprendizaje y la participación, por lo que:
 
@@ -89,9 +89,9 @@ b) Eliminará las distintas barreras al aprendizaje y a la participación que en
 
 c) Proveerá de los recursos técnicos-pedagógicos y materiales necesarios para los servicios educativos, y d) Establecerá la educación especial disponible para todos los tipos, niveles, modalidades y opciones educativas, la cual se proporcionará en condiciones necesarias, a partir de la decisión y previa valoración por parte de los educandos, madres y padres de familia o tutores, personal docente y, en su caso, por una condición de salud.
 
-*Reformado P.O. 7232 Spto. Y 28-Dic-2011*
-
 ###### Artículo 9.
+
+*Reformado P.O. 7232 Spto. Y 28-Dic-2011*
 
 La educación que impartan el Estado y los municipios, los organismos descentralizados y los particulares, con autorización o con reconocimiento de validez oficial de estudios, tendrá, además de los fines establecidos por el párrafo segundo del Artículo 3º de la Constitución Política de los Estados Unidos Mexicanos, los siguientes:
 
@@ -173,9 +173,9 @@ XXI.- Fomentar el hábito de la lectura entre los tabasqueños.
 
 XXII.- Fomentar y promover en los educandos de los niveles básico, medio superior y superior, el respeto por los derechos de las mujeres y la enseñanza de la igualdad de género.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 10.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 El criterio que orientará a la educación que proporcionen el Estado, los municipios y los organismos descentralizados; así como a toda la educación preescolar, primaria, secundaria, media superior, normal y demás para la formación de maestros de educación básica, que impartan los particulares, se basará en los resultados del progreso científico; luchará contra la ignorancia y sus causas y efectos, las servidumbres, los fanatismos, los prejuicios, la formación de estereotipos, la discriminación y la violencia, especialmente la que se ejerce contra las mujeres y los niños; debiendo implementarse mediante políticas públicas transversales en los órdenes de gobierno estatal y municipal; además:
 
@@ -215,9 +215,9 @@ La educación que se ofrezca en el Estado en todos sus tipos y modalidades, debe
 
 #### Capítulo II · DEBERES Y ATRIBUCIONES DE LAS AUTORIDADES EN MATERIA EDUCATIVA
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 14.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -237,9 +237,9 @@ VII.- Instituto Nacional para la Evaluación de la Educación, al organismo cons
 
 VIII. Servicio Profesional Docente, a la institución establecida por la Constitución Política de los Estados Unidos Mexicanos y la Ley General por la cual se rige dicho Servicio.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 15.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 En el marco del federalismo y la distribución de competencias y facultades concurrentes, es obligación del Estado de Tabasco cumplir y hacer cumplir las disposiciones conducentes de la Ley General de Educación, la Ley General del Servicio Profesional Docente y la Ley del Instituto Nacional para la Evaluación de la Educación.
 
@@ -323,9 +323,9 @@ XVIII.- Participar con la autoridad educativa federal en la operación de los me
 
 XIX.- Las demás que establezcan la Ley General de Educación, esta Ley y otros ordenamientos legales aplicables.
 
-*Reformado P.O. 8304 Spto. D 06-Abril-2022*
-
 ###### Artículo 17.
+
+*Reformado P.O. 8304 Spto. D 06-Abril-2022*
 
 Adicionalmente a lo establecido en el Artículo anterior, corresponden a la autoridad educativa estatal, de manera concurrente con la autoridad educativa federal los siguientes deberes y atribuciones:
 
@@ -421,9 +421,9 @@ XXIII.- Las demás que con tal carácter establezcan la Ley General de Educació
 
 La autoridad educativa estatal celebrará convenios con las autoridades educativas federales o municipales, para coordinar o unificar las actividades a que se refiere esta Ley, con excepción de aquellas que, con carácter exclusivo, les confieren los artículos 12 y 13 de la Ley General de Educación.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 18.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las autoridades educativas estatales y municipales, en sus ámbitos de competencia, con base en lo establecido en la Ley General del Servicio Profesional Docente y demás normatividad aplicable, formarán parte del sistema nacional de formación, actualización, capacitación y superación profesional para docentes. Este sistema tendrá las finalidades siguientes:
 
@@ -483,13 +483,13 @@ Las autoridades educativas municipales podrán celebrar convenios con el Ejecuti
 
 Las autoridades educativas estatal y municipales, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Sistema Educativo Estatal y formular recomendaciones para apoyar la función social educativa. Estas reuniones serán presididas por la Secretaría de Educación.
 
+###### Artículo 22-A.
+
 *Reformado P.O. Extraordinario 175 21-Agosto-2020*
 
 *Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Adicionado P.O. 6903 Spto. D 1-nov-2008*
-
-###### Artículo 22-A.
 
 La Secretaría de Educación en coordinación con la Secretaría de Salud de Tabasco y el Sistema para el Desarrollo Integral de la Familia de Tabasco, de conformidad con sus respectivas competencias, para asegurar el debido cumplimiento de los lineamientos emitidos por la Secretaría de Educación Pública, a los cuales se encuentran sujetos el expendio, la distribución y la elaboración de los alimentos y bebidas preparados y procesados, en los planteles del Sistema Estatal de Educación y en los incorporados al mismo, realizarán las acciones siguientes:
 
@@ -557,9 +557,9 @@ XII.- El Sistema de Información y Gestión Educativa.
 
 Para los efectos de esta Ley y demás ordenamientos que regulan al sistema educativo estatal, se entenderán como sinónimos los conceptos de: educador, docente, profesor y maestro.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 24.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El docente es el profesional en la Educación Básica y Media Superior que asume ante el Estado y la sociedad la responsabilidad del aprendizaje de los alumnos en la Escuela y, en consecuencia, es responsable del proceso de enseñanza aprendizaje, promotor, coordinador, facilitador, investigador y agente directo del proceso educativo. Las autoridades educativas proporcionarán los medios que le permitan realizar una función óptima y eficaz contribuyendo a su constante desarrollo profesional.
 
@@ -571,9 +571,9 @@ Las autoridades educativas otorgarán reconocimientos, distinciones, estímulos 
 
 El otorgamiento de los reconocimientos, distinciones, estímulos y recompensas que se concedan al personal docente en instituciones establecidas por el Estado en educación básica y media superior, se realizará conforme a lo dispuesto en la Ley General del Servicio Profesional Docente.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 25.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Para ejercer la docencia en instituciones establecidas por el Estado, los docentes deberán satisfacer los requisitos que, en su caso, señalen las autoridades competentes; para ejercer la docencia en la educación básica y media superior, deberán observar lo dispuesto por la Ley General del Servicio Profesional Docente y por esta Ley.
 
@@ -593,9 +593,9 @@ Para garantizar la calidad de la educación obligatoria brindada por los particu
 
 En el caso de los maestros de educación indígena que no tengan licenciatura como nivel mínimo de formación, deberán participar en los programas de capacitación que diseñe la autoridad educativa y certificar su bilingüismo en la lengua indígena que corresponda y el español.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 26.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 El personal docente que aspire a prestar sus servicios en la Secretaría de Educación se someterá a los concursos de oposición que procedan, para acreditar su preparación académica y pedagógica en el ejercicio de las funciones que desempeñará, de conformidad con el reglamento respectivo; en el caso de la educación básica y la media superior, se estará a lo establecido en la Ley General del Servicio Profesional Docente y en este ordenamiento.
 
@@ -615,9 +615,9 @@ El Estado podrá celebrar con los patrones, convenios para el cumplimiento de la
 
 #### Capítulo IV · | DE LA EQUIDAD EN LA EDUCACIÓN
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 29.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las autoridades educativas estatal y municipales tomarán las medidas procedentes que garanticen al individuo el pleno derecho a la Educación de Calidad, una mayor equidad educativa e igualdad de oportunidades de acceso, permanencia y promoción en los servicios educativos.
 
@@ -699,9 +699,9 @@ XVIII.-Establecer, de forma paulatina y conforme a la suficiencia presupuestal, 
 
 Las autoridades educativas estatal y municipales se coordinarán con las instituciones afines al propósito educativo, para llevar a cabo programas asistenciales, campañas de salud, ayuda alimenticia y demás medidas que consideren necesarias para disminuir el efecto que las inequidades sociales provocan en la igualdad de acceso y permanencia en los servicios educativos.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 31.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Gobierno del Estado podrá celebrar convenios con la Federación, los Municipios, los sectores social y privado, para crear, desarrollar y financiar programas compensatorios, que tiendan a reducir y superar el rezago educativo en algunas localidades de la entidad.
 
@@ -721,9 +721,9 @@ En la realización de programas que contribuyan al cumplimiento de la equidad en
 
 #### Capítulo V · DE LA PLANEACIÓN, SUPERVISIÓN Y EVALUACIÓN DEL SISTEMA EDUCATIVO
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 35.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 Corresponde a la autoridad educativa estatal, en el ámbito de su competencia, la planeación, la supervisión y la evaluación del Sistema Educativo Estatal.
 
@@ -759,9 +759,9 @@ La autoridad educativa estatal decidirá la atención a la demanda escolar emerg
 
 ##### Sección 2 · DE LA SUPERVISIÓN
 
-*Reformado P.O. 6962 Spto. E 27-Mayo-2009*
-
 ###### Artículo 40.
+
+*Reformado P.O. 6962 Spto. E 27-Mayo-2009*
 
 Corresponde a la autoridad educativa estatal realizar las funciones de supervisión del Sistema Educativo del Estado conforme a la normatividad aplicable, por conducto de su cuerpo de supervisores. Deberá incluirse la verificación de los programas y normas técnicas a los centros educativos que atiendan a personas con discapacidad.
 
@@ -771,9 +771,9 @@ Las actividades de supervisión darán preferentemente atención al aspecto téc
 
 ##### Sección 3 · DE LA EVALUACIÓN
 
-*Reformado P.O. 7005 Spto. K, 24-octubre-2009*
-
 ###### Artículo 42.
+
+*Reformado P.O. 7005 Spto. K, 24-octubre-2009*
 
 El Estado asume conceptual y operativamente la evaluación como proceso permanente y elemento esencial que ratifica la finalidad y las metas presentes en todos y cada uno de los hechos educativos, a los que imprime direccionalidad, significancia, pertinencia, periodicidad y publicidad mediante el Sistema Tabasqueño de Evaluación Educativa.
 
@@ -781,31 +781,31 @@ El Estado asume conceptual y operativamente la evaluación como proceso permanen
 
 La evaluación consiste en la acción de emitir juicios de valor que resultan de comparar los resultados de una medición u observación de componentes, procesos o resultados del Sistema Educativo Estatal con un referente previamente establecido.
 
+###### Artículo 43.
+
 *Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. 7005 Spto. K, 24-octubre-2009*
-
-###### Artículo 43.
 
 Las evaluaciones que en el ámbito de su competencia lleve a cabo la autoridad educativa local serán sistemáticas, integrales, obligatorias y periódicas. Dichas evaluaciones deberán considerar los contextos demográfico, social y económico de los agentes del Sistema Educativo Estatal y Nacional, los recursos o insumos humanos, materiales y financieros destinados a éstos y demás condiciones que intervengan en el proceso de enseñanza-aprendizaje.
 
 Sus resultados se darán a conocer a los docentes, educandos, padres de familia y a la sociedad en general y serán tomados como base para medir el desarrollo y los avances de la educación estatal con el objetivo de que las autoridades educativas estatales, en el ámbito de su competencia, adopten las medidas procedentes.
 
+###### Artículo 44.
+
 *Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. 7005 Spto. K, 24-octubre-2009*
-
-###### Artículo 44.
 
 La autoridad educativa estatal, en el ámbito de su competencia, integrará el Sistema Estatal de Evaluación Educativa, cuyo objeto es el de contribuir a garantizar la calidad de los servicios educativos prestados por el Estado y los particulares con autorización o con reconocimiento de validez oficial de estudios.
 
 La coordinación del Sistema Estatal de Evaluación Educativa es competencia de la Secretaría de Educación.
 
+###### Artículo 45.
+
 *Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. 7005 Spto. K, 24-octubre-2009*
-
-###### Artículo 45.
 
 La evaluación del Sistema Educativo Estatal tendrá, entre otros, los siguientes fines:
 
@@ -819,15 +819,15 @@ IV. Mejorar la gestión escolar y los procesos educativos, y
 
 V. Fomentar la transparencia y la rendición de cuentas del Sistema Educativo Estatal.
 
-*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 45-A.
+
+*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La evaluación sobre el tránsito de alumnos de un grado, nivel o tipo educativos a otro, certificación de egresados, asignación de estímulos y las decisiones respecto de personas o instituciones en lo particular, basadas en los resultados de los procesos de evaluación para el reconocimiento, serán competencia de la autoridad educativa local conforme a sus atribuciones.
 
-*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 45-B.
+
+*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad educativa local, en el ámbito de su competencia y en los términos de la Ley del Instituto Nacional para la Evaluación de la Educación, tendrá las siguientes facultades y obligaciones:
 
@@ -847,9 +847,9 @@ VII. Opinar sobre los informes anuales que rinda el Presidente del Instituto Nac
 
 VIII. Las demás que se establezcan en otras disposiciones normativas y que sean necesarias para el funcionamiento del Sistema Nacional de Evaluación Educativa.
 
-*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 45-C.
+
+*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las autoridades escolares de las instituciones educativas públicas establecidas por el Estado de Tabasco y por los particulares con autorización o con reconocimiento de validez oficial de estudios, además de las que se establecen en la legislación federal, tendrán las obligaciones siguientes:
 
@@ -861,9 +861,9 @@ III. Tomar las medidas que permitan la colaboración efectiva de alumnos, maestr
 
 IV. Facilitar que las autoridades educativas y al Instituto Nacional para la Evaluación de la Educación realicen actividades de evaluación para fines estadísticos y de diagnóstico y recaben directamente en las escuelas la información necesaria para realizar la evaluación.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 46.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las instituciones educativas establecidas por el Estado, por sus organismos descentralizados y por los particulares con autorización o con reconocimiento de validez oficial de estudios, así como las Autoridades Escolares, otorgarán a las autoridades educativas y al Instituto Nacional para la Evaluación de la Educación, todas las facilidades y colaboración para las evaluaciones a que esta sección se refiere.
 
@@ -875,11 +875,11 @@ Para ello, proporcionarán oportunamente toda la información que se les requier
 
 Los resultados estadísticos que genere el Sistema Estatal de Evaluación Educativa serán difundidos en los términos que señale la normatividad correspondiente.
 
+###### Artículo 47.
+
 *Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. 7005 Spto. K, 24-octubre-2009*
-
-###### Artículo 47.
 
 El Instituto Nacional para la Evaluación de la Educación y las autoridades educativas del Estado darán a conocer a los maestros, alumnos, padres de familia y a la sociedad en general, los resultados que permitan medir el desarrollo y los avances de la educación nacional y del Estado.
 
@@ -897,9 +897,9 @@ La concurrencia de los recursos federales y estatales asignados a la educación 
 
 La desviación o transferencia de estos recursos será causa de responsabilidad de conformidad con las Leyes aplicables.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 50.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Gobierno del Estado, de conformidad con lo establecido en las respectivas disposiciones de ingreso y gasto público, concurrirá con el Ejecutivo Federal y con los gobiernos municipales en el financiamiento de la educación pública e invertirá recursos económicos que propicien el funcionamiento adecuado de los servicios educativos públicos para la Educación Básica y Media Superior en la Entidad.
 
@@ -919,9 +919,9 @@ II.- Que la creación y operación de los servicios educativos que asuma el Ayun
 
 Son de interés social las actividades e inversiones de cualquier tipo que en materia educativa realice el Estado, los organismos descentralizados, los Municipios y los particulares.
 
-*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 52-A.
+
+*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las autoridades educativas estatal y municipales, en el ámbito de sus atribuciones, deberán ejecutar programas y acciones tendientes a fortalecer la autonomía de gestión de las escuelas. Tratándose de educación básica, observarán los lineamientos que expida la autoridad educativa federal para formular los programas de gestión escolar, mismos que tendrán como objetivos:
 
@@ -955,9 +955,9 @@ Los procesos educativos gestados desde el ámbito escolar, se refieren a: la int
 
 La educación en el entorno social, es la que se adquiere en los espacios sociales diferentes al ámbito escolar, e influye en el desarrollo personal y social de los individuos; esta educación requiere del concurso de la familia, de los medios de comunicación social, así como de las organizaciones sociales y privadas.
 
-*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 57-A.
+
+*Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 En la impartición de educación para menores de edad se tomarán medidas que aseguren al educando la protección y el cuidado necesarios para preservar su integridad física, psicológica y social sobre la base del respeto a su dignidad, y que la aplicación de la disciplina escolar sea compatible con su edad.
 
@@ -1017,11 +1017,11 @@ IV.- La educación preescolar, además de atender las particularidades geográfi
 
 La educación primaria es obligatoria y tiene como finalidad promover el desarrollo integral y armónico de las facultades del educando, dotándolo de conocimientos y habilidades que fundamenten cualquier aprendizaje posterior que lo integre hacia una mejor convivencia social, crear el aprecio a la dignidad humana, la conciencia de la independencia, soberanía, democracia y justicia social, así como el amor a la patria, el respeto a la Constitución Federal y Local, y a los símbolos patrios nacionales.
 
+###### Artículo 63.
+
 *Reformado P.O. 7275 26-Mayo-2012*
 
 *Reformada P.O. 6954 Spto.E 29-abril-2009*
-
-###### Artículo 63.
 
 La educación primaria fortalecerá en el educando su identidad individual y su integración plena a la familia, a la escuela y a la comunidad; fomentará en él los hábitos de la lectura, la conservación, mejoramiento de su salud personal, incrementar la actividad física e implementar una alimentación o nutrición saludable, le proporcionará conocimientos básicos para la preservación de su medio ecológico, y el ejercicio de sus derechos y de sus deberes cívico-sociales; también motivará en él una actitud de aprendizaje permanente que lo prepare para el trabajo útil asímismo, a su familia y a su comunidad.”
 
@@ -1089,9 +1089,9 @@ VI.- Fortalecer el hábito de la lectura, brindándole al alumno las herramienta
 
 ##### Sección IV · DE LA EDUCACIÓN MEDIA SUPERIOR
 
-*Reformado P.O. Spto. Extraordinario No. 87 14-Nov-2013*
-
 ###### Artículo 70.
+
+*Reformado P.O. Spto. Extraordinario No. 87 14-Nov-2013*
 
 La educación de tipo medio superior es obligatoria y de calidad, tiene como finalidad esencial proporcionar a los alumnos una formación cultural integral, una preparación adecuada para la vida y un desarrollo completo de su personalidad; propiciará además en el educando un adecuado desarrollo cognoscitivo, que lo involucre en la problemática social y le permita una participación crítica en el desarrollo cultural del Estado.
 
@@ -1139,9 +1139,9 @@ Todas las instituciones que proporcionen educación superior, vigilarán que los
 
 Las autoridades educativas, en coordinación con las instituciones de educación respectivas, promoverán lo necesario a efecto de establecer diversos mecanismos de acreditación del servicio social o sus equivalentes y que éste sea reconocido como parte de su experiencia en el desempeño de sus labores profesionales.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 78.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación normal y demás para la formación de maestros de educación básica, se orientará bajo los criterios preceptuados en el artículo 10 de la presente Ley y tendrá la misión de formar a los nuevos docentes en los niveles escolares y áreas especiales que sean prioritarias para el desarrollo educativo del Estado, conforme a las siguientes finalidades:
 
@@ -1173,9 +1173,9 @@ En la educación normal se mantendrá el equilibrio entre el egreso de profesion
 
 Para elevar el nivel académico y pedagógico de los docentes en servicio, el Ejecutivo del Estado promoverá el uso de tecnología educativa de punta en la actualización y superación profesional, creando y consolidando los servicios de posgrado en los niveles de especialidad, maestría y doctorado, aplicando los planes y programas de estudio determinados por la Secretaría de Educación Pública o de instituciones autónomas de nivel superior.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 81.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 En el Marco General de una Educación de Calidad como conjunto de perfiles, parámetros e indicadores que se establecen a fin de servir como referentes para los concursos de oposición y la evaluación obligatoria para el Ingreso, la Promoción, el Reconocimiento y la Permanencia en el Servicio, con pleno respeto a los derechos constitucionales de los trabajadores de la educación, se estará a lo dispuesto por la Ley General del Servicio Profesional Docente.
 
@@ -1309,9 +1309,9 @@ V.- Comprenderá los servicios de alfabetización, primaria, secundaria, fomento
 
 ##### Sección XI · DE LA FORMACIÓN PARA EL TRABAJO
 
-*Reformado P.O. 7314 Spto. E 10-Oct-2012*
-
 ###### Artículo 94.
+
+*Reformado P.O. 7314 Spto. E 10-Oct-2012*
 
 La formación para el trabajo, tiene por objeto proporcionar al individuo los conocimientos, habilidades o destrezas que le permitan desarrollar una actividad productiva, mediante alguna ocupación u oficio calificado, demandada en el mercado, incluyendo la educación a los estudiantes mayores de 15 años, con capacidades diferentes mediante los programas de capacitación de la escuela de oficios integral.
 
@@ -1319,19 +1319,19 @@ La formación para el trabajo, tiene por objeto proporcionar al individuo los co
 
 El Ejecutivo del Estado podrá celebrar convenios con los Ayuntamientos, sindicatos y con el sector productivo de la entidad para que ofrezcan cursos o programas específicos de formación para el trabajo.
 
-*Reformado P.O. 7314 Spto. E 10-Oct-2012*
-
 ###### Artículo 96.
+
+*Reformado P.O. 7314 Spto. E 10-Oct-2012*
 
 La educación a que se refiere la presente Ley tendrá las modalidades de la enseñanza escolarizada, no escolarizada o mixta, incluyendo el Sistema USAER (UNIDADES DE SERVICIO Y APOYO A LA EDUCACION REGULAR), y la educación a los estudiantes mayores de 15 años en adelante, con capacidades diferentes, mediante los programas de capacitación de la escuela de oficios integral.
 
-*Adicionada P.O. 6918 Spto. B 24- dic-2008*
-
 ##### Sección XII · DE LA EDUCACIÓN AMBIENTAL
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
+*Adicionada P.O. 6918 Spto. B 24- dic-2008*
 
 ###### Artículo 96-A.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación ambiental en el Estado, tiene los siguientes objetivos:
 
@@ -1347,17 +1347,17 @@ IV. El agua y demás recursos de nuestra rica naturaleza, en cuanto que somos tr
 
 V. Las demás que señalen las leyes aplicables.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 96-B.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación ambiental se desarrollará como una práctica educativa integrada, continua y permanente en todos los niveles y modalidades de enseñanza escolar, incorporándose en los cursos de formación contenidos que traten de la ética ambiental sobre las actividades que se desarrollen.
 
 Asimismo, la dimensión ambiental deberá ser incluida en los programas de formación de profesores, en todos los niveles escolares.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 96-C.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La Secretaría de Educación, en coordinación con la Secretaría de Energía, Recursos Naturales y Protección Ambiental, en el ámbito de sus respectivas competencias, impulsarán la educación ambiental de forma extraescolar cuando menos:
 
@@ -1365,17 +1365,17 @@ I. Ampliando la participación de educadores y organizaciones no gubernamentales
 
 II. Fomentar con las empresas privadas, el desarrollo de programas de educación ambiental para sus trabajadores.
 
-*Adicionado P.O. 7275 26-Mayo-2012*
-
 ### Título Segundo
+
+*Adicionado P.O. 7275 26-Mayo-2012*
 
 #### Capítulo II
 
 ##### Sección XIII · DE LA EDUCACIÓN NUTRICIONAL
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 96-D.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación nutricional en el Estado, tiene los siguientes objetivos:
 
@@ -1389,19 +1389,19 @@ II. La toma de conciencia sobre el daño en la salud que provoca el consumo de b
 
 III. La promoción de mejores prácticas nutricionales y hábitos saludables de alimentación en la población, particularmente en la infantil.
 
+###### Artículo 96-E.
+
 *Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Adicionado P.O. 7275 26-Mayo-2012*
-
-###### Artículo 96-E.
 
 La educación nutricional, conforme lo establezcan los planes y programas de estudio, se desarrollará como una práctica educativa integrada, continua y permanente en todos los niveles y modalidades de enseñanza escolar pública y privada, particularmente de la educación básica.
 
+###### Artículo 96-F.
+
 *Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Adicionado P.O. 7275 26-Mayo-2012*
-
-###### Artículo 96-F.
 
 La autoridad estatal sin perjuicio del cumplimiento de otras disposiciones que resulten aplicables, deberá aplicar los lineamientos de carácter general que la Secretaría de Educación Pública publique en el Diario Oficial de la Federación, a los que deberán sujetarse el expendio y la distribución de los alimentos y bebidas preparados y procesados, dentro de toda escuela pública o particular, en cuya elaboración se cumplirán los criterios nutrimentales que para tal efecto determine la Secretaría de Salud del Gobierno Federal.
 
@@ -1425,25 +1425,25 @@ IV.- Los criterios y procedimientos de evaluación, acreditación y certificaci�
 
 V.- Sugerencias sobre métodos y actividades para alcanzar dichos propósitos.
 
+###### Artículo 98.
+
 *Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 *Reformado P.O. 7275 26-Mayo-2012*
-
-###### Artículo 98.
 
 En la elaboración y evaluación de los planes y programas de estudio se tomará en cuenta la prospectiva del proceso educativo en el marco del proyecto educativo nacional y estatal, los indicadores y lineamientos del Instituto Nacional para la Evaluación Educativa, los requerimientos del educando, así como los criterios lógicos, psicológicos, lingüísticos, culturales, sociales, nutricionales y de salud, inherentes o incidentes al proceso educativo.
 
 La Secretaría de Educación realizará revisiones y evaluaciones sistemáticas y continuas de los planes y programas a que se refiere el presente artículo, para mantenerlos permanentemente actualizados. En el caso de los programas de educación normal y demás para la formación de maestros de educación básica serán revisados y evaluados, al menos, cada cuatro años, y deberán mantenerse actualizados conforme a los parámetros y perfiles a los que se refiere la Ley General del Servicio Profesional Docente.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 99.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La educación primaria, la secundaria, la media superior, la normal y demás para la formación de docentes que se imparta en el Estado de Tabasco, se regulará por los planes y programas que formule la autoridad educativa federal, así como aquellas que en su caso formule el Instituto Nacional para la Evaluación Educativa, considerando su aplicación obligatoria.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 100.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad educativa estatal, de conformidad con la Ley General de Educación y la presente Ley, considerará la opinión que conforme a sus atribuciones emita el Consejo Estatal de Participación Social en la Educación y podrá proponer a las autoridades federales las adaptaciones o modificaciones a los planes y programas de estudio establecidos por dicha autoridad, enriqueciéndolos con aspectos que atiendan las necesidades y características regionales del Estado de Tabasco, incluyendo contenidos que permitan a los educandos un mejor conocimiento de la geografía, historia, costumbres, tradiciones y demás aspectos propios del Estado y sus Municipios.
 
@@ -1465,9 +1465,9 @@ Las instituciones educativas de niveles distintos a la educación primaria, la s
 
 Las instituciones de educación media superior, superior o de enseñanza técnica, normarán sus planes y programas de conformidad a las necesidades de desarrollo económico y social de la entidad.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 104.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad educativa estatal publicará en el Periódico Oficial del Gobierno del Estado, las modificaciones a los planes y programas de estudio aplicables a la educación preescolar, primaria, la secundaria, la normal y demás para la formación de docentes, que previamente haya determinado la autoridad educativa federal.
 
@@ -1545,9 +1545,9 @@ V.- Facilitar y colaborar en las actividades de información, evaluación, inspe
 
 VI.- Cumplir además con los requisitos que establece el Artículo anterior de esta Ley.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 115.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad educativa estatal realizará visitas de Inspección y vigilancia a los centros educativos particulares que les haya otorgado autorización o reconocimiento de validez oficial de estudios, las cuales se sujetarán al procedimiento establecido en el Artículo 58 de la Ley General de Educación. Las autoridades procurarán llevar a cabo una visita de inspección por lo menos una vez al año.
 
@@ -1619,15 +1619,15 @@ La educación que impartan el Estado, los Municipios, los organismos descentrali
 
 Las autoridades educativas estatal y municipal, promoverán la participación de la sociedad en los procesos educativos que tengan por objeto fortalecer y elevar la calidad de la educación que ofrezcan las instituciones públicas, así como ampliar la cobertura de los servicios educativos, de conformidad con los lineamientos que emita la autoridad educativa federal y la presente Ley.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 126.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Estado contará con un órgano de consulta, orientación y apoyo denominado Consejo Estatal de Participación Social en la Educación, en el que se asegurará la participación de padres de familia y representantes de sus asociaciones, maestros y representantes de sus organizaciones sindicales, quienes acudirán como representantes de los intereses laborales de los trabajadores, instituciones formadoras de maestros, autoridades educativas estatales y municipales, organizaciones de la sociedad civil cuyo objeto social sea la educación, así como los sectores social y productivo de la entidad federativa especialmente interesados en la educación.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 127.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Estatal de Participación Social en la Educación se integrará por:
 
@@ -1657,15 +1657,15 @@ El Consejo contará con un Secretario Técnico designado y removido por el Secre
 
 El Presidente del Consejo Estatal de Participación Social en la Educación podrá invitar a las reuniones del mismo, según estime pertinente, a servidores públicos del gobierno estatal, federal o municipal; o a personajes relevantes de la vida pública estatal, nacional o del extranjero.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 128.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Estatal elegirá de entre una terna que proponga el Secretario de Educación a quien fungirá como consejero presidente, que deberá ser padre de familia y contar por lo menos con un hijo inscrito en una escuela pública de educación básica de la entidad en el ciclo escolar de que se trate, lo que acreditará con la certificación que expida el director correspondiente o, en su defecto, con la constancia de inscripción de su hijo; en caso de que quien presida deje de reunir este requisito, los Consejeros designarán a un nuevo presidente.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 129.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Estatal de Participación Social en la Educación tendrá en el ámbito de su competencia las siguientes funciones:
 
@@ -1729,9 +1729,9 @@ XIX. Promover y difundir prácticas exitosas de participación social en la educ
 
 XX. Las demás que señalen los lineamientos que expida la autoridad educativa federal o le confiera la normatividad emitida por la autoridad educativa local competente.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 130.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Estatal de Participación Social en la Educación, así como los consejos municipales y escolares de Participación Social en la Educación, se constituirán y funcionarán de conformidad con los lineamientos generales de carácter nacional a los que deban ajustarse la constitución y el funcionamiento de los consejos de participación social a que se refiere el capítulo VII de la Ley General de Educación, que emita la Secretaría de Educación Pública en ejercicio de sus atribuciones exclusivas.
 
@@ -1739,9 +1739,9 @@ El Consejo Estatal de Participación Social en la Educación, así como los cons
 
 En cada municipio operará un Consejo Municipal de Participación Social en la Educación integrado por las autoridades municipales, padres de familia y representantes de sus asociaciones, maestros distinguidos y directivos de escuelas, representantes de las organizaciones sindicales de los maestros, quienes acudirán como representantes de los intereses laborales de los trabajadores, así como representantes de organizaciones de la sociedad civil cuyo objeto social sea la educación y demás interesados en el mejoramiento de la educación.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 132.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 Los Consejos Municipales de Participación Social en la Educación se constituirán, tomando en consideración las características del municipio, con un mínimo de cinco consejeros y un máximo de veinticinco, quienes durarán en su encargo dos años, pudiendo ser reelectos por un periodo igual.
 
@@ -1749,9 +1749,9 @@ Entre los consejeros que lo integren, por mayoría de votos se elegirá a quien 
 
 El Consejo Municipal tendrá una secretaría técnica, nombrada y removida libremente por el Presidente Municipal.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 133.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Municipal de Participación Social en la Educación, en el ámbito de su competencia, tendrá las siguientes funciones:
 
@@ -1797,15 +1797,15 @@ XIX. Las demás que le confiera la normatividad emitida por la autoridad estatal
 
 Compete a la autoridad de cada institución educativa, vincular a éstas, activa y constantemente con la comunidad. Las autoridades educativas y los Ayuntamientos brindarán todo su apoyo y colaboración para tales efectos.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 135.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad escolar hará lo conducente para que en cada escuela pública de educación básica opere un Consejo Escolar de Participación Social, integrado con padres de familia y representantes de sus asociaciones, maestros y representantes de su organización sindical, quienes acudirán como representantes de los intereses laborales de los trabajadores, directivos de la escuela, ex alumnos, así como con los demás miembros de la comunidad interesados en el desarrollo de la propia escuela.
 
-*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 136.
+
+*Reformado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 El Consejo Escolar de Participación Social tendrá las siguientes atribuciones:
 
@@ -1967,9 +1967,9 @@ Las asociaciones de padres de familia se abstendrán de intervenir en los aspect
 
 Los derechos y obligaciones de los educandos serán establecidos por la autoridad educativa estatal en los reglamentos que se expidan para su observancia en cada nivel educativo.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 ### Titulo Cuarto · DEL SERVICIO PROFESIONAL DOCENTE EN EL ESTADO DE TABASCO
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 #### Capítulo I · Sujetos, objeto y competencias
 
@@ -2091,9 +2091,9 @@ Las funciones docentes, de dirección de una escuela o de supervisión en los ti
 
 Quienes desempeñen las tareas señaladas en el párrafo anterior deben reunir las cualidades personales y competencias profesionales necesarias para que dentro de los distintos contextos sociales y culturales promuevan el máximo logro de aprendizaje de los educandos, conforme a los perfiles, parámetros e indicadores que garanticen la idoneidad de los conocimientos, aptitudes y capacidades que correspondan.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo II · De la Mejora en la Práctica profesional
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 152.
 
@@ -2129,9 +2129,9 @@ En la Educación Media Superior las Autoridades Educativas y los Organismos Desc
 
 Los resultados de la evaluación interna deberán dar lugar al establecimiento de compromisos verificables de mejora. En ningún momento podrán ser causal de procedimientos de sanción ni tener consecuencias administrativas o laborales.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo III · DEL INGRESO AL SERVICIO PROFESIONAL DOCENTE
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 156.
 
@@ -2189,9 +2189,9 @@ VI. Asignar horas al personal docente que no sea de jornada en términos del art
 
 En los concursos de oposición para el Ingreso que se celebren en los términos de la Ley General del Servicio Profesional Docente, podrán participar todas las personas que cumplan con el perfil relacionado con el tipo, nivel, modalidad y materia educativa correspondiente; así como con los requisitos que establezca la convocatoria respectiva, en igualdad de condiciones, sin demérito de origen, residencia, lugar o formación profesional. En la Educación Básica dicho perfil corresponderá al académico con formación docente pedagógica o áreas afines que corresponda a los niveles educativos, privilegiando el perfil pedagógico docente de los candidatos; también se considerarán perfiles correspondientes a las disciplinas especializadas de la enseñanza.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo IV · De la Promoción a Cargos con Funciones de Dirección y de Supervisión
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 162.
 
@@ -2245,9 +2245,9 @@ En la Educación Básica y Media Superior la Autoridad Educativa y los organismo
 
 Las Autoridades Educativas y los Organismos Descentralizados observarán en la realización de los concursos el cumplimiento de los principios que refiere esta ley y la Ley General del Servicio Profesional Docente. La o las organizaciones sindicales reconocidas, para los efectos del ejercicio de sus funciones de atención laboral de sus agremiados, serán informadas del inicio de los procesos de Promoción y recibirán facilidades para la realización de tareas de observación.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo V · De la Promoción en la Función
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 168.
 
@@ -2263,9 +2263,9 @@ El Instituto aprobará los componentes de evaluación y la Secretaría establece
 
 Serán beneficiarios del programa a que se refiere el artículo anterior aquellos señalados en el artículo 38 de la Ley General del Servicio Profesional Docente.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo VI · De otras promociones en el Servicio
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 170.
 
@@ -2283,9 +2283,9 @@ En las promociones a que se refiere este Capítulo sólo podrá participar el pe
 
 Quienes participen en alguna forma de Ingreso; promoción a cargos con funciones de dirección y supervisión; o promoción en la función o en el Servicio; distinta a lo establecido en este Título, autoricen o efectúen algún pago o contraprestación u obtengan algún beneficio, incurrirán en responsabilidad y serán acreedores a las sanciones correspondientes.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo VII · Del Reconocimiento en el Servicio
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 172.
 
@@ -2313,9 +2313,9 @@ La Autoridad Educativa Local y los organismos descentralizados podrán establece
 
 Los reconocimientos económicos de conjunto deberán considerar los resultados del aprendizaje de los alumnos, teniendo en cuenta las condiciones sociales y económicas de las escuelas.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo VIII · De la Permanencia en el Servicio
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 175.
 
@@ -2337,17 +2337,17 @@ De ser insuficientes los resultados en la segunda evaluación, el evaluado se re
 
 En caso de que el personal no alcance un resultado suficiente en la tercera evaluación que se le practique, se darán por terminados los efectos del Nombramiento correspondiente sin responsabilidad para la Autoridad Educativa o el Organismo Descentralizado, según corresponda.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo IX · De los Perfiles, Parámetros e Indicadores en la Educación Básica y Media Superior
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 177.
 
 En el ámbito de la Educación Básica y Media Superior que imparta el Estado, las atribuciones y obligaciones de las Autoridades Educativas y los Organismos Descentralizados, en relación a formular los perfiles, parámetros e indicadores para el Ingreso, Promoción, Reconocimiento y Permanencia en el servicio, se realizará conforme a los lineamientos señalados en la Ley General del Servicio Profesional Docente.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capítulo X · De la Formación Continua, Actualización y Desarrollo Profesional
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 178.
 
@@ -2365,9 +2365,9 @@ Al término de la vigencia de una licencia que trascienda el ciclo escolar, el p
 
 El otorgamiento de licencias por razones de carácter personal no deberá afectar la continuidad del servicio educativo; sólo por excepción, en casos debidamente justificados, estas licencias se podrán conceder durante el ciclo escolar que corresponda.
 
-*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
-
 #### Capitulo XI · De los Derechos, Obligaciones y Sanciones
+
+*Adicionado en su totalidad P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 179.
 
@@ -2473,9 +2473,9 @@ Las relaciones de trabajo del personal a que se refiere esta Ley con las Autorid
 
 El personal que sea separado de su encargo con motivo de la aplicación de la Ley General del Servicio Profesional Docente y de este Título, podrá impugnar la resolución respectiva ante los órganos jurisdiccionales competentes en materia laboral.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ### Título Quinto · DE LAS INFRACCIONES, LAS SANCIONES Y EL RECURSO ADMINISTRATIVO DE REVISIÓN
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 #### Capítulo I · DE LAS INFRACCIONES Y LAS SANCIONES
 
@@ -2529,9 +2529,9 @@ XVII.- Expulsar o negarse a prestar el servicio educativo a personas que present
 
 A quienes participen y formen parte del Servicio Profesional Docente, les serán aplicables, en lo conducente, las normas establecidas en el Título IV de esta Ley y las correspondientes de la Ley General del Servicio Profesional Docente.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 193.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Las personas jurídicas colectivas y los particulares con autorización o con reconocimiento de validez oficial de estudios que impartan servicios educativos, y que cometan cualesquiera de las infracciones señaladas en el Artículo anterior se harán acreedoras a las sanciones siguientes:
 
@@ -2547,9 +2547,9 @@ IV.- En los supuestos previstos en las fracciones XIII, XIV y XV del Artículo a
 
 En cuanto a los servicios educativos municipales que no cuenten con el acuerdo de la autoridad educativa estatal en el que se determinen los planes y programas de estudio aplicables para su operación y no lo hagan saber en su documentación y publicidad, la Secretaría se reserva el derecho de darlo a conocer a la opinión pública.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 194.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Cuando la autoridad educativa responsable de la prestación del servicio, o que haya otorgado la autorización o el reconocimiento de validez oficial de estudios considere que existen causas justificadas que ameriten la imposición de sanciones, lo hará del conocimiento del presunto infractor para que dentro de un plazo de quince días naturales, manifieste lo que a su derecho convenga y proporcione los datos y documentos que le sean requeridos.
 
@@ -2557,9 +2557,9 @@ La autoridad dictará resolución en un término de 60 días hábiles con base e
 
 Para determinar la sanción se considerarán las circunstancias en que se cometió la infracción, los daños y perjuicios que se hayan producido o puedan producirse a los educandos, la gravedad de la infracción, las condiciones socio-económicas del infractor, el carácter intencional o no de la infracción y si se trata de reincidencia.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 195.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La negativa o revocación de la autorización otorgada a particulares produce efectos de clausura del servicio educativo de que se trate.
 
@@ -2571,9 +2571,9 @@ En el caso de autorizaciones, cuando la revocación se dicte durante un ejercici
 
 #### Capítulo II · DEL RECURSO ADMINISTRATIVO DE REVISIÓN
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 196.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 En contra de las resoluciones dictadas por la autoridad educativa estatal, con fundamento en la Ley General de Educación, de la presente Ley y demás disposiciones que de ella emanen, podrá interponerse el recurso de revisión dentro de los quince días hábiles siguientes a la fecha de su notificación.
 
@@ -2581,33 +2581,33 @@ Transcurrido el plazo a que se refiere el párrafo anterior, sin que el interesa
 
 Asimismo, podrá interponerse dicho recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 197.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 El recurso se interpondrá, por escrito, ante la autoridad inmediata superior a la que emitió el acto recurrido u omitió responder la solicitud correspondiente.
 
 La autoridad receptora del recurso deberá sellarlo o firmarlo de recibido, anotará la fecha y hora en que se presente y el número de anexos que se acompañen. En el mismo acto devolverá copia debidamente sellada o firmada al interesado.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 198.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 En el recurso deberán expresarse el nombre y el domicilio del recurrente y los agravios, acompañándose los elementos de prueba que se consideren necesarios, así como las constancias que acrediten la personalidad del promovente.
 
 En caso de incumplimiento de los requisitos antes señalados, la autoridad educativa podrá declarar improcedente el recurso.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 199.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Al interponerse el recurso podrá proporcionarse toda clase de pruebas, excepto la confesional, y acompañarse con los documentos relativos.
 
 Si se proporcionan pruebas que requieran desahogo, se abrirá un plazo no menor de cinco, ni mayor de treinta días hábiles para tales efectos. La autoridad educativa que esté conociendo del recurso podrá allegarse los elementos de convicción adicional que considere necesarios.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 200.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La autoridad educativa dictará resolución dentro de los treinta días hábiles siguientes, a partir de la fecha:
 
@@ -2617,9 +2617,9 @@ II.- De la conclusión del desahogo de las pruebas o, en su caso, cuando haya tr
 
 Las resoluciones del recurso se notificarán a los interesados, o a sus representantes legales personalmente o por correo certificado con acuse de recibo.
 
-*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
-
 ###### Artículo 201.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 La interposición del recurso suspenderá la ejecución de la resolución impugnada en cuanto al pago de multas.
 

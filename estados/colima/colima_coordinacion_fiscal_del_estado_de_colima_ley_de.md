@@ -88,15 +88,15 @@ Para efectos de la presente Ley, son participaciones las asignaciones que corres
 
 Los municipios, además de las participaciones federales establecidas en la presente Ley, recibirán directamente de la Federación las relativas al artículo 2o. A, fracciones I y II de la Ley de Coordinación Fiscal, en los términos establecidos en dicho ordenamiento.
 
-*REFORMADA DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADA DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 De las participaciones federales que correspondan al Estado, la Secretaría de Planeación y Finanzas determinará los montos financieros a distribuir a los municipios, de conformidad con los Fondos que la Ley de Coordinación Fiscal establezca, en las proporciones que se señalan en los artículos 6º y 7º de la presente Ley y conforme a los factores de distribución aprobados por las instancias correspondientes.
 
-(REF. DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.)
-
 ###### ARTÍCULO 5º.
+
+(REF. DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.)
 
 El Congreso por conducto del Órgano Superior, revisará y dictaminará anualmente sobre los cálculos de participaciones, vigilando el estricto cumplimiento tanto de lo dispuesto en la Ley de Coordinación Fiscal como en la presente, debiendo informar a la Comisión de Hacienda del propio Congreso y a la Asamblea, a más tardar el día último del mes de mayo.
 
@@ -130,21 +130,21 @@ VI. El 20 por ciento como mínimo de las cantidades que el Estado reciba por con
 
 VII. El 20 por ciento del Fondo de Compensación del Impuesto Sobre Automóviles Nuevos.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 Además de los conceptos de participaciones enumerados en el artículo anterior, los municipios participarán de un 20 por ciento como mínimo, de las cantidades que les correspondan al Estado respecto de la recaudación obtenida por la aplicación de las cuotas previstas en el artículo 2º-A, fracción II, de la Ley del Impuesto Especial sobre Producción y Servicios, por la veta final de gasolina y diesel, cuando se tenga celebrado convenio de colaboración con la Federación para la administración de dichas cuotas, en los términos del artículo 4º-A, fracción I de la Ley de Coordinación Fiscal.
 
-*ADICIONADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 7º BIS.
+
+*ADICIONADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 Además de las participaciones establecidas en los artículos 6º y 7º que anteceden, el Estado participará a los municipios el 100 por ciento de la recaudación del Impuesto sobre la Renta que efectivamente se entere a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en el municipio de que se trate, así como en sus respectivos organismos autónomos y entidades paramunicipales, de conformidad con lo establecido en el artículo 3-B, de la Ley de Coordinación Fiscal.
 
-*ADICIONADO DEC. 62, P.O. 22, 05 DE MARZO DE 2022*
-
 ###### ARTÍCULO 7º TER.
+
+*ADICIONADO DEC. 62, P.O. 22, 05 DE MARZO DE 2022*
 
 Además de las participaciones establecidas en los artículos que anteceden, también se participará a los municipios del 22 por ciento del importe que al Estado corresponde por el incentivo, producto de la recaudación que se obtenga del Impuesto sobre la Renta por la enajenación de bienes inmuebles, y que por dichas operaciones se cause impuesto a que se refiere el artículo 126 de la Ley del Impuesto Sobre la Renta.
 
@@ -168,15 +168,15 @@ MoDISRm1,t= Monto de Distribución del Incentivo ISR sobre Enajenación de Biene
 
 MoDISRt= Monto total de Distribución del Incentivo ISR sobre Enajenación de Bienes Inmuebles para los municipios, en el año t.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 8º.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Estado, a través de la Secretaría de Planeación y Finanzas, deberá publicar anualmente en el Periódico Oficial, el calendario de entrega, montos y estimados de las participaciones federales a que se refieren los artículos 6° y 7° de este ordenamiento, así como porcentajes, fórmulas y variables utilizadas en un plazo no mayor de quince días contados a partir de la publicación que realice la Federación de los mismos datos. También deberá publicar trimestralmente el importe de las participaciones entregadas.
 
-*REFORMADO DEC. 318, APROB. 27 MAYO 2008*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO DEC. 318, APROB. 27 MAYO 2008*
 
 Los factores que deberán aplicarse para la distribución de los montos a cada municipio de las participaciones federales a que se refieren los artículos 6º y 7º de esta Ley, se determinarán de acuerdo a lo siguiente:
 
@@ -228,9 +228,9 @@ Se determinarán conforme a lo señalado en las fracciones I y II en sus respect
 
 IV. En el caso de que ninguno de los municipios aumenten su recaudación de ingresos propios, comparando los dos ejercicios anteriores al actual, a que se refiere el numeral 1 de las fracciones I y II del presente artículo. En este caso, los recursos excedentes referidos en el numeral 2, inciso B, fracciones I y II del presente artículo, se distribuirán con el mismo factor que cada municipio haya obtenido en el ejercicio anterior al que se trate, exclusivamente en la parte excedente que se distribuya por concepto de recaudación, señalada en el numeral 2, inciso B, fracciones I y II del presente artículo,
 
-*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
 
 Durante los primeros tres meses de cada ejercicio, las participaciones a que se refiere el artículo 6º de este ordenamiento, se calcularán provisionalmente con los coeficientes del ejercicio inmediato anterior, en tanto la Asamblea aprueba los definitivos correspondientes al ejercicio de que se trate.
 
@@ -238,23 +238,23 @@ Durante los primeros tres meses de cada ejercicio, las participaciones a que se 
 
 En el mes de abril, la Secretaría de Planeación y Finanzas hará el ajuste que se derive de la aplicación de los nuevos factores aprobados por la Asamblea, a los montos ya entregados de manera provisional a los municipios.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 11.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 En relación a las participaciones provenientes del Fondo General entregadas mensualmente como anticipo por la Federación al Gobierno del Estado, éste a través de la Secretaría de Planeación y Finanzas deberá distribuir entre los municipios cuando menos el 70 por ciento del importe que resulte de aplicar al anticipo recibido la fracción I del artículo 6º de esta Ley. La distribución se hará conforme a los factores determinados con base en el artículo 9º de este Ordenamiento.
 
 En relación con el ajuste anual de los Fondos a que se refiere el artículo 6º de esta Ley, para su distribución entre los municipios se aplicará el factor del ejercicio al que corresponde el ajuste, aun cuando ya estuvieran vigentes los factores a que se refiere la fracción VIII del artículo 42 de este ordenamiento.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 12.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 En caso de que los municipios soliciten anticipos extraordinarios por montos superiores a lo señalado en el artículo anterior, deberá contar con la aprobación del Cabildo, por mayoría calificada, previa justificación de la viabilidad financiera y la no afectación a los programas municipales, presentada a la Comisión de Hacienda por el Tesorero Municipal. En estos casos deberá suscribirse convenio entre el Gobierno del Estado, a través de la Secretaría de Planeación y Finanzas y el municipio respectivo, en el que deberá especificarse el plazo, los montos a amortizar y el origen de los recursos con que se cubrirá el adeudo.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 Las participaciones federales a los municipios serán cubiertas en efectivo, sin restricción alguna y no podrán ser objeto de reducciones, salvo lo dispuesto por el artículo 9º de la Ley de Coordinación Fiscal; serán calculadas para cada ejercicio fiscal y se entregarán por conducto de la Secretaría de Planeación y Finanzas, dentro de los cinco días siguientes a aquel en que el Estado las reciba efectivamente.
 
@@ -264,9 +264,9 @@ La Secretaría de Planeación y Finanzas entregará a los municipios las constan
 
 El retraso en la entrega ocasionará el pago de intereses, a la tasa de recargos que establece el Congreso de la Unión para la liquidación a plazos de las contribuciones federales.
 
-*REFORMADO DECRETO 616, P.O. 70, 28 SEPTIEMBRE 2018*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO DECRETO 616, P.O. 70, 28 SEPTIEMBRE 2018*
 
 En congruencia con lo señalado por el artículo 9º de la Ley de Coordinación Fiscal, las participaciones federales que correspondan a los Municipios son inembargables; no pueden afectarse a fines específicos, ni estar sujetas a retención, salvo aquéllas correspondientes al Fondo General de Participaciones, al Fondo de Fomento Municipal y a los recursos a que se refiere el artículo 7°, de la presente Ley, que podrán ser afectadas para el pago de obligaciones contraídas por los Municipios con la autorización del Congreso e inscritas en el Registro Estatal de Deuda Pública, así como ante la Secretaría de Hacienda y Crédito Público, en el Registro de Obligaciones y Empréstitos de Entidades y Municipios, a favor de la Federación, de las instituciones de crédito que operen en territorio nacional, así como de personas físicas o morales de nacionalidad mexicana.
 
@@ -276,9 +276,9 @@ No estarán sujetas a lo dispuesto en el párrafo anterior, las compensaciones q
 
 El Estado y los municipios efectuarán los pagos de las obligaciones garantizadas con la afectación de participaciones, de acuerdo con los mecanismos y sistemas de registro establecidos en la Ley de Deuda Pública del Estado de Colima.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Ejecutivo del Estado, por conducto de la Secretaría de Planeación y Finanzas, y el Congreso, por conducto del Órgano Superior, pondrán a disposición de los municipios que lo soliciten, la información necesaria que les permita comprobar la correcta determinación de los factores de participación, así como la aplicación exacta de los mismos.
 
@@ -294,9 +294,9 @@ Estos apoyos también podrán otorgarse entre municipios, con la aprobación por
 
 #### CAPITULO TERCERO · DE LAS APORTACIONES FEDERALES A LOS MUNICIPIOS
 
-(REF. DEC. 457, P.O. 58, SUP. 1, 20 DICIEMBRE 2014)
-
 ###### ARTÍCULO 18.
+
+(REF. DEC. 457, P.O. 58, SUP. 1, 20 DICIEMBRE 2014)
 
 Se establecen las aportaciones federales, como recursos que la Federación transfiere a los municipios, condicionando su gasto a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece la Ley de Coordinación Fiscal, para los Fondos siguientes:
 
@@ -308,27 +308,27 @@ Los Fondos anteriores, se integrarán, distribuirán, administrarán, ejercerán
 
 Los montos de los recursos que integren los Fondos de Aportaciones señalados en el presente artículo, serán los que anualmente se determinen en el Presupuesto de Egresos de la Federación de cada ejercicio fiscal.
 
-*ADICIONADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 18 Bis.
+
+*ADICIONADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Ejecutivo Estatal deberá prever en el proyecto de presupuesto de Egresos del Estado el monto estimado de participaciones, aportaciones y otros fondos que correspondan a cada uno de los Municipios, los cuales estarán sujetos al Presupuesto de Egresos de la Federación y a las modificaciones o ajustes que durante el ejercicio fiscal correspondiente determine el Gobierno Federal en términos de la Ley de Coordinación Fiscal y demás disposiciones aplicables.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 19.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 Los montos que correspondan a cada municipio de los Fondos de Aportaciones a que se refiere el artículo anterior, se calcularán y distribuirán con base en la aplicación del factor que determine la Secretaría de Planeación y Finanzas, aplicando el procedimiento establecido en la Ley de Coordinación Fiscal, debiendo publicar dicha información en el Periódico Oficial a más tardar el 31 de enero del ejercicio fiscal aplicable, así como el calendario de entero, fórmula y metodología, justificando cada elemento y el calendario de ministraciones.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, se enterará a los municipios mensualmente durante los primeros diez meses del año por partes iguales y por conducto de la Secretaría de Planeación y Finanzas; será de manera ágil y directa, sin más limitaciones ni restricciones, incluyendo las de carácter administrativo, que las correspondientes a los fines que se establecen en el artículo 33, de la Ley de Coordinación Fiscal.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 21.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal se enterará a los municipios mensualmente, por partes iguales y por conducto de la Secretaría de Planeación y Finanzas; será de manera ágil y directa, sin más limitaciones y restricciones, incluyendo las de carácter administrativo, que las correspondientes a los fines que establece el artículo 37 de la Ley de Coordinación Fiscal.
 
@@ -336,9 +336,9 @@ El Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Dema
 
 Con relación a los enteros de los recursos provenientes de los Fondos de Aportaciones a que se refiere el presente Capítulo, no proceden los anticipos.
 
-*REFORMADO DEC. 457, P.O. 58, SUPL 1, 20 DE DICIEMBRE DE 2014.*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO DEC. 457, P.O. 58, SUPL 1, 20 DE DICIEMBRE DE 2014.*
 
 Las aportaciones y sus accesorios que con cargo a los Fondos señalados en el artículo 18, de la presente Ley, reciban los municipios, serán cubiertas en efectivo, no serán embargables, ni los gobiernos correspondientes podrán, bajo ninguna circunstancia, gravarlas ni afectarlas en garantía o destinarse a mecanismos de fuente de pago, salvo por lo dispuesto en los artículos 50 y 51, de la Ley de Coordinación Fiscal. Dichas aportaciones y sus accesorios, en ningún caso podrán destinarse a fines distintos a los expresamente previstos en los artículos 33 y 37, de la Ley de Coordinación Fiscal.
 
@@ -350,9 +350,9 @@ Las aportaciones que con cargo al Fondo de Aportaciones para el Fortalecimiento 
 
 Los recursos que por concepto de aportaciones federales reciban los municipios, serán administrados y ejercidos conforme a la aplicación de sus propias leyes, por tanto, deberán de registrarlos como ingresos propios, destinados específicamente a los fines establecidos en los artículos 33 y 37 de la Ley de Coordinación Fiscal.
 
-*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
 
 El Congreso, a través del Órgano Superior, será el responsable de supervisar, vigilar, constatar e informar, de la correcta aplicación de los recursos de los Fondos de aportaciones federales que reciba el Estado y los municipios, así como de fincar, en su caso, la responsabilidad correspondiente.
 
@@ -362,9 +362,9 @@ DEL ESTADO CON LOS MUNICIPIOS
 
 Y DE ESTOS ENTRE SI
 
-*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
 
 Por conducto de la Secretaría de Finanzas y Administración, el Ejecutivo del Estado y los municipios de la Entidad, podrán celebrar, previa autorización del Congreso, convenios de colaboración administrativa respecto de gravámenes estatales y municipales, así como en materia de ingresos federales coordinados.
 
@@ -400,9 +400,9 @@ Cuando las autoridades fiscales municipales actúen con base en los convenios re
 
 #### CAPITULO QUINTO · DE LOS ORGANISMOS EN MATERIA DE COORDINACION FISCAL
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 El Gobierno del Estado por conducto de la Secretaría de Planeación y Finanzas y los municipios a través de sus Tesorerías Municipales, participarán en el desarrollo, vigilancia y perfeccionamiento del Sistema de Coordinación Fiscal del Estado y en forma conjunta integrarán:
 
@@ -420,9 +420,9 @@ En el ejercicio de las atribuciones que esta Ley le confiere al Secretario de Pl
 
 La Asamblea se establece como instancia de coordinación de los municipios entre sí y con el Gobierno del Estado, para la definición de la política tributaria de jurisdicción de ambas esferas de gobierno y para la adopción de los sistemas de su administración.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 La Asamblea se formará con el Secretario de Planeación y Finanzas, los Tesoreros de los municipios de la Entidad y el Director del Instituto.
 
@@ -430,9 +430,9 @@ La Asamblea se formará con el Secretario de Planeación y Finanzas, los Tesorer
 
 Para efectos de la instalación legal de la Asamblea, el quórum lo harán exclusivamente alguno de los funcionarios señalados en el artículo 33, último párrafo, de esta Ley y los Tesoreros Municipales.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 La Asamblea será presidida conjuntamente por el Secretario de Planeación y Finanzas y por el Tesorero Municipal que elija la propia Asamblea como Copresidente.
 
@@ -440,9 +440,9 @@ La Asamblea será presidida conjuntamente por el Secretario de Planeación y Fin
 
 La Asamblea se reunirá cuando menos dos veces al año en el municipio del Estado que elijan sus integrantes, quienes desarrollarán sus trabajos conforme a las bases que la propia Asamblea establezca.
 
-*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO DEC. 328, P.O. 75, SUPL 1, 07 DE DICIEMBRE DE 2020*
 
 La Asamblea será convocada por el Secretario de Planeación y Finanzas o, en su caso, cuando menos por cuatro Tesoreros Municipales. En la convocatoria se señalarán los asuntos de que deba ocuparse la Asamblea.
 
@@ -660,9 +660,9 @@ El Instituto contará con el personal especializado que requiera para el cumplim
 
 Las relaciones de trabajo se regirán por lo dispuesto en la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado.
 
-*REFORMADO DEC. 318, APROB. 27 MAYO 2008*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO DEC. 318, APROB. 27 MAYO 2008*
 
 El Instituto desarrollará el programa que anualmente apruebe la Asamblea y sufragará sus gastos con aportaciones del Estado y de los municipios. El primero aportará el 65 por ciento y los segundos, en conjunto, el 35 por ciento de los presupuestos, conforme al factor de distribución del Fondo General de Participaciones, aprobado por la Asamblea en cada ejercicio fiscal.
 
@@ -680,9 +680,9 @@ El Congreso vigilará el estricto cumplimiento de las disposiciones contenidas e
 
 Cuando el Estado o algún municipio contravenga lo establecido por esta Ley o en la de Coordinación Fiscal, la parte afectada lo manifestará por escrito a la autoridad infractora y presentará, además, inconformidad ante el Congreso a efecto de que determine sobre medidas correctivas a que haya lugar.
 
-*REFORMADA DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
-
 ###### ARTÍCULO 51.
+
+*REFORMADA DEC. 457, P.O. 06, SUPL 3, 28 DE ENERO DE 2012.*
 
 Cuando un municipio no cumpla con lo señalado en algún Convenio de Colaboración Administrativa suscrito con el Gobierno del Estado, previa opinión de la Asamblea, será prevenido por la Secretaría de Finanzas y Administración para que en un plazo que no exceda de diez días naturales, adopte las medidas necesarias para corregir las violaciones en que hubiere incurrido; de no hacerlo, se dará por terminado el convenio de que se trata. El Ejecutivo del Estado hará la declaratoria correspondiente y ordenará su publicación en el Periódico Oficial.
 

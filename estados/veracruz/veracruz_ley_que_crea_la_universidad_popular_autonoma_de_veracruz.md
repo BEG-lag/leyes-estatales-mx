@@ -17,9 +17,9 @@ congress_last_reform: '2026-01-12'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2026*
 
 Se crea la Universidad Popular Autónoma de Veracruz como Institución Pública de Educación con carácter de organismo público descentralizado de la administración pública del Estado de Veracruz de Ignacio de la Llave, que gozará de personalidad jurídica y patrimonio propios y estará sectorizada a la Secretaría de Educación del Poder Ejecutivo Estatal.
 
@@ -47,9 +47,9 @@ II. En ciclos escolares y jornadas diferentes a las previstas en el calendario e
 
 III. En los espacios educativos de orden federal, estatal o municipal, así como con instituciones públicas o privadas, con las que se celebren los convenios, acuerdos o contratos respectivos.
 
-*REFORMADO, G.O. 12 DE ENERO DE 2026*
-
 ###### Artículo 5.
+
+*REFORMADO, G.O. 12 DE ENERO DE 2026*
 
 La Universidad, para dar cumplimiento a su objeto legal y fines, se apoyará en el personal administrativo y académico, y sus egresados. El servicio social y el combate a la pobreza son tareas de todos los integrantes de la Universidad.
 

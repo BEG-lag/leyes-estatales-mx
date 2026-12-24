@@ -28,9 +28,9 @@ La presente Ley es de orden público y observancia obligatoria en todo el territ
 
 Objetivos específicos
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 2.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Son objetivos de la presente Ley:
 
@@ -178,9 +178,9 @@ La presente Ley será aplicable a cualquier tratamiento de datos personales que 
 
 (DEROGADO, P.O. 5 DE DICIEMBRE DE 2017)
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Excepciones generales del derecho a la protección de datos personales
 
@@ -188,9 +188,9 @@ Las Autoridades garantizarán la privacidad de los individuos y deberán velar p
 
 El derecho a la protección de los datos personales solamente se limitará por razones de seguridad nacional, en términos de la ley en la materia, disposiciones de orden público, seguridad y salud públicas o para proteger los derechos de terceros.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tratamiento de datos personales de carácter sensible
 
@@ -220,9 +220,9 @@ V. Los registros públicos conforme a las disposiciones que les resulten aplicab
 
 Para que los supuestos enumerados en el presente artículo sean considerados fuentes de acceso público será necesario que su consulta pueda ser realizada por cualquier persona no impedida por una norma limitativa, o sin más exigencia que, en su caso, el pago de una contra prestación, derecho o tarifa. No se considerará una fuente de acceso público cuando la información contenida en la misma sea o tenga una procedencia ilícita.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Reglas de interpretación
 
@@ -254,25 +254,25 @@ El responsable deberá tratar los datos personales en su posesión con estricto 
 
 En adición a la obligación anterior, el responsable deberá sujetarse a las facultades o atribuciones que la normatividad aplicable le confiera.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Principio de finalidad
 
 Todo tratamiento de datos personales que efectúe el responsable deberá estar justificado por finalidades concretas, explícitas, lícitas y legítimas, relacionadas con las atribuciones expresas que la normatividad aplicable le confiera.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Finalidades distintas
 
 El responsable podrá tratar datos personales para finalidades distintas a aquéllas establecidas en el aviso de privacidad, siempre y cuando cuente con atribuciones conferidas en la ley y medie el consentimiento del titular, salvo que sea una persona reportada como desaparecida, en los términos previstos en la presente Ley y demás disposiciones que resulten aplicables en la materia.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Principio de lealtad
 
@@ -284,9 +284,9 @@ El responsable deberá abstenerse de obtener y tratar los datos personales a tra
 
 Principio de consentimiento
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El responsable deberá obtener el consentimiento del titular para el tratamiento de sus datos personales, salvo que se actualice algunas de las siguientes causales de excepción:
 
@@ -328,9 +328,9 @@ La actualización de alguna de las fracciones previstas en este artículo no exi
 
 Características del consentimiento
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 20.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El consentimiento del titular para el tratamiento de los datos personales deberá otorgarse de manera:
 
@@ -392,9 +392,9 @@ Se considerará que el consentimiento expreso se otorgó por escrito cuando el t
 
 Principio de calidad
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 28.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El responsable deberá adoptar las medidas necesarias para mantener exactos, completos, correctos y actualizados los datos personales en su posesión, a fin de que no se altere la veracidad de éstos.
 
@@ -404,17 +404,17 @@ Se presume que se cumple con la calidad en los datos personales cuando éstos so
 
 Supresión de los datos personales
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El responsable deberá suprimir los datos personales en su posesión cuando hayan dejado de ser necesarios para el cumplimiento de las finalidades previstas en el aviso de privacidad que motivaron su tratamiento, previo bloqueo en su caso, y una vez que concluya el plazo de conservación de los mismos.
 
 En la supresión de los datos personales, el responsable deberá implementar métodos y técnicas orientadas a la eliminación definitiva de éstos.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Plazos de conservación
 
@@ -424,17 +424,17 @@ En el establecimiento de los plazos de conservación de los datos personales, el
 
 Documentación de los procedimientos de conservación, bloqueo y supresión de los datos personales
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El responsable deberá establecer y documentar los procedimientos para la conservación y, en su caso, bloqueo y supresión de los datos personales que lleve a cabo, en los cuales se incluyan los periodos de conservación de los mismos, de conformidad con lo dispuesto en el artículo anterior de la presente Ley.
 
 En los procedimientos a que se refiere el párrafo anterior, el responsable deberá incluir mecanismos que le permitan cumplir con los plazos fijados para la supresión de los datos personales, así como para realizar una revisión periódica sobre la necesidad de conservar los datos personales.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Principio de proporcionalidad
 
@@ -444,9 +444,9 @@ El responsable sólo deberá tratar los datos personales que resulten adecuados,
 
 (DEROGADO, P.O. 5 DE DICIEMBRE DE 2017)
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Principio de información
 
@@ -456,9 +456,9 @@ El responsable deberá informar al titular, a través del aviso de privacidad, l
 
 (DEROGADO, P.O. 5 DE DICIEMBRE DE 2017
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Características del aviso de privacidad
 
@@ -498,9 +498,9 @@ La puesta a disposición del aviso de privacidad simplificado no exime al respon
 
 Aviso de privacidad integral
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Además de lo dispuesto en el artículo anterior de la presente Ley, el aviso de privacidad integral deberá contener, al menos, la siguiente información:
 
@@ -534,9 +534,9 @@ II. Cuando los datos personales se obtienen de manera indirecta del titular prev
 
 (DEROGADO, P.O. 5 DE DICIEMBRE DE 2017)
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Medios de difusión o reproducción del aviso de privacidad
 
@@ -548,9 +548,9 @@ Instrumentación de medidas compensatorias
 
 Cuando resulte imposible dar a conocer al titular el aviso de privacidad de manera directa o ello exija esfuerzos desproporcionados, el responsable podrá instrumentar medidas compensatorias de comunicación masiva, de acuerdo con los criterios que para tal efecto emita el Sistema Nacional.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Principio de responsabilidad
 
@@ -656,9 +656,9 @@ El responsable deberá elaborar y aprobar un documento que contenga las medidas 
 
 El documento de seguridad será de observancia obligatoria para los encargados y demás personas que realizan algún tipo de tratamiento de datos personales.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Contenido del Documento de seguridad
 
@@ -680,9 +680,9 @@ VII. El programa general de capacitación.
 
 Actualización del documento de seguridad
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 53.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El responsable deberá actualizar el documento de seguridad cuando ocurran los siguientes eventos:
 
@@ -792,9 +792,9 @@ Derecho de rectificación
 
 El titular tendrá derecho a solicitar al responsable la rectificación o corrección de sus datos personales, cuando éstos resulten ser inexactos, incompletos o no se encuentren actualizados.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Derecho de cancelación
 
@@ -806,9 +806,9 @@ El titular tendrá derecho a solicitar la cancelación de sus datos personales d
 
 Derecho de oposición
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 67.
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El titular podrá oponerse al tratamiento de sus datos personales o exigir que se cese en el mismo, cuando:
 
@@ -850,9 +850,9 @@ Ejercicio de derechos ARCO de personas fallecidas
 
 Tratándose de datos personales concernientes a personas fallecidas, la persona que acredite tener un interés jurídico, de conformidad con las leyes aplicables, podrá ejercer los derechos que le confiere el presente Capítulo, siempre que el titular de los derechos hubiere expresado fehacientemente su voluntad en tal sentido o que exista un mandato judicial para dicho efecto.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Acreditación de la identidad del titular
 
@@ -916,9 +916,9 @@ En caso de que la Unidad de Transparencia del responsable advierta que la solici
 
 Requisitos de la solicitud de ejercicio de derechos ARCO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 78.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 En la solicitud para el ejercicio de los derechos ARCO no podrán imponerse mayores requisitos que los siguientes:
 
@@ -996,9 +996,9 @@ X. Sean necesarios para dar cumplimiento a obligaciones legalmente adquiridas po
 
 En todos los casos anteriores, deberá constar una resolución que confirme la causal de improcedencia invocada por el responsable, la cual será informada al titular por el medio señalado para recibir notificaciones y dentro de los veinte días a los que se refiere el artículo 80, primer párrafo de la presente Ley, acompañando en su caso, las pruebas que resulten pertinentes.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Inexistencia de los datos personales
 
@@ -1010,9 +1010,9 @@ En caso de que el responsable advierta que la solicitud para el ejercicio de los
 
 Gratuidad del ejercicio de los derechos ARCO
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 83.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El ejercicio de los derechos ARCO deberá ser gratuito. Sólo podrán realizarse cobros para recuperar los costos de reproducción, certificación o envío, conforme a la Ley de ingresos que corresponda y demás disposiciones jurídicas aplicables. Para efectos de acceso a datos personales, las leyes que establezcan los costos de reproducción y certificación deberán considerar en su determinación que los montos permitan o faciliten el ejercicio de este derecho.
 
@@ -1030,9 +1030,9 @@ Trámites específicos
 
 Cuando las disposiciones aplicables a determinados tratamientos de datos personales establezcan un trámite o procedimiento específico para solicitar el ejercicio de los derechos ARCO, el responsable deberá informar al titular sobre la existencia del mismo, en un plazo no mayor a cinco días siguientes a la presentación de la solicitud para el ejercicio de los derechos ARCO, a efecto de que este último decida si ejerce sus derechos a través del trámite específico, o bien, por medio del procedimiento que el responsable haya institucionalizado para la atención de solicitudes para el ejercicio de los derechos ARCO, conforme a las disposiciones establecidas en este Capítulo.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Negativa al ejercicio de los derechos ARCO
 
@@ -1044,9 +1044,9 @@ Contra la negativa de dar trámite a toda solicitud para el ejercicio de los der
 
 Portabilidad de datos personales
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 86.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Cuando se traten datos personales por vía electrónica en un formato estructurado y comúnmente utilizado, el titular tendrá derecho a obtener del responsable una copia de los datos personales objeto de tratamiento en un formato electrónico estructurado y comúnmente utilizado, el cual le permita seguir utilizándolos.
 
@@ -1066,9 +1066,9 @@ Obligación general del encargado
 
 El encargado deberá realizar las actividades de tratamiento de los datos personales sin ostentar poder alguno de decisión sobre el alcance y contenido del mismo, así como limitar sus actuaciones a los términos fijados por el responsable.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Formalización de la relación jurídica entre responsable y encargado
 
@@ -1100,9 +1100,9 @@ IX. (DEROGADA, P.O. 5 DE DICIEMBRE DE 2017)
 
 Los acuerdos entre el responsable y el encargado relacionados con el tratamiento de datos personales no deberán contravenir la presente Ley y demás disposiciones aplicables, así como lo establecido en el aviso de privacidad correspondiente.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Consecuencia del incumplimiento de las obligaciones del encargado
 
@@ -1216,17 +1216,17 @@ I. Cuando la transferencia sea nacional y se realice entre responsables en virtu
 
 II. Cuando la transferencia sea internacional y se encuentre prevista en una ley o tratado suscrito y ratificado por México, o bien, se realice a petición de una autoridad extranjera u organismo internacional competente en su carácter de receptor, siempre y cuando las facultades entre el responsable transferente y receptor sean homólogas, o bien, las finalidades que motivan la transferencia sean análogas o compatibles respecto de aquéllas que dieron origen al tratamiento de los datos personales que lleva a cabo el responsable transferente.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Transferencias nacionales de datos personales
 
 Cuando la transferencia sea nacional y (sic) deberá tratar los datos personales comprometiéndose a garantizar su confidencialidad y únicamente los utilizará para los fines que fueron transferidos atendiendo a lo convenido en el aviso de privacidad que le será comunicado por el responsable transferente.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Transferencias internacionales de datos personales
 
@@ -1234,9 +1234,9 @@ El responsable sólo podrá transferir datos personales fuera del territorio nac
 
 En toda transferencia de datos personales, el responsable deberá comunicar al receptor de los datos personales el aviso de privacidad conforme al cual se tratan los datos personales frente al titular.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 100 Bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tratamiento a las transferencias internacionales de datos personales
 
@@ -1294,17 +1294,17 @@ El Instituto podrá inscribir los esquemas de mejores prácticas que haya recono
 
 #### Capítulo II · De las evaluaciones de impacto a la protección de datos personales
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Presentación de evaluaciones de impacto a la protección de datos personales
 
 Cuando el responsable pretenda poner en operación o modificar políticas públicas, sistemas o plataformas informáticas, aplicaciones electrónicas o cualquier otra tecnología que implique el tratamiento intensivo o relevante de datos personales, deberá presentar ante el Instituto una evaluación de impacto a la protección de datos personales cuyo contenido estará determinado por el Sistema Nacional. El Instituto podrá emitir recomendaciones no vinculantes especializadas en la materia de protección de datos personales.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tratamiento intensivo o relevante
 
@@ -1316,17 +1316,17 @@ II. Se traten datos personales sensibles; y
 
 III. Se efectúen o pretendan efectuar transferencias de datos personales.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Plazo para la presentación de evaluación de impacto a la protección de datos personales
 
 El responsable deberá presentar la evaluación de impacto a la protección de datos personales a que se refiere el presente Capítulo ante el Instituto, treinta días anteriores a la fecha en que se pretenda implementar o modificar la política pública, el programa, servicio, sistema de información o tecnología, a efecto de que el Instituto emita el dictamen correspondiente.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Plazo para la emisión del dictamen no vinculante
 
@@ -1344,9 +1344,9 @@ Cuando a juicio del responsable se puedan comprometer los efectos que se pretend
 
 #### Capítulo III · Del oficial de protección de datos personales
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Designación
 
@@ -1366,9 +1366,9 @@ El oficial de protección de datos personales será designado atendiendo a sus c
 
 #### Capítulo Único · De los tratamientos de datos personales por instancias de seguridad, procuración y administración de justicia del estado de Guanajuato
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tratamiento de datos personales por instancias de seguridad, procuración y administración de justicia del estado de Guanajuato
 
@@ -1478,9 +1478,9 @@ Cuando alguna unidad administrativa del responsable se negara a colaborar con la
 
 Cuando persista la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente para que ésta inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 121.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Medidas especiales para grupos vulnerables
 
@@ -1606,9 +1606,9 @@ III. Fomentar la creación de espacios de participación social y ciudadana que 
 
 Recurso de revisión y plazo para su interposición
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 127.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El titular, por sí mismo o a través de su representante, podrá interponer un recurso de revisión ante el Instituto o la Unidad de Transparencia del responsable que haya conocido de la solicitud para el ejercicio de los derechos ARCO, dentro de un plazo que no podrá exceder de quince días contados a partir del día siguiente a la fecha de notificación de la respuesta.
 
@@ -1760,9 +1760,9 @@ Durante el procedimiento a que se refiere el presente Capítulo, el Instituto de
 
 Requerimiento de información adicional al titular
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 137.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Si en el escrito del recurso de revisión el titular no cumple con alguno de los requisitos previstos en el artículo 134 y 135 de la presente Ley y el Instituto no cuenta con elementos para subsanarlos, éste deberá requerir al titular, por una sola ocasión, la información que subsane las omisiones en un plazo que no podrá exceder de cinco días, contados a partir del día siguiente de la presentación del escrito.
 
@@ -1970,9 +1970,9 @@ VIII. El recurrente no acredite interés jurídico.
 
 El desechamiento no implica la preclusión del derecho del titular para interponer ante el Instituto un nuevo recurso de revisión.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 150.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Notificación de la resolución
 
@@ -1990,9 +1990,9 @@ En los casos en que a través del recurso de inconformidad se modifique o revoqu
 
 Facultad de atracción del Instituto Nacional
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 152.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El Pleno del Instituto Nacional, podrá ejercer la facultad de atracción para conocer, sustanciar y resolver aquellos recursos de revisión que por su interés y trascendencia así lo ameriten, en los plazos y términos previstos en la Ley General y demás normatividad aplicable.
 
@@ -2082,9 +2082,9 @@ Si como resultado de las investigaciones previas, el Instituto no cuenta con ele
 
 Acuerdo de inicio del procedimiento de verificación
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 161.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 En el comienzo de todo procedimiento de verificación, el Instituto deberá iniciar con una orden que funde y motive la procedencia de su actuación.
 
@@ -2214,9 +2214,9 @@ Si se negara a firmar el responsable verificado, su representante o la persona c
 
 El responsable verificado podrá formular observaciones en la visita de verificación, así como manifestar lo que a su derecho convenga con relación a los hechos contenidos en el acta respectiva, o bien, podrá hacerlo por escrito dentro de los cinco días siguientes a la fecha en que se hubiere realizado la visita de verificación.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 169.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Medidas cautelares
 
@@ -2242,9 +2242,9 @@ Para tal efecto, el Instituto deberá considerar los elementos ofrecidos por el 
 
 Duración máxima del procedimiento de verificación y emisión de resolución
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 173.
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El procedimiento de verificación deberá tener una duración máxima de cincuenta días, dentro del cual el Instituto deberá emitir una resolución debidamente fundada y motivada, y notificarla al responsable verificado y al denunciante.
 
@@ -2386,9 +2386,9 @@ Si a pesar de la ejecución de las medidas de apremio previstas en el presente C
 
 Transcurrido el plazo, sin que se haya dado cumplimiento, se dará vista a la autoridad competente en materia de responsabilidades.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 191.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Medios de impugnación
 

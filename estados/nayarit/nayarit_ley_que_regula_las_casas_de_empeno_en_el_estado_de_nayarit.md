@@ -349,9 +349,9 @@ II Suspensión.
 
 III Cancelación del permiso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Se impondrá multa de cincuenta a quinientas veces la UMA, cuando:
 

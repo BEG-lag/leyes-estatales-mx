@@ -26,9 +26,9 @@ La presente es de observancia general y regula las relaciones laborales entre lo
 
 La relación jurídica de trabajo reconocida por esta Ley se entiende establecida, para los efectos legales, entre los trabajadores de base al servicio de los Poderes Legislativo, Ejecutivo y Judicial, los Ayuntamientos y aquellos organismos e instituciones, a que se refiere el artículo 1o. de esta Ley.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2021*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2021*
 
 Trabajador es toda persona que presta un servicio físico, intelectual, presencial, virtual o utilizando cualquier medio tecnológico a distancia a los Poderes Legislativo, Ejecutivo y Judicial, a los Ayuntamientos y a los Organismos Descentralizados y empresas de participación estatal en virtud de nombramiento expedido y por figurar en la nómina de pago sus sueldos.
 
@@ -66,17 +66,17 @@ IV. En los Organismos Descentralizados y Empresas de Participación Estatal: Los
 
 V. En los Ayuntamientos: El Secretario, Tesorero, Cajero, Oficial Mayor, COMANDANTE DE POLICÍA, POLICÍAS PREVENTIVOS Y DE TRÁNSITO, Directores y Jefes de Urbanística y Secretario Particular y análogos.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Los trabajadores de base serán los no incluidos en el artículo anterior, serán inamovibles, DE NACIONALIDAD MEXICANA Y SÓLO PODRÁN SER SUSTITUIDOS POR EXTRANJEROS CUANDO NO EXISTAN MEXICANOS QUE PUEDAN DESARROLLAR EL SERVICIO RESPECTIVO. La sustitución de las plazas vacantes o de nueva creación será decidida por el titular de la Dependencia dentro de los seis meses siguientes a la fecha de terminación de la relación laboral oyendo al Sindicato.
 
 Los trabajadores que adquieran base, no serán inamovibles, sino después de seis meses de servicio sin nota desfavorable en su expediente.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El señalamiento de una obra determinada puede únicamente estipularse cuando lo exige su naturaleza.
 
@@ -90,9 +90,9 @@ III. En los demás casos previstos por esta Ley.
 
 Al término de la vigencia del contrato por tiempo determinado, la Dependencia y/o Entidad contratante deberá pagar al trabajador las prestaciones proporcionales al tiempo de prestación de los servicios.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Lo no previsto por esta Ley o disposiciones especiales se aplicará supletoriamente, y en su orden, la Ley Federal de los Trabajadores al Servicio del Estado, y la Ley Federal del Trabajo, la, costumbre, el uso, la jurisprudencia, los principios generales de derecho y la equidad.
 
@@ -102,9 +102,9 @@ Lo no previsto por esta Ley o disposiciones especiales se aplicará supletoriame
 
 Los trabajadores prestarán sus servicios en virtud de nombramiento expedido por el funcionario facultado para extenderlo y por estar incluidos en las nóminas de pago (sic) sus sueldos.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Los mayores de quince años, tendrán capacidad legal para prestar libremente sus servicios, percibir el sueldo correspondiente y ejercitar las acciones derivadas de la presente Ley.
 
@@ -176,9 +176,9 @@ La jornada máxima de trabajo nocturno será de siete horas.
 
 Es jornada mixta la que comprende períodos de tiempo de las jornadas diurna y nocturna, siempre que el período nocturno abarque menos de tres horas y media, pues en caso contrario, se reputará como jornada nocturna. La duración máxima de la jornada mixta será de siete horas y media.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Cuando por circunstancias especiales deban aumentarse las horas de jornada máxima, este trabajo será considerado como extraordinario y nunca podrá exceder de tres horas diarias ni de tres veces por semana.
 
@@ -186,9 +186,9 @@ Cuando por circunstancias especiales deban aumentarse las horas de jornada máxi
 
 Por cada cinco días de trabajo disfrutará el trabajador de dos días de descanso, con goce de salario íntegro.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Las mujeres trabajadoras tendrán los siguientes derechos:
 
@@ -220,9 +220,9 @@ VIII. Las dependencias, entidades, organismos autónomos y demás entes público
 
 *[N. DE E. ESTE PÁRRAFO PERTECE A LA FRACCIÓN VIII] Atendiendo a la naturaleza de las actividades que desempeñen, las autorizaciones se otorgarán gradualmente. Para tal efecto, las trabajadoras deberán dar aviso con al menos cinco días hábiles de anticipación. Además, una vez realizados los exámenes clínicos, deberán presentar el certificado médico correspondiente.*
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 22 BIS.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 2007*
 
 Los hombres trabajadores esposos o concubinos tendrán los siguientes derechos:
 
@@ -270,9 +270,9 @@ El salario será uniforme para cada una de las categorías de trabajadores y ser
 
 Para compensar las diferencias que resulten del distinto costo medio de la vida en diversas zonas económicas del Estado, se crearán partidas destinadas al pago de sobresueldos, determinándose previamente las zonas en que deban cubrirse y que serán iguales para cada categoría.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2007*
-
 ###### ARTICULO 28 BIS.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2007*
 
 Los funcionarios y empleados públicos, desde el nivel de jefe de departamento, del sector central o paraestatal del Poder Ejecutivo, de los poderes Legislativo y Judicial, organismos autónomos, y administración municipal o paramunicipal, no podrán otorgar o recibir por sus servicios personales, recursos adicionales en numerario o en especie, sea cual fuere su denominación, que no estén especialmente previstos y autorizados en las leyes, las estructuras salariales y ocupacionales, los presupuestos respectivos y demás normatividad aplicable.
 
@@ -314,9 +314,9 @@ Los trabajadores tendrán derecho a un aguinaldo anual que estará comprendido e
 
 #### CAPITULO VI · OBLIGACIONES DE LAS INSTITUCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JUNIO DE 2014*
-
 ###### ARTICULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JUNIO DE 2014*
 
 Son obligaciones de las instituciones a que se refiere el artículo 1 de esta Ley:
 
@@ -458,9 +458,9 @@ OCTUBRE DE 2008)
 
 #### CAPITULO X · DE LA REINSTALACION EN EL TRABAJO O DE LA INDEMNIZACION
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Cuando un trabajador resulte cesado injustamente tendrá derecho a optar por una de las siguientes acciones:
 
@@ -468,9 +468,9 @@ a) Reinstalación en el puesto o cargo que desempeñaba con todas las prestacion
 
 b) Indemnización con el importe de tres meses de salario que gozaba al momento del cese.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 En el caso del artículo anterior, si en el juicio correspondiente no comprueba la entidad o dependencia la causa de la rescisión, el trabajador tendrá derecho, además, tratándose de los incisos a) y b) del artículo anterior, a que se le paguen los salarios vencidos computados desde la fecha del despido hasta por un período máximo de doce meses.
 
@@ -690,9 +690,9 @@ VII. La lista de los miembros de que se componga cada Sindicato, con expresión 
 
 El registro de la Federación Estatal se cancelará solamente por disolución o separación de la mayoría de los Sindicatos que lo integran.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 ###### ARTICULO 69 BIS.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
 
 Con la finalidad de garantizar la libertad sindical de los trabajadores, los estatutos de los sindicatos deberán contener:
 
@@ -732,9 +732,9 @@ En virtud de que estos requisitos son esenciales para expresar la libre voluntad
 
 III. Periodo de duración de la directiva sindical, y en el caso de reelección, será facultad de la asamblea decidir mediante voto personal, libre, directo y secreto el periodo de duración y el número de veces que pueden reelegirse los dirigentes sindicales. En caso de reelección de la directiva sindical deberán garantizarse la libertad sindical y para tal efecto, los trabajadores agremiados podrán solicitar el auxilio del Tribunal de Conciliación y Arbitraje en el Estado, con el objeto que certifiquen el cumplimiento de los requisitos antes mencionados. Al concluir la elección, la autoridad laboral deberá formular un acta en la que conste el resultado de la elección y de la forma en que ésta se llevó a cabo, de la que se entregará copia al sindicato o trabajadores solicitantes.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 ###### ARTICULO 69 TER.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
 
 Cuando haya cambio de directiva en un sindicato y éstos soliciten la toma de nota, el Tribunal de Conciliación y Arbitraje deberá verificar, previamente, que se cumplieron con los requisitos establecidos en los estatutos que rigen la vida interna del sindicato y en la Ley, para otorgarla. Si llegare a existir duda en el procedimiento que se siguió, en la resolución o una de sus etapas, por no considerarse el supuesto concreto en los estatutos o la Ley, se estará a los Principios Generales de Derecho, en términos del artículo 8 de la presente norma.
 
@@ -902,15 +902,15 @@ Para la designación de nuevos miembros por vacancia se seguirá el procedimient
 
 Las faltas temporales del Presidente y demás representantes del Tribunal serán cubiertas por los suplentes respectivos.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Presidente del Tribunal durará en su cargo hasta 3 años y disfrutará de los emolumentos que fije el Presupuesto de Egresos del Estado, pudiendo ser ratificado por un periodo más y ser revocado por los representantes por causas graves previstas en la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 #### CAPITULO XVIII · INTEGRACION DEL TRIBUNAL DE CONCILIACION Y ARBITRAJE
+
+*ADICIONADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 ###### ARTICULO 93.
 
@@ -932,9 +932,9 @@ El presidente deberá tener la licenciatura en derecho, cédula profesional, con
 
 El representante de los Trabajadores deberá haber servido al Estado o Municipio como empleado de base, por un período no menor de cinco años, a la fecha de la designación.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 94.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Tribunal contará con un Secretario de Acuerdos, Actuarios y el personal que sea necesario. El personal jurídico y de confianza del Tribunal no deberán ser sindicalizados y estarán sujetos a la presente Ley, pero los conflictos que resulten con motivo de la aplicación de la misma, serán resueltos por las autoridades locales del trabajo.
 
@@ -958,9 +958,9 @@ IV. Conocer de los conflictos sindicales e intersindicales; y,
 
 V. Efectuar el registro de las condiciones generales de trabajo.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 97.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Tan pronto reciba la demanda o el primer escrito relativo a un conflicto individual, colectivo o sindical, el Presidente del Tribunal de Conciliación y Arbitraje citará a las partes dentro de las veinticuatro horas siguientes a una audiencia de conciliación que deberá llevarse a cabo dentro del término de tres días contados a partir de la fecha de la citación. En esta audiencia procurará avenir a las partes; de celebrarse convenio, se elevará a la categoría de laudo ejecutoriado. Si no se avienen, remitirá el expediente a la Secretaría de Acuerdos del Tribunal para que se proceda al arbitraje de conformidad con el procedimiento que establece este capítulo.
 
@@ -998,9 +998,9 @@ IV. La indicación del lugar en que pueden obtenerse las pruebas que el reclaman
 
 V. Los documentos que acrediten la personalidad de su representante sino concurre personalmente, y podrá acompañar las pruebas que disponga.
 
-*ADICIONADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 101 BIS.
+
+*ADICIONADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Tribunal dictará acuerdo admitiendo la demanda si procediere conforme a derecho.
 
@@ -1010,9 +1010,9 @@ La demanda se desechará de plano cuando sea notoriamente frívola o improcedent
 
 Si de la demanda, resulta a juicio del Tribunal, su incompetencia la declarará de oficio o a petición de parte.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 102.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 La contestación de la demanda se presentará en un término que no exceda de cinco días hábiles contados a partir del siguiente de la fecha de su notificación, y su contenido será en los términos del artículo 101. Cuando el domicilio del demandado se encuentre fuera del lugar en que radica el Tribunal se ampliará el término en un día más por cada 100 Kms. de distancia o fracción que exceda de la mitad.
 
@@ -1020,9 +1020,9 @@ La contestación de la demanda se presentará en un término que no exceda de ci
 
 El Tribunal, tan luego como reciba la contestación de la demanda o una vez transcurrido el plazo para contestarla, ordenará la práctica de las diligencias que fueren necesarias y citará a las partes, y en su caso, a los testigos y peritos, para la audiencia de pruebas, alegatos y resolución.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 104.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 En el caso de no lograrse el arreglo conciliatorio, el Tribunal, tendrá a las partes como inconformes y concederá el uso de la palabra al reclamante o a su representante legal para que ratifique, rectifique o amplíe su escrito inicial de demanda, en cuya ampliación sólo podrá aportar nuevos datos respecto a los hechos o incluir mayores prestaciones, sin poder demandar en ese acto a quien no haya incluido en su escrito inicial. Se concederá a las partes el derecho a la réplica y contrarréplica.
 
@@ -1038,9 +1038,9 @@ Los trabajadores podrán comparecer por sí o por representantes acreditados med
 
 Los titulares podrán hacerse representar por apoderados que acrediten ese carácter mediante simple oficio.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 107.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 En la etapa de desahogo, sólo se atenderán las pruebas admitidas, a menos que se refieran a hechos supervenientes, en cuyo caso, se dará vista a la contraria antes de resolver lo procedente. Se exceptúan las relativas a las tachas de testigos.
 
@@ -1048,59 +1048,59 @@ En la etapa de desahogo, sólo se atenderán las pruebas admitidas, a menos que 
 
 Cuando el demandado no conteste la demanda dentro del término concedido se tendrá por contestada la demanda en sentido afirmativo, salvo prueba en contrario.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Tribunal apreciará en conciencia las pruebas que se le presenten, sin sujetarse a reglas fijas para su estimación, y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en el laudo las consideraciones en que se funde la decisión.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Antes de pronunciarse el laudo, el Tribunal podrá solicitar mayor información para mejor proveer en cuyo caso acordarán la práctica de las diligencias necesarias.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Se tendrá por desistida de la acción y de la demanda intentada, a toda persona que no haga promoción alguna en el término de tres meses, siempre que esa promoción sea necesaria para la continuación del procedimiento. El Tribunal, de oficio o a petición de parte, una vez transcurrido este término declarará la caducidad.
 
 No operará la caducidad si está pendiente de dictarse acuerdo o resolución sobre alguna promoción de las partes o la práctica de alguna diligencia o la recepción de informes o copias que se hubieren solicitado.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 112.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Las cuestiones que se susciten sobre personalidad de las partes o personería de sus representantes, o nulidad de actuaciones, se determinará en la vía incidental y serán resueltas de plano.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Tribunal sancionará las faltas de respeto que cometan las partes o quienes intervengan, ya sea por escrito o en cualquier otra forma. Las sanciones consistirán en amonestación o multa. Esta no excederá cinco veces el valor diario de la Unidad de Medida y Actualización.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 114.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Cualquier término no especificado en esta Ley, será de tres días hábiles.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El Tribunal de Conciliación y Arbitraje no podrá condenar el pago de costas.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 Los miembros del Tribunal de Conciliación y Arbitraje no podrán ser recusados pero deberán de excusarse de conocer de los juicios en que intervengan, en los casos en que los una parentesco consanguíneo hasta el tercer grado en línea recta, o colateral hasta el cuarto grado con alguna de las partes, debiendo entrar en funciones el suplente.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2018*
 
 El personal del Tribunal está impedido para actuar como apoderado, representante, asesor o abogado en asuntos particulares en materia de trabajo en tanto sean servidores públicos al servicio de este.
 

@@ -183,9 +183,9 @@ IX. Conformar el Consejo Cultural Honorífico, con la participación de conocedo
 
 X. Las demás que señale esta Ley, su Reglamento y otras disposiciones jurídicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 Corresponde a la Coordinación General de Planeación y Proyectos:
 
@@ -223,9 +223,9 @@ VI. Impulsar el fomento y desarrollo de la cultura y las artes en el Estado; y
 
 VII. Las demás que señale esta Ley, su Reglamento y otras disposiciones jurídicas.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
 
 El Instituto de Educación y la Secretaría de Turismo del Gobierno del Estado, así como las dependencias federales como el Instituto Nacional de Antropología e Historia, la Secretaría de Medio Ambiente y Recursos Naturales, el Consejo Nacional de Fomento Educativo y la Secretaría de Desarrollo Social, en materia de patrimonio cultural, tendrán las facultades previstas en los ordenamientos que les dan origen.
 
@@ -269,9 +269,9 @@ V. Coadyuvar a la elaboración de estudios y proyectos de investigación en la m
 
 #### CAPITULO IV · Del Consejo Consultivo
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 El Consejo Consultivo de Protección y Fomento del Patrimonio Cultural del Estado es un órgano colegiado de consulta y opinión, auxiliar en la protección, conservación, promoción y difusión del patrimonio cultural en el Estado de Aguascalientes, mismo que se integrará por:
 
@@ -309,21 +309,21 @@ Los presidentes municipales se integrarán al Consejo, con derecho a voz y voto,
 
 Los integrantes del Consejo Consultivo tendrán derecho a voz y voto en los temas que se pongan a su consideración, salvo lo dispuesto en el Artículo 19 de la presente ley.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 El Consejo Consultivo podrá invitar a participar con voz en las sesiones, a personas físicas y representantes de organizaciones de la sociedad civil legalmente constituidas cuyo objeto esté relacionado con la protección, fomento y difusión del patrimonio cultural.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Los acuerdos que tome el Consejo Consultivo serán por mayoría de votos de los presentes. En caso de empate, el Presidente tendrá voto do calidad.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Para la validez legal de las sesiones se requerirá la presencia de la mitad más uno de los miembros convocados.
 
@@ -373,17 +373,17 @@ Para que las medidas de protección que prevé esta Ley puedan ser aplicadas, se
 
 Para considerar si un bien es susceptible de ser declarado como patrimonio cultural en el Estado, éste deberá reunir los requisitos establecidos en el Título Segundo de esta Ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2018*
-
 ###### ARTICULO 24.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2018*
 
 El Congreso del Estado o cualquier persona interesada podrá promover ante el Titular del Poder Ejecutivo y a los Ayuntamientos el establecimiento de la declaratoria para que un bien sea considerado como patrimonio cultural.
 
 Para los efectos a que se refiere el párrafo anterior, los interesados deberán presentar junto con su petición los documentos e investigaciones que justifiquen la solicitud.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Los propietarios responsables o poseedores de los bienes que se proponen sean declarados como patrimonio cultural, están obligados a permitir y facilitar su inspección por parte de la Coordinación General de Planeación y Proyectos y la autoridad municipal según corresponda, con el objeto de elaborar propuestas o en su caso emitir recomendaciones de conservación, mismas que deberán ser remitidas al Consejo Consultivo para su dictamen.
 
@@ -417,9 +417,9 @@ VII. La justificación y fundamento legal de la propuesta; y
 
 VIII. La definición y listado de sus partes integrantes, pertenencias y accesorios.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Una vez publicada la declaratoria en el Periódico Oficial la Secretaría General de Gobierno o el Ayuntamiento turnará al Registro Público y a la Coordinación General de Planeación y Proyectos para que el bien descrito sea dado de alta en la sección quinta e incluido en el catálogo respectivo y notificando personalmente al interesado.
 
@@ -467,9 +467,9 @@ El centro de información a que se refiere el artículo anterior, se coordinará
 
 A los bienes declarados como patrimonio cultural, el Registro Público les expedirá un título oficial que los identifique, en el que se reflejarán los actos jurídicos e intervenciones de obra que sobre los mismos se realicen; su forma y contenido se establecerá en el reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 En un plazo no mayor de sesenta días inmediatos a la publicación de la declaratoria en el Periódico Oficial del Estado, la Coordinación General de Planeación y Proyectos o el Ayuntamiento deberá entregar el título oficial al propietario del bien declarado parte del Patrimonio Cultural o a su representante legal, junto con la información referente a:
 
@@ -483,9 +483,9 @@ IV. La demás información que se considere relevante.
 
 A los propietarios o poseedores de los bienes con carácter de patrimonio cultural se les notificará de ello por escrito.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 La Coordinación General de Planeación y Proyectos será responsable de la elaboración, actualización y publicación del catálogo correspondiente en los términos que se establezcan en el Reglamento. Dicho catálogo será accesible al público en general.
 
@@ -631,9 +631,9 @@ Las diversas manifestaciones de épocas en la edificación de un bien o zona del
 
 #### CAPITULO IV · De la Conservación y Mejoramiento del Patrimonio Cultural
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 62.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 El Ayuntamiento no expedirá licencia de cambio de uso de suelo, construcción, remodelación, ampliación o demolición en las zonas o bienes declarados del Patrimonio Cultural, sin antes cerciorarse de que se cuente con la validación de la Coordinación General de Planeación y Proyectos, previo dictamen del Consejo Consultivo, el cual deberá emitirlo en un plazo no mayor de treinta días naturales. Una vez recibida la solicitud con los documentos requeridos conforme a lo establecido por el Código Urbano del Estado y la presente Ley, se emitirá la resolución correspondiente.
 
@@ -647,15 +647,15 @@ II. Se pretenda invadir, desviar o ampliar la vía pública, construyendo vanos,
 
 III. Se afecten símbolos urbanos.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 64.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Los Ayuntamientos, en acuerdo con la Coordinación General de Planeación y Proyectos y previo dictamen del Consejo Consultivo, ordenarán la suspensión y, en su caso la demolición de las obras descritas en el artículo anterior, cuando éstas no cuenten con la validación correspondiente.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 65.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 La Coordinación General de Planeación y Proyectos, en coordinación con las autoridades federales competentes, supervisará las obras de rescate, protección y mejoramiento de un bien declarado monumento histórico, arqueológico o artístico en el Estado.
 
@@ -667,9 +667,9 @@ Es obligación de los propietarios o legítimos poseedores de los bienes del pat
 
 Las personas a que se refiere el artículo anterior, que mantengan conservados y restaurados los bienes inmuebles, zonas y espacios que formen parte del patrimonio cultural del Estado, en los términos de la presente Ley, Ley Federal y el Código Urbano del Estado, podrán solicitar los estímulos en materia del impuesto predial, con base en el dictamen técnico que expida el Consejo Consultivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 68.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 Será necesaria la validación de la Coordinación General de Planeación y Proyectos previo dictamen del Consejo Consultivo, para el establecimiento de talleres o industrias de cualquier índole en zonas típicas; la que sólo se concederá cuando se cumpla con las condiciones impuestas en la propia validación y dictamen técnico, para que los talleres o industrias que se pretendan establecer no estén fuera de la vocación de servicio respecto al entorno urbanístico.
 
@@ -677,9 +677,9 @@ La validación a que se refiere el párrafo anterior, está condicionada a las c
 
 El procedimiento a que se refiere el presente artículo no podrá exceder de un plazo no mayor de cuarenta y cinco días naturales.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2021*
 
 Cuando un taller o industria, se establezca sin la autorización correspondiente en una zona declarada del Patrimonio Cultural o no cumpla con las condiciones que le hayan sido impuestas, el Ayuntamiento o la Coordinación General de Planeación y Proyectos, según sea el caso, podrán proceder a la clausura del mismo.
 
@@ -945,9 +945,9 @@ I. Multa equivalente de 5 a 10,000 veces el valor diario de la unidad de medida 
 
 II. Multa equivalente de 16,000 a 25,000 veces el valor diario de la unidad de medida y actualización, a quienes incurran en los supuestos mencionados en las Fracciones I, II, V, VI, VII, VIII y X.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
-
 ###### ARTICULO 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JUNIO DE 2021*
 
 El titular del Poder Ejecutivo por conducto de la Coordinación General de Planeación y Proyectos independientemente de las sanciones que establezca la Ley Federal y la presente Ley podrán imponer arresto por treinta y seis horas a quien incurra en los siguientes supuestos:
 
@@ -965,9 +965,9 @@ En todo caso el infractor deberá reparar el daño causado a la zona, espacio o 
 
 Cuando el infractor sea un director responsable de la obra de conservación o un perito en la materia debidamente registrado podrá ser inhabilitado como tal de manera temporal o definitiva.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### ARTICULO 102.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los funcionarios públicos que valiéndose de su cargo obtengan un beneficio indebido de un bien, zona o espacio descrito como patrimonio cultural, además de las sanciones que impone el presente capitulo, quedarán sujetos a lo dispuesto por la Ley General de Responsabilidades Administrativas y de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 

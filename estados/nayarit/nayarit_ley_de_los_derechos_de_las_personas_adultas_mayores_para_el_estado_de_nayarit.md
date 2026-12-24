@@ -457,9 +457,9 @@ IV. La terapia oportuna e idónea para atender las enfermedades y anomalías adq
 
 Las autoridades estatales y municipales, así como las instituciones de protección públicas o privadas, en coordinación con la Secretaría de Salud del Estado, atenderán de manera inmediata a las personas adultas mayores y de ser necesario, las canalizarán a los servicios de salud a que estas tengan derecho. La atención deberá darse con calidez, calidad y libre de discriminación de cualquier tipo.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 Las autoridades en materia de salud deberán establecer programas de detección oportuna y tratamiento temprano de enfermedades crónicas degenerativas y neoplasias, del mismo modo deberán brindar atención y asistencia a personas con discapacidad funcional.
 

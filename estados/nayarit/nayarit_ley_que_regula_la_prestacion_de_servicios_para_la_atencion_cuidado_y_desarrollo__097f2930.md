@@ -37,9 +37,9 @@ La persona Titular del Poder Ejecutivo Estatal y los Ayuntamientos que integran 
 
 Los Prestadores de Servicios de Cuidado Infantil, en cualquiera de sus modalidades y tipos, quedan sujetos a lo dispuesto en la presente Ley, Reglamentos y en su caso, a las disposiciones legales y administrativas aplicables.
 
-*REFORMADO, P.O. 8 DE OCTUBRE 2024*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 8 DE OCTUBRE 2024*
 
 En lo no previsto por la presente Ley y su Reglamento, serán de aplicación supletoria, la Ley de los Derechos de niñas, niños y adolescentes para el Estado de Nayarit, las normas estatales en materia de salud, protección civil, educación de ser el caso, el Código Civil para el Estado de Nayarit y demás ordenamientos vigentes en el Estado de Nayarit.
 

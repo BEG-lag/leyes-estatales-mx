@@ -33,9 +33,9 @@ Las vías estatales de comunicación y sus servicios conexos son de utilidad pú
 
 En ningún caso se otorgarán concesiones o permisos a personas que hayan sido condenadas por delito doloso o preterintencional, ni a sociedades cuyo capital esté total o parcialmente representado por acciones al portador.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 En el Estado son autoridades en materia de comunicaciones y transportes, en el ámbito de sus respectivas competencias, las siguientes:
 
@@ -119,9 +119,9 @@ A las personas físicas no se les concederá más de una concesión o permiso, n
 
 El Ejecutivo del Estado, cuando el interés público lo requiera, determinará el número de concesiones o permisos que se otorguen a organismos públicos descentralizados, sociedades, cooperativas, ayuntamientos, ejidos, comunidades o a uniones de ejidos y comunidades.
 
-*REFORMADO PRIMER PARRAFO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 19.
+
+*REFORMADO PRIMER PARRAFO, P.O. 21 DE DICIEMBRE DE 1998*
 
 El titular del Poder Ejecutivo del Estado, a través de la Comisión Coordinadora del Transporte Público de Michoacán, podrá autorizar permisos provisionales según la necesidad por satisfacer y se regirán en todo por lo establecido para las concesiones del mismo tipo de servicio. Estos permisos se otorgarán cuando:
 
@@ -131,15 +131,15 @@ II. Por el volumen de obras o durante la época de cosechas se requiere mayor n�
 
 III. No exista servicio de turismo establecido o habiéndolo, resulte insuficiente.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 El titular del Poder Ejecutivo del Estado, a través de la Comisión Coordinadora del Transporte Público de Michoacán, por cualquier causa imprevista, podrá autorizar permisos de emergencia, los que se regirán por lo establecido para las concesiones del mismo tipo de servicio. Además estos permisos se otorgarán para habilitar un vehículo particular en substitución de un vehículo de servicio público, cuando la unidad autorizada no se encuentre en condiciones de prestar el servicio.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 El titular del Poder Ejecutivo del Estado, a través de la Comisión Coordinadora del Transporte Público de Michoacán, podrá establecer modalidades a las concesiones y permisos, fijando itinerarios, tarifas, horarios, sitios, terminales, tipos de vehículos y cualquier otra especificación del servicio, atendiendo al interés público. Asimismo, el Ejecutivo, en todo tiempo, podrá hacerse cargo, temporal o definitivamente, del servicio público de autotransporte, cuando así lo requiera el interés social.
 
@@ -219,9 +219,9 @@ Servicio de express urbano, suburbano y foráneo será el que se preste en vehí
 
 Servicio de grúas y remolques será aquel que tenga como finalidad transportar o remolcar otros vehículos, ya sea por arrastre o en plataforma y no estará sujeto a itinerario, tarifa ni horario determinados.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 El servicio de carga especial será el que requiera equipo adicional al vehículo, en virtud de las precauciones que, según el tipo de carga, deberán tomarse a juicio de la Secretaría de Comunicaciones y Obras Públicas y de la Comisión Coordinadora del Transporte Público de Michoacán. Este servicio no tendrá itinerario, tarifa ni horario determinados.
 
@@ -231,21 +231,21 @@ Servicio de autotransporte mixto será el que se preste para transportar persona
 
 #### CAPITULO IV · ITINERARIOS, TARIFAS Y HORARIOS
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 Toda autorización de la Comisión Coordinadora del Transporte Público de Michoacán, para la implantación de itinerarios, tarifas y horarios, se establecerá al otorgar la concesión o permiso correspondiente, debiendo regirse por las disposiciones de esta Ley y su reglamento. Cuando el servicio sea foráneo se tomarán como bases: la distancia entre los puntos del itinerario autorizado, las velocidades máximas permitidas, el estado del camino y la importancia de los centros de población.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 El titular del Poder Ejecutivo del Estado, a través de la Comisión Coordinadora del Transporte Público de Michoacán, podrá en cualquier tiempo modificar los itinerarios, tarifas y horarios, por razón de interés público. Los interesados harán las manifestaciones que estimen pertinentes dentro del término de tres días hábiles contados a partir del día en que se les notifiquen las modificaciones.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 En las clases de servicio no previstas por esta Ley, o su reglamento, el titular del Poder Ejecutivo del Estado, a través de la Comisión Coordinadora del Transporte Público de Michoacán, podrá fijar los itinerarios, tarifas y horarios que estime convenientes, de conformidad con los principios de esta Ley.
 
@@ -319,9 +319,9 @@ En caso de que los concesionarios y permisionarios no cumplan con las obligacion
 
 La inobservancia de lo estipulado en esta Ley y su Reglamento, traerá como consecuencia la aplicación de sanciones que tiendan a proteger al público usuario y a normar el servicio que se presta, y que consistirán en multa, suspensión o cancelación de concesión o del permiso.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1998*
 
 La Dirección de Seguridad Pública está facultada para imponer multas a los concesionarios y permisionarios que violen esta Ley y su reglamento, lo que deberá hacer del conocimiento de la Comisión Coordinadora del Transporte Público de Michoacán.
 
@@ -415,9 +415,9 @@ II. Las autoridades, en la transmisión de comunicaciones relacionadas con la se
 
 III. Las personas, en la transmisión de comunicaciones, que se encuentren bajo la hipótesis de lo preceptuado en el artículo 31 en relación con el segundo párrafo del artículo 23 de la Ley de Amparo.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE MAYO DE 2014*
-
 ### TITULO CUARTO · DEL CONSEJO CONSULTIVO DE COMUNICACIONES Y TRANSPORTES E INFRAESTRUCTURA CARRETERA
+
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE MAYO DE 2014*
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE MAYO*
 
@@ -425,9 +425,9 @@ DE 2014)
 
 #### CAPITULO UNICO
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2014*
-
 ###### ARTICULO 53.
+
+*ADICIONADO, P.O. 8 DE MAYO DE 2014*
 
 El Consejo Consultivo de Comunicaciones y Transportes e Infraestructura Carretera es la instancia de participación de los sectores gubernamental, académica y social, en la formulación y evaluación de la política pública, así como de seguimiento de los programas en materia de infraestructura carretera del Estado, de igual forma es un órgano consultivo del Ejecutivo, en la materia.
 
@@ -453,9 +453,9 @@ IX. Designar de entre sus miembros al Secretario Técnico; y,
 
 X Las demás que le encomienden las leyes.
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2014*
-
 ###### ARTICULO 54.
+
+*ADICIONADO, P.O. 8 DE MAYO DE 2014*
 
 El Consejo Consultivo de Comunicaciones y Transportes e Infraestructura Carretera se integra con:
 

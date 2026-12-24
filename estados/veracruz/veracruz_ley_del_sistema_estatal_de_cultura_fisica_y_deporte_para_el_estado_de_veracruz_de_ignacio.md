@@ -145,9 +145,9 @@ XXIV. Promover los mecanismos y acciones encaminados a prevenir la violencia en 
 
 XXV. Las demás que le otorguen esta ley, su reglamento, y demás normas aplicables.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 La coordinación y colaboración entre la Federación, el Estado y los municipios, respecto a la seguridad y prevención en los eventos deportivos masivos o con fines de espectáculo, sin perjuicio de lo dispuesto por la Ley General del Sistema Nacional de Seguridad Pública, será subsidiaria y se sujetará a lo siguiente:
 
@@ -789,19 +789,19 @@ Todos los deportistas que participen en competencias estatales tendrán la oblig
 
 En los eventos deportivos estatales, el Comité Estatal contra el Uso de Substancias Prohibidas será el responsable de aplicar y evaluar controles y dictar las sanciones que correspondan; todo ello apegado a las normas del Comité Olímpico Internacional y de la Comisión Nacional del Deporte.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 #### CAPÍTULO X BIS · DE LA PREVENCIÓN DE LA VIOLENCIA EN EL DEPORTE
 
 *ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 ###### Artículo 69 Bis.
 
-Las disposiciones previstas en este Capítulo serán aplicables a todos los eventos deportivos, sin perjuicio de dar cumplimiento a otros ordenamientos, que en la materia dicten la Federación, el Estado y los Municipios.
-
 *ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
+Las disposiciones previstas en este Capítulo serán aplicables a todos los eventos deportivos, sin perjuicio de dar cumplimiento a otros ordenamientos, que en la materia dicten la Federación, el Estado y los Municipios.
+
 ###### Artículo 69 Ter.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 Para efectos de esta Ley, de manera enunciativa y no limitativa, por actos o conductas violentas o que inciten a la violencia en el deporte se entienden los siguientes:
 
@@ -819,9 +819,9 @@ VI. La facilitación de medios técnicos, económicos, materiales o tecnológico
 
 VII. Las que establezcan la presente Ley, su Reglamento, el Código de Conducta de cada disciplina y demás ordenamientos aplicables.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 ###### Artículo 69 Quater.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 Comete el delito de violencia en eventos deportivos, el espectador o cualquier otra persona que sin ser juez, jugador o parte del cuerpo técnico de los equipos contendientes en eventos deportivos masivos o de espectáculo y encontrándose en el interior de los recintos donde se celebre el evento, en sus instalaciones anexas, en sus inmediaciones o en los medios de transporte organizados para acudir a los mismos, realice por sí mismo o incitando a otros, cualquiera de las siguientes conductas, cuando no resulten dañados bienes de la Nación o afectados servidores públicos federales en el ejercicio de sus funciones:
 
@@ -863,23 +863,23 @@ II. Cumplir con las indicaciones señaladas por el organizador, mismas que deber
 
 Con estricto respeto a las disposiciones y procedimientos previstos en las leyes u ordenamientos en materia de responsabilidades administrativas, civiles y penales aplicables, los asistentes o espectadores que cometan actos que generen violencia u otras acciones sancionables al interior o en las inmediaciones de los espacios destinados a la realización de la cultura física, el deporte y en las que se celebren eventos deportivos en cualquiera de sus modalidades, serán sujetos a la aplicación de la sanción correspondiente, conforme a los ordenamientos referidos por la autoridad competente.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 ###### Artículo 69 Sexies.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 Los deportistas, entrenadores, técnicos, directivos y demás personas, en el ámbito de la disciplina deportiva, deberán actuar conforme a las disposiciones y lineamientos que para prevenir y erradicar la violencia en el deporte se emitan, así como los establecidos en las disposiciones reglamentarias y estatutarias emitidas por las asociaciones deportivas nacionales o estatales respectivas.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 ###### Artículo 69 Septies.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 Los integrantes del Consejo Estatal del Deporte podrán revisar continuamente sus disposiciones reglamentarias y estatutarias, a fin de promover y contribuir a controlar los factores que puedan provocar estallidos de violencia por parte de deportistas y espectadores.
 
 Asimismo, brindarán las facilidades y ayuda necesarias a las autoridades responsables de la aplicación de las disposiciones y lineamientos correspondientes para la prevención de la violencia en el deporte, a fin de conseguir su correcta y adecuada implementación.
 
-*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
-
 ###### Artículo 69 Octies.
+
+*ADICIONADO, G.O. 23 DE OCTUBRE DE 2015*
 
 Para los efectos señalados en este Capítulo, se instituye el padrón de personas sancionadas con suspensión del derecho de asistir a eventos deportivos, en el cual quedarán inscritas las personas a quienes se les imponga como sanción la prohibición o suspensión de asistencia a eventos deportivos masivos o con fines de espectáculo. Este padrón formará parte de las bases de datos del Sistema Nacional de Seguridad Pública, la información en él contenida será confidencial y su acceso estará disponible únicamente para las autoridades de la materia, quienes no podrán usarla para otro fin distinto a hacer efectivas las sanciones de prohibición de asistir a eventos deportivos masivos o con fines de espectáculo.
 

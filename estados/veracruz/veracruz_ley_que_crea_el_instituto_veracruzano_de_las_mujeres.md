@@ -17,9 +17,9 @@ congress_last_reform: '2020-02-26'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, GO. 5 DE FEBRERO DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO, GO. 5 DE FEBRERO DE 2016*
 
 La presente Ley es de orden público y de observancia general en el Estado de Veracruz de Ignacio de la Llave, en materia de igualdad de derechos y oportunidades para las mujeres y hombres, en los términos que establecen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales en la materia y la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
@@ -31,9 +31,9 @@ El objeto de la presente Ley es la creación del Instituto Veracruzano de las Mu
 
 Las mujeres veracruzanas y aquellas que se encuentren en territorio estatal, tendrán garantizada la participación en los programas y acciones que se deriven de la presente Ley, en condiciones que no impliquen cualquier tipo de discriminación conforme a los tratados internacionales suscritos y ratificados por el Estado Mexicano.
 
-*REFORMADO, GO. 5 DE FEBRERO DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, GO. 5 DE FEBRERO DE 2016*
 
 El objeto del Instituto será promover, fomentar e instrumentar las condiciones que posibiliten una cultura de igualdad de género que elimine los obstáculos para el pleno goce y ejercicio de los derechos de las mujeres y sus libertades fundamentales e implementar políticas públicas que favorezcan su desarrollo integral.
 
@@ -95,9 +95,9 @@ IV. Transparencia
 
 #### Capítulo II · Del Instituto y sus atribuciones
 
-*REFORMADO, G.O. 5 DE FEBRERO DE 2016*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 5 DE FEBRERO DE 2016*
 
 El domicilio del Instituto se ubicará en la ciudad de Xalapa-Enríquez, Veracruz, pudiendo establecer oficinas de representación en el Estado.
 
@@ -453,9 +453,9 @@ III. Auxiliar a la Directora en la administración, organización y operación d
 
 IV. Las demás que le confiera el Reglamento Interno.
 
-*ADICIONADO, G.O. 6 DE MARZO DE 2019*
-
 ###### Artículo 20 Bis.
+
+*ADICIONADO, G.O. 6 DE MARZO DE 2019*
 
 La Directora del Instituto propondrá a la Junta de Gobierno el nombramiento o remoción de la Coordinadora del Refugio, quien deberá cumplir los siguientes requisitos:
 
@@ -475,9 +475,9 @@ V. No tener antecedentes de haber sido sancionada por ejercer algún tipo o moda
 
 VI. No haber sido inhabilitada, para ocupar cargo público, por el órgano fiscalizador correspondiente.
 
-*ADICIONADO, G.O. 6 DE MARZO DE 2019*
-
 ###### Artículo 20 Ter.
+
+*ADICIONADO, G.O. 6 DE MARZO DE 2019*
 
 La Coordinadora del Refugio tendrá las siguientes facultades y obligaciones:
 
@@ -511,9 +511,9 @@ El Instituto contará con dos órganos auxiliares de carácter honorífico, repr
 
 El Consejo Consultivo es un órgano asesor para las políticas y acciones que se emprendan en beneficio de las mujeres en el marco de esta Ley.
 
-*REFORMADA, G.O. 5 DE FEBRERO 2016*
-
 ###### Artículo 23.
+
+*REFORMADA, G.O. 5 DE FEBRERO 2016*
 
 El Consejo Consultivo estará integrado por un número no menor de doce ni mayor a veinte mujeres que propongan las diferentes organizaciones sociales, asociaciones civiles, instituciones académicas, campesinas e indígenas y, en general, mujeres de los diferentes sectores de la sociedad, con experiencia o formación en el ámbito de la igualdad de género y derechos humanos de las mujeres.
 
@@ -559,9 +559,9 @@ VII. Apoyar el fortalecimiento de las organizaciones de mujeres y de las que tra
 
 VIII. Las que determine el Reglamento Interno y demás disposiciones aplicables.
 
-*REFORMADA, G.O. 5 DE FEBRERO 2016*
-
 ###### Artículo 30.
+
+*REFORMADA, G.O. 5 DE FEBRERO 2016*
 
 El Consejo Social será la instancia competente para presentar ante el Instituto, la situación que enfrentan las mujeres y las propuestas e iniciativas necesarias para su atención.
 
@@ -623,9 +623,9 @@ Los Consejos Consultivo y Social, convocarán a la sociedad civil para que prese
 
 #### Capítulo VIII · De los mecanismos de coordinación
 
-*REFORMADO, G.O. 5 DE FEBRERO DE 2016*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 5 DE FEBRERO DE 2016*
 
 El Instituto a través de su Directora, establecerá vínculos de coordinación y colaboración con el Poder Judicial, con el Poder Legislativo y con los Organismos Autónomos, a fin de realizar todas las acciones pertinentes para lograr la igualdad sustantiva entre mujeres y hombres.
 

@@ -130,9 +130,9 @@ XIV. Diseñar el establecimiento y aplicación de los instrumentos económicos, 
 
 XV. Las demás que se establezcan en esta ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría tendrá las siguientes atribuciones:
 
@@ -184,9 +184,9 @@ XIX. Establecer las bases que permitan la transición del uso de bolsas y popote
 
 XX. Las demás que se establezcan en esta ley y otros ordenamientos que resulten aplicables.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría tendrá las siguientes atribuciones::
 
@@ -274,9 +274,9 @@ Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 
 y Gestión Integral de los Residuos
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 El Ejecutivo del Estado a través de la Secretaría establecerá el programa estatal para la prevención y gestión integral de los residuos, de conformidad con esta ley, con el diagnóstico básico para la gestión integral de residuos sólidos urbanos y de manejo especial y demás disposiciones aplicables.
 
@@ -304,9 +304,9 @@ X. Determinar las medidas conducentes para evitar la disposición final de resid
 
 XI. Los demás que establezca el reglamento de esta ley y otros ordenamientos jurídicos aplicables.
 
-*ADICIONADO, P.O. 24 DE JULIO DE 2020*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO, P.O. 24 DE JULIO DE 2020*
 
 El programa estatal para la prevención y gestión integral de los residuos contendrá, además la información necesaria para reemplazar las bolsas de plástico y popotes por productos degradables o biodegradables, bajo los siguientes lineamientos:
 
@@ -318,9 +318,9 @@ III. Promover campañas de concientización entre los propietarios de establecim
 
 IV. Promover el otorgamiento de incentivos y estímulos para aquellos que realicen acciones tendientes a reemplazar las bolsas de plásticos y popotes por artículos degradables o biodegradables con el fin de procurar mantener el equilibrio ecológico.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría formulará, instrumentará y revisará el programa para la prevención y gestión integral de los residuos de manejo especial.
 
@@ -374,9 +374,9 @@ II. Que se trate de residuos de alto volumen de generación, producidos por un n
 
 III. Que se trate de residuos que representen un riesgo a la población, al ambiente o a los recursos naturales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
 
 Los grandes generadores de residuos sólidos urbanos y de manejo especial, deberán integrar una propuesta para sustentar el desarrollo de cada uno de los planes de manejo, que se entregará a la Secretaría para su validación y en la cual se asentará, entre otros, lo siguiente:
 
@@ -398,9 +398,9 @@ VII. La indicación de que parte de la información proporcionada a la Secretar�
 
 VIII. Los indicadores para evaluar el desempeño del plan de manejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría podrá convocar conjuntamente con los ayuntamientos de manera gradual, a los productores, importadores, distribuidores y comercializadores de productos de consumo que al desecharse se conviertan en residuos sólidos urbanos y de manejo especial, susceptibles de ser objeto de planes de manejo de conformidad con las disposiciones de la ley general, las normas oficiales mexicanas y esta ley a fin de:
 
@@ -436,9 +436,9 @@ El Ejecutivo del Estado, en coordinación con las autoridades competentes, evalu
 
 En aquellos casos en que sea técnica y económicamente factible, se promoverá la creación de cadenas productivas y se brindarán incentivos para el establecimiento de los planes de manejo.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría promoverá la aplicación de incentivos para alentar la inversión del sector privado en el desarrollo tecnológico, adquisición de equipos y en la construcción de infraestructura para facilitar la prevención de la generación, la reutilización, el reciclaje, el tratamiento y la disposición final ambientalmente adecuados de los residuos sólidos urbanos y de manejo especial, así como de los residuos peligrosos domiciliarios y los generados por los microgeneradores.
 
@@ -494,9 +494,9 @@ III. La eficiencia administrativa, a través del consumo racional y sustentable 
 
 Asimismo, promoverán que en sus procesos de adquisiciones de bienes para la prestación de sus servicios y cumplimiento de sus funciones, se opte por la utilización y el consumo de productos compuestos total o parcialmente de materiales valorizables.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría prestará su apoyo a los poderes del Estado, a los ayuntamientos, así como a los organismos autónomos en la formulación de los sistemas de manejo ambiental.
 
@@ -534,9 +534,9 @@ X. Otros que sean determinados como tales por la Secretaría.
 
 Los residuos sólidos urbanos podrán clasificarse en orgánicos e inorgánicos con objeto de facilitar su separación primaria y secundaria, de conformidad con los programas estatales y municipales para la prevención y gestión integral de los residuos y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La clasificación de residuos sólidos urbanos y de manejo especial sujetos a planes de manejo, se llevará a cabo de conformidad con los criterios que se establezcan en las normas oficiales mexicanas que al efecto se expidan y que contendrán los listados de los mismos y cuya emisión estará a cargo de la Secretaría.
 
@@ -644,9 +644,9 @@ La etapa de limpia o barrido se excluye del manejo integral de residuos de manej
 
 Tratándose de los residuos sólidos urbanos, las etapas de limpia o barrido, recolección, traslado o trasportación, tratamiento y disposición final estarán a cargo de los municipios por ser un servicio público.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
 
 Se requiere autorización de la Secretaría para llevar a cabo las etapas del manejo integral de residuos de manejo especial establecidas en las fracciones II, III y de la V a la XII del artículo anterior.
 
@@ -696,9 +696,9 @@ IV. No realizar la reparación del daño ambiental que se cause con motivo de la
 
 V. Incumplir con las obligaciones establecidas en la autorización, la presente ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O.21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 41-A.
+
+*ADICIONADO, P.O.21 DE NOVIEMBRE DE 2017*
 
 Las autorizaciones establecidas en la presente ley, otorgadas por la dependencia estatal o municipal, entidad u organismo competente, se entenderán refrendadas, renovadas o revalidadas con la presentación del pago de los derechos correspondientes.
 
@@ -706,9 +706,9 @@ La autoridad competente contará con un plazo de tres meses a partir del refrend
 
 Transcurrido el plazo señalado en el párrafo anterior sin que se haya subsanado el incumplimiento, procederá la cancelación de la autorización correspondiente.
 
-*ADICIONADO, P.O.21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 41-B.
+
+*ADICIONADO, P.O.21 DE NOVIEMBRE DE 2017*
 
 Para el refrendo, renovación o revalidación de las autorizaciones establecidas en esta ley, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la dependencia, entidad u organismo de la Administración Pública Estatal o Municipal ante la que se realicen.
 
@@ -788,9 +788,9 @@ Los sitios destinados al tratamiento y disposición final de residuos sólidos u
 
 Los productores y comercializadores cuyos productos y servicios generen residuos susceptibles de valorización mediante procesos de reciclaje realizarán planes de manejo que establezcan las acciones para minimizar la generación de sus residuos, su manejo responsable y para orientar a los consumidores sobre las oportunidades y beneficios de dicha valorización para su aprovechamiento.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría en coordinación con los ayuntamientos de conformidad con el programa estatal para la prevención y gestión integral de los residuos, instrumentarán programas para la utilización de materiales o subproductos provenientes de los residuos a fin de promover mercados para su aprovechamiento, vinculando al sector privado, organizaciones sociales y otros agentes económicos.
 
@@ -848,9 +848,9 @@ I. Llevar a cabo las acciones necesarias para remediar las condiciones del suelo
 
 II. En caso de que la remediación no fuera factible, a reparar el daño causado a terceros o al ambiente de conformidad con la legislación aplicable.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría establecerá los lineamientos generales para la remediación de los sitios contaminados.
 
@@ -864,23 +864,23 @@ REPARACIÓN DEL DAÑO Y RECURSO DE REVISIÓN
 
 #### Capítulo Primero · De la Inspección y Vigilancia
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría realizará en el ámbito de su competencia, los actos de inspección y vigilancia del cumplimiento de las disposiciones contenidas en el presente ordenamiento, así como las que del mismo se deriven.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 Las visitas de inspección que realice la Secretaría, se realizarán conforme a las disposiciones y formalidades que para la inspección y vigilancia prevé la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado.
 
 #### Capítulo Segundo · De las Medidas de Seguridad
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JUNIO DE 2008*
 
 La Secretaría y los ayuntamientos podrán según corresponda ordenar fundada y motivadamente, cuando las operaciones y procesos empleados durante el acopio, recolección, almacenamiento, transporte, co-procesamiento, reciclaje, tratamiento o disposición final de residuos representen riesgos inminentes o significativos de desequilibrio ecológico, o de daño o deterioro grave a los recursos naturales, casos de contaminación con repercusiones peligrosas para los ecosistemas, sus componentes o para la salud pública las siguientes medidas de seguridad:
 
@@ -900,17 +900,17 @@ Cuando se ordene alguna de las medidas de seguridad previstas en esta ley, se in
 
 #### Capítulo Tercero · De las Sanciones Administrativas
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 Las violaciones a los preceptos de esta ley, sus reglamentos y las disposiciones que de ella emanen, serán sancionadas administrativamente por la Secretaría en los términos de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado y por las autoridades municipales en el ámbito de su competencia, considerándose además para su imposición que sean acordes con el daño ambiental ocasionado y con el beneficio económico obtenido por la violación a la legislación ambiental vigente.
 
 #### Capítulo Cuarto · De la Denuncia Popular
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 Toda persona podrá denunciar ante la Secretaría o ante otras autoridades que resulten competentes todo hecho, acto u omisión que produzca o pueda producir desequilibrio ecológico o daños al ambiente o a los recursos naturales derivados del manejo inadecuado de los residuos, o contravenga las disposiciones de la presente ley y de los demás ordenamientos que regulen materias relacionadas con la misma.
 
@@ -926,9 +926,9 @@ Se establece la responsabilidad solidaria, independiente de toda falta, de los g
 
 La exención de responsabilidad sólo se producirá acreditando que, a pesar de haberse adoptado todas las medidas destinadas a evitarlos y sin mediar culpa concurrente del generador u operador de instalaciones, los daños y perjuicios se produjeron por culpa exclusiva de la víctima o de un tercero por quien no se deba responder.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019) (REFORMADO, P.O. 6 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019) (REFORMADO, P.O. 6 DE JUNIO DE 2008*
 
 Todo servidor público está obligado a denunciar ante la Secretaría o la Fiscalía General del Estado cualquier alteración al ambiente de que tenga conocimiento en razón de su cargo. Los funcionarios públicos que deban velar por el cumplimiento de lo establecido en la normatividad ambiental incurrirán en responsabilidad solidaria en caso de omisión o incumplimiento de deberes, sin perjuicio de las responsabilidades que correspondan. Además serán proporcionalmente responsables por los daños causados al ambiente en el tanto que les sean imputables.
 

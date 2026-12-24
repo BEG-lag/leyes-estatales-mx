@@ -167,9 +167,9 @@ IV. Medidas administrativas encaminadas a disminuir la disponibilidad de medios 
 
 V. La aplicación de estrategias para garantizar la no repetición de casos de victimización.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 11 Bis.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2026*
 
 Las estrategias estatales y municipales de prevención social deberán contemplar programas específicos dirigidos a la reconstrucción del tejido social, promoviendo la convivencia armónica, la inclusión comunitaria y la participación activa de la ciudadanía.
 

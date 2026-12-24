@@ -199,17 +199,17 @@ Cuando en las manifestaciones o avisos exigidos no se expresen los datos o no se
 
 Si transcurrido dicho plazo, no se expresan los datos o no se presentan los documentos o planos requeridos, la Tesorería Municipal no tomará en cuenta las manifestaciones o avisos, sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 #### CAPITULO II · Del Impuesto sobre Adquisición de Inmuebles
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 ##### SECCION PRIMERA · Del Objeto
 
-*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
+*REFORMADA, P.O. 11 DE AGOSTO DE 1991*
 
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PARRAFO, P.O. 23 DE AGOSTO DE 2010*
 
 Será objeto de este impuesto:
 
@@ -253,9 +253,9 @@ En la constitución, adquisición o extinción del usufructo o de la nuda propie
 
 De los Sujetos
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Están obligados al pago de este impuesto las personas físicas o morales que adquieran inmuebles que consistan en el suelo ó en el suelo y las construcciones adheridas a él, ubicados en el Municipio, por cualesquiera de las figuras enumeradas en el Artículo 22 de esta Ley.
 
@@ -263,9 +263,9 @@ Están obligados al pago de este impuesto las personas físicas o morales que ad
 
 DE LA BASE
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Será base para el pago de impuesto, el avalúo para efectos fiscales, al que le será disminuida la cantidad sobre la cual se calculó este impuesto sobre su última adquisición, siempre y cuando ésta se hubiere realizado dentro de los tres años inmediatos anteriores a la adquisición por la que se calcula el impuesto. El avalúo podrá ser a elección del adquirente:
 
@@ -301,9 +301,9 @@ Para los fines de esta Ley se considera que el usufructo y la nuda propiedad tie
 
 DE LA TASA
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2010*
 
 Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas que para tal efecto señale la Ley de Ingresos del Municipio.
 
@@ -311,9 +311,9 @@ Este impuesto se liquidará y recaudará de conformidad con las cuotas y tasas q
 
 DEL PAGO
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 El pago de este impuesto se hará dentro del plazo de treinta días, contados a partir de la fecha en que se hubiere celebrado el acto o contrato, protocolizado las diligencias o causado ejecutoria la resolución por virtud de la cual se adjudiquen los bienes. Si la operación se efectúa fuera del Estado, el plazo para el pago del impuesto será de sesenta días.
 
@@ -325,9 +325,9 @@ En caso de rescisión tendrá derecho a la devolución del impuesto.
 
 DE LAS EXENCIONES
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 No se pagará el impuesto establecido en esta ley:
 
@@ -343,9 +343,9 @@ II.- En las transmisiones de bienes y derechos que por rescisión del contrato v
 
 DE LA RESPONSABILIDAD SOLIDARIA
 
-*REFORMADO, P.O. 4 DE JUNIO DE 1995*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 4 DE JUNIO DE 1995*
 
 El pago del impuesto deberá hacerse dentro de los quince días siguientes a aquél en el que se realice cualquiera de los supuestos que a continuación se señalan:
 
@@ -365,17 +365,17 @@ El contribuyente podrá pagar el impuesto por anticipado.
 
 DE LAS OBLIGACIONES DE TERCEROS
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Para los efectos del Artículo 26, los notarios públicos o quienes hagan sus veces y los funcionarios públicos, deberán dar aviso a la Dirección de Finanzas de los actos o contratos en que intervengan y que resulten gravados con este impuesto.
 
 Los particulares tendrán la misma obligación, tratándose de Escrituras otorgadas fuera del Estado.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos a que se refiere el artículo anterior, se harán en las formas aprobadas por las autoridades fiscales, debiendo proporcionar los datos que las mismas indiquen.
 
@@ -383,9 +383,9 @@ Tratándose de operaciones sobre inmuebles se acompañarán el plano catastral c
 
 Estos documentos deberán contener los datos actualizados hasta el mes en que los jueces y notarios autoricen la Escritura, actos o contratos.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los avisos deberán presentarse ante la autoridad fiscal dentro de los treinta días siguientes a la fecha del documento en que se haga constar el acto o contrato.
 
@@ -393,9 +393,9 @@ Cuando en los avisos o manifestaciones no se acompañe la documentación requeri
 
 Si transcurrido dicho término no se presenta la documentación requerida, se tendrán por no presentadas dichas manifestaciones o avisos, sin perjuicio de imponer al infractor las sanciones que procedan.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 1991*
 
 Los notarios o quienes hagan sus veces, los registradores y las autoridades competentes, no expedirán testimonio, ni registrarán o darán trámite a actos o contratos en que intervengan, o documentos que se les presenten si no se les comprueba el pago de este impuesto.
 
@@ -673,15 +673,15 @@ Este impuesto se causará y pagará de conformidad con lo que al efecto señale 
 
 ### TITULO SEGUNDO · DE LOS DERECHOS
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2006*
-
 #### CAPÍTULO PRIMERO · (SIC)
+
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2006*
 
 Por Servicios de Alumbrado Público
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 67 A.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 El servicio de alumbrado público estará a cargo de este Municipio de Rincón de Romos y será suministrado dentro del territorio del mismo, quedando determinada la forma de recaudación de la aportación social del alumbrado público (ASAP), según lo establezca el convenio del Municipio con la Comisión Federal de Electricidad.
 
@@ -733,9 +733,9 @@ El servicio de alumbrado público estará a cargo de este Municipio de Rincón d
 
 (DEROGADO, P.O. 16 DE DICIEMBRE DE 2019)
 
-*REFORMADA SU DENOMINACION [N. DE E. ANTES SECCION UNICA], P.O. 31 DE DICIEMBRE DE 2006*
-
 #### CAPITULO SEGUNDO
+
+*REFORMADA SU DENOMINACION [N. DE E. ANTES SECCION UNICA], P.O. 31 DE DICIEMBRE DE 2006*
 
 ###### ARTICULO 68.
 

@@ -34,9 +34,9 @@ IV. Establecer los principios rectores y criterios que orientarán la política 
 
 V. Establecer las bases generales para la participación de los sectores privado y social en las acciones tendientes a garantizar la protección de niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 3 DE MARZO DE 2023*
 
 Esta Ley deberá aplicarse conjuntamente con la Constitución Política de los Estados Unidos Mexicanos, la Convención Sobre los Derechos del Niño y demás tratados internacionales de los que México sea parte, la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, la Ley General, de los Derechos de Niñas, Niños y Adolescentes, el Código Familiar del Estado de Michoacán, Ley de Adopción y Acogimiento Familiar del Estado de Michoacán de Ocampo y demás legislación aplicable en la materia.
 
@@ -70,9 +70,9 @@ Las políticas públicas deberán contribuir a la formación física, psicológi
 
 Ningún niño, niña o adolescente podrá ser privado de la convivencia física con su madre, padre o familia a causa de pobreza, pandemia o emergencia sanitaria.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -150,9 +150,9 @@ XXIX. Sistemas Municipales DIF: Los Sistemas Municipales para el Desarrollo Inte
 
 XXX. Tratados Internacionales: Los Tratados internacionales vigentes en materia de derechos humanos de los que el Estado Mexicano sea parte.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. Para efectos de los tratados internacionales y la mayoría de edad, son niños los menores de dieciocho años de edad.
 
@@ -204,9 +204,9 @@ Es deber de la familia, la comunidad a la que pertenecen, del Estado y, en gener
 
 Es obligación de toda persona que tenga conocimiento de casos de niñas, niños y adolescentes que sufran o hayan sufrido, en cualquier forma, violación de sus derechos, hacerlo del conocimiento inmediato de las autoridades competentes, de manera que pueda seguirse la investigación correspondiente y, en su caso, instrumentar las medidas cautelares, de protección y de restitución integrales procedentes en términos de las disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
 
 Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:
 
@@ -328,9 +328,9 @@ Para efectos del reconocimiento de maternidad y paternidad de niñas, niños y a
 
 #### CAPÍTULO V · DERECHO A VIVIR EN FAMILIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Niñas, niños y adolescentes tienen derecho a vivir en una familia. Este derecho será prioritario en la toma de decisiones de quienes ejercen la patria potestad o tutela, así como en las resoluciones de las autoridades administrativas, jurisdiccionales y ministeriales. Siempre que sea posible deberán crecer bajo la responsabilidad y el cuidado de sus padres o quien ejerza la patria potestad, en un ambiente que favorezca su desarrollo integral.
 
@@ -360,9 +360,9 @@ Cuando niñas, niños y adolescentes sean privados de sus padres o familiares, l
 
 Para efectos del párrafo anterior, el Sistema Estatal DIF deberá otorgar acogimiento correspondiente conforme lo previsto en esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En los casos de traslados o retenciones ilícitas de niñas, niños y adolescentes, se estará a lo dispuesto en la legislación aplicable en la materia. En los casos en que, de manera dolosa, niñas, niños o adolescentes hayan sido separados de su madre, padre o familia, o hayan sido restringidas u obstaculizadas sus convivencias físicas, la Procuraduría de Protección, jueces, magistrados e instituciones de seguridad pública, quedarán obligados a restituir de inmediato su interés superior, conforme a sus respectivas atribuciones.
 
@@ -370,9 +370,9 @@ Cuando las autoridades estatales o municipales de Michoacán, tengan conocimient
 
 Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en territorio estatal o haya sido trasladado legalmente pero retenido ilícitamente, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, estarán obligadas a coadyuvar en su localización, a través de los programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños o alienación y en la substanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MARZO DE 2023*
 
 La Procuraduría de Protección deberá otorgar medidas especiales de protección a niñas, niños y adolescentes que se encuentren separados de su madre y padre o familiares por resolución judicial, abandono o exposición, atendiendo a la legislación aplicable en la materia, y se asegurará que a niñas, niños y adolescentes se les restituya su derecho a vivir en familia, para lo cual determinará la opción más adecuada, de acuerdo a su interés superior, entre las siguientes:
 
@@ -446,9 +446,9 @@ III. Se tomará en consideración el grado de parentesco; la relación de afinid
 
 IV. Se procurará no separar a hermanas y hermanos, pero si hubiere necesidad de ello, se establecerán medidas para que mantengan vínculos de convivencia, contacto y comunicación permanente.
 
-*REFORMADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 3 DE MARZO DE 2023*
 
 Una vez autorizada la asignación de niñas, niños o adolescentes a una familia de cogida certificada y/o familia pre-adoptiva, la Procuraduría de Protección, deberá dar seguimiento a la convivencia entre ellos y al proceso de adaptación conforme a su nueva situación, con la finalidad de prevenir o superar las dificultades que se puedan presentar.
 
@@ -456,9 +456,9 @@ Si no se logran consolidar las condiciones de adaptación de niñas, niños y ad
 
 Corresponde al Consejo Técnico de Adopción y Acogimiento Familiar, por conducto de la Procuraduría de Protección, revocar la asignación y boletinar a las familias que antepongan sus intereses personales a los de las niñas, niños y adolescentes, así como ejercer las facultades que le otorgan la presente ley y demás disposiciones aplicables, cuando se violenten los derechos de niñas, niños y adolescentes que hayan sido asignados.
 
-*REFORMADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 3 DE MARZO DE 2023*
 
 El Sistema Estatal DIF contará con un sistema, de información que permita registrar a niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción o asignados a un acogimiento familiar;·así como el listado de las personas solicitantes de adopción, adopciones concluidas, solicitantes de familias de acogida, asignaciones de niñas, niños o adolescentes en acogimiento familiar e informar de manera trimestral a la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes.
 
@@ -496,15 +496,15 @@ Para la revocación de las autorizaciones e inhabilitación a que se refiere est
 
 Las autoridades competentes en materia de desarrollo integral de la familia e instituciones públicas ofrecerán orientación, cursos y asesorías, así como servicios terapéuticos en materia de pareja, de maternidad y paternidad, entre otros.
 
-*ADICIONADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, P.O. 3 DE MARZO DE 2023*
 
 El Estado reconoce que, el proceso de adopción y el acogimiento familiar, responden al interés superior de la niñez y adolescencia como consideración primordial y cómo formas supremas para restituir o garantizar el derecho de vivir en familia a niñas, niños o adolescentes que, por diversas razones, no pueden vivir con su familia de origen o extensa.
 
-*ADICIONADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 27 Ter.
+
+*ADICIONADO, P.O. 3 DE MARZO DE 2023*
 
 El acogimiento familiar a niñas, niños y adolescentes, es de naturaleza restitutiva, permite a las niñas, niños y adolescentes vivir en familia, y será utilizada como prioridad para evitar el acogimiento residencial.
 
@@ -522,23 +522,23 @@ I. Se encuentren bajo tutela del Estado, cuando no sea susceptible de adopción;
 
 II. Tengan su Informe de Situación Actualizada.
 
-*ADICIONADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 27 Sexies.
+
+*ADICIONADO, P.O. 3 DE MARZO DE 2023*
 
 Una vez iniciado el acogimiento familiar, la Procuraduría de Protección a través de su personal, conforme a la Ley de Adopción y Acogimiento Familiar del Estado de Michoacán de Ocampo, realizará visitas de supervisión a fin de verificar si la niña, niño o adolescente que tienen bajo su cuidado, seguridad y protección, cuenta con los elementos de carácter social, educativo y de salud.
 
 Si derivado de la supervisión se desprende que existe alguna vulneración o riesgo de vulneración de derechos de niñas, niños y adolescentes en acogimiento, el Consejo y la Procuraduría de Protección atenderán a lo dispuesto en la Ley de Adopción y Acogimiento Familiar del Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 3 DE MARZO DE 2023*
-
 ###### Artículo 27 Septies.
+
+*ADICIONADO, P.O. 3 DE MARZO DE 2023*
 
 El consejo, por conducto de la Procuraduría de Protección, podrá revocar la certificación otorgada, conforme a lo los (sic) establecido en la Ley de Adopción y Acogimiento Familiar del Estado de Michoacán de Ocampo y en los lineamientos de la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE ABRIL DE 2021*
-
 #### CAPÍTULO VI · DERECHO A LA IGUALDAD SUSTANTIVA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE ABRIL DE 2021*
 
 ###### Artículo 28.
 
@@ -584,9 +584,9 @@ Los reportes deberán contener la información seccionada por edad, sexo, escola
 
 #### CAPÍTULO VIII · DERECHO A VIVIR EN CONDICIONES DE BIENESTAR Y A UN SANO DESARROLLO INTEGRAL
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2016*
 
 Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones adecuadas que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
@@ -596,9 +596,9 @@ Las autoridades estatales y municipales, estarán obligadas de manera subsidiari
 
 Las leyes estatales en el ámbito de sus respectivas competencias, establecerán como edad mínima para contraer matrimonio los 18 años.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2017*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2017*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, estarán obligadas a desarrollar y ejecutar programas, políticas públicas y acciones integrales, para apoyar en forma efectiva a niñas, niños y adolescentes en situación de calle, considerando sus necesidades básicas.
 
@@ -608,9 +608,9 @@ P.O. 25 DE JULIO DE 2016)
 
 #### CAPÍTULO IX · DERECHO DE ACCESO A UNA VIDA LIBRE DE MALTRATO O VIOLENCIA Y A LA INTEGRIDAD PERSONAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2016*
 
 Niñas, niños y adolescentes tienen derecho a vivir en un contexto libre de maltrato o violencia y a que se resguarde su integridad personal, física y emocional, a fin de lograr las mejores condiciones para favorecer su bienestar y desarrollo integral.
 
@@ -664,25 +664,25 @@ Para el estudio, la autoridad competente, deberá auxiliarse de las Institucione
 
 Se considera maltrato y violencia el hecho de que alguno de los progenitores o familiares impida, dificulte u obstaculice la convivencia de la niña, niño o adolescente con su padre, madre o con los demás integrantes de su familia.
 
-*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 32 bis.
+
+*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
 
 En los casos en que niñas, niños y adolescentes sean víctimas de delitos, se aplicarán las disposiciones de la Ley de Atención a Víctimas para el Estado de Michoacán de Ocampo y demás disposiciones que resulten aplicables. En todos los casos, los protocolos de atención que se desarrollen e implementen, deberán considerar su edad, desarrollo evolutivo, cognoscitivo y madurez para la implementación de las acciones de asistencia y protección respectivas, así como la reparación integral del daño.
 
 Para el cumplimiento de lo dispuesto en el párrafo anterior, el Sistema Estatal de Protección Integral, deberá coordinarse con el Sistema Estatal de Atención a Víctimas, el cual procederá a través de su Comisión Ejecutiva en los términos de la legislación aplicable.
 
-*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 32 ter.
+
+*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
 
 Adicionalmente, en los casos de violencia sexual en contra de niñas, niños y adolescentes, las autoridades estatales y municipales deberán actuar bajo los lineamientos establecidos en el Protocolo de Atención Inmediata.
 
 #### CAPÍTULO X · DERECHO A LA PROTECCIÓN DE LA SALUD Y A LA SEGURIDAD SOCIAL
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
 
 Niñas, niños y adolescentes tienen derecho a disfrutar del más alto nivel posible de salud, así como a recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable.
 
@@ -754,9 +754,9 @@ Las autoridades estatales y municipales en el ámbito de sus respectivas compete
 
 #### CAPÍTULO XI · DERECHO A LA INCLUSIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES CON DISCAPACIDAD
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Niñas, niños y adolescentes con discapacidad tienen derecho a la igualdad sustantiva de condiciones con los demás niñas, niños y adolescentes, a vivir incluidos en la comunidad y a disfrutar de los derechos contenidos en la presente Ley, la Constitución Federal, la Constitución Estatal, los tratados internacionales y demás leyes aplicables.
 
@@ -960,9 +960,9 @@ VII. Lo dispuesto en este capítulo se ejercerá en concordancia con el derecho 
 
 #### CAPÍTULO XV · DERECHOS A LA LIBERTAD DE EXPRESIÓN Y DE ACCESO A LA INFORMACIÓN
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Niñas, niños y adolescentes tienen derecho a expresar libremente sus pensamientos, ideas u opiniones tanto en el ámbito público como privado, ya sea oralmente, por escrito o medio impreso, en forma artística o por cualquier otro medio elegido por ellos. El ejercicio de este derecho se llevará a cabo conforme a la evolución de sus facultades, edad, madurez y demás limitaciones prescritas por la ley que sean necesarias para proteger la seguridad, el orden, la salud, la moral y los derechos de terceros. Los padres o quienes ejerzan la patria potestad, tutela o custodia tienen el deber de orientar a niñas, los niños y adolescentes en el ejercicio de este derecho a fin de que contribuya a su desarrollo integral.
 
@@ -1062,15 +1062,15 @@ Quienes ejerzan la patria potestad, tutela o custodia, deberán orientar, superv
 
 En caso de incumplimiento se promoverán las acciones civiles, denuncias, querellas y procedimientos de conformidad con las leyes Civil, Penal y Administrativa del Estado de Michoacán y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Las autoridades estatales y municipales deberán garantizar la protección de la identidad e intimidad de niñas y niños que sean víctimas, ofendidos, testigos o que estén relacionados de cualquier manera en la comisión de un delito, a fin de evitar su identificación pública. La misma protección se otorgará a adolescentes a quienes se les atribuya la realización o participación en un delito.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 En los procedimientos ante órganos jurisdiccionales, se podrá solicitar ante la autoridad federal competente que se imponga como medida cautelar la suspensión o bloqueo de cuentas de usuarios en medios electrónicos, a fin de evitar la difusión de información, imágenes, sonidos o datos que puedan contravenir el interés superior de la niñez y adolescencia.
 
@@ -1078,9 +1078,9 @@ En los procedimientos ante órganos jurisdiccionales, se podrá solicitar ante l
 
 #### CAPÍTULO XIX · DERECHO A LA SEGURIDAD JURÍDICA Y AL DEBIDO PROCESO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 52.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Niñas, niños y adolescentes gozan de los derechos y garantías de seguridad jurídica y debido proceso establecidos en la Constitución Federal y Estatal, los tratados internacionales, la Ley General, esta Ley y demás disposiciones jurídicas aplicables, por lo que las autoridades estatales y municipales están obligadas a garantizar el goce de estos derechos y la protección y prevalencia del interés superior de la niñez y adolescencia.
 
@@ -1114,9 +1114,9 @@ X. Atendiendo al principio de celeridad procesal, ajustarse al tiempo de partici
 
 XI. Implementar medidas para garantizar el resguardo de la intimidad y datos personales de niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Las autoridades estatales, garantizarán que niñas y niños a quienes se atribuya la comisión o participación en un hecho que la ley señale como delito, estén exentos de responsabilidad penal y garantizarán que no serán detenidos, retenidos, ni privados de su libertad, ni sujetos a procedimiento alguno, sin perjuicio de las responsabilidades civiles que correspondan a quienes ejerzan la patria potestad, tutela o custodia.
 
@@ -1144,9 +1144,9 @@ VI. Adoptar las medidas necesarias para evitar la revictimización de niñas, ni
 
 #### CAPÍTULO XX · DERECHOS PARA NIÑAS, NIÑOS Y ADOLESCENTES MIGRANTES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Las autoridades estatales, en el ámbito de su competencia, deberán garantizar los derechos de niñas, niños y adolescentes migrantes, acompañados, no acompañados, separados, nacionales, extranjeros y repatriados en el contexto de movilidad humana, independientemente de su nacionalidad o su situación migratoria de conformidad con la Ley de Migración, la Ley General, esta Ley y las demás disposiciones jurídicas aplicables debiendo observar en todo momento el principio del interés superior de la niñez y adolescencia, así como los estándares internacionales en la materia.
 
@@ -1170,9 +1170,9 @@ DE 2017)
 
 #### CAPÍTULO XX BIS · NIÑAS Y NIÑOS QUE VIVEN CON SUS MADRES EN LOS CENTROS PENITENCIARIOS
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 55 bis.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 La Ley reconoce a las niñas y niños que viven con sus madres en centros penitenciarios como un sector infantil en condiciones de vulnerabilidad, por lo que las autoridades estatales y municipales deberán garantizar el ejercicio, respeto, protección y promoción de sus derechos; así como prever primordialmente las acciones y mecanismos que les permitan un crecimiento y desarrollo pleno, en concordancia con el principio de protección integral, el derecho de igualdad sustantiva y la tutela de los derechos contenidos en la presente Ley, la Constitución Política del Estado de Michoacán de Ocampo y demás leyes aplicables.
 
@@ -1180,15 +1180,15 @@ Para los efectos a que se refiere este artículo, se considerará a las niñas y
 
 Las niñas y niños que vivan con sus madres en los centros penitenciarios, no serán considerados como sujetos de la legislación en materia de ejecución penal, por lo que la autoridad penitenciaria, garantizará el respeto pleno a sus derechos humanos, así como de su desarrollo, sin menoscabo de su libertad.
 
-*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
-
 ###### Artículo 55 ter.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, están obligadas a crear, implementar, instrumentar y ejecutar programas especiales y políticas públicas tendientes a garantizar el pleno desarrollo de las niñas y niños que viven con sus madres en centros penitenciarios; con el fin de garantizarles una mejor calidad de vida, el ejercicio de sus derechos y la entera satisfacción de sus necesidades básicas.
 
-*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
-
 ###### Artículo 55 quater.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
 
 Las autoridades estatales y municipales a través del Sistema para el Desarrollo Integral de la Familia Michoacana, en el ámbito de sus respectivas competencias, están obligadas a instaurar los mecanismos necesarios y realizar las acciones conducentes que, como mínimo, aseguren a las niñas y niños que viven con sus madres en centros penitenciarios, los siguientes derechos:
 
@@ -1212,23 +1212,23 @@ IX. A desarrollarse en un entorno saludable, seguro, afectivo y pacífico; y,
 
 X. A la no discriminación.
 
-*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
-
 ###### Artículo 55 quinquies.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
 
 Las autoridades competentes deberán garantizar el total acceso a los derechos de las niñas y niños que vivan con sus madres en los centros penitenciarios, desde una perspectiva de igualdad sustantiva y tomando en consideración para la ejecución de sus planes, políticas, programas y acciones; la condición de vulnerabilidad en la que se encuentra este sector y las circunstancias especiales en que se desarrollan, a efecto de implementar ajustes razonables focalizados y la atención especializada conducente a las condiciones de estas niñas y niños, para dotar de efectividad el acceso a los derechos que detenta.
 
-*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
-
 ###### Artículo 55 sexies.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2017*
 
 El Sistema para el Desarrollo Integral de la Familia Michoacana y la Procuraduría de Protección, en el ámbito de su competencia, deberán conformar una coordinación de seguimiento que verifique la actualización del debido acceso y ejercicio de los derechos de las niñas y los niños que viven con sus madres en prisión y que prevenga el maltrato, violencia, discriminación o cualquier otro tipo de abuso o conducta lesiva en contra de aquellos.
 
 Los centros penitenciarios garantizarán la implementación de las políticas públicas establecidas por el Sistema para el Desarrollo Integral de la Familia Michoacana.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 55 septies.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Una vez concluido el tiempo permitido para que la niña o el niño permanezcan en el centro penitenciario, el Sistema para el Desarrollo Integral de la Familia Michoacana, valorará las condiciones socioeconómicas y psicológicas del familiar, tutor o encargado de la niña o el niño, para los efectos legales correspondientes.
 
@@ -1236,9 +1236,9 @@ Una vez concluido el tiempo permitido para que la niña o el niño permanezcan e
 
 Si la hija o el hijo tuvieran una discapacidad, a valoración del Sistema para el Desarrollo Integral de la Familia Michoacana, se podrá solicitar a la autoridad penitenciaria la ampliación del plazo de estancia al cuidado de la madre. En todo caso, se resolverá ponderando el interés superior de la niñez.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 55 octies.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El Sistema para el Desarrollo Integral de la Familia Michoacana, conformará un padrón respecto de las madres en reclusión con hijos o hijas, solamente para dar seguimiento al estatus de ellas y con la finalidad de garantizar los derechos de las niñas y niños, sin que ello signifique un antecedente para el menor de edad, ni se genere un expediente sobre el mismo.
 
@@ -1246,25 +1246,25 @@ Llegado el momento en que el menor de edad sea incorporado a la sociedad, sus da
 
 #### CAPÍTULO XXI · DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN, ASÍ COMO A LOS SERVICIOS DE RADIODIFUSIÓN Y TELECOMUNICACIONES
 
-*REFORMADO, P.O. 25 DE ENERO DE 2021*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2021*
 
 Niñas, Niños y Adolescentes tienen derecho de acceso universal a las tecnologías de la información y comunicación, acorde a los fines establecidos en el artículo tercero de la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e internet, como medio efectivo para ejercer sus derechos a la información, comunicación, libertad de expresión y asociación, educación, salud, cultura, sano esparcimiento, identidad, igualdad, no discriminación, y todos aquellos que contribuyan a su desarrollo integral, de conformidad con los principios de interdependencia, universalidad, indivisibilidad, progresividad, no regresividad e interés superior del menor, en términos de las disposiciones constitucionales y convencionales aplicables, y bajo un enfoque de derechos humanos, género, inclusión, interculturalidad, interseccionalidad y niñez. Para ello, las autoridades del Estado darán todas las facilidades a efecto de coordinarse con la Secretaría de Comunicaciones y Transportes en términos de lo previsto en la Ley Federal de Telecomunicaciones y Radiodifusión; asimismo, establecerán mecanismos compatibles con los más altos estándares tutelares del derecho internacional de los derechos humanos, para prevenir razonablemente los riesgos que su uso pudiera implicar en el desarrollo integral del menor y garantizar su uso responsable y seguro.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE ABRIL DE 2021*
-
 #### CAPÍTULO XXII · DE QUIENES EJERCEN LA PATRIA POTESTAD, TUTELA O CUSTODIA DE NIÑAS, NIÑOS Y ADOLESCENTES
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE ABRIL DE 2021*
 
 ###### Artículo 57.
 
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
+
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias están obligadas a proporcionar asistencia médica, psicológica y atención preventiva integrada a la salud, así como un traductor o intérprete en caso de ser necesario, asesoría jurídica y orientación social a quienes ejerzan la patria potestad, tutela o custodia de niñas, niños y adolescentes o personas que los tengan bajo su responsabilidad, en cuanto a las obligaciones que establecen esta Ley y demás disposiciones jurídicas aplicables y en la medida que se favorezca el interés superior de la niñez y adolescencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Son obligaciones de quienes ejercen la patria potestad, tutela o custodia, así como de las demás personas que por razón de sus funciones o actividades tengan bajo su cuidado niñas, niños o adolescentes, en proporción a su responsabilidad y, cuando sean instituciones públicas, conforme a su ámbito de competencia, las siguientes:
 
@@ -1300,9 +1300,9 @@ Las sanciones en caso de incumplimiento de las obligaciones de quienes ejercen l
 
 El Ministerio Público tendrá la intervención que las leyes dispongan en los procedimientos jurisdiccionales o administrativos en que niñas, niños o adolescentes estén relacionados. En materia de justicia penal, se estará a lo dispuesto en la Constitución Federal, esta Ley y demás disposiciones jurídicas aplicables y no podrá declararse la caducidad ni la prescripción en perjuicio de niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 A falta de quienes ejerzan la representación originaria de niñas, niños y adolescentes, o cuando por otra causa así lo determine el órgano jurisdiccional o autoridad administrativa competente, con base en el interés superior de la niñez y adolescencia, la representación en suplencia corresponderá a la Procuraduría de Protección.
 
@@ -1316,17 +1316,17 @@ Cuando existan indicios de conflicto de intereses entre quienes ejerzan la repre
 
 La Procuraduría de Protección autoriza, registra, certifica y supervisa los centros de asistencia social, a fin de garantizar el cumplimiento de los derechos de niñas, niños y adolescentes privados de cuidado parental o familiar, atendidos en dichos centros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Las instalaciones de los centros de asistencia social deberán cumplir con los requisitos establecidos en la Ley General, esta Ley, su reglamento y los lineamientos que se emitan para tal efecto; respetando en todos los casos, los niveles de madurez intelectual, física, social de cada niña, niño o adolescente de acuerdo a la etapa del desarrollo evolutivo en que se encuentre.
 
 Niñas, niños y adolescentes con discapacidad temporal o permanente deberán ser atendidos y no podrán ser discriminados para ser recibidos o permanecer en los centros de asistencia social bajo ningún concepto.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 23 DE JUNIO DE 2016*
 
 Es responsabilidad de los centros de asistencia social garantizar la integridad física y psicológica de niñas, niños y adolescentes que tengan bajo su custodia.
 
@@ -1390,9 +1390,9 @@ V. Que supervise y evalué periódicamente al personal;
 
 El centro de asistencia social podrá solicitar la colaboración de instituciones, organizaciones o dependencias que brinden apoyo en psicología, trabajo social, derecho, pedagogía, y otros para el cuidado integral de niñas, niños y adolescentes, teniendo en cuenta el grado de madurez cognoscitiva, afectiva, social y física de los beneficiarios de la ayuda solicitada.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Son obligaciones de los titulares o responsables legales de los Centros de Asistencia Social, las estipuladas en la Ley General, esta Ley, su Reglamento y los Lineamientos que se emitan para tal efecto.
 
@@ -1422,9 +1422,9 @@ Los principios de esta Ley orientarán la actuación de las autoridades gubernam
 
 #### CAPÍTULO XXV · DISTRIBUCIÓN DE COMPETENCIAS
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Corresponde a las autoridades estatales y municipales, en el ámbito de sus atribuciones, garantizar a niñas, niños y adolescentes la protección y el ejercicio de sus derechos y la aplicación de medidas necesarias para su bienestar, tomando en cuenta el interés superior de la niñez y adolescencia.
 
@@ -1440,9 +1440,9 @@ III. La obligación de familiares, vecinos, médicos, maestros, trabajadores soc
 
 IV. En las instituciones educativas, de recreación, esparcimiento y deporte, la obligación de los educadores o maestros de respetar los derechos de niñas, niños y adolescentes, a efecto de evitar cualquier forma de maltrato, perjuicio, daño, agresión, abuso o explotación.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. DECRETO NÚMERO 149], P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. DECRETO NÚMERO 149], P.O. 23 DE JUNIO DE 2016*
 
 Corresponde a las autoridades estatales y municipales de manera concurrente, las atribuciones siguientes:
 
@@ -1516,9 +1516,9 @@ XXVI. Promover campañas de difusión para prevenir cualquier forma de maltrato 
 
 XXVII. Atender oportunamente y canalizar a las instancias correspondientes los posibles casos de violencia en contra de niñas, niños y adolescentes con base en el Protocolo de Atención Inmediata.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 72.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Corresponden a las autoridades estatales en el ámbito de sus competencias, las atribuciones siguientes:
 
@@ -1616,9 +1616,9 @@ XII. Detectar y canalizar los posibles casos de violencia y acoso sexual en cont
 
 XIII. Las demás que establezcan las autoridades estatales y municipales y aquellas que deriven del cumplimiento de lo dispuesto en la Ley General.
 
-*ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 73 bis.
+
+*ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2022*
 
 Los programas de Protección de Niñas, Niños y Adolescentes del Estado de Michoacán; y de Protección de Niñas, Niños y Adolescentes de cada Municipio, a que se refiere esta Ley, deberán establecer las políticas públicas tendientes a prevenir los embarazos en adolescentes, con pleno respeto a sus derechos humanos.
 
@@ -1662,9 +1662,9 @@ X. Las demás que establezcan otras disposiciones en relación con la protecció
 
 #### CAPÍTULO XXVII · PROCURADURÍA DE PROTECCIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE NOVIEMBRE DE 2016*
 
 Para la efectiva protección integral y restitución de los derechos de niñas, niños y adolescentes y su debida atención, de conformidad a lo que establece la Ley General y las demás leyes aplicables, la Procuraduría de Protección del Estado de Michoacán, como parte del Sistema Estatal DIF, será integrada por:
 
@@ -1786,9 +1786,9 @@ XVI. Ser parte de la Comisión de Atención Inmediata y participar en las accion
 
 XVII. Las demás que les confieran otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
 Para solicitar la protección y restitución integral de los derechos de niñas, niños y adolescentes, la Procuraduría de Protección deberá, atendiendo al principio del interés superior de la niñez y adolescencia, seguir el siguiente procedimiento:
 
@@ -1824,9 +1824,9 @@ La Procuraduría Estatal de Protección contará con representaciones regionales
 
 #### CAPÍTULO XXVIII · SISTEMA ESTATAL DE PROTECCIÓN INTEGRAL
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En virtud de lo establecido en la Ley General; las autoridades estatales y municipales impulsarán, colaborarán, gestionarán y coadyuvarán al desarrollo de políticas, programas y estrategias en favor de la salvaguarda del interés superior de la niñez y adolescencia.
 
@@ -1886,9 +1886,9 @@ El Sistema Estatal de Protección Integral se reunirá cuando menos dos veces al
 
 Para sesionar se requiere de la asistencia de la mayoría de sus miembros; sus decisiones se tomarán por mayoría de votos y, en caso de empate, el Presidente tendrá voto de calidad.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Para el mejor cumplimiento de sus funciones, el Sistema Estatal de Protección Integral podrá constituir comisiones encargadas de atender asuntos o materias específicas y emitirá los lineamientos para su integración, organización y funcionamiento, así como para la integración, organización y funcionamiento de los Sistemas Municipales, dichos lineamientos deberán ser publicados en el Periódico Oficial del Gobierno del Estado de Michoacán.
 
@@ -1956,15 +1956,15 @@ XXII. Emitir el Protocolo de Atención Inmediata Para los Casos de Violencia Sex
 
 XXIII. Las demás que le otorguen otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 85 bis.
+
+*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
 
 Para atender los casos de violencia sexual en contra de niñas, niños y adolescentes en los ámbitos escolar y familiar, el Sistema Estatal de Protección Integral contará con una Comisión de Atención Inmediata conformada por lo menos con un representante de las secretarías de Salud y Educación, del Sistema Estatal DIF, de la Procuraduría de Protección, de la Comisión Ejecutiva Estatal de Atención a Víctimas, más los que a su propio juicio deban colaborar de forma operativa y oportuna de acuerdo a los lineamientos establecidos en el Protocolo de Atención Inmediata.
 
-*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 85 ter.
+
+*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
 
 Para atender los casos de violencia sexual en contra de niñas, niños y adolescentes en los ámbitos escolar y familiar, el Sistema Estatal de Protección Integral emitirá un Protocolo de Atención Inmediata, donde establecerá la participación y colaboración interinstitucional de las diferentes dependencias facultadas en esta Ley, para que, de acuerdo a sus respectivas atribuciones, implementen acciones oportunas y pertinentes en base a lineamientos que deberán contemplar la detección, atención, canalización, protección, denuncia, acompañamiento, asesoría, representación coadyuvante y demás acciones que de carácter inmediato se requieran.
 

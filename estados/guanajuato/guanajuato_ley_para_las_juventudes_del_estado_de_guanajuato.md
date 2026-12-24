@@ -151,9 +151,9 @@ El ejercicio de los derechos de los jóvenes no tendrá más limitantes que las 
 
 Derechos de las personas jóvenes en situación de vulnerabilidad
 
-*REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
 
 Las personas jóvenes que se encuentren en situación de vulnerabilidad tienen derecho al desarrollo social y a la equiparación de oportunidades en un marco de equidad en todos los ámbitos de su vida.
 
@@ -261,9 +261,9 @@ Derecho a la información y orientación en materia sexual
 
 Los jóvenes tienen derecho a recibir información y orientación completa y científica sobre sexualidad para la toma de decisiones libres, responsables y congruentes con su proyecto de vida.
 
-*ARTÍCULO ADICIONADO P.O. 24-09-2021*
-
 ###### Artículo 17 bis.
+
+*ARTÍCULO ADICIONADO P.O. 24-09-2021*
 
 Derecho a la información y orientación en educación menstrual
 
@@ -401,9 +401,9 @@ Trabajo
 
 Los jóvenes tendrán derecho al trabajo digno, socialmente útil y bien remunerado, de conformidad con la Ley Federal del Trabajo, con el propósito de mejorar la calidad de vida dentro de su entorno social, en un ambiente laboral sano.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2025*
 
 Capacitación para el auto empleo y el trabajo
 
@@ -415,9 +415,9 @@ Emprendimiento
 
 Las autoridades estatales y municipales proporcionarán las herramientas necesarias para que los jóvenes que quieran optar por el emprendimiento como una manera de explotar el entorno para los negocios, la motivación personal y las capacidades físicas e intelectuales.
 
-*REFORMADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 28 DE JULIO DE 2025*
 
 Sistema de empleo
 

@@ -178,9 +178,9 @@ Los Municipios estarán obligados a entregar a la Secretaría Informes Trimestra
 
 El Titular del Poder Ejecutivo del Estado, a través de la Secretaría y a petición expresa de los Poderes Legislativo y Judicial, así como los Organismos Públicos Autónomos, proporcionará a éstos la asesoría y apoyo técnico que requieran en materia de programación, presupuestación y contabilidad, así como todos los datos estadísticos, estudios o informes que soliciten con relación a la preparación y ejecución de sus respectivos presupuestos.
 
-*REFORMADO, P.O. No. 91 ALCANCE II, VIERNES 11 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. No. 91 ALCANCE II, VIERNES 11 DE NOVIEMBRE DE 2016*
 
 Los Poderes Legislativo y Judicial y los Organismos Públicos Autónomos, elaborarán sus propios Proyectos de Presupuestos, los cuales serán enviados por sus respectivos responsables al Titular del Poder Ejecutivo para su inclusión en el proyecto de Presupuesto de Egresos del Estado que se envía para su análisis, discusión, revisión y aprobación al Congreso. Una vez aprobado, será ejercido con plena autonomía.
 
@@ -576,9 +576,9 @@ El ejecutivo deberá incluir dentro del Proyecto de Presupuesto de Egresos del E
 
 En coordinación con la Secretaría, las dependencias y entidades que lleven a cabo los contratos de asociación público-privadas, deberán establecer los mecanismos para atenuar el efecto sobre las finanzas públicas derivado de los incrementos previstos en los pagos de amortizaciones e intereses en ejercicios fiscales subsecuentes, correspondientes a financiamientos derivados de dichos contratos.
 
-*ADICIONADO P.O. No. 84, DE FECHA VIERNES 21 DE OCTUBRE DE 2011*
-
 ###### ARTÍCULO 48 Bis.
+
+*ADICIONADO P.O. No. 84, DE FECHA VIERNES 21 DE OCTUBRE DE 2011*
 
 Las Dependencias y Entidades, Estatales y Municipales, podrán celebrar Contratos de asociación público-privadas siempre y cuando cumplan con los requisitos, lineamientos y disposiciones que establece la Ley de Asociaciones Publico- Privadas para el Estado de Guerrero.
 

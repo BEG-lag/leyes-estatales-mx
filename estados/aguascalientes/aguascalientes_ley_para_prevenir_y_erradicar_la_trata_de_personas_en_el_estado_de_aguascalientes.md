@@ -33,9 +33,9 @@ IV.- Establecer las bases de coordinación y colaboración de las acciones entre
 
 V.- Promover la cultura de la prevención, el estudio, la investigación y el diagnóstico respecto de los delitos de trata de personas, así como la participación ciudadana en las políticas, programas y acciones institucionales en relación a la trata de personas.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2021*
 
 La aplicación de esta Ley, en el ámbito de sus respectivas competencias, corresponde directamente a:
 
@@ -129,9 +129,9 @@ La Fiscalía General del Estado capacitará semestralmente al personal encargado
 
 #### CAPÍTULO II · La Investigación, Persecución y Sanción de los Delitos en Materia de Trata de Personas
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2021*
 
 Los delitos en materia de trata de personas serán los previstos en el Capítulo II, del Título Segundo, de la Ley General.
 
@@ -143,9 +143,9 @@ La protección y asistencia a las víctimas, ofendidos y testigos en materia de 
 
 Las medidas de atención, asistencia y protección, beneficiarán a todas las víctimas, ofendidos y testigos de la trata de personas, con independencia de si el sujeto activo ha sido identificado, aprehendido, juzgado o sentenciado, así como de la relación familiar, de dependencia, laboral o económica que pudiera existir entre éste y la víctima, ofendido o testigo.
 
-*ADICIONADO, P.O 23 DE JUNIO DE 2026.*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO, P.O 23 DE JUNIO DE 2026.*
 
 Para brindar una atención oportuna y acorde a las necesidades de las víctimas de los delitos en materia de trata de personas, se proporcionará al personal de policía, de procuración de justicia, de salud y de servicios sociales, capacitación en perspectiva de género, enfoque de derechos humanos, interculturalidad y atendiendo al interés superior de la niñez, que los sensibilice sobre dichas necesidades, así como directrices que garanticen que esta ayuda sea siempre especializada y oportuna.
 
@@ -169,9 +169,9 @@ La Fiscalía General del Estado coadyuvará con la Procuraduría General de la R
 
 La Comisión tendrá carácter permanente y por objeto el coordinar las acciones de los órganos que la integran para elaborar y poner en práctica el Programa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
 
 La Comisión estará integrada por los titulares de las siguientes instituciones:
 
@@ -255,9 +255,9 @@ El resto de los integrantes de la Comisión, mediante escrito que se presente an
 
 El cargo de integrante de la Comisión será de carácter honorífico, por lo que no recibirán ninguna remuneración adicional por los servicios que presenten.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2021*
 
 La Comisión sesionará ordinariamente de manera semestral a convocatoria de su Presidente, y de manera extraordinaria cada vez que lo solicite el Presidente, la mayoría de los integrantes de la Comisión, así como, por cualquiera de los integrantes bajo circunstancias de urgencia que lo ameriten en los términos que establezca el propio Reglamento de la Ley.
 
@@ -387,9 +387,9 @@ VII.- Establecer, en coordinación con la Secretaría de Desarrollo Económico, 
 
 VIII.- Las demás que le confieran otros ordenamientos jurídicos aplicables a la materia, así como aquellas que se estimen necesarias para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
 
 La Secretaría, en materia de trata de personas, tendrá las atribuciones y funciones siguientes:
 
@@ -413,9 +413,9 @@ IV.- Capacitar permanentemente a su personal para la prevención y detección de
 
 V.- Las demás que le confieran otros ordenamientos jurídicos aplicables a la materia, así como aquellas que se estimen necesarias para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
 
 La Secretaría de Desarrollo Social, en materia de trata de personas, tendrá las atribuciones y funciones siguientes:
 
@@ -431,9 +431,9 @@ V.- Difundir en los sectores sociales vulnerables, la política de la administra
 
 VI.- Las demás que le confieran otros ordenamientos jurídicos aplicables a la materia, así como aquellas que se estimen necesarias para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
 
 El Instituto Aguascalentense de la Juventud, en materia de trata de personas, tendrá las atribuciones y funciones siguientes:
 
@@ -537,9 +537,9 @@ V.- Expedir las recomendaciones que resulten necesarias en esta materia; llevand
 
 VI.- Las demás que le confieran otros ordenamientos jurídicos aplicables a la materia, así como aquellas que se estimen necesarias para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
 
 Los Ayuntamientos, en materia de trata de personas, tendrán las atribuciones y funciones siguientes:
 
@@ -603,9 +603,9 @@ VI.- Proporcionen los datos necesarios y que le sean solicitados, para el desarr
 
 Con la participación ciudadana se podrán constituir fondos de financiamiento, adicionales y complementarios al Fondo; en los cuales, concurrirán las organizaciones civiles y sociales, las instituciones académicas, grupos empresariales y agencias de cooperación, que estarán destinados para el desarrollo de proyectos en la materia.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 43 Bis.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2021*
 
 Las campañas y programas de prevención de los delitos que se ocupa la presente ley, se sujetarán a los lineamientos mínimos siguientes:
 
@@ -629,9 +629,9 @@ IX.- Promover en los centros de salud y hospitales públicos y privados advirtie
 
 #### CAPÍTULO III · El Programa Estatal para Prevenir y Erradicar la Trata de Personas
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2021*
 
 El Programa Estatal comprenderá el conjunto de políticas, programas, acciones y otras medidas que se implementen con la finalidad de contribuir a erradicar en el Estado, los delitos en materia de trata de personas.
 
@@ -659,9 +659,9 @@ IX.- La generación de alternativas para obtener recursos y financiar las accion
 
 X.- El establecimiento de la metodología de evaluación y seguimiento de las actividades que deriven de este programa, fijando indicadores para evaluar los resultados, en coordinación con la Comisión Ordinaria Legislativa de Lucha Contra la Trata de Personas.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 45 BIS.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 El Programa Estatal para Prevenir y Erradicar la Trata de Personas deberá contemplar, además de los elementos generales establecidos en el artículo anterior, contará al menos con las siguientes líneas de acción operativas, por conducto del secretario técnico, la Comisión Interinstitucional:
 

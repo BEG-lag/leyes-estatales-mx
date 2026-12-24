@@ -135,9 +135,9 @@ I. Al Gobierno del Estado, a través de la Subsecretaría; y
 
 II. A los Ayuntamientos de la entidad.
 
-*REFORMADO DECRETO 161, P.O. 69, 08 DE OCTUBRE 2022*
-
 ###### Artículo 9º.
+
+*REFORMADO DECRETO 161, P.O. 69, 08 DE OCTUBRE 2022*
 
 Corresponde al Gobierno del Estado, por conducto de la Subsecretaría, además de las señaladas en la Ley Orgánica del Poder Ejecutivo y la Administración Pública del Estado, las siguientes atribuciones:
 
@@ -467,9 +467,9 @@ El Programa deberá publicarse en el Periódico Oficial “El Estado de Colima�
 
 Se crea el Consejo Ciudadano, dependiente de la Secretaría, como espacio de participación ciudadana, el cual, como órgano de consulta, tiene por objeto conocer el cumplimiento dado a los programas dirigidos a la juventud, tanto de la Secretaría como de las demás Secretarías y entidades públicas con presencia en el Estado, opinar sobre los mismos, recabar la opinión de los ciudadanos interesados en políticas públicas en materia de juventud y presentar sus resultados y opiniones al titular de la Secretaría, en su caso, las propuestas correspondientes.
 
-*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
-
 ###### Artículo 25.
+
+*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
 
 El Consejo Ciudadano estará integrado por trece consejeros, de los cuales, tres serán electos de manera directa por la Subsecretaría, dentro del mismo personal de esta, para ocupar los cargos de Presidente, Vicepresidente y Secretario.
 
@@ -563,23 +563,23 @@ IV. Dar a conocer el orden del día, a instrucción del Presidente;
 
 V. Las demás que le confiera la Ley y el Reglamento Interior.
 
-*CAPÍTULO ADICIONADO INCLUYENDO ARTÍCULOS P.O. 40, 02 JUNIO 2018*
-
 #### CAPÍTULO CUARTO · DEL CABILDO JUVENIL
+
+*CAPÍTULO ADICIONADO INCLUYENDO ARTÍCULOS P.O. 40, 02 JUNIO 2018*
 
 ###### Artículo 30 Bis.
 
 El Cabildo Juvenil es un espacio de expresión política de los jóvenes, promovido por el Cabildo de los Ayuntamientos del Estado de Colima, a través de la Comisión encargada de los temas de la Juventud. Este espacio les permitirá manifestar plenamente sus pensamientos, ideas, opiniones y propuestas sobre los temas y problemas que consideren de mayor impacto, con la finalidad de que los Ayuntamientos se enriquezcan de esas aportaciones y alternativas para que contribuyan a mejorar la situación del sector juvenil y de la sociedad en general.
 
-*REFORMADO DECRETO 407, P.O. 19, 04 MARZO 2024*
-
 ###### Artículo 30 Ter.
+
+*REFORMADO DECRETO 407, P.O. 19, 04 MARZO 2024*
 
 La Comisión encargada de los temas de la juventud en los ayuntamientos en coordinación con la Dirección, instituto, o área afín de la Juventud y el resto del Cabildo, programarán la instalación del Cabildo Juvenil, debiendo emitir la convocatoria correspondiente, en los términos de los Reglamentos Municipales que para tal efecto se expidan.
 
-*REFORMADO DECRETO 407, P.O. 19, 04 MARZO 2024*
-
 ###### Artículo 30 Quáter.
+
+*REFORMADO DECRETO 407, P.O. 19, 04 MARZO 2024*
 
 Los Cabildos Juveniles estarán integrados por un Presidente Municipal Juvenil, un Síndico Juvenil y por el número de Regidores juveniles que integren el Ayuntamiento correspondiente, mismo que deberá cumplir con el principio constitucional de paridad de género al momento de la integración y debiéndose además nombrar un suplente para cada integrante, quienes entrarán en funciones en los términos previstos por el Reglamento Municipal.
 
@@ -705,9 +705,9 @@ En el Plan y en el Programa se establecerán mecanismos para impulsar la continu
 
 Se impulsarán acciones para identificar a jóvenes de y en la calle para incorporarlos a las actividades educativas que les permita una formación académica para el acceso a mejores fuentes de empleo.
 
-*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
-
 ###### ARTÍCULO 47 Bis.
+
+*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
 
 La Secretaría y la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado, podrá programar y presupuestar anualmente, el pago de becas económicas mensuales a las madres jóvenes y embarazadas, que se encuentren estudiando, misma que se otorgará a través de la convocatoria que emita la Secretaría en el mes de Enero de cada año, y entregados por la Secretaría de Desarrollo Social, cuyos requisitos deberán ser:
 
@@ -897,9 +897,9 @@ El Gobierno del Estado impulsará dentro del Plan y el Programa, la vinculación
 
 Para incrementar el activo del Fondo, se buscarán mecanismos para que la iniciativa privada aporte al mismo.
 
-*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
-
 ###### Artículo 82.
+
+*REFORMADO DECRETO 161, P.O. 69, 08 OCTUBRE 2022*
 
 La Subsecretaría impulsará la gestión de recursos públicos para apoyar a la juventud y asociaciones juveniles con registro ante la Secretaría para el apoyo de proyectos juveniles con enfoque a resolver las problemáticas sociales que imperen en el momento.
 
@@ -1001,17 +1001,17 @@ VI. Las demás que dispongan las leyes.
 
 En caso de incumplimiento a las disposiciones contenidas en la presente Ley, será motivo de responsabilidad y se sancionará en términos de lo previsto en la Ley Estatal de Responsabilidades de los Servidores Públicos.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2022*
-
 ### TÍTULO SEXTO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2022*
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2022*
 
 #### CAPÍTULO PRIMERO · DEL PREMIO ESTATAL DE LA JUVENTUD
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2022*
 
 ###### Artículo 91.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
 
 El Premio Estatal de la Juventud será entregado a jóvenes colimenses, cuya edad quede comprendida entre los 12 y 29 años y su conducta o dedicación al trabajo o al estudio cause entusiasmo y admiración entre sus contemporáneos y pueda considerarse ejemplo estimulante para crear y desarrollar motivos de superación personal o de progreso en su comunidad. El Premio se concederá en las siguientes distinciones:
 
@@ -1033,15 +1033,15 @@ VIII. Actividades Deportivas; y
 
 IX. Igualdad de género y Diversidad Sexual.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 92.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
 
 Este premio se tramitará ante la Subsecretaría de las Juventudes del Estado de Colima, por conducto del Consejo de Premiación, el cual estará integrado por la persona Titular de la Subsecretaría de las Juventudes, como Presidente, y por las personas consejeras, que serán las personas Titulares de las dependencias y entidades del orden estatal directivamente vinculadas con la materia del campo sujeto a premiación.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
-
 ###### Artículo 93.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2022*
 
 El premio consistirá en una medalla y un diploma, pudiendo incluir adicionalmente, una entrega en numerario por el monto determinado en el presupuesto de la Subsecretaría de las Juventudes del Estado de Colima.
 

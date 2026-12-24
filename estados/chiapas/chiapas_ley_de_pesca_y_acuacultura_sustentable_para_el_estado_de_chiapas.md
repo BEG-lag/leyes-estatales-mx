@@ -173,17 +173,17 @@ En todo lo no previsto en la presente Ley, se aplicarán las disposiciones conte
 
 El Gobierno del Estado y sus Ayuntamientos ejercerán sus atribuciones en materia de pesca y acuacultura sustentables de conformidad con la distribución de competencia prevista en la LGPAS y en otros ordenamientos legales de la materia.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 6.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Las atribuciones que esta Ley otorga a la Entidad, serán ejercidas por el Poder Ejecutivo Estatal a través de la SAGYP, salvo las que directamente correspondan al Gobernador del Estado por disposición expresa de la Ley.
 
 Cuando, por razón de la materia y de conformidad con la Ley Orgánica de la Administración Pública del Estado u otras disposiciones legales aplicables, se requiera de la intervención de otras dependencias, la SAGYP ejercerá sus atribuciones en coordinación con las mismas.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Corresponde a la SAGYP el ejercicio de las siguientes atribuciones:
 
@@ -255,9 +255,9 @@ XXXI. Realizar la inspección y vigilancia para el cumplimiento de esta ley, sus
 
 XXXII. Las demás que expresamente le atribuya esta ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 8.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP y la SEMAHN, establecerán mecanismos de coordinación con la SEMARNAT, en el ámbito de sus respectivas competencias para el cumplimiento de los objetivos previstos en la presente Ley, en materia de preservación, restauración del equilibrio ecológico y la protección del ambiente, particularmente, en los siguientes aspectos:
 
@@ -269,9 +269,9 @@ III. Fomentar, promover áreas de protección, restauración, rehabilitación y 
 
 IV. Participar en la formulación del proyecto de carta estatal pesquera, en los términos establecidos en esta Ley y demás ordenamientos aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, la Secretaría de Seguridad del Pueblo y la Fiscalía General del Estado, en su caso, para el cumplimiento de los objetivos previstos en la presente Ley, en coordinación con la SADER-CONAPESCA llevarán a cabo las acciones siguientes:
 
@@ -285,9 +285,9 @@ IV. Las demás que establezcan otras disposiciones y que se relacionen directame
 
 #### Capítulo II · De la Coordinación
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 10.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Para la consecución de los objetivos de la presente Ley, la SAGYP, y, en su caso, con la participación de los municipios, podrá celebrar convenios o acuerdos de coordinación con el Gobierno Federal, con el objeto de que asuman la atención de las siguientes funciones:
 
@@ -303,9 +303,9 @@ V. La realización de acciones operativas tendientes a cumplir con los fines pre
 
 VI. La inspección y vigilancia para el cumplimiento de esta Ley y demás disposiciones aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 11.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Los Convenios y Acuerdos de Coordinación que suscriba la Entidad a través de la SAGYP, deberán sujetarse a lo siguiente:
 
@@ -347,9 +347,9 @@ VIII. Participar de conformidad con los acuerdos y convenios que se celebren con
 
 Los Ayuntamientos dictarán los reglamentos y circulares y disposiciones administrativas que correspondan, para que en sus respectivas circunscripciones, se cumplan las previsiones de los ordenamientos, tanto estatales y federales y las que de ellas se deriven.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 14.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Las contribuciones que por el aprovechamiento de los recursos pesqueros y acuícolas se generen, así como los que se obtengan por el otorgamiento de concesiones o permisos y por cualquier otro concepto relacionado con esta actividad y cuya administración se efectúe por la Entidad, ingresarán a la Secretaría de Finanzas, con base en lo señalado en la Ley de Coordinación Fiscal, y deberán aplicarse en los programas relacionados con el sector pesquero y acuícola.
 
@@ -389,9 +389,9 @@ XI. Ponderar un Impulso regional equilibrado y equitativo, que priorice el desar
 
 El Estado y sus municipios en el ámbito de sus respectivas competencias, observarán y aplicarán los principios a que se refiere el artículo anterior.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 17.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El Estado debe incorporar instrumentos de la política nacional de pesca y acuacultura, así como los lineamientos que en esta materia señala el Plan Estatal de Desarrollo, en la planeación para el desarrollo local del sector, de conformidad con las leyes y demás disposiciones en la materia.
 
@@ -429,9 +429,9 @@ XIII. Programas que promuevan la acuacultura rural e industrial, así como la re
 
 XIV. El Programa Integral de Inspección y Vigilancia para el Combate a la Pesca ilegal.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 19.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Para las acciones de Inspección y Vigilancia, la SAGYP, Secretaría de Seguridad del Pueblo y la Fiscalía General del Estado, en su caso, establecerán mecanismos de coordinación con la Dependencia federal normativa en materia de pesca y acuacultura y otras competentes, las cuales tendrán como función la salvaguarda de los recursos pesqueros y acuícolas, así como la prevención de infracciones administrativas y delitos relacionados con la actividad.
 
@@ -441,9 +441,9 @@ La SAGYP dispondrá de los recursos humanos, técnicos, financieros y materiales
 
 #### Capítulo II · Del Consejo Estatal de Pesca y Acuacultura
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 20.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 A efecto de proponer programas de carácter estatal, regional y municipal para el manejo adecuado de cultivos y pesquerías que impulsen el desarrollo de la pesca y acuacultura, fortalecer las acciones de inspección y vigilancia, así como para la descentralización de programas, recursos y funciones, el Estado, a través de la SAGYP, integrará el Consejo Estatal de Pesca y Acuacultura.
 
@@ -455,9 +455,9 @@ El Consejo estará conformado por representantes de las Dependencias y Entidades
 
 De conformidad con lo dispuesto en el artículo 22 de la LGPAS, será a través del Consejo, el mecanismo mediante el cual, el Estado, tendrá participación en el Comité Mixto del Fondo Mexicano para el Desarrollo Pesquero y Acuícola.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 21.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 A fin de contribuir a una mejor coordinación interinstitucional, la SAGYP fomentará y promoverá ante la SADER-CONAPESCA, la integración del respectivo Consejo Estatal de Pesca y Acuacultura, como el órgano colegiado local que podrá emitir, opiniones y observaciones técnicas respecto de las solicitudes de aprovechamiento de recursos pesqueros y acuícolas, previo a que sean resueltas, el cual contará con un término de quince días hábiles para emitir su opinión.
 
@@ -465,9 +465,9 @@ A fin de contribuir a una mejor coordinación interinstitucional, la SAGYP fomen
 
 #### Capítulo I · Del Fomento a la Pesca y a la Acuacultura
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 22.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, en coordinación con los ayuntamientos y el Gobierno Federal a través de sus instancias competentes, realizarán las acciones necesarias para fomentar y promover el desarrollo de la pesca y la acuacultura, en todas sus modalidades y niveles de inversión, y para tal efecto:
 
@@ -553,9 +553,9 @@ V. Los demás recursos que obtenga por cualquier otro concepto.
 
 #### Capítulo I · De la Investigación y Capacitación
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 26.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, promoverá las condiciones para que el IMIPAS realice investigación científica y tecnológica en pesca y acuacultura, así como la capacitación en estas materias en la Entidad, conforme a lo establecido en la LGPAS.
 
@@ -563,9 +563,9 @@ La Entidad reconoce que el IMIPAS es el órgano administrativo federal encargado
 
 #### Capítulo II · Del Sistema Estadístico Pesquero y Acuícola Estatal
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 27.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP integrará y operará el Sistema Estadístico Pesquero y Acuícola Estatal, el cual proporcionará la información estadística local a las autoridades federales competentes, con el objeto de mantener actualizada la Carta Nacional Pesquera y Carta Nacional Acuícola.
 
@@ -603,21 +603,21 @@ VII. Estadística de producción.
 
 VIII. La información que se determine en el reglamento de la presente Ley.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 30.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SEMAHN, participará en la revisión del proyecto del Sistema Estadístico Pesquero y Acuícola Estatal y sus actualizaciones, quien podrá hacer las observaciones y adecuaciones pertinentes; con el objeto de verificar que no se esté aprovechando o usufructuando especies en peligro de extinción, raras y amenazadas o durante períodos de veda temporal o permanente ya establecidos.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 31.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, deberá durante la elaboración del proyecto y previo a la publicación del Sistema Estadístico Pesquero y Acuícola Estatal y sus actualizaciones, solicitar la opinión de las dependencias de la administración pública estatal y federal que deban intervenir, de conformidad con sus atribuciones, quienes tendrán un plazo de 35 días para emitirla.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 32.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, publicará en el Periódico Oficial, el Sistema Estadístico Pesquero y Acuícola Estatal.
 
@@ -645,9 +645,9 @@ Los instrumentos y ejes contenidos en la política pesquera y acuícola estatal,
 
 #### Capítulo II · Ordenamiento Pesquero
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 35.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, establecerá e impulsará políticas, estrategias y acciones para administrar los recursos pesqueros y acuícolas de forma sustentable preservando la biodiversidad de los ecosistemas en el marco de una pesca responsable, esto implica:
 
@@ -663,9 +663,9 @@ V. La regularización y regulación de la actividad, en cuanto a la revisión de
 
 VI. La pesca responsable y amigable con el entorno.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 36.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP en coordinación con la SADER-CONAPESCA, promoverá la instrumentación de los programas de ordenamiento y planes de manejo de la actividad pesquera y acuícola estatal, tomándose en cuenta la realidad socio-económica del sector.
 
@@ -707,9 +707,9 @@ La SAGYP, apoyará en la creación de mecanismos de control de los propios produ
 
 #### Capítulo IV · Fomento Pesquero y Acuícola
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 40.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El Ejecutivo del Estado a través de la SAGYP, promoverá el desarrollo de la pesca y la acuacultura considerando que la situación geográfica de la Entidad lo ubica en condiciones biológicas, hidrológicas y climáticas para:
 
@@ -723,9 +723,9 @@ Para la consecución de estas líneas de acción, la SAGYP, impulsará que los p
 
 #### Capítulo V · Infraestructura Pesquera
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 41.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, fomentará que las actividades de producción, transformación, almacenamiento y comercialización de los productos pesqueros y acuícolas cuenten con la infraestructura industrial y de servicios necesarios, que incorpore a los pescadores y sus organizaciones al mercado competitivo, y para tal efecto:
 
@@ -735,17 +735,17 @@ II. Incorporar áreas improductivas susceptibles de aprovechamiento para la acua
 
 III. Rehabilitar y modernizar la infraestructura pesquera y acuícola implementando un programa de rehabilitación y desarrollo tecnológico de la infraestructura pesquera y acuícola existente.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Para los casos descritos en el artículo anterior, la SAGYP, observará el cumplimiento de la normatividad aplicable en la LGPAS y las contenidas en la Ley General del Equilibrio Ecológico y Protección al Ambiente; y aquellas que tengan relación con la materia ambiental.
 
 #### Capítulo VI · Comercialización Pesquera
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 43.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Para la SAGYP, el proceso de comercialización de los productos pesqueros desde la pesca y su puesta a disposición del usuario final, deberá tener gran importancia, para ello:
 
@@ -769,9 +769,9 @@ IX. Gestionar créditos y financiamientos para el desarrollo de las actividades 
 
 #### Capítulo VII · De los Permisos para la Pesca y Acuacultura
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 44.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, previo convenio con la Federación podrá autorizar permisos para la realización de la pesca deportivo-recreativa.
 
@@ -779,9 +779,9 @@ La SAGYP, previo convenio con la Federación podrá autorizar permisos para la r
 
 La SAGYP, implementará los mecanismos y las políticas necesarias para asesorar en la gestión y trámite de los permisos y concesiones a personas, organizaciones o grupos que estén interesados en el ejercicio de las actividades de pesca y acuacultura.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 46.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, promoverá ante la SADER-CONAPESCA que las decisiones respecto del otorgamiento de permisos y concesiones se basen en criterios de equidad social y en la información científica disponible del recurso pesquero, así mismo impulsará que éstas se otorguen preferentemente a los habitantes de las comunidades locales, siempre y cuando utilicen artes de pesca autorizadas.
 
@@ -795,9 +795,9 @@ La SAGYP, promoverá ante la dependencia federal normativa los procedimientos y 
 
 #### Capítulo Único
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 47.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El personal de SAGYP que esté acreditado para ejercer acciones de inspección y vigilancia pesquera y acuícola, deberá observar las disposiciones establecidas para definir la legal procedencia de los productos pesqueros y acuícolas, de conformidad con lo siguiente:
 
@@ -817,15 +817,15 @@ En el ejercicio de sus funciones, el SENASICA coadyuvará en la inspección y vi
 
 #### Capítulo I · De la Planeación para el Desarrollo y del Ordenamiento Acuícola
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 48.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP en coordinación con la SADER-CONAPESCA, impulsará el crecimiento ordenado de la acuacultura, atendiendo principalmente a las áreas o zonas con potencial para desarrollar esta actividad, de conformidad con lo que establece la legislación de la materia.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 49.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El Programa Estatal de Acuacultura se sujetará a las previsiones del Plan Estatal de Desarrollo y contemplará la concurrencia que en esa materia lleven a cabo los municipios, de acuerdo a la distribución de competencias establecidas en esta Ley.
 
@@ -879,9 +879,9 @@ IX. Acciones de crecimiento y tecnificación.
 
 X. El programa de prevención y control de contingencias, de monitoreo y las demás que por las características propias de la unidad de manejo acuícola se requieran.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 54.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Las auditorías técnicas preventivas tendrán la finalidad de determinar el grado de cumplimiento de la normatividad y de los planes de manejo respectivos por parte de los acuicultores, la SAGYP promoverá que se hagan dictámenes donde consten el adecuado cumplimiento de la legislación en la materia, de los planes de manejo y, en su caso, podrá hacer las recomendaciones sobre las medidas preventivas y correctivas necesarias, para garantizar una actividad sustentable.
 
@@ -901,15 +901,15 @@ En lo referente a las concesiones y permisos para las diferentes modalidades de 
 
 #### Capítulo Único · De la sanidad de especies acuícolas
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 57.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, en coordinación con el SENASICA ejercerá sus funciones y facultades en materia de sanidad de especies acuícolas en los términos de los acuerdos y convenios que se celebren en este rubro.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 58.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, se coordinará con la SADER-CONAPESCA con el objeto de:
 
@@ -925,9 +925,9 @@ IV. Realizar acciones de saneamiento acuícola.
 
 #### Capítulo I · Del Sistema Estatal de Información de Pesca y Acuacultura
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 59.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, integrará y operará el Sistema Estatal de Información de Pesca y Acuacultura que tendrá por objeto organizar, actualizar y difundir la información sobre actividades pesqueras acuícolas, particularmente las que se desarrollan dentro del territorio del Estado de Chiapas. El sistema se integrará con la información siguiente:
 
@@ -953,9 +953,9 @@ Es obligación de todos los titulares de concesiones o permisos en la Entidad, c
 
 #### Capítulo II · Del Registro Estatal de Pesca y Acuacultura
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 61.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El Registro Estatal de Pesca y Acuacultura estará a cargo de la SAGYP, tendrá carácter público y tiene por objeto la inscripción y actualización obligatoria de la siguiente información relativa a las actividades pesqueras y acuícolas:
 
@@ -979,9 +979,9 @@ La SAGYP solicitará a la SADER-CONAPESCA, la expedición del certificado de reg
 
 La organización y funcionamiento del registro se determinará en las disposiciones legales de la materia. La SAGYP contribuirá a la integración, actualización y funcionamiento del registro, en la forma y términos que establezcan las disposiciones aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 62.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, integrará una Red de Información Acuícola, que concentrará la información de los diversos organismos y entidades respecto a esta actividad e incluirá, entre otros, la identificación de las especies y ubicación de áreas apropiadas para la acuacultura, los planes de ordenamiento, los resultados de los proyectos de investigación, así como las estadísticas de producción e información de precios, ofertas y demanda de los productos acuícolas.
 
@@ -989,9 +989,9 @@ La SAGYP, integrará una Red de Información Acuícola, que concentrará la info
 
 #### Capítulo Único
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 63.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, podrá formular y ejercer la política local de inspección y vigilancia pesquera y acuícola en el marco del convenio específico signado con la SADER -CONAPESCA.
 
@@ -999,15 +999,15 @@ La SAGYP, podrá formular y ejercer la política local de inspección y vigilanc
 
 La SAGYP en apego al convenio que celebre con la federación instrumentará las acciones de prevención y combate a la pesca ilegal.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Articulo 65.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 En el marco del convenio que se establezca con la SADER CONAPESCA; la SAGYP formulará y evaluará el Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 66.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La SAGYP, en el ámbito de las atribuciones y competencias, que le asigne la SADER-CONAPESCA, en materia de inspección y vigilancia pesquera y acuícola deberá:
 
@@ -1119,9 +1119,9 @@ XXXI. Cualquier otra contravención a lo dispuesto en la presente Ley.
 
 #### Capítulo II · De las Sanciones Administrativas
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 69.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Las infracciones a los preceptos de esta Ley, sus reglamentos y demás disposiciones legales que de ella deriven, señaladas en el artículo anterior, serán sancionadas administrativamente por la SAGYP con una o más de las siguientes sanciones:
 
@@ -1143,9 +1143,9 @@ VII. Suspensión o revocación de los permisos, concesiones y autorizaciones cor
 
 En materia de sanidad de especies acuícolas y de inocuidad y calidad de productos acuícolas y pesqueros, el SENASICA, además de aplicar cualquiera de las sanciones a que se refieren las fracciones I, II y V del artículo anterior, podrá suspender o revocar los certificados correspondientes.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 71.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 Para la imposición de las sanciones por infracciones a esta Ley, la SAGYP tomará en cuenta:
 
@@ -1163,9 +1163,9 @@ V. El beneficio directamente obtenido por el infractor por los actos u omisiones
 
 Para los efectos de esta Ley, se considerará reincidente al infractor que incurra más de una vez en conductas que impliquen infracciones a un mismo precepto en un período de cinco años, contados a partir de la fecha en que se levante el acta en que se hizo constar la primera infracción, siempre que ésta no hubiese sido desvirtuada.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 73.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La amonestación sólo será aplicable a los infractores por primera vez, a criterio de la SAGYP, a quienes:
 
@@ -1175,9 +1175,9 @@ II. Realicen actividades de acuacultura y pesca didáctica, sin contar con la co
 
 La amonestación servirá de apoyo para determinar la multa a los reincidentes.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 74.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 La imposición de las multas a que se refiere el artículo 69 se determinará en la forma siguiente:
 
@@ -1219,9 +1219,9 @@ El decomiso de los vehículos se realizará cuando se actualice el supuesto de l
 
 El decomiso de artes de pesca y productos obtenidos de la pesca, se realizará cuando se actualice el supuesto de las fracciones I, V, VII, X, XIII, XVII, XIX, XX, XXI, XXIII, XXVII y XXX del artículo 68, independientemente de la multa correspondiente.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 79.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 A los productos o bienes decomisados, se les dará el destino que disponga la SAGYP, conforme a las siguientes alternativas:
 
@@ -1253,9 +1253,9 @@ Son responsables solidarios de las sanciones a que haya lugar, aquellas personas
 
 El capitán o patrón de embarcaciones pesqueras con que se hubiesen cometido las infracciones contenidas en el artículo 68 de la presente Ley, sufrirá la pena accesoria de cancelación de su matrícula o título otorgado para realizar la actividad pesquera. En todo caso la autoridad de navegación no expedirá los despachos vía la pesca a las embarcaciones pesqueras en las cuales éstos formen parte de su tripulación.
 
-*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
-
 ###### Artículo 83.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El incumplimiento por parte de los Servidores Públicos Estatales y Municipales de las disposiciones contenidas en la presente Ley, su reglamento y normas oficiales que de ella deriven, dará lugar a la responsabilidad en términos de lo establecido en el Título Décimo de las Responsabilidades de los Servidores Públicos y del Sistema Anticorrupción del Estado de Chiapas de la Constitución Política de los Estados Unidos Mexicanos, la Ley de Responsabilidades Administrativas para el Estado de Chiapas, y demás disposiciones aplicables.
 

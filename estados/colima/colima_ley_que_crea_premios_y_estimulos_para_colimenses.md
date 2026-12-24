@@ -221,9 +221,9 @@ II. En la educación preescolar federalizada.
 
 XVII. El Premio Estatal al Mérito en la Defensa y Promoción de los Derechos Humanos y No Discriminación de la Diversidad Sexual, consistente en una medalla y diploma, que se otorgará como reconocimiento anual a personas físicas o morales que se hayan distinguido por sus acciones en favor de los derechos humanos y políticos, la inclusión, la visibilidad, la cultura o el desarrollo social de la diversidad sexual en el Estado de Colima.
 
-*REFORMADO DECRETO 181, P.O. 56, 2 NOVIEMBRE 2013*
-
 ###### Artículo 2o.
+
+*REFORMADO DECRETO 181, P.O. 56, 2 NOVIEMBRE 2013*
 
 Las insignias a que se refiere el artículo anterior, las constituirán medallas en colores oro o plata que contengan el nombre y si es posible, la efigie del patricio que les da su nombre, la leyenda correspondiente y el nombre del agraciado.
 
@@ -243,9 +243,9 @@ El otorgamiento de las insignias será decretado en cada caso particular por el 
 
 La entrega de las insignias la hará personalmente el propio Jefe del Poder Ejecutivo, o quien haga sus veces, en solemne ceremonia que anualmente habrá de efectuarse aprovechando uno de los actos celebrados con motivo de la Feria Regional, en la inteligencia de que el Decreto que en cada caso particular expida el H. Congreso Local para el otorgamiento de las condecoraciones, se dará a conocer en cada vez, personalmente por el mismo Ejecutivo del Estado.
 
-*REFORMADO DECRETO 78, P.O. 35, SUPL.4, 29 MARZO 2025*
-
 ###### Artículo 6º.
+
+*REFORMADO DECRETO 78, P.O. 35, SUPL.4, 29 MARZO 2025*
 
 La entrega del Premio Estatal de Periodismo a la labor que realizan las personas trabajadoras y colaboradoras periodísticas de los medios de comunicación, así como a las y los estudiantes de periodismo, a que se refiere la fracción VII, del artículo 1º de esta Ley, se hará de manera personal en sesión solemne en el marco del Día de la Libertad de Expresión.
 
@@ -307,9 +307,9 @@ La entrega del Premio Estatal de Periodismo consistirá en un reconocimiento y u
 
 La entrega del reconocimiento por trayectoria periodística señalará el nombre de la persona y los años de trayectoria que se le reconocen.
 
-(ADIC. DEC. 181, P.O. 56, 2 NOVIEMBRE 2013)
-
 ###### Artículo 7o.
+
+(ADIC. DEC. 181, P.O. 56, 2 NOVIEMBRE 2013)
 
 La entrega del Premio Estatal “Ricardo de Jesús Vázquez Lara Centeno”, a que hace referencia la fracción VIII, del artículo 1º de esta Ley, se realizará en Sesión Solemne del Congreso del Estado, el Día Internacional de las Personas con Discapacidad, o cuando así lo determine el Pleno de éste.
 
@@ -317,15 +317,15 @@ Durante los primeros 15 días del mes de noviembre de cada año, se deberá inte
 
 Una vez analizadas las propuestas por el Presidente de la Comisión de Niñez, Juventud, Adultos Mayores y Discapacidad, el Diputado Presidente de la Comisión de Educación y Cultura y el Director del Instituto Colimense para la Discapacidad (INCODIS) y, un representante de las Sociedades Civiles señaladas en el párrafo anterior, éstos elegirán a los merecedores del premio; quienes enviarán a la Comisión de Niñez, Juventud, Adultos Mayores y Discapacidad el resultado obtenido para que elaboren y presenten ante el Pleno del Congreso el Acuerdo correspondiente.
 
-*ADICIONADO DECRETO 163, P.O. 67, SUP. 1, 29 OCTUBRE 2016*
-
 ###### Artículo 8º.
+
+*ADICIONADO DECRETO 163, P.O. 67, SUP. 1, 29 OCTUBRE 2016*
 
 Los Ayuntamientos a través de sus Presidentes, podrán participar en la entrega de los premios y reconocimientos que consideren pertinentes, en beneficio de los ciudadanos destacados de sus respectivos municipios, previa solicitud que deberá presentarse por escrito ante la Comisión Legislativa que emita la Convocatoria al respecto. Todo premio instaurado por el Congreso del Estado, a través de la Comisión Legislativa respectiva, deberá sujetarse a los principios rectores de máxima publicidad y transparencia. El monto de los premios que anualmente entregue la Comisión Legislativa que se encargue de otorgar el beneficio, deberá considerarse en el presupuesto de egresos que corresponda.
 
-*ADICIONADO DECRETO 585, SUP. 1, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 9o.
+
+*ADICIONADO DECRETO 585, SUP. 1, P.O. 76, 20 OCTUBRE 2018*
 
 La Presea “Dr. Miguel Trejo Ochoa” a que hace referencia la fracción IX del artículo 1o se entregará en sesión solemne del Congreso, la que se celebrará preferentemente el 23 de octubre de cada, en el marco del día social del médico.
 
@@ -333,9 +333,9 @@ Para elegir a la persona que será distinguida con la Presea “Dr. Miguel Trejo
 
 Para determinar a la persona merecedora de dicha Presea, se integrará un Comité por un representante de la Comisión de Salud y Bienestar Social del Congreso, del Colegio de Médicos del Estado de Colima y de la Secretaría de Salud y Bienestar Social, quien se encargará de revisar y calificar la idoneidad de cada una de las personas propuestas; siendo la Comisión de Salud y Bienestar Social la encargada de elaborar y presentar el dictamen al Pleno del Congreso.
 
-*ADICIONADO DECRETO 111, P.O. 57, 03 AGOSTO 2019*
-
 ###### Artículo 10.
+
+*ADICIONADO DECRETO 111, P.O. 57, 03 AGOSTO 2019*
 
 El Premio Estatal a los Adultos Mayores, a que hace referencia la fracción X del artículo 1o, de esta Ley, estará abierto para los hombres y mujeres de más de 100 años de edad, y para hombres y mujeres de 65 años de edad o más, cumplidos antes de la emisión de la convocatoria, y nacidos en el Estado de Colima, o que tengan una residencia efectiva en él mayor de 20 años.
 
@@ -429,9 +429,9 @@ Sólo en la categoría deportiva, la premiación podrá ser individual o en equi
 
 Los reconocimientos se otorgarán sin perjuicio de otras distinciones que sean entregadas por las instituciones públicas, privadas y sociales de la entidad.
 
-*ADICIONADO DECRETO 318, P.O. 03 OCTUBRE 2020*
-
 ###### Artículo 11.
+
+*ADICIONADO DECRETO 318, P.O. 03 OCTUBRE 2020*
 
 El "Premio Estatal de Enfermería" a que hace referencia la fracción Xl del artículo 1o, se entregará en sesión solemne del H. Congreso del Estado, la que se celebrará preferentemente el 12 de mayo de cada año, en el marco del "Día Estatal de Enfermería”.
 
@@ -439,17 +439,17 @@ La Comisión de Educación y Cultura en conjunto con la Comisión de Salud y Bie
 
 Para determinar a la persona merecedora de dicho reconocimiento, se integrará un Comité por un representante de la Comisión de Educación y Cultura del Congreso, un representante de la Comisión de Salud y Bienestar Social y un representante de la Secretaría de Salud y Bienestar Social, quien se encargará de revisar y calificar la idoneidad de cada una de las personas propuestas; siendo las Comisiones Legislativas citadas, las encargadas de elaborar y presentar el dictamen al Pleno del Congreso.
 
-*ADICIONADO DECRETO 143, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 12.
+
+*ADICIONADO DECRETO 143, P.O. 64, 10 SEPTIEMBRE 2022*
 
 El "Premio Estatal al cuidado del medio ambiente" a que hace referencia la fracción XlI del artículo 1º; se entregará en sesión solemne del H. Congreso del Estado, la que se celebrará preferentemente el día 05 de junio de cada año, en el marco del "Día Mundial del Cuidado del Medio Ambiente”.
 
 La Comisión de Educación y Cultura en conjunto con la Comisión de Desarrollo Urbano, Medio Ambiente y Movilidad del H. Congreso del Estado, expedirán la convocatoria en los primeros quince días del mes de mayo, misma que señalará los plazos, términos y requisitos, la cual será publicada en los periódicos de mayor circulación, dirigida a los medios de comunicación de la entidad, y a toda la población del Estado, para efectos de que se reciban propuestas a distinguir con dicho reconocimiento en el cuidado del medio ambiente.
 
-*ADICIONADO DECRETO 312, P.O. 27, 15 MAYO 2023*
-
 ###### Artículo 13.
+
+*ADICIONADO DECRETO 312, P.O. 27, 15 MAYO 2023*
 
 El Premio Estatal de Psicología a que hace referencia la fracción XlII del artículo 1o, se entregará en sesión solemne del Congreso del Estado de Colima, la que se celebrará preferentemente el 20 de mayo de cada año, en el marco del Día del Psicólogo en México.
 
@@ -469,9 +469,9 @@ La Comisión de Educación, Cultura, Ciencia y Tecnología, en conjunto con la C
 
 Para determinar a la persona merecedora de dicho reconocimiento, se integrará un Comité por un representante de la Comisión de Educación, Cultura, Ciencia y Tecnología, un representante de la Comisión de Salud y Deporte ambas del Congreso del Estado, y un representante de la Secretaría de Salud del Gobierno del Estado, que se encargará de revisar y calificar la idoneidad de cada una de las personas propuestas; siendo las Comisiones Legislativas citadas, las encargadas de elaborar y presentar el dictamen al Pleno del Congreso.
 
-*ADICIONADO DECRETO 359, P.O. NÚM. 69, 28 OCTUBRE 2023.*
-
 ###### Artículo 14.
+
+*ADICIONADO DECRETO 359, P.O. NÚM. 69, 28 OCTUBRE 2023.*
 
 El Premio Estatal a la Gastronomía Tradicional “María Dolores Márquez Amezcua” se entregará en el marco del Día Estatal de la Gastronomía Tradicional Colimense a celebrarse preferentemente el 19 de noviembre de cada año, en sesión solemne.
 
@@ -479,9 +479,9 @@ Para tal efecto la Comisión de Educación, Cultura, Ciencia y Tecnología del H
 
 El Premio comprenderá las categorías encaminadas a distinguir a personas por su trayectoria en el manejo de alimentos tradicionales y/o organización cuyo desempeño destaque la difusión y preservación de las artes culinarias tradicionales del Estado.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 329, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
-
 ###### Artículo 15.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 329, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
 
 El Premio Estatal al Mérito Ciudadano en la Construcción Institucional "Jorge Humberto Silva Ochoa" se otorgará anualmente por el Honorable Congreso del Estado de Colima, y se entregará en Sesión Solemne, preferentemente el día 8 de diciembre de cada año, con motivo del natalicio del Licenciado Jorge Humberto Silva Ochoa.
 
@@ -489,17 +489,17 @@ Para tal efecto, la Comisión de Educación, Cultura y Ciencia del Honorable Con
 
 Con base en la propuesta del Comité Calificador, la Comisión de Educación, Cultura y Ciencia elaborará y presentará ante el Pleno del Honorable Congreso del Estado el acuerdo correspondiente para la designación de la persona acreedora al premio.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 330, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
-
 ###### Artículo 16.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 330, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
 
 El Premio Estatal al mérito a la educación inicial y preescolar se otorgará anualmente por el Honorable Congreso del Estado de Colima preferentemente el día 21 de abril de cada año, en Sesión Solemne. Para tal efecto, la Comisión de Educación, Cultura y Ciencia del Honorable Congreso del Estado expedirá la convocatoria respectiva durante el mes de marzo de cada anualidad, en la que se establecerán las bases y se definirá la integración de un Comité Calificador formado por la presidencia de la Comisión de Educación, Cultura y Ciencia, por la persona Titular de la Secretaría de Educación, y una persona representante de las instituciones educativas formadoras de educación inicial y/o preescolar. Dicha convocatoria deberá dársele máxima publicidad.
 
 Con base en la propuesta del Comité Calificador, la Comisión de Educación, Cultura y Ciencia elaborará y presentará ante el Pleno del Honorable Congreso del Estado el acuerdo correspondiente para la designación de las personas acreedoras al premio.
 
-*ARTÍCULO ADICIONADO MEDIANTE DECRETO 330, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
-
 ###### Artículo 17.
+
+*ARTÍCULO ADICIONADO MEDIANTE DECRETO 330, P.O. NÚM. 61, SUPL. 5, 27 JUNIO 2026*
 
 El Premio Estatal al Mérito en la Defensa y Promoción de los Derechos Humanos y No Discriminación de la Diversidad Sexual, se otorgará anualmente por el Honorable Congreso del Estado de Colima, y se entregará, preferentemente el 17 de mayo en Sesión Solemne, en el marco del Día Internacional contra la Homofobia, Lesbofobia, Bifobia y Transfobia, o en la fecha que el Pleno determine. La Comisión de Educación, Cultura y Ciencia, en coordinación con la Comisión de Derechos Humanos y la Comisión de Bienestar, Inclusión Social y Equidad de Género, será la responsable de emitir la convocatoria anual para la postulación de personas candidatas y de dictaminar a la persona ganadora en base a la propuesta del Comité Calificador. El monto del estímulo económico que, en su caso, acompañe a este premio, será determinado en el Presupuesto de Egresos del Congreso del Estado para cada ejercicio fiscal.
 

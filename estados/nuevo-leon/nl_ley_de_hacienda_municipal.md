@@ -410,9 +410,9 @@ VII.- Los arrendatarios en contratos de arrendamiento financiero de predios en l
 
 de éstos.
 
-*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
-
 ##### SECCION TERCERA · Determinación de la Base
+
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
 
 ###### Artículo 21 bis-2.
 
@@ -452,9 +452,9 @@ La división de un predio deberá ser manifestada a la Secretaría de Finanzas y
 
 Mientras se practica la valuación correspondiente a cada porción del predio dividido, se tendrá provisionalmente como base gravable para cada una de esas porciones, la parte proporcional del valor con el que venía tributando.
 
-*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
-
 ##### SECCION CUARTA · De la base del Impuesto.
+
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
 
 ###### Artículo 21 bis -7.
 

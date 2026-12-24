@@ -19,9 +19,9 @@ congress_last_reform: '1997-03-15'
 
 #### CAPITULO I · DE LA PERSONALIDAD, FINES Y ESTRUCTURA
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 1.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 La Universidad Veracruzana es una Institución pública de educación superior, autónoma, de interés social y con personalidad jurídica y patrimonio propios, con domicilio en la capital del Estado de Veracruz-Llave y regida por las disposiciones de esta Ley, el estatuto general y los estatutos y reglamentos especiales aprobados por el Consejo Universitario General.
 
@@ -41,9 +41,9 @@ La Universidad Veracruzana deberá estar vinculada permanentemente con la socied
 
 La educación que imparta la Universidad Veracruzana, sobre bases acordes a las nuevas tendencias y condiciones del desarrollo y con el proceso de modernización del país, podrá ser formal y no formal; para el caso de la educación formal, que implica un reconocimiento académico, se podrán adoptar las modalidades de escolarizada o no escolarizada.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 6.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El lema, escudo y el sello oficial de la Universidad Veracruzana, serán motivo de reglamentación especial, la cual deberá respetar la estructura y redacción vigentes y señalar con claridad las condiciones en que pueden ser usados. Su denominación oficial es Universidad Veracruzana.
 
@@ -91,21 +91,21 @@ Para el cumplimiento de sus funciones, las facultades, institutos, sistema de en
 
 La definición y el desarrollo de las actividades planeadas y programadas se realizarán de acuerdo a los principios de libertad de cátedra e investigación y de libre examen y discusión de las ideas.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### Artículo 9-A.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Los planes de trabajo de los organismos de difusión y extensión serán definidos por sus respectivos directores. El personal académico de estos organismos podrá actuar como órgano consultivo de sus respectivos directores en la formulación de planes y programas de trabajo.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### Artículo 9-B.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Los grupos artísticos conservarán su estructura actual, la cual sólo podrá ser modificada a propuesta de su director artístico, si ello no implica ampliación presupuestal.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### Artículo 9-C.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El Consejo Editorial es el Organo Colegiado responsable de normar la política editorial de la Universidad Veracruzana. Su integración y funcionamiento se regularán por un reglamento especial.
 
@@ -201,9 +201,9 @@ VI. Los derivados de los empréstitos que se le otorguen; y
 
 VII. La producción científica, tecnológica y artística generada por el personal académico en el desempeño de sus funciones.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 14.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El patrimonio universitario es imprescriptible. Para la enajenación de bienes inmuebles se requiere la autorización de la Legislatura del Estado.
 
@@ -407,9 +407,9 @@ VI. Conocer y aprobar los procedimientos comunes para la evaluación del proceso
 
 VII. Las demás que le otorgue la legislación universitaria.
 
-*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 31.
+
+*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
 
 La Comisión de Reglamentos será elegida cada dos años por el Consejo Universitario General; se integrará por seis académicos y tres alumnos, los que tendrán sus respectivos suplentes y tendrá las atribuciones siguientes:
 
@@ -421,9 +421,9 @@ III. Fijar criterios de interpretación obligatoria de los Reglamentos y Estatut
 
 IV. Las demás que le otorgue la legislación universitaria.
 
-*REFORMADO PRIMER PARRAFO, G.O 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 32.
+
+*REFORMADO PRIMER PARRAFO, G.O 28 DE DICIEMBRE DE 1996*
 
 La Comisión de presupuestos será elegida cada dos años por el Consejo Universitario General; se integrará por seis académicos y tres alumnos, los que tendrán sus respectivos suplentes y tendrá las atribuciones siguientes:
 
@@ -433,9 +433,9 @@ II. Conocer y aprobar, en su caso, las modificaciones al presupuesto realizadas 
 
 III. Todas aquellas que se deriven de las disposiciones reglamentarias o del Consejo Universitario General.
 
-*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 33.
+
+*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
 
 La Comisión de Honor y Justicia será elegida cada dos años por el Consejo Universitario General; se integrará por seis académicos y tres alumnos, los que tendrán sus respectivos suplentes y tendrá las atribuciones siguientes:
 
@@ -451,27 +451,27 @@ III. Todas aquellas que se deriven de las disposiciones reglamentarias.
 
 Son comisiones transitorias todas aquellas que el Consejo Universitario General designe para realizar una función determinada.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
-
 #### CAPITULO II BIS · DE LA JUNTA DE GOBIERNO
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
 
 ###### ARTICULO 34-A.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 La Junta de Gobierno se regirá por las disposiciones de la Ley de Autonomía, de la Ley Orgánica de la Universidad y de su reglamento interno.
 
 La Junta de Gobierno nombrará al Contralor General de la Universidad y al personal indispensable para el desempeño adecuado de sus funciones.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 34-B.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El Contralor General es el encargado de supervisar y evaluar el ejercicio de las actividades de la Universidad; y dependerá directamente de la Junta de Gobierno.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 34-C.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Son atribuciones del Contralor General;
 
@@ -497,9 +497,9 @@ X. Proponer a Junta de Gobierno para su designación al personal indispensable p
 
 XI. Las demás que le atribuyan las leyes, reglamentos y disposiciones aplicables, así como las que le confiera la Junta de Gobierno.
 
-*ADICIONADO, G.O 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 34-D.
+
+*ADICIONADO, G.O 28 DE DICIEMBRE DE 1996*
 
 El Contralor General de la Universidad será responsable ante la Junta de Gobierno.
 
@@ -509,9 +509,9 @@ El Contralor General de la Universidad será responsable ante la Junta de Gobier
 
 El Rector es la autoridad ejecutiva, representante legal de la Universidad Veracruzana. Su residencia estará en la ciudad de Xalapa, Veracruz.
 
-*REFORMADO, G.O 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 36.
+
+*REFORMADO, G.O 28 DE DICIEMBRE DE 1996*
 
 El Rector será designado por el La Junta de Gobierno y durará en su cargo cuatro años, período que podrá prorrogarse por una sola vez.
 
@@ -609,9 +609,9 @@ XXIV. Las demás que se señalen en la legislación universitaria.
 
 #### CAPITULO IV · DE LOS SECRETARIOS ACADEMICO Y DE ADMINISTRACION Y FINANZAS
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 39.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El Secretario Académico será designado por la Junta de Gobierno de una terna propuesta por el Rector y durará en su cargo cuatro años, periodo que podrá prorrogarse por una sola vez.
 
@@ -691,9 +691,9 @@ XXVI. Ser fedatario en el área de su competencia; y
 
 XXVII. Las demás que se señalen en la legislación universitaria.
 
-*REFORMADO, G.O 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 42.
+
+*REFORMADO, G.O 28 DE DICIEMBRE DE 1996*
 
 El Secretario de Administración y Finanzas será designado por la Junta de Gobierno de una terna propuesta del Rector y durará en su cargo cuatro años, periodo que podrá prorrogarse por una sola vez.
 
@@ -741,43 +741,43 @@ VIII-B. Gestionar la obtención de los recursos necesarios que servirán para cu
 
 IX. Las demás que se señalen en la legislación universitaria.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
-
 #### CAPITULO V · DEL COORDINADOR GENERAL DE DIFUSION CULTURAL Y EXTENSION UNIVERSITARIA
 
-*DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
 
 ###### ARTICULO 45.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+
+Se deroga.
 
 ###### ARTICULO 46.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+
+Se deroga.
 
 ###### ARTICULO 47.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+
+Se deroga.
 
 ###### ARTICULO 48.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+
+Se deroga.
 
 ###### ARTICULO 49.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
 
+Se deroga.
+
 ###### ARTICULO 50.
+
+*DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Se deroga.
 
@@ -845,9 +845,9 @@ V. Las demás que le otorgue la legislación universitaria.
 
 Los Vice-Rectores vigilarán el desempeño de las actividades universitarias de las dependencias de su región.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 57.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Los Vice-Rectores serán nombrados y removidos por el Rector. Durarán en su cargo cuatro años, periodo que podrá ser prorrogado por una sola vez. Tendrán como residencia las ciudades de Veracruz, Orizaba, Coatzacoalcos y Poza Rica, respectivamente.
 
@@ -1069,9 +1069,9 @@ En el caso de los Institutos, tener estudios de posgrado en el área de la espec
 
 V. Ser maestro o investigador con más de tres años de antigüedad, dentro de la dependencia respectiva, salvo que sean de nueva creación.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 69.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Los Directores de facultades o institutos, durarán en su cargo cuatro años y podrán ser ratificados por un periodo más en términos de esta ley.
 
@@ -1229,9 +1229,9 @@ XIV. Las demás que se señalen en la legislación universitaria.
 
 #### CAPITULO X · DEL SISTEMA DE ENSEÑANZA ABIERTA
 
-*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 79.
+
+*REFORMADO PRIMER PARRAFO, G.O. 28 DE DICIEMBRE DE 1996*
 
 La estructura académica y el funcionamiento del Sistema de Enseñanza abierta serán reglamentados en el Estatuto General y el reglamento respectivo, sujetándose a los lineamientos siguientes:
 
@@ -1263,9 +1263,9 @@ VI. Las atribuciones de las juntas académicas de este sistema serán las mismas
 
 VII. En el Estatuto General se establecerá la integración y atribuciones de los Consejos Técnicos del Sistema.
 
-*DEROGADA, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 80.
+
+*DEROGADA, G.O. 28 DE DICIEMBRE DE 1996*
 
 Se deroga.
 
@@ -1319,19 +1319,19 @@ XI. Participar en las comisiones que tengan relación con la legislación univer
 
 XII. Las demás que se establezcan en la legislación universitaria.
 
-*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
-
 #### CAPITULO XIII
 
-*DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 28 DE DICIEMBRE DE 1996*
 
 ###### ARTICULO 84.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
 
+Se deroga.
+
 ###### ARTICULO 85.
+
+*DEROGADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 Se deroga.
 
@@ -1459,9 +1459,9 @@ V. Técnicos Académicos.
 
 Su designación, requisitos y atribuciones se establecerán en el estatuto correspondiente.
 
-*DEROGADO, G.O. 15 DE MARZO DE 1997*
-
 ###### ARTICULO 97.
+
+*DEROGADO, G.O. 15 DE MARZO DE 1997*
 
 Se deroga.
 

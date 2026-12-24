@@ -341,9 +341,9 @@ La ley que en materia municipal expida el Congreso del Estado determinará los r
 
 #### CAPITULO CUARTO · De los Habitantes del Estado.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
@@ -405,17 +405,17 @@ III.- Si son extranjeros, contribuir para los gastos públicos de la manera que 
 
 #### CAPITULO QUINTO · De la División de los Poderes.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 El Supremo Poder del Estado se divide, para su ejercicio, en Legislativo, Ejecutivo y Judicial. Nunca podrán reunirse dos o más de estos Poderes en un sólo individuo o corporación, ni depositarse el Legislativo en una persona.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 #### CAPITULO SEXTO · Del Poder Legislativo.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 15.
 
@@ -1009,9 +1009,9 @@ VII.- Las demás que le confiere esta Constitución.
 
 #### CAPITULO NOVENO · De la Iniciativa y Formación de las Leyes.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
@@ -1089,9 +1089,9 @@ Para su observancia, las Leyes y Decretos deberán publicarse en el Periódico O
 
 #### CAPITULO DECIMO · Del Poder Ejecutivo.
 
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 *REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 

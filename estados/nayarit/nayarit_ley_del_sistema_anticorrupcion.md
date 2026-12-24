@@ -231,9 +231,9 @@ El Presidente del Comité Coordinador tendrá voto de calidad en caso de empate.
 
 El Comité de Participación Ciudadana tiene como objetivo coadyuvar, en términos de esta Ley, al cumplimiento de los objetivos del Comité Coordinador, así como ser la instancia de vinculación con las organizaciones sociales y académicas relacionadas con las materias del Sistema Local.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2024*
 
 El Comité de Participación Ciudadana estará integrado por cinco ciudadanos de probidad y prestigio que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción. Sus integrantes deberán reunir los siguientes requisitos:
 
@@ -291,9 +291,9 @@ En relación con el párrafo anterior, le serán aplicables las obligaciones de 
 
 En la conformación del Comité de Participación Ciudadana se procurará que prevalezca la equidad de género.
 
-*REFORMADO, P.O. 25 DE ABRIL DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 25 DE ABRIL DE 2024*
 
 Las personas integrantes del Comité de Participación Ciudadana serán nombradas conforme al siguiente procedimiento:
 
@@ -337,9 +337,9 @@ f) El plazo en que se deberá hacer la designación que al efecto se determine, 
 
 En caso de que se generen vacantes imprevistas, el proceso de selección del nuevo integrante no podrá exceder el límite de noventa días y el ciudadano que resulte electo desempeñará el encargo por el tiempo restante de la vacante a ocupar.
 
-*ADICIONADA, P.O. 25 DE ABRIL DE 2024*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADA, P.O. 25 DE ABRIL DE 2024*
 
 Una vez conformado la Comisión de Selección, este se reunirá en Pleno y elegirá por mayoría simple a la persona Presidenta y Secretaria.
 
@@ -631,9 +631,9 @@ II. Informar al Comité Coordinador sobre los avances en la fiscalización de re
 
 Todos los Entes públicos fiscalizadores y fiscalizados deberán apoyar en todo momento al Sistema Local de Fiscalización para la implementación de mejoras para la fiscalización de los recursos locales y municipales.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 El Sistema Local de Fiscalización contará con un Comité Rector conformado por la Auditoría Superior del Estado, la Secretaría para la Honestidad y Buena Gobernanza del Estado y siete miembros rotatorios de los órganos encargados del control interno en los municipios, que serán elegidos por periodos de dos años, por consenso de la propia Secretaría y la Auditoría Superior del Estado.
 

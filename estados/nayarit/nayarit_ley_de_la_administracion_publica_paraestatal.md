@@ -23,9 +23,9 @@ La presente Ley regulará los Organismos Descentralizados, Empresas Públicas qu
 
 Dentro de la Administración Pública Paraestatal; serán considerados como Organismos Descentralizados las Instituciones creadas por disposición de la H. Legislatura del Estado, o en su caso por el Ejecutivo del Estado, tendrán personalidad jurídica y patrimonio propios cualquiera que sea la forma o estructura legal que adopten.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Son Organismos Descentralizados, Empresas Públicas Fideicomisos Públicos Paraestatales los que reúnan los siguientes, requisitos:
 
@@ -33,9 +33,9 @@ I.- Que su patrimonio se integre total o parcialmente con fondos o bienes del Go
 
 II.- Que su objeto o finalidad persigan una utilidad preponderantemente pública y social.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2017*
 
 El Titular de la Secretaría de la Contraloría General tendrá facultades para designar Contralor, Comisario o Supervisor; el cual vigilará las operaciones de los organismos públicos descentralizados, las empresas de participación estatal mayoritaria, los fondos y fideicomisos públicos paraestatales y los demás organismos de carácter público que funcionen en el Estado, realizando auditorias, inspecciones técnicas o supervisiones, para garantizar su adecuado funcionamiento.
 
@@ -87,9 +87,9 @@ Siempre la vigilancia de la participación estatal estará a cargo de un Comisar
 
 Las relaciones de las empresas de participación estatal minoritaria con la Administración Centralizada del Gobierno del Estado, seguirá las normas generales que se han dictado en lo general para las empresas públicas estatales mayoritarias, en lo que sean aplicables, o las que determine esta Ley.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Los Fideicomisos Públicos Paraestatales a que se refiere esta Ley, serán los que establezca el Gobierno del Estado, siendo en todos los casos el Fideicomitente único la Secretaría de Finanzas del Gobierno del Estado. El Fideicomitente deberá recabar previamente la opinión por escrito de la Secretaría encargada de la coordinación del sector correspondiente para la integración de los Comités Técnicos. En todos los casos un representante del fideicomitente, cuando menos, formará parte del Comité Técnico.
 
@@ -103,9 +103,9 @@ Dentro de la Administración Pública Paraestatal, deberá llevar un libro espec
 
 Toda persona que acredite tener interés jurídico legítimo, podrá consultar el libro a que se refiere el Artículo anterior. Este libro estará al cuidado de los administradores de la empresa, quienes responderán solidariamente de su existencia y de la fidelidad de sus datos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2017*
 
 El Titular de la Secretaría de la Contraloría General además de designar al Contralor, Comisario o Auditor; tendrá las facultades siguientes:
 
@@ -115,9 +115,9 @@ B).- Designar al Auditor Externo y determinar las normas conforme a las cuales d
 
 C).- Vigilar el cumplimiento de los presupuestos y programas anuales de operación y administración.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 17.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Están obligados los Organismos Descentralizados, Empresas Públicas Mayoritarias y Fideicomisos Públicos Paraestatales creados por el Gobierno del Estado a:
 
@@ -139,9 +139,9 @@ Todos los actos, convenios, contratos y negocios jurídicos que las empresas pú
 
 Los casos no previstos en la presente Ley serán resueltos por acuerdo del Consejo de Administración, del Consejo Directivo del Órgano Rector del Organismo respectivo, señalando los Tribunales de la Ciudad de Tepic, Capital del Estado de Nayarit como los competentes para resolver las controversias que puedan surgir.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 21.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 La función de vigilancia de los organismos descentralizados estará a cargo de la Secretaría de la Contraloría General por conducto de los Comisarios que para tal efecto designe.
 
@@ -149,9 +149,9 @@ Los Comisarios Públicos evaluarán el desempeño general, y por funciones del o
 
 Para el cumplimiento de las funciones citadas el Órgano de Gobierno, el Director General y el Órgano Interno de Control, deberán proporcionar la información que soliciten los Comisarios Públicos.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 22.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 La responsabilidad del control al interior de los organismos descentralizados se ajustará a los siguientes lineamientos:
 
@@ -161,9 +161,9 @@ II. Los Directores Generales definirán las políticas de instrumentación de lo
 
 III. Los demás servidores públicos del organismo responderán dentro del ámbito de sus competencias correspondientes sobre el funcionamiento adecuado del sistema que controle las operaciones a su cargo.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 23.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 Los órganos internos de control serán parte integrante de la estructura de las entidades paraestatales cuando así lo estime conveniente, la Secretaría de la Contraloría General, y tendrán las bases siguientes:
 
@@ -173,15 +173,15 @@ II. Realizarán sus actividades de acuerdo a reglas y bases que les permitan cum
 
 III. Examinarán y evaluarán los sistemas, mecanismos y procedimientos de control; efectuarán revisiones y auditorías, vigilarán que el manejo y aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentarán al Director General, al Órgano de Gobierno y a las demás instancias internas de decisión, los informes resultantes de las auditorías, exámenes y evaluaciones realizados.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 24.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 La Secretaría de la Contraloría General podrá realizar visitas y auditorías a las entidades paraestatales, cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control; el cumplimiento de las responsabilidades de los servidores públicos, y en su caso, promover lo necesario para corregir las deficiencias u omisiones en que se hubiera incurrido.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2017*
-
 ###### ARTICULO 25.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2017*
 
 En aquellos casos en los que el Órgano de Gobierno, Consejo de Administración o el Director General no dieren cumplimiento a las obligaciones legales que les atribuyen en este ordenamiento, el Ejecutivo del Estado por conducto de las dependencias competentes, así como de la Coordinadora de Sector que corresponda, actuará de acuerdo a lo preceptuado en las leyes respectivas, a fin de subsanar las deficiencias y omisiones. Lo anterior sin perjuicio de que se adopten otras medidas y se finquen las responsabilidades a que hubiere lugar.
 

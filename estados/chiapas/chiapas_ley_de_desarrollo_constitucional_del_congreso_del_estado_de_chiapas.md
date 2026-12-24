@@ -141,9 +141,9 @@ Los Diputados y las Diputadas son responsables por los delitos que cometan duran
 
 La sede del Congreso está en la Ciudad de Tuxtla Gutiérrez, Capital del Estado de Chiapas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 El edificio que alberga al Congreso se denomina Sede del Poder Legislativo, cuenta con un Salón de Pleno o Recinto, donde se celebran las sesiones.
 
@@ -159,9 +159,9 @@ III. Por situaciones de emergencia en desastres naturales o de protección civil
 
 Esta modalidad de sesionar en línea, solo podrá llevarse a cabo para la atención de aquellos asuntos con carácter de urgentes, calificados previamente por la Mesa Directiva del Congreso del Estado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 14.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Ninguna autoridad podrá dictar mandamiento alguno que afecte los bienes del Poder Legislativo, ni ejecutar resoluciones judiciales o administrativas sobre las personas o bienes de los Diputados y Diputadas en el interior de la Sede del Poder Legislativo.
 
@@ -783,9 +783,9 @@ d) Ser chiapaneco por nacimiento.
 
 #### Capítulo Tercero · De la Secretaría de Servicios Administrativos
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 62.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 La Secretaría de Servicios Administrativos se integra con funcionarios del pueblo y contará con las unidades de acción a los servicios siguientes:
 
@@ -803,9 +803,9 @@ La Secretaría de Servicios Administrativos, dependerá de la Junta de Coordinac
 
 Asimismo, promoverá la profesionalización y capacitación del personal del Congreso del Estado de conformidad con la suficiencia presupuestaria con la que cuente.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 63.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 La Secretaría de Servicios Administrativos estará a cargo de una Secretaria o Secretario quien dependerá de la Junta de Coordinación Política.
 
@@ -971,9 +971,9 @@ III. No haber sido sentenciado ejecutoriamente por delito intencional que amerit
 
 IV. Tener los conocimientos, experiencia y capacidad de acuerdo al perfil del puesto.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 73 Bis.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 La Contraloría Interna, para el cumplimiento de sus atribuciones establecidas en esta Ley, contará en función de la suficiencia presupuestal del Congreso del Estado con las áreas operativas, cuyas descripciones y funciones se detallan a continuación:
 
@@ -1029,21 +1029,21 @@ Con la finalidad de consolidar y promover la cultura de la transparencia y rendi
 
 Para ser jefe de la Unidad de Transparencia, se requerirá haber desempeñado destacadamente actividades profesionales de servicio público o académicas, relacionadas preferentemente con la materia, contar con título y cédula profesional así como experiencia en actividades de su profesión.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 #### Capítulo Décimo · De la Unidad de Informática
 
 (ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 ###### Artículo 77 Bis.
 
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
+
 El Congreso del Estado contará con una Unidad de Informática que será la encargada de planear, coordinar y operar los servicios informáticos y tecnológicos que apoyen las actividades legislativas y administrativas del Poder Legislativo, esto incluye la gestión de la infraestructura tecnológica, el desarrollo y mantenimiento de sistemas informáticos, la seguridad de la información y la eficiencia en los procesos digitales, facilitando el acceso a herramientas tecnológicas para Diputadas, Diputados, personal técnico y administrativo.
 
 La Unidad de Informática del Honorable Congreso del Estado de Chiapas dependerá jerárquicamente de la Junta de Coordinación Política, y su titular será nombrado por la Presidencia de la Junta de Coordinación Política.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
-
 ###### Artículo 77 Ter.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025)
 
 Para ser titular de la Unidad de Informática del Poder Legislativo se requiere:
 
@@ -1063,9 +1063,9 @@ II. Poseer título de nivel licenciatura en las áreas de informática, con la e
 
 Para efectos de dar cumplimiento a la sesión de instalación del Congreso del Estado, las Diputadas y los Diputados electos se reunirán en la sede que ocupa el recinto legislativo, el día 01 de Octubre del año de la elección, el Congreso del Estado se instalará de acuerdo con lo previsto por el artículo 41 de la Constitución y 10 de la presente Ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 79.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Para la conducción de la sesión de instalación del Congreso del Estado, habrá una Mesa de Decanos, constituida por un Presidente o Presidenta y un Secretario o una Secretaria y se desarrollará conforme al procedimiento siguiente:
 
@@ -1139,9 +1139,9 @@ V. Realizar actos protocolarios o diplomáticos.
 
 En las sesiones solemnes se observará el ceremonial correspondiente para cada caso según lo dispuesto en esta Ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 034 DE FECHA 09 DE ABRIL DE 2025*
-
 ###### Artículo 86.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 034 DE FECHA 09 DE ABRIL DE 2025*
 
 Son sesiones ordinarias las que se celebren durante los días martes y miércoles dentro de los períodos ordinarios; serán públicas, comenzarán por regla general a las 12:00 horas y durarán hasta cuatro horas; dentro de las cuales deberá agotarse el orden del día previamente establecido, de lo contrario, por disposición del Presidente de la Mesa Directiva o por iniciativa de alguno de los legisladores, aprobada por el voto de las dos terceras partes de los Diputados y las Diputadas presentes, podrán ser prorrogadas.
 
@@ -1405,9 +1405,9 @@ Dicha comisión acompañará al Gobernador hasta el asiento que ocupará en el r
 
 Cuando el Gobernador del Estado entre y salga del salón de sesiones, se pondrán de pie todos los asistentes y los miembros del Congreso, a excepción de su Presidente, que solamente lo hará cuando éste haya llegado a la mitad del salón.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
-
 ###### Artículo 116.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 054 DE FECHA 06 DE AGOSTO DE 2025*
 
 Las personas Titulares de los Poderes Ejecutivo y Judicial, así como los titulares de las dependencias y organismos públicos del Estado, podrán asistir a las sesiones en los casos previstos por la Constitución y cuando sean invitados por el Congreso del Estado, cuando se traten asuntos relacionados a su respectivo ramo y de trascendencia estatal.
 

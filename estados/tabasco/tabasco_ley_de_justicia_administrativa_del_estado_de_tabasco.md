@@ -319,9 +319,9 @@ Si se declarase infundada la recusación interpuesta, la Sala Superior decidirá
 
 #### CAPÍTULO V · De la Facultad de Atracción
 
-*REFORMADO P.O. 8793 12-DIC-2026*
-
 ###### Artículo 36.
+
+*REFORMADO P.O. 8793 12-DIC-2026*
 
 El Pleno de la Sala Superior podrá atraer, de oficio o a petición de la persona titular de la Consejería Jurídica del Poder Ejecutivo del Estado, o del Procurador Fiscal de la Secretaría de Administración y Finanzas, el conocimiento de cualquier asunto que se esté tramitando en alguna de las Salas Unitarias, por considerar que dicho asunto reviste especial importancia o trascendencia. Tratándose de asuntos relacionados con faltas administrativas graves que conozca la Sala Especializada en Materia de Responsabilidades Administrativas, la facultad se ejercerá atendiendo a lo dispuesto en el artículo 171, fracción XXIII, de la presente Ley.
 
@@ -645,9 +645,9 @@ En los casos en que la autoridad requerida no sea parte, e incumpla con las obli
 
 Cuando se soliciten copias de documentos que no puedan proporcionarse en la práctica administrativa normal, las autoridades podrán solicitar un plazo adicional para realizar las diligencias extraordinarias que el caso amerite; si al cabo de éstas no se localizan, el Magistrado Unitario presumirá ciertos los hechos que se pretenda probar con esos documentos.
 
-*REFORMADO P.O. 8793 12-DIC-2026*
-
 ###### Artículo 62.
+
+*REFORMADO P.O. 8793 12-DIC-2026*
 
 Cuando se trate de pruebas obtenidas por la Secretaría de Seguridad y Protección Ciudadana, con equipos y sistemas tecnológicos, éstas se justipreciarán conforme a las reglas de libre valoración.
 
@@ -749,9 +749,9 @@ En los supuestos señalados en el párrafo anterior, si la autoridad se niega a 
 
 No procede otorgar la suspensión para la realización de actividades reguladas que requieran de concesión, licencia, permiso, autorización o aviso, si el actor no exhibe el documento oficial correspondiente.
 
-*REFORMADO P.O. 8793 12-DIC-2026*
-
 ###### Artículo 73.
+
+*REFORMADO P.O. 8793 12-DIC-2026*
 
 Tratándose de créditos fiscales o de multas administrativas, se concederá la suspensión, siempre y cuando se garantice su importe ante la autoridad fiscal que controle el adeudo, en alguna de las formas y conforme a los requisitos previstos en el Código Fiscal del Estado.
 
@@ -1367,9 +1367,9 @@ Las resoluciones definitivas que emita la Sala Superior, que pongan fin al proce
 
 #### CAPÍTULO V · Cumplimiento y ejecución de sanciones Por faltas administrativas graves y de particulares
 
-*REFORMADO P.O. 8793 12-DIC-2026*
-
 ###### Artículo 150.
+
+*REFORMADO P.O. 8793 12-DIC-2026*
 
 Las sanciones económicas impuestas por las Salas Superior o la Especializada constituirán créditos fiscales a favor de la Hacienda Pública Estatal o municipal, o del patrimonio de los entes públicos, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Administración y Finanzas o la Receptoría de Rentas Municipal, a las cuales será notificada la resolución emitida, según el caso.
 

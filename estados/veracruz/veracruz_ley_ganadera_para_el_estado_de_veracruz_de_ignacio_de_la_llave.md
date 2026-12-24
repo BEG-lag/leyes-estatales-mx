@@ -21,9 +21,9 @@ congress_last_reform: '2023-08-16'
 
 DISPOSICIONES GENERALES
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Las disposiciones de esta Ley son de orden público e interés social y tienen por objeto regular:
 
@@ -33,15 +33,15 @@ II. Las formas y procedimientos para adquirir, trasmitir, acreditar y proteger l
 
 III. La movilización del ganado, productos y subproductos pecuarios en territorio del Estado.
 
-*REFORMADO, G.O. 9 DE MAYO DE 2012*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, G.O. 9 DE MAYO DE 2012*
 
 Quedará sujeta a las disposiciones de esta Ley y a las disposiciones reglamentarias que se expidan, toda persona física o moral que se dedique a la cría, reproducción o explotación de ganado bovino, caballar, mular, asnal, ovino, caprino, porcino, aves de cualesquiera de sus especies, conejos y animales de peletería. La aparcería de ganado quedará regulada por los artículos 2672, 2673 y 2685 al 2697 del Código Civil vigente en el Estado. Las actividades apícolas se regularán por la Ley correspondiente.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Para los efectos de esta Ley, se formulan las siguientes definiciones:
 
@@ -87,9 +87,9 @@ XX. Unión Ganadera Regional General: Organización que agrupa a cuando menos el
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Quinto, la invalidez por extensión de las fracciones X y XI del artículo 3° en su porción normativa “para operar puntos de verificación estatal en materia de la presente Ley” de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, de conformidad a lo precisado en el apartado IX de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*ADICIONADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 3° Bis.
+
+*ADICIONADO, G.O. 31 DE MARZO DE 2021*
 
 Son autoridades competentes para la aplicación de la presente Ley:
 
@@ -101,9 +101,9 @@ III. El Titular de la Subsecretaría de Ganadería y Pesca; y
 
 IV. El Titular de la Dirección General de Ganadería.
 
-*ADICIONADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 3° Ter.
+
+*ADICIONADO, G.O. 31 DE MARZO DE 2021*
 
 El Titular del Ejecutivo del Estado por conducto del Titular de la Secretaría de Desarrollo Agropecuario, Rural y Pesca, además de las facultades establecidas en la Ley Orgánica del Poder Ejecutivo del Estado de Veracruz de Ignacio de la Llave, tendrá las siguientes:
 
@@ -145,15 +145,15 @@ XVII. Autorizar Supervisores de Zona, Inspectores locales de ganadería, Médico
 
 XVIII. Las demás que esta Ley y otras normas jurídicas aplicables le confieran.
 
-*ADICIONADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 3° Quáter.
+
+*ADICIONADO, G.O. 31 DE MARZO DE 2021*
 
 El Titular de la Subsecretaría, es responsable del funcionamiento de las unidades administrativas a su cargo, con auxilio según sea el caso, por el personal técnico y administrativo respectivo y tendrá como atribuciones genéricas aquellas en materia de planeación, presupuestación y seguimiento; en materia jurídico-administrativa; en materia de información y coordinación; y las demás que le confieran las disposiciones legales aplicables y el Secretario dentro de la esfera de sus atribuciones.
 
-*ADICIONADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 3° Quinquies.
+
+*ADICIONADO, G.O. 31 DE MARZO DE 2021*
 
 La Dirección, tendrá a su cargo la coordinación de los inspectores locales, supervisores de zona y médicos veterinarios zootecnistas regionales, para poder atender las necesidades del servicio de inspección, vigilancia y sanidad, para efectos de comprobación de obligaciones legales y sanitarias, establecidos en la presente Ley.
 
@@ -173,9 +173,9 @@ Quienes no pertenezcan a una asociación ganadera, al hacer la manifestación no
 
 La Secretaría a través de la Dirección, verificará el cumplimento de la presente obligación, para lo cual llevará un registro de las manifestaciones que reciba, para en su caso compararlos con los reportes de las organizaciones ganaderas y en el supuesto de los no asociados contra los registros de la autoridad municipal.
 
-*DEROGADO, G.O. 31 DE MARZO DE 2021*
-
 ###### Artículo 6°.
+
+*DEROGADO, G.O. 31 DE MARZO DE 2021*
 
 Se deroga.
 
@@ -185,9 +185,9 @@ Se deroga.
 
 El Ejecutivo del Estado, a través de la Dirección General de Ganadería, podrá crear establecimientos ganaderos, postas zootécnicas y campos experimentales en las regiones que estime adecuadas. Los ganaderos bajo la vigilancia de la autoridad respectiva, podrán también instalar este tipo de establecimientos. En ambos casos deberán sujetarse a lo que dispone la Ley Federal de Reforma Agraria.
 
-*DEROGADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 8°.
+
+*DEROGADO, G.O. 4 DE ABRIL DE 1992*
 
 Se deroga.
 
@@ -287,9 +287,9 @@ Los ganaderos, propietarios o poseedores de potreros naturales, cultivados o art
 
 La quema de pastos, praderas o montes será sancionada de acuerdo con lo dispuesto en el Código Penal vigente en el Estado.
 
-*REFORMADO, G.O. 9 DE MAYO DE 2012*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, G.O. 9 DE MAYO DE 2012*
 
 Los propietarios o poseedores de terrenos tendrán la obligación de conservar sus cercas en buen estado. Estas constarán como mínimo de tres hilos de alambre de púas o de cualquier otro tipo, debiendo emplearse de preferencia en la construcción de las mismas los árboles maderables que se consideren más útiles y mejor adaptables. La construcción o conservación de las cercas en terrenos colindantes debe costearse por partes iguales por los propietarios o poseedores, quienes además deberán de abrir guardarrayas, las cuales deberán mantener limpias de pasto y maleza en un área mínima de dos metros de ancho en los linderos de sus predios.
 
@@ -301,17 +301,17 @@ La Secretaría a través de la Dirección, podrá verificar el cumplimento de la
 
 En caso de existir quejas o denuncias por incumplimiento al presente artículo, éstas deberán presentarse en el Punto de Verificación más cercano al hecho, la Asociación Ganadera Local, o la Dirección.
 
-*DEROGADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 26.
+
+*DEROGADO, G.O. 31 DE MARZO DE 2021*
 
 Se deroga.
 
 #### CAPITULO QUINTO · PROPIEDAD, MARCAS Y SEÑALES DEL GANADO
 
-*REFORMADO, G.O. 9 DE MAYO DE 2012*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, G.O. 9 DE MAYO DE 2012*
 
 La propiedad del ganado se acredita:
 
@@ -333,9 +333,9 @@ Cuando el antecedente de propiedad ampare más de un animal, la autoridad munici
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Quinto, la invalidez por extensión del artículo 27, párrafo tercero, en su porción normativa “la guía de tránsito y”, de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, de conformidad a lo precisado en el apartado IX de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*REFORMADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, G.O. 4 DE ABRIL DE 1992*
 
 La propiedad de las pieles se acredita, con:
 
@@ -355,9 +355,9 @@ Todos los fierros, marcas, tatuajes o aretes a que se refiere esta Ley, deberán
 
 Se considera transitoria la estancia de ganado cuando no se prolongue por más de noventa días.
 
-*REFORMADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, G.O. 4 DE ABRIL DE 1992*
 
 Las solicitudes de registro de fierros, marcas o tatuajes se presentarán por quintuplicado, debiendo contener el nombre del propietario o razón social; demostrar haber cumplido con lo que establece el artículo 5° de esta Ley; nombre, ubicación y superficie del predio, domicilio particular, número de cabezas de ganado que posee, actividad a que se dedica y dibujo del fierro, marca o tatuaje; debiendo anexar tres fotografías tamaño infantil. De dicha solicitud se enviarán dos tantos, junto con dos fotografías a la Dirección General de Ganadería, otro a la Unión Ganadera Regional, otro a la Asociación Ganadera Local con fotografía y otro tanto se fijará durante treinta días en un lugar visible y de fácil acceso de la Presidencia Municipal. Transcurrido ese término y si no hubiera registrada otra marca igual o con la que se confunda la solicitada, ni se presentara oposición justificada, la Dirección General de Ganadería, previa revisión de sus archivos, procederá al registro y expedición de la patente, que llevará la fotografía del interesado.
 
@@ -381,9 +381,9 @@ Es obligación de los Inspectores de Ganadería, los Supervisores de Zona, y los
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Quinto, la invalidez por extensión del artículo 33, párrafo quinto, en su porción normativa “verificación e”, de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, de conformidad a lo precisado en el apartado IX de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*DEROGADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 34.
+
+*DEROGADO, G.O. 31 DE MARZO DE 2021*
 
 Se deroga.
 
@@ -399,15 +399,15 @@ En caso de incumplimiento además de la infracción correspondiente, las Asociac
 
 En caso de no haber oposición en un término de veinte días naturales, contados a partir de la fecha de la fijación de los avisos respectivos, la Dirección declarará cancelado el fierro, marca, señal, tatuaje o arete y lo publicitará a través de las asociaciones ganaderas. Cualquier persona que se interese, podrá pedir el derecho de usarlo en los términos de los artículos 27, 28, 30, 31, 32 y 33 de la presente Ley.
 
-*DEROGADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 36.
+
+*DEROGADO, G.O. 31 DE MARZO DE 2021*
 
 Se deroga.
 
-*REFORMADO, G.O. 31 DE MARZO 2021*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, G.O. 31 DE MARZO 2021*
 
 El uso de marcas no registradas será sancionado por los inspectores locales o supervisores de zona, asignados por la Dirección, conforme al apartado de infracciones de la presente Ley, con independencia de que el interesado promueva el registro correspondiente.
 
@@ -419,15 +419,15 @@ La Dirección General de Ganadería llevará un registro general de fierros, mar
 
 El Estado y cada uno de los Municipios en materia de propiedad, marcas y señales de ganado, se sujetarán a las disposiciones de esta Ley.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Queda prohibido herrar con plancha llana, alambre, gancho, argolla o fierro corrido, así como la amputación de las orejas en que se corte más de la mitad. Quien contravenga esta disposición será sancionado con la infracción correspondiente en el apartado de infracciones, por los inspectores locales y supervisores de zona, quienes deberán informar el caso a las autoridades competentes, cuando del hecho se presuma un delito.
 
-*REFORMADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, G.O. 4 DE ABRIL DE 1992*
 
 En el Estado no podrán registrarse dos fierros, marcas o tatuajes iguales. Si una ya se encuentra registrada se rehusará el registro de la otra. Si dos o más se presentan al mismo tiempo para registrarse, se le dará preferencia a la ganadería más antigua. El propietario cuyo fierro, marca o señal no se registre estará obligado a cambiarlo por otro distinto.
 
@@ -541,9 +541,9 @@ IV. En los establecimientos donde se beneficie, se industrialice o se vendan sus
 
 V. En los sitios requeridos para el cumplimiento de la presente Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE JULIO DE 2021*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE JULIO DE 2021*
 
 La Dirección, escuchando las necesidades de los Productores, Asociaciones Ganaderas o Uniones Ganaderas Regionales del Estado, elaborará un dictamen de justificación el cual presentará y autorizará la Subsecretaría, la que en su caso, dividirá el territorio veracruzano en zonas de inspección ganadera, mismas que tendrán la función de verificar en el caso de las competencias del Estado, la acreditación de la legítima procedencia de las mercancías reguladas pecuarias en tránsito considerando las características y origen de las cargas y en el caso de la sanidad, la verificación de la movilidad pecuaria, se realizara previa autorización de la autoridad federal competente.
 
@@ -565,9 +565,9 @@ Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitu
 
 La inspección a que se refiere este Capítulo, será realizada por Supervisores de Zona y por Inspectores Locales.
 
-*REFORMADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, G.O. 4 DE ABRIL DE 1992*
 
 Los Supervisores de Zona, Inspectores Locales o Médicos Veterinarios Zootecnistas Regionales, que realicen actividades en cumplimiento de la presente Ley, así como los oficiales estatales que operen puntos de verificación en materia de sanidad,\* serán designados por el Secretario de Desarrollo Agropecuario y Pesquero del Estado a propuesta de la Subsecretaría, cumpliendo con los requisitos que la normativa vigente indique; así como acreditar para el caso de los Puntos de Verificación en materia de sanidad la certificación establecida por la autoridad competente.\*
 
@@ -643,9 +643,9 @@ Los Supervisores e Inspectores de Ganadería serán considerados como agentes au
 
 #### CAPITULO OCTAVO · VIGILANCIA Y MOVILIZACION DEL GANADO
 
-*REFORMADO, 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, 31 DE MARZO DE 2021*
 
 Toda conducción de ganado deberá ampararse con el documento denominado "Guía de Tránsito" que será expedido por la Asociación Ganadera Local respectiva, con autorización del presidente municipal, debiendo dicho documento ir acompañado de los recibos de pago de impuestos, cuando éstos se causen, además se acompañarán de un certificado zoosanitario y factura electrónica que legitime la operación de compraventa cuando de ello se trate. En los casos de partidas de ganado que se transporten en varios vehículos, cada uno de ellos deberá ir provisto de la referida documentación, con excepción de la factura, que podrá amparar a todos, debiendo presentarse para su revisión en la caseta respectiva, por quien conduzca el primer vehículo. Todas las Guías de Tránsito deberán ser autorizadas por la Secretaría de Desarrollo Agropecuario, Rural y Pesca, y se expedirán a través del programa Guía Electrónica Veracruzana (GEVER) autorizada para su expedición; las Guías de Tránsito emitidas por el programa electrónico son de carácter regulatorio en materia de trazabilidad y sanidad animal.\*
 
@@ -661,9 +661,9 @@ En casos urgentes, como epidemias e inundaciones en los que no dé tiempo para a
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Cuarto, la invalidez de los párrafos primero, segundo, tercero, quinto y sexto del artículo 70 de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, reformados y adicionados respectivamente, mediante el Decreto Número 850, publicado en la Gaceta Oficial de dicha entidad federativa el treinta y uno de marzo de dos mil veintiuno, de conformidad a lo precisado en el apartado VIII de esta ejecutoria La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*REFORMADO, G.O. 15 DE JULIO DE 2021*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 15 DE JULIO DE 2021*
 
 Las GEVER tendrán una vigencia de cinco días hábiles; estarán numeradas progresivamente, la autorización de los folios será proporcionada por la Dirección a las Asociaciones Ganaderas Locales, previo convenio de autorización celebrado entre éstas y la Subsecretaría, se expedirán por quintuplicado: un tanto para el interesado, otro para la Dirección, otro para el Municipio, uno para el archivo de la Unión Ganadera Regional, uno para el archivo de la asociación ganadera local correspondiente. En el caso del gasto administrativo de las asociaciones ganaderas locales por la distribución de las GEVER a los productores del Estado, será regulado por el Comité de Origen y Trazabilidad, el cual no deberá ser excesivo, ni modificado sin la consulta de éste. En caso de no respetar dicho acuerdo, las Asociaciones Ganaderas Locales perderán la autorización de expedir las GEVER.
 
@@ -673,9 +673,9 @@ La GEVER es aplicable únicamente a los productores del Estado, tratándose de p
 
 La GEVER será gratuita y para tramitarla las asociaciones ganaderas deberán cumplir con el requisito de domicilio establecido o el aviso oportuno de cambio del mismo, además se deberá presentar la resolución de la asamblea general ordinaria del año inmediato anterior, emitida por el Registro Nacional Agropecuario de la Secretaría de Agricultura y Desarrollo Rural, así como estar al corriente con la documentación requerida por la Dirección, por la Ley de Organizaciones Ganaderas y su Reglamento, de lo contrario, serán sancionadas restringiendo su acceso al programa electrónico de la GEVER.
 
-*REFORMADO, 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, 31 DE MARZO DE 2021*
 
 El ganado que transite sin estar amparado con la documentación que señala el artículo 70 de esta Ley, será detenido en las zonas de inspección ganadera establecidas de conformidad con la presente Ley, por las autoridades competentes autorizadas por la Secretaría, y se apoyará con las asociaciones ganaderas locales, para el resguardo de la carga en corrales adecuados y al estatus sanitario de la misma.
 
@@ -701,15 +701,15 @@ El ganado detenido por presunción de delito de abigeato cuyo dueño no aparezca
 
 El ganado adjudicado a la Secretaría, deberá ser revisado por el médico veterinario zootecnista regional o por quien para tal efecto designe la Dirección, quien verificará el estado de salud del animal y elaborará un dictamen y en caso de portar enfermedades procederá a enviarlo a sacrificio a un rastro tipo TIF o municipal según corresponda. Si se trata de animales en perfecto estado de salud se estará a lo dispuesto en las disposiciones jurídicas aplicables. \* Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Cuarto, la invalidez del artículo 72 de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, reformados y adicionados respectivamente, mediante el Decreto Número 850, publicado en la Gaceta Oficial de dicha entidad federativa el treinta y uno de marzo de dos mil veintiuno, de conformidad a lo precisado en el apartado VIII de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*REFORMADO, 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, 31 DE MARZO DE 2021*
 
 El conductor que cometa una falta administrativa de las establecidas en el artículo 72, primer párrafo, y corrija la omisión administrativa dentro del término de 48 horas y corrobore la legítima procedencia de los animales, con la documentación necesaria, podrá continuar su ruta previo pago de la infracción establecida en el artículo 131 de la presente Ley.
 
-*REFORMADO, 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO, 31 DE MARZO DE 2021*
 
 Queda estrictamente prohibido transitar con ganado en la noche sin autorización expresa y por escrito del Inspector Local o de la autoridad municipal; con excepción de ganado que haya participado o vaya a participar en alguna competencia o deporte, o cuando la ruta de origen y destino lo justifique por la distancia que se recorrerá; siempre y cuando lo demuestre fehacientemente con la documentación correspondiente. La autorización deberá constar en la Guía de Tránsito.\*
 
@@ -727,9 +727,9 @@ En caso de incumplimiento, se procederá a levantar la infracción establecida e
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Quinto, la invalidez por extensión del artículo 75, en su porción normativa “con la Guía de Tránsito”, de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, de conformidad a lo precisado en el apartado IX de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*REFORMADO, 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, 31 DE MARZO DE 2021*
 
 Quienes transporten ganado, cualquier producto o subproducto del mismo, deberán informar mensualmente a la Presidencia Municipal del lugar de donde partan y sobre los movimientos de tránsito realizados.
 
@@ -745,9 +745,9 @@ Queda estrictamente prohibida la movilización de ganado enfermo. Si al conducir
 
 En caso de incumplimiento, se procederá a levantar la infracción establecida en el apartado de infracciones de la presente Ley, debiendo imponerla el Supervisor zona, o el Inspector Local o en su caso, el médico veterinario zootecnista regional.
 
-*REFORMADO, G.O. 3 DE AGOSTO 2012*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, G.O. 3 DE AGOSTO 2012*
 
 Los propietarios de vehículos y las empresas de transporte, que embarquen cueros, pieles, carne o los demás productos o subproductos derivados de los animales, sin estar amparados en los documentos con que se comprueba la propiedad y las Guías Sanitarias y de Tránsito,\* serán sujetos al procedimiento que establece el artículo 72 de esta Ley.
 
@@ -769,21 +769,21 @@ Las vías pecuarias son de utilidad pública y su existencia implica para los pr
 
 Todo ganado en movilización podrá usar el agua que encuentre en su trayecto, ya sea ésta de corrientes naturales o retenida mediante cualquier otro procedimiento artificial. Sólo en los casos en que el agua haya sido obtenida por medios artificiales y que sólo se tenga capacidad para el uso del ganado existente en el predio respectivo, el propietario de ésta y el movilizador del ganado tendrán los arreglos justos y equitativos al respecto.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Los dueños o encargados de ganado serán los responsables de vigilar los animales para impedir daños en predios ajenos y evitar el cruzamiento con el de los vecinos; debiendo entregar a las autoridades municipales, con aviso a la Asociación Ganadera respectiva, y a la Dirección, el ganado ajeno que aparezca en sus potreros.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 En el caso de la parte final del artículo anterior, la Dirección requerirá al dueño o encargado de los animales para que los retire inmediatamente, sin perjuicio de exigirle que pague diariamente al poseedor del terreno cinco Unidades de Medida y Actualización por cada cabeza de ganado mayor o menor, desde el día en que se hubiere introducido. Si el dueño o encargado no atendiere esta orden después de diez días del aviso, los animales quedarán a disposición de la autoridad estatal y serán considerados como mostrencos, procediéndose a su venta en los términos de esta Ley, con objeto de cubrir el importe de los perjuicios que se hubieren causado.
 
-*DEROGADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 85.
+
+*DEROGADO, G.O. 31 DE MARZO DE 2021*
 
 Se deroga.
 
@@ -833,9 +833,9 @@ Cuando se trate de animales que por alguna causa debidamente justificada haya ne
 
 El que sacrifique ganado sin justificar su legal adquisición, o fuera de los lugares autorizados, será considerado como presunto autor del delito de abigeato y se le pondrá a disposición del Ministerio Público, para que éste de inmediato inicie la averiguación previa correspondiente.
 
-*ADICIONADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 95-A.
+
+*ADICIONADO, G.O. 4 DE ABRIL DE 1992*
 
 Para la industrialización y comercialización de carnes, se creará el servicio de clasificación de las mismas, que se regirá por el reglamento que al efecto expida el Ejecutivo.
 
@@ -849,9 +849,9 @@ El Ejecutivo del Estado dictará las medidas adecuadas para la protección de la
 
 Se declara de interés público y por tanto obligatoria, la prevención y combate de las enfermedades transmisibles de los animales.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Para los efectos de esta Ley en materia de sanidad animal, la Secretaría a través de la Dirección, designará médicos veterinarios zootecnistas regionales, cuyo nombramiento recaerá en profesionistas con título y cédula debidamente registrada, que deberán acreditar la experiencia en materia de sanidad y contar con la certificación que para tal efecto expide la autoridad competente.
 
@@ -879,9 +879,9 @@ Sin perjuicio de la denuncia y aún antes de que las autoridades hayan interveni
 
 El mismo aislamiento se llevará a cabo con los animales muertos que se suponga de enfermedades transmisibles debiendo sus despojos ser enterrados o incinerados inmediatamente por el propietario, dando aviso al médico veterinario zootecnista regional, al supervisor de zona o al inspector local de Ganadería, a la Unión Ganadera Regional, a la Asociación Ganadera local, que corresponda.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Toda persona que venda, compre, regale, acepte, recoja o lleve a cabo cualquier operación o contrato con el despojo de algún animal muerto a causa de alguna enfermedad infecto- contagiosa, previo dictamen de un médico veterinario zootecnista, será infraccionado conforme lo establece el apartado correspondiente de la presente Ley.
 
@@ -949,15 +949,15 @@ Es obligatorio por parte de los médicos veterinarios zootecnistas, tanto oficia
 
 El costo de vacunación y pruebas para prevenir o controlar las enfermedades, será por cuenta del propietario del ganado.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Se declara de utilidad pública e interés social y por tanto obligatoria, dar cumplimiento a las campañas nacionales para la protección de la ganadería contra plagas y enfermedades que la afecten, atendiendo lo que normen las autoridades correspondientes en materia, la norma oficial mexicana vigente, así como la implementación de certificaciones en materia de sanidad animal que haya lugar.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Las personas que violen alguna de las disposiciones a que se refiere este capítulo en los artículos 100, 101, 102, 103, 105, 106, 108, 109, 110, 111 y 113 serán sujetas de las infracciones establecidas en el capítulo correspondiente de esta Ley, así como de quince días a seis meses de prisión. La reincidencia se sancionará con prisión de seis meses a dos años y la multa establecida en el apartado correspondiente de la presente Ley, observándose en ambos casos las disposiciones contenidas en el Código Penal para el Estado de Veracruz de Ignacio de la Llave y en el Código Adjetivo correspondiente.
 
@@ -1019,9 +1019,9 @@ Las Asociaciones y Uniones Ganaderas, tendrán personalidad jurídica y patrimon
 
 Los ganaderos deberán recabar anualmente de las Asociaciones Ganaderas Locales, una tarjeta de identificación, la que deberán registrar en la Presidencia Municipal respectiva, sin cuyo requisito no será válida.
 
-*REFORMADO, G.O. 4 DE ABRIL DE 1992*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, G.O. 4 DE ABRIL DE 1992*
 
 Las credenciales de identificación serán proporcionadas por la Secretaría de Desarrollo Agropecuario y Pesquero a través de las Uniones Regionales para que sean distribuidos por las Asociaciones Locales.
 
@@ -1063,9 +1063,9 @@ Se faculta al Poder Ejecutivo para organizar la creación y funcionamiento de la
 
 #### CAPITULO DECIMO TERCERO · PROCEDIMIENTO PARA LA APLICACION DE SANCIONES
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 131.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Las infracciones a lo dispuesto por esta Ley serán sancionadas por: Inspectores Locales, Supervisores de Zona, Médicos Veterinarios Zootecnistas Regionales autorizados por la Secretaría, a través de la Subsecretaría, o por la Dirección, de conformidad con la presente Ley. El cobro de las mismas se realizará por la OVH y, a solicitud de la Subsecretaría, la recaudación correspondiente será utilizada, exclusivamente, para la operación de las zonas de inspección ganadera en el Estado, o para lo dispuesto en el artículo 99 de la presente Ley, relativo al mejoramiento y tecnificación de la ganadería.
 
@@ -1149,9 +1149,9 @@ La aplicación de las sanciones por las infracciones cometidas, se realizarán s
 
 Nota de Editor: A través de la Sentencia que resolvió la Controversia Constitucional número 67//2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en su sesión celebrada el 14 de agosto de 2023, declara en el resolutivo Cuarto, la invalidez del artículo 131 párrafo primero fracciones X, XVIII, XX, XXII en su porción normativa “en la guía de tránsito o” XXIII y XXIV, de la Ley Ganadera para el Estado de Veracruz de Ignacio de la Llave, reformados y adicionados respectivamente, mediante el Decreto Número 850, publicado en la Gaceta Oficial de dicha entidad federativa el treinta y uno de marzo de dos mil veintiuno, de conformidad a lo precisado en el apartado VIII de la ejecutoria. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 16 de agosto de 2023. (Ver las anotaciones a la ficha No. 7 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones)
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Se sancionará administrativamente a los servidores públicos, inspectores locales, supervisores de zona, médicos veterinarios zootecnistas regionales; personal que realice actividades en materia de sanidad en las zonas de inspección ganadera del Estado, en cualquiera de los siguientes supuestos:
 
@@ -1169,9 +1169,9 @@ III. Cuando por razón de la naturaleza de sus funciones tengan conocimiento de 
 
 Las sanciones administrativas a que se refiere este artículo se impondrán y exigirán con independencia de las responsabilidades de carácter penal o civil que, en su caso, lleguen a determinarse por las autoridades competentes. Se considerará como infracción grave, para efecto de la imposición de las sanciones administrativas correspondientes, cuando el servidor público incurra en cualquiera de los supuestos establecidos en las fracciones II y III del presente artículo, así como las reincidencias en las conductas señaladas en las demás fracciones.
 
-*REFORMADO, G.O. 31 DE MARZO DE 2021*
-
 ###### ARTÍCULO 133.
+
+*REFORMADO, G.O. 31 DE MARZO DE 2021*
 
 Contra las determinaciones y sanciones que impongan el personal autorizado de conformidad con esta Ley, podrá interponerse el recurso de revocación en un término de diez días hábiles siguientes al día en que se hubiera hecho la notificación del acto que se reclama y se contará en ellos el día del vencimiento. La interposición del recurso se hará por escrito ante la Subsecretaría por la parte que se considera agraviada, debidamente firmado por el quejoso, y deberá expresar como mínimo lo siguiente:
 

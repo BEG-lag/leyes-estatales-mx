@@ -17,9 +17,9 @@ congress_last_reform: '2017-12-28'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Esta Ley tiene por objeto regular, establecer y transparentar las bases para la contratación, registro, control y administración de la Deuda Pública, por parte del Gobierno del Estado de Michoacán de Ocampo, sus Municipios y todos sus entes públicos.
 
@@ -211,9 +211,9 @@ L) Autorizar a los Entes Públicos municipales para gestionar y contratar Financ
 
 M) Inscribir las Obligaciones y Financiamientos a cargo del Municipio en el Registro Estatal y en el Registro Público Único.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
 
 El Congreso, por el voto de las dos terceras partes de sus miembros presentes, autorizará los montos máximos para la contratación de Financiamientos y Obligaciones. Para el otorgamiento de dicha autorización el Congreso deberá realizar, previamente, un análisis de la capacidad de pago del Ente Público a cuyo cargo estaría el Financiamiento u Obligación correspondiente, del destino del Financiamiento u Obligación y, en su caso, del otorgamiento de recursos como Fuente o Garantía de Pago.
 
@@ -249,9 +249,9 @@ IV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2017)
 
 *Adicionalmente se podrá contar con calificación en proyectos específicos previa autorización del Congreso cuando así convenga al Estado.*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
 
 El Estado, los Municipios y demás Entes Públicos estatales y municipales deberán contratar los Financiamientos y Obligaciones bajo las mejores condiciones de mercado. La Secretaría de Finanzas y Administración, la Tesorería Municipal o el responsable de las finanzas públicas municipales o el equivalente de cada Ente Público, según corresponda a su ámbito de competencia, será el responsable de confirmar que el Financiamiento u Obligación fue celebrado en las mejores condiciones de mercado.
 
@@ -305,15 +305,15 @@ III. No se amplíe el plazo de vencimiento original de los Financiamientos respe
 
 Dentro de los 15 días naturales siguientes a la celebración del Refinanciamiento o Reestructuración, el Ente Público informará al Congreso sobre la celebración de este tipo de operaciones, así como también deberá inscribir dicho Refinanciamiento o Reestructuración ante el Registro Público Único.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 El monto del servicio de la deuda en todo momento deberá sujetarse a las disposiciones de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y el Reglamento del Sistema de Alertas.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
 
 En el caso de los Municipios, la contratación de Financiamientos y Obligaciones, además de la autorización del Congreso, deberá contar con la autorización previa de sus respectivos Ayuntamientos.
 
@@ -365,9 +365,9 @@ Lo previsto en el párrafo anterior no será aplicable si se hubiere celebrado c
 
 Tanto el Gobierno del Estado como los Municipios, previa autorización específica del Congreso o contenida en la legislación local, podrán afectar como Fuente de pago, Garantía de Pago o ambas, las Aportaciones Federales susceptibles de afectación, de conformidad con lo dispuesto por los artículos 50, 51 y 52 de la Ley de Coordinación Fiscal.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 El Estado, los Municipios y los demás Entes Públicos, previa autorización del Congreso, podrán afectar como Fuente de Pago, Garantía de Pago, o ambas, de sus Financiamientos y Obligaciones, el derecho y/o los ingresos de cualquier ingreso propio o derecho que sea susceptible de afectación en términos de la legislación estatal aplicable.
 
@@ -401,17 +401,17 @@ Cuando los municipios garanticen Financiamientos u Obligaciones la afectación d
 
 El Gobierno del Estado y los Municipios podrán acceder al esquema de Deuda Estatal Garantizada cumpliendo los requisitos y disposiciones establecidas por los artículos 34, 35, 36, 37, 38, 39 40, 41 y 42 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO V · DEL SISTEMA DE ALERTAS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE DICIEMBRE DE 2017*
 
 ###### ARTÍCULO 24.
 
 El Sistema de Alertas es el mecanismo mediante el cual la SHCP realiza la evaluación de los niveles de endeudamiento del Estado, los Municipios y demás Entes Públicos, clasificándolos de acuerdo a su nivel de endeudamiento, evaluación que se llevará a cabo con base en indicadores y, que será lo que determine el Techo de Financiamiento Neto del Estado, Municipio o Ente Público de que se trate, de conformidad por lo dispuesto por los artículos 43, 44, 45, 46,47 y 48 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos, distintos del Estado y los Municipios, que se ubiquen en un nivel de endeudamiento elevado deberán firmar un convenio con el Estado o el Municipio, según corresponda para establecer obligaciones específicas de responsabilidad hacendaria, que para tales efectos determine el Estado, a través de la Secretaría de Finanzas y Administración.
 
@@ -471,9 +471,9 @@ Las garantías que, en su caso, sean otorgadas por el Gobierno Federal respecto 
 
 Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la Ley de Responsabilidades y Registro Patrimonial ele los Servidores Públicos del Estado de Michoacán y sus Municipios y demás disposiciones aplicables.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2017*
 
 Los servidores públicos y las personas físicas o morales que causen daño o perjuicio estimable en dinero a la hacienda pública del Estado o de los Municipios o al patrimonio de los Entes Públicos, incluyendo, en su caso, los beneficios obtenidos indebidamente por actos u omisiones que les sean imputables, o por incumplimiento de obligaciones derivadas de esta Ley demás disposiciones aplicables en la materia, serán responsables del pago de la indemnización correspondiente, en los términos de las disposiciones generales aplicables.
 
@@ -499,21 +499,21 @@ DE DICIEMBRE DE 2017)
 
 #### CAPÍTULO VIII · DEL REGISTRO ESTATAL DE FINANCIAMIENTOS Y OBLIGACIONES
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE DICIEMBRE DE 2017*
-
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE DICIEMBRE DE 2017*
 
 ###### ARTÍCULO 36.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 En el Registro Estatal se inscribirán, para efectos declarativos, las obligaciones y financiamientos a cargo de los Entes Públicos.
 
 La inscripción en el Registro Estatal es independiente de aquélla que los Entes Públicos deban realizar en el Registro Público Único y/o en cualquier otro registro público.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 37.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 En el Registro Estatal se llevarán a cabo los siguientes trámites:
 
@@ -523,9 +523,9 @@ II. De modificación de inscripciones de obligaciones o financiamientos; y,
 
 III. De cancelación de inscripciones de obligaciones o financiamientos.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 38.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 El Registro estará dividido en dos secciones:
 
@@ -533,9 +533,9 @@ I. La primera sección está destinada a registrar los financiamientos y las obl
 
 II. La segunda sección está destinada a registrar las obligaciones a cargo de los Entes Públicos derivadas de proyectos de asociaciones público privadas, las cuales no son constitutivas de deuda pública.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 39.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Los entes públicos, para realizar cualquier trámite ante el Registro Estatal, deberán acreditar las facultades del promovente para representar al Ente Público, adjuntando copia certificada del nombramiento o de la escritura pública en la que conste el poder correspondiente.
 

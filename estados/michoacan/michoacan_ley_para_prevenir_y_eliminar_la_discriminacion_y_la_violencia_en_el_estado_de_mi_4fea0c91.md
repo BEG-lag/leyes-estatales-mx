@@ -20,9 +20,9 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 #### CAPÍTULO PRIMERO · OBJETO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
 
 Queda prohibida en el Estado de Michoacán cualquier forma de discriminación que tenga por objeto o resultado; impedir, menoscabar o anular; el reconocimiento, goce o ejercicio de los derechos y libertades fundamentales de las personas, grupos o comunidades; así como su igualdad frente al ejercicio de sus derechos. La presente Ley es de orden público, de interés social y de observancia general en el territorio del Estado de Michoacán de Ocampo, tiene como objeto:
 
@@ -46,9 +46,9 @@ IV. Garantizar la protección del derecho a la no discriminación y la violencia
 
 V. Establecer los criterios y las bases para superar las circunstancias, de carácter social, que lesionen la dignidad humana o tengan por objeto anular o menoscabar los derechos y libertades de las personas consagrados en la Constitución Política de los Estados Unidos Mexicanos, en los Instrumentos Internacionales de los que México sea parte, en la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, en esta Ley o en cualquier otra análoga.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 Para los efectos de esta Ley se entenderá por discriminación toda distinción, exclusión, restricción o preferencia; por acción u omisión, con intención o sin ella, que no sea objetiva, razonable ni proporcional; y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades de las personas, grupos o comunidades; cuando se base en uno o más de los siguientes motivos: origen étnico o nacional; identidad o expresión indígena, racial o de género; color de piel; cultura; sexo; género; edad; discapacidad; condición social, económica, de salud o jurídica; religión; apariencia física; forma de pensar, vestir, actuar o gesticular; tatuajes, perforaciones o modificaciones corporales; consumo de sustancias psicoactivas; características genéticas; situación migratoria; embarazo; opiniones; orientación sexuales; (sic) identidad, filiación u opiniones política, académicas o filosóficas; estado civil; situación familiar; responsabilidades familiares; oficio; lengua o idioma; antecedentes penales; o cualquier otro motivo.
 
@@ -154,9 +154,9 @@ Las partidas destinadas a los anteriores propósitos se incrementarán progresiv
 
 #### CAPÍTULO PRIMERO · TIPOS DE DISCRIMINACIÓN
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2020*
 
 Se presumirá, salvo prueba en contrario, que una persona, grupo o comunidad sufre discriminación, cuando de manera enunciativa, más no limitativa, se actualice alguna de las siguientes conductas:
 
@@ -256,9 +256,9 @@ XLVI. En general cualquier acto u omisión discriminatoria en términos de la no
 
 XLVII. Se prohíba o restrinja a una mujer, el derecho a lactar, en cualquier espacio público.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2020*
 
 No se considerarán hechos, acciones, omisiones o prácticas discriminatorias constitucionalmente ilícitas, las siguientes:
 
@@ -460,9 +460,9 @@ III. Crear programas permanentes de capacitación para el empleo y fomento para 
 
 #### CAPÍTULO PRIMERO · ALERTA DE DISCRIMINACIÓN Y VIOLENCIA
 
-*REFORMADO, P.O. 21 DE JULIO DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2017*
 
 La declaratoria de Alerta de Discriminación y Violencia será emitida por el Titular del Poder Ejecutivo, ante situaciones de notoria urgencia que contravengan los objetivos y las disposiciones de esta Ley. Podrá ser solicitada por el Consejo, ayuntamientos, Comisión Estatal de los Derechos Humanos u organizaciones de la sociedad civil.
 
@@ -472,9 +472,9 @@ La Alerta de Discriminación y Violencia tendrá como objetivo fundamental garan
 
 El Titular del Poder Ejecutivo del Estado dará aviso a los ayuntamientos que se vean afectados con la declaratoria, a fin de coadyuvar en la implementación de estrategias y acciones conjuntas. Las autoridades responsables e intervinientes deberán estar atentas a éstas.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2017*
-
 ###### Artículo 16 bis.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2017*
 
 La Comisión Estatal de los Derechos Humanos, una vez emitida la Alerta de Discriminación y Violencia, dará seguimiento a las políticas públicas y acciones de gobierno creadas para dicho fin, pudiendo emitir opinión sobre las mismas para mejor beneficio de los afectados, la cual se remitirá directamente al Consejo.
 
@@ -492,9 +492,9 @@ Ante la discriminación y violencia, el Estado deberá resarcir el daño conform
 
 Las órdenes de protección son de carácter emergente y preventivo, prohíben la realización de determinadas conductas y su aplicación está en función del interés superior de las víctimas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Las órdenes de protección serán emitidas y ejecutadas por la Fiscalía General del Estado a través del Ministerio Público, con el auxilio de las autoridades policiales competentes.
 
@@ -514,9 +514,9 @@ En la tutela del derecho humano a vivir libre de discriminación y violencia, pa
 
 El domicilio del Consejo será en la ciudad de Morelia, Michoacán, pero podrá establecer delegaciones u oficinas permanentes, temporales o itinerantes en el interior del Estado.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2016*
 
 El Consejo tiene por objeto:
 
@@ -760,9 +760,9 @@ Los sujetos obligados rendirán los informes y presentarán la documentación so
 
 El Consejo investigará los hechos, acciones, omisiones o prácticas presuntamente de discriminación y violencia imputadas a los sujetos obligados e impondrá en su caso, las sanciones y medidas administrativas que esta Ley previene.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2016*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2016*
 
 El procedimiento se regirá por los principios de justicia, legalidad, imparcialidad, inmediatez, concentración, eficacia, profesionalismo, buena fe, y el de suplencia de la deficiencia de la queja; procurando las medidas conciliatorias entre las partes.
 

@@ -23,9 +23,9 @@ congress_last_reform: '2024-06-14'
 
 La presente ley es de orden público y tiene por objeto regular la planeación, programación, presupuestación, autorización, adjudicación, contratación, ejecución y control de los proyectos para la prestación de servicios que competen a las dependencias y entidades de la administración pública estatal y municipal, con la participación del sector privado.
 
-*REFORMADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO P.O. 27 DE ABRIL DE 2017*
 
 Las disposiciones de la ley federal de la materia serán aplicables a los proyectos de asociaciones público-privadas que realicen las dependencias y entidades de la administración pública estatal y municipal, aquellos casos y en la medida que así lo establezca la propia ley federal, sin perjuicio de los convenios y acuerdos de coordinación que se celebren.
 
@@ -85,9 +85,9 @@ En la aplicación de esta ley, las dependencias y entidades deberán observar qu
 
 Al aplicar este ordenamiento, las dependencias y entidades observarán las disposiciones de la Ley de Transparencia y Acceso a la Información Pública del Estado.
 
-*REFORMADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. 27 DE ABRIL DE 2017*
 
 En lo no previsto por esta Ley se aplicarán supletoriamente, en lo conducente, la Ley de Disciplina Financiera de Entidades Federativas y Municipios; la Ley de Planeación del Estado y Municipios de San Luis Potosí; la Ley de Presupuesto y Responsabilidad Hacendaria del Estado Municipios de San Luis Potosí; la Ley de Deuda Pública del Estado y Municipios de San Luis Potosí; la Ley de Adquisiciones del Estado de San Luis Potosí; la Ley de Adquisiciones del Estado de San Luis Potosí; y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -103,9 +103,9 @@ El Programa contendrá el diagnóstico de la infraestructura pública existente 
 
 En sus respectivos ejercicios de planeación, presupuestación y programación, las dependencias y entidades se sujetarán a lo establecido en el Programa para las acciones que a cada una corresponda.
 
-*REFORMADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. 27 DE ABRIL DE 2017*
 
 El Programa hará referencia a la necesidad de infraestructura pública en el largo plazo, y planteará opciones para la ejecución. Las asociaciones público privadas en proyectos para la prestación de servicios se entenderán como una opción, siempre que se obtengan las autorizaciones referidas en términos de esta Ley.
 
@@ -271,9 +271,9 @@ En el caso de la administración municipal, si la Tesorería estima procedente l
 
 La garantía estatal será contingente y no representará una obligación incondicional de pago, por lo que no tendría el carácter de deuda pública. La Secretaría preferirá el otorgamiento de la garantía estatal mediante la creación de fideicomisos de garantía o fuente de pago alterna.
 
-*REFORMADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 27 DE ABRIL DE 2017*
 
 Las dependencias o entidades informarán a la Secretaría o a la Tesorería Municipal, en su caso, de las eventuales necesidades de modificaciones del contrato, en virtud de cambios sobre la naturaleza o alcance del proyecto, o de las circunstancias del mismo, cuando dicha modificación implique un incremento en la contraprestación que deba pagar la dependencia o entidad correspondientes, o bien, una prórroga del plazo originalmente previsto.
 
@@ -855,17 +855,17 @@ k) Aquellas que se encuentren impedidas para ello por disposición de ley.
 
 La dependencia o entidad podrá abstenerse de recibir propuestas, invitar, adjudicar o celebrar contratos de un proyecto para la prestación de servicios con cualquier persona a quien por causas imputables a la misma, la Federación o una entidad federativa le haya rescindido algún contrato similar al que implique el procedimiento de adjudicación.
 
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
-
 ### Título Quinto
 
-*ADICIONADO CON LOS ARTICULOSQUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
 
 #### Capítulo VI · De los Proyectos No Solicitados
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
+*ADICIONADO CON LOS ARTICULOSQUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
 
 ###### ARTÍCULO 58 BIS.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 En los órdenes estatal y municipal cualquier interesado en realizar un Proyecto, podrá presentar su propuesta de proyecto a la dependencia o entidad estatal o municipal competente.
 
@@ -875,9 +875,9 @@ Para efecto de lo anterior, las dependencias o entidades podrán emitir un acuer
 
 En estos casos sólo se procederá al análisis de las propuestas que atiendan los elementos citados.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 TER.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Sólo se analizarán los Proyectos que cumplan con los requisitos siguientes:
 
@@ -907,15 +907,15 @@ III. No se trate de proyectos previamente presentados y ya resueltos.
 
 Si el proyecto no cumple con alguno de los requisitos, o los estudios se encuentran incompletos, el proyecto no será analizado.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 QUÁTER.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 La dependencia o entidad competente que reciba el proyecto, contará con un plazo de hasta tres meses para su análisis y evaluación. Este plazo podrá prorrogarse hasta por otros tres meses adicionales, cuando la dependencia o entidad así lo resuelva, en atención a la complejidad del proyecto.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 QUINQUE.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 En el análisis del proyecto, la dependencia o entidad podrá requerir por escrito al interesado aclaraciones o información adicional, o podrá ella misma realizar los estudios complementarios.
 
@@ -923,17 +923,17 @@ Asimismo, podrá transferir el proyecto a otra dependencia o entidad estatal o m
 
 En la evaluación del proyecto no solicitado deberán considerarse, entre otros aspectos, su alineación y congruencia con el Plan Estatal de Desarrollo, el Programa Estatal de Infraestructura, los programas que deriven de la Ley de Planeación del Estado y Municipios de San Luis Potosí, o bien en los Planes Municipales de Desarrollo respectivos; el que se refiera a un proyecto de interés público, la rentabilidad social del mismo; así como la conveniencia para llevar a cabo dicho proyecto mediante un esquema de asociación público privada; y la viabilidad económica-financiera.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 SEXTIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Transcurrido el plazo para la evaluación del proyecto y, en su caso, su prórroga, la dependencia o entidad emitirá la opinión de viabilidad que corresponda sobre el proyecto y del concurso, o bien sobre la adquisición o no de los estudios presentados por quien presentó el proyecto.
 
 La aludida opinión se notificará a quien presente el proyecto, y deberá publicarse en el Periódico Oficial del Gobierno del Estado “Plan de San Luis”, y en la página de internet de la dependencia o entidad, dentro de los cinco días hábiles siguientes a la fecha en que haya sido emitida, sin incluir información reservada o confidencial, en términos de las disposiciones aplicables.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 SEPTIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Si el proyecto es procedente y la dependencia o entidad decide celebrar la licitación, ésta se realizará conforme a lo previsto en el Capítulo Quinto de la presente Ley, así como a lo siguiente:
 
@@ -959,53 +959,53 @@ VI. En el evento de la licitación en que sólo participe quien presentó el pro
 
 VII. En caso de que se declare desierta la licitación y que la dependencia o entidad convocante decida no adquirir los derechos sobre los estudios presentados, se procederá a cancelar el certificado a que se refiere la fracción I del presente artículo, y a devolver a quien presentó el proyecto, los estudios que éste haya presentado, sin que tenga derecho al pago de contraprestación alguna.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 OCTIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Si el proyecto no es procedente, por no ser de interés público, por razones presupuestarias, o por cualquier otra razón, la dependencia o entidad así lo comunicará a quien hubiera presentado el proyecto.
 
 En todo caso, quien presente el proyecto estará a lo dispuesto en el artículo 58 Decies de esta Ley.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 NONIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Cuando se presenten dos o más propuestas en relación con un mismo proyecto y más de una se consideren viables, la dependencia o entidad resolverá en favor de la que, a su juicio, represente mayores beneficios esperados y, en igualdad de condiciones, en favor de la primera presentada.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 DECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 La presentación de propuestas sólo da derecho al promotor a que la dependencia o entidad las analice y evalúe. La opinión de viabilidad por la cual un proyecto se considere o no procedente, no representa un acto de autoridad y, contra ella, no procederá instancia ni medio de defensa alguno.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 UNDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 En caso de que durante el plazo de evaluación el interesado no proporcione la información solicitada sin causa justificada, o bien, promueva el proyecto con alguna otra entidad o de alguna otra manera, o ceda su propuesta a terceros, se dará por concluido el trámite, y el interesado perderá en favor del Ejecutivo del Estado o del Municipio, en su caso, todos sus derechos sobre los estudios presentados, incluso si el proyecto se concursa.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 DUODECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Si el proyecto se considera procedente, pero la dependencia o entidad decide no celebrar el concurso, en su caso podrá ofrecer bajo su responsabilidad al promotor adquirir, previa autorización escrita e indelegable del titular de la dependencia o entidad debidamente motivada y justificada, los estudios realizados, junto con los derechos de autor y de propiedad industrial correspondientes, mediante reembolso de todo o parte de los costos incurridos. La motivación y justificación deberá acreditar, de manera expresa, la congruencia del proyecto con el Plan Estatal de Desarrollo, así como con los programas que de éste derivan o de los Planes Municipales de Desarrollo, en su caso.
 
 Los actos u omisiones que impliquen el incumplimiento a lo establecido en el presente artículo, serán sancionados de conformidad con lo previsto en la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de San Luis Potosí, y demás disposiciones aplicables, en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 TERDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 En los supuestos del artículo 58 Septies de esta Ley, el promotor deberá justificar los gastos realizados y su monto. El monto a reembolsar será determinado por un tercero acordado por ambas partes, contratado específicamente para ello, y previo el respectivo estudio de mercado.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
-
 #### Capítulo VII · De los Proyectos Autofinanciables
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN P.O. 27 DE ABRIL DE 2017*
 
 ###### ARTÍCULO 58 QUÁTERDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Las dependencias estatales y municipales considerarán la recepción de proyectos autofinanciables, siempre y cuando sean considerados por éstas como de utilidad pública, de acuerdo a las necesidades sociales y económicas.
 
@@ -1027,29 +1027,29 @@ VII. Las características esenciales del Convenio del Proyecto. En el evento de 
 
 Si los proyectos no cumplen con alguno de los requisitos, o los estudios se encuentran incompletos, o ya fueron previamente presentados y resueltos, no serán analizados.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 QUINDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Transcurrido un plazo máximo de tres meses, la dependencia o entidad emitirá la opinión que corresponda sobre el proyecto.
 
 La aludida opinión se notificará a quien presente el proyecto, y deberá publicarse en el Periódico Oficial del Estado “Plan de San Luis”, y en la página de internet de la dependencia o entidad, dentro de los cinco días hábiles siguientes a la fecha en que haya sido emitida, sin incluir información reservada o confidencial, en términos de las disposiciones aplicables.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 SEXDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Si el proyecto es procedente, la dependencia o entidad celebrará el convenio correspondiente.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 SEPTEDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 Si el proyecto no es procedente por no ser de interés público, o por presentar inconvenientes, la dependencia o entidad así lo comunicará al promotor, en el término establecido en el artículo 58 Quindecies de esta Ley.
 
-*ADICIONADO P.O. 27 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 58 OCTEDECIES.
+
+*ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
 La presentación de propuestas no confiere ningún derecho a los promotores. Para todos los casos, la propiedad del proyecto y de los estudios queda salvaguardada por las leyes respectivas. Las dependencias y entidades no están obligadas al pago de proyectos ni de los estudios respectivos.
 
@@ -1083,9 +1083,9 @@ La dependencia o entidad, con la aprobación de la Secretaría o en su caso de l
 
 La dependencia o entidad no otorgará anticipos en los contratos, independientemente de su denominación, a menos que en el estudio de costo-beneficio se acredite que ello tendría un impacto positivo de significación.
 
-*ADICIONADO P.O. 12 DE NOVIEMBRE DE 2019*
-
 ###### ARTÍCULO 62 BIS.
+
+*ADICIONADO P.O. 12 DE NOVIEMBRE DE 2019*
 
 En ningún contrato podrán pactarse cláusulas penales o indemnizaciones con cargo a la dependencia o entidad de que se trate, aún en caso de rescisión, que excedan del quince por ciento del saldo insoluto del crédito.
 
@@ -1197,9 +1197,9 @@ Para el caso de pago de eventuales indemnizaciones, la dependencia o entidad pre
 
 #### Capítulo Único
 
-*REFORMADO P.O. 06 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO P.O. 06 DE OCTUBRE DE 2016*
 
 Compete a la Secretaría, a través de la Dirección de Financiamiento, Deuda y Crédito Público, tener a su cargo la organización, funcionamiento y servicio del Registro de Contratos de Proyectos para la Prestación de Servicios.
 
@@ -1229,9 +1229,9 @@ Las dependencias o entidades remitirán a la Secretaría y a la Contraloría Gen
 
 Con base en dicha información, las dependencias que deben recibirla ejercerán las atribuciones que les confieren las leyes del Estado, con objeto de asegurar el interés público y promover el cumplimiento óptimo de las obligaciones pactadas por el inversionista-proveedor.
 
-*REFORMADO P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTICULO 77.
+
+*REFORMADO P.O. 14 DE JUNIO DE 2024*
 
 En términos de las disposiciones que las rigen, el Instituto de Fiscalización Superior del Estado de San Luis Potosí y la Contraloría Gubernamental, o a la Tesorería y Contraloría Municipales, podrán verificar que la ejecución del contrato se efectúe conforme a lo pactado y que la prestación de servicios se realice en términos de lo previsto por esta ley y demás disposiciones aplicables.
 
@@ -1251,9 +1251,9 @@ Las dependencias o entidades darán cumplimiento a la Ley de Transparencia y Acc
 
 #### Capítulo Único
 
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 Los licitantes o los inversionistas-proveedores que infrinjan cualquier disposición de esta Ley serán sancionados por la Contraloría General del Estado o la Contraloría Municipal, según corresponda, con multa equivalente a una cantidad entre mil y cinco mil veces el valor de la Unidad de Medida y Actualización, elevada al mes, en la fecha de la infracción.
 

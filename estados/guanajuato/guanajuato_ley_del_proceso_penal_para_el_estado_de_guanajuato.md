@@ -327,9 +327,9 @@ Cuando las circunstancias del caso ameriten adoptar medidas especiales para aseg
 
 Medidas disciplinarias
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 Cuando se compruebe que las partes o sus representantes han actuado con temeridad, evidente mala fe, han realizado gestiones asumiendo actitudes dilatorias o cometido falta grave, sin perjuicio de otro tipo de responsabilidades, el tribunal podrá apercibirlas y en caso de persistencia, podrá imponer una multa de hasta doscientas veces la Unidad de Medida y Actualización diaria.
 
@@ -1753,9 +1753,9 @@ Cuando se trate de los supuestos contemplados en las fracciones I a III de este 
 
 La resolución que se dicte en las controversias señaladas en el párrafo anterior, deberán ser validadas ante el Juez de Control.
 
-*ADICIONADO, P.O. 7 DE JULIO DE 2015*
-
 ###### Artículo 160 A.
+
+*ADICIONADO, P.O. 7 DE JULIO DE 2015*
 
 Improcedencia de medios alternativos de solución en controversias de violencia familiar
 
@@ -2237,9 +2237,9 @@ No se practicará el embargo precautorio decretado, si en el acto de la diligenc
 
 Impugnación de la resolución sobre el embargo precautorio
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 201.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 La decisión que niegue otorgar, sustituir o modificar el embargo precautorio y la que ordene su cancelación son apelables.
 
@@ -2281,9 +2281,9 @@ No procederá la indemnización cuando la sentencia condenatoria sobre la que ab
 
 Bases para el cálculo de la indemnización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 207.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 La indemnización se calculará con base en el promedio diario de los ingresos percibidos por el sentenciado durante el mes anterior a la privación injustificada de su libertad o al indebido internamiento o inhabilitación, pero esa base diaria no podrá exceder de veinte veces la Unidad de Medida y Actualización diaria vigente al momento en que haya iniciado la medida injustamente padecida, con los incrementos que haya habido durante el periodo correspondiente. Cuando se desconozca el promedio diario de ingresos, la base para el cálculo será una Unidad de Medida y Actualización diaria vigente en el momento en que se inició la injusta privación de libertad o inhabilitación, tomando en cuenta también sus incrementos.
 
@@ -2521,9 +2521,9 @@ La información recabada por el Ministerio Público no podrá ser presentada com
 
 Facultad para solicitar la práctica de diligencias durante la investigación
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 229.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Durante la investigación, el inculpado, su defensor, la victima u ofendido podrán solicitar al Ministerio Público la práctica de las diligencias que consideren pertinentes y útiles para el esclarecimiento de los hechos, el cual ordenará que se lleven a cabo aquellas que considere conducentes.
 
@@ -2611,9 +2611,9 @@ Aun antes de que el juez competente dicte la orden de cateo, el Ministerio Públ
 
 Casos especiales de ingreso a lugar cerrado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 237.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 Las policías, bajo su responsabilidad, podrán ingresar a un lugar cerrado para cumplimentar una orden de aprehensión o sin ella en caso de flagrancia, siempre que el inculpado esté siendo materialmente perseguido y se introduzca en él, o cuando se tenga conocimiento fundado en datos objetivos de que la vida o la integridad de los ocupantes de ese lugar están en peligro.
 
@@ -2651,9 +2651,9 @@ De lo actuado se dejará constancia en el informe policial.
 
 Revisión corporal del inculpado y examen del ofendido
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 241.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 En los casos de sospecha fundada, de estricta necesidad, o cuando fuere necesario para constatar circunstancias relevantes para la investigación, el Ministerio Público podrá ordenar la inspección corporal del inculpado, de la víctima, del ofendido o de otras personas, en tal caso, cuidará que se respete su pudor y que no se menoscabe su salud ni su integridad física. Para la práctica de esta inspección, se solicitará el consentimiento de la persona objeto de inspección corporal y en caso de otorgarlo, ésta se realizará sin más trámite levantándose acta que podrá ser incorporada por lectura a la audiencia del juicio oral, a solicitud de cualquiera de las partes.
 
@@ -2775,9 +2775,9 @@ Si en cualquier momento del proceso se constata que las cosas aseguradas se encu
 
 Devolución de objetos asegurados
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 251.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 Será obligación de las autoridades devolver a la persona legitimada para poseerlos, los objetos asegurados que no sean susceptibles de decomiso, que no estén sujetos a procedimiento de extinción de dominio, que no estén sometidos a restitución o embargo en el procedimiento donde fueron asegurados, así como los que fueron puestos o su disposición por cualquier medio legal; la devolución se realizará después de realizadas las diligencias para las cuales se recogieron, aseguraron o pusieron a disposición.
 
@@ -3239,9 +3239,9 @@ III. Formular acusación, cuando estime que la investigación proporciona fundam
 
 Sobreseimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 289.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 El juzgador, de oficio o a petición del Ministerio Público, del inculpado o su defensor, decretará el sobreseimiento cuando:
 
@@ -4361,9 +4361,9 @@ En su caso, las disidencias se insertarán al final de la sentencia y serán fir
 
 Explicación y pronunciamiento de la sentencia
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 388.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Redactada la sentencia, el tribunal se constituirá nuevamente en la sala de audiencias, después de ser convocados todos los que intervinieron en el debate. El Presidente del Tribunal explicará la sentencia y leerá los puntos resolutivos a los presentes, entre los que no podrá faltar el Ministerio Público, el sentenciado y el defensor. A éstos, y a quienes debieron acudir, se les tendrá por notificados de la resolución.
 
@@ -4429,9 +4429,9 @@ Cuando la sentencia establezca la falsedad de un documento, el tribunal inscribi
 
 Individualización de penas
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 394.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Cuando se haya dividido el debate, para la aplicación de las diversas penas que procedieren, el tribunal, después de pronunciarse sobre el sentido condenatorio del fallo, convocará a las partes a una audiencia inmediatamente posterior, en la que se recibirán las pruebas ofrecidas y admitidas para este efecto. Si no se aportaren pruebas, el tribunal escuchará los antecedentes que hagan valer los intervinientes para fundamentar sus peticiones. La resolución que corresponda se reservará para el momento de redactar la sentencia.
 
@@ -4789,17 +4789,17 @@ VII. Revisión de sentencia.
 
 Condiciones de interposición
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 425.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Los medios de impugnación se interpondrán en las condiciones de tiempo y forma que esta ley dispone.
 
 Expresión de conceptos de agravio
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 426.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 Salvo lo dispuesto en esta ley, los medios de impugnación deberán ser interpuestos por escrito, expresando conceptos de agravio.
 
@@ -4809,9 +4809,9 @@ El órgano jurisdiccional competente podrá declarar favorable la pretensión o 
 
 Calificación de los medios de impugnación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 427.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 El órgano jurisdiccional que debiera resolver sobre el medio de impugnación, no lo admitirá, o en su caso lo declarará mal admitido cuando:
 
@@ -4843,9 +4843,9 @@ El acusador particular podrá impugnar las resoluciones que considere le causen 
 
 Adhesión a un medio de impugnación interpuesto
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 430.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Quien tenga derecho a impugnar podrá adherirse al medio interpuesto por cualquiera de los legitimados, dentro de los cinco días siguientes a la notificación de la interposición, con lo que adquirirá también el carácter de impugnante.
 
@@ -4889,9 +4889,9 @@ El tribunal que conociere de una impugnación sólo podrá pronunciarse sobre lo
 
 Omisión de conceptos de agravio
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 435.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Cuando el impugnante omita expresar conceptos de agravio al interponer la impugnación, ésta se desechará de plano.
 
@@ -5171,17 +5171,17 @@ XII. Las demás que expresamente señale este ordenamiento.
 
 Efectos
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 467.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 La apelación se admitirá en el efecto suspensivo sólo en los casos que expresamente así lo disponga esta ley y cuando se trate de la revocación de la suspensión condicional del proceso, de sentencia condenatoria dictada en el procedimiento abreviado o de sentencia pronunciada en el procedimiento para inimputables que ordene la aplicación de una medida de seguridad.
 
 Interposición
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 468.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 La apelación se interpondrá por escrito ante el mismo Juez que dictó la resolución y, salvo disposición en contrario, dentro del plazo de siete días si se trata de autos, y de diez si se impugnare sentencia. El apelante acompañará las copias indispensables para correr traslado a los demás intervinientes con legitimación para apelar.
 
@@ -5189,9 +5189,9 @@ Cuando el tribunal competente para conocer de la apelación tenga su sede en un 
 
 Emplazamiento y remisión
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 469.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 Presentada la apelación, el órgano jurisdiccional correrá traslado a las partes para que en el plazo de cinco días, expresen lo que a su derecho convenga. Transcurrido lo anterior y, en su caso, desahogadas las adhesiones, de inmediato se remitirán al tribunal de alzada la resolución impugnada y copia certificada del registro de lo audiencia o de los antecedentes correspondientes.
 
@@ -5203,9 +5203,9 @@ El órgano jurisdiccional que hubiere emitido la resolución apelada informará 
 
 Trámite
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 471.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 Recibidas las actuaciones, el tribunal de alzada, dentro de las veinticuatro horas siguientes, resolverá de plano sobre la admisión y efectos de la apelación y, en su caso, de las adhesiones. Si declara no admisibles la totalidad de las interpuestas, devolverá las actuaciones al órgano jurisdiccional de origen. En caso contrario, señalará fecha y hora para celebrar una audiencia de alegatos dentro de los cinco días siguientes.
 
@@ -5213,9 +5213,9 @@ Excepcionalmente, el tribunal de alzada podrá solicitar otras copias o las actu
 
 Celebración de la audiencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 472.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 La audiencia se celebrará con los intervinientes que comparezcan, quienes podrán hacer uso de la voz hasta por diez minutos por una sola vez en el orden que señale el magistrado.
 
@@ -5239,9 +5239,9 @@ Cuando se haya apelado el auto de vinculación a proceso, el tribunal de apelaci
 
 Sentido y explicación de la resolución
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 474.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2011*
 
 La sentencia de apelación podrá revocar, modificar o confirmar la decisión impugnada.
 
@@ -5265,9 +5265,9 @@ La casación tiene como finalidad invalidar la audiencia de debate de juicio ora
 
 Interposición y trámite de la casación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 477.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 La casación será interpuesta ante el tribunal que dictó la resolución dentro del plazo de quince días de notificada.
 
@@ -5681,9 +5681,9 @@ Determinado el monto, se procederá conforme al artículo precedente.
 
 Devolución, retención y destrucción de cosas aseguradas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
-
 ###### Artículo 517.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2011*
 
 Las cosas aseguradas no sujetas a decomiso, restitución o embargo, en su caso, serán puestas a disposición de quien tenga derechos a ellos (sic) por la autoridad judicial, inmediatamente después de que la sentencia cause ejecutoria. Si son de lícito comercio y no fueren recogidos por quien tuviere derecho a ello dentro de los seis meses siguientes a que la sentencia quede firme, la autoridad judicial procederá conforme a las disposiciones de la ley de la materia; en el supuesto de su venta, el producto ingresará al Fondo para la Atención y Apoyo a las Víctimas y a los Ofendidos del Delito del Estado.
 

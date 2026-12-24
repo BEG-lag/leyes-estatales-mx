@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DE LA SOBERANÍA Y DEL TERRITORIO DEL ESTADO
 
-*REFORMADO, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 18 DE MARZO DE 2003*
 
 El Estado de Veracruz de Ignacio de la Llave es parte integrante de la Federación Mexicana, libre y autónomo en su administración y gobierno interiores.
 
@@ -46,9 +46,9 @@ El Estado tiene como base de su división territorial y de su organización pol�
 
 #### CAPÍTULO II · DE LOS DERECHOS HUMANOS
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 4.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
 
 El hombre y la mujer son sujetos de iguales derechos y obligaciones ante la ley. El Estado garantizará el goce y ejercicio del derecho a la igualdad sustantiva de las mujeres.
 
@@ -118,9 +118,9 @@ reformaron y adicionaron diversas disposiciones de la Constitución Política de
 
 Toda persona tiene derecho a vivir una vida libre de violencias. El Estado tiene deberes reforzados de protección con las mujeres, adolescentes, niñas y niños. La ley definirá las bases y modalidades para garantizar su realización.
 
-*REFORMADO, G.O. 11 DE JUNIO DE 2025*
-
 ###### Artículo 5.
+
+*REFORMADO, G.O. 11 DE JUNIO DE 2025*
 
 El Estado de Veracruz de Ignacio de la Llave forma parte de la Nación Mexicana, con asiento en la grandeza de sus pueblos indígenas u originarios y los afromexicanos, y culturas que viven y habitan en su territorio.
 
@@ -264,9 +264,9 @@ Las leyes del Estado y todos los demás ordenamientos de cualquier jerarquía no
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE NOVIEMBRE DE 2016*
 
 Las autoridades del Estado promoverán las condiciones necesarias para el pleno goce de la libertad, igualdad, seguridad y la no discriminación de las personas; asimismo, garantizarán el derecho al honor, a la intimidad personal y familiar y al libre desarrollo de la personalidad, dando especial atención a la integración de las personas con discapacidad.
 
@@ -330,9 +330,9 @@ Toda persona podrá ejercer el derecho de petición ante las autoridades del Est
 
 La ley regulará los casos en los que, ante el silencio de la autoridad administrativa, la respuesta a la petición se considere en sentido afirmativo.
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2012*
-
 ###### Artículo 8.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2012*
 
 Los habitantes del Estado tienen derecho a vivir y crecer en un ambiente saludable, ecológicamente equilibrado y sustentable, para su bienestar y desarrollo humano. Las autoridades desarrollarán planes y programas destinados a la preservación, aprovechamiento racional y mejoramiento de los recursos naturales, de la flora y la fauna existentes en su territorio, así como para la prevención y combate a la contaminación ambiental. Asimismo, realizarán acciones de prevención, adaptación y mitigación frente a los efectos del cambio climático.
 
@@ -350,9 +350,9 @@ Esta Constitución y las leyes del Estado reconocen a los animales como seres si
 
 En el Estado toda persona tiene el deber ético y la obligación jurídica de respetar la vida y la integridad de los animales. las leyes determinarán las medidas de protección de los animales, incluida la atención a aquellos en situación de maltrato, crueldad o abandono. Además, establecerán las bases para regular el trato hacia los animales en todas las actividades humanas, asegurando su bienestar conforme a su naturaleza, así como la implementación de programas de educación y concientización sobre una tutela responsable.
 
-*ADICIONADO, PRIMER PÁRRAFO; G.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 9.
+
+*ADICIONADO, PRIMER PÁRRAFO; G.O. 10 DE SEPTIEMBRE DE 2018*
 
 Toda familia veracruzana tiene derecho a disfrutar de vivienda digna y decorosa. La ley establecerá los instrumentos y apoyos necesarios a fin de alcanzar tal objetivo.
 
@@ -360,9 +360,9 @@ La propiedad y la posesión tendrán las modalidades y limitaciones señaladas p
 
 ##### SECCIÓN PRIMERA · DE LA EDUCACIÓN
 
-*REFORMADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 3 DE AGOSTO DE 2020*
 
 Todas las personas tienen derecho a recibir una educación inclusiva y laica. El Estado y los municipios la impartirán en forma pública y gratuita. La inicial, la preescolar, la primaria y la secundaria conforman la educación básica; ésta y la media superior son obligatorias.
 
@@ -472,9 +472,9 @@ La calidad de ciudadano se pierde, suspende o rehabilita, en los términos seña
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO, PRIMER PÁRRAFO; 11 DE MAYO DE 2020*
-
 ###### Artículo 15.
+
+*REFORMADO, PRIMER PÁRRAFO; 11 DE MAYO DE 2020*
 
 Son derechos de la ciudadanía:
 
@@ -558,9 +558,9 @@ VIII. Los demás que establezca esta Constitución y la ley.
 
 reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 15), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 Son obligaciones de la ciudadanía del Estado:
 
@@ -612,9 +612,9 @@ b) Para los demás casos que establezcan esta Constitución y la ley.
 
 El plebiscito será obligatorio en los casos que señalen esta Constitución y la ley.
 
-*REFORMADO; G.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO; G.O. 30 DE JUNIO DE 2025*
 
 Las diputadas, los diputados y los ediles se elegirán por sufragio universal, libre, secreto, directo, personal e intransferible, de acuerdo con los principios de mayoría relativa y de representación proporcional, con las modalidades que establezca la ley, debiendo cumplir para su postulación y permanencia en el cargo con los requisitos de elegibilidad que esta Constitución señala, incluyendo lo dispuesto en el artículo 18 Bis.
 
@@ -626,9 +626,9 @@ Las Magistradas y Magistrados, de los Tribunales Superior de Justicia, de Discip
 
 En los casos a que se refieren los párrafos anteriores, la jornada electoral deberá coincidir con la que tenga por objeto elegir a los poderes federales y tendrá lugar el primer domingo de junio del año que corresponda, con excepción de la revocación de mandato que se realizará conforme lo establecido en esta Constitución.
 
-*ADICIONADO, G.O. 30 DE JUNIO DE 2025*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, G.O. 30 DE JUNIO DE 2025*
 
 Para ocupar cualquier cargo, empleo o comisión en el servicio público, ya sea por elección o por designación, además de los requisitos específicos que esta Constitución o las leyes señalen para cada caso, será indispensable no incurrir en los siguientes impedimentos, condición que deberá acreditarse al momento del registro de la candidatura o de la propuesta para la designación, según corresponda:
 
@@ -654,9 +654,9 @@ El impedimento al que se refiere esta fracción subsistirá por un periodo igual
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 Los partidos políticos son entidades de interés público que tienen como finalidad promover la participación del pueblo en la vida democrática, fomentar el principio de paridad de género, y contribuir a la integración de la representación estatal y municipal, en los términos de lo dispuesto por la Constitución General de la República y la Ley General que regula a los partidos políticos nacionales y locales. La ley electoral local reconocerá las disposiciones que rigen en todo el país para los partidos, normará los aspectos que sean de competencia local y regulará otras formas de organización política. En la postulación de sus candidaturas, estas entidades observarán el principio de paridad de género.
 
@@ -696,9 +696,9 @@ El Poder Legislativo se deposita en una asamblea denominada Congreso del Estado.
 
 (ADICI0NADO, SEGUNDO PÁRRAFO; G.O. 15 DE MAYO DE 2026) En la integración y funcionamiento del Congreso del Estado deberán observarse los principios de paridad, igualdad sustantiva y perspectiva de género.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE JULIO DE 2019*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE JULIO DE 2019*
 
 El Congreso del Estado se integrará por cincuenta diputados y diputadas bajo el principio de paridad de los cuales treinta se elegirán por el principio de mayoría relativa en los distritos electorales uninominales y veinte por el principio de representación proporcional, conforme a las listas que presenten los partidos políticos en la circunscripción plurinominal que se constituya en el territorio del Estado.
 
@@ -788,9 +788,9 @@ La prohibición para los servidores públicos mencionados en las fracciones II, 
 
 El Congreso no podrá abrir sus sesiones ni ejercer su función sin la concurrencia de más de la mitad del número total de diputados; pero los presentes deberán reunirse el día señalado por la ley y compeler a los ausentes a que concurran dentro de los ocho días siguientes, con la advertencia de que si no lo hicieren se entenderá, por ese solo hecho, excepto causa justificada, que no aceptan el cargo, llamándose desde luego a los suplentes, los que deberán presentarse en un plazo igual; y si tampoco lo hicieren, se declarará vacante el cargo y se convocará a nuevas elecciones, si se trata de diputados electos por mayoría relativa. Si fuesen diputados electos por el principio de representación proporcional, se llamará al siguiente en el orden que corresponda, según las listas presentadas por los partidos políticos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE OCTUBRE DE 2024*
-
 ###### Artículo 25.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE OCTUBRE DE 2024*
 
 El Congreso se reunirá a partir del primer día de septiembre de cada año para celebrar un primer periodo de sesiones ordinarias, que concluirá el día quince de diciembre, pero que podrá prorrogarse hasta quince días más el año de renovación de la gubernatura del Estado, y a partir del día primero de abril de cada año, para celebrar un segundo período de sesiones ordinarias, que terminará el día último del mes de junio.
 
@@ -834,9 +834,9 @@ II. Se deroga
 
 Cuando los diputados falten a tres sesiones consecutivas, sin causa justificada o sin permiso del Presidente de la Mesa Directiva, se entenderá que renuncian a concurrir hasta el período siguiente, llamándose de inmediato a los suplentes.
 
-*REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
 
 El Congreso podrá cambiar su sede provisionalmente, si para ello existe el acuerdo de las dos terceras partes del total de los diputados presentes, notificándose de dicha determinación a los otros dos Poderes.
 
@@ -1164,9 +1164,9 @@ VII. A la Universidad Veracruzana, en todo lo relacionado a su autonomía, organ
 
 VIII.A los ciudadanos del Estado, en un número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, mediante iniciativa ciudadana, en los términos que señale la ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 35.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE MARZO DE 2003*
 
 Las iniciativas de ley o decreto se sujetarán a los trámites siguientes:
 
@@ -1186,9 +1186,9 @@ Aprobada la ley o decreto, se turnará al Titular del Poder Ejecutivo para su pr
 
 En el caso de urgencia u obviedad, calificado por el voto de las dos terceras partes de los diputados presentes, o cuando esté por terminar algún período de sesiones, el Congreso podrá dispensar los trámites reglamentarios.
 
-*REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
 
 Se considerará aprobado por el Ejecutivo la Ley o Decreto no devuelto con observaciones totales o parciales al Congreso dentro de los diez días hábiles siguientes a su recepción. Al término de este plazo, si no hubiere observaciones, el Ejecutivo deberá mandar a publicar la ley o decreto dentro de los tres días hábiles siguientes. Transcurrido este segundo plazo, la ley o decreto será considerado promulgado y el Presidente del Congreso ordenará inmediatamente su publicación en la Gaceta Oficial, y si ésta no se realizare por responsabilidad del servidor público titular de ese órgano de difusión, éste será sancionado conforme al procedimiento establecido en la Ley.
 
@@ -1204,15 +1204,15 @@ Si las observaciones del Ejecutivo contuvieren una propuesta modificatoria a la 
 
 Desechada alguna iniciativa de ley o decreto, no podrá ser propuesta de nuevo en el mismo período de sesiones, pero esto no impedirá que alguno de sus artículos formen parte de otra. Esta disposición no regirá tratándose de la Ley de Ingresos y del Presupuesto de Egresos.
 
-*REFORMADO, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 38.
+
+*REFORMADO, G.O. 18 DE MARZO DE 2003*
 
 Las resoluciones del Congreso tendrán el carácter de ley, decreto, acuerdo o iniciativa ante el Congreso de la Unión.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 La persona titular del Poder Ejecutivo no podrá hacer observaciones a las siguientes resoluciones del Congreso:
 
@@ -1290,15 +1290,15 @@ XI. Las demás que le confiera expresamente esta Constitución.
 
 #### CAPÍTULO III · DEL PODER EJECUTIVO
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 El Poder Ejecutivo se deposita en una sola persona, denominada: Gobernadora o Gobernador del Estado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 Para ser Gobernadora o Gobernador del Estado se requiere:
 
@@ -1338,9 +1338,9 @@ Quien ejerza el cargo no podrá adquirir ni solicitar otra nacionalidad, ni invo
 
 La prohibición para los servidores públicos mencionados en las fracciones IV y V, no surtirá efectos si se separan de sus cargos noventa días naturales anteriores al día de la elección, o a partir del quinto día posterior a la publicación de la convocatoria para la elección extraordinaria.
 
-*REFORMADO, PÁRRAFO PRIMERO; G.O. 14 DE OCTUBRE DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, PÁRRAFO PRIMERO; G.O. 14 DE OCTUBRE DE 2024*
 
 La Gobernadora o el Gobernador del Estado durará en su cargo seis años, con excepción del caso en que sea declarada procedente la revocación de mandato, en los términos de esta Constitución. Comenzará a ejercer sus funciones el día treinta de septiembre siguiente a la fecha de su elección.
 
@@ -1360,21 +1360,21 @@ La persona titular del Poder Ejecutivo del Estado cuyo origen sea la elección p
 
 El cargo de la persona titular del Poder Ejecutivo del Estado sólo es renunciable por causa grave, que calificará el Congreso del Estado.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 La persona titular del Poder Ejecutivo, en el acto de toma de posesión de su cargo, rendirá formal protesta ante el Congreso del Estado, ante la Diputación Permanente en los recesos de aquél, o, en su caso, ante el Presidente del Tribunal Superior de Justicia, en los términos siguientes: "Protesto guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la del Estado y las Leyes que de ambas emanen, y desempeñar leal y patrióticamente el cargo de Gobernadora o Gobernador que el pueblo me ha conferido, mirando en todo por el bien y prosperidad de la Nación y del Estado de Veracruz de Ignacio de la Llave; y si así no lo hiciere, que la Nación y el Estado me lo demanden"
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 Si al iniciar el período constitucional no se presentare la persona titular del Poder Ejecutivo electa o la elección no estuviere hecha o declarada válida, cesará en sus funciones la persona titular del Poder Ejecutivo cuyo período haya concluido, encargándose desde luego del Poder Ejecutivo; en calidad de Gobernadora interina o Gobernador interino, la persona que designe el Congreso, y éste convocará de inmediato a elecciones extraordinarias, las cuales deberán realizarse en un plazo no mayor de doce meses a partir del inicio del período constitucional.
 
-*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
 
 En caso de falta absoluta de la Gobernadora o Gobernador del Estado, ocurrida en los dos primeros años del período respectivo, si el Congreso estuviere en funciones, se constituirá en Colegio Electoral inmediatamente, y concurriendo, cuando menos, las dos terceras partes del número total de sus miembros, nombrará, en escrutinio secreto y por mayoría absoluta de votos, una Gobernadora o Gobernador; el mismo Congreso expedirá la convocatoria a elecciones, procurando que la fecha señalada coincida, si es posible, con la de las próximas elecciones a Diputados.
 
@@ -1388,9 +1388,9 @@ La persona que hubiere sido designada Gobernadora o Gobernador provisional para 
 
 La Gobernadora sustituta o Gobernador sustituto, la interina o interino, la o el provisional o la persona, que bajo cualquier denominación hubiere sido designada Gobernadora o Gobernador, para concluir el período en caso de falta absoluta del Constitucional o que supla las faltas temporales de éste, no podrá ser elegible para el período inmediato siempre que desempeñe el cargo los dos últimos años del período.
 
-*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
-
 ###### Artículo 48.
+
+*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
 
 En las ausencias o faltas temporales de la persona titular del Poder Ejecutivo, se observarán las disposiciones siguientes:
 
@@ -1408,9 +1408,9 @@ IV. Si la falta, de temporal se convirtiere en absoluta, se procederá como lo d
 
 V. Nunca se concederá al Ejecutivo licencia con el carácter de indefinida, ni tampoco por un tiempo mayor de noventa días naturales.
 
-*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
-
 ###### Artículo 49.
+
+*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
 
 Son atribuciones de la persona titular del Poder Ejecutivo:
 
@@ -1512,17 +1512,17 @@ Para el nombramiento o designación de las personas titulares de las dependencia
 
 Los titulares de las dependencias y entidades de la administración pública podrán, con autorización escrita del Ejecutivo, celebrar acuerdos y convenios en el ámbito de su competencia.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 51.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 Los titulares de las dependencias y entidades de la administración pública comparecerán ante el Congreso, a convocatoria expresa de éste, por conducto de la persona titular del Poder Ejecutivo, para dar cuenta del estado que guardan las dependencias y entidades a su cargo, así como cuando se discuta una ley o se estudie un negocio concerniente a sus respectivos ramos o actividades.
 
 ##### SECCIÓN SEGUNDA · DEL MINISTERIO PÚBLICO
 
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
-
 ###### Artículo 52.
+
+*REFORMADO, G.O. 9 DE ENERO DE 2015*
 
 El Ministerio Público en el Estado está a cargo de un órgano constitucional autónomo en los términos del artículo 67 fracción I de esta Constitución.
 
@@ -1532,17 +1532,17 @@ El Ministerio Público en el Estado está a cargo de un órgano constitucional a
 
 DEROGADO.
 
-*DEROGADO, G.O. 9 DE ENERO DE 2015*
-
 ###### Artículo 54.
+
+*DEROGADO, G.O. 9 DE ENERO DE 2015*
 
 DEROGADO
 
 #### CAPÍTULO IV · DEL PODER JUDICIAL
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 55.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
 
 El Poder Judicial se deposita en los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como en los juzgados que señale la ley Orgánica de la materia.
 
@@ -1602,9 +1602,9 @@ XV. Se deroga.
 
 XVI. Las demás atribuciones que le señale esta Constitución y la Ley.
 
-*REFORMADO, G.O. 11 DE MAYO DE 2020*
-
 ###### Artículo 57.
+
+*REFORMADO, G.O. 11 DE MAYO DE 2020*
 
 El Tribunal Superior de Justicia se compondrá por el número de magistradas y magistrados que determine la ley, y será presidido por alguna o alguno de ellos, que no integrará sala, sino en los casos expresamente establecidos en la propia ley.
 
@@ -1630,9 +1630,9 @@ I. Haber cumplido nueve años en el cargo sin obtener la reelección correspondi
 
 II. Haber cumplido setenta años.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 58.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
 
 Para ser Magistrada, Magistrado, Juez o Jueza de Primera Instancia, se requiere:
 
@@ -1652,15 +1652,15 @@ VI. Los demás requisitos que señale la ley.
 
 No podrá ser Magistrada, Magistrado, Jueza o Juez de Primera Instancia del Poder Judicial, quien incurra en alguno de los impedimentos señalados en el artículo 18 Bis de esta Constitución.
 
-*DEROGADO, G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 58 Bis.
+
+*DEROGADO, G.O. 27 DE DICIEMBRE DE 2024*
 
 Derogado.
 
-*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
 
 Las Magistradas y Magistrados de los Tribunales Superior de Justicia, Disciplina Judicial y de Conciliación y Arbitraje, así como Juezas y Jueces de Primera Instancia del Poder Judicial del Estado de Veracruz, serán elegidos de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones estatales ordinarias que corresponda conforme el siguiente procedimiento:
 
@@ -1744,9 +1744,9 @@ Las Presidencias del Tribunal Superior de Justicia, del Tribunal de Disciplina J
 
 En ningún caso los votos obtenidos para integrar un determinado Tribunal podrán ser considerados, transferidos o hechos valer para reclamar la Presidencia, adscripción o cargo alguno en otro distinto.
 
-*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
 
 El Poder Judicial administrará con autonomía su presupuesto, por conducto de su órgano de administración judicial, y destinará, en renglones separados, los recursos para los Tribunales, juzgados y órganos que lo integran, debiendo rendir cuentas anualmente al Congreso acerca de su ejercicio.
 
@@ -1762,9 +1762,9 @@ Los jueces deberán ordenar la ejecución de las sentencias y demás resolucione
 
 Será causa de responsabilidad para quienes tengan el mando de la fuerza pública, no proporcionar oportunamente el auxilio requerido.
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 62.
+
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
 
 El Tribunal de Disciplina Judicial será el órgano del Poder Judicial del Estado con independencia técnica y de gestión para el ejercicio de sus funciones, encargado de conducir la vigilancia y disciplina de todos sus miembros, incluyendo Magistradas, Magistrados, Juezas y Jueces de Primera Instancia, y garantizará la independencia judicial en su actuar.
 
@@ -1910,15 +1910,15 @@ b) Cuando menos la tercera parte de los ayuntamientos.
 
 La omisión legislativa surtirá sus efectos a partir de su publicación en la Gaceta Oficial del Estado. En dicha resolución se determinará un plazo que comprenda dos períodos de sesiones ordinarias del Congreso del Estado, para que éste expida la ley o decreto de que se trate la omisión. Si transcurrido este plazo no se atendiere la resolución, el Tribunal Superior de Justicia dictará las bases a que deban sujetarse las autoridades, en tanto se expide dicha ley o decreto.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
-
 #### CAPÍTULO V · DE LAS FUNCIONES EN MATERIA ELECTORAL
+
+*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
-
 ###### Artículo 66.
+
+*REFORMADO, G.O. 9 DE ENERO DE 2015*
 
 La función electoral en el Estado se regirá por las disposiciones siguientes:
 
@@ -1988,13 +1988,13 @@ reformaron y adicionaron diversas disposiciones de la Constitución Política de
 
 Las remuneraciones de las personas consejeras electorales, las magistradas y magistrados electorales, titulares de las secretarías de órganos administrativos y titulares de áreas ejecutivas y técnicas u homólogos del Organismo Público Local Electoral y del Tribunal Electoral de Veracruz, no excederán el límite establecido en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos y no podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
-
 #### CAPÍTULO VI · DE LOS ORGANISMOS AUTÓNOMOS DEL ESTADO
 
-*REFORMADO, G.O. 24 DE JUNIO DE 2009*
+*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
 
 ###### Artículo 67.
+
+*REFORMADO, G.O. 24 DE JUNIO DE 2009*
 
 Conforme a esta Constitución y la ley, los Organismos Autónomos del Estado contarán con personalidad jurídica y patrimonio propios, tendrán autonomía técnica, presupuestal, de gestión y para emitir las reglas conforme a las cuales sistematizarán la información bajo su resguardo, y sólo podrán ser fiscalizados por el Congreso del Estado.
 
@@ -2250,13 +2250,13 @@ No podrán ser magistrados del Tribunal de Justicia Administrativa del Estado de
 
 El Tribunal de Justicia Administrativa del Estado de Veracruz, contará con un Órgano Interno de Control, de conformidad con las leyes aplicables, cuyo titular debe de ser elegido por el Congreso del Estado con la aprobación de las dos terceras partes de sus miembros presentes.
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
-
 #### CAPÍTULO VII · DEL SISTEMA ESTATAL ANTICORRUPCIÓN
 
 *ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 ###### Artículo 67 Bis.
+
+*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 El Sistema Estatal Anticorrupción es la instancia de coordinación entre las autoridades estatales y municipales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción, así como en la fiscalización y control de recursos públicos y mantendrá una adecuada coordinación con el Comité Coordinador del Sistema Nacional Anticorrupción; asimismo, participará, colaborará y asistirá en sus funciones al Sistema Nacional Anticorrupción, en los términos previstos por la ley.
 
@@ -2286,9 +2286,9 @@ Derivado de este informe, podrá emitir recomendaciones no vinculantes a las aut
 
 #### CAPÍTULO I · DEL MUNICIPIO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 68.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
 
 Cada municipio será gobernado por un Ayuntamiento de elección popular, libre, directa y secreta, integrado por una presidenta o presidente, una síndica o síndico y hasta quince regidurías, de conformidad con los principios de paridad de género en sus vertientes vertical y horizontal, igualdad sustantiva y perspectiva de género, y no habrá autoridad intermedia entre éste y el Gobierno del Estado. Sólo los ayuntamientos, o en su caso, los concejos municipales, podrán ejercer las facultades que esta Constitución les confiere.
 
@@ -2318,9 +2318,9 @@ VI. En ningún caso podrá participar en la elección para la presidencia munici
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 09 DE ENERO DE 2012*
-
 ###### Artículo 70.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 09 DE ENERO DE 2012*
 
 Los ediles durarán en su cargo cuatro años, debiendo tomar posesión el día primero de enero inmediato a su elección; si alguno de ellos no se presentare o dejare de desempeñar su cargo, será sustituido por el suplente, o se procederá según lo disponga la ley.
 
@@ -2464,23 +2464,23 @@ Por su contribución al desarrollo, el turismo es una actividad prioritaria, por
 
 Asimismo, corresponde a las autoridades del Estado velar por la estabilidad de las finanzas públicas y del sistema financiero para coadyuvar a generar condiciones favorables para el crecimiento económico y el empleo. El Plan Estatal de Desarrollo y los planes municipales deberán observar dicho principio.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 75.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 La persona titular del Poder Ejecutivo organizará un sistema de planeación democrática para el desarrollo integral del Estado, que aliente y proteja la actividad económica de los particulares y del sector social, en los términos de esta Constitución y las leyes.
 
 Las autoridades participarán en la regulación, definición y determinación de los derechos de propiedad, así como de la posesión, con base en los principios de interés público y beneficio social; tales acciones tendrán como finalidad primordial el desarrollo económico equitativo y productivo en el Estado.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 2 DE OCTUBRE DE 2017*
-
 ### TÍTULO QUINTO
+
+*REFORMADA SU DENOMINACIÓN, G.O. 2 DE OCTUBRE DE 2017*
 
 #### CAPÍTULO I · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS, PARTICULARES VINCULADOS CON FALTAS ADMINISTRATIVAS GRAVES O HECHOS DE CORRUPCIÓN, Y PATRIMONIAL DEL ESTADO.
 
-*REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
 
 Para los efectos de las responsabilidades a que alude este Título se reputará como servidor público a los representantes de elección popular, a los miembros del Poder Judicial del Estado, los funcionarios y empleados y, en general, a toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en el Congreso del Estado o en la Administración Pública Estatal o Municipal, Organismos Descentralizados, Empresas de Participación Estatal, Fideicomisos Públicos, Sociedades y Asociaciones asimiladas a éstos; Fideicomisos; así como a los servidores públicos de los organismos a los que esta Constitución otorgue autonomía, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones. Dichos servidores públicos serán responsables por el manejo indebido de recursos públicos y de la deuda pública.
 
@@ -2488,9 +2488,9 @@ Para los efectos de las responsabilidades a que alude este Título se reputará 
 
 Los servidores públicos a que se refiera este artículo estarán obligados a presentar, bajo protesta de decir la verdad, su declaración patrimonial y de interés, ante el órgano interno de control que corresponda, en los términos que determine la Ley. Todo servidor público será responsable por la comisión de delitos en el ejercicio de su encargo.
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
-
 ###### Artículo 76 Bis.
+
+*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestaciones, suspensión, destitución e inhabilitación, así como en sanciones económicas y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
 
@@ -2510,9 +2510,9 @@ Cualquier ciudadano, bajo su más estricta responsabilidad y mediante la present
 
 En el cumplimiento de sus atribuciones, a los órganos responsables de la investigación y sanción de responsabilidades administrativas y hechos de corrupción no les serán oponibles las disposiciones dirigidas a proteger la secrecía de la información en materia fiscal o la relacionada con operaciones de depósito, administración, ahorro e inversión de recursos monetarios. La ley establecerá los procedimientos para que les sea entregada dicha información.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE JUNIO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE JUNIO DE 2025*
 
 Podrán ser sujetos de juicio político, por los actos u omisiones que conforme a la ley afecten a los intereses públicos fundamentales y a su correcto despacho: las y los Diputados; la persona titular del Ejecutivo del Estado; las y los Secretarios de Despacho; la persona titular de la Contraloría General; la persona titular de la Fiscalía General del Estado; las personas juzgadoras del Tribunal Superior de Justicia, del Tribunal de Conciliación y Arbitraje, y del Tribunal de Disciplina Judicial; las personas integrantes del Pleno del Órgano de Administración Judicial; las Juezas y los Jueces de Primera Instancia; las y los Presidentes Municipales o de Concejos Municipales, así como las y los Síndicos; la persona titular de la Contraloría General del organismo público que ejerza la autoridad electoral administrativa; y las y los titulares, o sus equivalentes, de las entidades de la administración pública estatal y municipal.
 
@@ -2526,9 +2526,9 @@ La responsabilidad política se exigirá durante el período en el cual el servi
 
 Las declaraciones y resoluciones del Congreso y del Tribunal Superior de Justicia no admitirán recurso alguno.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
-
 ###### Artículo 78.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
 
 El Congreso del Estado, por las dos terceras partes de los votos de la totalidad de sus integrantes, declarará si ha lugar a proceder por la comisión de delitos durante el tiempo de su cargo, en contra de: las y los Diputados; la persona titular del Ejecutivo del Estado; las y los titulares de las Secretarías de Despacho y de la Contraloría General; la persona titular de la Fiscalía General del Estado; las personas juzgadoras del Tribunal Superior de Justicia, del Tribunal de Conciliación y Arbitraje, y del Tribunal de Disciplina Judicial; las personas integrantes del Pleno del Órgano de Administración Judicial; las Juezas y los Jueces de Primera Instancia; quien presida el Consejo, así como las y los Consejeros Electorales y la persona titular de la Secretaría Ejecutiva del organismo público que ejerza la autoridad electoral administrativa; y la persona titular de la presidencia de la Comisión Estatal de Derechos Humanos. En el procedimiento que se siga, se respetarán las garantías de audiencia y legalidad.
 
@@ -2544,9 +2544,9 @@ En demandas del orden civil que se entablen contra cualquier servidor público, 
 
 (TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
-
 ###### Artículo 79.
+
+*ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
 
 Los servidores públicos tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo se responsabilidad, sin influir en la equidad de la competencia entre los partidos políticos.
 
@@ -2582,17 +2582,17 @@ En el Estado de Veracruz, la Constitución y leyes federales, los tratados inter
 
 #### CAPÍTULO II · DISPOSICIONES GENERALES
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 81.
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 Cuando por circunstancias imprevistas no pueda instalarse el Congreso o, la persona titular del Poder Ejecutivo no pueda tomar posesión de su cargo el día fijado por esta Constitución, el Congreso que esté funcionando o la Diputación Permanente, señalará el nuevo día en que deban verificarse dichos actos.
 
 Si el día que la persona titular del Poder Ejecutivo deba iniciar el ejercicio de sus funciones el Congreso del Estado no estuviere instalado, aquél rendirá protesta de inmediato ante el Presidente del Tribunal Superior de Justicia del Estado.
 
-*REFORMADO, G.O. 20 DE MAYO DE 2011*
-
 ###### Artículo 82.
+
+*REFORMADO, G.O. 20 DE MAYO DE 2011*
 
 Los cargos públicos del Estado durarán el tiempo señalado por las leyes, y los que obtengan no generarán derecho alguno a su favor para conservarlos.
 
@@ -2630,9 +2630,9 @@ III. El último Presidente del Tribunal Superior de Justicia.
 
 #### CAPÍTULO III · DE LAS REFORMAS A LA CONSTITUCIÓN
 
-*REFORMADO, PÁRRAFO PRIMERO; 9 DE OCTUBRE DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, PÁRRAFO PRIMERO; 9 DE OCTUBRE DE 2018*
 
 Esta Constitución podrá ser reformada en todo o en parte por el Congreso del Estado. Las reformas deberán ser aprobadas por el voto de las dos terceras partes de los miembros del Congreso.
 

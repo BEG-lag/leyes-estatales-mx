@@ -1007,9 +1007,9 @@ c) En su caso, a la Oficialía Mayor de la Cámara de Diputados del Congreso del
 
 #### CAPÍTULO I · De las reglas generales
 
-*Reformado P.O. 8595 Spto. G 18-Enero-2025*
-
 ###### Artículo 63.
+
+*Reformado P.O. 8595 Spto. G 18-Enero-2025*
 
 1\. Las nulidades establecidas en esta ley, podrán afectar la votación emitida en una o varias casillas, en consecuencia, los resultados del cómputo impugnado de la elección de Gobernador, la fórmula de diputados de mayoría relativa en un distrito electoral y planillas de ayuntamientos; o el cómputo estatal de la elección de Gobernador y Diputados por el principio de representación proporcional, así como la asignación de Regidores por el principio de representación proporcional. Para la impugnación de la elección de Diputados o Regidores por el principio de representación proporcional, se estará a lo dispuesto por los párrafos 2 y 3 del artículo 54 de esta ley. Asimismo, podrán afectar los resultados del cómputo de las elecciones de personas integrantes del Poder Judicial del Estado.
 
@@ -1115,9 +1115,9 @@ b) Cuando en el territorio estatal no se instale el veinte por ciento o más de 
 
 c) Cuando el candidato ganador de la elección resulte inelegible.
 
-*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
-
 ###### Artículo 70 Bis.
+
+*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
 
 1\. Son causales de nulidad de la elección de personas juzgadoras, adicionalmente a las aplicables previstas en la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos:
 
@@ -1145,9 +1145,9 @@ b). Haya existido una campaña generalizada en medios de comunicación social a 
 
 c) Se dé una violación sistemática por parte de cualquier autoridad a lo dispuesto en la fracción V del artículo 9 del Apartado B de la Constitución Política Local, y se acredite que tal violación, por su duración e impacto en el electorado, fue determinante para el resultado de la elección.
 
-*Adicionado en su totalidad P.O. 7494 Spto. C 2-Julio-2014*
-
 ###### Artículo 71 Bis.
+
+*Adicionado en su totalidad P.O. 7494 Spto. C 2-Julio-2014*
 
 1\. Las elecciones locales serán nulas por violaciones graves, dolosas y determinantes en los casos previstos en la Base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -1169,9 +1169,9 @@ A fin de salvaguardar las libertades de expresión, información y a fin de fort
 
 #### CAPÍTULO I · De la procedencia
 
-*Reformado P.O. 8595 Spto. G 18-Enero-2025*
-
 ###### Artículo 72.
+
+*Reformado P.O. 8595 Spto. G 18-Enero-2025*
 
 1\. El juicio para la protección de los derechos político-electorales, sólo procederá cuando la ciudadanía en forma individual o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos.
 
@@ -1401,8 +1401,6 @@ e) Excusas.
 
 1\. Los efectos de la sentencia del Pleno del Tribunal Electoral podrán ser en el sentido de confirmar, modificar o revocar el acto o resolución impugnados. En el supuesto de que la sentencia ordene dejar sin efectos la destitución del servidor del Instituto Estatal o del Tribunal Electoral, estos podrán negarse a reinstalarlo, pagando la indemnización equivalente a tres meses de salario más doce días por cada año trabajado, por concepto de prima de antigüedad.
 
-*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
-
 ## LIBRO QUINTO · Del Juicio Electoral
 
 *Adicionado P.O. 8595 Spto. G 18-Enero-2025*
@@ -1417,6 +1415,8 @@ e) Excusas.
 
 ###### Artículo 96.
 
+*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
+
 1\. El Juicio Electoral será procedente para impugnar los actos y resoluciones que restrinjan el derecho a ser votadas de las personas candidatas a magistradas o juezas del Poder Judicial del Estado en el proceso electoral respectivo.
 
 2\. Sólo podrán promover Juicio Electoral las personas que acrediten su interés jurídico como candidatas a magistraturas o juzgadores del Poder Judicial del Estado.
@@ -1425,9 +1425,9 @@ e) Excusas.
 
 4\. El plazo para impugnar será de tres días, contados a partir del día siguiente a aquél en que se haya notificado o tenga conocimiento de la resolución o el acto correspondiente.
 
-*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
-
 ###### Artículo 97.
+
+*Adicionado P.O. 8595 Spto. G 18-Enero-2025*
 
 1\. Para la tramitación, sustanciación y resolución del Juicio Electoral, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo, con excepción de lo relacionado a las pruebas.
 

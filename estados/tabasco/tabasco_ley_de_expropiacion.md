@@ -73,21 +73,21 @@ Corresponde al Poder Ejecutivo del Estado, apreciar la existencia de la necesida
 
 #### CAPITULO II · DEL PROCEDIMIENTO ADMINISTRATIVO
 
-*REFORMADO, P.O. 7 DE ENERO DE 1959*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 7 DE ENERO DE 1959*
 
 Cuando para alguno de los fines y por algunas de las causas del Artículo 5., se considere necesario afectar alguno de los bienes de propiedad privada a que se refiere el artículo 4., el Ejecutivo del Estado ordenará la apertura de expediente administrativo, en cuyo primer acuerdo se expresará cuál de aquellos fines se quiere lograr y a qué bienes habrá de referirse; y si la urgencia de realizar la expropiación para la satisfacción de la causa de utilidad pública que la motiva lo amerita, bastará que el Ejecutivo tramite el expediente hasta hacer la declaratoria provisional que corresponda, sin necesidad de ceñir su tramitación a lo establecido por los artículos subsecuentes.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 1959*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 1959*
 
 La urgencia de que habla el artículo anterior, quedará al arbitrio del Ejecutivo del Estado, quien tendrá la obligación de exponer razones suficientes que la funden. En estos casos, en la misma declaratoria podrá ordenar la ocupación inmediata de los bienes objeto de la expropiación para realizar los fines que la motivan. Ejecutada aquélla, se continuará en lo conducente la tramitación del expediente administrativo, observando lo dispuesto en los artículos siguientes en todo lo que no se opongan y éste y al anterior precepto, dentro de la cual se oirá a los afectados en los términos y para los efectos de los artículos 8 y 9 de esta Ley, procediéndose a dictar la resolución definitiva que corresponda.
 
-*REFORMADO, P.O. 7 DE ENERO DE 1959*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 7 DE ENERO DE 1959*
 
 En todos los demás casos, dicho expediente administrativo puede iniciarse de oficio, o a solicitud de Ayuntamiento o Entidad u organismo interesado especialmente; y en él se recogerán instructivamente cuantos datos e informes se estimen convenientes, y entre ellos, la constancia del valor fiscal; para resolver sobre su procedencia en definitiva.
 
@@ -277,9 +277,9 @@ Si el propietario rehusare el cobro, o no tuviere domicilio en el Estado las can
 
 #### CAPITULO V · DE LAS CONSECUENCIAS DE LA EXPROPIACION
 
-*REFORMADO, P.O. 7 DE ENERO DE 1959*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 7 DE ENERO DE 1959*
 
 Si los bienes que hayan sido objeto de una expropiación, limitación de dominio u ocupación temporal, no fueren destinados al fin que la motivó, dentro de los 3 años siguientes y contados desde la orden judicial de ocupación el propietario afectado podrá reclamar a su vez la reversión del bien de que se trate, o la insubsistencia del acuerdo de limitación del dominio o de ocupación temporal, previa devolución de la indemnización recibida, con deducción o aumento de ese valor, según que la cosa hubiere desmerecido o mejorado la ocupación, a juicio de peritos.
 

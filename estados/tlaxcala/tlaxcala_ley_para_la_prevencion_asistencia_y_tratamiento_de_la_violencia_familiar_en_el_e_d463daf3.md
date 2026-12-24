@@ -33,9 +33,9 @@ III. Salvaguardar la integridad y los derechos de las víctimas de violencia fam
 
 IV. Procurar un tratamiento integral a los receptores y generadores de violencia familiar.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2017*
 
 Violencia familiar es el acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar o agredir de manera física, psicológica, patrimonial, económica y sexual a cualquier miembro de la familia, dentro o fuera del domicilio familiar, cuyo agresor tenga o haya tenido relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato o mantengan o hayan mantenido una relación de hecho.
 
@@ -289,9 +289,9 @@ Lo anterior, se hará sin perjuicio de las atribuciones que corresponda ejercer 
 
 Asimismo, la mencionada audiencia se realizará, independientemente de que haya de por medio o no, orden de presentación expedida por autoridad ministerial.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2017*
 
 Las controversias que versen sobre acciones o derechos del estado civil de las personas, que sean irrenunciables, así como los delitos graves no se sujetarán al procedimiento de mediación. Tampoco se sujetará a procedimientos de mediación o conciliación, cuando sea evidente y claro que existe una relación de sometimiento entre el agresor y la víctima de violencia familiar.
 
@@ -331,19 +331,19 @@ La aplicación de las sanciones señaladas en este capítulo, corresponde al tit
 
 Los servidores públicos que no actúen con la diligencia debida en el cumplimiento de las obligaciones que esta ley les impone, se le sancionará de acuerdo con la Ley de Responsabilidades de los Servidores Públicos del Estado de Tlaxcala.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE JULIO DE 2017*
-
 #### Capítulo VIII · De las Órdenes de Protección
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE JULIO DE 2017*
 
 ###### Artículo 30.
 
-Las órdenes de protección, constituyen de urgente aplicación en función del interés superior de la víctima de violencia familiar, y serán, fundamentalmente, precautorias y cautelares.
-
 *ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
+Las órdenes de protección, constituyen de urgente aplicación en función del interés superior de la víctima de violencia familiar, y serán, fundamentalmente, precautorias y cautelares.
+
 ###### Artículo 31.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las órdenes de protección que contempla esta ley tienen carácter de personalísimas e intransferibles, y son las siguientes:
 
@@ -353,15 +353,15 @@ II. Preventivas, y
 
 III. De naturaleza Civil.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 32.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las órdenes de protección de emergencia y preventivas, tendrán una temporalidad no mayor de 72 horas y deberán expedirse dentro de las 8 horas siguientes al conocimiento de los hechos que las generan.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 33.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las órdenes de protección de emergencia, son las siguientes:
 
@@ -373,9 +373,9 @@ III. Reingreso de la víctima al domicilio, una vez que se salvaguarde su seguri
 
 IV. Prohibición de intimidar o molestar a la víctima en su entorno social, así como a cualquier integrante de su familia.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 34.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las órdenes de protección preventivas, son las siguientes:
 
@@ -393,9 +393,9 @@ VI. Auxilio policíaco de reacción inmediata a favor de la víctima, y
 
 VII. Brindar servicios reeducativos integrales, especializados y gratuitos, con perspectiva de género al agresor en instituciones públicas debidamente acreditadas.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 35.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las órdenes de protección de naturaleza civil, serán tramitadas ante los juzgados de lo familiar, o a falta de éstos en los juzgados civiles que corresponda, y son las siguientes:
 
@@ -409,19 +409,19 @@ IV. Embargo preventivo de bienes del agresor, que deberá inscribirse con carác
 
 V. Obligación alimentaria provisional e inmediata.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 36.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las personas mayores de 12 años de edad, podrán solicitar a la Unidad Especializada, que los represente en sus solicitudes y acciones, a efecto de que las autoridades correspondientes puedan, de manera oficiosa, dar el otorgamiento de las órdenes de protección; quienes sean menores de 12 años, las deberán solicitar a través de sus representantes legales.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE JULIO DE 2017*
-
 #### Capítulo IX · De los Refugios para las Víctimas de Violencia Familiar
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE JULIO DE 2017*
 
 ###### Artículo 37.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Corresponde a los refugios, desde la perspectiva de género y con apego a los derechos humanos, lo siguiente:
 
@@ -439,21 +439,21 @@ VI. Contar con el personal debidamente capacitado y especializado en la materia,
 
 VII. Todas aquellas inherentes a la prevención, protección y atención de las personas que se encuentren en ellos.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Las personas que laboren en los refugios, deberán ser especialistas por lo que contarán con título y cédula profesional que corresponda a la función que desarrollen dentro de los mismos.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Los refugios deberán ser lugares seguros para las víctimas, por lo que no se podrá proporcionar su ubicación a personas que no se encuentren autorizadas para acudir a ellos.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Los refugios deberán prestar a las víctimas y, en su caso, a sus hijas e hijos, los siguientes servicios especializados y gratuitos:
 
@@ -475,21 +475,21 @@ VIII. Capacitación, para que puedan adquirir conocimientos para el desempeño d
 
 IX. Bolsa de trabajo, con la finalidad de que puedan tener una actividad laboral remunerada en caso de que lo soliciten.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 La permanencia de las víctimas en los refugios, no podrá ser mayor a tres meses, a menos de que persista su situación de riesgo.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 Para efectos del artículo anterior, el personal médico, psicológico y jurídico del refugio, evaluará la condición de las víctimas, con el objeto de determinar su situación de riesgo.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2017*
-
 ###### Artículo 43.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 En ningún caso se podrá mantener a las víctimas en los refugios en contra de su voluntad.
 

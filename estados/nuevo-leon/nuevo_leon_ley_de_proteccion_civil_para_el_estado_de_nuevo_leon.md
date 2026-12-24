@@ -491,9 +491,9 @@ La Dirección de Protección Civil, promoverá que los establecimientos a que se
 
 Los establecimientos deberán realizar, asistidos por la Dirección de Protección Civil o de la unidad municipal, según corresponda, cuando menos dos veces al año, simulacros para hacer frente a altos riesgos, emergencias o desastres.
 
-*ADICIONADO, P.O. 02 DE ABRIL DE 2012*
-
 ###### Artículo 27 BIS.
+
+*ADICIONADO, P.O. 02 DE ABRIL DE 2012*
 
 En el caso de establecimientos como casinos, centros de apuestas, salas de sorteos, casas de juego y similares, deberán contar con sus propias unidades internas de respuesta. Asimismo, en dichos establecimientos se deberán realizar, con la asistencia de personal de la Dirección de Protección Civil y de la autoridad municipal, simulacros de evacuación para hacer frente a altos riesgos, emergencias o desastres.
 
@@ -693,9 +693,9 @@ Los establecimientos a que se refiere este ordenamiento, sean de competencia est
 
 En los establecimientos deberá colocarse en sitios visibles, equipos de seguridad, señales preventivas e informativas y equipo reglamentario.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2026*
-
 ###### Artículo 46 Bis.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2026*
 
 En los establecimientos donde se realicen eventos o espectáculos con afluencia masiva, públicos o privados, será obligatoria la difusión de contenido preventivo y de seguridad. La información deberá ser clara, accesible e inclusiva a través de los medios disponibles para su difusión, bajo la supervisión de la unidad interna de repuesta inmediata.
 
@@ -715,13 +715,13 @@ Cuando los efectos de los altos riesgos, emergencias o desastres rebasen la capa
 
 Cuando debido a la magnitud de los altos riesgos, emergencias o desastres, sea necesaria la concurrencia simultánea de las Autoridades estatales y municipales de protección civil, la Dirección de Protección Civil será quien coordine las trabajos de respuesta ante la contingencia, en el lugar de los hechos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE AGOSTO DE 2018*
-
 #### CAPITULO VIII BIS · DE LA IMPLEMENTACIÓN DEL CÓDIGO ADAM
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE AGOSTO DE 2018*
 
 ###### ARTÍCULO 50 BIS.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Son obligaciones de Protección Civil del Estado, las siguientes:
 
@@ -735,21 +735,21 @@ IV. En el informe que rindan los administradores, deberán incluir en su lista d
 
 V. Los elementos de Protección Civil, luego de certificar a los administradores, deberán cerciorarse de que dichos lugares estén debidamente identificados como adscritos al Protocolo de Seguridad Código Adam. Esta identificación consiste en ubicar en lugares muy visibles, como entradas, ascensores y en todos los niveles, letreros tamaño treinta por treinta centímetros, color violeta, con letras blancas que lean: Código Adam, lo cual será responsabilidad única de cada una de las empresas.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 1.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Quedan excluidos del cumplimiento de esta Ley, edificios que por lo pequeño de sus estructuras y por la naturaleza de los servicios que bridan a la ciudadanía no reciban visitas de niñas, niños y adolescentes, en donde los menores de edad no acudan o donde no tengan permitido el acceso.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 2.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Protección Civil del Estado al concluir el año recibirá el informe anual de los administradores de las personas perdidas y encontradas, así mismo publicándose los resultados de los casos de menores perdidos y encontrados mediante la implementación del Protocolo de Seguridad Código Adam, en el Periódico Oficial del Estado.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 3.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Es obligación de los administradores que tengan a su cargo edificios públicos o privados frecuentados por menores de edad:
 
@@ -759,15 +759,15 @@ II. Vigilar que se cumpla con la implementación del Protocolo de Seguridad Cód
 
 III. Mantener capacitadas a tantas personas como sean necesarias en el manejo e implementación del Protocolo de Seguridad Código Adam proporcional al número de menores que pudiesen acudir a estos establecimientos.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 4.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Los Administradores tendrán la obligación de ordenar la realización de por lo menos dos simulacros anuales, en los edificios Públicos o Privados frecuentados por menores de edad, para que se tenga implementado en su Plan de Contingencia, el Protocolo de Seguridad Código Adam.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 5.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 El procedimiento del Protocolo de Seguridad del Código Adam:
 
@@ -795,15 +795,15 @@ VIII. Si el menor es hallado ileso y aparenta haberse extraviado en el edificio,
 
 IX. Si fuera hallado acompañado por otra persona que no sea su padre, madre, tutor o encargado se deberán utilizar los medios más razonables para demorar la salida de esta persona del edificio, en lo que se da aviso a las autoridades.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 6.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 En el caso en que el menor no aparezca, el Administrador procederá a realizar el reporte al número de emergencia 911 a las autoridades competentes, proporcionando toda la descripción del menor de edad.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 50 BIS 7.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2018*
 
 Además de las obligaciones establecidas en la presente Ley, los administradores tendrán las siguientes:
 
@@ -999,13 +999,13 @@ Recibida la denuncia, la autoridad ante quien se formuló, la turnará de inmedi
 
 Las Autoridades del Estado y las Municipales en los términos de esta Ley, atenderán de manera permanente al publico en general, en el ejercicio de la denuncia popular. Para ello, difundirán ampliamente domicilios y números telefónicos destinados a recibir las denuncias.
 
-*ADICIONDO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE JUNIO DE 2023*
-
 #### CAPÍTULO XII BIS · DEL CONTROL, INSPECCIÓN Y VIGILANCIA DEL CABLEADO AEREO
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
+*ADICIONDO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE JUNIO DE 2023*
 
 ###### Artículo 77 Bis.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Los concesionarios, que presten servicios de telecomunicaciones deben de tener debidamente identificado para las autoridades competentes el cable aéreo instalado, de conformidad con las disposiciones generales emitidas por la autoridad federal competente en la materia.
 
@@ -1013,9 +1013,9 @@ Los concesionarios que presten servicio de telecomunicaciones y utilicen o requi
 
 Las autoridades estatales y municipales podrán coadyuvar en las acciones pertinentes a que se refiere el presente artículo.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 1.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Para el debido cumplimiento de lo establecido en el artículo anterior, los concesionarios deberán realizar lo siguiente:
 
@@ -1025,21 +1025,21 @@ II. Diseñar estrategias que mitiguen la contaminación al medio ambiente por la
 
 III. Cumplir con las disposiciones generales emitidas por la autoridad federal competente.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 2.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Los concesionarios que realicen trabajos de mantenimiento, reparación o retiro de cableado aéreos estarán obligados a restaurar las condiciones del espacio público, al estado en que se encontraban previo a la operación realizada, de acuerdo con la documentación oficial disponible al efecto.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 3.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Los Concesionarios deberán acordar con el municipio la forma en que se harán recorridos conjuntos cuando lo solicite el municipio al menos de forma semestral al respecto de la infraestructura y cableado aéreos, definido por rutas a efecto de determinar las necesidades de remoción del cableado en desuso perteneciente a cada uno de ellos.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 4.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 El retiro o traslado de cables aéreos, también podrá generarse, previo dictamen y desahogo del procedimiento administrativo aplicable, cuando:
 
@@ -1123,27 +1123,27 @@ Dentro de un término de quince días hábiles contados a partir del día siguie
 
 Respecto del procedimiento administrativo a que se refiere el presente capítulo, para lo no previsto en el mismo será aplicable de manera supletoria la Ley de Justicia Administrativa para el Estrado y Municipios de Nuevo León.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 5.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 En casos de Emergencia o Desastre los concesionarios coadyuvarán para atender, de inmediato la solicitud de las autoridades competentes, con la finalidad de salvaguardar la integridad de la ciudadanía y evitar accidentes.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 6.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Cuando exista riesgo inminente para la ciudadanía, determinado mediante el desahogo del procedimiento administrativo aplicable, los concesionarios tendrán que realizar el retiro de su infraestructura en el plazo determinado en la resolución aplicable, mismo que deberá considerar los términos y condiciones necesarios para no afectar la continuidad y calidad del servicio público de telecomunicaciones, así como con la finalidad de salvaguardar la integridad de la ciudadanía y evitar accidentes.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 7.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Los concesionarios responsables que determine le dictamen previo respectivo, deberán cubrir los gastos relativos al retiro de su infraestructura y aquellos que sean necesarios para el buen funcionamiento de sus redes públicas de telecomunicaciones y estarán obligadas a restaurar las condiciones del espacio público, al estado en que se encontraba previo a la operación realizada, de acuerdo con la documentación oficial disponible al efecto.
 
-*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 77 Bis 8.
+
+*ADICIONDO, P.O. 15 DE JUNIO DE 2023*
 
 Cualquier retiro y traslado de la infraestructura de cableado aéreo que se realice conforme a los procedimientos señalados en el presente capitulo, deberá ser tratado conforme a la Ley en la materia de residuos sólidos, procurando en todo momento la protección al medio ambiente.
 

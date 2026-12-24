@@ -177,9 +177,9 @@ XVIII.- En escuelas de nivel básico;
 
 XIX.- Las demás materias que determine esta Ley y demás disposiciones generales aplicables.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2005*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 Para efectos de la presente Ley se entenderá por:
 
@@ -343,9 +343,9 @@ XV.- Promover e impulsar la participación de la comunidad del Estado en el cuid
 
 XVI.- Las demás atribuciones, afines a las anteriores, que se requieran para el cumplimiento de los objetos del Sistema Estatal de Salud, y las que determinen las disposiciones generales aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; 4 DE FEBRERO DE 2020*
-
 ###### ARTICULO 8°.
+
+*REFORMADO, PRIMER PÁRRAFO; 4 DE FEBRERO DE 2020*
 
 La Secretaría de Salud, promoverá la participación, en el Sistema Estatal de Salud, de los prestadores de servicios de salud de los sectores público, social y privado, así como de sus trabajadores y de los usuarios de los mismos, en los términos de las disposiciones que al efecto se expidan
 
@@ -381,9 +381,9 @@ El Gobierno del Estado, con la participación que corresponda al Comité de Plan
 
 #### CAPITULO II · DISTRIBUCION DE COMPETENCIAS
 
-*REFORMADO, PRIMER PARRAFO, G.O. 6 DE MARZO DE 1997*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, PRIMER PARRAFO, G.O. 6 DE MARZO DE 1997*
 
 Corresponde al Ejecutivo del estado:
 
@@ -431,15 +431,15 @@ VIII. Las demás que sean necesarias para hacer efectivas las facultades anterio
 
 Para los efectos de esta Ley se entiende por norma técnica el conjunto de reglas científicas o tecnológicas de carácter obligatorio, emitidas por la Secretaría de Salud y Asistencia del Estado, que establezcan los requisitos que deben satisfacer en el desarrollo de actividades en materia de salubridad local, con el objeto de uniformar principios, criterios, políticas y estrategias.
 
-*REFORMADO, G.O. 6 DE MARZO DE 1997*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, G.O. 6 DE MARZO DE 1997*
 
 El Ejecutivo estatal podrá convenir con los ayuntamientos el ejercicio de funciones de salud y/o la prestación por parte de éstos, de los servicios de salubridad general concurrente y salubridad local, cuando su desarrollo económico y social lo haga necesario.
 
-*REFORMADO, G.O. 6 DE MARZO DE 1997*
-
 ###### ARTICULO 15.
+
+*REFORMADO, G.O. 6 DE MARZO DE 1997*
 
 Corresponde al Ejecutivo del estado, en coordinación con el Ejecutivo federal, organizar, administrar, operar y evaluar los servicios de salud a que se refiere el apartado <&lt;A>> del artículo 3° de esta Ley.
 
@@ -513,15 +513,15 @@ II.- De salud pública.
 
 III.- De asistencia social.
 
-*REFORMADA, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTICULO 27.
+
+*REFORMADA, G.O. 4 DE FEBRERO DE 2020*
 
 Conforme a las prioridades del Sistema Estatal de Salud y a los convenios de coordinación, se garantizará la extensión progresiva, universal, cuantitativa y cualitativa de los servicios de salud, particularmente para la atención integral de la población que se encuentra en el país que no cuenta con seguridad social.
 
-*REFORMADA, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTICULO 28.
+
+*REFORMADA, G.O. 4 DE FEBRERO DE 2020*
 
 Para la organización y administración de los servicios de salud, se definirán criterios de regionalización y de escalonamiento de los servicios para lograr progresivamente la universalización del acceso a servicios de salud integrales.
 
@@ -571,21 +571,21 @@ X.- La asistencia social a los grupos más vulnerables.
 
 XI.- Las demás que establezca esta Ley y otras disposiciones legales aplicables.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 30.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 El Gobierno del Estado, de conformidad con las disposiciones legales aplicables, participará en la aplicación del Compendio Nacional de Insumos para la Salud, por parte de las instituciones que presten servicios de salud en la Entidad.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 31.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 El Gobierno del Estado convendrá con el Gobierno Federal, los términos en que las dependencias y entidades del Estado que presten servicios de salud, deban participar en la elaboración del Compendio Nacional de Insumos para la Salud.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 El Gobierno del Estado coadyuvará con las autoridades federales competentes para que se garantice a la población del Estado la disponibilidad y otorgamiento de medicamentos y material de curación según corresponda a nivel de atención de la unidad prestadora de servicio, con base en Compendio Nacional de Insumos para la Salud elaborado por el Consejo de Salubridad General aplicable al Sector Salud, así como estar incluidos en los catálogos de la institución proveedora del servicio.
 
@@ -595,9 +595,9 @@ La Secretaría de Salud y Asistencia del Estado, coadyuvará con las demás depe
 
 #### CAPITULO II · ATENCION MÉDICA
 
-*REFORMADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Se entiende por atención médica al conjunto de servicios que se proporciona a las personas para que disfruten del más alto nivel posible de salud física, mental y Emocional.
 
@@ -617,15 +617,15 @@ III. De rehabilitación, que incluyen acciones tendientes a corregir las invalid
 
 IV. Paliativas, que incluyen la disminución del dolor y el cuidado integral para preservar la calidad de vida del paciente en situación terminal.
 
-*ADICIONADO, G.O. 16 DE FEBRERO DE 2016*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, G.O. 16 DE FEBRERO DE 2016*
 
 Las personas migrantes, independientemente de su situación legal, tendrán derecho a recibir de manera gratuita y sin discriminación alguna, la atención médica urgente que requieran, para salvaguardar su vida e integridad.
 
-*ADICIONADO, G.O. 10 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 35 Ter.
+
+*ADICIONADO, G.O. 10 DE OCTUBRE DE 2026*
 
 En los lugares donde se registre el uso de la medicina tradicional, se garantizará la complementariedad entre la medicina alópata y los sistemas de salud tradicionales.
 
@@ -641,9 +641,9 @@ II.- Servicios a derecho-habientes de instituciones públicas de seguridad socia
 
 III.- Otros que se presten de conformidad con lo que establezca el Gobierno del Estado.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTICULO 37.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Son servicios públicos a la población en general, los que se presten en los establecimientos públicos de salud, a las personas que se encuentren en el Estado sin seguridad social que así lo requieran, seguidos por criterios de universalidad, igualdad e inclusión y de gratuidad al momento de requerir los servicios de salud, medicamentos y demás insumos asociados.
 
@@ -687,9 +687,9 @@ La Secretaría de Salud y Asistencia del Estado, coadyuvará con las autoridades
 
 Para los efectos de esta Ley, se considera usuario de servicios de salud a toda persona que requiera y obtenga los que presten los sectores público, social y privado en las condiciones y conforme a las bases que para cada modalidad se establezcan en esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Los usuarios tendrán derecho a obtener prestaciones de salud oportunas, de calidad idónea y a recibir atención profesional y éticamente responsable, así como trato respetuoso y digno de los profesionales, técnicos y auxiliares.
 
@@ -745,9 +745,9 @@ VI.- Información a las autoridades competentes de las irregularidades o deficie
 
 VII.- Otras actividades que coadyuven a la protección de la salud.
 
-*REFORMADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 55.
+
+*REFORMADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Salud y Asistencia del Estado y demás instituciones de salud estatales, promoverán y apoyarán la constitución de grupos, asociaciones y demás organizaciones que tengan por objeto participar coordinadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, en los de prevención de invalidez y de rehabilitación de inválidos, así como en los de cuidados paliativos.
 
@@ -765,19 +765,19 @@ Se concede acción popular para denunciar ante las autoridades sanitarias del Es
 
 La acción popular podrá ejercitarse por cualquier persona bastando para darle curso, el señalamiento de los datos que permitan localizar la causa del riesgo.
 
-*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
-
 #### CAPÍTULO IV BIS · Atención sanitaria preventiva, orientación, educación y servicios de salud sexual y reproductiva y la prevención de embarazos en niñas y adolescentes.
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 ###### Artículo 58 Bis.
 
-La salud sexual, la salud reproductiva y la prevención del embarazo en niñas y adolescentes tienen carácter prioritario; los servicios que se presten en esta materia deberán contribuir a su desarrollo y bienestar, procurando el más alto nivel posible de salud, la disminución de embarazos no deseados, así como la prevención de infecciones de transmisión sexual.
-
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
+La salud sexual, la salud reproductiva y la prevención del embarazo en niñas y adolescentes tienen carácter prioritario; los servicios que se presten en esta materia deberán contribuir a su desarrollo y bienestar, procurando el más alto nivel posible de salud, la disminución de embarazos no deseados, así como la prevención de infecciones de transmisión sexual.
+
 ###### Artículo 58 Ter.
+
+*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 La prevención del embarazo en niñas y adolescentes comprende los siguientes aspectos:
 
@@ -789,9 +789,9 @@ III. La capacitación al personal de salud en las materias de salud sexual y rep
 
 IV. La promoción de talleres para padres y madres de familia, tutores o quienes ejerzan la patria potestad de las niñas, niños y adolescentes, en materia de salud sexual y reproductiva así como la prevención de embarazos.
 
-*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
-
 ###### Artículo 58 Quáter.
+
+*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 En materia de métodos anticonceptivos, la Secretaría de Salud del Estado, deberá:
 
@@ -799,9 +799,9 @@ I. Garantizar el acceso al público y la existencia en todas sus clínicas de sa
 
 II. Proporcionar información al público sobre métodos anticonceptivos, la cual deberá ser oportuna, eficaz, verdadera, completa y basada en evidencia científica.
 
-*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
-
 ###### Artículo 58 Quinquies.
+
+*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 Los servicios de orientación sexual y reproductiva para niñas, niños y adolescentes, así como de prevención de embarazos que ofrezca la Secretaría de Salud del Estado, deberán suministrarse considerando los siguientes aspectos:
 
@@ -811,23 +811,23 @@ II. El personal deberá estar debidamente capacitado y prestará los servicios d
 
 III. Deberá facilitar la identificación de los lugares en donde se brinden estos servicios.
 
-*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
-
 ###### Artículo 58 Sexies.
+
+*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 La Secretaría de Salud, a través de sus hospitales y clínicas deberán prestar servicios de salud oportunos, especializados y de calidad que atiendan las necesidades físicas y psicológicas de las niñas y adolescentes durante el embarazo, parto y postparto, particularizando el riesgo en cada caso.
 
-*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
-
 ###### Artículo 58 Septies.
+
+*ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
 La Secretaría de Salud, a través de sus hospitales y clínicas, deberá proporcionar atención a las niñas y adolescentes víctimas de violencia sexual, para evitar infecciones de transmisión sexual, así como todas aquellas medidas necesarias, de conformidad con la legislación aplicable.
 
 #### CAPITULO V · ATENCION MATERNO-INFANTIL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 59.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
 
 La protección materno-infantil y la promoción de la salud materna abarca el periodo que va del embarazo, parto y puerperio, en razón de la condición de vulnerabilidad en que se encuentran la mujer y el producto. La atención materno-infantil tiene carácter prioritario y comprende las siguientes acciones:
 
@@ -881,9 +881,9 @@ IV. Acciones para respetar, garantizar y proteger el ejercicio de las parteras t
 
 V. Las demás que coadyuven a la protección de la salud materno-infantil.
 
-*REFORMAFO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### ARTÍCULO 63.
+
+*REFORMAFO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 En la organización de los servicios de salud destinados a la atención paterno infantil, las autoridades sanitarias del Estado establecerán:
 
@@ -929,9 +929,9 @@ El Gobierno del Estado coadyuvará con la Secretaría de Salud en las acciones d
 
 #### CAPITULO VII · SALUD MENTAL
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 69.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 La salud mental es estado completo de bienestar mental, emocional y social y no sólo la ausencia de trastornos mentales, en donde el individuo es consciente de sus propias capacidades, es capaz de realizarse intelectual y emocionalmente, puede afrontar las tensiones normales de la vida, puede trabajar en forma productiva y fructífera y es capaz de hacer una contribución a su comunidad.
 
@@ -947,9 +947,9 @@ III. Reintegración social, la cual implica la integración del usuario al medio
 
 Se instituye para todos los establecimientos y servicios del Sistema de Salud Mental la denominación uniforme de “Salud Mental”.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 69 bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Se reconocen como derechos fundamentales de todas las personas que padezcan trastornos mentales, trastornos de conducta y adicciones los siguientes:
 
@@ -965,17 +965,17 @@ V. La Ley de los Derechos de las Personas Adultas Mayores; y
 
 VI. Las demás normas que se consideren aplicables.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 70.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 La prevención de las enfermedades mentales tiene carácter prioritario, se basará en el conocimiento de los factores que afecten la salud mental, las causas de las alteraciones de la conducta, los métodos de prevención y control de enfermedades mentales, así como otros aspectos relacionados con la salud mental.
 
 Las instituciones y organizaciones prestadoras de servicios de salud públicas y privadas deberán disponer de los recursos necesarios para brindar atención primaria de salud mental a la población bajo su responsabilidad, entendiéndose por ésta la estrategia de salud basada en procedimientos de baja complejidad y alta efectividad, que se brinda a las personas, grupos o comunidades con el propósito de evitar el desencadenamiento de la alteración mental y la desestabilización de las personas que padezcan trastornos de conducta o adicciones; de igual forma, deberán asistir y orientar a las personas con este tipo de padecimientos y procurar la rehabilitación y reinserción familiar, laboral, cultural y social de los pacientes.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 70 bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Para la promoción de la salud mental, la Secretaría de Salud del Estado de Veracruz y las instituciones de salud, en coordinación con las autoridades competentes en cada materia fomentarán y apoyarán:
 
@@ -987,9 +987,9 @@ III. La realización de programas para la prevención del uso de substancias psi
 
 IV. Las demás acciones que directa o indirectamente contribuyan al fomento de la salud mental de la población.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 El proceso de la atención de la salud mental implica:
 
@@ -999,9 +999,9 @@ II. El registro, regulación, coordinación, supervisión y organización de Ins
 
 III. La reintegración social de la persona con trastornos mentales y del comportamiento a su familia y comunidad mediante el cumplimiento de las estrategias consideradas en la NOM-025-SSA22014.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 71 bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Las instituciones del Sistema Estatal de Salud que prestan servicios de salud mental, en especial las destinadas al internamiento de las personas con trastornos mentales y adicciones, deberán apegarse a las normas establecidas para este fin.
 
@@ -1017,9 +1017,9 @@ Las Instituciones del Sistema de Salud deberán ofrecer el acceso a los servicio
 
 Los establecimientos de los sectores público, social y privado que se realicen actividades preventivas, de tratamiento, rehabilitación y control de las adicciones deberán sujetarse a lo establecido en las Normas Oficiales Mexicanas aplicables para el adecuado tratamiento de las personas con algún tipo de adicción, respetando en todo momento su dignidad y derechos humanos.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 71 ter.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 La Secretaría de Salud del Estado, conforme a las normas técnicas básicas que establezca la Secretaría de Salud, prestará atención a los enfermos mentales que se encuentren en reclusorios del Estado o en otras instituciones estatales no especializadas en salud mental. A estos efectos, se establecerá la coordinación necesaria entre las autoridades sanitarias, judiciales, administrativas y otras, según corresponda.
 
@@ -1031,9 +1031,9 @@ Se tendrá especial cuidado en proteger los derechos de los menores de edad y ad
 
 Todas las instituciones de salud mental públicas, privadas y asistenciales serán inspeccionadas regularmente por las autoridades competentes de acuerdo con la normatividad y reglamentación que para tal efecto la Secretaría de Salud establezca y con la colaboración técnica de organizaciones gubernamentales y no gubernamentales vinculadas a la promoción y protección de los derechos de las personas con trastornos mentales, trastornos de conducta y adicciones, a efectos de garantizar que los derechos, el tratamiento y las condiciones de vida de los usuarios se sujeten a las disposiciones de la presente ley.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 72.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 La determinación de que una persona padece alguna enfermedad mental se formulará con total apego a las normas especializadas aceptadas internacionalmente, sin que medie discriminación negativa alguna.
 
@@ -1049,15 +1049,15 @@ Las instituciones especializadas en salud mental dispondrán de recursos suficie
 
 El acceso a una institución de salud mental se administrará de la misma forma que el acceso a cualquier institución por cualquier otra enfermedad, salvo las excepciones señaladas por la misma normatividad.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 72 bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 El internamiento es una instancia del tratamiento que se decide cuando no sean posibles los abordajes ambulatorios. En este se procurará la creación y funcionamiento de dispositivos establecidos en la NOM-025-SSA2-2014 que favorezcan el mantenimiento de los vínculos, contactos y comunicación de la persona internada con sus familiares y allegados y con el entorno laboral y social, garantizando su atención integral. De proceder al internamiento, éste deberá llevarse a cabo en los hospitales más cercanos al domicilio de la persona internada y que cuenten con los servicios pertinentes.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 72 ter.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Las internaciones se clasifican en:
 
@@ -1067,9 +1067,9 @@ II.- Involuntarias: Cuando es ordenada a criterio del equipo profesional en salu
 
 III.- Por orden judicial.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 72 quáter.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Toda persona que haya sido admitida voluntariamente tendrá derecho a abandonar la institución de salud mental en cualquier momento. El paciente deberá ser informado de dicho derecho.
 
@@ -1089,9 +1089,9 @@ La solicitud de internamiento deberá contener los datos personales de la person
 
 El consentimiento Informado son los documentos escritos, signados por el paciente o su representante legal o familiar más cercano en vínculo, de conformidad con las disposiciones aplicables, mediante los cuales se acepta un procedimiento médico o quirúrgico con fines diagnósticos, terapéuticos, rehabilitatorios, paliativos o de investigación, una vez que se ha recibido información de los riesgos y beneficios esperados para el paciente.
 
-*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 73.
+
+*REFORMADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Toda disposición de internamiento, sea voluntaria, involuntaria o por orden judicial, deberá cumplir con los siguientes requisitos:
 
@@ -1107,15 +1107,15 @@ V. En su caso, autorización del representante legal.
 
 Los anteriores deberán estar contenidos en un informe por escrito en el cual se deberá hacer constar tácita y explícitamente la obligatoriedad de los familiares o responsables a no abandonar al internado y recibirlo cuando cese la necesidad de internamiento. En caso de incumplimiento de las obligaciones establecidas en el informe, la autoridad de aplicación estará facultada para proceder de oficio ante los órganos judiciales pertinentes.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ### TÍTULO TERCERO BIS · DE LOS CUIDADOS PALIATIVOS A LOS ENFERMOS EN SITUACIÓN TERMINAL
+
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 9 DE NOVIEMBRE DE 2016*
 
 #### CAPÍTULO I · DERECHOS DE LOS ENFERMOS EN SITUACIÓN TERMINAL
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Bis.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Son derechos de los enfermos en situación terminal:
 
@@ -1145,89 +1145,89 @@ XII. Estar con sus familiares en el proceso de enfermedad y agonía sin límite 
 
 XIII. Los demás que señalen las leyes aplicables.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Ter.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Cuando el enfermo en situación terminal sea niño, niña o adolescente, además de los derechos señalados en el artículo anterior, podrá asistir al programa de cuidados paliativos pediátricos e infantiles.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Quáter.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Toda persona mayor de edad, en pleno uso de sus facultades mentales, puede en cualquier momento e independientemente de su estado de salud, expresar su voluntad por escrito ante dos testigos, para recibir o no, cualquier tratamiento que considere innecesario o desproporcionado, en caso de que llegase a padecer una enfermedad en situación terminal. Dicho documento podrá ser revocado en cualquier momento.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Quinquies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 El paciente en situación terminal, mayor de edad y en pleno uso de sus facultades mentales, tiene derecho a la suspensión voluntaria del tratamiento curativo y como consecuencia al inicio del tratamiento estrictamente paliativo, en la forma y términos previstos en esta Ley.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Sexies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 La suspensión voluntaria del tratamiento curativo supone la cancelación de todo medicamento que busque contrarrestar la enfermedad terminal del paciente y el inicio de tratamientos enfocados de manera exclusiva a la disminución del dolor y los demás apoyos previstos en esta Ley.
 
 En este caso, el médico especialista en el padecimiento del paciente terminal deberá abstenerse de aplicar medidas desproporcionadas, dejando que su padecimiento evolucione naturalmente.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Septies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 El paciente en situación terminal que esté recibiendo los cuidados paliativos, podrá solicitar nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Octies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Si el enfermo en situación terminal se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este título serán asumidas por los padres o el tutor, y a falta de éstos, por su representante legal, alguna persona de su confianza mayor de edad o juez, de conformidad con las disposiciones aplicables.
 
 Si el enfermo en situación terminal es un niño, niña o adolescente, las decisiones derivadas de los derechos señalados en este título serán asumidas por los padres o el tutor, y a falta de éstos por su representante legal, alguna persona de su confianza mayor de edad o juez, de conformidad con las disposiciones aplicables, quienes deberán en todo momento escuchar la opinión del menor y decidir en atención a su interés superior.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Nonies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los cuidados paliativos se proporcionarán desde el momento en que el médico especialista diagnostique el estado terminal de la enfermedad.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Decies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los familiares del enfermo en situación terminal tienen la obligación de respetar la decisión que de manera libre, voluntaria e informada, tome el enfermo en los términos de este Título.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Undecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 En casos de urgencia médica y que exista incapacidad del enfermo en situación terminal para expresar su consentimiento, además de la ausencia de familiares, representante legal, tutor o persona de confianza, la decisión de aplicar un procedimiento médico quirúrgico o tratamiento necesario, será tomada por el médico especialista o por el Comité de Bioética de la institución.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Duodecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los cuidados paliativos serán proporcionados en las instituciones de salud, siempre bajo prescripción y supervisión médica.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Terdecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los cuidados paliativos pediátricos comprenderán la atención física de los niños, niñas y adolescentes y la terapia ocupacional y recreativa, con el objeto de atender las necesidades afectivas, sociales, físicas, psicológicas y emocionales adecuadas a la edad del enfermo.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Quaterdecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Todos los documentos a que se refiere este Título se regirán de acuerdo a lo que se establezca en el Reglamento de esta Ley y demás disposiciones aplicables, debiéndose utilizar al efecto los formatos que emita la Secretaría de Salud del Gobierno del Estado de Veracruz.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 9 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO II · FACULTADES Y OBLIGACIONES DE LAS INSTITUCIONES DE SALUD
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 9 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 73 Quinquidecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Son obligaciones de las instituciones de salud:
 
@@ -1237,39 +1237,39 @@ II. Garantizar a las personas enfermas en situación terminal la atención debid
 
 III. Garantizar la capacitación y actualización permanentes de médicos y enfermeras que presten los servicios de salud y, en especial, de cuidados paliativos y atención a enfermos en situación terminal.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Sexidecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Salud del Gobierno del Estado de Veracruz realizará las acciones necesarias para que los cuidados paliativos formen parte de los servicios básicos de salud que presten las instituciones, con el objetivo de garantizar atención médica integral a los enfermos.
 
 Asimismo diseñará programas e implementará acciones para fomentar en los ciudadanos la cultura de los cuidados paliativos.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Septidecies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Salud del Gobierno del Estado de Veracruz celebrará convenios con instituciones, asociaciones y organizaciones privadas para brindar Atención Pediátrica Especializada, en el cuidado y atención a niños, niñas y adolescentes enfermos en situación terminal.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 9 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO III · DERECHOS, FACULTADES Y OBLIGACIONES DE LOS MÉDICOS Y DEL PERSONAL SANITARIO
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 9 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 73 Octodecies.
 
-Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados académica, humana y técnicamente por instituciones autorizadas para ello.
-
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
+
+Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados académica, humana y técnicamente por instituciones autorizadas para ello.
 
 ###### Artículo 73 Novodecies.
 
-Los médicos tratantes y el equipo sanitario responsables de otorgar los cuidados paliativos tendrán el derecho de recibir terapia psicológica cuantas veces se requiera, según la situación general en el centro de salud o el caso concreto.
-
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
+Los médicos tratantes y el equipo sanitario responsables de otorgar los cuidados paliativos tendrán el derecho de recibir terapia psicológica cuantas veces se requiera, según la situación general en el centro de salud o el caso concreto.
+
 ###### Artículo 73 Vicies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los médicos tratantes tendrán las siguientes obligaciones:
 
@@ -1293,9 +1293,9 @@ IX. Solicitar una segunda opinión a otro médico especialista, cuando su diagn�
 
 X. Las demás que señalen las leyes aplicables.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Unvicies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Los médicos tratantes podrán administrar fármacos paliativos a un enfermo en situación terminal, con el objeto de aliviar el dolor u otros síntomas que presente el paciente durante el avance de su enfermedad.
 
@@ -1303,21 +1303,21 @@ En estos casos será necesario el consentimiento del enfermo, su familia, tutor,
 
 En ningún evento se administrarán tales fármacos con la finalidad de acortar o terminar la vida del paciente, en tal caso, el personal responsable estará sujeto a las disposiciones penales aplicables.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Duovicies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 El personal médico que deje de proporcionar los cuidados básicos a los pacientes en situación terminal, según el avance de la enfermedad, será sancionado conforme lo establecen las leyes aplicables.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Tercivicies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 El personal médico que, por decisión propia, deje de proporcionar el tratamiento o cuidado paliativo sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, sin el de su familia o persona de confianza, será sancionado conforme lo establecen las leyes aplicables.
 
-*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73 Quatervicies.
+
+*ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
 Queda prohibida la práctica de la eutanasia, entendida como homicidio por piedad, así como el suicidio asistido. En tal caso, se estará a lo que señalan las disposiciones penales aplicables.
 
@@ -1337,9 +1337,9 @@ III.- Los convenios que al efecto se suscriban entre el Gobierno del Estado y la
 
 IV.- Las disposiciones de esta Ley y demás normas jurídicas aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE FEBRERO DE 2016*
-
 ###### ARTICULO 75.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 9 DE FEBRERO DE 2016*
 
 Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología y sus ramas, optometría, nutrición, dietología y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
@@ -1365,19 +1365,19 @@ En el Estado, las autoridades educativas proporcionarán a las autoridades sanit
 
 En el caso de que exista convenio entre el Gobierno del Estado y el Ejecutivo Federal en materia de registro profesional y expedición de cédulas profesionales, el Gobierno del Estado cuidará que se proporcione la información a que se refiere el párrafo anterior.
 
-*REFORMADO, G.O. 7 DE AGOSTO DE 2015*
-
 ###### ARTICULO 77.
+
+*REFORMADO, G.O. 7 DE AGOSTO DE 2015*
 
 Quienes ejerzan las actividades profesionales técnicas y auxiliares y las especialidades médicas a que se refiere este capítulo, deberán poner a la vista del público un anuncio que indique la institución que les expidió el Título, Diploma o Certificado de Especialidad vigente y, en su caso, el número de su cédula profesional. Iguales menciones deberán consignarse en los documentos, papelería y publicidad que utilicen en el ejercicio de tales actividades.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 7 DE AGOSTO DE 2015*
-
 #### CAPÍTULO I BIS · Ejercicio especializado de la Cirugía
 
-*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 7 DE AGOSTO DE 2015*
 
 ###### Artículo 77 Bis.
+
+*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
 
 Para la realización de cualquier procedimiento médico quirúrgico de especialidad, los profesionales que lo ejerzan requieren de:
 
@@ -1389,21 +1389,21 @@ Los médicos especialistas podrán pertenecer a una agrupación médica, cuyas b
 
 El Comité Normativo Nacional de Consejos de Especialidades Médicas y los Consejos de Especialidades Médicas para la aplicación del presente artículo y lo dispuesto en el Titulo Cuarto de la presente ley, se sujetarán a las disposiciones que emita la Secretaría de Salud.
 
-*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 77 Ter.
+
+*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
 
 La cirugía plástica, estética y reconstructiva relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, deberá efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por profesionales de la salud especializados en dichas materias, de conformidad con lo que establece el artículo 77 Bis.
 
-*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 77 Quater.
+
+*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
 
 La oferta de los servicios que se haga a través de medios informativos, ya sean impresos, electrónicos u otros, por profesionistas que ejerzan cirugía plástica, estética o reconstructiva; así como los establecimientos o unidades médicas en que se practiquen dichas cirugías, deberán prever y contener con claridad en su publicidad los requisitos que se mencionan en los artículos 77, 77 Bis y 77 Ter.
 
-*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
-
 ###### Artículo 77 Quinquies.
+
+*ADICIONADO; G.O. 7 DE AGOSTO DE 2015*
 
 Las sociedades, asociaciones, colegios o federaciones de profesionistas pondrán a disposición de la Secretaría de Salud un directorio electrónico, con acceso al público, que contenga los nombres, datos de los profesionistas que lleven a cabo procedimientos médico- quirúrgicos y certificado de especialización vigente, además de proporcionar el nombre y datos de la Institución o Instituciones educativas que avalen su ejercicio profesional.
 
@@ -1789,9 +1789,9 @@ V.- Las demás que sean necesarias para la prevención, tratamiento y control de
 
 Los profesionales, técnicos y auxiliares de la salud, deberán rendir los informes que la autoridad sanitaria requiera acerca de las enfermedades no transmisibles, en los términos de los reglamentos que al efecto se expidan.
 
-*ADICIONADO, G.O. 17 DE FEBRERO DE 2017*
-
 #### CAPÍTULO III BIS · DE LAS ENFERMEDADES RARAS ARTÍCULO
+
+*ADICIONADO, G.O. 17 DE FEBRERO DE 2017*
 
 ###### Artículo 127 bis.
 
@@ -1829,165 +1829,165 @@ VI.- La promoción de la participación de la comunidad en la prevención de acc
 
 Para una mayor eficacia de las acciones a las que se refiere este artículo, se creará el Consejo Estatal para la Prevención de Accidentes, del que formarán parte representantes de los sectores público, social y privado del Estado. Dicho Consejo se coordinará con el Consejo Nacional para la Prevención de Accidentes, dentro del marco de los Sistemas Nacional y Estatal de Salud.
 
-*DEROGADO, TITULO NOVENO G.O. 24 SEPTIEMBRE DE 2012*
-
 ### TITULO NOVENO · ASISTENCIA SOCIAL, PREVENCION DE INVALIDEZ Y REHABILITACIÓN DE INVALIDOS
+
+*DEROGADO, TITULO NOVENO G.O. 24 SEPTIEMBRE DE 2012*
 
 #### CAPITULO UNICO
 
-*DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 130.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 131.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 132.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 133.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 134.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 135.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 136.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 137.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 138.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 139.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 140.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 141.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 142.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 143.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 144.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 145.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 146.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 147.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 148.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 149.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 150.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 151.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 152.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 153.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
+
+Derogado.
 
 ###### ARTÍCULO 154.
 
-Derogado.
-
 *DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
 
+Derogado.
+
 ###### ARTICULO 154 Bis.
+
+*DEROGADO, G.O. 24 DE SEPTIEMBRE DE 2012*
 
 Derogado.
 
@@ -2167,21 +2167,21 @@ No se requerirá licencia para el expendio en envase cerrado, de bebidas alcohó
 
 Lo dispuesto en el artículo anterior rige además para el expendio, en envase abierto, en clubes deportivos y recreativos, casinos y círculos sociales con servicio exclusivo a socios.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; 17 DE JULIO DE 2015*
-
 #### CAPÍTULO III BIS · DE LA PROHIBICIÓN DE VENTA DE BEBIDAS ALCOHÓLICAS A MENORES DE EDAD
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; 17 DE JULIO DE 2015*
 
 ###### Artículo 177 Bis.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 Se prohíbe el expendio y venta de bebidas alcohólicas a menores de edad en cualquier establecimiento.
 
 El establecimiento que incumpla lo señalado en el párrafo anterior se hará acreedor a la revocación de la licencia para la venta de bebidas alcohólicas o, en su caso, a la clausura definitiva.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Ter.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 Es obligación de quien expenda o venda bebidas alcohólicas cerciorarse, en cada ocasión, que el comprador cuente con la mayoría de edad, comprobándolo a través de una identificación oficial.
 
@@ -2191,47 +2191,47 @@ Asimismo, el establecimiento deberá contar en su exterior con un letrero visibl
 
 La omisión de cualquiera de los requisitos señalados en el presente artículo traerá como consecuencia la imposición de una multa que no podrá ser menor a 100 veces la Unidad de Medida y Actualización, ni mayor a 200 veces la Unidad de Medida y Actualización vigente.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Quater.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 Para los efectos de este Capítulo en materia de imposición de sanciones, la Secretaría de Salud, por conducto del Organismo Público Descentralizado Servicios de Salud de Veracruz, fundará y motivará su resolución, realizará el proceso respetando la garantía de audiencia y calificará la sanción correspondiente atendiendo a la gravedad de la infracción.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 177 Quinquies.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 El individuo que venda bebidas alcohólicas a menores de edad en un establecimiento, o que las suministre o provea para su consumo dentro o fuera del mismo, se hará acreedor a la imposición de una multa que no podrá ser menor a 300 veces la Unidad de Medida y Actualización, ni mayor a 600 veces la Unidad de Medida y Actualización vigente.
 
 Lo anterior, con independencia de las responsabilidades civiles o penales a que haya lugar.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Sexies.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 Se prohíbe la venta de bebidas alcohólicas para el consumo inmediato del público en una proximidad menor a los trescientos metros de escuelas; centros deportivos; cuarteles; parques y otros lugares de reunión de niñas, niños y adolescentes; templos e iglesias; así como hospitales y clínicas.
 
 Quien otorgue una licencia de venta de bebidas alcohólicas a un establecimiento, en contravención a lo dispuesto en el presente artículo, será sancionado en términos de la Ley de Responsabilidades de los Servidores Públicos para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave o, en su caso, de la Ley Orgánica del Municipio Libre.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Septies.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 La Secretaría de Salud del Estado, por conducto del Organismo Público Descentralizado Servicios de Salud de Veracruz, en coordinación con los ayuntamientos, deberá promover acciones para la prevención, reducción y tratamiento del consumo nocivo de bebidas alcohólicas; así como ejercer un efectivo control sanitario.
 
 Para efectos del presente Capítulo, se entenderá por control sanitario, al conjunto de acciones que implemente la Secretaría de Salud del Estado, por conducto del Organismo Público Descentralizado Servicios de Salud de Veracruz, con el objeto de verificar el cumplimiento del presente Capítulo, fijar las medidas de seguridad y aplicar las sanciones correspondientes.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Octies.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 La Secretaría de Salud del Estado, por conducto del Organismo Público Descentralizado Servicios de Salud de Veracruz, deberá establecer el día o los días obligatorios en que se prohíba la venta de bebidas alcohólicas al público.
 
 Dicha autoridad sanitaria deberá hacerlo del conocimiento público cuando menos con 36 horas de anticipación al día o días de la prohibición.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Nonies.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 El Gobierno del Estado promoverá con la Federación, así como con los Ayuntamientos que integran la entidad, la celebración de acuerdos en materia de prevención del alcoholismo y corrupción por consumo de alcohol en menores de edad, entre cuyas acciones prioritarias deberán considerarse:
 
@@ -2299,9 +2299,9 @@ X. Responsabilidades y sanciones a quienes permitan la entrada a menores de edad
 
 XI. Autoridades competentes para verificar y, en su caso, sancionar las conductas infractoras y delictivas a que hace referencia este Capítulo.
 
-*ADICIONADO, G.O. 20 DE JULIO DE 2015*
-
 ###### Artículo 177 Decies.
+
+*ADICIONADO, G.O. 20 DE JULIO DE 2015*
 
 Los ayuntamientos instrumentarán, en coordinación con los propietarios de establecimientos, campañas de información sobre los riesgos relacionados con el consumo excesivo de bebidas alcohólicas y con la conducción de vehículos automotores bajo los influjos de éstas.
 
@@ -2485,9 +2485,9 @@ Para el funcionamiento de servicios de incineración de cadáveres y funerarios,
 
 El funcionamiento de los panteones y agencias funerarias, estará sujeto a esta Ley y demás disposiciones aplicables.
 
-*ADICIONADO, G.O. 27 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 219 Bis.
+
+*ADICIONADO, G.O. 27 DE ABRIL DE 2015*
 
 Para el debido control de los panteones establecidos en el territorio estatal, la Secretaría llevará un Registro Público Estatal de Panteones, el cual contendrá la información que anualmente le remitan los Ayuntamientos de la Entidad.
 
@@ -2987,27 +2987,27 @@ III.- Las condiciones socio-económicas del infractor; y
 
 IV.- La calidad de reincidente del infractor.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTÍCULO 296.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Se sancionará con multa equivalente hasta de veinte veces la Unidad de Medida y Actualización vigente, la violación de las disposiciones contenidas en los artículos 51, 52, 77, 92, 94, 113, 114, 115, 127, 167, 254, 268, 269 y 270, de esta Ley.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTÍCULO 297.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Se sancionará con multa equivalente de diez hasta cien veces la Unidad de Medida y Actualización vigente, la violación de las disposiciones contenidas en los artículos 105, 117, 123, 166, 251, 253 y 277, de esta Ley.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Se sancionará con multa equivalente de cincuenta a quinientas veces la Unidad de Medida y Actualización vigente, la violación de las disposiciones contenidas en los artículos 90, 91 y 106 de esta Ley.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### ARTÍCULO 299.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Las infracciones no previstas en este capítulo serán sancionadas con multa equivalente hasta por quinientas veces la Unidad de Medida y Actualización vigente, atendiendo las reglas de calificación que se establecen en el artículo 295 de esta Ley
 
@@ -3203,203 +3203,203 @@ Cuando el presunto infractor impugnare los actos de la autoridad sanitaria compe
 
 Los interesados podrán hacer valer la prescripción, por la vía de excepción. La autoridad deberá declararla de oficio.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
-
 ### TÍTULO DECIMOQUINTO · DEL SISTEMA DE PROTECCIÓN SOCIAL EN SALUD
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 #### CAPITULO I · Disposiciones Generales
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 330.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 331.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 332.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 333.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 334.
 
-Se deroga
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga
 
 #### CAPITULO II · De los Beneficiarios del Sistema de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 335.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 336.
 
-Se deroga.
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga.
 
 #### CAPITULO III · De las Aportaciones para el Sistema de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 337.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 338.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 339.
 
-Se deroga
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga
 
 #### CAPITULO IV · De las Cuotas Familiares
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 340.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 341.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 342.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 343.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 344.
 
-Se deroga.
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga.
 
 #### CAPITULO V · De la Transparencia, Control y Supervisión del Manejo de los Recursos del Sistema de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 345.
 
-Derogado.
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Derogado.
 
 ###### Artículo 346.
 
-Se deroga
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga
 
 #### CAPITULO VI · Del Régimen del Sistema Estatal de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 347.
 
-Se deroga.
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga.
 
 #### CAPITULO VII · Derechos y Obligaciones de los Beneficiarios
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 348.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 349.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 350.
 
-Se deroga
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga
 
 #### CAPITULO VIII · Causas de Suspensión y Cancelación en el Sistema de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 351.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 352.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 353.
 
-Se deroga
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
+Se deroga
 
 #### CAPITULO IX · Del Consejo Estatal del Régimen de Protección Social en Salud
 
-*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2005*
 
 ###### Artículo 354.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
+
+Se deroga
 
 ###### Artículo 355.
 
-Se deroga
-
 *DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
+Se deroga
+
 ###### Artículo 356.
+
+*DEROGADO, G.O. 4 DE FEBRERO DE 2020*
 
 Se deroga
 
@@ -3413,21 +3413,21 @@ Para lo anterior, las instituciones públicas o laboratorios clínicos privados,
 
 La Secretaría de Salud de Veracruz deberá expedir convocatoria pública para que las instituciones públicas de salud y laboratorios clínicos privados que estén interesados en obtener el certificado puedan realizar el procedimiento correspondiente. La Secretaría de Salud deberá hacer públicos en los portales de internet las instituciones públicas y laboratorios clínicos privados que cuenten con dicha certificación.
 
-*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 21 DE DICIEMBRE DE 2017*
-
 ### TÍTULO DÉCIMO SEXTO · DE LA DONACIÓN Y TRASPLANTES DE ÓRGANOS, TEJIDOS Y CÉLULAS
+
+*ADICIONADO, CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 21 DE DICIEMBRE DE 2017*
 
 #### CAPÍTULO ÚNICO
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 357.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La donación y trasplante de órganos, tejidos y células de seres humanos con fines terapéuticos, se sujetará a lo dispuesto en la Ley General de Salud, sus disposiciones reglamentarias, las normas oficiales mexicanas en la materia, así como en los lineamientos que emitan organismos internacionales y demás ordenamientos jurídicos aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 358.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Para efectos de este Título, se estará a las definiciones que se desprenden de los artículos 314 y 343 de la Ley General de Salud, así como a las siguientes:
 
@@ -3435,17 +3435,17 @@ I. Centro Estatal de Trasplantes: El Centro Estatal de Trasplantes de Órganos, 
 
 II. Comité Interno de Trasplantes: El órgano interdisciplinario integrado con personal de la salud especializado de cada establecimiento de salud autorizado para realizar trasplantes.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 359.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado, a través del Centro Estatal de Trasplantes, concurrirá con las autoridades federales en la materia, a efecto de coadyuvar en los objetivos del Subsistema Nacional de Donación y Trasplantes, así como en las diversas acciones y actividades que las mismas determinen en sus programas.
 
 Asimismo, las autoridades sanitarias estatales procurarán el apoyo y la coordinación con el Centro Nacional de Trasplantes, los Centros de Trasplantes de las demás entidades federativas, las instituciones de educación superior a través de sus escuelas y facultades de medicina, los colegios y las academias legalmente reconocidos de medicina, cirugía y ciencias y las instituciones de salud públicas, sociales y privadas con autorización legal y capacidad técnica para realizar, conforme a los procedimientos jurídicos y protocolos médicos aplicables, la disposición de órganos y tejidos con fines terapéuticos.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 360.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 El Centro Estatal de Trasplantes tiene las atribuciones siguientes:
 
@@ -3485,17 +3485,17 @@ XVII. Dar aviso a las instancias correspondientes cuando se detecten irregularid
 
 XVIII. Las demás disposiciones legales aplicables, así como las órdenes y acuerdos delegatorios que expida el director general de Servicios de Salud de Veracruz.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 361.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La Secretaría de Salud Estatal y el Centro Estatal de Trasplantes se coordinarán con las autoridades competentes, para la realización de actividades educativas, de investigación y de difusión para el fomento de una cultura de donación, procuración y trasplantes de órganos, tejidos y células.
 
 Se considerará de interés público promover la cultura de la donación de órganos, tejidos y células.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 362.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 El Gobierno del Estado, a través del Centro Estatal de Trasplantes, garantizará mecanismos eficaces para:
 
@@ -3505,21 +3505,21 @@ II. Promover que los establecimientos en los que se realice la procuración y tr
 
 Las autoridades estatales que intervengan en los diversos procedimientos de la disposición de órganos y tejidos de seres humanos con fines terapéuticos actuarán con la debida diligencia que ameritan estos casos y auxiliarán en el ágil desahogo de los trámites que por ley deben cubrirse.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 363.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Corresponde a la Secretaría de Salud del Estado, a través del Centro Estatal de Trasplantes y de los establecimientos de salud autorizados para obtener órganos, tejidos y células con fines de trasplantes, intervenir en el proceso de procuración y donación de órganos, tejidos y células, en los términos previstos en la Ley General de Salud, su reglamento en materia de trasplantes y demás disposiciones aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 364.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Al ser advertida en el proceso de donación, procuración, asignación y trasplante de órganos, tejidos y células, de cualquier irregularidad, deberá darse aviso al Centro Estatal de Trasplantes para que éste lleve a cabo las acciones procedentes.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 365.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La Secretaría de Salud Estatal y el Centro Estatal de Trasplantes, en el ámbito de sus respectivas competencias, harán constar el mérito y altruismo del donador y de su familia, que los reconozca como benefactores de la sociedad.
 

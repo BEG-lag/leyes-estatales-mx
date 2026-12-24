@@ -41,15 +41,15 @@ Si la ley, reglamento, circular o disposición de observancia general, fija el d
 
 La ley sólo queda abrogada o derogada por otra posterior que así lo declare expresamente, o que contenga disposiciones total o parcialmente incompatibles con la ley anterior.
 
-*REFORMADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 5°.
+
+*REFORMADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 Las leyes veracruzanas y las federales en su caso, se aplican a todos los habitantes del Estado, ya sena mexicanos o extranjeros, así como a los actos y hechos ocurridos en su territorio o jurisdicción y también aquellos que se sometan a dichas leyes, salvo cuando éstas contemplen la aplicación de un derecho extranjero y salvo, además lo previsto en los Tratados y Convenciones de que México sea parte.
 
-*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 5° A.
+
+*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 La Determinación del derecho aplicable se hará conforme a las reglas siguientes:
 
@@ -63,9 +63,9 @@ IV. La forma de los actos jurídicos se regirán por el derecho del lugar en que
 
 V. Salvo lo previsto en los artículos anteriores, los efectos jurídicos de los actos y contratos celebrados fuera del Estado, que deban ser ejecutados en el territorio de éste, se regirán por las disposiciones del presente Código y demás leyes veracruzanas, y por las federales en su caso, salvo que las partes hubieran designado válidamente la aplicabilidad de otro derecho. Lo dispuesto en el presente artículo se observará cuando resulte aplicable el derecho de otra entidad de la Federación.
 
-*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 5° B.
+
+*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 En la aplicación del derecho extranjero se observará, lo siguiente:
 
@@ -81,9 +81,9 @@ V. Cuando diversos aspectos de una misma relación jurídica estén regulados po
 
 Lo dispuesto en el presente artículo se observará cuando resultare aplicable el derecho de otra entidad de al Federación.
 
-*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 5° C.
+
+*ADICIONADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 No se aplicará el derecho extranjero:
 
@@ -91,21 +91,21 @@ I. Cuando artificiosamente se hayan evadido principios fundamentales del derecho
 
 II. Cuando las disposiciones del derecho extranjero o el resultado de su aplicación sean contarios a principios o instituciones fundamentales del orden jurídico público mexicano.
 
-*DEROGADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 6°.
 
-Derogado.
-
 *DEROGADO, G.O. 05 DE SEPTIEMBRE DE 2007*
+
+Derogado.
 
 ###### ARTICULO 7°.
 
-Derogado.
-
 *DEROGADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
+Derogado.
+
 ###### ARTICULO 8°.
+
+*DEROGADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 Derogado.
 
@@ -121,9 +121,9 @@ Las leyes que establecen excepciones a las reglas generales, no son aplicables a
 
 Contra la observancia de la ley, no puede alegarse desuso, costumbre o práctica en contrario.
 
-*REFORMADO, G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### ARTICULO 12.
+
+*REFORMADO, G.O. 05 DE SEPTIEMBRE DE 2007*
 
 El que funde su derecho en leyes de otra entidad federativa o país, únicamente queda obligado a probar su aplicabilidad al caso concreto.
 
@@ -131,9 +131,9 @@ El que funde su derecho en leyes de otra entidad federativa o país, únicamente
 
 El silencio, obscuridad o insuficiencia de la ley, no autoriza a los jueces o tribunales para dejar de resolver una controversia.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 14.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Las controversias judiciales del orden civil y familiar deberán resolverse conforme a la Constitución Política de los Estados Unidos Mexicanos y los Convenios Internacionales que forman parte del Derecho Mexicano, siguiendo el mandato del Artículo 1 Constitucional de actuar favoreciendo en todo tiempo a las personas la protección más amplia.
 
@@ -309,15 +309,15 @@ Toda persona física o moral tiene derecho exclusivo al uso del nombre que le co
 
 El nombre de las personas físicas se formará con sujeción a las reglas que se contienen en los artículos siguientes.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 47.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Las hijas e hijos de matrimonio llevarán el nombre o nombres propios que les impongan su madre o su padre, seguidos de sus apellidos en el orden en que éstos decidan.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 48.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Las hijas e hijos nacidos fuera de matrimonio llevarán el nombre o nombres que les impongan quien o quienes hagan el reconocimiento, seguidos del primer apellido de la madre y el del padre en el orden que éstos acuerden.
 
@@ -335,9 +335,9 @@ I.-Si al tiempo de la adopción el hijo usare ya el nombre que le corresponda co
 
 II.-Si al tiempo de la adopción el adoptado no usare nombre, éste se formará con el nombre o nombres propios que le imponga el adoptante, seguidos del apellido de éste.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 51.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga
 
@@ -345,21 +345,21 @@ Se deroga
 
 Los expósitos llevarán el nombre y apellido que les impongan libremente las personas bajo cuya tutela los coloca la ley; pero si el nombre que resultare fuere igual al que tenga derecho a usar otra persona, conforme a las reglas contenidas en los artículos que anteceden, esta persona, si además resintiere perjuicio en ello, podrá ocurrir a la autoridad judicial, para que se cambie el nombre impuesto al expósito. Esta acción durará seis meses a partir de la fecha en que el actor tenga noticia del hecho; y si la acción prosperare el expósito llevará el nombre y apellido que designe el Juez.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 53.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTICULO 54.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
+Se deroga
+
 ###### ARTICULO 55.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga
 
@@ -407,9 +407,9 @@ El cambio de nombre no libera ni exime de las obligaciones o responsabilidades c
 
 A toda solicitud de retención o cambio de nombre se le dará publicidad en la "Gaceta Oficial" del Estado y en otro periódico de tanta o mayor circulación en el lugar del domicilio del solicitante o en la población del Estado más inmediata en donde lo haya.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 65.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Ejecutoriada la sentencia que ordene la retención o cambio de nombre, se expedirá una copia certificada de la parte resolutiva al Encargado del Registro Civil que corresponda, para que levante el acta y proceda en los términos del artículo 676, respecto del acta de nacimiento, de matrimonio o de cualquier otra especie que afecte o haya determinado la composición del nombre de que se trate. La resolución será publicada en los términos del artículo anterior.
 
@@ -425,15 +425,15 @@ En los juicios o controversias en que se verse cambio de nombre, será oído el 
 
 El cambio o retención de nombre de las personas morales se llevará a cabo de acuerdo con las disposiciones que anteceden, y con sus estatutos y escrituras de constitución. La solicitud de cambio o retención, o sentencia que lo afecte, será inscrita en el Registro o Registros Públicos en que esté inscrita la persona moral de que se trate.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 69.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Las Oficinas del Registro Público a las que corresponda inscribir la constitución o modificación de las sociedades o personas morales, llevarán un libro en el que se registrarán las resoluciones que afecten el nombre de éstas, debiendo además, correr nota al margen de la inscripción donde consta el registro de la constitución o modificación. La inscripción servirá de norma para resolver todas las controversias que se susciten sobre prelación en el derecho a usar un nombre controvertido.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 70.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Es libre el derecho de toda persona física para adoptar y usar exclusivamente seudónimos, anagramas o lemas; pero nadie podrá tener más de uno a la vez. No es necesario el registro de éstos y en las controversias de prelación y demás que sobre el uso exclusivo de aquéllos se susciten, se atenderá a quien primero lo haya utilizado.
 
@@ -441,9 +441,9 @@ Es libre el derecho de toda persona física para adoptar y usar exclusivamente s
 
 El cambio o retención de nombre trascenderá a los descendientes menores de edad, cuando incluya cambio del apellido, y solo para el efecto de modificar éste, salvo siempre el derecho de los afectados para intentar por su parte, llegados a la mayor de edad, el cambio de su nombre en los términos de este Capítulo.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 72.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La adopción de un seudónimo, anagrama o lema, impone a quien lo hace la obligación de conservarlo.
 
@@ -455,15 +455,15 @@ Es imprescriptible el derecho a usar nombre, seudónimo, anagrama o lema.
 
 La adopción y uso de nombre, seudónimo, anagrama o lema, así como el cambio de los mismos, fuera de las reglas establecidas en este Título, constituye civilmente responsables a quienes infrinjan las disposiciones relativas por los daños o perjuicios que causen a tercero, sin menoscabo de las penas en que incurran conforme al Código Penal, por los delitos que a la vez resultaren cometidos.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 10 DE JUNIO DE 2020*
-
 ### TITULO CUARTO · Del Matrimonio, del Concubinato, el Divorcio y la forma de Extinción del Matrimonio
+
+*REFORMADA SU DENOMINACIÓN, G.O. 10 DE JUNIO DE 2020*
 
 #### CAPITULO I · Disposiciones generales
 
-*REFORMADO, G.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 75.
+
+*REFORMADO, G.O. 13 DE JUNIO DE 2022*
 
 El matrimonio es la unión de dos personas a través de un contrato civil que, en ejercicio de su voluntad, deciden compartir un proyecto de vida conjunto, a partir de una relación afectiva con ánimo de permanencia, cooperación y apoyo mutuo y sin impedimento legal alguno.
 
@@ -471,9 +471,9 @@ El matrimonio es la unión de dos personas a través de un contrato civil que, e
 
 El matrimonio debe celebrarse ante los funcionarios que establece la ley y con las formalidades que ella exige.
 
-*REFORMADO, G.O. 13 DE JUNIO DE 2022*
-
 ###### ARTICULO 77.
+
+*REFORMADO, G.O. 13 DE JUNIO DE 2022*
 
 Cualquier condición contraria a los fines esenciales de apoyo, cooperación, respeto, convivencia, igualdad y asistencia mutua que se deben los cónyuges, se tendrá por no puesta.
 
@@ -487,81 +487,81 @@ La ley no reconoce esponsales de futuro.
 
 En ningún caso podrá ser compelido nadie a contraer matrimonio, ni será válida la estipulación que se celebre estableciendo pena alguna por no cumplir la promesa del mismo.
 
-*DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
-
 #### CAPITULO II · De la promesa de matrimonio
 
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
 
 ###### ARTICULO 80.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
+
+Se deroga.
 
 ###### ARTICULO 81.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
+
+Se deroga.
 
 ###### ARTICULO 82.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
+
+Se deroga.
 
 ###### ARTICULO 83.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
+
+Se deroga.
 
 ###### ARTICULO 84.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
 
+Se deroga.
+
 ###### ARTICULO 85.
+
+*DEROGADO, G.O. 28 DE SEPTIEMBRE DE 2010*
 
 Se deroga.
 
 #### CAPITULO III A · De los requisitos para contraer matrimonio
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 86.
+
+*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
 
 No pueden contraer matrimonio el hombre y la mujer antes de cumplir dieciocho años.
 
-*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 87.
 
-Se deroga
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
+
+Se deroga
 
 ###### ARTICULO 88.
 
-Se deroga
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
+
+Se deroga
 
 ###### ARTICULO 89.
 
-Se deroga
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
+
+Se deroga
 
 ###### ARTICULO 90.
 
-Se deroga
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
+Se deroga
+
 ###### ARTICULO 91.
+
+*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga
 
@@ -613,15 +613,15 @@ Se deroga
 
 Se deroga
 
-*REFORMADO G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 93.
+
+*REFORMADO G.O. 28 DE JUNIO DE 2012*
 
 Bajo el régimen de adopción, el adoptante no puede contraer matrimonio con el adoptado o sus descendientes y este impedimento se extiende sin limitación de grado en línea recta ascendente y descendente. En línea colateral, se extiende hasta el tercer grado, salvo dispensa.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 94.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga
 
@@ -635,17 +635,17 @@ Esta prohibición comprende también al curador y a los descendientes de éste y
 
 Si el matrimonio se celebrare en contravención de lo dispuesto en el artículo anterior, el juez nombrará inmediatamente un tutor interino que reciba los bienes y los administre mientras se obtiene la dispensa.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 97.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 El matrimonio celebrado fuera del Estado, y que sea válido con arreglo a las leyes del lugar en que se contrajo, surtirá sus efectos civiles en la entidad.
 
 #### CAPITULO III B · De los derechos y obligaciones que nacen del matrimonio
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 98.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Los cónyuges deberán guardarse respeto, están obligados a asistirse mutuamente y participar de manera igualitaria de las responsabilidades y obligaciones que se derivan; así como el disfrute de los bienes patrimoniales y no patrimoniales que pertenezcan al matrimonio, sin que exista discriminación alguna.
 
@@ -655,9 +655,9 @@ Toda persona tiene derecho a decidir de manera libre, responsable e informada so
 
 Los cónyuges vivirán juntos en el domicilio conyugal. Los Tribunales, con conocimiento de causa, podrán eximir de esta obligación a alguno de ellos cuando el otro traslade su domicilio a país extranjero, a no ser que lo haga en servicio público o social, o cuando se establezca en un lugar insalubre o indecoroso.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 100.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Los cónyuges contribuirán económicamente al sostenimiento del hogar, a su alimentación y a la de sus hijos, así como a la educación de éstos en los términos que la Ley establece, sin perjuicio de distribuirse la carga en la forma y proporción que acuerden para este efecto, según sus posibilidades.
 
@@ -665,15 +665,15 @@ Los derechos y obligaciones que nacen del matrimonio serán siempre iguales para
 
 Se reconocerá como aportación económica el trabajo que realicen en el hogar.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 101.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges y los hijos en materia de alimentos, tendrán derecho preferente sobre los ingresos y bienes de quien tenga a su cargo el sostenimiento económico de la familia y podrán demandar el aseguramiento de los bienes para hacer efectivos estos derechos.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 102.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges tendrán en el hogar autoridad y consideraciones iguales, por lo tanto de común acuerdo arreglarán todo lo relativo a la educación y establecimiento de los hijos y a la administración de los bienes que a éstos pertenezcan.
 
@@ -687,9 +687,9 @@ Los cónyuges concertarán entre si la mejor distribución del cuidado y atenci�
 
 Los cónyuges podrán desempeñar cualquier actividad excepto la que dañe la moral de la familia o la estructura de ésta. Cualquiera de ellos podrá oponerse a que el otro desempeñe alguna actividad de esa naturaleza, y, el Juez de lo Civil resolverá sobre la oposición.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 104.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges mayores de edad, tienen capacidad para administrar, contratar o disponer de sus bienes propios y ejercitar las acciones u oponer las excepciones que a ellos correspondan, sin que para tal objeto necesiten el consentimiento del otro cónyuge; salvo lo que se estipule en las capitulaciones matrimoniales sobre la administración de los bienes y en aquellos para lo que estén impedidos de acuerdo con la Ley.
 
@@ -705,9 +705,9 @@ Los cónyuges mayores de edad, tienen capacidad para administrar, contratar o di
 
 El contrato de compra-venta sólo puede celebrarse entre los cónyuges cuando el matrimonio esté sujeto al régimen de separación de bienes.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 108.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges, durante el matrimonio podrán ejercitar los derechos y acciones que tengan el uno en contra del otro; pero la prescripción entre ellos no corre mientras dura el matrimonio.
 
@@ -727,27 +727,27 @@ III.-Que se haya celebrado en contravención a lo dispuesto en los artículos 72
 
 La acción de nulidad que nace de error, sólo puede deducirse por el cónyuge engañado; pero si éste no denuncia el error inmediatamente que lo advierte, se tiene por ratificado el consentimiento y queda subsistente el matrimonio, a no ser que exista algún otro impedimento que lo anule.
 
-*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 111.
 
-Se deroga.
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
+
+Se deroga.
 
 ###### ARTICULO 112.
 
-Se deroga.
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
+
+Se deroga.
 
 ###### ARTICULO 113.
 
-Se deroga.
-
 *DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
+Se deroga.
+
 ###### ARTICULO 114.
+
+*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga.
 
@@ -759,9 +759,9 @@ El parentesco de consanguinidad no dispensado anula el matrimonio, pero si despu
 
 La acción que nace de esta clase de nulidad y la que dimana del parentesco de afinidad en línea recta, pueden ejercitarse por cualquiera de los cónyuges, por sus ascendientes y por el Ministerio Público.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 117.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga
 
@@ -789,9 +789,9 @@ La acción que nace de estas causas de nulidad sólo puede deducirse por el cón
 
 La nulidad que se funde en alguna de las causas expresadas en la fracción VIII del artículo 92, sólo puede ser pedida por los cónyuges, dentro del término de sesenta días contados desde que se celebró el matrimonio.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 121.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga.
 
@@ -811,9 +811,9 @@ No se admitirá demanda de nulidad por falta de solemnidades en el acta de matri
 
 El derecho para demandar la nulidad del matrimonio corresponde a quienes la ley lo concede expresamente, y no es transmisible por herencia ni de cualquiera otra manera. Sin embargo, los herederos podrán continuar la demanda de nulidad entablada por aquel a quien heredan.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 126.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Ejecutoriada la sentencia que declare la nulidad, el Tribunal, de oficio, enviará copia certificada de ella al Encargado del Registro Civil ante quien se celebró el matrimonio, para que haga la anotación en la forma respectiva y forme el apéndice correspondiente.
 
@@ -839,9 +839,9 @@ Si ha habido mala fe de parte de ambos consortes, el matrimonio produce efectos 
 
 La buena fe se presume; para destruir esta presunción se requiere prueba plena.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 132.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Si la demanda de nulidad fuere entablada por uno sólo de los cónyuges, desde luego se dictarán las medidas provisionales que establece el artículo 144.
 
@@ -873,27 +873,27 @@ IV.-Si los dos cónyuges procedieran de mala fe, las donaciones que se hayan hec
 
 Si al declararse la nulidad del matrimonio la mujer estuviere encinta, se tomarán las precauciones a que se refiere el Capítulo I del Título Quinto del Libro Tercero.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 138.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Es ilícito, pero no nulo el matrimonio cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa, cuando ésta no se ha otorgado en la forma que requiere el artículo 95.
 
 Los que autoricen esos matrimonios, incurrirán en las penas que señale el Código de la materia.
 
-*ADICIONADO, CAPÍTULO IV A; G.O. 10 DE JUNIO DE 2020*
-
 #### CAPÍTULO IV A · Del Concubinato
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
+*ADICIONADO, CAPÍTULO IV A; G.O. 10 DE JUNIO DE 2020*
 
 ###### ARTÍCULO 139.
 
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
+
 El concubinato es la unión de hecho entre dos personas, sin que exista un contrato entre ellos, ambos se encuentren libres de matrimonio, que deciden compartir la vida para apoyarse mutuamente.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 139 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Los concubinos tienen derechos y obligaciones recíprocos, siempre que, hayan vivido en común en forma constante y permanente por un periodo mínimo de tres años, que precedan inmediatamente a la generación de derechos y obligaciones a los que alude este capítulo.
 
@@ -901,21 +901,21 @@ No es necesario el transcurso del periodo mencionado cuando, reunidos los demás
 
 Si con una misma persona se establecen varias uniones del tipo antes descrito, en ninguna se reputará concubinato. Quien haya actuado de buena fe podrá demandar del otro, una indemnización por daños y perjuicios.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 139 TER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Regirán al concubinato todos los derechos y obligaciones inherentes al matrimonio, en lo que le fueren aplicables.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 139 QUATER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 El concubinato genera derechos alimentarios y sucesorios, independientemente de los demás derechos y obligaciones reconocidos en este Código o en otras leyes.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 139 QUINQUIES.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Al cesar la convivencia, quien se encuentre en desequilibrio económico, tendrá derecho a una pensión compensatoria. Esta prestación durará hasta que este desequilibrio se haya resarcido. No podrá reclamar alimentos quien haya demostrado ingratitud.
 
@@ -925,17 +925,17 @@ Al cesar la convivencia, quien se encuentre en desequilibrio económico, tendrá
 
 El divorcio disuelve el vínculo del matrimonio y deja a los cónyuges en aptitud de contraer otro.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 141.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El divorcio podrá solicitarse por uno o ambos cónyuges cuando cualquiera de ellos lo reclame ante la autoridad judicial, manifestando su voluntad de no querer continuar con el matrimonio, sin que se requiera señalar la causa por la cual se solicita.
 
 El divorcio incausado se tramitará en la vía sumaria prevista en el Código de Procedimientos Civiles, atendiendo los principios de protección a las y los integrantes de la familia y el de celeridad.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 142.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El cónyuge que desee promover el juicio de divorcio incausado deberá acompañar a su solicitud la propuesta de convenio para regular las consecuencias inherentes a la disolución del vínculo matrimonial, debiendo contener los siguientes requisitos:
 
@@ -951,21 +951,21 @@ V. La manera de administrar los bienes de la sociedad conyugal durante el proced
 
 VI. En caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes deberá señalarse la compensación, cuyo monto no podrá exceder del cincuenta por ciento del valor de los bienes que hubieren adquirido, a que tendrá derecho el cónyuge que, durante el matrimonio, se haya dedicado preponderantemente al desempeño del trabajo del hogar y, en su caso, al cuidado de las hijas e hijos.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 142 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 El órgano jurisdiccional suplirá cualquier deficiencia que implique una desventaja para cualquiera de las partes en el convenio propuesto.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 143.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El divorcio incausado se decretará aun cuando exista o no acuerdo entre las partes, o éste sea parcial. El órgano jurisdiccional decretará el divorcio mediante sentencia definitiva, independientemente de que los cónyuges lleguen a un acuerdo respecto del convenio señalado en el artículo 142; en caso de no lograrse el acuerdo de referencia, se dejará a salvo el derecho de los cónyuges para que lo hagan valer en la vía incidental, por lo que concierne a la materia del convenio.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 144.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Desde que se solicita la nulidad del matrimonio o el divorcio incausado, y mientras dure el procedimiento se dictarán las medidas provisionales pertinentes, según corresponda y de acuerdo con las disposiciones siguientes:
 
@@ -1021,9 +1021,9 @@ IX. Establecer la pensión compensatoria al cónyuge que la requiera; y
 
 X. Las demás que consideren necesarias.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 145.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Una vez decretado el divorcio, el órgano jurisdiccional fijará en definitiva la situación de las hijas e hijos, para lo cual se deberá resolver en ésta todo lo relativo a los derechos y obligaciones inherentes a la patria potestad, su pérdida, suspensión o limitación según el caso y en especial a la custodia y al cuidado de las hijas e hijos.
 
@@ -1055,115 +1055,115 @@ La sentencia de divorcio deberá establecer la reparación del daño en caso de 
 
 El órgano jurisdiccional resolverá sobre la compensación de bienes a que haya lugar que prevé el artículo 142 fracción VI, atendiendo a las circunstancias especiales de cada caso.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 146.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Antes de que se provea definitivamente sobre la patria potestad o tutela de las hijas o los hijos, a petición de la madre o el padre podrán acordar los tribunales cualquiera providencia que se considere benéfica a los menores, propuesta por los abuelos, tíos o hermanos mayores.
 
 El órgano jurisdiccional podrá modificar esta decisión con base en lo dispuesto en los artículos 351, 352 y 777.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 147.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Los padres, aunque pierdan la patria potestad, quedan sujetos a todas las obligaciones que tienen para con sus hijos.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 148.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 En caso de divorcio, el órgano jurisdiccional tomando en cuenta el desequilibrio económico que pueda presentarse entre los cónyuges al momento de disolverse el vínculo matrimonial, determinará una pensión alimenticia, compensatoria o ambas a favor de la parte que hubiera quedado en desventaja.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 149.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Los cónyuges que deseen divorciarse por mutuo consentimiento vía judicial, cuando tengan hijas o hijos menores de edad, sean acreedores alimentarios o no hayan liquidado la sociedad conyugal, deberán acompañar a su solicitud la propuesta de convenio para regular las consecuencias inherentes a la disolución del vínculo matrimonial, cumpliendo con los requisitos establecidos en el artículo 142.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 150.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 En el divorcio por mutuo consentimiento, aprobado el convenio, el órgano jurisdiccional emitirá la sentencia correspondiente con la cual concluirá el juicio de divorcio, ordenando se comunique esta resolución al encargado del Registro Civil.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 151.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Procede el divorcio administrativo cuando ambos cónyuges convengan en divorciarse, hayan liquidado la sociedad conyugal de bienes; la cónyuge no esté embarazada, no tengan descendencia en común o teniéndola sean mayores de edad y no requieran alimentos, ni tampoco los necesite alguno de los cónyuges.
 
 La persona encargada del Registro Civil, previa identificación de la y el cónyuge y ratificando en el mismo acto la solicitud de divorcio, levantará un acta en la que declarará el divorcio y hará la anotación correspondiente en la del matrimonio. Si se comprueba que no cumplen con los supuestos exigidos, el divorcio así obtenido no producirá efectos, independientemente de las sanciones previstas en las leyes.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 152.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El divorcio en cualquiera de las formas establecidas en este Código podrá solicitarse ante el órgano jurisdiccional, o en su caso ante el encargado del Registro Civil, en cualquier momento.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 153.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 154.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 155.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 156.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 157.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 158.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 159.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 160.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 161.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
+
+Se deroga
 
 ###### ARTÍCULO 162.
 
-Se deroga
-
 *DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
+Se deroga
+
 ###### ARTÍCULO 163.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga
 
@@ -1171,9 +1171,9 @@ Se deroga
 
 La muerte de uno de los cónyuges pone fin al juicio de divorcio, y los herederos del muerto tienen los mismos derechos y obligaciones que tendrían si no hubiera existido dicho juicio.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### ARTICULO 165.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
 
 Ejecutoriada una sentencia de divorcio, el Juez de Primera Instancia remitirá copia de ella al Oficial del Registro Civil ante quien se celebró el matrimonio, para que levante el acta correspondiente.
 
@@ -1189,15 +1189,15 @@ El matrimonio debe celebrarse bajo el régimen de sociedad conyugal, o bajo el d
 
 Las capitulaciones matrimoniales son los pactos que los esposos celebran para constituir la sociedad conyugal o la separación de bienes y reglamentar la administración de éstos en uno y en otro caso.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 168.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Las capitulaciones matrimoniales pueden otorgarse antes de la celebración del matrimonio o durante él, y pueden comprender no solamente los bienes de que sean dueños los esposos en el momento de hacer el pacto, sino también los que adquieren después. El cambio de un régimen por el otro durante el matrimonio deberá ser sancionado por autoridad judicial o notario público e inscrito en el Registro Público de la Propiedad.
 
-*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 169.
+
+*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga.
 
@@ -1211,9 +1211,9 @@ Son nulos los pactos que los esposos hicieren contra las leyes o los naturales f
 
 La sociedad conyugal se regirá por las capitulaciones matrimoniales que la constituyan, y en lo que no estuviere expresamente estipulado, por las disposiciones relativas al contrato de sociedad. A falta de capitulaciones, en el caso de presunción legal de la sociedad conyugal a que se refiere la parte final del artículo 166, ésta se regirá por los preceptos relativos de la sociedad o la copropiedad, en cuanto le sean aplicables, y en tanto los cónyuges no otorgan capitulaciones que fijen en definitiva y a su arbitrio el régimen de sociedad o el de separación de bienes.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 172.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 La sociedad conyugal nace al celebrarse el matrimonio o durante él y comprenderá los bienes que adquieran los cónyuges a partir de la celebración del matrimonio y los adquiridos con anterioridad, si se aportan expresamente a ella.
 
@@ -1227,9 +1227,9 @@ Las capitulaciones matrimoniales en que se constituya la sociedad conyugal, cons
 
 En este caso, la alteración que se haga de las capitulaciones deberán también otorgarse en escritura pública, haciendo la respectiva anotación en el Protocolo en que se otorgaron las primitivas capitulaciones, y en la inscripción del Registro Público de la Propiedad. Sin llenar estos requisitos, las alteraciones no producirán efectos contra tercero.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 175.
+
+*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
 
 La sociedad conyugal puede terminar antes de que se disuelva el matrimonio si así lo convienen los esposos.
 
@@ -1279,9 +1279,9 @@ Todo pacto que importe cesión de una parte de los bienes propios de cada cónyu
 
 No pueden renunciarse anticipadamente las ganancias que resulten de la sociedad conyugal; pero disuelto el matrimonio o establecida la separación de bienes, pueden los cónyuges renunciar a las ganancias que les correspondan.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 182.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El dominio de los bienes y la titularidad de los derechos adquiridos de tercero simultáneamente por ambos cónyuges, son comunes y no podrán ser objeto de división mientras subsista la sociedad. Tampoco estos bienes o derechos podrá enajenarlos ninguno de los cónyuges sin la intervención del otro.
 
@@ -1343,9 +1343,9 @@ Puede haber separación de bienes en virtud de capitulaciones anteriores al matr
 
 La separación de bienes puede ser absoluta o parcial. En el segundo caso, los bienes que no estén comprendidos en las capitulaciones de separación, serán objeto de la sociedad conyugal que deben constituir los esposos.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 197.
+
+*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
 
 Durante el matrimonio la separación de bienes podrá terminar para ser substituida por la sociedad conyugal.
 
@@ -1373,21 +1373,21 @@ Serán también propios de cada uno de los consortes los salarios, sueldos, emol
 
 Los bienes que los cónyuges adquieran en común por donación, herencia, legado, por cualquier otro titulo gratuito o por dón de la fortuna, entretanto se hace la división, serán administrados por ambos o por uno de ellos con acuerdo del otro; pero en este caso el que administre será considerado como mandatario.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 204.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges no se deberán retribución u honorario alguno por los servicios personales que se prestaren, o por los consejos y asistencia que se dieren; pero si uno de los consortes por causa de ausencia o impedimento del otro, originado por enfermedad, se encargare temporalmente de la administración de sus bienes, tendrá derecho a que se le retribuya por este servicio, en proporción a su importancia y al resultado que produjere.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 205.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los padres que ejerzan la patria potestad se dividirán entre sí, por partes iguales, la mitad del usufructo que la Ley les concede.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 206.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los cónyuges serán responsables mutuamente de los daños y perjuicios que se causen por dolo, culpa o negligencia.
 
@@ -1433,9 +1433,9 @@ Tampoco se revocarán por ingratitud, a no ser que el donante fuere un extraño,
 
 Las donaciones antenupciales son revocables y se entienden revocadas por el adulterio o el abandono injustificado del domicilio conyugal por parte del donatario, cuando el donante fuere el otro cónyuge.
 
-*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 217.
+
+*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga.
 
@@ -1461,9 +1461,9 @@ Las donaciones entre consortes pueden ser revocadas libremente y en todo tiempo 
 
 Estas donaciones no se anularán por la superveniencia de hijos, pero se reducirán cuando sean inoficiosas, en los mismos términos que las comunes.
 
-*REFORMADA SU DENOMINACION, G.O. 10 DE JUNIO DE 2020*
-
 ### TITULO SEXTO
+
+*REFORMADA SU DENOMINACION, G.O. 10 DE JUNIO DE 2020*
 
 *REFORMADA SU DENOMINACIÓN; G.O. 7 DE MARZO DE 2025*
 
@@ -1483,9 +1483,9 @@ El parentesco de consanguinidad es el que existe entre personas que descienden d
 
 El parentesco de afinidad es el que se contrae por el matrimonio, entre el varón y los parientes de la mujer, y entre la mujer y los parientes del varón.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 226.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El parentesco civil es el que nace de la adopción y existe entre el adoptado y el adoptante y los familiares consanguíneos de éste. También existirá parentesco civil con los descendientes del adoptado.
 
@@ -1509,35 +1509,35 @@ En la línea recta los grados se cuentan por el número de generaciones, o por e
 
 En la línea transversal los grados se cuentan por el número de generaciones, subiendo por una de las líneas y descendiendo por la otra; o por el número de personas que hay de uno a otro de los extremos que se consideran, excluyendo la del progenitor o tronco común.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 10 DE JUNIO DE 2020*
-
 #### CAPITULO II · De los Alimentos, Pensión Alimenticia y Pensión Compensatoria
+
+*REFORMADA SU DENOMINACIÓN; G.O. 10 DE JUNIO DE 2020*
 
 ###### ARTICULO 232.
 
 La obligación de dar alimentos es recíproca. El que los da tiene a su vez el derecho de pedirlos.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 233.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 Los cónyuges deben darse alimentos; la Ley determinará cuándo queda subsistente esta obligación en los casos de divorcio y otros que la misma Ley señale. Los concubinos están obligados, en igual forma, a darse alimentos si se satisfacen los requisitos señalados por el artículo 1568.
 
-*DEROGADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### Artículo 233 Bis.
+
+*DEROGADO, G.O. 10 DE JUNIO DE 2020*
 
 Se deroga
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 234.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El padre y la madre están obligados a dar alimentos a sus hijas e hijos. A falta o por imposibilidad debidamente probada del padre y de la madre, la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado, conforme a la capacidad económica de los mismos.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 234 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 En caso de controversia, el órgano jurisdiccional, de manera inmediata y sin dilaciones decretará los alimentos, sin mayor trámite que la solicitud de dicha prestación, siempre y cuando en ésta se expongan los hechos en que se funde y se acompañen las pruebas necesarias para corroborarlos en ese momento procesal. Además, vigilará y exigirá inmediato cumplimiento, utilizando las medidas de apremio previstas en el Código Civil para el otorgamiento de la pensión alimenticia.
 
@@ -1545,29 +1545,29 @@ En caso de controversia, el órgano jurisdiccional, de manera inmediata y sin di
 
 Los hijos están obligados a dar alimentos a los padres. A falta o por imposibilidad de los hijos, lo están los descendientes más próximos en grado.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 236.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 A falta o por imposibilidad de los ascendientes o descendientes, la obligación recae en los hermanos o hermanas.
 
 Faltando los parientes a que se refieren las disposiciones anteriores, tienen obligación de ministrar alimentos los parientes colaterales dentro del cuarto grado. A falta de cualquiera de éstos el Estado será deudor subsidiario en los términos de la legislación aplicable.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 237.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Las hermanas, los hermanos y parientes colaterales a que se refiere el artículo anterior, tienen la obligación de proporcionar alimentos a las y los menores de edad, personas con incapacidad legal y las y los parientes adultos mayores, hasta el cuarto grado.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 238.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 En la adopción, en la obligación de darse alimentos, se estará a lo dispuesto en los artículos 232, 234, 235 y 236 de este Código.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 239.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Se entiende por alimentos lo que provea sustento, habitación, vestido, asistencia médica, se incluirán los gastos de embarazo y parto en cuanto no estén cubiertos de otro modo; gastos de educación desde educación inicial hasta el nivel licenciatura o equivalente; recreación, transporte y otros, conforme a las posibilidades económicas y el capital que le pertenezca o posea quien ha de darlos. Se tomarán en cuenta las necesidades y el nivel de vida acostumbrado por la persona beneficiada, para su normal desarrollo físico y psíquico.
 
@@ -1583,29 +1583,29 @@ Por lo que hace a las personas mayores que carezcan de capacidad económica, ade
 
 El obligado a dar alimentos cumple la obligación asignando una pensión competente al acreedor alimentario, o incorporándolo a la familia. Si el acreedor se opone a ser incorporado, compete al juez, según las circunstancias, fijar la manera de ministrar los alimentos.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 241.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Cuando se trate de un cónyuge divorciado que reciba alimentos del otro, el deudor alimentista no podrá pedir que se incorpore a su familia para extinguir la obligación de proporcionarlos.
 
-*REFORMADO, G.O. 20 DE JUNIO DE 2019*
-
 ###### ARTICULO 242.
+
+*REFORMADO, G.O. 20 DE JUNIO DE 2019*
 
 Artículo 242. Los alimentos han de ser proporcionados a la posibilidad del que debe darlos y a la necesidad del que debe recibirlos. Determinados por convenio o sentencia, los alimentos tendrán un incremento automático mínimo equivalente al aumento porcentual del salario mínimo general diario que corresponda, salvo que el deudor alimentario demuestre que sus ingresos no aumentaron en igual proporción. En este caso, el incremento en los alimentos se ajustará al que realmente hubiere obtenido el deudor. Estas prevenciones deberán expresarse siempre en la sentencia o convenio correspondiente.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 242 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las niñas, niños y adolescentes, las personas con discapacidad que lo requieran o en estado de interdicción, la concubina o el concubinario, la o el cónyuge que se dedique preponderantemente al hogar y las personas mayores gozan de la presunción de necesitar alimentos, de conformidad con los hechos narrados en la demanda.
 
 En el caso de alimentos, el órgano jurisdiccional deberá actuar con la debida diligencia para determinar de manera pronta y expedita los mismos, siendo que, en caso de incumplimiento en la determinación de la pensión alimenticia de menores de edad, de personas con discapacidad que lo requieran o en estado de interdicción, de la concubina o del concubinario y de la o del cónyuge que se dedique preponderantemente al hogar, incurrirá en responsabilidad civil.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 242 TER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Entre excónyuges, las causas por las cuales se puede otorgar la pensión alimenticia serán:
 
@@ -1613,9 +1613,9 @@ I. Falta de ingresos derivados de una fuente laboral que le permitan a uno de lo
 
 II. Insuficiencia de sus ingresos para satisfacer sus necesidades más apremiantes.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 242 QUATER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Cuando no sean comprobables el salario o los ingresos del deudor alimentario, el órgano jurisdiccional resolverá con base en la capacidad económica y nivel de vida que el deudor y sus acreedores alimentarios hayan llevado en los dos últimos años. Para deducir la capacidad económica del deudor se tomará en cuenta además de lo mencionado, la condición de vida que ostente públicamente.
 
@@ -1651,21 +1651,21 @@ V.-La persona que tenga bajo su cuidado al acreedor alimentario; y
 
 VI.-El Ministerio Público.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 246 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las personas que tengan conocimiento de la necesidad de percibir alimentos de menores, incapaces, interdictos, o personas mayores en situación de abandono, están obligadas a concurrir ante la Fiscalía General del Estado, con la finalidad de denunciar tal situación, inclusive de proporcionar los datos de la persona que es el deudor alimenticio.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 247.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Si las personas a que se refieren las fracciones II, III y IV del artículo 246 no pueden representar al acreedor alimentario en el juicio en que se pida el aseguramiento de alimentos, se nombrará por el órgano jurisdiccional un tutor interino.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 248.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El aseguramiento podrá consistir en hipoteca, prenda, fianza, depósito de cantidad bastante a cubrir los alimentos o cualquier otra forma de garantía suficiente a juicio del órgano jurisdiccional, siendo necesario solicitar que dicha garantía cubra mínimo un año la pensión alimenticia decretada, así como la fecha precisa a partir de la cual el deudor alimentario deberá realizar dicho aseguramiento.
 
@@ -1677,9 +1677,9 @@ El tutor interino dará garantía por el importe anual de los alimentos. Si admi
 
 En los casos en que los que ejerzan la patria potestad gocen de la mitad del usufructo o de los bienes del hijo, el importe de los alimentos se deducirá de dicha mitad, y si ésta no alcanza a cubrirlos, el exceso será de cuenta de los que ejerzan la patria potestad.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 251.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El derecho de recibir los alimentos es irrenunciable, imprescriptible y no puede ser objeto de transacción.
 
@@ -1695,17 +1695,17 @@ III. Cuando el acreedor alimentario supere el estado de necesidad de requerirlos
 
 IV. Las demás que señale este Código u otras leyes.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 252.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 La pensión compensatoria es un deber asistencial y resarcitorio derivado del desequilibrio económico que pueda presentarse entre los cónyuges o concubinos al momento de disolverse el vínculo correspondiente, al colocar a una de las partes en una situación de desventaja económica que incida en su capacidad para hacerse de los medios suficientes para sufragar sus necesidades y que le impida el acceso a un nivel de vida adecuado.
 
 El órgano jurisdiccional que determine la pensión compensatoria deberá tomar en consideración la pensión alimenticia, en caso de que se otorguen ambas.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 252 BIS.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las causas por las cuales se podrá otorgar la pensión compensatoria serán:
 
@@ -1713,9 +1713,9 @@ I. Las pérdidas económicas derivadas de no haber podido, durante el matrimonio
 
 II. Los perjuicios derivados del costo de oportunidad que se traducen en el impedimento de formación o capacitación profesional o técnica, o impedimento de la inserción en el mercado laboral y la correlativa pérdida de los derechos a la seguridad social, entre otros supuestos.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 252 TER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Para otorgar la pensión compensatoria se tomarán en cuenta las siguientes circunstancias:
 
@@ -1733,31 +1733,31 @@ VI. Las obligaciones que tenga el deudor; y
 
 VII. La existencia de la doble jornada.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 252 QUATER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las sentencias o convenios en materia de pensiones alimenticias no podrán ser modificados después de firmados, salvo que cambien las condiciones y circunstancias generales existentes en el momento de su emisión, por acontecimientos extraordinarios que no se pudieron prever por el órgano jurisdiccional o por las partes, y que de llevarse adelante los términos de la sentencia o convenio resulten prestaciones excesivamente onerosas para una de las partes y notoriamente favorable para la otra.
 
 Sólo se consideran como acontecimientos extraordinarios, aquellas alteraciones imprevisibles que sobrevienen por hechos o circunstancias ajenas a la voluntad de las partes, que modifican la situación económica y no de circunstancias particulares o personales del deudor, como lo puede ser contraer nuevas nupcias o procrear otro hijo.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 252 QUINQUIES.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 El derecho de recibir pensión compensatoria es irrenunciable y no puede ser objeto de transacción. Se extingue la obligación de proporcionar pensión compensatoria, cuando la o el acreedor logra un equilibrio económico o supere la necesidad de exigirla.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 253.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Cuando el deudor o la deudora alimentista no estuviere presente, o estándolo rehusare entregar los alimentos a que está obligado, será responsable de las deudas que los acreedores contraigan para cubrir sus exigencias.
 
 El órgano jurisdiccional deberá resolver respecto al monto de la deuda, obligando al deudor a cubrirla y en caso de que se rehusare, se procederá al embargo de bienes, así como de cuentas bancarias, dándole vista a la Fiscalía General del Estado.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 254.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 En casos de separación o de abandono de cónyuges o concubinos, se podrá solicitar al órgano jurisdiccional que obligue a la otra persona a seguir contribuyendo con los gastos del hogar durante la separación, en la proporción en que lo venía haciendo hasta antes de ésta; así como también, satisfaga los adeudos contraídos en los términos del artículo anterior.
 
@@ -1769,21 +1769,21 @@ Las personas que se resistan a acatar las órdenes judiciales de descuento, o au
 
 El deudor deberá informar de inmediato al órgano jurisdiccional y al acreedor alimentista o de pensión compensatoria, cualquier cambio de empleo, la denominación o razón social de su nueva fuente de trabajo, la ubicación de ésta y el puesto o cargo que desempeñará, a efecto de que continúe cumpliendo con la pensión alimenticia o compensatoria decretada y no incurrir en alguna responsabilidad. Estas prevenciones deberán expresarse desde el auto de radicación, en la sentencia o convenio correspondiente bajo los apercibimientos de Ley.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 #### CAPITULO III · De la Violencia Familiar
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 ###### ARTICULO 254 BIS.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Quienes integran las familias tienen derecho a desarrollarse en un ambiente de respeto a su integridad física, psicoemocional, económica, patrimonial y sexual, y tienen la obligación de evitar conductas que generen violencia familiar.
 
 A tal efecto, contarán con la asistencia y protección de las instituciones públicas, de acuerdo con las leyes para combatir y prevenir conductas de violencia familiar. En el caso de que la violencia sea ejercida contra las mujeres, niñas, niños y adolescentes se emitirán de manera pronta y eficaz las medidas de protección para las víctimas de violencia o en riesgo de serlo a que hace referencia la Ley de Acceso de las Mujeres a una Vida Libre de Violencia en el Estado de Veracruz de Ignacio de la Llave, para salvaguardar su integridad física y psíquica, así como su patrimonio, tomando en cuenta las condiciones de vulnerabilidad en las que se encuentren.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 254 TER.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Por violencia familiar se entiende aquel acto u omisión intencional, dirigido a dominar, someter, controlar o agredir física, verbal, psicoemocional, económica o sexualmente dentro o fuera del domicilio familiar, en contra de:
 
@@ -1795,23 +1795,23 @@ c) El adoptante o adoptado; y
 
 d) La persona con discapacidad sobre el que se es tutor o curador.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 254 QUATER.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 También se considera violencia familiar la conducta descrita en el artículo anterior llevada a cabo contra la persona que esté sujeta a su custodia, guarda, protección, educación, instrucción o cuidado, siempre y cuando la persona agresora y la o el ofendido convivan o hayan convivido en la misma casa.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 254 QUINQUIES.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las o los integrantes de las familias que incurran en violencia familiar, deberán reparar el daño moral, así como también los daños y perjuicios que se ocasionen con dicha conducta, con autonomía de otro tipo de sanciones previstas en los ordenamientos legales competentes.
 
 En todas las controversias derivadas de violencia familiar, los órganos jurisdiccionales dictarán las medidas necesarias para salvaguardar la integridad física, psicológica y sexual de las víctimas.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 254 SEXIES.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 En todos los casos de violencia familiar, el órgano jurisdiccional que sepa del asunto, así como la representación social que tenga conocimiento de los hechos de violencia, solicitará de forma inmediata las medidas de protección que al caso corresponda, tales como:
 
@@ -1839,21 +1839,21 @@ XI. Las demás medidas que se consideren necesarias para la protección de las v
 
 Además de aquellas medidas previstas en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Veracruz de Ignacio de la Llave.
 
-*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 254 SEPTIES.
+
+*ADICIONADO, G.O. 10 DE JUNIO DE 2020*
 
 Las conductas de violencia cometidas por uno de los cónyuges, concubina o concubinario contra el otro, o hacia las hijas e hijos de ambos o de alguno de ellos serán consideradas como violencia familiar de acuerdo con el artículo 245 TER de este Código y darán lugar a la limitación o pérdida de los derechos familiares, de conformidad con lo establecido en el Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, pero en ningún caso cesará el cumplimiento de las obligaciones familiares que se contraen con el matrimonio.
 
 El incumplimiento injustificado de las determinaciones de autoridad judicial que se hayan ordenado, tendentes a corregir los actos de violencia familiar hacia el otro cónyuge, concubina, concubinario o sus hijas e hijos, por el cónyuge o concubina o concubinario obligado a ello, dará lugar a las consecuencias previstas en este Código.
-
-*ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 #### Capítulo IV · De la Violencia Vicaria
 
 *ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 ###### Artículo 254 OCTIES.
+
+*ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 Por violencia vicaria se entiende cualquier acto u omisión que tenga el propósito de causar perjuicio o daño a una mujer, con la que se tenga o haya tenido relación de matrimonio, concubinato o mantenga o se haya mantenido una relación de hecho con la persona agresora, incluso cuando no se cohabite en el mismo domicilio, dirigido contra familiares o personas adultas mayores que compartan un vínculo filial o consanguíneo, utilizando o instrumentalizando a sus hijas o hijos, o a través de un animal doméstico o de compañía; y a lo establecido en la fracción XI del artículo 7 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -1863,33 +1863,33 @@ Quienes incurran en violencia vicaria deberán reparar el daño con restitución
 
 #### CAPITULO I · De los hijos de matrimonio
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 255.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Se presumen hijas e hijos de los cónyuges, los nacidos a partir de la celebración del matrimonio. Se presumen hijas e hijos de la concubina y el concubinario, los nacidos dentro del concubinato debidamente acreditado.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 256.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Contra esta presunción se considerará prueba idónea, la pericial en genética molecular del ácido desoxirribonucleico o ADN.
 
-*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 256 BIS.
+
+*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Si en el juicio se propusiera cualquier prueba biológica o proveniente del avance de los conocimientos científicos y el presunto progenitor se negare a proporcionar la muestra necesaria o a practicársela, se presumirá la filiación, salvo prueba en contrario.
 
-*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 256 TER.
+
+*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Las acciones de investigación de paternidad o maternidad sólo pueden intentarse en vida de los padres.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 257.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 El marido no podrá desconocer a los hijos, alegando adulterio de la madre, aunque ésta declare que no son hijos de su esposo, a no ser que el nacimiento se le haya ocultado, o que demuestre que durante los trescientos días que precedieron al nacimiento no tuvo acceso carnal con su esposa, o que aun habiéndolo tenido existan razones biológicas o fisiológicas comprobadas médicamente que imposibiliten la concepción.
 
@@ -1917,9 +1917,9 @@ Las cuestiones relativas a la paternidad del hijo nacido después de trescientos
 
 En todos los casos en que el marido tenga derecho de contradecir que el nacido es hijo de su matrimonio, deberá deducir su acción dentro de sesenta días, contados desde el nacimiento, si está presente; desde el día en que llegó al lugar, si estuvo ausente; o desde el día en que descubrió el fraude, si se le ocultó el nacimiento.
 
-*REFORMADO, G.O. 30 DE ABRIL DE 2009*
-
 ###### ARTICULO 262.
+
+*REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
 Si el marido está bajo tutela por causa de discapacidad intelectual, este derecho- puede ser ejecutado por su tutor. Si éste no lo ejercitare, podrá hacerlo el marido después de haber salido de la tutela, pero siempre en el plazo designado, que se contará desde el día en que legalmente se declare haber cesado el impedimento.
 
@@ -2007,9 +2007,9 @@ Las acciones civiles que se intenten contra el hijo por los bienes que ha adquir
 
 La acción que compete al hijo para reclamar su estado, es imprescriptible para él y sus descendientes.
 
-*REFORMADO, G.O. 10 DE JULIO DE 1971*
-
 ###### ARTICULO 279.
+
+*REFORMADO, G.O. 10 DE JULIO DE 1971*
 
 Los demás herederos del hijo podrán intentar la acción de que trata el artículo anterior:
 
@@ -2069,17 +2069,17 @@ I.-Los hijos que ya hayan fallecido al celebrarse el matrimonio de sus padres, s
 
 II.-Los hijos no nacidos si el padre al casarse declara que reconoce al hijo de quien la mujer está encinta o que lo reconoce si aquélla estuviere encinta.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 289 BIS.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 La paternidad o la maternidad pueden probarse por cualquiera de los medios ordinarios. Para estos efectos, la prueba pericial en genética molecular del ácido desoxirribonucleico o ADN, deberá ser realizada por instituciones públicas o privadas acreditadas conforme a las disposiciones aplicables. Si se propusiera esta prueba y el presunto progenitor no asistiere a la práctica de la misma o se negare a proporcionar la muestra necesaria, se presumirá la filiación, salvo prueba en contrario, y dará lugar a la pensión alimenticia correspondiente.
 
 El costo de la prueba pericial en genética molecular será a cargo del padre o madre cuando aquél o ésta resulte serlo, en caso contrario será a cargo y por cuenta de la persona promovente. Cuando la persona promovente no cuente con recursos suficientes para solventar el costo de la prueba, el Estado, a través de la institución que determine subsidiará dicho pago, recuperándolo una vez determinada la filiación de conformidad con el párrafo anterior, adeudo que constituirá un crédito exigible por el Estado mediante el procedimiento administrativo de ejecución.
 
-*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 289 TER.
+
+*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Generada la presunción de la filiación, podrá decretarse pensión alimenticia, como medida provisional y de protección, a cargo del presunto progenitor y a favor del pretendido hijo.
 
@@ -2093,9 +2093,9 @@ Los ascendientes de los hijos nacidos fuera de matrimonio, cuya filiación se co
 
 La filiación de los hijos nacidos fuera de matrimonio, se prueba por el reconocimiento voluntario, o por una sentencia que declare la paternidad o maternidad, en los casos que este Capítulo permite.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 292.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Pueden reconocer a sus hijos los menores de edad que obtengan el consentimiento para ello de sus padres o tutor.
 
@@ -2143,21 +2143,21 @@ IV.-Por testamento;
 
 V.-Por confesión judicial directa y expresa.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 300.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 El cónyuge podrá reconocer al hijo habido antes de su matrimonio sin el consentimiento del otro cónyuge; pero no tendrá derecho a llevarlo a vivir al domicilio conyugal si no es con la anuencia expresa de éste.
 
-*DEROGADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 301.
+
+*DEROGADO, G.O. 1 DE ENERO DE 1976*
 
 Derogado.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 302.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 El hijo de hombre o mujer casados, habido durante el matrimonio con persona distinta del cónyuge, podrá ser reconocido por los progenitores, sin perjuicio de lo que al respecto prevean los Códigos Civil y Penal del Estado.
 
@@ -2169,15 +2169,15 @@ El hijo mayor de edad no puede ser reconocido sin su consentimiento, ni el menor
 
 Cuando los dos progenitores han reconocido al hijo nacido fuera de matrimonio y viven juntos, ejercerán ambos la patria potestad.
 
-*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
-
 ###### ARTICULO 305.
+
+*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
 
 Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto, los dos ejercerán sobre él la patria potestad y convendrán a quién de los dos corresponderá la guarda y custodia del menor; y en caso de que no lo hicieren, el juez de Primera Instancia del lugar, oyendo a los padres y al Ministerio Público, resolverá lo que creyere más conveniente a los intereses del menor.
 
-*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
-
 ###### ARTICULO 306.
+
+*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
 
 Para que se efectúe sucesivamente el reconocimiento de un menor por los padres que no viven juntos, será necesaria la anuencia del primero que lo reconoció, en cuyo caso, aunque ambos ejerzan la patria potestad, a aquél corresponderá la guarda y custodia, salvo que se conviniere otra cosa entre los padres, y siempre que el juez de Primera Instancia del lugar no creyere necesario modificar el convenio por causa grave, con audiencia de los interesados y del Ministerio Público.
 
@@ -2187,9 +2187,9 @@ Si el hijo reconocido es menor, puede reclamar contra del reconocimiento cuando 
 
 El término para deducir esta acción será de dos años, que comenzará a correr desde que el hijo sea mayor de edad, si antes de serlo tuvo noticia del reconocimiento; y si no la tenía, desde la fecha en que la adquirió.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 308.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 La persona que cuida o ha cuidado de la lactancia de un niño, a quien le ha dado su nombre o permitido que lo lleve; que públicamente lo ha presentado como hijo suyo y ha proveído a su educación y subsistencia, podrá contradecir el reconocimiento que otra haya hecho o pretenda hacer de ese niño. En este caso, no se le podrá separar de su lado, a menos que consienta en entregarlo o que fuere obligada a hacer la entrega por sentencia ejecutoriada. El término para contradecir el reconocimiento será el de sesenta días, contados desde que tuvo conocimiento de él.
 
@@ -2201,15 +2201,15 @@ Cuando la madre contradiga el reconocimiento hecho sin su consentimiento, quedar
 
 El reconocimiento puede ser contradicho por un tercero interesado. El heredero que resulte perjudicado puede contradecir el reconocimiento dentro del año siguiente a la muerte del que lo hizo.
 
-*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 311.
+
+*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Se deroga.
 
-*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 312.
+
+*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Se deroga.
 
@@ -2239,9 +2239,9 @@ III.-Que el hijo haya sido concebido durante el tiempo en que los presuntos padr
 
 IV. Que el hijo tenga a su favor un principio de prueba contra el pretendido padre o la pretendida madre. Si no se cuenta con este tipo de prueba, podrá obtenerse mediante el desahogo de la prueba pericial en genética molecular del ácido desoxirribonucleico o ADN.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 315.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Está permitido al hijo nacido fuera del matrimonio y a sus descendientes, investigar la maternidad o la paternidad, las cuales pueden acreditarse por cualquiera de los medios de prueba.
 
@@ -2273,9 +2273,9 @@ III.-A percibir la porción hereditaria y los alimentos que fije la ley.
 
 #### CAPITULO V · De la adopción
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 320.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 Los mayores de veinticinco años, en pleno ejercicio de sus derechos, casados o libres de matrimonio, pueden adoptar a uno o más menores o a un incapacitado aun cuando éste sea mayor de edad, siempre que el adoptante tenga veinticinco años de edad más que el adoptado y que acredite además:
 
@@ -2311,15 +2311,15 @@ En todos los casos será prioritario atender al interés superior del menor o in
 
 El tutor no puede adoptar al pupilo, sino hasta después de que hayan sido definitivamente aprobadas las cuentas de tutela.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 324.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 325.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga.
 
@@ -2327,15 +2327,15 @@ Se deroga.
 
 El adoptado tendrá para con la persona o personas que lo adopten los mismos derechos y obligaciones que tiene un hijo.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 327.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 328.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga.
 
@@ -2351,65 +2351,65 @@ Tan luego como cause ejecutoria la resolución judicial que se dicte autorizando
 
 El juez que apruebe la adopción remitirá copia de las diligencias respectivas al Oficial del Registro Civil del lugar para que levante el acta correspondiente.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 332.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 333.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 334.
 
-Se deroga
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga
 
 ###### ARTICULO 335.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 336.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 337.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 338.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
+Se deroga.
 
 ###### ARTICULO 339.
 
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
+
 Se deroga.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 339 A.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El adoptado adquirirá la misma condición que un hijo consanguíneo con respecto al adoptante o adoptantes y a las familias de éstos, en sustitución de los vínculos que tuvo en su familia de origen, salvo en los impedimentos de matrimonio. El adoptado tiene en la familia del o los adoptantes los mismos derechos, deberes y obligaciones del hijo consanguíneo y debe llevar los apellidos del adoptante o adoptantes.
 
 En la adopción se requiere que los ascendientes del o los adoptantes otorguen su consentimiento ante el Juez competente.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 339 B.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El Registro Civil se abstendrá de proporcionar información sobre los antecedentes de la familia de origen del adoptado, excepto en los casos siguientes y previa autorización judicial:
 
@@ -2419,15 +2419,15 @@ II. Cuando el adoptado desee conocer sus antecedentes familiares, siempre que se
 
 III. En los demás casos previstos por las leyes.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 339 C.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 La adopción es irrevocable.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 339 D.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 Puede ser adoptado el expósito, el abandonado por más de dos meses, el entregado por el padre o la madre a una institución de asistencia social pública o privada y los hijos del cónyuge.
 
@@ -2435,9 +2435,9 @@ Puede ser adoptado el expósito, el abandonado por más de dos meses, el entrega
 
 ARTICULO 339 E Se deroga.
 
-*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
-
 ###### ARTICULO 339 F.
+
+*REFORMADO, G.O. 10 DE OCTUBRE DE 2002*
 
 Las adopciones internacionales promovidas por ciudadanos de alguno de los Estados que forman parte de la Convención sobre Protección de Menores y la Cooperación en Materia de Adopción Internacional, se regirán por lo dispuesto en el Capítulo V, Sección Cuarta del Título Séptimo, específicamente en sus artículos 410-E y 410-F del Código Civil Federal.
 
@@ -2445,9 +2445,9 @@ Las adopciones internacionales promovidas por ciudadanos de alguno de los Estado
 
 #### CAPITULO I · De los efectos de la patria potestad respecto de la persona de los hijos
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 340.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 En relación entre ascendientes y descendientes debe imperar el respeto y la consideración mutuos, cualquiera que sea su estado y condición.
 
@@ -2459,23 +2459,23 @@ Los hijos menores de edad no emancipados, están bajo la patria potestad mientra
 
 La patria potestad se ejerce sobre la persona y los bienes de los hijos. Su ejercicio queda sujeto en cuanto a la guarda y educación de los menores, a las modalidades que le impriman las resoluciones que se dicten, de acuerdo con las leyes sobre previsión social y delincuencia infantil que se expidan en el Estado.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 343.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 La patria potestad sobre los hijos se ejerce por los padres. Cuando por cualquier circunstancia debe de ejercerla alguno de ellos, corresponderá su ejercicio al otro.
 
 A falta de ambos padres o por cualquier otra circunstancia prevista en este ordenamiento, ejercerán la patria potestad sobre los menores, los ascendientes en segundo grado en el orden que determine el juez, tomando en cuenta las circunstancias del caso.
 
-*DEROGADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 344.
+
+*DEROGADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 Derogado
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 345.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 En caso de separación de quienes ejercen la patria potestad, ambos deberán continuar con el cumplimiento de sus deberes y podrán convenir los términos de su ejercicio, particularmente en lo relativo a la guarda y custodia de los menores. En caso de desacuerdo, el juez resolverá lo conducente oyendo al Ministerio Público, sin perjuicio de lo dispuesto en el artículo 58 del Código de Procedimientos Civiles.
 
@@ -2489,9 +2489,9 @@ En el caso de depósito de menores, deberá decretarse oficiosamente la conviven
 
 A la conducta que uno o ambos padres, en proceso de separación o separados, ejerza sobre sus hijas e hijos, con el objeto de obstaculizar o destruir sus vínculos con alguno de ellos, se le llamará manipulación y aleccionamiento parental; derivadas de la utilización de las y los menores en el conflicto parental.
 
-*ADICIONADO, G.O. 23 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 345 BIS.
+
+*ADICIONADO, G.O. 23 DE DICIEMBRE DE 2019*
 
 Cuando ambos padres lo acuerden mediante el convenio de divorcio respectivo, o cuando los progenitores lo soliciten durante la tramitación del juicio o aún después de dictada la sentencia, el órgano jurisdiccional competente, atendiendo al interés superior del menor, podrá otorgarles la custodia compartida. Esta custodia podrá acordarse en periodos equivalentes de una semana, un mes, por semestre, o en aquellos periodos que determinen el padre o la madre de conformidad con sus posibilidades, valorando las especiales circunstancias de cada caso y considerando lo más adecuado para la edad de las hijas o los hijos.
 
@@ -2511,9 +2511,9 @@ V. Aquellas otras que, a juicio del órgano jurisdiccional, estime convenientes.
 
 En la custodia compartida, cada progenitor podrá absorber todas las obligaciones derivadas el sustento económico de los hijos e hijas durante los periodos de asignación, o cualquier otra variante acordada por el padre o la madre decretada por el órgano jurisdiccional, siempre y cuando existan las condiciones necesarias para este efecto. Las labores del hogar y el cuidado de las hijas y los hijos se considerarán equiparables al trabajo formal de aquel progenitor que aporta económicamente al hogar. En igualdad de circunstancias deberán tener igualdad de obligaciones, a fin de no causar perjuicios a los menores y compartir el cumplimiento de sus deberes, atendiendo al bienestar del descendiente.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 346.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 Los que ejercen la patria potestad, aun cuando no tengan la custodia, tienen derecho de convivencia con sus descendientes, salvo que, por ésta, exista peligro para éstos.
 
@@ -2521,23 +2521,23 @@ Los que ejercen la patria potestad, aun cuando no tengan la custodia, tienen der
 
 No podrán impedirse sin justa causa las relaciones personales entre el menor y sus parientes. En caso de oposición, a solicitud de cualquiera de ellos, el órgano jurisdiccional resolverá lo conducente en atención al interés superior del menor. Sólo por mandato judicial podrá limitarse, suspenderse o perderse el derecho de convivencia a que se refiere el párrafo anterior, así como en los casos de suspensión o pérdida de la patria potestad, conforme a las modalidades que para su ejercicio se establezcan en el convenio o resolución judicial.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 347.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 Las obligaciones, facultades y restricciones establecidas para los tutores, se aplican al pariente que por cualquier circunstancia tenga la custodia de un menor. Quien conserva la patria potestad tendrá la obligación de contribuir con el pariente que custodia al menor en todos sus deberes, conservando sus derechos de convivencia y vigilancia.
 
 La anterior custodia podrá terminar por decisión el pariente que la realiza, por quien o quienes ejercen la patria potestad o por resolución judicial.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 348.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 En la adopción, la patria potestad se ejercerá en los términos del artículo 343.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 349.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Solamente por falta o impedimento de los padres, entrarán al ejercicio de la patria potestad los demás ascendientes en términos del artículo 347. Si solo faltare alguna de las dos personas a quienes corresponde ejercer la patria potestad, la que quede continuará en el ejercicio de ese derecho.
 
@@ -2545,15 +2545,15 @@ Solamente por falta o impedimento de los padres, entrarán al ejercicio de la pa
 
 Mientras estuviere el hijo en la patria potestad, no podrá dejar la casa de los que la ejercen, sin permiso de ellos o decreto de la autoridad competente.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 351.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 A las personas que tienen al menor bajo su patria potestad o custodia, incumbe la obligación de educarlo convenientemente. Cuando llegue a conocimiento de los Consejos Locales de Tutela o de cualquier autoridad administrativa que dichas personas no cumplen con la obligación referida, lo avisarán al Ministerio Público para que promueva lo que corresponda.
 
-*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
-
 ###### ARTICULO 352.
+
+*REFORMADO, G.O. 8 DE SEPTIEMBRE DE 1998*
 
 Para los efectos del artículo anterior, quienes ejerzan la patria potestad o tengan menores bajo su custodia, tienen la facultad de corregirlos y la obligación de observar una conducta que sirva a éstos de buen ejemplo.
 
@@ -2569,15 +2569,15 @@ El que está sujeto a la patria potestad no puede comparecer en juicio, ni contr
 
 Los que ejercen la patria potestad son legítimos representantes de los que están bajo de ella, y tienen la administración legal de los bienes que les pertenecen, conforme a las prescripciones de este Código.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 355.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Cuando la patria potestad se ejerza a la vez por ambos padres, abuelos o adoptantes, la administración de los bienes será conjunta y, se requerirá el consentimiento expreso de ambos para los actos más importantes de la administración.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 356.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 La persona que ejerza la patria potestad representará también a los hijos en juicio, los arreglos para terminarlo requerirán del consentimiento expreso de ambos ascendientes, cuando su ejercicio sea conjunto; y de la autorización judicial cuando la Ley lo requiera expresamente.
 
@@ -2667,9 +2667,9 @@ Estas medidas se tomarán a instancias de las personas interesadas, del menor cu
 
 Las personas que ejerzan la patria potestad, deben entregar a sus hijos, luego que éstos se emancipen o lleguen a la mayor edad, todos los bienes y frutos que les pertenecen.
 
-*REFORMADA SU DENOMINACION, G.O. 12 DE JUNIO DE 1997*
-
 #### CAPITULO III · De los modos de acabarse y perderse la patria potestad
+
+*REFORMADA SU DENOMINACION, G.O. 12 DE JUNIO DE 1997*
 
 ###### ARTICULO 372.
 
@@ -2711,17 +2711,17 @@ VI.- Cuando el que la ejerza sea condenado por la comisión de un delito doloso 
 
 VII. Cuando el que la ejerce haya sido limitado en la misma tal y como lo describe el artículo 373 Bis y al recuperarla reincida en conductas de violencia familiar.
 
-*REFORMADO, G.O. 7 DE MARZO DE 2025*
-
 ###### ARTICULO 373 BIS.
+
+*REFORMADO, G.O. 7 DE MARZO DE 2025*
 
 La patria potestad podrá ser limitada cuando se incurre en conductas de violencia familiar o de violencia vicaria, previstas en los artículos 254 TER y 254 OCTIES de este Código, en contra de las personas sobre la cuales se ejerza.
 
 Cuando se acredite que las hijas o hijos fueron o están siendo utilizados o instrumentalizados como medio para cometer las conductas de violencia vicaria previstas en el artículo 254 OCTIES de este Código, la patria potestad podrá limitársele al agresor.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 374.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Los padres y los abuelos que pasen a segundas nupcias, no pierden por este hecho la patria potestad.
 
@@ -2839,9 +2839,9 @@ Si al cumplirse ésta continuare el impedimento, el incapaz se sujetará a nueva
 
 Los hijos menores de un incapacitado quedarán bajo la patria potestad del ascendiente que corresponda conforme a la ley, y no habiéndolo, se les proveerá de tutor.
 
-*REFORMADO, G.O. 30 DE ABRIL DE 2009*
-
 ###### ARTICULO 395.
+
+*REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
 El cargo del tutor de la persona con discapacidad intelectual, sordomudo, ebrio consuetudinario y de los que habitualmente abusen de las drogas enervantes, durará el tiempo que subsista la interdicción, cuando sea ejercitado por los descendientes o por los ascendientes. El cónyuge sólo tendrá obligación de desempeñar ese cargo mientras conserve su carácter de cónyuge. Los extraños que desempeñen la tutela de que se trata, tienen derecho de que se les releve de ella a los diez años de ejercerla.
 
@@ -2951,9 +2951,9 @@ Cuando haya dos o más hijos, será preferido el que viva en compañía del padr
 
 El padre, o la madre, son de derecho tutores de sus hijos, solteros o viudos, cuando ellos no tengan hijos que puedan desempeñar la tutela.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 419.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 A falta de tutor testamentario y de persona que, con arreglo a los artículos anteriores, deba desempeñar la tutela, serán llamados a ella sucesivamente: los abuelos, los hermanos del incapacitado y los demás colaterales a que se refiere la fracción II del artículo 412; observándose en su caso lo que dispone el artículo 413.
 
@@ -2979,9 +2979,9 @@ Se reputará abandonado al menor cuyo origen se conoce y respecto de quien, los 
 
 El menor expósito o abandonado podrá ser adoptado por la persona que lo haya acogido; en el caso de abandono, deberán transcurrir dos meses por lo menos.
 
-*REFORMADO, G.O. 12 DE JUNIO DE 1997*
-
 ###### ARTICULO 422.
+
+*REFORMADO, G.O. 12 DE JUNIO DE 1997*
 
 Los directores de las instituciones de abandonados o menores, al promoverse la adopción, desempeñarán la tutela legítima de éstos con arreglo a las leyes.
 
@@ -3075,9 +3075,9 @@ XII.-El que padezca enfermedad crónica contagiosa;
 
 XIII.-Los demás a quienes lo prohiba la ley.
 
-*ADICIONADO, G.O. 7 DE MARZO DE 2025*
-
 ###### ARTICULO 433 BIS.
+
+*ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 Las personas responsables de las instituciones de asistencia legalmente constituidas, donde se reciban menores que hayan sido objeto de la violencia familiar o violencia vicaria a la que se refiere el artículo 254 TER y 254 OCTIES de este ordenamiento, tendrán la custodia de éstos en los términos que prevengan las leyes y los estatutos de la institución. En todo caso darán aviso al Ministerio Público y a quien corresponda el ejercicio de la patria potestad y no se encuentre señalado como responsable del evento de violencia familiar o vicaria.
 
@@ -3097,19 +3097,19 @@ V.-El tutor que se encuentre en el caso previsto en el artículo 95;
 
 VI.-El tutor que permanezca ausente por más de seis meses, del lugar en que debe desempeñar la tutela.
 
-*ADICIONADO CAPÍTULO; G.O. 30 DE ABRIL DE 2009*
-
 #### CAPÍTULO IV · De la tutela legítima de las personas con discapacidad intelectual, sordomudos, ebrios consuetudinarios, y de los que habitualmente abusan de las drogas enervantes.
 
-*REFORMADO, G.O. 30 DE ABRIL DE 2009*
+*ADICIONADO CAPÍTULO; G.O. 30 DE ABRIL DE 2009*
 
 ###### ARTICULO 435.
 
-No pueden ser tutores ni curadores de la persona con discapacidad intelectual los que hayan causado la misma, ni los que la hayan fomentado directa o indirectamente.
-
 *REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
+No pueden ser tutores ni curadores de la persona con discapacidad intelectual los que hayan causado la misma, ni los que la hayan fomentado directa o indirectamente.
+
 ###### ARTICULO 436.
+
+*REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
 Lo dispuesto en el artículo anterior se aplicará, en cuanto fuere posible, a la tutela de los sordomudos, ebrios consuetudinarios, y de los que abusan habitualmente de las drogas enervantes.
 
@@ -3423,9 +3423,9 @@ El nombramiento de árbitros hecho por el tutor deberá sujetarse a la aprobaci�
 
 Para que el tutor transija, cuando el objeto de la reclamación consista en bienes inmuebles, muebles preciosos o bien en valores mercantiles o industriales cuya cuantía exceda de mil pesos, necesita del consentimiento del curador y de la aprobación judicial otorgada con audiencia de éste.
 
-*REFORMADO, G.O. 1 DE ENERO DE 1976*
-
 ###### ARTICULO 499.
+
+*REFORMADO, G.O. 1 DE ENERO DE 1976*
 
 Ni con licencia judicial, ni en almoneda o fuera de ella, puede el tutor comprar o arrendar los bienes del incapacitado, ni hacer contrato alguno respecto de ellos para sí, sus ascendientes, su cónyuge, hijos o hermanos por consanguinidad o afinidad. Si lo hiciere, además de la nulidad del contrato, el acto será suficiente para que se le remueva.
 
@@ -3761,15 +3761,15 @@ Tampoco pueden alegarla los menores, si han presentado certificados falsos del R
 
 #### CAPITULO I · De la emancipación
 
-*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 571.
+
+*DEROGADO, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga.
 
-*REFORMADO PRIMER PARRAFO, G.O. 10 DE JULIO DE 1971*
-
 ###### ARTICULO 572.
+
+*REFORMADO PRIMER PARRAFO, G.O. 10 DE JULIO DE 1971*
 
 Los mayores de dieciséis años que estén sujetos a la patria potestad o a la tutela, tienen derecho a que se les emancipe si demuestran su buena conducta y su aptitud para el manejo de sus intereses.
 
@@ -3795,17 +3795,17 @@ Hecha la emancipación, no puede ser revocada.
 
 Fuera del caso a que se refiere el artículo 571, la emancipación siempre será aprobada por el juez y la resolución correspondiente se remitirá al Oficial o Encargado del Registro Civil para que levante el acta respectiva.
 
-*REFORMADO, G.O. 10 DE JULIO DE 1971*
-
 ###### ARTICULO 576.
+
+*REFORMADO, G.O. 10 DE JULIO DE 1971*
 
 Sólo la Legislatura puede conceder habilitación de edad a los mayores de dieciséis años que la soliciten y que acrediten tener la idoneidad suficiente para administrar sus bienes. En el decreto de habilitación se expresará, con la debida claridad, si aquélla se limita a la simple administración de los bienes, a la aptitud para comparecer en juicio o a los actos de enajenación. El Código de Procedimientos determinará la forma en que deben hacerse constar la aptitud o idoneidad del solicitante, así como los términos en que debe otorgarse la aprobación judicial de la emancipación hecha por los padres o tutores, conforme al artículo anterior.
 
 #### CAPITULO II · De la mayor edad
 
-*REFORMADO, G.O. 10 DE JULIO DE 1971*
-
 ###### ARTICULO 577.
+
+*REFORMADO, G.O. 10 DE JULIO DE 1971*
 
 La mayor edad comienza a los dieciocho años cumplidos.
 
@@ -3919,9 +3919,9 @@ El representante está obligado a promover la publicación de los edictos. La fa
 
 #### CAPITULO II · De la declaración de ausencia
 
-*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 599.
+
+*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
 
 Pasado un año desde el día en que haya sido nombrado el representante, habrá acción para pedir la declaración de ausencia.
 
@@ -3961,9 +3961,9 @@ Pasados cuatro meses desde la fecha de la última publicación, si no hubiere no
 
 Si hubiere algunas noticias u oposición, el juez no declarará la ausencia sin repetir las publicaciones que establece el artículo 604, y hacer la averiguación por los medios que el oponente proponga, y por los que el mismo juez crea oportunos.
 
-*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 607.
+
+*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
 
 La declaración de ausencia se publicará tres veces en los periódicos mencionados, con intervalo de quince días, remitiéndose a los cónsules como está prevenido respecto de los edictos.
 
@@ -4087,9 +4087,9 @@ Si el cónyuge ausente regresa o se probare su existencia, quedará restaurada l
 
 #### CAPITULO V · De la presunción de muerte del ausente
 
-*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 635.
+
+*REFORMADO, G.O. 11 DE OCTUBRE DE 2013*
 
 Cuando hayan transcurrido dos años desde la declaración de ausencia, el Juez, a instancia de parte interesada, declarará la presunción de muerte.
 
@@ -4181,9 +4181,9 @@ Por causa de ausencia no se suspenden los términos que fija la ley para la pres
 
 El Ministerio Público velará por los intereses del ausente, será oído en todos los juicios que tengan relación con él, y en las declaraciones de ausencia y presunción de muerte.
 
-*ADICIONADO, G.O. 20 DE MARZO DE 2019*
-
 ###### Artículo 652 Bis.
+
+*ADICIONADO, G.O. 20 DE MARZO DE 2019*
 
 Para la Declaración Especial de Ausencia por Desaparición, aplicable a una persona cuyo paradero se desconoce y se presuma, a partir de cualquier indicio, que su ausencia se relaciona con la comisión de un delito, se estará a lo establecido en la Ley para la Declaración Especial de Ausencia por Desaparición de Personas para el Estado de Veracruz de Ignacio de la Llave
 
@@ -4201,21 +4201,21 @@ El estado civil de las personas sólo se comprueba por las constancias relativas
 
 Cuando no hayan existido registros, se hayan perdido, estuvieren ilegibles o faltaren las hojas en que se pueda suponer que se encontraba el acta, se podrá recibir prueba del acto por instrumentos o testigos; pero si uno sólo de los registros se ha inutilizado y existe el otro ejemplar, de éste deberá tomarse la prueba, sin admitirla de otra clase.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 655.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 El Registro Civil se constituye con la dirección general del Registro Civil, su Archivo Estatal y las Oficialías necesarias para cada Municipio. El Director General será nombrado y removido por el Secretario de Gobierno, previo acuerdo con el Gobernador del Estado.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 656.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Las actas del Registro Civil se asentarán en formatos especiales que elabore una empresa autorizada en términos de las disposiciones aplicables. Es inexistente el acta levantada en forma distinta a la oficial; el encargado que incurra en esta violación se sujetará a lo dispuesto por el Código Penal.
 
-*ADICIONADO, G.O. 8 DE DICIEMBRE DE 1960*
-
 ###### ARTICULO 656-BIS.
+
+*ADICIONADO, G.O. 8 DE DICIEMBRE DE 1960*
 
 Cuando el Ejecutivo del Estado lo estime necesario, podrá autorizar que los libros a que se refiere el artículo anterior, se lleven en varios volúmenes, numerados éstos progresivamente del uno en adelante, con sus respectivos duplicados y, con especificación, en todos ellos, del número del libro al que correspondan.
 
@@ -4223,21 +4223,21 @@ Los volúmenes deberán usarse por orden riguroso de a numeración de actas, yen
 
 Toda acta deberá asentare en los dos ejemplares del Registro.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 657.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 Los actos del estado civil que se asentarán en los formatos a que se refiere el artículo 656 son los siguientes: nacimiento, reconocimiento de hijos, adopción, matrimonio, divorcio, defunción e inscripción de las sentencias ejecutorias que declaren la ausencia, la presunción de muerte, la tutela, la incapacidad, la emancipación y habilitación de edad y las que signifiquen cambio, retención o modificación de nombre de personas físicas. Para la inscripción de las actas de mexicanos levantadas en el extranjero se utilizarán los mismos formatos que para las de nacimiento, defunción y matrimonio.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 658.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Los formatos se capturarán en un sistema de cómputo y se imprimirán en tres tantos. Los oficiales encargados del Registro Civil entregarán un ejemplar al interesado, otro quedará en el archivo de la Oficialía y el último lo remitirán mensualmente a la Dirección General del Registro Civil.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 659.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Si se perdiere o destruyere alguna de las formas del Registro Civil, se sacará inmediatamente copia de algunos de los otros ejemplares, dando aviso de la pérdida al Departamento del Registro Civil.
 
@@ -4245,15 +4245,15 @@ Si se perdiere o destruyere alguna de las formas del Registro Civil, se sacará 
 
 En las actas del Registro Civil se hará constar el año, mes, día y hora en que se presenten los interesados; se tomará razón especificada de los documentos que se exhiban, y de los nombres, edad, ejercicio o profesión y domicilio de todos los que en ellas sean nombrados, en cuanto fuere posible.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 661.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 No podrá insertarse en la formas, ni por vía de nota o advertencia, sino lo que deba ser declarado para el acto preciso a que ellas se refieren y lo que esté expresamente prevenido en este Código.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 662.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Cuando los interesados no puedan concurrir personalmente ante el oficial del Registro civil, podrán solicitar que éste acuda al lugar donde se encuentren o podrán hacerse representar por mandatario especial con facultades expresas para el acto, mediante poder otorgado en escritura pública.
 
@@ -4261,9 +4261,9 @@ Cuando los interesados no puedan concurrir personalmente ante el oficial del Reg
 
 Los testigos que intervengan en las actas del estado civil, serán mayores de edad, prefiriéndose a los que designen los interesados, aun cuando sean sus parientes.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 664.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Extendida en la forma el acta, será leída a los interesados y testigos por el Encargado del Registro Civil; la firmarán todos y si alguno no puede hacerlo se expresará debiendo estampar sus huellas y firmar a su ruego y nombre un tercero. También se expresará que el acta fue leída y quedaron conformes los interesados con su contenido.
 
@@ -4271,27 +4271,27 @@ Extendida en la forma el acta, será leída a los interesados y testigos por el 
 
 Si alguno de los interesados quisiere imponerse por sí mismo del tenor del acta, podrá hacerlo; y si no supiere leer, uno de los testigos, designado por él, leerá aquella y la firmará, si el interesado no supiere hacerlo.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 666.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Si un acto comenzado se entorpeciere porque las partes se nieguen a continuarlo o por cualquiera otro motivo, se inutilizará la forma con la expresión "no pasó", manifestándose por qué se suspendió; razón que deberán firmar el Encargado del Registro Civil, los interesados y los testigos. No se hará raspadura alguna ni tampoco se borrará lo escrito. Cuando se cometa un error al llenar las formas, se seguirá el procedimiento que establece el párrafo anterior.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 667.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 En todas las formas del Registro Civil se asentará la Clave Unica de Registro de Población, de conformidad con lo establecido por la Ley General de Población.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 668.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La falsificación de las formas o la inserción de circunstancias o declaraciones prohibidas por la Ley, causarán la destitución del Encargado, sin perjuicio de la responsabilidad penal a que haya lugar.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 669.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Los apuntes dados por los interesados y los documentos que presenten, se anotarán poniéndoles el número del acta relativa y el sello de la oficina y se reunirán y depositarán en el Archivo del Registro Civil, formándose un índice de ellos; además, se hará referencia del apéndice en el acta.
 
@@ -4303,9 +4303,9 @@ Toda persona puede pedir testimonio de las actas del Registro Civil, así como d
 
 Los testimonios de las actas e inscripciones en el Registro Civil harán plena fe en juicio y fuera de él.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 672.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Los actos y actas del estado civil, que se relacionen con el Encargado del Registro, con su consorte o con los ascendientes o descendientes de cualquiera de ellos, no podrán autorizarse por él, sino por la persona que, conforme a la Ley, deba sustituir al referido funcionario y en el caso de no haberla, el Oficial más próximo. La misma prohibición existe tratándose de parientes colaterales, consanguíneos o afines, dentro del segundo grado.
 
@@ -4321,9 +4321,9 @@ Los registros del estado civil sólo hacen fe respecto del acto que debe ser con
 
 Para establecer el estado civil adquirido por los veracruzanos fuera del Estado o de la República, serán bastantes las constancias de los actos respectivos que los interesados presenten, siempre que estén conforme con las leyes del lugar en que se hayan verificado, y que se hayan hecho constar en el Registro Civil del Estado.
 
-*REFORMADO, 18 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 676.
+
+*REFORMADO, 18 DE DICIEMBRE DE 2020*
 
 Todo acto del estado civil relativo a otro ya registrado deberá anotarse en el acta correspondiente y el documento que dé lugar a la anotación se insertará en el apéndice respectivo, que en el caso de no haberlo se formará, con excepción de las actas derivadas de un reconocimiento, para lo cual, se atenderá lo dispuesto en el artículo 708.Se realizará también este procedimiento cuando lo mande la autoridad judicial o lo disponga expresamente la Ley.
 
@@ -4331,15 +4331,15 @@ Todo acto del estado civil relativo a otro ya registrado deberá anotarse en el 
 
 Las copias que se expidan de estas actas contendrán una referencia de la anotación, a excepción de la que se expida por motivo del reconocimiento de identidad de género autopercibida.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 677.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 En todos los testimonios que se expidan, deberá anotarse la inserción que consta en el apéndice respectivo.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 678.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 La Dirección General del Registro Civil cuidará de que los formatos del Registro Civil se llenen debidamente, inspeccionándolos con periodicidad, para el efecto de dar aviso al Ministerio Público de los Encargados del Registro Civil que hubieren cometido delitos en el ejercicio de su cargo.
 
@@ -4349,9 +4349,9 @@ La reglamentación interior de las Oficinas del Registro Civil, corresponde al G
 
 #### CAPITULO II · De las actas de nacimiento
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 680.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Las declaraciones de nacimiento se harán presentando al niño ante el encargado del Registro Civil, en la oficina de éste o en el hospital o casa donde aquél hubiere nacido.
 
@@ -4367,9 +4367,9 @@ El personal médico, cirujano, de partería y matronas que hubieren asistido al 
 
 Recibido el aviso, el Encargado del Registro Civil tomará las medidas legales que sean necesarias, a fin de que se levante el acta de nacimiento conforme a las disposiciones relativas.
 
-*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 682.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Las personas que están obligadas a declarar el nacimiento deberán presentar para efectuar la inscripción, ante el Encargado del Registro Civil, los documentos que al efecto requiera la Dirección General.
 
@@ -4377,9 +4377,9 @@ Las personas que están obligadas a declarar el nacimiento deberán presentar pa
 
 En las poblaciones en que no haya Oficial del Registro, el niño será presentado a la persona que ejerza la autoridad municipal, y ésta dará la constancia respectiva que los interesados llevarán al Oficial del Registro que corresponda, para que asiente el acta.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 684.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El acta de nacimiento se extenderá́ con asistencia de dos testigos que pueden ser designados por las partes interesadas. Contendrá́ el día, la hora y el lugar del nacimiento, el sexo de la persona presentada, el nombre o nombres propios y los apellidos de los progenitores en el orden de prelación que ellos convengan.
 
@@ -4387,17 +4387,17 @@ El Oficial Encargado del Registro Civil deberá́ especificar, de forma expresa,
 
 Además, establecerá la razón de si el registrado es presentado vivo o muerto y la impresión digital del mismo. Si se desconoce el nombre del padre o de la madre, el Oficial Encargado del Registro Civil le pondrá́ el nombre y apellidos, haciendo constar esta circunstancia en el acta.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 685.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Cuando el nacido fuere presentado como hijo de matrimonio, se asentarán los nombres, domicilio, nacionalidad y edad de los padres; los nombres, domicilio y nacionalidad de los abuelos y los de quienes hubieren hecho la presentación.
 
 Los testigos de que habla el artículo 690 declararán también acerca de la nacionalidad de los padres y de los abuelos del presentado al Registro.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 686.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 El padre y la madre están obligados a reconocer a sus hijas e hijos.
 
@@ -4407,27 +4407,27 @@ La investigación tanto de la maternidad como de la paternidad, podrá́ hacerse
 
 Además de los nombres de los padres, se hará́ constar en el acta de nacimiento su nacionalidad, edad, ocupación y domicilio.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
-
 ###### ARTICULO 687.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 En atención al interés superior de la infancia, en ninguna circunstancia se permitirá que se consigne en el acta como progenitor, a quien, hombre o mujer, haya estado casado al sobrevenir el nacimiento o en la época de la concepción, teniendo, además, en consideración las circunstancias de excepción a que se refiere el artículo 315.
 
-*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
-
 ###### ARTICULO 688.
 
-Se deroga.
-
 *DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
+
+Se deroga.
 
 ###### ARTICULO 689.
 
+*DEROGADO, G.O. 7 DE OCTUBRE DE 2010*
+
 Se deroga.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 690.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 En el acta de nacimiento se hará constar el nombre, domicilio, nacionalidad y edad de los testigos que intervengan.
 
@@ -4471,25 +4471,25 @@ Si el nacimiento ocurriere en un buque extranjero, se observará por lo que toca
 
 Si el nacimiento aconteciere durante un viaje por tierra, podrá registrarse en el lugar en que ocurra o en el domicilio de los padres, según las reglas antes establecidas; en el primer caso se remitirá copia del acta al Oficial del Registro Civil del domicilio de los padres, si éstos lo pidieren, y en el segundo, se tendrá para hacerse el registro el término que señala el artículo 681, con un día más por cada veinte kilómetros de distancia o fracción que exceda de la mitad.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 701.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Si al dar aviso de su nacimiento se comunicare también la muerte del recién nacido, se extenderán dos actas, una de nacimiento y otra de defunción, en las formas respectivas.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 702.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Cuando se trate de parto múltiple se levantará un acta por cada uno de los nacidos. Las actas se relacionarán una con otra haciéndose constar las particularidades que los distingan.
 
-*REFORMADA SU DENOMINACION, G.O. 27 DE NOVIEMBRE DE 1969*
-
 #### CAPITULO III · De las actas de reconocimiento de hijos nacidos fuera de matrimonio.
 
-*REFORMADO, G.O. 27 DE NOVIEMBRE DE 1969*
+*REFORMADA SU DENOMINACION, G.O. 27 DE NOVIEMBRE DE 1969*
 
 ###### ARTICULO 703.
+
+*REFORMADO, G.O. 27 DE NOVIEMBRE DE 1969*
 
 Si el padre o la madre de un hijo nacido fuera de matrimonio, o ambos, lo reconocieren al presentarlo dentro del término de la Ley para que se registre su nacimiento, el acta de éste contendrá los requisitos establecidos en los artículos anteriores, con expresión de ser hijos del progenitor o progenitores que lo reconozcan, cuyos nombres llevará sin que por ninguna circunstancia se utilice en el acta la denominación de "hijo natural" u otra semejante. Esta acta surtirá efectos de reconocimiento legal.
 
@@ -4509,37 +4509,37 @@ III. Si la hija o hijo es menor de catorce años, o mayor de edad incapacitado j
 
 Lo dispuesto en el artículo anterior se observará también cuando haya omitido la presentación para el registro del nacimiento del hijo, o esa presentación se haya hecho después del término de la ley.
 
-*REFORMADO, G.O. 18 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 706.
+
+*REFORMADO, G.O. 18 DE DICIEMBRE DE 2020*
 
 Si el reconocimiento se hace por alguno de los otros medios establecidos en este Código, se presentará al Encargado del Registro Civil el original o copia certificada del documento que lo compruebe. En el acta de nacimiento primigenia, se insertará la nota marginal relativa al reconocimiento y la expedición de la nueva acta de nacimiento en términos del artículo 704.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 707.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La omisión del registro, en el caso del artículo que precede, no quita los efectos legales al reconocimiento hecho conforme a las disposiciones de este Código; pero los responsables de la omisión incurrirán en una multa de quinientos a mil pesos que impondrá y hará efectiva la autoridad ante quien se haga valer el reconocimiento.
 
-*REFORMADO, G.O. 18 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 708.
+
+*REFORMADO, G.O. 18 DE DICIEMBRE DE 2020*
 
 En los casos de reconocimiento de hija o hijo realizado en alguno de los modos previstos en el artículo 299 de este Código de forma posterior al levantamiento de acta de nacimiento, la o el Oficial del Registro Civil expedirá nueva acta de nacimiento en donde se asienten los mismos datos del acta de nacimiento anterior más los nombres y apellidos de quién la o lo reconociere como progenitores, insertándose en el libro respectivo. También se anotarán el o los nombres, domicilio y nacionalidad de los abuelos que correspondan al progenitor que se asiente en el acta. Se asentará la nota marginal correspondiente en el acta de nacimiento primigenia respecto del acto de reconocimiento.
 
 Una vez asentada la anotación marginal no se publicará ni se expedirá constancia alguna del acta anterior, salvo orden judicial o a solicitud de su Titular, haciéndose las anotaciones respectivas en la misma.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 709.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Si el reconocimiento se hiciere en oficina distinta de aquélla en que se levantó el acta de nacimiento, el Encargado del Registro Civil que autorice el acta del reconocimiento, remitirá copia de ésta al Encargado de la Oficina que haya registrado el nacimiento para que proceda conforme al artículo 676.
 
 #### CAPITULO IV · De las actas de adopción
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 710.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 Dictada la resolución que autorice la adopción, dentro del término de ocho días el Juez remitirá copia certificada de las diligencias al Oficial del Registro Civil que corresponda, a fin de que con la comparecencia del adoptante se levante el acta correspondiente.
 
@@ -4547,49 +4547,49 @@ Dictada la resolución que autorice la adopción, dentro del término de ocho d�
 
 La falta de registro de la adopción no quita a ésta sus efectos legales; pero sujeta al responsable a la pena señalada en el artículo 707.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 712.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 En los casos de adopción se levantará el acta de nacimiento en los mismos términos de la que se expide para los hijos consanguíneos.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 713.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 A partir del levantamiento del acta de adopción no se publicará ni se expedirá constancia alguna que revele el origen del adoptado ni su condición de tal, salvo providencia dictada en juicio, haciéndose las anotaciones en el acta de nacimiento cuyo original quedará reservado para los efectos del artículo 93.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 714.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga
 
-*REFORMADA SU DENOMINACION, G.O. 31 DE DICIEMBRE DE 1981*
-
 #### CAPITULO V · De la inscripción de sentencias ejecutorias.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
+*REFORMADA SU DENOMINACION, G.O. 31 DE DICIEMBRE DE 1981*
 
 ###### ARTICULO 715.
 
-Las autoridades judiciales que declaren: la ausencia, la presunción de muerte, la tutela, la incapacidad, la emancipación y habilitación de edad y el cambio, retención o modificación de nombre de personas físicas, remitirán al Oficial del Registro Civil correspondiente, copia certificada de la resolución ejecutoriada respectiva en el término de ocho días, para que se levante el acta correspondiente.
-
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
+
+Las autoridades judiciales que declaren: la ausencia, la presunción de muerte, la tutela, la incapacidad, la emancipación y habilitación de edad y el cambio, retención o modificación de nombre de personas físicas, remitirán al Oficial del Registro Civil correspondiente, copia certificada de la resolución ejecutoriada respectiva en el término de ocho días, para que se levante el acta correspondiente.
 
 ###### ARTICULO 716.
 
-Cuando se trate de auto de discernimiento de la tutela, pronunciado y publicado éste en los términos que disponga el Código de Procedimientos Civiles, el tutor, dentro de setenta y dos horas de hecha la publicación presentará copia certificada del auto mencionado al Encargado del Registro, para que se levante el acta respectiva. El curador cuidará del cumplimiento de este artículo.
-
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
+
+Cuando se trate de auto de discernimiento de la tutela, pronunciado y publicado éste en los términos que disponga el Código de Procedimientos Civiles, el tutor, dentro de setenta y dos horas de hecha la publicación presentará copia certificada del auto mencionado al Encargado del Registro, para que se levante el acta respectiva. El curador cuidará del cumplimiento de este artículo.
 
 ###### ARTICULO 717.
 
-En la inscripción de las actas a que se refiere este capítulo, por ningún motivo dejará de anotarse el nombre, edad, sexo, estado civil y nacionalidad de la persona de que se trate, los puntos resolutivos de la sentencia, fecha de ésta y tribunal que la dictó.
-
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
+En la inscripción de las actas a que se refiere este capítulo, por ningún motivo dejará de anotarse el nombre, edad, sexo, estado civil y nacionalidad de la persona de que se trate, los puntos resolutivos de la sentencia, fecha de ésta y tribunal que la dictó.
+
 ###### ARTICULO 718.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Además de los datos a que se refiere el artículo anterior, el acta de tutela contendrá:
 
@@ -4599,49 +4599,49 @@ II.- El nombre y demás generales de las personas que han tenido al incapacitado
 
 III.- La garantía dada por el tutor, expresando el nombre, apellido y demás generales del fiador, si la garantía consiste en fianza, o los datos que identifiquen a los bienes, si la garantía consiste en hipoteca o prenda.
 
-*DEROGADA, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 719.
+
+*DEROGADA, G.O. 3 DE FEBRERO DE 2014*
 
 Se deroga.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 720.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 En las actas de emancipación por decreto judicial, se insertará a la letra la resolución del Juez que autorizó la emancipación.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 721.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 En los casos del artículo 576, el Ejecutivo del Estado, al promulgar el Decreto de la Legislatura que otorgue la habilitación de edad, remitirá un ejemplar de éste, al Encargado del Registro Civil del domicilio del habilitado, para que levante el acta respectiva, insertando a la letra el decreto. El habilitado cuidará del cumplimiento de este artículo, pudiendo presentar él mismo el decreto de habilitación.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 722.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Extendida cualquiera de las actas a que se refiere este Capítulo, se hará la inserción en la de nacimiento en los términos del artículo 676, observándose para el caso de que no exista en la misma Oficina del Registro, lo prevenido en el artículo 709.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 723.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La omisión del registro de tutela, emancipación o la habilitación de edad, no quita a éstas sus efectos legales, pero sujeta al responsable a la pena señalada en el artículo 707.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 724.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 Cuando se recobre la capacidad legal para administrar, se revoque la tutela o se presente la persona declarada ausente o cuya muerte se presumía, se dará aviso al Oficial del Registro Civil por el mismo interesado y por la autoridad que corresponda, para que cancele la inscripción que se hubiere hecho respecto de los actos jurídicos susodichos.
 
-*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 #### CAPITULO VI · De las actas de matrimonio.
 
-*REFORMADO, G.O. 10 DE JUNIO DE 2020*
+*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 ###### ARTICULO 725.
+
+*REFORMADO, G.O. 10 DE JUNIO DE 2020*
 
 Las personas que pretendan contraer matrimonio presentarán un escrito al Oficial Encargado del Registro Civil del domicilio de cualquiera de ellas, que exprese:
 
@@ -4799,13 +4799,13 @@ También podrá exigir declaración bajo protesta a los testigos que los interes
 
 La sentencia ejecutoria que decrete un divorcio se remitirá en copia al Encargado del Registro Civil para que levante el acta correspondiente.
 
-*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 #### CAPITULO VII · De las actas de divorcio.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
+*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 ###### ARTICULO 743.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 El acta de divorcio expresará el nombre, apellido, edad, nacionalidad y domicilio de los divorciados, la fecha y lugar en que se celebró su matrimonio, la parte resolutiva de la sentencia que haya decretado el divorcio y demás datos que especifique la forma respectiva.
 
@@ -4813,13 +4813,13 @@ El acta de divorcio expresará el nombre, apellido, edad, nacionalidad y domicil
 
 Extendida el acta se anotarán las de nacimiento y matrimonio de los divorciados y la copia de la sentencia mencionada se archivará con el mismo número del acta de divorcio.
 
-*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 #### CAPITULO VIII · De las actas de defunción.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
+*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 ###### ARTICULO 745.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Ninguna inhumación o cremación se hará sin autorización escrita dada por el Encargado del Registro Civil, quien se asegurará suficientemente del fallecimiento. No se procederá a la inhumación o cremación sino hasta después de que transcurran veinticuatro horas del fallecimiento, excepto en los casos en que se ordene otra cosa por la autoridad que corresponda.
 
@@ -4827,9 +4827,9 @@ Ninguna inhumación o cremación se hará sin autorización escrita dada por el 
 
 En el acta de fallecimiento se asentarán los datos que el Encargado del Registro Civil adquiera, o la declaración que se le haga, y será firmada por dos testigos prefiriéndose para el caso los parientes, si los hay, o los vecinos. Si la persona ha muerto fuera de su habitación, uno de los testigos será aquel en cuya casa se haya verificado el fallecimiento, o alguno de los vecinos más inmediatos.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 747.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 El acta de defunción contendrá:
 
@@ -4859,9 +4859,9 @@ Los dueños o habitantes de la casa en que ocurra el fallecimiento; los director
 
 Si el fallecimiento ocurriere en un lugar o población en donde no haya oficina del Registro, la autoridad municipal extenderá la constancia respectiva que remitirá al Oficial del Registro Civil que corresponda, para que asiente el acta.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 750.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Cuando el Encargado del Registro Civil sospeche que la muerte fue violenta, dará parte al Ministerio Público, comunicándole todos los informes que tenga, para que proceda a la averiguación conforme a derecho. Cuando el Ministerio Público averigüe un fallecimiento, dará parte al Encargado del Registro Civil para que asiente el acta respectiva. Si se ignora el nombre del difunto, se asentarán las señas de éste, las de los vestidos y objetos que con él se hubieren encontrado y en general, todo lo que pueda conducir a identificar a la persona. Siempre que se adquieran mayores datos, se comunicarán al Encargado del Registro Civil para que haga la anotación en el acta y forme el apéndice respectivo.
 
@@ -4875,9 +4875,9 @@ Si no parece el cadáver, pero hay certeza de que alguna persona ha sucumbido en
 
 En el caso de muerte en el mar, a bordo de un buque nacional, el acta se formará de la manera prescrita en el artículo 747, en cuanto fuere posible, y la autorizará el capitán o patrono del buque, practicándose, además, lo dispuesto para los nacimientos en los artículos 697 y 698.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 753.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Cuando alguno falleciere en lugar distinto al del registro de su nacimiento, se procederá en los términos del artículo 709.
 
@@ -4893,43 +4893,43 @@ En todos los casos de muerte violenta en las prisiones o en las casas de detenci
 
 En los registros de nacimiento y matrimonio se hará referencia al acta de defunción, expresándose los folios en que conste ésta.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 757.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La exhumación de un cadáver para trasladarlo a otra fosa o cementerio, sólo procederá con la autorización del Encargado del Registro Civil que haya levantado el acta, quien hará la inserción a que se refiere el artículo 676.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 758.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 Cuando una autoridad ordene la exhumación y de ésta resulte que la causa de la muerte fue distinta a la anotada en el acta de defunción, se comunicará esta circunstancia al Oficial del Registro Civil que haya levantado el acta, para que proceda en los términos de la parte última del artículo anterior.
 
-*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 #### CAPITULO IX · De la rectificación de las actas del estado civil.
 
-*REFORMADO, G.O. 7 DE ABRIL DE 2025*
+*REFORMADA SU DENOMINACION Y REUBICADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 ###### ARTICULO 759.
 
-La rectificación o modificación de un acta del estado civil, no puede hacerse sino ante el Poder Judicial y en virtud de sentencia de éste, excepto en lo dispuesto en el artículo siguiente, en el reconocimiento que voluntariamente haga un padre de su hijo y en el trámite administrativo de reconocimiento de identidad de género autopercibida, los cuales se sujetarán a las prescripciones de este Código.
+*REFORMADO, G.O. 7 DE ABRIL DE 2025*
 
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
+La rectificación o modificación de un acta del estado civil, no puede hacerse sino ante el Poder Judicial y en virtud de sentencia de éste, excepto en lo dispuesto en el artículo siguiente, en el reconocimiento que voluntariamente haga un padre de su hijo y en el trámite administrativo de reconocimiento de identidad de género autopercibida, los cuales se sujetarán a las prescripciones de este Código.
 
 ###### ARTICULO 760.
 
-Artículo 760. Cuando la rectificación tienda a enmendar yerros o defectos mecanográficos, ortográficos, numéricos y otros meramente accidentales del acta asentada, o a precisar los apellidos que conforme a su registro de nacimiento correspondan a alguno de los cónyuges que hubieren comparecido al reconocimiento de un hijo autodenominándose en los términos del artículo 53 de este Código, el que tenga derecho a pedir su corrección podrá acudir ante el Oficial Encargado del Registro Civil que corresponda, quien de acuerdo con los lineamientos que al respecto expida la Dirección General del Registro Civil y oyendo al Ministerio Público, acordará lo procedente. Si el acuerdo es negativo, el interesado deberá demandar la rectificación en juicio.
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2019*
 
-*DEROGADO, G.O. 30 DE DICIEMBRE DE 1930*
+Artículo 760. Cuando la rectificación tienda a enmendar yerros o defectos mecanográficos, ortográficos, numéricos y otros meramente accidentales del acta asentada, o a precisar los apellidos que conforme a su registro de nacimiento correspondan a alguno de los cónyuges que hubieren comparecido al reconocimiento de un hijo autodenominándose en los términos del artículo 53 de este Código, el que tenga derecho a pedir su corrección podrá acudir ante el Oficial Encargado del Registro Civil que corresponda, quien de acuerdo con los lineamientos que al respecto expida la Dirección General del Registro Civil y oyendo al Ministerio Público, acordará lo procedente. Si el acuerdo es negativo, el interesado deberá demandar la rectificación en juicio.
 
 ###### ARTICULO 760 BIS.
 
+*DEROGADO, G.O. 30 DE DICIEMBRE DE 1930*
+
 Se deroga.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
-
 ###### ARTICULO 761.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
 
 Ha lugar a demandar la rectificación:
 
@@ -4937,9 +4937,9 @@ I.- Por falsedad, cuando se alegue que el suceso registrado no pasó; y
 
 II.- Por enmienda, cuando se solicite variar algún nombre u otra circunstancia esencial del acto registrado.
 
-*ADICIONADO, G.O. 7 DE ABRIL DE 2025*
-
 ###### ARTICULO 761 BIS.
+
+*ADICIONADO, G.O. 7 DE ABRIL DE 2025*
 
 Para el caso de quien solicite el trámite de reconocimiento de identidad de género autopercibida, se estará a lo previsto en los siguientes artículos.
 
@@ -4947,9 +4947,9 @@ El reconocimiento de identidad de género autopercibida es oponible ante tercero
 
 Se entiende por identidad de género, la vivencia interna e individual de género tal y como cada persona lo siente, la cual podría corresponder o no con el sexo asignado al momento del nacimiento y registrado en su acta primigenia; en ella se incluye la vivencia personal del cuerpo y de las diversas expresiones de género.
 
-*ADICIONADO, G.O. 7 DE ABRIL DE 2025*
-
 ###### ARTICULO 761 TER.
+
+*ADICIONADO, G.O. 7 DE ABRIL DE 2025*
 
 El trámite administrativo de reconocimiento de identidad de género autopercibida es integral, basado en el consentimiento libre e informado, confidencial, expedito, gratuito y sin la exigencia de certificaciones médicas, psicológicas, intervenciones quirúrgicas, tratamientos hormonales u otras que puedan resultar irrazonables, patologizantes o estigmatizantes, y que atenten contra la dignidad de la persona humana.
 
@@ -4997,17 +4997,17 @@ IV.-Los que según los artículos 279, 280 y 281, pueden continuar o intentar la
 
 El juicio de rectificación de acta se seguirá en la forma que se establezca en el Código de Procedimientos Civiles.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
-
 ###### ARTICULO 764.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 1981*
 
 La sentencia que cause ejecutoria se comunicará al Encargado del Registro Civil para que se haga la inserción y apéndice correspondiente, sea que el fallo conceda o niegue la rectificación.
 
 ### TITULO DECIMOTERCERO · DEL PATRIMONIO DE LA FAMILIA
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 765.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Pueden ser objeto del patrimonio de la familia cualesquiera de los siguientes bienes:
 
@@ -5029,9 +5029,9 @@ VI.- El equipo de trabajo de los profesionales, considerándose como tal, los li
 
 La constitución del patrimonio de la familia no hace pasar la propiedad de los bienes que a él quedan afectos, del que lo constituye a los miembros de la familia beneficiaria. Estos sólo tienen derecho de disfrutar de esos bienes, según lo dispuesto en el artículo siguiente.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 767.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Tienen derecho de aprovechar los bienes afectos al patrimonio de la familia, o de beneficiarse con su constitución, todas las personas a quienes el que lo constituye debe dar alimentos.
 
@@ -5053,9 +5053,9 @@ Sólo puede constituirse el patrimonio de la familia con bienes sitos en el Muni
 
 Cada familia sólo puede constituir un patrimonio. Los que se constituyan subsistiendo el primero, no producirán efecto legal alguno.
 
-*REFORMADO, G.O. 13 DE FEBRERO DE 2020*
-
 ###### ARTICULO 772.
+
+*REFORMADO, G.O. 13 DE FEBRERO DE 2020*
 
 El valor máximo de los bienes que constituyan el patrimonio familiar será el equivalente hasta por cincuenta mil veces el valor diario de la Unidad de Medida y Actualización vigente en la fecha en que se constituya el patrimonio.
 
@@ -5067,9 +5067,9 @@ I.-Con bienes de la propiedad del que lo constituye;
 
 II.-Con bienes que el Gobierno del Estado expropie, de conformidad con las leyes relativas.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 774.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 En el caso de la fracción I del artículo anterior, el miembro de la familia que quiera constituir el patrimonio, acudirá en la vía de jurisdicción voluntaria ante el Juez de lo Civil competente por razón del domicilio y presentará una solicitud en la cual expresará:
 
@@ -5081,9 +5081,9 @@ III.- La designación detallada y precisa de los bienes que lo van a constituir.
 
 IV.- La manifestación expresa y categórica que haga el promovente, de que es su voluntad constituir el patrimonio de familia en favor de las personas que menciona y con los bienes que describa en su solicitud.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 775.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Con la solicitud mencionada en el artículo anterior, se acompañarán las pruebas documentales públicas o privadas idóneas para justificar:
 
@@ -5097,9 +5097,9 @@ IV.- Avalúo pericial formulado por una o más personas morales o físicas, auto
 
 V.- Que los bienes susodichos no reportan gravámenes por hipoteca o embargo.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 776.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 El juez que reciba la solicitud, examinará ésta y las pruebas que la acompañen, pudiendo hacer al interesado las indicaciones necesarias para que sean satisfechos los requisitos señalados en los dos artículos precedentes.
 
@@ -5117,9 +5117,9 @@ En el caso de la fracción II del artículo 773, la constitución del patrimonio
 
 La constitución del patrimonio de la familia no puede hacerse en fraude de los derechos de los acreedores.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 780.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Constituido el patrimonio de la familia, ésta tiene obligación de habitar la casa, cultivar la parcela, ejercer el oficio o explotar el pequeño negocio a que se refiere el artículo 765. El juez de lo civil competente, del lugar en que esté constituido el patrimonio puede, por justa causa, autorizar para que se dé en arrendamiento la casa o en aparcería la parcela, hasta por el término de un año.
 
@@ -5159,15 +5159,15 @@ I.-Cuando se demuestra que su disminución es de gran necesidad o de notoria uti
 
 II.-Cuando el patrimonio familiar, por causas posteriores a su constitución, ha rebasado en más de un ciento por ciento el valor máximo que puede tener conforme al artículo 772.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 786.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 En el caso del artículo anterior, la reducción será aprobada por el Juez de lo Civil competente, previa comprobación que ante él se haga por cualquier interesado, de estar en alguno de los casos señalados en dicho precepto. La resolución respectiva se comunicará al encargado del Registro Público para que haga las cancelaciones parciales o las anotaciones correspondientes.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 787.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Se equipararán al patrimonio familiar, los solares y casas que sobre ellos se construyan, adquiridos en propiedad por los trabajadores en cumplimiento de las disposiciones contenidas en el título cuarto, capítulo III, de la Ley Federal del Trabajo y por lo tanto, serán intransmisibles y no estarán sujetos a embargo ni gravamen alguno, salvo los gravámenes normales derivados del financiamiento obtenido para la adquisición, siempre y cuando los trabajadores, individual y voluntariamente, acudan ante el juez de lo civil competente para que declare que la propiedad sobre dichos solares y casas queda sujeta al régimen del patrimonio de familia. La autorización judicial traerá como consecuencia inmediata, que se comunique por oficio al encargado del Registro Público de la Propiedad para su inscripción y anotación marginal de la inscripción del título de dominio respectivo, precisándose que la autorización surtirá efectos aun cuando las casas se hallen en proceso de construcción pero, dejará de surtirlos, si el contrato por el cual el trabajador adquirió la propiedad, es invalidado por sentencia judicial ejecutoria.
 
@@ -6559,25 +6559,25 @@ El usufructo no se extingue por el mal uso que haga el usufructuario de la cosa 
 
 Terminado el usufructo, los contratos que respecto de él haya celebrado el usufructuario, no obligan al propietario, y éste entrará en posesión de la cosa sin que contra él tengan derecho los que contrataron con el usufructuario, para pedirle indemnización por la disolución de sus contratos ni por las estipulaciones de éstos, que sólo pueden hacer valer contra el usufructuario y sus herederos, con la salvedad que establece el artículo 1024.
 
-*CAPÍTULO ADICIONADO, CON LOS ARTÍCULOS QUE LO CONFORMAN G.O. 3 DE AGOSTO DE 2020*
-
 #### CAPITULO IV BIS · DEL DERECHO DE SUPERFICIE
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
+*CAPÍTULO ADICIONADO, CON LOS ARTÍCULOS QUE LO CONFORMAN G.O. 3 DE AGOSTO DE 2020*
 
 ###### ARTÍCULO 1081 BIS.
 
-El derecho real de superficie consiste en la facultad temporal de usar, construir y mantener un edificio o plantación en suelo ajeno, o el adquirir una construcción o plantación ya existente separada del terreno donde se encuentren que en su caso podría ampliarse, gozando y disfrutando de ello. En ambos casos con autorización expresa del propietario del terreno y formalidades establecidas en el presente Código.
-
 *ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
+
+El derecho real de superficie consiste en la facultad temporal de usar, construir y mantener un edificio o plantación en suelo ajeno, o el adquirir una construcción o plantación ya existente separada del terreno donde se encuentren que en su caso podría ampliarse, gozando y disfrutando de ello. En ambos casos con autorización expresa del propietario del terreno y formalidades establecidas en el presente Código.
 
 ###### ARTÍCULO 1081 TER.
 
-El derecho real de superficie puede constituirse a título oneroso o gratuito, por acto entre vivos o por testamento, sobre la superficie del terreno o por debajo de ésta, sobre construcciones o siembras ya existentes o por realizar, sobre la totalidad del predio o una fracción del mismo; aprovechando y respetando en todo caso las disposiciones y limitaciones, respectivamente, de orden público en materia de desarrollo urbano.
-
 *ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
+El derecho real de superficie puede constituirse a título oneroso o gratuito, por acto entre vivos o por testamento, sobre la superficie del terreno o por debajo de ésta, sobre construcciones o siembras ya existentes o por realizar, sobre la totalidad del predio o una fracción del mismo; aprovechando y respetando en todo caso las disposiciones y limitaciones, respectivamente, de orden público en materia de desarrollo urbano.
+
 ###### ARTÍCULO 1081 QUATER.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 En el derecho de superficie el terreno pertenece permanentemente al propietario o superficiante, y lo sembrado o edificado temporalmente al superficiario en los términos del presente Código. En caso de que no se realice construcción por parte del superficiario sobre el terreno en que se constituye el derecho de superficie, éste no tendrá derecho de propiedad alguno sino únicamente derecho sobre el superficiante consistente en que le mantenga el derecho en su favor bajo las condiciones en que se estableció, en tanto no se extinga su derecho.
 
@@ -6585,15 +6585,15 @@ El superficiario podrá hacer uso de su derecho en términos de su respectivo t�
 
 Al extinguirse el derecho de superficie, lo construido en el terreno del superficiante durante su vigencia, pasará al dominio de éste o sus causahabientes a efecto de consolidar de forma exclusiva el derecho de propiedad nuevamente en su favor. En el caso de siembra el superficiante deberá esperar a que el superficiario realice la cosecha del último de sus cultivos en términos del presente Código.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 QUINQUIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 El derecho de superficie como derecho real de carácter temporal deberá constar en escritura donde el superficiante y superficiario consignen los términos de su acuerdo de conformidad con el presente Código, debiendo inscribirse el respectivo testimonio en el Registro Púbico de la Propiedad a efecto de que surta efectos frente a terceros.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 SEXIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 Puede el superficiario otorgar hipoteca u otros derechos reales sobre los bienes motivo de su derecho de superficie con los que éstos sean compatibles; pero los derechos reales o personales en su caso, que el superficiario constituya en favor de terceros respecto de la siembra, plantaciones o construcciones, concluyen al extinguirse éste sin causar perjuicio alguno al superficiante o terreno de éste.
 
@@ -6601,9 +6601,9 @@ Lo anterior no extinguirá de forma alguna las obligaciones de crédito que a t�
 
 El presente artículo deberá insertarse en toda escritura que constituya un derecho de superficie y su contenido deberá tenerse como condición resolutoria.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 SEPTIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 El derecho real de superficie no se extingue por la destrucción de lo sembrado o construido, salvo pacto en contrario. En caso de destrucción, puede el superficiario construir nuevamente, respetando los plazos y condiciones de su derecho.
 
@@ -6611,21 +6611,21 @@ El derecho real de superficie no se extingue por la destrucción de lo sembrado 
 
 En caso de que el superficiante o el superficiario deseen vender el terreno o las construcciones y siembras, respectivamente, ambos gozarán del derecho del tanto, siendo aplicable lo dispuesto en los artículos 985 y 986 respecto del tiempo así como los diversos 2237 y 2238 en su parte correspondiente en cuanto a su ejercicio y consecuencias.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 NONIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 El derecho de superficie debe constituirse a plazo fijo o sujeto a condición resolutoria, lo que deberá establecerse en el respectivo título constitutivo. En todo caso no podráexceder de cincuenta años.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### Artículo 1081 DECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 En el caso de venta a que se refiere el artículo 1081 Octies, el nuevo superficiante o superficiario deberá hacer saber por notificación vía judicial o notarial a la otra parte su respectivo derecho en un término de ocho días a partir de que se realice la enajenación.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 UNDECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 El derecho de superficie se extingue:
 
@@ -6641,31 +6641,31 @@ V. Por renuncia expresa del superficiario, salvo lo dispuesto respecto de las re
 
 VI. Por la pérdida total de la cosa que era objeto del derecho de superficie, subsistiendo el derecho constituido sobre lo que de la cosa haya quedado en caso de no haberse perdido ésta de manera completa.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 DUODECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 Declarada la nulidad del ato jurídico que dio origen al derecho de superficie, si existe construcción se aplicarán las reglas del derecho de accesión previstas en este Código. Lo mismo sucederá si se varían por el superficiario las características de la construcción o siembra acordadas en el título constitutivo del derecho de superficie.
 
 En caso de tratarse de siembra, el superficiante deberá permitir que concluya el ciclo correspondiente de tal manera que permita el levantamiento de la siembra, quedando obligado el superficiario al pago de una renta a juicio de peritos por el tiempo adicional al título que ello se prolongue.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTICULO 1081 TERDECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 La prescripción no puede comenzar, ni corre entre el superficiante y el superficiario.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 QUATERDECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 El terreno motivo del derecho de superficie sólo podrá ser destinado por el superficiario a actividades que las disposiciones de desarrollo urbano permitan.
 
 Los trámites, permisos o licencias y demás obligaciones que la siembra, uso o construcción del terreno causen conforme al objeto del terreno y el derecho constituido, corresponderán de forma exclusiva al superficiario, sin que causen perjuicio al superficiante o al terreno.
 
-*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 1081 QUINDECIES.
+
+*ADICIONADO, G.O. 3 DE AGOSTO DE 2020*
 
 La constitución del derecho de superficie impide al propietario del terreno la celebración de diverso contrato de arrendamiento u otro análogo con terceros respecto de la superficie sobre la que aquél pesa, que impida al superficiario el uso, goce o disfrute total de su derecho; sin importar si existe construcción o siembra.
 
@@ -7237,9 +7237,9 @@ En el caso previsto por el artículo que precede, el acreedor sólo podrá exigi
 
 La prescripción adquirida por el deudor principal, aprovecha siempre a sus fiadores.
 
-*REFORMADO, G.O. 7 DE AGOSTO DE 1937*
-
 ###### ARTICULO 1181.
+
+*REFORMADO, G.O. 7 DE AGOSTO DE 1937*
 
 La prescripción de los bienes, derechos y acciones susceptibles de propiedad privada, que pertenezcan al Estado, a los Municipios o a las Corporaciones que tengan el carácter de públicas, se computará duplicando los plazos que se señalan en los Capítulos II y III del Título Séptimo de este Código.
 
@@ -7265,9 +7265,9 @@ III.-Continua;
 
 IV.-Pública;
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
-
 ###### ARTICULO 1185.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
 
 Los bienes inmuebles se prescriben:
 
@@ -7281,9 +7281,9 @@ III.- En veinte años, cuando se poseen de mala fe si la posesión es en concept
 
 Los bienes muebles se prescriben en tres años cuando son poseídos con buena fe, pacífica y continuamente. Faltando la buena fe, se prescribirán en cinco años.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
-
 ###### ARTICULO 1187.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
 
 Cuando la posesión se adquiera por medio de violencia, aunque ésta cese y la posesión continúe pacíficamente, el plazo para la prescripción será de veinte años para los inmuebles y de cinco para los muebles, contados desde que cese la violencia.
 
@@ -7305,9 +7305,9 @@ La sentencia ejecutoria que declare procedente la acción de prescripción, se i
 
 La prescripción negativa se verifica por el solo transcurso del tiempo fijado por la ley.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
-
 ###### ARTICULO 1192.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 1932*
 
 Fuera de los casos de excepción, se necesita el lapso de veinte años, contados desde que una obligación pudo exigirse, para que se extinga el derecho de pedir su cumplimiento.
 
@@ -7567,15 +7567,15 @@ I.-Los menores que no han cumplido dieciséis años de edad, ya sean hombres o m
 
 II.-Los que habitual o accidentalmente no disfrutan de su cabal juicio.
 
-*REFORMADO, G.O. 30 DE ABRIL DE 2009*
-
 ###### ARTICULO 1240.
+
+*REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
 Es válido el testamento hecho por un apersona con discapacidad intelectual en un intervalo de lucidez, con tal de que al efecto se observen las prescripciones de los artículos siguientes.
 
-*REFORMADO, G.O. 30 DE ABRIL DE 2009*
-
 ###### ARTICULO 1241.
+
+*REFORMADO, G.O. 30 DE ABRIL DE 2009*
 
 Siempre que un apersona con discapacidad intelectual pretenda hacer testamento en un intervalo de lucidez, el tutor y en defecto de éste, la familia de aquél, presentará por escrito una solicitud al Juez que corresponda. El Juez nombrará dos médicos, de preferencia especialistas en la materia, para que examinen al enfermo y dictaminen acerca de su estado mental. El Juez tiene obligación de asistir al examen del enfermo, y podrá hacerle cuantas preguntas estime convenientes, a fin de cerciorarse de su capacidad para testar.
 
@@ -8295,9 +8295,9 @@ Si el testador acostumbró en vida dar al legatario cierta cantidad de dinero po
 
 El legado de educación dura hasta que el legatario sale de la menor edad.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
-
 ###### ARTICULO 1400.
+
+*REFORMADO, G.O. 3 DE FEBRERO DE 2014*
 
 Cesa también el legado de educación, si el legatario, durante la menor edad, obtiene profesión u oficio con que poder subsistir.
 
@@ -8489,9 +8489,9 @@ VI.-Los herederos o legatarios; sus descendientes, ascendientes, cónyuge o herm
 
 VII.-Los que hayan sido condenados por el delito de falsedad.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1436.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Cuando el testador ignore el idioma del país, concurrirá al acto y firmará el testamento junto con un intérprete designado por el mismo testador.
 
@@ -8525,35 +8525,35 @@ Si los interesados están ausentes o son desconocidos, la noticia se dará al ju
 
 #### CAPITULO II · Del testamento público abierto
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1444.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Testamento público abierto es el que se otorga ante notario.
 
 A petición del testador podrán intervenir dos testigos.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1445.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El testador expresará de un modo claro y terminante su voluntad al notario y a los testigos, en su caso. El notario redactará las cláusulas del testamento, sujetándose estrictamente a la voluntad del testador, y las leerá en voz alta para que éste manifieste si está conforme. Si lo estuviere, firmará el instrumento, asentándose el lugar, año, mes, día y hora en que hubiese sido otorgado.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1446.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Si uno de los testigos no pudiese o no supiese escribir, firmará el otro por él, lo que hará constar el notario.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1447.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Si el testador no puede o no sabe escribir, imprimirá las huellas de sus dedos pulgares y firmará a su ruego la persona que al efecto elija. Si le faltare uno de los pulgares, bastará la huella del restante, y si le faltaren ambos, bastará la firma de la persona que hubiere designado y la certificación que sobre el particular haga el notario.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1448.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
@@ -8561,15 +8561,15 @@ Derogado.
 
 El que fuere enteramente sordo; pero que sepa leer, deberá dar lectura a su testamento; si no supiere o no pudiere hacerlo, designará una persona que lo lea a su nombre.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1450.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Cuando sea ciego el testador se dará lectura al testamento dos veces: una por el notario, como está prescrito en el artículo 1445, y otra en igual forma por la persona que el testador designe, la que firmará a su ruego y encargo, observándose las formalidades que señala el artículo 1447.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1451.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Cuando el testador ignore el idioma del país, redactará el testamento en su propio idioma, que será traducido al español por el intérprete a que se refiere el artículo 1436. La traducción se transcribirá como testamento en el protocolo y el original se archivará en el apéndice.
 
@@ -8577,15 +8577,15 @@ Si el testador no puede o no sabe escribir, el intérprete escribirá el testame
 
 Si el testador no puede o no sabe leer, dictará en su idioma el testamento al intérprete. Traducido por éste, se procederá como dispone el párrafo anterior.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1452.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1453.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
@@ -8599,15 +8599,15 @@ El testamento notarial cerrado, puede ser escrito por el testador o por otra per
 
 El testador debe rubricar todas las hojas y firmar al calce del testamento; pero si no supiere o no pudiere hacerlo, podrá rubricar y firmar por él otra persona a su ruego.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1456.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 En el caso del artículo que precede, la persona que haya rubricado y firmado por el testador, concurrirá con él a la presentación del pliego cerrado; en este acto, el testador declarará que aquella persona rubricó y firmó en su nombre y firmará en la cubierta con el notario.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1457.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El papel en que esté escrito el testamento o el que le sirva de cubierta se depositará en un sobre que lo hará cerrar y sellar el testador en el acto del otorgamiento y lo exhibirá al notario.
 
@@ -8615,27 +8615,27 @@ El papel en que esté escrito el testamento o el que le sirva de cubierta se dep
 
 El testador, al hacer la presentación, declarará que en aquel pliego está contenida su última voluntad.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1459.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El notario dará fe del otorgamiento, con expresión de las formalidades requeridas en los artículos anteriores; esa constancia deberá extenderse en la cubierta del testamento y deberá ser firmada por el testador y el notario, quien, además, pondrá su sello.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1460.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1461.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Si al hacer la presentación del testamento no pudiere firmar el testador, lo hará otra persona en su nombre y en su presencia, observándose las formalidades del artículo 1447.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1462.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
@@ -8643,15 +8643,15 @@ Derogado.
 
 Los que no saben o no pueden leer, son inhábiles para hacer testamento cerrado.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1464.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El sordomudo podrá hacer testamento cerrado con tal que esté todo el escrito, fechado y firmado de su propia mano, y que al presentarlo al notario escriba en su presencia sobre la cubierta que en aquel pliego se contiene su última voluntad, y va escrita y firmada por él. El notario declarará en el acta de la cubierta que el testador lo escribió así, observándose, además, lo dispuesto en los artículos 1457 y 1459.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1465.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 En el caso del artículo anterior, si el testador no puede firmar la cubierta, se observará lo dispuesto en el artículo 1461.
 
@@ -8691,27 +8691,27 @@ El testador puede retirar, cuando le parezca, su testamento; pero la devolución
 
 El poder para la entrega y para la extracción del testamento, debe otorgarse en escritura pública, y esta circunstancia se hará constar en la nota respectiva.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1475.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Luego que el juez reciba un testamento cerrado, hará comparecer al notario que concurrió a su otorgamiento.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1476.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 El testamento cerrado no podrá ser abierto sino después de que el notario haya reconocido ante el juez su firma y la del testador o la de la persona que por éste hubiere firmado, y haya declarado si en su concepto está cerrado y sellado como lo estaba en el acto de la entrega.
 
-*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1477.
+
+*DEROGADO, G.O. 1 DE FEBRERO DE 1997*
 
 Derogado.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 1478.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Si no pudiere comparecer el notario por muerte, enfermedad o ausencia, el juez lo hará constar así por información, como también la legitimidad de las firmas y que en la fecha que lleva el testamento se encontraba aquel en el lugar en que éste se otorgó.
 
@@ -9033,15 +9033,15 @@ Si sólo quedaren descendientes de ulterior grado, la herencia se dividirá por 
 
 Concurriendo hijos con ascendientes, éstos sólo tendrán derecho a alimentos, que en ningún caso pueden exceder de la porción de uno de los hijos.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 1545.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El adoptado hereda como hijo.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 1546.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El adoptado y los parientes del adoptante tendrán el tratamiento que corresponde a parientes consanguíneos.
 
@@ -9073,15 +9073,15 @@ Si hubiere ascendientes por ambas líneas, se dividirá la herencia en dos parte
 
 Los miembros de cada línea dividirán entre sí por partes iguales la porción que les corresponda.
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 1553.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 En los casos de adopción, los parientes consanguíneos del adoptado no tendrán derecho a la sucesión legítima de éste.
 
-*DEROGADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 1554.
+
+*DEROGADO, G.O. 28 DE JUNIO DE 2012*
 
 Se deroga
 
@@ -9095,9 +9095,9 @@ Si el reconocimiento se hace después de que el descendiente haya adquirido bien
 
 #### CAPITULO IV · De la sucesión del cónyuge
 
-*REFORMADO, G.O. 28 DE JUNIO DE 2012*
-
 ###### ARTICULO 1557.
+
+*REFORMADO, G.O. 28 DE JUNIO DE 2012*
 
 El cónyuge que sobrevive, concurriendo con descendientes, tendrá el derecho de un hijo, si carece de bienes o los que tiene, al morir el autor de la sucesión, no igualan a la porción que a cada hijo debe corresponder.
 
@@ -10067,13 +10067,13 @@ No es lícito renunciar para lo futuro la nulidad que resulte del dolo o de la v
 
 Si habiendo cesado la violencia o siendo conocido el dolo, el que sufrió la violencia o padeció el engaño ratifica el contrato, no puede en lo sucesivo reclamar por semejantes vicios.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 #### CAPÍTULO V BIS · De los Mensajes de Datos
 
 *ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 ###### Artículo 1756 Bis.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Para efectos del presente Código, se deberán tomar en cuenta las definiciones siguientes:
 
@@ -10103,15 +10103,15 @@ XII. Sistema de Información: Todo sistema utilizado para generar, enviar, recib
 
 XIII. Titular del Certificado: Se entenderá a la persona a cuyo favor fue expedido el Certificado.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Ter.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 No se negarán efectos jurídicos, validez o fuerza obligatoria a cualquier tipo de información por la sola razón de que esté contenida en un Mensaje de Datos.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Quater.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Se presumirá que un Mensaje de Datos proviene del Emisor si ha sido enviado:
 
@@ -10121,9 +10121,9 @@ II. Usando medios de identificación, tales como claves o contraseñas del Emiso
 
 III. Por un Sistema de Información programado por el Emisor o en su nombre para que opere automáticamente.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Quinquies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Se presume que un Mensaje de Datos ha sido enviado por el Emisor y, por lo tanto, el Destinatario o la Parte que Confía, en su caso, podrá actuar en consecuencia, cuando:
 
@@ -10139,9 +10139,9 @@ b) A partir del momento en que el Destinatario o la Parte que Confía tenga cono
 
 Salvo prueba en contrario y sin perjuicio del uso de cualquier otro método de verificación de la identidad del Emisor, se presumirá que se actuó con la debida diligencia si el método que usó el Destinatario o la Parte que Confía cumple con los requisitos establecidos en este Código para la verificación de la fiabilidad de las Firmas Electrónicas.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Sexies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Salvo pacto en contrario entre el Emisor y el Destinatario, el momento de recepción de un Mensaje de Datos se determinará como sigue:
 
@@ -10153,15 +10153,15 @@ III. Si el Destinatario no ha designado un Sistema de Información, la recepció
 
 Lo dispuesto en este artículo será aplicable aun cuando el Sistema de Información esté ubicado en un lugar distinto de donde se tenga por recibido el Mensaje de Datos conforme al artículo 1756 undecies.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Septies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Salvo pacto en contrario entre el Emisor y el Destinatario, el Mensaje de Datos se tendrá por expedido cuando ingrese en un Sistema de Información que no esté bajo el control del Emisor o del Intermediario.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Octies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 En lo referente a acuse de recibo de Mensajes de Datos, se estará a lo siguiente:
 
@@ -10183,9 +10183,9 @@ El Emisor podrá dar aviso al Destinatario de que no ha recibido el acuse de rec
 
 IV. Cuando en el acuse de recibo se indique que el Mensaje de Datos recibido cumple con los requisitos técnicos convenidos o establecidos en ley, se presumirá que ello es así.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Novies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Cuando la ley exija la forma escrita para los actos, convenios o contratos, este supuesto se tendrá por cumplido tratándose de Mensaje de Datos, siempre que la información en él contenida se mantenga íntegra y sea accesible para su ulterior consulta, sin importar el formato en el que se encuentre o represente.
 
@@ -10193,9 +10193,9 @@ Cuando adicionalmente la ley exija la firma de las partes, dicho requisito se te
 
 En los casos en que la ley establezca como requisito que un acto jurídico deba otorgarse en instrumento ante fedatario público, éste y las partes obligadas podrán, a través de Mensajes de Datos, expresar los términos exactos en que las partes han decidido obligarse, en cuyo caso el fedatario público deberá hacer constar en el propio instrumento los elementos a través de los cuales se atribuyen dichos mensajes a las partes y conservar bajo su resguardo una versión íntegra de los mismos para su ulterior consulta, otorgando dicho instrumento de conformidad con la legislación aplicable que lo rige.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Decies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Cuando la ley requiera que la información sea presentada y conservada en su forma original, ese requisito quedará satisfecho respecto a un Mensaje de Datos:
 
@@ -10205,9 +10205,9 @@ II. De requerirse que la información sea presentada, si dicha información pued
 
 Para efectos de este artículo, se considerará que el contenido de un Mensaje de Datos es íntegro, si éste ha permanecido completo e inalterado independientemente de los cambios que hubiere podido sufrir el medio que lo contiene, resultado del proceso de comunicación, archivo o presentación. El grado de confiabilidad requerido será determinado conforme a los fines para los que se generó la información y de todas las circunstancias relevantes del caso.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Undecies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Salvo pacto en contrario entre el Emisor y el Destinatario, el Mensaje de Datos se tendrá por expedido en el lugar donde el Emisor tenga su domicilio y por recibido en el lugar donde el Destinatario tenga el suyo. Para los fines del presente artículo:
 
@@ -10215,15 +10215,13 @@ I. Si el Emisor o el Destinatario tienen más de un domicilio, su domicilio ser�
 
 II. Si el Emisor o el Destinatario no tienen domicilio legal, se estará a lo señalado en los artículos 37 y 41 de este Código.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Duodecies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Conforme al artículo 1756 Quater, siempre que se entienda que el Mensaje de Datos proviene del Emisor, o que el Destinatario tenga derecho a actuar con arreglo a este supuesto, dicho Destinatario tendrá derecho a considerar que el Mensaje de Datos recibido corresponde al que quería enviar el iniciador, y podrá proceder en consecuencia. El Destinatario no gozará de este derecho si sabía o hubiera sabido, de haber actuado con la debida diligencia, o de haber aplicado algún método previamente acordado, que la transmisión había dado lugar a un error en el Mensaje de Datos recibido.
 
 Se presume que cada Mensaje de Datos recibido es un Mensaje de Datos diferente, salvo que el Destinatario sepa, o debiera saber, de haber actuado con la debida diligencia, o de haber aplicado algún método previamente acordado, que el nuevo Mensaje de Datos era un duplicado.
-
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 #### CAPÍTULO V TER · De la Firma Electrónica
 
@@ -10231,11 +10229,13 @@ Se presume que cada Mensaje de Datos recibido es un Mensaje de Datos diferente, 
 
 ###### Artículo 1756 Terdecies.
 
-Las disposiciones del presente Código serán aplicadas de modo que no excluyan, restrinjan o priven de efecto jurídico cualquier método para crear una Firma Electrónica.
-
 *ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
+Las disposiciones del presente Código serán aplicadas de modo que no excluyan, restrinjan o priven de efecto jurídico cualquier método para crear una Firma Electrónica.
+
 ###### Artículo 1756 Quaterdecies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Cuando la ley requiera o las partes acuerden la existencia de una Firma en relación con un Mensaje de Datos, se entenderá satisfecho dicho requerimiento si se utiliza una Firma Electrónica que resulte apropiada para los fines para los cuales se generó o comunicó ese Mensaje de Datos. La Firma Electrónica se considerará Avanzada o Fiable si cumple, por lo menos, con los siguientes requisitos:
 
@@ -10249,9 +10249,9 @@ IV. Respecto a la integridad de la información de un Mensaje de Datos, sea posi
 
 Lo dispuesto en el presente artículo se entenderá sin perjuicio de la posibilidad de que cualquier persona demuestre de cualquier otra manera la fiabilidad de una Firma Electrónica; o presente pruebas de que una Firma Electrónica no es fiable.
 
-*ADICIONADO, G.O. 26 DE MAYO DE 2015*
-
 ###### Artículo 1756 Quindecies.
+
+*ADICIONADO, G.O. 26 DE MAYO DE 2015*
 
 Los Prestadores de Servicios de Certificación autorizados por la Secretaría de Economía en los términos de las leyes aplicables harán del conocimiento de los usuarios si las Firmas Electrónicas Avanzadas o Fiables que les ofrecen cumplen o no los requerimientos dispuestos en el artículo anterior.
 
@@ -10459,25 +10459,25 @@ Los contratos que no estén especialmente reglamentados en este Código, se regi
 
 Las disposiciones legales sobre contratos serán aplicables a todos los convenios y a otros actos jurídicos, en lo que no se oponga a la naturaleza de éstos o a disposiciones especiales de la ley sobre los mismos.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 15 DE NOVIEMBRE DE 1997*
-
 #### CAPITULO X-BIS · De la imprevisión en los contratos
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, G.O. 15 DE NOVIEMBRE DE 1997*
 
 ###### ARTICULO 1792-A.
 
-En los contratos bilaterales con prestaciones periódicas o continuas, así como en los contratos unilaterales, el consentimiento se entiende otorgado en las condiciones y circunstancias generales existentes en el momento de su celebración, salvo aquellos que aparezcan celebrados con carácter aleatorio.
-
 *ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
+
+En los contratos bilaterales con prestaciones periódicas o continuas, así como en los contratos unilaterales, el consentimiento se entiende otorgado en las condiciones y circunstancias generales existentes en el momento de su celebración, salvo aquellos que aparezcan celebrados con carácter aleatorio.
 
 ###### ARTICULO 1792-B.
 
-Cuando en cualquier momento del cumplimiento de los contratos a que se refiere el artículo anterior, cambien las condiciones y circunstancias generales, existentes en el momento de su celebración por acontecimientos extraordinarios que no se pudieron razonablemente prever por las partes, y que de llevarse adelante los términos de la convención resulten las prestaciones excesivamente onerosas para una de las partes y notoriamente favorable para la otra, en estos casos el contrato deberá ser modificado por el juez a petición de parte, conforme a la buena fe, a la mayor reciprocidad y a la equidad de intereses, y en caso de ser imposible aquello, podrá determinar que se extingan sus efectos.
-
 *ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
+Cuando en cualquier momento del cumplimiento de los contratos a que se refiere el artículo anterior, cambien las condiciones y circunstancias generales, existentes en el momento de su celebración por acontecimientos extraordinarios que no se pudieron razonablemente prever por las partes, y que de llevarse adelante los términos de la convención resulten las prestaciones excesivamente onerosas para una de las partes y notoriamente favorable para la otra, en estos casos el contrato deberá ser modificado por el juez a petición de parte, conforme a la buena fe, a la mayor reciprocidad y a la equidad de intereses, y en caso de ser imposible aquello, podrá determinar que se extingan sus efectos.
+
 ###### ARTICULO 1792-C.
+
+*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 La terminación del contrato o la modificación equitativa en la forma y modalidad de la ejecución, no se aplicará a las prestaciones realizadas antes de que surgiera el acontecimiento extraordinario sino sólo se aplicará a las prestaciones cubiertas o por cubrir con posterioridad a éste.
 
@@ -10485,21 +10485,21 @@ En estos casos la parte que haya obtenido la terminación o la modificación del
 
 Las resoluciones judiciales que en este caso se dicten admitirán el recurso de apelación en ambos efectos.
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 1792-D.
+
+*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Sólo se consideran como acontecimientos extraordinarios, aquellas alteraciones imprevisibles que sobrevienen por hechos o circunstancias que alteran la situación económica del país, de tal manera que de haberlas sabido el deudor no habría pactado en la forma que lo hizo, o no hubiera pactado.
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 1792-E.
+
+*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 La prescripción de las acciones anteriores, será igual al término que concede la ley para el ejercicio de la acción de cumplimiento o rescisión para cualquiera de las partes, según el contrato de que se trate.
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 1792-F.
+
+*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 1997*
 
 Para que tengan aplicación los artículos que preceden, el cumplimiento parcial o total del contrato, deberá estar pendiente por la causa o acontecimiento extraordinario señalado, y no por la culpa o mora del obligado.
 
@@ -10755,9 +10755,9 @@ Cuando sin el empleo de mecanismos, instrumentos, etc., a que se refiere el art�
 
 La reparación del daño debe consistir en el restablecimiento de la situación anterior a él, y cuando ello sea imposible, en el pago de daños y perjuicios.
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2010*
-
 ###### ARTICULO 1849.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2010*
 
 Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o bien en la consideración que de la misma tienen los demás. Se presumirá que hubo daño moral cuando se vulnere o menoscabe ilegítimamente la libertad o la integridad física o psíquica de las personas. Estarán sujetos a la reparación del daño moral de acuerdo a lo establecido por este ordenamiento y, por lo tanto, las conductas descritas se considerarán como hechos ilícitos:
 
@@ -10769,9 +10769,9 @@ III. El que presente denuncias o querellas calumniosas, entendiéndose por tales
 
 IV. Al que ofenda el honor, ataque la vida privada o la imagen propia de una persona.
 
-*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
-
 ###### ARTICULO 1849 BIS.
+
+*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
 
 Cuando un hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo o compensarlo, según sea el caso, mediante una indemnización en dinero, con independencia de que se haya causado un daño material, tanto en responsabilidad contractual como extracontractual.
 
@@ -10781,9 +10781,9 @@ La indemnización derivada del daño moral será determinada por el juez tomando
 
 La acción de reparación no es transmisible a terceros por acto entre vivos y sólo pasa a los herederos de la víctima cuando ésta haya intentado la acción en vida.
 
-*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
-
 ###### ARTICULO 1849 TER.
+
+*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
 
 Cuando el daño moral haya afectado a la víctima en su decoro, honor, reputación o consideración, el juez ordenará, a petición de ésta y con cargo al responsable, la publicación de un extracto de la sentencia que refleje adecuadamente la naturaleza y alcance de la misma, a través de los medios informativos que considere convenientes. En los casos en que el daño derive de un acto que haya tenido difusión en los medios informativos, el juez ordenará que los mismos den publicidad al extracto de la sentencia, con la misma relevancia que hubiere tenido la difusión original.
 
@@ -10791,9 +10791,9 @@ La reparación del daño moral, en su caso, deberá contener la obligación de l
 
 La reproducción fiel de información no da lugar al daño moral, aun en los casos en que la información reproducida no sea correcta y pueda dañar el honor de alguna persona, pues no constituye una responsabilidad para el que difunde dicha información, siempre y cuando se cite la fuente de donde se obtuvo.
 
-*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
-
 ###### ARTICULO 1849 QUÁTER.
+
+*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
 
 No estará obligado a la reparación del daño moral quien ejerza sus derechos de opinión, crítica, expresión e información, en los términos y con las limitaciones de los artículos 6o. y 7o. de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -12729,9 +12729,9 @@ En la venta de que habla el artículo 2246, mientras que no pasa la propiedad de
 
 El contrato de compra-venta no requiere para su validez formalidad alguna especial, sino cuando recae sobre un inmueble.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
-
 ###### ARTICULO 2252.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
 
 La venta de todo o parte de un inmueble, cuyo valor fiscal no exceda de diez mil pesos, podrá hacerse en instrumento privado que firmarán el vendedor, el comprador y dos testigos y ratificadas las firmas ante Notario Público o un juez municipal.
 
@@ -12743,15 +12743,15 @@ Si alguno de los contratantes no supiere escribir, firmará a su nombre y a su r
 
 De dicho instrumento se formarán dos originales, uno para el comprador y otro para el Registro Público.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
-
 ###### ARTICULO 2255.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
 
 Si el valor fiscal del inmueble excede de diez mil pesos, su venta se hará en escritura pública.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
-
 ###### ARTICULO 2256.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 1979*
 
 Tratándose de bienes ya inscritos en el Registro y cuyo valor no exceda de cinco mil pesos, cuando el precio se pague al contado, puede hacerse la transmisión del dominio por endoso puesto en el mismo documento que informe del derecho del vendedor a cuyo nombre esté inscrito el bien.
 
@@ -13149,27 +13149,27 @@ Se prohibe a los Magistrados, a los Jueces y a cualesquiera otros empleados púb
 
 Se prohibe a los encargados de los establecimientos públicos y a los funcionarios y empleados públicos, tomar en arrendamiento los bienes que con los expresados caracteres administren.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2339.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendamiento debe otorgarse por escrito cuando la renta pase de tres mil pesos mensuales.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2340.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Si el predio fuere rústico y la renta pasare de cuarenta mil pesos anuales, el contrato se otorgará en escritura pública.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2341.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El contrato de arrendamiento no será rescindido por la muerte del arrendador ni del arrendatario. Cualquier cláusula en contrario no producirá efecto.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2342.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Si durante la vigencia del contrato de arrendamiento, por cualquier motivo se verificare la transmisión de la propiedad del inmueble arrendado, el arrendamiento subsistirá en los términos del contrato. Respecto al pago de las rentas, el arrendatario tendrá obligación de pagar al nuevo propietario la renta estipulada en el contrato, desde la fecha en que se le notifique judicialmente o extrajudicialmente ante Notario haberse otorgado el correspondiente título de propiedad. Sin este requisito, el retraso en el pago de la renta no producirá los efectos de la mora.
 
@@ -13177,9 +13177,9 @@ Si durante la vigencia del contrato de arrendamiento, por cualquier motivo se ve
 
 Si la transmisión de la propiedad se hiciere por causa de utilidad pública, el contrato se rescindirá, pero el arrendador y el arrendatario, deberán ser indemnizados por el expropiador, conforme a lo que establezca la ley respectiva.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2344.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Los arrendamientos de bienes municipales, del Estado o de organismos públicos, estarán sujetos a las disposiciones del derecho administrativo, y en lo que no lo estuvieren, a las disposiciones de este Título.
 
@@ -13207,21 +13207,21 @@ La entrega de la cosa se hará en el tiempo convenido; y si no hubiere convenio,
 
 El arrendador no puede, durante el arrendamiento, mudar la forma de la cosa arrendada, ni intervenir en el uso legítimo de ella, salvo el caso designado en la fracción III, del artículo 2345.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2348.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendatario está obligado a poner en conocimiento del arrendador, judicial o extrajudicialmente ante Notario y a la brevedad posible, la necesidad de las reparaciones bajo pena de pagar los daños y perjuicios que su omisión cause.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2349.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Si el arrendador no cumpliere con hacer las reparaciones necesarias para el uso a que esté destinada la cosa, quedará a elección del arrendatario rescindir el arrendamiento u ocurrir al juez para que lo autorice a realizarlas con cargo al importe de rentas. El procedimiento será el previsto para los incidentes en el Código de Procedimientos Civiles.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2350.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El juez, según las circunstancias del caso, decidirá además sobre el pago de los daños y perjuicios que se causen al arrendatario por falta de oportunidad en las reparaciones.
 
@@ -13283,9 +13283,9 @@ III.-A servirse de la cosa solamente para el uso convenido o conforme a la natur
 
 El arrendatario no está obligado a pagar la renta sino desde el día en que reciba la cosa arrendada, salvo pacto en contrario.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2360.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 La renta será pagada en la casa, habitación o despacho del arrendatario. La cláusula en contrario se tendrá por no puesta.
 
@@ -13321,9 +13321,9 @@ Si la privación del uso proviene de la evicción del predio, se observará lo d
 
 El arrendatario es responsable del incendio, a no ser que provenga de caso fortuito, fuerza mayor o vicio de construcción.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2369.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendatario no responde del incendio que se haya comunicado de otra parte, si tomó las precauciones que estuvieran a su alcance para evitar que el fuego se propagara.
 
@@ -13339,15 +13339,15 @@ Si alguno de los arrendatarios prueba que el fuego no pudo comenzar en la parte 
 
 La responsabilidad en los casos de que tratan los artículos anteriores, comprende no solamente el pago de los daños y perjuicios sufridos por el propietario, sino el de los que se hayan causado a otras personas, siempre que provengan directamente del incendio.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2373.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendatario que va a establecer en la finca arrendada una industria peligrosa, tiene obligación de asegurar dicha finca contra el riesgo que origine el ejercicio de esa industria.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2374.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendatario no puede, sin consentimiento expreso del arrendador, variar la forma de la cosa arrendada; si lo hace, es causa de rescisión y debe restablecerla al estado en que la recibió, siendo, además, responsable de los daños y perjuicios.
 
@@ -13373,9 +13373,9 @@ Si la misma cosa se ha dado en arrendamiento separadamente a dos o más personas
 
 Si el arrendamiento debe ser inscrito en el Registro, sólo vale el inscrito.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2380.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Si el arrendatario está al corriente en el pago de la renta y ha cuidado la cosa arrendada, tendrá derecho a que en igualdad de condiciones debidamente probadas, se le prefiera a otro interesado en el nuevo arrendamiento de la finca. También gozará del derecho del tanto si el propietario quiere vender la finca arrendada, aplicándose en lo conducente lo dispuesto en los artículos 2237 y 2238. Si no se respeta este derecho la venta será válida, pero el vendedor será responsable de daños y perjuicios que en ningún caso serán menores al 10% del valor comercial del inmueble.
 
@@ -13385,9 +13385,9 @@ Si el arrendatario está al corriente en el pago de la renta y ha cuidado la cos
 
 No podrá darse en arrendamiento una localidad que no reúna las condiciones de higiene y salubridad exigidas en el Código Sanitario.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2382.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendador que no realice las obras que ordene la autoridad competente como necesarias para que una localidad sea habitable e higiénica, es responsable de los daños y perjuicios que los inquilinos sufran por esa causa.
 
@@ -13399,9 +13399,9 @@ Cuando proceda otorgar fianza, el propietario no podrá rehusar como fiador a un
 
 No puede renunciarse anticipadamente el derecho de cobrar la indemnización que concede el artículo 2382.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2385.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 La renta debe pagarse en los plazos convenidos, y a falta de convenio, por meses vencidos. Para que se produzca en contra del arrendatario los efectos de la mora, es necesario que sea requerido de pago por el arrendador, judicial o extrajudicialmente ante Notario, dentro de los diez días siguientes en que la renta debía ser cubierta. Si el arrendatario paga la renta y los costos del requerimiento o justifique que hizo consignación de su importe, tampoco incurrirá en mora.
 
@@ -13519,25 +13519,25 @@ Lo dispuesto en el artículo 2398, es aplicable a los aperos de la finca arrenda
 
 #### CAPITULO VII · Disposiciones especiales respecto de los arrendamientos por tiempo indeterminado
 
-*REFORMADO, G.O. 01 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 2411.
+
+*REFORMADO, G.O. 01 DE NOVIEMBRE DE 2011*
 
 Los arrendamientos de inmuebles rústicos o urbanos, que no se hayan celebrado por tiempo expresamente determinado, concluirán a voluntad de cualquiera de las partes, previa notificación judicial o notarial a la otra parte, con dos meses de anticipación si el inmueble es urbano, o un año si es rústico.
 
 Si el bien arrendado es rústico deberá observarse, además, lo dispuesto en los artículos 2390 y 2391.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2412.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Dado el aviso, el arrendatario del predio urbano está obligado en los dos últimos meses del término a que se refiere el artículo anterior a poner cédulas y a mostrar el interior de la casa a los que pretendan rentarla.
 
 #### CAPITULO VIII · Del subarriendo
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2413.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendatario no puede subarrendar la cosa arrendada en todo, ni en parte, ni ceder sus derechos sin consentimiento por escrito del arrendador; si lo hiciere, será causa de rescisión y responderá solidariamente con el subarrendatario, de los daños y perjuicios.
 
@@ -13575,9 +13575,9 @@ VIII.-Por evicción de la cosa dada en arrendamiento.
 
 Si el arrendamiento se ha hecho por tiempo determinado, concluye en el día prefijado sin necesidad de desahucio. Si no se ha señalado tiempo, se observará lo que disponen los artículos 2411 y 2412.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2418.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 Vencido un contrato de arrendamiento celebrado por tiempo determinado, tiene derecho el arrendatario que esté al corriente en el pago de la renta y haya cuidado el inmueble que fue su objeto, a que se le prorrogue hasta por dos años más ese contrato, pudiéndose aumentar la renta hasta en un diez por ciento si se trata de casa habitación y hasta en un veinte por ciento si en el inmueble arrendado está establecida una negociación comercial o industrial.
 
@@ -13585,9 +13585,9 @@ Quedan exceptuados de la obligación de prorrogar el contrato, los propietarios 
 
 El Estado o los municipios que hayan celebrado contratos de interés público para la explotación, uso o aprovechamiento de predios rústicos o urbanos, también se sujetarán a las reglas previstas en este artículo.
 
-*REFORMADO, G.O. 1 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 2419.
+
+*REFORMADO, G.O. 1 DE NOVIEMBRE DE 2011*
 
 Si después de terminado el arrendamiento y su prórroga, si la hubo, continúa el arrendatario sin oposición en el goce y uso del predio, se entenderá renovado el contrato por:
 
@@ -13599,9 +13599,9 @@ III. Tres años para industria, tiendas departamentales, centros comerciales, bo
 
 IV. Un año en los casos de fincas rústicas.
 
-*REFORMADO, G.O. 1 DE NOVIEMBRE DE 2011*
-
 ###### ARTICULO 2420.
+
+*REFORMADO, G.O. 1 DE NOVIEMBRE DE 2011*
 
 En los casos previstos por el artículo anterior, el arrendatario deberá pagar la renta que corresponda al tiempo que exceda al del contrato, con arreglo a lo que pagaba.
 
@@ -13611,9 +13611,9 @@ Lo dispuesto en este artículo se entenderá sin perjuicio de lo que dispongan l
 
 Cuando haya prórroga en el contrato de arrendamiento, y en los casos de que hablan los dos artículos anteriores, cesan las obligaciones otorgadas por un tercero para la seguridad del arrendamiento, salvo convenio en contrario.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
-
 ###### ARTICULO 2422.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 1980*
 
 El arrendador puede demandar la rescisión del contrato:
 
@@ -15717,9 +15717,9 @@ El acreedor hipotecario puede adquirir la cosa hipotecada, en remate judicial, o
 
 Puede también convenir con el deudor en que se le adjudique en el precio que se fije al exigirse la deuda, pero no al constituirse la hipoteca. Este convenio no puede perjudicar los derechos de tercero.
 
-*REFORMADO, G.O. 18 DE MAYO DE 1939*
-
 ###### ARTICULO 2850.
+
+*REFORMADO, G.O. 18 DE MAYO DE 1939*
 
 Cuando el crédito hipotecario exceda de un mil pesos, la hipoteca debe otorgarse en escritura pública. Cuando no exceda de esa cantidad podrá otorgarse en escritura privada, ante dos testigos, de la cual se harán tantos ejemplares como sean las partes contratantes.
 
@@ -16205,9 +16205,9 @@ Con los bienes restantes serán pagados todos los demás créditos que no estén
 
 Subsiste en el Estado el Registro Público de la Propiedad, de acuerdo con lo dispuesto en este Título y en la Ley y Reglamento de la materia.
 
-*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
-
 ###### ARTICULO 2933.
+
+*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
 
 El número de oficinas, la organización y el funcionamiento de las mismas, así como su dirección técnica, se fijarán por la Ley Reglamentaria correspondiente.
 
@@ -16293,15 +16293,15 @@ No pueden los bienes raíces o los derechos reales impuestos sobre los mismos, a
 
 #### CAPITULO III · Del modo de hacer el registro y de las personas que tienen derecho de pedir la inscripción
 
-*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
-
 ###### ARTICULO 2943.
+
+*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
 
 La inscripción de los documentos puede pedirse por todo el que tenga interés legítimo en asegurar el derecho que se va a inscribir, o por el Notario que haya autorizado la escritura correspondiente, y deberá hacerse únicamente cuando los bienes a que se refieran los títulos, derechos o actos de que se trate, estén ubicados en jurisdicción de la Oficina donde se pretenda hacer el registro.
 
-*REFORMADO, G.O. 29 DE MAYO DE 1971*
-
 ###### ARTICULO 2944.
+
+*REFORMADO, G.O. 29 DE MAYO DE 1971*
 
 Sólo se registrarán:
 
@@ -16317,9 +16317,9 @@ Los funcionarios a que se refiere el párrafo anterior, estarán provistos de un
 
 El interesado presentará el título que va a ser registrado y cuando se trate de documentos que impliquen transmisiones o modificaciones de la propiedad de fincas rústicas o urbanas, un plano o croquis de esas fincas.
 
-*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
-
 ###### ARTICULO 2946.
+
+*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
 
 El registrador hará la inscripción si encuentra que el documento presentado es de los que deben inscribirse; llena las formas extrínsecas exigidas por la Ley y no existe en contra de tal acto oposición fundada de persona que tenga interés legítimo en el mismo, ni resolución negativa de la Dirección Técnica del Registro, a la que se hubiese consultado previamente.
 
@@ -16351,9 +16351,9 @@ VII.-La fecha del título y el funcionario que lo haya autorizado;
 
 VIII.-El día y hora de la presentación del título en el Registro.
 
-*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
-
 ###### ARTICULO 2949.
+
+*REFORMADO, G.O. 24 DE DICIEMBRE DE 1942*
 
 El registrador que haga una inscripción sin cumplir lo dispuesto en el artículo anterior y en el 2946, será responsable de los daños y perjuicios que cause a los interesados, y sufrirá una suspensión de empleo por tres meses.
 
@@ -16361,9 +16361,9 @@ El registrador que haga una inscripción sin cumplir lo dispuesto en el artícul
 
 El registro producirá sus efectos desde el día y la hora en que el documento se hubiese presentado en la oficina registradora, salvo lo dispuesto en el artículo siguiente.
 
-*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
-
 ###### ARTICULO 2951.
+
+*REFORMADO, G.O. 1 DE FEBRERO DE 1997*
 
 Cuando alguna persona tenga interés en celebrar un acto jurídico por medio del cual declare, reconozca, adquiera, transmita, modifique, limite, grave o extinga la propiedad o posesión de bienes raíces, o cualquier derecho real sobre los mismos, o sin serle, sea inscribible, y dicho acto jurídico para su validez deba constar en escritura pública, el notario ante quien vaya formalizarse, solicitará a la oficina del Registro Público de la Propiedad en el que se halle inscrito el bien o el derecho de que se trate, información sobre la situación jurídica vigente que aquél o éste guardan. En su solicitud el notario describirá el inmueble y su antecedente registral, mencionará a su titular y el negocio jurídico propalado. El registrador con esta solicitud que tendrá efectos de primer aviso preventivo y sin cobro de derechos por este concepto, procederá inmediatamente a:
 

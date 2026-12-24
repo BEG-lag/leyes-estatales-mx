@@ -429,9 +429,9 @@ IV. El beneficio directamente obtenido por el infractor por los actos u omisione
 
 La amonestación con apercibimiento sólo será aplicable a los infractores por primera vez, a criterio de la Secretaría, a quien cometa la infracción prevista en la fracción I del artículo 34.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 La Secretaría sancionará con multa de una a quinientas veces el valor diario de la Unidad de Medida y Actualización a quien cometa las infracciones II y IV previstas en el artículo 34.
 

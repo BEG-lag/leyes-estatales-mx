@@ -19,9 +19,9 @@ congress_last_reform: '2026-11-17'
 
 Esta Ley es de orden público e interés social; de observancia en todo el territorio del Estado; y corresponde su aplicación a las autoridades estatales y municipales, así como a los sectores social y privado, en los términos que prevé.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Este Ordenamiento tiene por objeto establecer las bases para la coordinación y colaboración entre las autoridades estatales y municipales, y de éstas con las federales, así como la participación de los sectores social y privado, en materia de cultura física y deporte, en observancia al reconocimiento del derecho a la cultura física y el deporte como derecho fundamental reconocido en el artículo 4° de la Constitución Política de los Estados Unidos Mexicanos, con las siguientes finalidades:
 
@@ -167,15 +167,15 @@ XX. Recreación Física: Actividad física con fines lúdicos que permiten la ut
 
 Serán de aplicación supletoria a esta Ley, la Ley General de Cultura Física y Deporte y su Reglamento, los principios generales de derechos y demás disposiciones aplicables.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Son sujetos de esta Ley las personas deportistas, educadoras físicas, entrenadoras deportivas, técnicas, los organismos deportivos de los sectores públicos, privado y social, equipos, clubes, asociaciones, ligas deportivas, jueces, árbitros y demás personas que por su naturaleza, condiciones o funciones sean susceptibles a los sistemas estatales o municipales de cultura física y deporte.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 8º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Las autoridades estatales y municipales promoverán y fomentarán la activación física, la cultura física y el deporte en el ámbito de su competencia, de conformidad con las bases de coordinación previstas por la Ley General, esta Ley y demás ordenamientos aplicables, sentando las bases para el adecuado ejercicio del derecho de todos los habitantes del Estado, a la cultura física y a la práctica del deporte.
 
@@ -201,9 +201,9 @@ La función educativa del deporte debe de implicar además de la enseñanza de t
 
 #### CAPÍTULO II · De los Sistemas Estatal y Municipales de Cultura Física y Deporte
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 La Persona titular del Ejecutivo del Estado y las personas titulares de las presidencias municipales, a través de su instancia de gobierno respectiva, constituirán el correspondiente Sistema de Cultura Física y Deporte, consistente en el conjunto de acciones, estrategias, recursos, métodos y procedimientos destinados a impulsar, fomentar y desarrollar la actividad física, la cultura física y el deporte en su correspondiente ámbito de gobierno.
 
@@ -223,9 +223,9 @@ II. Las asociaciones deportivas estatales y municipales, y
 
 III. Las sociedades que estén reconocidos en términos de esta Ley y demás disposiciones aplicables.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Los sistemas estatal y municipal deberán sesionar en Pleno cuando menos dos veces al año y su respectivo Consejo Directivo en las fechas que éstos determinen, a efecto de fijar la política operativa y de instrumentación en materia de activación física, cultura física y deporte y dar cumplimiento a su respectivo Programa en la materia. El Instituto Potosino de Cultura Física y Deporte en el ámbito estatal y la Instancia Administrativa Municipal Equivalente tendrán la responsabilidad de integrar al correspondiente Programa los acuerdos del Sistema respectivo Los sistemas estarán dirigidos por el respectivo Pleno, el Consejo Directivo y la Presidencia.
 
@@ -489,9 +489,9 @@ g) La persona titular del Órgano de Control Interno o la persona que éste desi
 
 Por cada miembro propietario, habrá un suplente, quien tendrá las mismas facultades del titular en su ausencia. El cargo de miembro de la Junta de Gobierno será honorifico por lo que no percibirán retribución alguna.
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 La Junta de Gobierno celebrará sesiones cuando menos cuatro veces al año. Asimismo, podrá celebrar sesiones extraordinarias, cada vez que estime necesario, previa convocatoria de la persona titular de la Secretaría Técnico a solicitud de la Junta de Gobierno, de por lo menos dos integrantes del órgano o cuando lo estime necesario la persona titular de la Dirección General o su equivalente en los municipios.
 
@@ -543,9 +543,9 @@ XII. Analizar y en su caso aprobar el informe anual de actividades y estados de 
 
 XIII. Las demás que conforme a las disposiciones legales le correspondan y sean necesarias para alcanzar sus objetivos.
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 La persona titular de la Presidencia de la Junta de Gobierno tendrá las siguientes atribuciones:
 
@@ -561,9 +561,9 @@ V. Invitar a participar en las sesiones de la Junta de Gobierno y por acuerdo ex
 
 VI. Las demás que le confiera la Junta de Gobierno.
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 La persona titular de la Secretaría Técnica de la Junta de Gobierno tendrá las siguientes atribuciones:
 
@@ -577,9 +577,9 @@ III. Elaborar de acuerdo con la persona titular de la Presidencia de la Junta de
 
 IV. Ejecutar los acuerdos de la Junta de Gobierno.
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 La persona titular de la Dirección General del Instituto o el equivalente en los municipios tendrán las siguientes atribuciones:
 
@@ -897,9 +897,9 @@ Las personas morales, cualquiera que sea su naturaleza jurídica, estructura y d
 
 #### CAPÍTULO VIII · De los Derechos y Obligaciones del Deportista
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 Son derechos de la persona deportista:
 
@@ -925,9 +925,9 @@ VII Bis. Tener, en el caso de los menores de edad para poder asistir a cualquier
 
 VIII. Los demás que le señale esta Ley y su Reglamento.
 
-*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO EN EL P.O DEL EDO. EL 05 DE MARZO DE 2026*
 
 Son obligaciones de la persona deportista:
 
@@ -1087,9 +1087,9 @@ Asimismo, deberán respetarse los programas y calendarios previamente establecid
 
 #### CAPÍTULO XIII · De la Enseñanza, Investigación y Difusión
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2023*
 
 Las autoridades estatales y municipales, así como organismos públicos, sociales y privados en el Estado, participarán en coordinación con la CONADE en la elaboración de programas de capacitación en actividades de activación física, cultura física y deporte; y en el establecimiento de escuelas y centros de educación y capacitación para la formación de profesionales y técnicos en ramas de la cultura física y el deporte. En los citados programas, se deberá contemplar la capacitación respecto a la atención de las personas con algún tipo de discapacidad y dentro de las actividades deportivas, se incluirá la formación en la práctica del ajedrez.
 
@@ -1103,9 +1103,9 @@ Los órganos estatales y municipales en la Entidad participaran en el desarrollo
 
 El Instituto promoverá en coordinación con la Secretaria de Educación Pública del Estado, el desarrollo e investigación en las áreas de Medicina Deportiva, Biomecánica, Control del Dopaje, Psicología del Deporte, Nutrición y demás ciencias aplicadas al deporte y las que se requieran para la práctica óptima de la cultura física y el deporte.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 . Las personas deportistas integrantes de los sistemas Estatal y municipales tendrán derecho a recibir atención médica. Para tal efecto, las autoridades estatales y municipales promoverán los mecanismos de concertación con las instituciones públicas o privadas que integran el sector salud.
 
@@ -1175,9 +1175,9 @@ El Ejecutivo del Estado creará el Salón de Honor del Deporte Potosino, como un
 
 Asimismo, el Instituto premiará a las potosinas y potosinos que lleguen a representar por más de dos ocasiones al país en juegos olímpicos o mundiales en alguna disciplina deportiva, con fin de fomentar la participación en estos eventos.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Las personas deportistas potosinas que por sus merecimientos ingresen al Salón de Honor del Deporte, serán seleccionados a través de propuestas de las organizaciones deportivas de cada una de las diferentes disciplinas
 
@@ -1189,9 +1189,9 @@ El Instituto Potosino de Cultura Física y Deporte establecerá los requisitos, 
 
 Para efectos del presente Ordenamiento se considera beca deportiva, a la prestación económica mensual que otorga el Estado, municipio o institución educativa de carácter público o privado al deportista de la Entidad, por un ciclo anual, derivado del análisis de continuidad con que ha destacado en su especialidad.
 
-*REFORMADO, P.O. 03 DE MAYO DE 2018*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 03 DE MAYO DE 2018*
 
 Las becas deportivas se otorgarán únicamente a deportistas oriundos del Estado, o que tengan su residencia, o realicen sus estudios en el mismo, que no participen en el deporte profesional, y que representen al Estado o a los municipios, en competencias a nivel Estatal y Nacional, como reconocimiento a su dedicación, desempeño y logros deportivos, con la finalidad de promover la continuidad de la práctica del deporte, así como el crecimiento de talentos deportivos y de alto rendimiento.
 
@@ -1207,9 +1207,9 @@ A los deportistas con alguna discapacidad se buscará darles un trato sin distin
 
 Las Becas deportivas que concede el Gobierno del Estado, ya sea en especie o en recurso económico, a través del Instituto Potosino de Cultura Física y Deporte, son complementarias a las que otorguen los ayuntamientos, las asociaciones deportivas estatales, las federaciones deportivas nacionales, así como los patrocinadores de la iniciativa privada a los deportistas de la Entidad.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 La beca deportiva será suspendida cuando la persona beneficiaria:
 
@@ -1243,15 +1243,15 @@ Las autoridades estatales y municipales, en sus respectivos ámbitos de competen
 
 #### CAPÍTULO XVII · De la Prevención de la Violencia en el Deporte
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Las disposiciones previstas en La Ley General de Cultura Física y Deporte, así como lo previsto en esta Ley, serán aplicables a todos los eventos deportivos, sin perjuicio de dar cumplimiento a otros ordenamientos, que en la materia dicten la Federación, el Estado y los Municipios.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Para efectos de esta Ley, por actos o conductas violentas o que inciten a la violencia en el deporte, se entienden los previstos por el artículo 138 de la Ley General de Cultura Física y Deporte.
 
@@ -1343,9 +1343,9 @@ El procedimiento para la elección y nombramiento de los vocales, así como los 
 
 Las personas titulares e integrantes de los Órganos de la Comisión Especial serán honoríficos y por su desempeño no cobrarán sueldo o emolumento alguno.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
-
 ###### ARTÍCULO 120.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
 Las sesiones del Pleno y del Consejo Directivo de la Comisión Especial serán ordinarias y extraordinarias, debiendo ser convocadas por su Presidencia de conformidad con el Reglamento Interior que emita la Comisión Especial. Se considerarán legalmente instaladas cuando se encuentren reunidos la mayoría de los integrantes del Pleno o del Consejo Directivo de la Comisión Especial, sus decisiones se tomarán por mayoría de votos, teniendo la Presidencia voto de calidad en caso de empate.
 
@@ -1369,15 +1369,15 @@ La organización y funcionamiento de la Comisión Especial y las funciones de su
 
 La aplicación de las sanciones administrativas por infracciones a esta Ley, su Reglamento y demás disposiciones que de ella emanen, corresponde al Instituto o cuando fuera el caso a la Instancia Administrativa Municipal Equivalente.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2021*
-
 ###### ARTÍCULO 125.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2021*
 
 Las sanciones administrativas a que se refiere el precepto anterior, se aplicarán de acuerdo a lo establecido en la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2021*
-
 ###### ARTÍCULO 126.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2021*
 
 Contra la resolución de la autoridad que imponga sanciones administrativas, procederá el recurso de revisión previsto en el Código Procesal Administrativo para el Estado de San Luis Potosí, independientemente de las vías judiciales que correspondan.
 

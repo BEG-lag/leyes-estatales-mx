@@ -171,9 +171,9 @@ L. Zona de reserva: Aquellas áreas específicas de los acuíferos, cuencas hidr
 
 LI. Zona de veda: Aquellas áreas específicas de las regiones hidrológicas, cuencas hidrológicas o acuíferos, en las cuales no se autorizan aprovechamientos de agua adicionales a los establecidos legalmente y éstos se controlan mediante reglamentos específicos, en virtud del deterioro del agua en cantidad o calidad, por la afectación a la sustentabilidad hidrológica, o por el daño a cuerpos de agua superficiales o subterráneos.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 Toda persona en el Estado de Tlaxcala tiene derecho al acceso suficiente, seguro e higiénico de agua salubre para el uso personal y doméstico. El usuario deberá cubrir puntualmente el pago de la tarifa correspondiente al servicio municipal de agua y alcantarillado. Las autoridades garantizarán este derecho de acuerdo a la infraestructura con la que cuenten los organismos operadores, pudiendo el usuario presentar denuncia ante el organismo operador competente, cuando el ejercicio del mismo se limite por actos, hechos u omisiones de alguna autoridad o personas, tomando en cuenta las limitaciones y restricciones que establece la presente ley.
 
@@ -291,9 +291,9 @@ V. Los mecanismos para definir las acciones, proyectos, objetivos y metas en los
 
 El Programa Rector de Saneamiento comprenderá la evaluación, operación, rehabilitación, construcción, administración, planeación y proyección de la infraestructura existente en el Estado y de la necesaria para resolver la problemática de tratamiento, saneamiento y reutilización de aguas residuales en el marco del desarrollo sustentable del Estado de Tlaxcala.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 El Programa Estatal de Captación de Agua Pluvial comprenderá la planeación, evaluación y construcción de dispositivo de control del escurrimiento, almacenamiento, conducción y aprovechamiento del agua de origen pluvial. La Comisión Estatal normará la instalación de dichos dispositivos, en espacios y viabilidades públicas que generen superficies impermeables, así como en las infraestructuras existentes y en los desarrollos habitacionales, industriales, comerciales, próximos a construirse.
 
@@ -611,9 +611,9 @@ En cada uno de los municipios del Estado se promoverá la creación de un organi
 
 Para el caso de los municipios que cuenten con más de un sistema de agua potable y que presten los servicios en las diversas comunidades, se les denominará Comisión Local de Agua Potable y Alcantarillado, incluyendo el nombre de la comunidad en donde se ubique.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 La Comisión Municipal y la comisión Local deberán constituirse por acuerdo de cabildo del Ayuntamiento respectivo, y en función de la Ley Municipal del Estado de Tlaxcala, una vez creada, tendrá por objeto administrar y organizar el funcionamiento, conservación y operación de los servicios de agua potable, alcantarillado y, en su caso, el tratamiento de aguas residuales, así como la promoción del reúso de aguas tratadas y la construcción, ampliación, rehabilitación, administración, operación, conservación y manteniendo de los dispositivos de control de escurrimiento, almacenamiento, conducción y aprovechamiento del agua de origen pluvial.
 
@@ -677,9 +677,9 @@ XX. Cumplir con las obligaciones que le correspondan en materia de transparencia
 
 XXI. Las demás atribuciones que le otorgue la presente Ley, su Reglamento y demás normatividad aplicable.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 38 Bis.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2021*
 
 Los servicios públicos de agua potable, drenaje, alcantarillado, control de escurrimiento, almacenamiento, conducción y aprovechamiento del agua de origen pluvial, tratamiento y disposición final de las aguas residuales, les corresponde la realización de las actividades siguientes:
 
@@ -1175,9 +1175,9 @@ Los usuarios de los predios señalados en este artículo, sean propietarios o po
 
 A cada predio o establecimiento corresponderá una toma de agua independiente y dos de descargas, que serán una de aguas residuales y otra pluvial. El prestador de los servicios fijará las especificaciones a las que se sujetará el diámetro de las mismas; en caso de que existan varias viviendas enclavadas en un predio, deberán tener su propia toma de manera individual.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 77 Bis.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2021*
 
 Toda construcción de espacios y vialidades públicas que genere superficies impermeables, deberá poseer un dispositivo de control del escurrimiento del agua de origen pluvial.
 
@@ -1431,9 +1431,9 @@ Todas las obras y acciones inherentes a la captación, conducción y distribuci�
 
 El agua residual que suministren los órganos operadores para su reuso o tratamiento proveniente de servicios públicos, comerciales, industriales y domésticos, vertida al sistema de alcantarillado del Estado, deberá aprovecharse conforme a lo establecido en esta Ley.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 108 Bis.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2021*
 
 Siempre que haya disponibilidad, las aguas residuales tratadas, libres de compuestos tóxicos y orgánicos patógenos conforme a las normas oficiales, deberán ser utilizadas en:
 
@@ -1525,9 +1525,9 @@ VIII. Formar comités para promover la construcción, conservación, mantenimien
 
 #### CAPITULO VII · DE LAS TARIFAS
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### Artículo 122.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 Los organismos operadores, elaborarán el proyecto de tarifas correspondientes a la prestación de los servicios previstos en la presente Ley, y lo someterán a consideración del Ayuntamiento para su validación a más tardar el último día hábil del mes de agosto del año previo a su entrada en vigor, el proyecto de tarifas de agua potable, drenaje y alcantarillado, deberá incluirse en la iniciativa de la Ley de Ingresos Municipal que se remita al Congreso del Estado en la fecha que establece el Código Financiero para el Estado de Tlaxcala y sus Municipios, para su análisis, discusión, modificación, y en su caso, aprobación.
 

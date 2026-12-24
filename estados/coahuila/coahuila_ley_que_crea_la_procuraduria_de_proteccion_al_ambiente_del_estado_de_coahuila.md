@@ -134,17 +134,17 @@ XIX. Fomentar y promover el establecimiento de sistemas de certificación de pro
 
 XX. Las demás que le confieran esta ley, la LEEPAEC, otras disposiciones aplicables y su superior jerárquico.
 
-*ADICIONADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 30 DE ENERO DE 2024*
 
 La Procuraduría en cualquier momento de sus procedimientos, solicitará a las autoridades competentes la revocación y/o el inicio del juicio de lesividad, en los casos que sean procedentes.
 
 En caso de iniciarse el juicio de lesividad, la Procuraduría podrá intervenir como tercero interesado.
 
-*ADICIONADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 7 Bis 1.
+
+*ADICIONADO, P.O. 30 DE ENERO DE 2024*
 
 Para la defensa de los derechos ambientales de los habitantes del Estado, la Procuraduría a través de la Subprocuraduría de Asuntos Jurídicos, representará el interés legítimo de las personas ante el Tribunal de Justicia Fiscal y Administrativa y otros órganos jurisdiccionales o administrativos federales o locales, en los términos previstos en las disposiciones legales aplicables, para lo cual, de manera enunciativa más no limitativa, podrá:
 

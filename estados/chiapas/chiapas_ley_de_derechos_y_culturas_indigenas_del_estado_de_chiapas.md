@@ -17,17 +17,17 @@ congress_last_reform: '2026-06-17'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 1.
 
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
+
 La presente Ley es reglamentaria del artículo 7 de la Constitución Política del Estado de Chiapas; regirá en todo su territorio y su observancia es de orden público e interés social.
+
+###### ARTÍCULO 2.
 
 *REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 *REFORMA PUBLICADA MEDIANTE EL P. O. NUM 272 2ª. SECCIÓN DE FECHA 28 DE DICIEMBRE DE 2016*
-
-###### ARTÍCULO 2.
 
 El Estado de Chiapas, tiene una población pluricultural sustentada originalmente en sus pueblos indígenas, quienes tienen el Derecho Social a vivir dentro de sus tradiciones culturales, en Libertad y seguridad como culturas distintas y a gozar de plenas garantías contra toda forma de discriminación.
 
@@ -63,9 +63,9 @@ Las autoridades tradicionales, quienes ancestralmente han aplicado los usos, cos
 
 El Estado deberá asegurar que los integrantes de las comunidades indígenas gocen de todos los derechos y oportunidades que la legislación vigente otorga al resto de la población de la entidad, y velará por el estricto cumplimiento de la presente Ley.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 8.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 Para asegurar el absoluto respeto de los derechos humanos de los indígenas, se incorporará la representación respectiva a través de la Visitaduría General Especializada en Atención de Asuntos Indígenas de la Comisión Estatal de Derechos Humanos.
 
@@ -87,9 +87,9 @@ Con las modalidades que se establecen en este capítulo y en las leyes respectiv
 
 (ADICIÓN PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014) Lo anterior, salvo en los casos en que la solución no considere la perspectiva de género, afecte la dignidad de las personas, el interés superior de los niños y las niñas o del derecho a una vida libre de violencia hacia la mujer, así como en tratándose de los delitos previstos para prisión preventiva oficiosa en la legislación aplicable.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 12.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 El Tribunal Superior de Justicia del Estado establecerá juzgados de paz y conciliación indígenas en los municipios o comunidades con población indígena que por sus características lo requieran. La competencia jurisdiccional de dichos juzgados será la establecida en los códigos de la materia y su procedimiento se regirá por los principios de oralidad, conciliación, inmediatez, sencillez y pronta resolución.
 
@@ -119,9 +119,9 @@ Desde el inicio de la averiguación previa y durante todo el proceso, los indíg
 
 Los Jueces, Agentes del Ministerio Público y traductores que tengan conocimiento del asunto, bajo su responsabilidad, se asegurarán del cumplimiento de estas disposiciones.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 18.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 El Tribunal Superior de Justicia del Estado, a través del Fondo Auxiliar para la Administración de Justicia, contribuirá en los gastos de traslado de los testigos que necesiten para su defensa los indígenas de escasos recursos económicos que se encuentren sujetos a un proceso penal y que residan en comunidades alejadas al lugar del proceso.
 
@@ -143,9 +143,9 @@ El Ejecutivo del Estado deberá considerar las condiciones económicas, sociales
 
 Los establecimientos en los que los indígenas compurguen sus penas deberán contar con programas especiales en atención a su condición indígena, que ayuden a su rehabilitación. Dichos programas deberán respetar sus lenguas y sus costumbres.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 23.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 El Tribunal Superior de Justicia del Estado, a través del Fondo Auxiliar para la Administración de Justicia, otorgará cauciones de interés social a los indígenas que se encuentren privados de su libertad, a fin de contribuir, en todo o en parte, al pago del monto de la caución que les permita obtener su libertad, siempre que se trate de indígenas de escasos recursos económicos y no sean reincidentes.
 
@@ -171,9 +171,9 @@ El Estado implementará programas de formación y capacitación a traductores, m
 
 El Estado implementará programas de difusión dirigidos a las poblaciones indígenas para dar a conocer las leyes vigentes, el funcionamiento del sistema judicial y el de las instituciones que integran el Estado.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 29.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 El Consejo de la Judicatura del Poder Judicial del Estado, a solicitud de las autoridades tradicionales de las comunidades indígenas, del órgano jurisdiccional del conocimiento o de las partes, y tomando en consideración la importancia y trascendencia del asunto, podrá determinar que el conocimiento de éste pase al órgano jurisdiccional competente más cercano, que garantice el normal desarrollo del proceso.
 
@@ -195,9 +195,9 @@ La Defensoría de Oficio indígena implementará las medidas necesarias para for
 
 El Estado deberá propiciar la información, la capacitación, la difusión y el diálogo, para que las comunidades indígenas permitan la participación plena de las mujeres en la vida política, económica, social y cultural.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 113 DE FECHA 17 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 33.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 113 DE FECHA 17 DE JUNIO DE 2026*
 
 Los Poderes Ejecutivo y Judicial del Estado, así como los Ayuntamientos deberán garantizar y hacer efectiva la plena vigencia de los derechos de las mujeres indígenas en condiciones de igualdad sustantiva con los hombres, asegurando su acceso a los servicios de salud, educación bilingüe e intercultural, cultura y vivienda digna y decorosa.
 
@@ -231,9 +231,9 @@ El Estado y los municipios impulsarán programas prioritarios para que la poblac
 
 #### CAPITULO V · CULTURA Y EDUCACION
 
-*REFORMA PUBLICADA MEDIANTE EL P. O. NUM 272 2ª. SECCIÓN DE FECHA 28 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 39.
+
+*REFORMA PUBLICADA MEDIANTE EL P. O. NUM 272 2ª. SECCIÓN DE FECHA 28 DE DICIEMBRE DE 2016*
 
 Las comunidades indígenas, con las limitaciones que establecen las leyes de la materia, tienen derecho de conservar, proteger y desarrollar todas sus manifestaciones culturales, incluidos los sitios arqueológicos y sagrados, centros ceremoniales y monumentos históricos, además de sus artesanías, artes, textiles, diseños, grafías, literatura y expresiones musicales.
 
@@ -257,15 +257,15 @@ El Estado a través de sus Instituciones competentes, de acuerdo a sus atribucio
 
 El Estado y los municipios establecerán programas en las comunidades indígenas que tiendan a fomentar el deporte, la recreación y el esparcimiento familiar.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 44.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 La educación en los niveles preescolar, primaria, secundaria y media superior que se imparta en las comunidades indígenas deberá ser bilingüe e intercultural.
 
-*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
-
 ###### ARTÍCULO 45.
+
+*REFORMA PUBLICADA MEDIANTE DECRETO 052 EN EL P.O. 152 DE FECHA 27 DE NOVIEMBRE DE 2014*
 
 La educación bilingüe e intercultural deberá fomentar la enseñanza- aprendizaje tanto en la lengua de la comunidad indígena en que se imparta, como en el idioma español, para que, como consecuencia, al término de la educación básica y media superior egresen alumnos que hablen con fluidez las dos lenguas.
 

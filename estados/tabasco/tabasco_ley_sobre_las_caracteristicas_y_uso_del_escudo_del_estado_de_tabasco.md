@@ -21,9 +21,9 @@ congress_last_reform: '2020-02-13'
 
 La presente Ley es de orden público e interés social y tiene por objeto regular las características, utilización y difusión correcta y digna del Escudo del Estado de Tabasco, sin dejar de atender y honrar a los símbolos patrios nacionales; ya que representa una expresión del ejercicio de la soberanía del pueblo tabasqueño, de sus costumbres, historia e identidad.
 
-*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
-
 ###### ARTÍCULO 2.
+
+*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
 
 Para los efectos de la presente Ley, deberá entenderse por:
 
@@ -73,9 +73,9 @@ El Ejecutivo del Estado, por conducto de la Secretaría; será la autoridad facu
 
 #### CAPÍTULO SEGUNDO · DE LAS CARACTERÍSTICAS DEL ESCUDO DEL ESTADO DE TABASCO
 
-*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
-
 ###### ARTÍCULO 4.
+
+*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
 
 El Escudo está integrado por cuatro cuarteles, los cuales se describen desde la perspectiva del Escudo, en las fracciones siguientes:
 
@@ -97,9 +97,9 @@ Al timbre, corona real cerrada que es un círculo de oro, engastado de piedras p
 
 Todo uso del Escudo, deberá guardar fielmente las características descritas en el artículo 4 de la presente Ley, salvo que por las características de su reproducción se autorice la misma en blanco y negro o en un solo color, sin que pueda agregarse o modificarse mediante la utilización de cualquier otro color, palabra, símbolo, signo, imagen o cualquier otro elemento de naturaleza análoga.
 
-*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
-
 ###### ARTÍCULO 6.
+
+*Reformada P.O. 8082 “K”, de fecha 19-Feb-2020*
 
 En los márgenes externos superior, inferior, derecho o izquierdo del Escudo, solo se podrán adjuntar las inscripciones “Estado Libre y Soberano de Tabasco”, “Tabasco”, “Gobierno del Estado de Tabasco”, “Poder Judicial del Estado de Tabasco”, “Poder Legislativo del Estado de Tabasco”, así como las denominaciones y acrónimos de las dependencias y entidades de la administración pública estatal, sin que pueda agregársele cualquier otra palabra, signo, imagen o cualquier otro elemento de naturaleza análoga.
 
@@ -153,9 +153,9 @@ Se prohíbe el uso del Escudo, en cualquier símbolo o sigla de partidos políti
 
 #### CAPÍTULO CUARTO · DE LAS SANCIONES Y DEL PROCEDIMIENTO PARA APLICARLAS
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 15.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Las infracciones del presente ordenamiento se castigarán con multa de uno hasta por el equivalente a doscientas veces el valor diario de la Unidad de Medida y Actualización o arresto hasta por treinta y seis horas. La imposición de una sanción económica se graduará conforme a la gravedad de la falta y la condición económica del infractor, pero si la infracción se comete con fines de lucro, la multa podrá imponerse hasta por el equivalente al doble de la cantidad antes mencionada.
 

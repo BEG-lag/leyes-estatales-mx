@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 La presente ley es de orden público y de observancia general y tiene por objeto reglamentar los procedimientos a que se refiere el artículo 91 de la Constitución local.
 
@@ -30,9 +30,9 @@ El Pleno del Tribunal conocerá y resolverá con base en las disposiciones de la
 
 *DEROGADO, P.O. 26 DE MAYO DE 2023*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 En la interpretación y aplicación de esta ley, el Pleno del Tribunal Superior de Justicia deberá preservar la observancia y exacto cumplimiento de la supremacía de la Constitución local.
 
@@ -74,9 +74,9 @@ XI. Proceso constitucionales: Las controversias constitucionales, las acciones d
 
 XII. UMA: Unidad de Medida y Actualización considerando su valor diario en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 El Pleno del Tribunal deberá sujetarse a los siguientes principios:
 
@@ -128,17 +128,17 @@ Las notificaciones surtirán sus efectos a partir del día siguiente al en que h
 
 Las notificaciones que no fueren hechas en la forma establecida en este capítulo serán nulas. Declarada la nulidad, se instaurará de oficio el procedimiento sancionador en contra del responsable ante la autoridad competente. En el supuesto de ser reincidente, se establecerá como medida cautelar su separación temporal del cargo.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Cuando alguna de las partes radique fuera del lugar de residencia del Tribunal Superior de Justicia del Poder Judicial, las promociones se tendrán por presentadas en tiempo si los escritos u oficios relativos se depositan dentro de los términos legales en las oficinas de correos, mediante pieza certificada con acuse de recibo o se envíen desde la oficina de telégrafos que corresponda al lugar de su residencia.
 
 #### Capítulo IV · De los medios de apremio
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Para hacer cumplir las disposiciones del presente ordenamiento, el Pleno del Tribunal, podrá aplicar, sin sujetarse necesariamente al orden establecido, los medios de apremio y las correcciones disciplinarias siguientes:
 
@@ -216,9 +216,9 @@ Los incidentes se sustanciarán en una audiencia en la que el magistrado instruc
 
 La suspensión se tramitará por vía incidental y podrá ser solicitada por las partes en cualquier tiempo hasta antes de que se dicte sentencia definitiva.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Tratándose de las controversias constitucionales el magistrado instructor, de oficio o a petición de parte, podrá conceder la suspensión del acto que los motivare, hasta antes de que se dicte la sentencia definitiva. La suspensión se concederá con base en los elementos que sean proporcionados por las partes o recabados por el magistrado instructor en términos del artículo 40 de la presente ley, en aquello que resulte aplicable.
 
@@ -326,9 +326,9 @@ VIII. Los conceptos de invalidez.
 
 DEROGADO, P.O. 26 DE MAYO DE 2023
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 El escrito de contestación de demanda, el informe de la autoridad responsable deberán contener, cuando menos:
 
@@ -352,15 +352,15 @@ Las demandas o promociones sujetas a término podrán presentarse fuera del hora
 
 #### Capítulo IX · De las reglas comunes en la instrucción
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Recibida la demanda el Presidente designará, según el turno que corresponda, al Magistrado instructor a fin de que ponga el proceso en estado de resolución.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El Magistrado instructor examinará el escrito de demanda o el recurso y si encontrare motivo manifiesto e indudable de improcedencia, la desechará de plano.
 
@@ -414,9 +414,9 @@ Abierta la audiencia se certificará que las partes hayan sido debidamente notif
 
 En todo tiempo, el magistrado instructor podrá recabar pruebas para mejor proveer, fijando al efecto fecha para su desahogo. Asimismo, el propio magistrado podrá requerir a las partes para que proporcionen los informes o aclaraciones que estime necesarios para la mejor resolución del asunto.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Una vez concluida la audiencia, el magistrado instructor someterá a la consideración del Pleno del Tribunal el proyecto de resolución respectivo en los términos previstos en la presente ley.
 
@@ -430,9 +430,9 @@ No procederá la acumulación de procedimientos de medios de control constitucio
 
 La sentencia deberá dictarse dentro de los 30 días siguientes al cierre de la instrucción, salvo que en esta ley se señala un término distinto.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 En todos los casos el Pleno del Tribunal deberá suplir la deficiencia de la demanda, contestación, alegatos o conceptos de invalidez.
 
@@ -458,9 +458,9 @@ V. Los puntos resolutivos que decreten el sobreseimiento, o declaren la validez 
 
 VI. En su caso, el término en el que la parte condenada deba realizar una actuación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Siempre que las controversias versen sobre disposiciones generales a las que se refieren las fracciones I y II del artículo 91 de la Constitución Local, y la resolución del Pleno del Tribunal las declare inválidas, dicha determinación tendrá efectos generales cuando hubiera sido aprobada por una mayoría de por lo menos ocho votos.
 
@@ -476,17 +476,17 @@ En aquellas controversias respecto de normas generales en que no se alcance la v
 
 Las razones contenidas en los considerandos que funden los resolutivos de las sentencias aprobadas por cuando menos cuatro votos, serán obligatorias para las Salas del Tribunal Superior de Justicia, Juzgados del Poder Judicial, Tribunales Administrativos y del Trabajo del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Dictada la sentencia, el Presidente ordenará notificarla a las partes, y mandará publicarla de manera íntegra en el Boletín Judicial, conjuntamente con los votos particulares que se formulen, en su caso.
 
 Cuando en la sentencia se declare la invalidez de normas generales, se ordenará, además, su inserción en el Periódico Oficial y en el órgano oficial en que tales normas se hubieren publicado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Las sentencias producirán sus efectos a partir de la fecha que determine el Pleno del Tribunal.
 
@@ -494,25 +494,25 @@ La declaración de invalidez en las sentencias no tendrá efectos retroactivos, 
 
 #### Capítulo XI · De la ejecución de sentencias.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Las partes condenadas informarán en el término otorgado en la sentencia, del cumplimiento de la misma al Presidente, quien resolverá si aquélla ha quedado debidamente cumplida.
 
 Una vez transcurrido el término fijado en la sentencia para el cumplimiento de alguna actuación sin que ésta se hubiere producido, las partes podrán solicitar al Presidente que requiera a la obligada para que de inmediato informe sobre su cumplimiento. Si dentro de las cuarenta y ocho horas siguientes a la notificación de dicho requerimiento la ejecutoria no estuviere cumplida, cuando la naturaleza del acto así lo permita, no se encontrase en vía de ejecución o se tratare de eludir su cumplimiento, el Presidente turnará el asunto al magistrado ponente para que someta al Pleno el proyecto por el cual se aplique las medidas necesarias para el cumplimiento de la sentencia, en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Cuando cualquier autoridad aplique una norma general o acto declarado inválido, cualquiera de las partes podrá denunciar el hecho ante el Presidente, quien dará vista a la autoridad señalada como responsable, para que en el término de quince días deje sin efectos el acto que se le reclame, o para que alegue lo que conforme a derecho corresponda.
 
 Si en los casos previstos anteriormente, las autoridades no dejan sin efectos los actos de que se trate, el Presidente turnará el asunto al Magistrado Ponente para que a la vista de los alegatos, si los hubiere, someta al Pleno del Tribunal la resolución respectiva a esta cuestión. Si el Pleno declara que efectivamente hay una repetición o aplicación indebida de una norma general o acto declarado inválido, procederá en los términos del último párrafo del artículo anterior.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Lo dispuesto en el artículo anterior, se entenderá sin perjuicio de que el Presidente haga cumplir la ejecutoria de que se trate, dictando las providencias que estime necesarias.
 
@@ -552,15 +552,15 @@ VII. En los demás casos que señale esta ley.
 
 El recurso de reclamación deberá interponerse dentro de los cinco días y en él deberán expresarse agravios y en su caso ofrecerse pruebas.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El recurso de reclamación se promoverá ante el Presidente, quien correrá traslado a las demás partes para que dentro del término de cinco días aleguen lo que a su derecho convenga. Transcurrido este último término, el Presidente turnará los autos a un magistrado distinto del instructor a fin de que elabore el proyecto de resolución que deba someterse al Pleno dentro del término de quince días.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Cuando el recurso de reclamación se interponga sin motivo, se impondrá al recurrente o a su representante, a su abogado o a ambos, multa de diez a ciento veinte veces la UMA.
 
@@ -584,9 +584,9 @@ I. En los casos de la fracción I del artículo 58, ante el magistrado instructo
 
 II. Tratándose de la fracción II del propio artículo 58, ante el Presidente dentro del año siguiente al de la notificación a la parte interesada de los actos por los que se haya dado cumplimiento a la sentencia, o al en que la entidad o poder extraño afectado por la ejecución tenga conocimiento de esta última.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Admitido el recurso se requerirá a la autoridad contra la cual se hubiere interpuesto para que dentro de un término de quince días deje sin efectos la norma general o acto que diere lugar al recurso o, para que rinda un informe y ofrezca pruebas. La falta o deficiencia de este informe establecerá la presunción de ser ciertos los hechos imputados, sin perjuicio de que se le imponga multa de diez a ciento ochenta veces la UMA.
 
@@ -606,9 +606,9 @@ II. En el caso a que se refiere la fracción II del artículo 58, que se proceda
 
 #### Capítulo I · De las controversias constitucionales
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El Pleno del Tribunal conocerá de las controversias constitucionales que se susciten entre:
 
@@ -638,9 +638,9 @@ I. Tratándose de actos, de treinta días contados a partir del día siguiente a
 
 II. Tratándose de normas generales, de treinta días contados a partir del día siguiente a la fecha de su publicación, o del día siguiente al en que se produzca el primer acto de aplicación de la norma que dé lugar a la controversia.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 La sentencia que resuelve una controversia constitucional establecerá en definitiva cual autoridad es la competente.
 
@@ -690,9 +690,9 @@ La admisión de una acción de inconstitucionalidad no dará lugar a la suspensi
 
 Las causales previstas en las fracciones III y IV del artículo 22 sólo podrán aplicarse cuando los supuestos contemplados en éstas se presenten respecto de otra acción de inconstitucionalidad.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Salvo en los casos en que el Fiscal General hubiere ejercitado la acción, el Magistrado instructor le dará vista con el escrito y con los informes a que se refiere el artículo 69, a efecto de que hasta antes de la citación para sentencia, formule el pedimento que corresponda.
 
@@ -708,9 +708,9 @@ Hasta antes de dictarse sentencia, el magistrado instructor podrá solicitar a l
 
 Agotado el procedimiento, el magistrado instructor propondrá al Pleno del Tribunal el proyecto de sentencia para la resolución definitiva del asunto planteado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 El Presidente de oficio o a petición de parte, podrá decretar la acumulación de dos o más acciones de inconstitucionalidad siempre que en ellas se impugne la misma norma.
 
@@ -720,9 +720,9 @@ Cuando exista conexidad entre acciones de inconstitucionalidad, controversias co
 
 Contra los autos del magistrado instructor que decreten la improcedencia o el sobreseimiento de la acción procederá el recurso de reclamación.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 Al dictar sentencia, el Pleno del Tribunal deberá corregir los errores que advierta en la cita de los preceptos invocados y suplirá los conceptos de invalidez planteados en la demanda. El Pleno del Tribunal podrá fundar su declaratoria de inconstitucionalidad en la violación de cualquier precepto constitucional, haya o no sido invocado en el escrito inicial.
 
@@ -780,9 +780,9 @@ DEROGADO, P.O. 26 DE MAYO DE 2023
 
 #### Capítulo V
 
-*DEROGADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 88.
+
+*DEROGADO, P.O. 26 DE MAYO DE 2023*
 
 DEROGADO, P.O. 26 DE MAYO DE 2023
 
@@ -882,9 +882,9 @@ DEROGADO, P.O. 26 DE MAYO DE 2023
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2023*
 
 El Pleno del Tribunal formará jurisprudencia cuando:
 
@@ -902,9 +902,9 @@ IV. En dos sentencias reitere en forma ininterrumpida el mismo criterio sobre la
 
 DEROGADO, P.O. 26 DE MAYO DE 2023
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
-
 ###### Artículo 110.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2023*
 
 Cuando el Pleno del Tribunal establezca un criterio en materia de Justicia Constitucional local, elaborará la tesis respectiva que deberá contener:
 

@@ -111,9 +111,9 @@ VI. Los habitantes del Estado y la Sociedad Civil Organizada, cualquiera que sea
 
 Los sectores público, social y privado, en términos de lo dispuesto por este artículo, celebrarán los convenios o acuerdos de colaboración entre sí, y con las instancias federales correspondientes que realicen alguna o varias actividades que constituyan el objeto de esta Ley.
 
-*REFORMADO, P.O. 04 DE MARZO DE 2019) (F. DE E. P.O. 22 DE MARZO DE 2019*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 04 DE MARZO DE 2019) (F. DE E. P.O. 22 DE MARZO DE 2019*
 
 Los derechos que establece la presente ley serán reconocidos a todas las personas con discapacidad, sin distinción por origen étnico o nacional, género, edad, trastorno de talla, condición social, condiciones de salud, religión, opiniones, preferencias, estado civil, o cualquier otra que atente contra su dignidad.
 
@@ -311,9 +311,9 @@ XI. Elaborar trimestralmente un informe de las actividades del Consejo para su d
 
 #### CAPÍTULO III · DE LA ACCESIBILIDAD
 
-*REFORMADO, P.O. 02 DE JUNIO DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 02 DE JUNIO DE 2017*
 
 Los derechos de las personas con discapacidad se consagran en la Constitución Política de los Estados Unidos Mexicanos, las leyes que de ella emanan y los Tratados Internacionales firmados y ratificados por el Estado Mexicano.
 
@@ -403,9 +403,9 @@ El Gobierno del Estado y los Municipios crearán condiciones para garantizar la 
 
 Así mismo instrumentarán estímulos fiscales que deberán ser otorgados a las personas físicas o morales que integren laboralmente a personas con discapacidad considerando las adaptaciones y los apoyos técnicos y tecnológicos implementados para facilitar su inclusión laboral, pudiendo otorgarles la denominación de “Empresa Incluyente”.
 
-*REFORMADO, P.O. 03 DE ABRIL DE 2019*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 03 DE ABRIL DE 2019*
 
 Las personas con discapacidad tienen derecho al trabajo y la capacitación, en términos de igualdad de oportunidades y equidad. Para tales efectos, Ias autoridades competentes establecerán entre otras, las siguientes medidas:
 
@@ -491,9 +491,9 @@ XVI. Las demás que dispongan otros ordenamientos legales.
 
 La educación especial tendrá por objeto, además de lo establecido en la Ley General de Educación, la formación de la vida independiente y la atención de necesidades educativas especiales que comprende entre otras, dificultades severas de aprendizaje, comportamiento, emocionales, discapacidad múltiple o severa y aptitudes sobresalientes, que le permita a las personas tener un desempeño académico equitativo, evitando así la desatención, deserción, rezago o discriminación.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2019*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2019*
 
 Es responsabilidad del Ejecutivo Estatal, a través de las autoridades educativas, dotar a los planteles educativos con las instalaciones, personal y equipo necesarios y de calidad para la atención de niñas, niños y adolescentes con alguna discapacidad, conforme a su disponibilidad presupuestal.
 

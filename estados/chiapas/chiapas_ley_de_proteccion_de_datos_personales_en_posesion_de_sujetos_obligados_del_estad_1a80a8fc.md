@@ -1489,9 +1489,9 @@ Dichas responsabilidades se determinarán en forma autónoma, a través de los p
 
 Para tales efectos, el Órgano Desconcentrado de la Secretaría y las demás Autoridades Garantes podrán denunciar ante las autoridades competentes cualquier acto u omisión violatoria de esta Ley y aportar las pruebas que consideren pertinentes, en los términos de las leyes aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
-
 ###### Artículo 130.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, el Órgano Desconcentrado de la Secretaría o la Autoridad Garante competente, según corresponda, deberá dar vista al órgano de control interno, homólogo o equivalente del Sujeto Obligado correspondiente con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 

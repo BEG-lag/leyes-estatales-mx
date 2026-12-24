@@ -436,9 +436,9 @@ IV. Si el crédito se determina mediante un convenio, en la fecha que éste señ
 
 V. Tratándose de actos de fiscalización, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 37.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El pago de los créditos fiscales y cualquier ingreso en favor del municipio se hará en efectivo con moneda de curso legal, salvo en los casos previstos por este Código o cuando el Ayuntamiento autorice mediante acuerdo del Cabildo que se efectúen en especie.
 
@@ -1186,9 +1186,9 @@ Cuando por un acto o una omisión se incurra en varias infracciones a las que co
 
 Los ingresos que el Municipio obtenga por la aplicación de multas y sanciones establecidas en disposiciones reglamentarias, así como en otros ordenamientos de carácter hacendario, se enterarán de conformidad con los montos que establezcan los ordenamientos que las contengan.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 93.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de 10 A 200 UMA.
 
@@ -1372,9 +1372,9 @@ c) Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisi�
 
 Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 112.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Se impondrá prisión de seis meses a tres años y se impondrá multa de 60 a 1,020 UMA, a quien entregue u ofrezca dinero o dádivas a los servidores públicos municipales, para incurrir en alguno de los delitos previstos por este Título.
 
@@ -1474,9 +1474,9 @@ Las personas mayores de sesenta años, contribuyentes de este impuesto, que no s
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, así como a las víctimas indirectas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, siempre que reúnan los requisitos señalados en el párrafo anterior. En este caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 122.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El impuesto anual a pagar no podrá ser menor a 7 UMA, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1584,15 +1584,15 @@ En los inmuebles adquiridos durante el período de tres años anteriores, contad
 
 En la adquisición por prescripción positiva, la base del impuesto se determinará con valores referidos a la fecha en que cause ejecutoria la resolución judicial; en la adquisición por herencia, a la fecha de la adjudicación; y en la información ad perpétuam, a la fecha de la resolución judicial.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 134.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Para determinar la base del impuesto los contribuyentes o los fedatarios ante quienes se hagan constar los actos objeto del mismo deberán contar con el Certificado de Valor Catastral o Catastral Provisional, actualizado a la fecha en que se hubiere realizado el acto generador del impuesto.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 135.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Además de los documentos a que se refiere el artículo anterior, los contribuyentes de este impuesto presentarán, ante quien se haga constar el acto objeto del impuesto, la constancia de no adeudo expedida por las autoridades municipales en la forma oficial autorizada, la última boleta del pago del impuesto predial que acredite estar al corriente y la Cedula Catastral vigente, así como planos y permisos respectivos en el caso de realizar operaciones relativas a lotes afectos a fusiones, subdivisiones, relotificaciones y fraccionamientos;
 
@@ -1602,9 +1602,9 @@ Las constancias de no adeudo en el pago de contribuciones municipales se expedir
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada, la tasa del 2.5 por ciento.
 
@@ -1786,9 +1786,9 @@ II. El equipo y las instalaciones que se utilicen en la diversión o espectácul
 
 #### CAPÍTULO IV · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 152.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Es objeto de este impuesto la percepción de ingresos por la realización de loterías, rifas, sorteos, concursos, apuestas permitidas y toda clase de juegos de azar con máquinas de sistemas, programas automatizados o programas computarizados, dentro del Municipio, así como la obtención de los premios correspondientes.
 
@@ -1860,9 +1860,9 @@ Son sujetos de este impuesto, las personas físicas o morales, ya sean propietar
 
 Este impuesto se causará mensualmente por cada establecimiento en que se celebren juegos permitidos.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 164.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Este impuesto se causará y pagará conforme a la tarifa mensual de 0.12 UMA por mesa o máquina de juego.
 
@@ -1932,9 +1932,9 @@ Son sujetos de este impuesto las personas físicas o morales que obtengan ingres
 
 La base de este impuesto será el valor catastral del inmueble o el valor de operación consignado en escritura pública, si este último es mayor.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 177.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Este impuesto se causará, liquidará y pagará aplicando a la base gravable determinada la tasa del 1 por ciento.
 
@@ -2036,9 +2036,9 @@ Cuando la ley establezca la obligación de pago de un refrendo de permisos, lice
 
 #### CAPÍTULO II · DE LOS DERECHOS POR REGISTRO Y REFRENDO ANUAL DE TODA ACTIVIDAD ECONÓMICA
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 195.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Es objeto de este derecho el otorgamiento de la licencia de funcionamiento, permiso o autorización, registro y refrendo de los negocios y/o comercios, cuya reglamentación y vigilancia corresponda a la autoridad municipal, así como las autorizaciones que modifiquen su régimen de operación.
 
@@ -2054,15 +2054,15 @@ Los propietarios de negociaciones comerciales, industriales, de prestación de s
 
 Las Licencias de funcionamiento y/o Cédula de empadronamiento que haya obtenido el negocio que corresponda mantendrá su vigencia hasta en tanto no se realice baja, cambio de giro, haciendo la observación que ambas deberán ser refrendadas cada año dentro de los primeros 60 días del mismo.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 197.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El inicio de actividades, la ampliación o el cambio de giro de los establecimientos o locales a los que se refiere el artículo anterior, serán autorizados por la Tesorería, de conformidad con los requisitos que establezca el presente Código Hacendario y el reglamento municipal respectivo o, en su defecto, el Cabildo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 198.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Son sujetos de las disposiciones que establece el presente Capítulo las personas físicas o morales titulares de las Unidades Económicas que se señalan en el artículo 195 y 196 de este ordenamiento, mismos que tienen la obligación de obtener su registro o, en su caso, el refrendo anual al Padrón Fiscal Municipal de Unidades Económicas.
 
@@ -2078,9 +2078,9 @@ Para la obtención del Registro a que se refiere este artículo, la Tesorería p
 
 Las personas físicas o morales titulares de los establecimientos antes mencionados, deberán colocar la cédula de registro y/o refrendo correspondiente del giro autorizado, en un lugar visible y de fácil acceso en el inmueble donde ejerzan su actividad.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 199.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 De conformidad con lo establecido por la Ley de Coordinación Fiscal y demás disposiciones normativas aplicables, el Municipio ejercerá las facultades operativas de verificación al expedir las licencias contempladas en este Código; así mismo la tesorería podrá cobrar las formas valoradas para la emisión de pago y formato de Licencia o cédula según sea el caso, cobrando únicamente el costo de recuperación del formato.
 
@@ -2092,9 +2092,9 @@ Se exceptúan de la no causación los giros comerciales que enajenen o expendan 
 
 ##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 200.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos, sin la previa autorización de la Dirección de Comercio y la Tesorería Municipal, procediendo al pago correspondiente a esta última.
 
@@ -2102,9 +2102,9 @@ Las licencias, permisos o autorizaciones son intransferibles, otorgados para una
 
 Los permisos o autorizaciones de carácter temporal, para giros comerciales que enajenen o expendan bebidas alcohólicas, tendrán un costo proporcional al número de días para el cual se expidan, en relación con la cuota que corresponda de acuerdo a su giro. En ningún caso el costo será menor al que corresponda a quince días.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 202.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La expedición de licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales con giros comerciales que enajenen o expendan bebidas alcohólicas, estará sujeta a los requisitos que establezca el Código municipal respectivo o, en su defecto, el Cabildo, mediante reglas o disposiciones de carácter general.
 
@@ -2302,9 +2302,9 @@ V. Por la colocación de activaciones publicitarias en la vía pública, de 20 U
 
 #### CAPÍTULO III · DE LOS DERECHOS POR OBRAS MATERIALES
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 206.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Son objeto de este derecho los servicios que el Ayuntamiento preste, a solicitud o en rebeldía del usuario, los que se causarán y pagarán conforme a los conceptos y tarifas siguientes:
 
@@ -2474,9 +2474,9 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 212.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Los derechos por Congruencia de Uso de Suelo se pagarán 0.010 UMA por metro cuadrado para cualquier zona.
 
@@ -2734,9 +2734,9 @@ VI. Por uso de frigoríficos, después de transcurridas veinticuatro horas del i
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas o fosas.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 230.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten la prestación de los servicios que señala el artículo anterior, quienes pagarán, en UMA, las cuotas siguientes:
 
@@ -2824,9 +2824,9 @@ Es objeto de este derecho, la prestación de los servicios de supervisión técn
 
 Son sujetos de este derecho, las personas físicas o morales que sean propietarias, poseedoras, usufructuarias, concesionarias y, en general, quienes bajo cualquier título realicen la extracción del material a que se refiere este Capítulo.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 241.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Es base gravable el volumen de material extraído cuantificado en metros cúbicos o, en su defecto, por el lapso de explotación del banco de material. Por los derechos a que se refiere este Capítulo se pagará, por metro cúbico o fracción de material extraído, la cuota de 0.1 UMA. En el caso de que no sea posible determinar el volumen de material extraído, este derecho se pagará a razón de 3 UMA diario.
 
@@ -2896,9 +2896,9 @@ Son objeto de estos derechos los servicios de inscripción de actos del estado c
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 246.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Los derechos a que se refiere este Capítulo se causarán y pagarán, en UMA, de acuerdo a las cuotas siguientes:
 
@@ -3234,9 +3234,9 @@ Las aportaciones federales son ingresos que percibe el Municipio, derivados de l
 
 Los ingresos extraordinarios se causarán y recaudarán de conformidad con los ordenamientos, decretos, acuerdos o convenios que los establezcan y formarán parte de la Cuenta Pública.
 
-*ADICIONADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 269 bis.
+
+*ADICIONADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 De los Derechos Por Servicios Prestados en Materia de Protección Civil.
 
@@ -4572,9 +4572,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 447.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

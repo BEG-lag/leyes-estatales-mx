@@ -213,9 +213,9 @@ En caso de duda, el Gobernador del Estado, por conducto de la Dirección del Pat
 
 La posesión, conservación y administración de los bienes del Estado corresponden, por regla general y a falta de prevención en contrario, al Departamento del Patrimonio Estatal, lo mismo que el conocimiento y la resolución de todos los asuntos referentes a contratos u ocupaciones de que sean objeto dichos inmuebles.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2017*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2017*
 
 Los bienes propios del Estado, no destinados a un servicio público, o que no disfruten de iguales privilegios que aquéllos que si lo están, pueden enajenarse, siempre que no existan razones que impongan la necesidad o la conveniencia de conservar dicho bien o que se justifique plenamente la necesidad de la enajenación por la importancia del fin que haya de realizarse con el producto de la venta. El Ejecutivo, para obtener la autorización del Congreso, está obligado a exponer los propósitos de la venta y a justificar posteriormente la inversión de los fondos que haya obtenido, precisamente en dichos propósitos.
 
@@ -231,9 +231,9 @@ Los particulares pueden adquirir por prescripción los inmuebles de dominio priv
 
 El Ejecutivo del Estado gestionará que el Gobierno Federal le ceda o enajene a título gratuito los bienes propios federales que se encuentren dentro del Estado y no estén destinados a algún servicio público social, en los términos del Artículo 38 de la Ley General de Bienes Nacionales.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2017*
 
 La enajenación de los bienes inmuebles del Estado sólo podrá hacerse en los casos y bajo las condiciones que fija esta Ley y la legislación en la materia, previa autorización del Congreso, en ningún caso el Poder Ejecutivo podrá celebrar contrato de promesa de compraventa, sin contar primero con la autorización del Congreso del Estado.
 
@@ -299,9 +299,9 @@ Cuando se trate de permutar bienes estatales, los que debe recibir el Gobierno s
 
 La infracción de cualquiera de los preceptos anteriores provocará la nulidad de la enajenación. También estarán sujetas a esos preceptos para su validez las enajenaciones de inmuebles, por cualquier título, adquiridos por el Gobierno del Estado que hagan los establecimientos públicos y empresas cuando el propio Gobierno tenga interés o se hayan verificado la enajenación con reserva de derechos.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2017*
 
 Los bienes de dominio privado pueden ser objeto de todos los contratos que regula el derecho común, siempre que se observen los requisitos que establece esta Ley y los que el Congreso autorice, cuando se trate de actos de dominio.
 
@@ -335,9 +335,9 @@ Acordada la destrucción de un mueble inútil para el servicio, se dará de baja
 
 #### CAPITULO V · DEL REGISTRO DE LA PROPIEDAD ESTATAL.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2017*
 
 El jefe de la Dirección de Patrimonio Estatal llevará un registro de la propiedad estatal, el cual mantendrá actualizado cada tres meses.
 

@@ -16,15 +16,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Las disposiciones de esta Ley son de orden público e interés social y tiene por objeto reglamentar los artículos 25 y 26 de la Constitución Política de los Estados Unidos Mexicanos y 91 fracción IX, 154, 155, 156, 157, 158 y 159 de la Constitución Política del Estado Libre y Soberano de Guerrero.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El objetivo de la planeación será para mejorar la eficiencia y efectividad del Gobierno del Estado y de los gobiernos municipales; así como de los organismos paraestatales. De esa forma, se asegurará a las mujeres y hombres de Guerrero, el respeto pleno a los derechos humanos, civiles, políticos, económicos, sociales y culturales que se consagran en la Constitución Política de los Estados Unidos Mexicanos, los compromisos internacionales en materia de Derechos Humanos, la Constitución Política del Estado Libre y Soberano de Guerrero, y todo el marco jurídico que nos rige.
 
@@ -288,9 +288,9 @@ Los programas sectoriales se sujetarán a las previsiones contenidas en el Plan 
 
 Los programas institucionales que deban elaborar las entidades paraestatales y paramunicipales, se sujetarán a las previsiones contenidas en el Plan Estatal, en los planes municipales y en el programa sectorial correspondiente. Su vigencia será de seis años y su revisión, y en su caso, modificación o actualización será trienal.
 
-*REFORMADO, P.O. EDICIÓN No.88 ALCANCE II, DE FECHA VIERNES 04 DE NOVIEMBRE DE 2022*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. EDICIÓN No.88 ALCANCE II, DE FECHA VIERNES 04 DE NOVIEMBRE DE 2022*
 
 \- Los programas regionales serán formulados al interior del Comité de Planeación para el Desarrollo del Estado, focalizándolos a las comunidades con mayores índices de desigualdad, inseguridad, marginación, pobreza y falta de infraestructura, con la participación de las secretarías, dependencias, entidades paraestatales, y en su caso, los municipios que se encuentren involucrados. La vigencia de los programas será determinada por las autoridades de planeación y la evaluación será, al menos, trienal. Las regiones que comprende el estado son:
 
@@ -372,9 +372,9 @@ VII. Las Dependencias y Entidades de la Administración Pública Federal que tie
 
 Las disposiciones reglamentarias de esta Ley establecerán las normas de organización y funcionamiento del Sistema Estatal de Planeación Democrática a que deberán sujetarse las actividades conducentes a la formulación, aprobación, ejecución, control y evaluación de los planes y programas a que la misma se refiere.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 A la Secretaría de Planeación y Desarrollo Regional le corresponde:
 
@@ -394,9 +394,9 @@ VII. Evaluar los resultados de la ejecución de los Programas presentados en el 
 
 VIII. Coordinar las actividades relacionadas con la generación, captación y procesamiento de la información estadística y geográfica que se produzca, a fin de consolidar el Sistema Estatal vinculado a los sistemas nacionales de estadística y de información geográfica.
 
-*ADICIONADO, P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 27 Bis.
+
+*ADICIONADO, P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Comité Estatal de Información Estadística y Geográfica, se constituye como órgano colegiado de participación y consulta, en donde confluyen los representantes de las áreas administrativas con actividades estadísticas y geográficas, los ayuntamientos y la representación del Instituto Nacional de Información Estadística y Geografía (INEGI), para la ejecución y cumplimiento de los principios, bases y normas establecidos en el Sistema, de conformidad con lo dispuesto por el artículo 8 de la Ley del Sistema Nacional de Información Estadística y Geográfica (LSNIEG) y de acuerdo a las Bases para la Organización de los Comités Estatales de Información Estadística y Geográfica (BOCEIEG).
 
@@ -450,17 +450,17 @@ III. Procurar el cumplimiento de los objetivos y prioridades del Plan Estatal y 
 
 IV. Garantizar el equilibrio fiscal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 La Secretaría de Contraloría y Transparencia Gubernamental, ejercerá el control y la vigilancia de los recursos del Estado destinados a la consecución de los objetivos y prioridades del Plan Estatal y de los programas que de él se deriven; disponiendo las medidas necesarias para su correcta aplicación, de conformidad con lo que dispongan los ordenamientos respectivos.
 
 Asimismo fiscalizará los recursos federales que sean transferidos al Estado y los que éste canalice hacia los Municipios en los términos de los convenios o acuerdos de coordinación que se celebren, fortaleciendo el Sistema Estatal de Control y Evaluación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 74 ALCANCE I, DE FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 El Comité de Planeación para el Desarrollo del Estado de Guerrero es un órgano administrativo desconcentrado, sin personalidad jurídica ni patrimonio propio, y subordinado jerárquicamente al titular del Poder Ejecutivo Estatal.
 
@@ -612,9 +612,9 @@ III. Elaborar el Plan Municipal de Desarrollo correspondiente, tomando en cuenta
 
 Cuidar que el Plan Municipal y los programas que se generen en el sistema, mantengan congruencia en su elaboración y contenido con el Plan Nacional, el Plan Estatal y los Programas Federales y Estatales cuyo alcance sea el ámbito del Municipio respectivo.
 
-*REFORMADA FRACCIÓN I (SIC), P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 42.
+
+*REFORMADA FRACCIÓN I (SIC), P.O. No. 74 ALCANCE I, FECHA MARTES 13 DE SEPTIEMBRE DE 2016*
 
 Los Ayuntamientos dictarán los lineamientos generales de planeación, considerando los Sistemas Nacional y Estatal de Planeación y deberán:
 

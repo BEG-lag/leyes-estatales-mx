@@ -37,9 +37,9 @@ V. Impulsar acciones para generar un clima de seguridad integral en la comunidad
 
 VI.- Prevenir el acoso escolar en las instituciones educativas de la entidad, así como otorgar apoyo asistencial a las víctimas, con la finalidad de propiciar un ambiente de seguridad y una cultura de prevención.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2012*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2012*
 
 Para los efectos de esta ley, se entenderá por:
 
@@ -367,9 +367,9 @@ DEL ESTADO DE NAYARIT
 
 El Consejo Estatal de Seguridad Integral Escolar, diseñará la política de seguridad escolar en el Estado.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2012*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2012*
 
 El Consejo Estatal estará integrado por:
 
@@ -585,13 +585,13 @@ Las infracciones a la presente Ley, así como la omisión en su aplicación, se 
 
 Contra las resoluciones emitidas por la autoridad, dictadas con fundamento en las disposiciones de esta Ley y de los Reglamentos que de éstas se deriven, podrá interponerse los medios de defensa previstos por la Ley de Justicia y Procedimientos Administrativos del Estado.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2012*
-
 ### TITULO TERCERO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JUNIO DE 2021*
+*ADICIONADO, P.O. 23 DE MAYO DE 2012*
 
 #### CAPÍTULO I · DEFINICIÓN, CARACTERÍSTICAS Y MODALIDADES DEL ACOSO ESCOLAR
+
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JUNIO DE 2021*
 
 ###### Artículo 47.
 
@@ -607,9 +607,9 @@ III.- Generar condiciones de protección contra toda forma de acoso escolar, sea
 
 IV.- Establecer en sus reglamentos internos, disposiciones de carácter disuasivo, correctivo y reeducativo para impedir el acoso escolar.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 47 Bis.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 Para los efectos de esta Ley, el acoso escolar se ejerce entre estudiantes, por directivos, docentes, personal de apoyo y administrativo, padres de familia, tutores, quienes ejerzan la patria potestad, o tengan bajo su guarda o custodia a los estudiantes, y las demás personas que con motivo de sus actividades y funciones estén relacionadas de manera directa o indirecta con las actividades realizadas en el entorno escolar, contra aquellos; así como la que realizan los estudiantes entre sí.
 
@@ -617,9 +617,9 @@ En dicha conducta el generador del acoso vulnera en forma reiterada los derechos
 
 También se considera como parte del acoso escolar cuando se ocasiona daño o menoscabo en las pertenencias del estudiante, como la sustracción, desaparición, ocultamiento o retención de objetos de su propiedad.
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 2 DE JUNIO DE 2021*
 
 El acoso escolar se identificará por:
 
@@ -633,9 +633,9 @@ IV.- Realización de dichas acciones por una o varias personas contra otro u otr
 
 V.- Provocación de algún tipo de daño en el receptor.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 48 Bis.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 El acoso escolar se encuentra prohibido y será considerado como tal, cuando:
 
@@ -645,9 +645,9 @@ II.- Se realice durante el desenvolvimiento de un programa o actividad escolar a
 
 III.- Suceda en el interior de un vehículo de transporte escolar.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 48 Ter.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 Las modalidades en términos de esta Ley en que se identificará el acoso escolar son las siguientes:
 
@@ -663,9 +663,9 @@ V.- Acoso cibernético: La que se produce mediante plataformas virtuales y herra
 
 VI.- Acoso sexual: Toda acción u omisión que amenaza, pone en riesgo o lesiona la libertad, seguridad, integridad y desarrollo psicosexual de las y los estudiantes, como miradas o palabras lascivas, hostigamiento, prácticas sexuales no voluntarias, acoso o el uso denigrante de la imagen de las y los estudiantes.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2012*
-
 #### CAPÍTULO II · DEL MANUAL DE CONVIVENCIA ESCOLAR Y LA CAPACITACIÓN DE LAS INSTITUCIONES EDUCATIVAS
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2012*
 
 ###### Artículo 49.
 
@@ -739,9 +739,9 @@ Asimismo desarrollará un programa educativo enfocado hacia los estudiantes, par
 
 Los lineamientos serán incluidos en el programa de capacitación de todo trabajador de la educación y docente que pertenezca a una institución educativa pública o privada.
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2012*
-
 #### CAPÍTULO III · DE LA DENUNCIA Y DE LOS SERVICIOS DE APOYO DE ACOSO ESCOLAR
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2012*
 
 ###### Artículo 55.
 
@@ -827,13 +827,13 @@ III.- Producir y distribuir material didácticos de sensibilización sobre el ac
 
 IV.- Difusión de los lineamientos contenidos en el Manual de Convivencia Escolar.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 #### CAPÍTULO IV · LAS SANCIONES O MEDIDAS DISCIPLINARIAS PARA LOS ALUMNOS AGRESORES
 
 *ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 ###### ARTÍCULO 67.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 Las sanciones o medidas disciplinarias para los alumnos agresores y cómplices de acoso en el entorno escolar o represalias en los tipos establecidos en esta Ley serán las siguientes:
 
@@ -847,25 +847,25 @@ IV.- Transferencia a otra escuela: baja definitiva de la institución educativa 
 
 Se aplicará la misma sanción si el padre, madre y/o tutor del generador, se negare, fuere negligente, o impidiera el tratamiento especificado por el profesional.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 68.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 La dirección escolar o el personal que se designe, serán los responsables de aplicar, previa investigación, la sanción correspondiente.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 69.
 
-El personal directivo, docente, de apoyo y administrativo de las escuelas que tengan conocimiento de casos de acoso en cualquiera de sus manifestaciones definidas en esta Ley o de la comisión de algún delito en agravio de las y los estudiantes, lo harán del conocimiento inmediato de la autoridad competente y se informará dicha situación a la madre, padre o quien ejerza la patria potestad, tutela o guarda, custodia o crianza.
-
 *ADICIONADO, P.O. 2 DE JUNIO DE 2021*
+
+El personal directivo, docente, de apoyo y administrativo de las escuelas que tengan conocimiento de casos de acoso en cualquiera de sus manifestaciones definidas en esta Ley o de la comisión de algún delito en agravio de las y los estudiantes, lo harán del conocimiento inmediato de la autoridad competente y se informará dicha situación a la madre, padre o quien ejerza la patria potestad, tutela o guarda, custodia o crianza.
 
 #### CAPÍTULO V · DE LAS SANCIONES PARA EL PERSONAL DIRECTIVO, DOCENTE, DE APOYO Y ADMINISTRATIVO
 
 *ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 ###### ARTÍCULO 70.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 El personal directivo, docente, de apoyo y administrativo será sujeto de responsabilidad en términos de las disposiciones aplicables cuando:
 
@@ -883,9 +883,9 @@ VI.- Cometa otra acción u omisión contrarias a este ordenamiento, o
 
 VII.- Se viole la confidencialidad de los datos contenidos en los expedientes que se realicen en materia de acoso escolar.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 71.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2021*
 
 Los procedimientos y sanciones para el personal escolar, se sujetarán a las disposiciones previstas por las leyes aplicables.
 

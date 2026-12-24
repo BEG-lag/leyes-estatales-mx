@@ -29,9 +29,9 @@ Para los efectos de esta Ley, se entiende por trabajador a toda persona física 
 
 Desde el momento en que el trabajador toma posesión del empleo o encargo para el que haya sido designado, o desde que aparezca su nombre en nómina o lista de raya, se entiende establecida la realización jurídica protegida por este Ordenamiento.
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE NOVIEMBRE DE 1991*
-
 ###### Artículo 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE NOVIEMBRE DE 1991*
 
 Para los efectos de esta Ley, el personal al servicio del Estado o de sus Municipios se clasificará de la manera siguiente:
 
@@ -77,9 +77,9 @@ La categoría de trabajador de confianza depende de la naturaleza de las funcion
 
 II. Serán trabajadores de base los no comprendidos o enunciados por su categoría o función en la Fracción anterior. Los de nuevo ingreso serán de base, después de seis meses de servicio.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
 
 Esta Ley regirá las relaciones de los trabajadores de los Poderes del Estado y de sus Municipios. El personal administrativo de hospitales, guarderías, puestos de socorros (SIC) y, en general, el de aquellas dependencias en que la suspención del servicio implique un daño colectivo inminente, disfrutaran de las mismas prerrogativas concedidas por esta Ley a los trabajadores de base, con excepción del derecho de huelga.
 
@@ -105,17 +105,17 @@ Las autoridades mencionadas realizarán las acciones necesarias para impulsar la
 
 Todos los trabajadores que presten sus servicios a cualquiera de los tres poderes del Gobierno del Estado y los ayuntamientos, cursarán capacitación en materia de igualdad de género entre mujeres y hombres, así como no violencia contra las mujeres, con arreglo a los Lineamientos que cada uno expida.
 
-*ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
-
 ###### Artículo 6o Bis.
+
+*ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
 
 El Instituto Estatal de las Mujeres será el organismo responsable de elaborar el programa y emitir la certificación de los lineamientos para la capacitación que implementen los tres poderes del Gobierno del Estado y los ayuntamientos.
 
 Para la elaboración del programa y certificación de los lineamientos, el Instituto se coordinará con organismos autónomos u organizaciones de la Sociedad Civil expertos en la materia.
 
-*ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
-
 ###### Artículo 6o Bis 1.
+
+*ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
 
 Los tres poderes del Gobierno del Estado y los ayuntamientos, deberán publicar y difundir por medio de sus Portales Oficiales de Internet un informe anual sobre el cumplimiento de lo dispuesto en esta Ley, incluyendo un listado de las personas responsables de cumplir con las obligaciones que establece la presente Ley, el porcentaje de personas capacitadas, desagregadas según su jerarquía. También deberán publicarse indicadores de evaluación sobre el impacto de la capacitación realizada.
 
@@ -243,9 +243,9 @@ Cuando por circunstancias especiales deban aumentase las horas de jornada máxim
 
 Por cada seis días de trabajo, disfrutará el trabajador cuando menos de un día de descanso, con goce de salario íntegro.
 
-*REFORMADO [N. DE E. ADICIONADO PRIMER PÁRRAFO], P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 24.
+
+*REFORMADO [N. DE E. ADICIONADO PRIMER PÁRRAFO], P.O. 10 DE JUNIO DE 2022*
 
 Las mujeres tendrán los mismos derechos y las mismas obligaciones que los hombres, garantía que se establece en lo general y específicamente en función de la protección de las trabajadoras y trabajadores con responsabilidades familiares, asegurando la igualdad de trato y oportunidades.
 
@@ -257,37 +257,37 @@ Las mujeres disfrutarán de un mes de Licencia de Maternidad antes de la fecha q
 
 Para las mujeres trabajadoras en estado de gestación, en los casos de embarazos de alto riesgo o cuando sea recomendado por el médico que las atiende, bajo el correspondiente certificado médico, el superior jerárquico de la trabajadora deberá dar prioridad a que realicen trabajo a distancia fomentando el uso de las tecnologías de la información y la comunicación, para el desempeño laboral de la trabajadora, sin disminución salarial y demás percepciones económicas complementarias.
 
-*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 24 Bis.
+
+*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las madres trabajadoras tendrán derecho durante el período de lactancia a dos descansos extraordinarios por día, de media hora cada uno, por un período de seis meses. Puede convenirse que dicho tiempo se otorgue una hora al inicio o término de la jornada.
 
 El período de seis meses al que se refiere el párrafo anterior empezará a contar a partir del día siguiente al del parto.
 
-*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 24 Bis 1.
+
+*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 Las mujeres trabajadoras gozarán de licencia de maternidad remunerada de tres meses con el pago de salario íntegro, en caso de que se configure la adopción de un menor de hasta seis meses de edad, surtiendo efectos a partir de que el niño es entregado en patria potestad a su nueva familia.
 
 En el caso de adopción de un menor de edad que sea mayor a seis meses de edad, las madres adoptantes gozarán de un período de 45 días naturales con el pago de salario íntegro, a partir del momento en que se les otorgue la patria potestad del menor, a fin de garantizar su integración familiar y social.
 
-*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 24 Bis 2.
+
+*ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
 La licencia de maternidad se concede independientemente de las vacaciones establecidas o demás días de descanso obligatorio que se estipulen en la Ley. Si el correspondiente período vacacional coincide o queda comprendido dentro de este período, dicho periodo empezará a correr al día siguiente de la fecha en que se concluya la licencia respectiva.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2019*
-
 ###### Artículo 24 Bis 3.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 2019*
 
 Los hombres trabajadores a que se refiere esta Ley gozarán de licencia de paternidad, en el caso del nacimiento de un hijo, que consistirá en el descanso de sesenta días con goce de sueldo, dicha licencia será otorgada también en el caso de adopción.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
-
 ###### Artículo 24 Bis 4.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
 
 Los hombres trabajadores a que se refiere esta Ley, tendrán derecho a solicitar una ampliación de la Licencia de Paternidad, con goce de sueldo, en los periodos y bajo las consideraciones siguientes:
 
@@ -297,15 +297,15 @@ II. Por quince días hábiles, en caso de parto múltiple, sustentado en la cons
 
 III. Por quince días hábiles adicionales, si durante los primeros quince días posteriores al parto, la madre falleciere, se deberá presentar el acta de defunción correspondiente dentro de los cinco días siguientes al concluir la licencia de paternidad, referida en esta fracción.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
-
 ###### Artículo 24 Bis 5.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2019*
 
 Podrá otorgarse una Licencia por Enfermedad Infantil hasta de quince días hábiles al año con goce de sueldo, a los padres y madres trabajadoras a que se refiere esta Ley, que tengan decretada a su favor, por juez competente la guarda y custodia de hija(s) e hijo(s) menores de doce años, lo cual aplica también para casos de adopción, por causa de enfermedad debidamente acreditada mediante constancia médica, adjuntando la resolución judicial correspondiente. Dicha licencia será intransferible a la pareja.
 
-*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 24 Bis 6.
+
+*ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2020*
 
 Para los casos de madres o padres trabajadores, cuyos hijos menores de dieciocho años hayan sido diagnosticados por instituciones públicas de salud o mediante servicios subrogados de instituciones privadas con cáncer de cualquier tipo, podrán gozar de una licencia por cuidados médicos de los hijos para ausentarse de sus labores en caso de que el niño, niña o adolescente diagnosticado requiera de descanso médico en los periodos críticos de tratamiento o de hospitalización durante el tratamiento médico, de acuerdo a la prescripción del médico tratante.
 
@@ -325,9 +325,9 @@ III. Cuando el menor cumpla dieciocho años; y
 
 IV. Cuando el ascendiente que goza de la licencia, sea contratado por un nuevo jefe.
 
-*ADICIONADO, P.O. 05 DE ENERO DE 2024*
-
 ###### Artículo 24 Bis 7.
+
+*ADICIONADO, P.O. 05 DE ENERO DE 2024*
 
 Las trabajadoras menstruantes a quienes se les diagnostique con endometriosis severa o dismenorrea primaria o secundaria en grado incapacitante, podrán ausentarse hasta dos días, sustituyéndolos por trabajo a distancia, mediante el uso de las tecnologías de información y de la comunicación.
 
@@ -397,9 +397,9 @@ Ayuntamientos, para sus trabajadores
 
 considerados individualmente
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 1981*
-
 ###### Artículo 36o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 1981*
 
 Son obligaciones del Gobierno y de los Municipios:
 
@@ -545,9 +545,9 @@ h).- Por concurrir al trabajo en estado de embriaguez o bajo la influencia de al
 
 i).- Por falta comprobada de cumplimiento al contrato de trabajo o por prisión que sea el resultado de una sentencia Ejecutoria. En los casos a que se refiere esta fracción si el trabajador diere motivo para la terminación de los efectos del nombramiento, podrá desde luego ser suspendido en su trabajo; si no fuera así, el jefe superior de la oficina podrá promover su remoción a oficina distinta de aquella en que estuviere prestando sus servicios, siempre que fuere compatible a sus aptitudes, hasta que sea resuelto en definitiva por el Tribunal de Arbitraje.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 39o Bis.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 En el caso de trabajadoras al servicio del Estado o cualquiera de sus municipios, para evitar prácticas discriminatorias por razón de género, se estará a lo siguiente, cuando dichas servidoras públicas se encuentren en estado de embarazo:
 
@@ -665,9 +665,9 @@ Todos los conflictos que surjan entre la Federación de Organizaciones y las uni
 
 Las remuneraciones que se paguen a los Directores y empleados de las organizaciones y, en general, los gastos que originen el funcionamiento de éstas, serán cubiertos en todo caso por los miembros de la organización de que se trate.
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
 
 Para los efectos de esta Ley, cada una de las unidades burocráticas se integrarán con los trabajadores de base de:
 
@@ -685,9 +685,9 @@ Los fondos, fideicomisos, juntas, comisiones y empresas u organismos descentrali
 
 #### CAPITULO SEGUNDO · DE LAS HUELGAS
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1984*
 
 Huelga es la suspensión temporal de un trabajo llevada a cabo por una coalición de trabajadores, efectuada en la forma y términos que esta ley establece.
 
@@ -779,15 +779,15 @@ Al resolverse que una declaración de huelga es legal, el Tribunal de Arbitraje,
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
 
 Los riesgos profesionales que sufran los trabajadores al servicio del Estado, o de los Municipios, se regirán por las disposiciones de la Ley Federal del Trabajo.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### Artículo 77o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Los trabajadores al servicio del Estado o de los Municipios que sufran enfermedades no profesionales tendrán derecho a que se les conceda licencia para dejar de concurrir a sus labores, en los siguientes términos:
 
@@ -819,9 +819,9 @@ V. Las pensiones otorgadas por invalidez, cesantía, jubilación o antigüedad a
 
 Las acciones que nazcan de esta Ley, del nombramiento otorgado en favor de los trabajadores al servicio del Estado o de los Municipios, y de los acuerdos que fijen las condiciones generales de trabajo, prescribirán en un año, con excepción de los casos previstos en los Artículos siguientes:
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### Artículo 79o.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Prescribirán en dos meses:
 
@@ -869,9 +869,9 @@ debe seguirse ante el propio Tribunal
 
 #### CAPITULO PRIMERO · De la integración del Tribunal de Arbitraje
 
-*REFORMADO, P.O. 11 DE MAYO DE 2016*
-
 ###### Artículo 84o.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2016*
 
 El Tribunal de Arbitraje para los trabajadores al Servicio del Estado, deberá ser colegiado y autónomo; lo integrarán: un Representante del Gobierno del Estado, designado de común acuerdo por los tres Poderes del mismo; un Representante de los Trabajadores designado por la Organización de Burócratas al Servicio del Estado, y un tercer arbitro que nombraran entre si los dos Representantes citados. El Tribunal de Arbitraje para los Trabajadores al Servicio de los Municipios, será colegiado y autónomo, lo integrarán: un Representante del Ayuntamiento; un Representante de los Trabajadores al Servicio del Municipio designado por la Organización de Burócratas legalmente reconocidas al Servicio del Municipio y un Tercer Árbitro que nombraran de acuerdo, los dos Representantes citados. Ningún funcionario del Estado o de los Municipios, que no sea el representante nombrado por estos para integrar el Tribunal de Arbitraje correspondiente, podrá intervenir en la designación del Tercer Árbitro señalado en este artículo.
 
@@ -911,15 +911,15 @@ El Tribunal contará con un Secretario General, que será empleado de confianza 
 
 Los gastos que origine el funcionamiento del Tribunal de Arbitraje, serán cubiertos por el Estado, o por el Ayuntamiento en su caso, consignándose la planta de empleados en el Presupuesto de Egresos del mismo.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90o BIS.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Estado o Municipios no podrán intervenir en el funcionamiento de sus respectivos Tribunales de Arbitraje, dado a que estos son autónomos y su ejercicio se encuentra debidamente establecido en la presente Ley.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### Artículo 90o BIS I.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 En los Municipios cuya capacidad presupuestal no permita la integración del Tribunal de Arbitraje o este no se encuentre debidamente constituido los asuntos de su competencia se dirimirán ante el Tribunal de Arbitraje del Estado, conforme a los términos establecidos en el artículo 91 de la presente Ley.
 
@@ -961,9 +961,9 @@ IV.- Una relación detallada de los hechos, y
 
 V.- La indicación del lugar en que puedan obtenerse las pruebas que el demandante no pudiere aportar directamente y que tengan por objeto la verificación de los hechos en que se funde la demanda y las diligencias que con el mismo fin se solicite que sean practicadas por el Tribunal. A la demanda se acompañarán las pruebas de que disponga el demandante y los documentos que acrediten la personalidad del representante en caso de que aquel no pudiere concurrir personalmente.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### Artículo 94o.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 La contestación de la demanda deberá reunir los mismos requisitos que ésta y será presentada en un término que no exceda de diez días hábiles contados a partir de la fecha en que aquella fuera notificada.
 
@@ -1019,13 +1019,13 @@ Las resoluciones dictadas por el Tribunal de Arbitraje, serán inapelables, y se
 
 Las autoridades estarán obligadas a prestar auxilios al Tribunal de Arbitraje para hacer respetar sus resoluciones, cuando fueren requeridas para ello.
 
-*REFORMADA SU DENOMINACION, P.O. 13 DE FEBRERO DE 1981*
-
 ### TITULO SEPTIMO · DE LAS OFICINAS DE PERSONAL
 
-*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
+*REFORMADA SU DENOMINACION, P.O. 13 DE FEBRERO DE 1981*
 
 ###### ARTICULO 108o.
+
+*REFORMADO, P.O. 13 DE FEBRERO DE 1981*
 
 El Gobierno del Estado y los Municipios, establecerá oficina de personal que tendrá las siguientes atribuciones:
 

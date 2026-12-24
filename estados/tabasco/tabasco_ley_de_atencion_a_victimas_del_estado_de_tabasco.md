@@ -19,17 +19,17 @@ congress_last_reform: '2019-10-15'
 
 #### CAPÍTULO I · APLICACIÓN, OBJETO E INTERPRETACIÓN
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 1.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de Tabasco de conformidad con lo dispuesto por los artículos 1o., párrafo tercero, 17, 20 y 73 fracción XXIX-X de la Constitución Política de los Estados Unidos Mexicanos y 2 de la Constitución Política del Estado; con los Tratados Internacionales celebrados y ratificados por el Estado Mexicano; y demás códigos y leyes generales o locales aplicables.
 
 La presente Ley obliga a los poderes del Estado, municipios, órganos autónomos e instituciones privadas que velen por la protección de las víctimas a proporcionar ayuda, asistencia o reparación integral, los cuales deberán actuar conforme a los principios y criterios establecidos en la Ley General de Víctimas, así como brindar atención inmediata; en especial, en materias de salud, educación y asistencia social; en caso contrario, quedarán sujetos a las responsabilidades administrativas, civiles o penales a que haya lugar.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 2.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Esta Ley se aplicará en beneficio de todas las víctimas del delito o por la violación de derechos humanos, sin distinción alguna motivada por razones de origen étnico o nacional, género, sexo, edad, discapacidad, condición social o económica, de salud, religión, opinión, orientación o identidad sexual, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
@@ -37,9 +37,9 @@ Esta Ley se aplicará en beneficio de todas las víctimas del delito o por la vi
 
 La reparación integral comprende las medidas de restitución, rehabilitación, compensación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica. Cada una de estas medidas será implementada a favor de la Víctima teniendo en cuenta la gravedad y magnitud del hecho victimizante cometido o la gravedad y magnitud de la violación de sus derechos, así como las circunstancias y características, en ambos casos.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 3.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El objeto de la presente Ley es identificar, establecer, reconocer y garantizar los derechos, medidas de atención y protección a las Víctimas por las conductas tipificadas como delitos o violatorias de derechos humanos en el fuero local, de acuerdo a la legislación vigente en el Estado Libre y Soberano de Tabasco, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos y las leyes que de ella deriven, permitiendo el acceso a la justicia, a los servicios de asesoría jurídica, asistencia médica y psicológica, y buscando siempre la reparación integral de los daños causados por dichas conductas.
 
@@ -109,9 +109,9 @@ XVII. Víctima: Persona física que, directa o indirectamente, ha sufrido daño 
 
 XVIII. Violación de Derechos Humanos: Todo acto u omisión que afecte los derechos humanos reconocidos en la Constitución General, en la Constitución Local o en los Tratados Internacionales de los que el Estado Mexicano sea parte, cuando el agente sea servidor público en el ejercicio de sus funciones o atribuciones, o un particular que ejerza funciones públicas. También se considera violación de derechos humanos cuando la acción u omisión referida sea realizada por un particular instigado o autorizado, explícita o implícitamente por un servidor público, o cuando actúe con permiso, autorización, consentimiento o colaboración de un servidor público.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 6.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La denominación de Víctimas se entenderá de conformidad a lo siguiente:
 
@@ -143,8 +143,6 @@ En el marco de procedimientos penales, de conformidad con el Código Nacional, s
 
 La atención, apoyo y protección a las Víctimas de los delitos y por violaciones a derechos humanos en el Estado de Tabasco, así como todos los mecanismos diseñados y aplicados a lograr estos objetivos estarán regidos por los principios que establece el artículo 5 de la Ley General y correlativos del Código Nacional.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ### TÍTULO SEGUNDO · DE LOS DERECHOS DE LAS VÍCTIMAS Y LAS MEDIDAS DE APOYO Y REPARACIÓN
 
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
@@ -154,6 +152,8 @@ La atención, apoyo y protección a las Víctimas de los delitos y por violacion
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 ###### Artículo 8.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Los derechos de las Víctimas que prevé la presente Ley son de carácter enunciativo y no limitativo y deberán ser interpretados de conformidad con lo dispuesto en el artículo 4 de esta Ley.
 
@@ -263,9 +263,9 @@ XXXIII. Los demás señalados por los Tratados Internacionales de los que el Est
 
 #### CAPÍTULO II · DE LOS DERECHOS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 9.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas recibirán ayuda provisional, oportuna y rápida de los Recursos de Ayuda de acuerdo a las necesidades inmediatas que tengan relación directa con el hecho victimizante para atender y garantizar la satisfacción de sus necesidades de alimentación, aseo personal, manejo de abastecimientos, atención médica y psicológica de emergencia, transporte de emergencia y alojamiento transitorio en condiciones dignas y seguras a partir del momento de la comisión del delito o de la violación de los derechos, o en el momento en el que las autoridades tengan conocimiento del delito, o de la violación de derechos. Las medidas de ayuda provisional se brindarán garantizando siempre un enfoque transversal de género y diferencial y durante el tiempo que sea necesario para garantizar que la Víctima supere las condiciones de necesidad inmediata.
 
@@ -303,9 +303,9 @@ La Comisión Ejecutiva Estatal requerirá a la Víctima, en un plazo de treinta 
 
 En caso que la Comisión Ejecutiva Estatal no cuente con disponibilidad de recursos, podrá solicitarlos por escrito a la Comisión Ejecutiva de Atención a Víctimas, en términos de lo previsto en la fracción XVII del artículo 81 de la Ley General.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 10.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tendrán derecho a la asistencia y a la atención, los cuales se garantizarán incluyendo siempre un enfoque transversal de género y diferencial.
 
@@ -325,17 +325,17 @@ Las medidas de asistencia y atención no sustituyen ni reemplazan a las medidas 
 
 El Estado deberá cubrir las erogaciones derivadas de las medidas de ayuda inmediata, ayuda, asistencia, atención y rehabilitación que brinde la Comisión Ejecutiva Estatal a través de sus respectivos Recursos de Ayuda.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 11.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El Estado ofrecerá y prestará ayuda, asistencia y atención, independientemente de que la Víctima presente o no denuncia por los hechos que la motivan.
 
 #### CAPÍTULO III · DEL DERECHO DE ACCESO A LA JUSTICIA
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 12.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tienen derecho a un recurso judicial adecuado y efectivo, ante autoridades independientes, imparciales y competentes, que les garantice el ejercicio de su derecho a conocer la verdad, a que se realice con la debida diligencia una investigación inmediata y exhaustiva del delito o de las violaciones de derechos humanos sufridas por ellas; a que los autores de los delitos y de las violaciones de derechos humanos, con el respeto al debido proceso, sean enjuiciados y sancionados; y a obtener una reparación integral por los daños sufridos.
 
@@ -345,9 +345,9 @@ Las Víctimas tendrán acceso a los mecanismos de justicia de los cuales dispong
 
 #### CAPÍTULO IV · DE LOS DERECHOS DE LAS VÍCTIMAS EN EL PROCESO PENAL
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 13.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 En todo procedimiento de orden penal, en cualquiera de sus etapas, las Víctimas por la comisión de un delito tendrán los derechos que en esa condición les reconoce el Código Nacional, la Ley General y la presente Ley.
 
@@ -355,9 +355,9 @@ En todo procedimiento de orden penal, en cualquiera de sus etapas, las Víctimas
 
 En términos de lo dispuesto en el párrafo anterior, la Comisión Ejecutiva Estatal podrá cubrir los gastos que se originen con motivo de la contratación de expertos independientes o peritos, con cargo al Fondo Estatal.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 14.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Cuando el imputado se sustraiga de la acción de la justicia, deje de presentarse ante la autoridad jurisdiccional competente que conozca de su caso los días que se hubieran señalado para tal efecto u omita comunicar a dicha autoridad los cambios de domicilio que tuviere o se ausentase del lugar del juicio sin autorización de la propia autoridad, esta última ordenará, sin demora alguna, que entregue la suma que garantiza la reparación del daño a la Víctima, dejando constancia en el expediente del pago definitivo de la cantidad depositada, lo que no implica que se haya efectuado la reparación integral del daño correspondiente.
 
@@ -365,9 +365,9 @@ Cuando el imputado se sustraiga de la acción de la justicia, deje de presentars
 
 En los casos en que la garantía fuese hecha por hipoteca o prenda, la autoridad jurisdiccional competente remitirá dichos bienes a la autoridad fiscal correspondiente para su cobro, el cual deberá entregarse sin dilación a la Víctima. En los mismos términos los fiadores están obligados a pagar en forma inmediata la reparación del daño, aplicándose para su cobro, en todo caso, el procedimiento económico coactivo que las leyes fiscales señalen.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 15.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tienen derecho a intervenir en el proceso penal y deberán ser reconocidas como sujetos procesales en los términos de los tratados internacionales de derechos humanos en los que el Estado Mexicano sea parte, la Constitución, el Código Nacional y la Constitución local, pero si no se apersonaran en el proceso, serán representadas por un asesor jurídico o, en su caso, por el Ministerio Público. Serán notificadas personalmente de todos los actos y resoluciones que pongan fin al proceso, de los recursos interpuestos ya sean ordinarios o extraordinarios, así como de las modificaciones en las medidas cautelares que se hayan adoptado por la existencia de un riesgo para su seguridad, vida o integridad física o modificaciones a la sentencia.
 
@@ -379,15 +379,15 @@ Las Víctimas tienen derecho a que se les explique el alcance y trascendencia de
 
 La Comisión Ejecutiva Estatal podrá cubrir los costos de los exámenes a que se refiere el párrafo anterior, con cargo al Fondo Estatal.
 
-*Derogado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 17.
+
+*Derogado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se deroga.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 18.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tendrán derecho a optar por la solución de conflictos conforme a las reglas de la justicia alternativa, en los términos que ésta proceda, a través de instituciones como la conciliación y la mediación, a fin de facilitar la reparación del daño, la reconciliación de las partes y las medidas de no repetición.
 
@@ -403,9 +403,9 @@ La Fiscalía General del Estado llevará un registro y una auditoría puntual so
 
 Los servidores públicos que conduzcan a las Víctimas a tomar tales decisiones sin que dichas Víctimas sean conscientes de las consecuencias que conllevan, serán sancionados conforme a lo previsto en la Ley General de Responsabilidades Administrativas.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 19.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Fiscalía General del Estado elaborará una estrategia especial para el trato de casos de delitos en contra de la libertad sexual y el libre desarrollo de la personalidad, en la cual se debe prever la asistencia diferenciada a las Víctimas de tales delitos, informar a la Víctima y a su asesor jurídico de todos los aspectos jurídicos, asistenciales, terapéuticos u otros relevantes relacionados con su caso, desde que se tenga conocimiento del hecho delictivo.
 
@@ -435,23 +435,23 @@ Las instituciones hospitalarias públicas del Gobierno del Estado y las de los m
 
 #### CAPÍTULO V · DEL DERECHO A LA VERDAD
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 20.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas y la sociedad en general tienen el derecho de conocer los hechos constitutivos de delito y de las violaciones a derechos humanos de que hayan sido objeto aquéllas, la identidad de los responsables y las circunstancias que hayan propiciado su comisión; así como al acceso a la justicia en condiciones de igualdad.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 21.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tienen el derecho imprescriptible a conocer la verdad y a recibir información específica sobre las violaciones de derechos o los delitos que les afectaron directamente, incluidas las circunstancias en que ocurrieron los hechos y, en los casos de personas desaparecidas, ausentes, no localizadas, extraviadas o fallecidas, a conocer su destino y paradero o el de sus restos.
 
 Toda víctima que haya sido reportada como desaparecida tiene derecho a que las autoridades competentes inicien de manera eficaz y urgente las acciones para lograr su localización y, en su caso, su oportuno rescate.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 22.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas y la sociedad tienen derecho a conocer la verdad histórica de los hechos.
 
@@ -459,9 +459,9 @@ Las Víctimas y la sociedad tienen derecho a conocer la verdad histórica de los
 
 Las Víctimas tienen derecho a participar activamente en la búsqueda de la verdad de los hechos y en los diferentes mecanismos previstos en los ordenamientos legales en los cuales se les permitirá expresar sus opiniones y preocupaciones cuando sus intereses sean afectados. Las Víctimas deberán decidir libremente su participación y tener la información suficiente sobre las implicaciones de cada uno de estos mecanismos.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 23.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El Estado, a través de las autoridades respectivas, tiene la obligación de iniciar, de inmediato y tan pronto como se haga de su conocimiento, todas las diligencias a su alcance para determinar el paradero de las personas desaparecidas. Toda Víctima de desaparición tiene derecho a que las autoridades desplieguen las acciones pertinentes para su protección con el objetivo de preservar, al máximo posible, su vida y su integridad física y psicológica.
 
@@ -533,17 +533,17 @@ Los tribunales nacionales e internacionales, los organismos estatales, nacionale
 
 No se podrá denegar la consulta de los archivos por razones de seguridad nacional salvo que, en circunstancias excepcionales, la restricción se encuentre previamente establecida en la Ley, la autoridad haya demostrado que la restricción es necesaria en una sociedad democrática para proteger un interés de seguridad nacional legítimo y que la denegación sea objeto de revisión por la autoridad competente, a la vez que pueda ser sujeta a examen judicial independiente.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 27.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Toda persona tendrá derecho a saber si sus datos personales se encuentran en los archivos o registros estatales y, en ese caso, después de ejercer su derecho de consulta, a impugnar su ingreso o inscripción en los mismos, o bien la legitimidad de las informaciones y contenidos que le conciernan. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a las informaciones y contenidos del documento cuya validez se impugna y ambos se entregarán juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por las Víctimas.
 
 #### CAPÍTULO VI · DEL DERECHO A LA REPARACIÓN INTEGRAL
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 28.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tienen derecho a ser reparadas de manera oportuna, plena, diferenciada, transformadora, integral y efectiva por el daño que han sufrido como consecuencia del delito o hecho victimizante que las ha afectado o de las violaciones de derechos humanos que han sufrido comprendiendo medidas de restitución, rehabilitación, compensación, satisfacción y de no repetición.
 
@@ -577,15 +577,15 @@ Las medidas colectivas que deberán implementarse tenderán al reconocimiento y 
 
 Las medidas de reparación integral previstas en el presente artículo podrán cubrirse con cargo al Fondo Estatal.
 
-*Derogado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 29.
+
+*Derogado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se deroga.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 30.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Para la determinación e implementación de medidas objeto de reparación integral, la Comisión Ejecutiva Estatal establecerá una metodología que permita crear para cada Víctima un esquema individual de reparación, donde se determinen los derechos vulnerados, el daño producido y las medidas necesarias para garantizar la reparación integral. Las personas colectivas con derecho a ello, también deberán ser objeto de esquemas de reparación.
 
@@ -595,9 +595,9 @@ Las medidas determinadas e implementadas en el marco del Programa Estatal podrá
 
 #### CAPÍTULO VII · DE LAS MEDIDAS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 31.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 De conformidad con la distribución de competencias que señala la Ley General, las Instituciones Públicas del Estado de Tabasco y sus municipios en materia de salud, educación desarrollo social, asistencia social, desarrollo integral de la familia, protección civil, seguridad pública y procuración e impartición de justicia, en el ámbito de sus respectivas facultades, se coordinarán en el marco del Sistema Nacional a efecto de coadyuvar con la Comisión Ejecutiva de Atención a Víctimas y la Comisión Ejecutiva Estatal para garantizar a las Víctimas del delito o por violaciones de derechos humanos, el acceso a las medidas de ayuda, asistencia y atención que legalmente procedan, bajo los siguientes rubros:
 
@@ -625,9 +625,9 @@ Todas las medidas de ayuda, asistencia y atención a que refiere el presente Cap
 
 #### CAPÍTULO VIII · DE LAS MEDIDAS DE REPARACION INTEGRAL
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 32.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Las Víctimas tendrán derecho al beneficio de medidas para la reparación integral por los daños y afectaciones causados por delitos cometidos en su contra o por la violación de sus derechos humanos. Las medidas de reparación integral son las siguientes:
 
@@ -663,15 +663,15 @@ IV. Cuando tenga acceso a información reservada o confidencial, respetar y guar
 
 #### CAPÍTULO I · DE LA COMISIÓN EJECUTIVA ESTATAL DE ATENCIÓN A VÍCTIMAS
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 35.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se crea la Comisión Ejecutiva Estatal de Atención a Víctimas como un órgano operativo desconcentrado de la Secretaría de Gobierno, dotado de autonomía técnica y de gestión, que forma parte del Sistema Nacional establecido en la Ley General.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 36.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 En términos de la Ley General y del presente ordenamiento, la Comisión Ejecutiva Estatal tiene la obligación de atender a las Víctimas de delitos del fuero común o de violaciones a derechos humanos cometidos por servidores públicos del orden estatal o municipal en Tabasco.
 
@@ -753,15 +753,15 @@ XXV. Se deroga;
 
 XXVI. Las demás que, en su caso, le otorgue la Ley General o deriven de la presente Ley.
 
-*Derogado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 38.
+
+*Derogado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se deroga.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 39.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Al frente de la Comisión Ejecutiva Estatal estará un Director General, el cual será nombrado y removido por el Gobernador del Estado.
 
@@ -841,9 +841,9 @@ XIII. Las demás que se requieran para el eficaz cumplimiento de las funciones d
 
 La Comisión Ejecutiva Estatal contará con las Unidades Administrativas que determine su estructura orgánica, y contarán con las atribuciones señaladas en su Reglamento Interior y Manual de Organización.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 40 Ter.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Comisión Ejecutiva Estatal contará con un comité interdisciplinario evaluador con las siguientes facultades:
 
@@ -859,9 +859,9 @@ El reglamento de la presente Ley definirá la integración y el procedimiento de
 
 #### CAPÍTULO II · DEL REGISTRO ESTATAL DE VÍCTIMAS
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 41.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El Registro Estatal de Víctimas es la unidad administrativa dependiente de la Comisión Ejecutiva Estatal, encargada del proceso de ingreso y registro de las Víctimas de delito o por violaciones de derechos humanos en el Estado de Tabasco.
 
@@ -899,9 +899,9 @@ Los registros se realizarán en forma individual para cada Víctima. Cuando las 
 
 Las solicitudes de ingreso y demás trámites en el Registro Estatal serán gratuitos, no tendrán ningún costo ni causarán el pago de derechos. En ningún caso el servidor público responsable podrá negarse a recibir una solicitud de registro o de trámite.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 43.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La información que acompaña la incorporación de datos al Registro Estatal se consignará en el formato único de declaración diseñado por la Comisión Ejecutiva Estatal y su utilización será obligatoria por parte de las autoridades responsables de garantizar el ingreso al mismo, de conformidad con lo dispuesto en la Ley General y esta Ley. El formato único de incorporación al registro deberá ser accesible a toda persona y de uso simplificado y buscará recoger la información necesaria para que la Víctima pueda acceder plenamente a todos sus derechos, incluidos los que se le reconocen en la presente Leyplenamente a todos sus derechos, incluidos los que se le reconocen en la presente Ley.
 
@@ -967,9 +967,9 @@ IV. Cuando la Víctima cuente con informe que le reconozca tal carácter, emitid
 
 V. Cuando la autoridad responsable de la violación a los derechos humanos le reconozca tal carácter.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 45 Bis.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se podrá cancelar la inscripción en el Registro Estatal cuando, después de realizada la valoración contemplada en el artículo 45 de la presente Ley, incluido haber escuchado a la Víctima o a quien haya solicitado la inscripción, cuando la Comisión Ejecutiva Estatal encuentre que la solicitud de registro es contraria a la verdad respecto de los hechos victimizantes de tal forma que sea posible colegir que la persona no es víctima. La negación se hará en relación con cada uno de los hechos y no podrá hacerse de manera global o general.
 
@@ -983,15 +983,15 @@ La información sistematizada en el Registro Estatal deberá incluir los datos s
 
 #### CAPÍTULO III · DEL INGRESO DE LA VÍCTIMA AL REGISTRO ESTATAL
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 47.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El ingreso de la Víctima al Registro Estatal se hará por la denuncia, la queja o el conocimiento de los hechos que podrán realizar la Víctima, su representante, la autoridad competente, la Comisión Estatal de los Derechos Humanos o un tercero que tenga conocimiento sobre los hechos.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 48.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Toda autoridad competente que tenga contacto con la Víctima estará obligada a recibir su declaración, la cual consistirá en una narración de los hechos con los detalles y elementos de prueba que la misma ofrezca, la cual se hará constar en el formato único de declaración.
 
@@ -1009,9 +1009,9 @@ En el caso de las personas que se encuentren bajo custodia del Estado, estarán 
 
 Cuando un servidor público, en especial quienes tienen la obligación de tomar la denuncia de la víctima sin ser autoridad ministerial o judicial, tenga conocimiento de un hecho de violación a los derechos humanos, como: tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, desaparición forzada, ejecución arbitraria, violencia sexual, deberá denunciarlo de inmediato.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 50.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Cualquier autoridad, así como los particulares que tengan conocimiento de un delito o violación a derechos humanos, tendrán la obligación de ingresar el nombre de la Víctima al Registro Estatal, aportando con ello los elementos que tengan.
 
@@ -1019,9 +1019,9 @@ Cualquier autoridad, así como los particulares que tengan conocimiento de un de
 
 Cuando la Víctima sea mayor de 12 años, podrá solicitar su ingreso al Registro Estatal por sí misma o a través de sus representantes. En los casos de Víctimas menores de 12 años, se podrá solicitar su ingreso por medio de quien ejerza la patria potestad, de su representante legal o a través de las autoridades mencionadas en esta Ley.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 51.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Para efectos de esta Ley, el reconocimiento de la condición de Víctima se realiza por la determinación de cualquiera de las siguientes autoridades:
 
@@ -1065,9 +1065,9 @@ III. Las demás que señalen, en su caso, la Ley General y la presente Ley.
 
 #### CAPÍTULO IV · DEL FONDO DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL A VÍCTIMAS EN EL ESTADO DE TABASCO
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 53.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se crea el Fondo de Ayuda, Asistencia y Reparación Integral a Víctimas en el Estado de Tabasco o Fondo Estatal con objeto de obtener, administrar y brindar los recursos necesarios para la ayuda, asistencia y reparación integral de las Víctimas del delito y de violaciones a los derechos humanos en el Estado.
 
@@ -1083,9 +1083,9 @@ El titular de la Comisión Ejecutiva Estatal será el encargado de administrar l
 
 El reglamento de la presente Ley establecerá el procedimiento para acceder a los recursos del Fondo Estatal.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 54.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Para ser beneficiarias del apoyo del Fondo Estatal, además de los requisitos que al efecto establecen esta Ley, su Reglamento y, en su caso, los lineamientos correspondientes, las Víctimas deberán estar inscritos en el Registro Estatal a efecto de que la Comisión Ejecutiva realice una evaluación integral de su entorno familiar y social con el objeto de contar con los elementos suficientes para determinar las medidas de ayuda, asistencia, protección, reparación integral y, en su caso, la compensación.
 
@@ -1119,9 +1119,9 @@ VIII. Los demás recursos que se determinen en las disposiciones aplicables.
 
 La constitución del Fondo Estatal se hará con independencia de la existencia de otros ya establecidos para la atención a Víctimas. La aplicación de recursos establecidos en otros mecanismos a favor de la Víctima y los de esta Ley se hará de manera complementaria, a fin de evitar su duplicidad. El acceso a los recursos a favor de cada Víctima no podrá ser superior a los límites establecidos en esta Ley y las disposiciones correspondientes.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 56.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Comisión Ejecutiva Estatal deberá emitir las reglas de operación para el funcionamiento del Fondo Estatal, las cuales se regirán por lo establecido en esta Ley, siendo aplicable en lo conducente lo dispuesto por la Ley General.
 
@@ -1131,23 +1131,23 @@ El Fondo será fiscalizado periódicamente por el Órgano Superior de Fiscalizac
 
 Los recursos del Fondo no podrán ser utilizados para el pago de gastos de operación o gasto corriente.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 56 Bis.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 Para los efectos del presente Capítulo se observará en lo conducente lo dispuesto en el Capítulo V del Título Octavo de la Ley General.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 56 Ter.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 Cuando la situación lo amerite, en términos de lo establecido en el reglamento de la presente Ley, el Director General, previo dictamen a que se refiere el artículo 40 Ter, fracción III de la presente Ley, podrá crear un fondo de emergencia para el otorgamiento de los Recursos de Ayuda, el cual tendrá adjudicado parte de los recursos del Fondo Estatal por un tiempo determinado. El ejercicio de los recursos del fondo de emergencia no estará supeditado al dictamen a que se refiere el artículo 40 Ter, fracción I de la Ley.
 
 #### CAPÍTULO V · DE LA UNIDAD DE ASESORÍA JURÍDICA ESTATAL.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 57.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Asesoría Jurídica es el área de la Comisión Ejecutiva Estatal especializada en la asesoría jurídica para Víctimas, creada conforme a lo dispuesto por el artículo 165 de la Ley General. Su titular será designado por el Director General, debiendo reunir los requisitos que para tal caso señale el Reglamento de la presente Ley.
 
@@ -1157,9 +1157,9 @@ La Asesoría Jurídica se coordinará, en su caso, con las áreas o unidades de 
 
 El servicio de la Asesoría Jurídica será gratuito y se prestará en los términos que establece el artículo 168 de la Ley General.
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 58.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Asesoría Jurídica estará integrada por asesores jurídicos de atención a Víctimas que se requieran para la defensa de los derechos de las mismas. Dichos asesores deberán cumplir los requisitos personales y tendrán las obligaciones y derechos que señalan la Ley General y el Código Nacional.
 
@@ -1239,9 +1239,9 @@ XI. Informar y asesorar a la Víctima sobre los mecanismos alternativos de soluc
 
 XII. Las demás que se requieran para la defensa integral de los derechos de las Víctimas.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 60 Bis.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Víctima tendrá derecho a solicitar a la Comisión Ejecutiva Estatal que le proporcione un Asesor Jurídico en caso de que no quiera o no pueda contratar un abogado particular, el cual elegirá libremente desde el momento de su ingreso al Registro Estatal. En este caso, la Comisión Ejecutiva Estatal deberá nombrarle uno a través de la Unidad de Asesoría Jurídica Estatal.
 
@@ -1259,15 +1259,15 @@ IV. Los indígenas; y
 
 V. Las personas que, por cualquier razón social o económica, tengan la necesidad de estos servicios.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 60 Ter.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 La Comisión Ejecutiva Estatal contará con asesores jurídicos de atención a Víctimas los cuales tendrán las funciones que establece el artículo 169 de la Ley General.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 60 Quater.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 Para ingresar y permanecer como Asesor Jurídico se requiere:
 
@@ -1279,29 +1279,29 @@ III. Aprobar los exámenes de ingreso y oposición correspondientes; y
 
 IV. No haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año.
 
-*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 60 Quinquies.
+
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
 
 El Asesor Jurídico será asignado inmediatamente por la Comisión Ejecutiva Estatal sin más requisitos que la solicitud formulada por la Víctima o a petición de alguna institución, organismo de derechos humanos u organización de la sociedad civil.
 
 #### CAPÍTULO VI · DEL PERSONAL DE LA COMISIÓN EJECUTIVA ESTATAL
 
-*Reformado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 61.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 El personal que labore en la Comisión Ejecutiva Estatal y sus unidades dependientes, será considerado de confianza y se regularán por la Ley de los Trabajadores al Servicio del Estado de Tabasco y demás disposiciones jurídicas aplicables.
 
-*Derogado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 62.
+
+*Derogado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se deroga.
 
-*Derogado P.O. 8046 Spto. E 16-Oct-2019*
-
 ###### Artículo 63.
+
+*Derogado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se deroga.
 

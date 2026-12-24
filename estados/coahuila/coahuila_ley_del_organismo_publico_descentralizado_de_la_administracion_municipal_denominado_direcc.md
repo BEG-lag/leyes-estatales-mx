@@ -630,9 +630,9 @@ Los préstamos a que se refiere este capítulo causarán un interés anual, sobr
 
 Para tener derecho a gozar del beneficio previsto en este capítulo el trabajador en activo, deberá tener una antigüedad efectiva de 1 año de haber ingresado al trabajo al servicio del Municipio; con un aval sindicalizado o confianza con cinco años de antigüedad mínimo.
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2018*
 
 El plazo máximo para su pago será de tres años programando los pagos respectivos para que sean deducidos de su nómina. El monto de las deducciones por este concepto no podrá ser superior al 30% de la percepción mensual del trabajador en activo o pensionado.
 

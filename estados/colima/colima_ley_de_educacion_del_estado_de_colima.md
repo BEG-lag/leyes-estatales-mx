@@ -873,9 +873,9 @@ XXV. Los demás necesarios para el cumplimiento de los fines y criterios de la e
 
 #### Capítulo III · De las Tecnologías de la Información, Comunicación, Conocimiento y Aprendizaje Digital en el Proceso Educativo
 
-*REFORMADO DECRETO 354, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 59.
+
+*REFORMADO DECRETO 354, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 Utilización de las TICCAD en el proceso educativo.
 
@@ -891,9 +891,9 @@ Utilización de las TICCAD en el proceso educativo.
 
 3\. El uso de dichas tecnologías, en el ámbito escolar, estará sujeto a supervisión del personal docente y a la normativa que para tal efecto emitan las autoridades educativas competentes, promoviendo su integración responsable y adecuada en los procesos de enseñanza-aprendizaje, sin comprometer la atención, el bienestar, ni el desarrollo integral de las y los estudiantes.
 
-*REFORMADO DECRETO 354, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 60.
+
+*REFORMADO DECRETO 354, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 Capacitación del personal docente para desarrollar habilidades en el uso de las TICCAD.
 

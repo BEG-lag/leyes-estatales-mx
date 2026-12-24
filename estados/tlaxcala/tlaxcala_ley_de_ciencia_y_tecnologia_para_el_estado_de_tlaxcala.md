@@ -31,9 +31,9 @@ IV. Promover la especialización en cualquiera de las áreas de la ciencia y la 
 
 V. Difundir y reconocer los avances y las actividades científicas y tecnológicas.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Sujetos de la ley
 
@@ -101,9 +101,9 @@ VII. Establecer las bases técnicas y jurídicas destinadas a regular los recurs
 
 VIII. Apoyar el desarrollo de los grupos de Investigación Científica y Tecnológica, así como la promoción y consolidación de los Centros Estatales de Investigación.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 5.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Integración del sistema
 
@@ -127,13 +127,13 @@ VII. Las actividades que realicen las Dependencias y Entidades de la Administrac
 
 VIII. Las actividades que desarrollen los Grupos y Centros de Investigación del Estado, así como las instituciones de los sectores Social y Privado en el mismo, o bien aquéllas actividades que se concreten con otras entidades federativas o el Gobierno Federal.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
-
 #### Capítulo III · Del Instituto de Ciencia y Tecnología del Estado de Tlaxcala.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
 
 ###### Artículo 6.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Naturaleza jurídica del Instituto
 
@@ -141,9 +141,9 @@ Con el fin de impulsar, incentivar y fomentar la ciencia y la tecnología en el 
 
 El Instituto tendrá como responsabilidades esenciales apoyar al Ejecutivo Local, a los Secretarios y Directores de las diferentes dependencias del Gobierno del Estado, así como a los Presidentes Municipales de la Entidad, en la determinación, instrumentación, ejecución y evaluación de la política local para el desarrollo de la ciencia, la tecnología y la innovación e impulsar, coordinar y coadyuvar al desarrollo de las acciones públicas y privadas en la materia.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Estructura Orgánica del Instituto
 
@@ -159,9 +159,9 @@ IV. Contraloría Interna.
 
 Para el cumplimiento de sus objetivos, el Instituto dispondrá de un Foro Consultivo para facilitar su interrelación con los sectores público, social y privado; para tal efecto, contará con los servicios técnicos y administrativos necesarios.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 La Junta Directiva
 
@@ -197,9 +197,9 @@ La Junta Directiva sesionará por lo menos una vez al mes y podrá realizar sesi
 
 Los cargos de los integrantes de la Junta Directiva serán de carácter honorífico, a excepción del Secretario Técnico.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 9.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Atribuciones de la Junta Directiva
 
@@ -257,13 +257,13 @@ XXI. Seleccionar de entre las propuestas que le presente el Director General, al
 
 XXII. Las demás que disponga su Reglamento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
-
 #### Capítulo IV · Del Patrimonio y Fondo del Instituto.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
 
 ###### Artículo 10.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Integración del Patrimonio del Instituto
 
@@ -301,9 +301,9 @@ Destino de los recursos del fondo
 
 El fondo y los recursos del Instituto se destinarán para la creación y operación de actividades directamente vinculadas al fomento de la investigación científica, desarrollo tecnológico e innovación.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Requisitos de los convenios que suscriba el Instituto por conducto de la Junta Directiva.
 
@@ -323,9 +323,9 @@ V. Solución de controversias y cláusulas penales, y
 
 VI. Compromisos concretos de financiamiento.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Cancelación del proyecto
 
@@ -339,9 +339,9 @@ Vigilancia del uso y aplicación de recursos
 
 La Junta Directiva será responsable de vigilar el uso y aplicación de los recursos. La Contraloría Interna auxiliará a la Junta Directiva para el cumplimiento de esta atribución.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
-
 #### Capítulo V · De la Organización y Funcionamiento del Instituto
+
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
 
 ###### Artículo 16.
 
@@ -419,9 +419,9 @@ Grupo de investigadores
 
 Para el desempeño de sus funciones, la Dirección General en caso de ser necesario, previa aprobación de la Junta Directiva y disponibilidad presupuestal, podrá contar con un grupo de investigadores de reconocida experiencia profesional y académica, y contar con una sólida formación en el campo de la investigación científica o tecnológica.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
-
 #### Capítulo VI · Del Director General del Instituto.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2011*
 
 ###### Artículo 19.
 
@@ -567,9 +567,9 @@ Fomento y recopilación de información
 
 El área de consulta fomentará que las Entidades Públicas, Privadas, Ayuntamientos y Organismos involucrados en esta materia recopilen información sobre las necesidades que existan en esta materia.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 31.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Atribuciones del área de consulta
 
@@ -589,9 +589,9 @@ IV. Opinar en la elaboración del Programa, y
 
 V. Atender las tareas que le encomiende la Junta Directiva y la Dirección General.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Requisitos de consulta
 
@@ -763,9 +763,9 @@ V. Las demás que determine la Junta Directiva.
 
 #### Capítulo XI · De los Criterios para Impulsar, Incentivar y Fomentar la Ciencia y la Tecnología.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 41.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Criterios para impulsar la ciencia y la tecnología
 
@@ -881,9 +881,9 @@ Las Instituciones Públicas de Educación Superior coadyuvarán a través de sus
 
 Así mismo, promoverán la incorporación de contenidos científicos y tecnológicos en sus diferentes programas educativos y fomentarán la realización de acciones de divulgación de la Ciencia y la Tecnológica en el Estado, a fin de satisfacer las necesidades de la población en materia de educación científica y tecnológica.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Reconocimiento de logros sobresalientes en la investigación científica y tecnológica
 
@@ -897,9 +897,9 @@ El Director General promoverá ante la Autoridad Educativa Federal y Estatal, el
 
 #### Capítulo XV · De la Formación y Capacitación de Recursos Humanos.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Formación y capacitación de recursos humanos
 
@@ -923,9 +923,9 @@ IV. Apoyar la integración de las comunidades científicas y tecnológicas del E
 
 #### Capítulo XVI · De la Difusión y Reconocimiento.
 
-*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
-
 ###### Artículo 54.
+
+*REFORMADO EN SU RUBRO, P.O. 22 DE DICIEMBRE DE 2011*
 
 Mecanismos de fomento de la ciencia y la tecnología
 

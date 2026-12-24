@@ -317,9 +317,9 @@ IX. La petición para que se declare en la sentencia correspondiente la extinci�
 
 X. Las demás que considere necesarias para el cumplimiento del objeto de esta Ley.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 En los casos en que el Agente del Ministerio Público determine la improcedencia de la acción, deberá someter su resolución a la revisión del Fiscal General del Estado.
 
@@ -341,9 +341,9 @@ III. Cuando el Juez estime que se trata de un caso urgente y así lo ordene expr
 
 Las demás notificaciones se realizarán a través de estrados o listas.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 En todos los casos que se admita el ejercicio de la acción, el Juez mandará publicar el auto respectivo por tres veces, de tres en tres días, debiendo mediar entre cada publicación dos días hábiles, en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, en estrados o lista y en un diario de circulación nacional, cuyo gasto correrá a cargo del Fiscal General del Estado, para que comparezcan las personas que se consideren afectados, terceros, víctimas u ofendidos a manifestar lo que a su derecho convenga.
 
@@ -539,17 +539,17 @@ La revocación y la apelación se sustanciarán en los términos previstos en el
 
 #### CAPÍTULO DÉCIMO QUINTO · UNIDAD ESPECIALIZADA DE INTELIGENCIA PATRIMONIAL Y FINANCIERA
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Fiscalía General del Estado, contará con la Unidad Especializada de Inteligencia Patrimonial y Financiera, con el objeto de detectar las estructuras financieras de la delincuencia, lograr una mayor eficiencia en la investigación y persecución de los delitos, y en el aseguramiento y la extinción de dominio de los bienes destinados a éstos.
 
 Esta Unidad contará con agentes del Ministerio Público especializados que ejercitarán la acción de Extinción de Dominio e intervendrán en el procedimiento, en los términos de esta Ley, los demás ordenamientos legales aplicables y los acuerdos que emita el Fiscal General del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 La Unidad Especializada de Inteligencia Patrimonial y Financiera de la Fiscalía General del Estado tendrá, por lo menos, las atribuciones siguientes:
 

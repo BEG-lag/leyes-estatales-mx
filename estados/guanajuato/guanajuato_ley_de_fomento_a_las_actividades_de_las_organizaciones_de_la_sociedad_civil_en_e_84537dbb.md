@@ -359,9 +359,9 @@ IV. Rendir periódicamente un informe sobre el avance de los acuerdos del Consej
 
 V. Las demás que le señale la Ley, el Reglamento o le asigne el Consejo.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DEL 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DEL 2025*
 
 Obligación a cargo de la SNC
 
@@ -507,9 +507,9 @@ Registro Estatal de las Organizaciones de la Sociedad Civil
 
 Naturaleza
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Registro es la unidad de la Secretaría del Nuevo Comienzo que tendrá a su cargo el registro de las Organizaciones susceptibles de recibir recursos y fondos públicos.
 
@@ -597,9 +597,9 @@ En caso de que existan insuficiencias en la información que consta en la solici
 
 Lineamientos del Registro
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2025*
 
 El funcionamiento del Registro se organizará conforme al Reglamento de la Ley y su administración de acuerdo a la normativa que corresponda a la Secretaría del Nuevo Comienzo.
 

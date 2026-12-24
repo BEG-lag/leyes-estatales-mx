@@ -311,9 +311,9 @@ Los funcionarios y servidores públicos que violen lo dispuesto en la presente L
 
 El Ejecutivo del Estado, a través de la Secretaría, se coordinará y coadyuvará con los titulares de las dependencias de la Administración Pública Estatal, para que en sus instalaciones, se establezcan las medidas necesarias para el cumplimiento de esta Ley.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La Secretaría, en coordinación con las autoridades federales, estatales, municipales y los sectores social y privado, implementará programas preventivos permanentes contra los efectos nocivos causados por el consumo de tabaco, a fin de fomentar que sus disposiciones sean aplicadas, así mismo se llevaran a cabo campañas de información consistentes en: La promoción, orientación y educación de la población sobre los riesgos a la salud por el consumo del tabaco y a la exposición a su humo, así como las consecuencias derivadas de la inadecuada disposición de los residuos sólidos provenientes de productos de tabaco.
 

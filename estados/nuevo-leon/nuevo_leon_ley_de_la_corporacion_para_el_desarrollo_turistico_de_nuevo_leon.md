@@ -375,9 +375,9 @@ También podrá la Corporación establecer mecanismos financieros y fondos econ�
 
 La Corporación queda sometida a las reglas de contabilidad, presupuesto y gasto público aplicables a la Administración Pública Estatal, de conformidad a lo establecido por la Ley de Administración Financiera para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales de la Corporación con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

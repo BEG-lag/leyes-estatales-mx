@@ -55,9 +55,9 @@ X. Promover la organización, conservación, difusión y divulgación del patrim
 
 XI. Fomentar la cultura archivística y el acceso a los archivos.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2023*
 
 La aplicación e interpretación de esta Ley se hará acorde con la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales suscritos por el Estado mexicano, la Constitución Política del Estado Libre y Soberano de Tlaxcala, y la Ley General de Archivos. Se privilegiará el respeto irrestricto a los derechos humanos y favorecerá en todo tiempo la protección más amplia a las personas, la transparencia, la rendición de cuentas y el interés público.
 
@@ -379,15 +379,15 @@ Los sujetos obligados que cuenten con oficinas alternas podrán habilitar unidad
 
 Los sujetos obligados que cuenten con un sistema institucional de archivos, deberán elaborar un programa anual y publicarlo en su portal electrónico en los primeros treinta días naturales del ejercicio fiscal correspondiente.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 El programa anual contendrá los elementos de planeación, programación y evaluación para el desarrollo de los archivos y deberá incluir un enfoque de administración de riesgos, protección a los derechos humanos y de otros derechos que de ellos deriven, así como de apertura proactiva de la información, y de vinculación con el Sistema de Gobernanza Digital.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 El programa anual definirá las prioridades institucionales integrando los recursos económicos, tecnológicos y operativos disponibles; de igual forma deberá contener programas de organización y capacitación en gestión documental y administración de archivos que incluyan mecanismos para su consulta, seguridad de la información y procedimientos para la generación, administración, uso, control, migración de formatos electrónicos y preservación a largo plazo de los documentos de archivos electrónicos, así como de los procedimientos establecidos por el Sistema de Gobernanza Digital.
 
@@ -569,9 +569,9 @@ VI. Divulgar instrumentos de consulta, boletines informativos y cualquier otro t
 
 Además de los procesos de gestión previstos en el artículo 13 de esta Ley, se deberá contemplar para la gestión documental electrónica la incorporación, asignación de acceso, seguridad, almacenamiento, uso y trazabilidad.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Los sujetos obligados establecerán en su programa anual los procedimientos para la generación, administración, uso, control y migración de formatos electrónicos, así como planes de preservación y conservación de largo plazo que contemplen la migración, la emulación o cualquier otro método de preservación y conservación de los documentos de archivo electrónicos, apoyándose en las disposiciones emanadas del Consejo Estatal, considerando dentro del programa anual, la preservación de la información emanada de los procesos de gestión de gobernanza digital.
 
@@ -611,15 +611,15 @@ V. Permitir adecuaciones y actualizaciones a los sistemas a que se refiere este 
 
 Los sujetos obligados conservarán los documentos de archivo aun cuando hayan sido digitalizados, en los casos previstos en las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Los sujetos obligados que, por sus atribuciones, utilicen la firma electrónica o los autenticadores digitales considerados en la legislación aplicable, para realizar trámites o proporcionar servicios que impliquen la certificación de identidad del solicitante, generarán documentos de archivo electrónico con validez jurídica de acuerdo con la normativa aplicable y las disposiciones que para el efecto se emitan.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Los sujetos obligados deberán proteger la validez jurídica de los documentos de archivo electrónico, los sistemas automatizados para la gestión documental y administración de archivos y la firma electrónica de la obsolescencia tecnológica mediante la actualización, de la infraestructura tecnológica y de sistemas de información que incluyan programas de administración de documentos y archivos, en términos de las disposiciones jurídicas aplicables, para lo que podrán contar con la opinión de la Agencia Estatal de Gobernanza Digital.
 
@@ -983,9 +983,9 @@ El patrimonio documental es propiedad del Estado Mexicano, de dominio e interés
 
 El patrimonio documental del Estado está sujeto a la jurisdicción de los entes públicos del Estado, en los términos prescritos por esta Ley, la Ley de Patrimonio Público del Estado de Tlaxcala y las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2023*
 
 El Ejecutivo, a través del AGHET, podrá emitir declaratorias de patrimonio documental de conformidad con lo dispuesto en las disposiciones jurídicas que al efecto emita el Archivo General, las cuales serán publicadas en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
@@ -1081,15 +1081,15 @@ Los usuarios de los archivos deberán respetar las disposiciones aplicables para
 
 (Nota: En cumplimiento a la notificación en el auto del 19 de octubre de 2022 del juzgado primero de Distrito en el Estado de Tlaxcala, así como la sentencia del 28 de abril de 2022, el pleno de la suprema corte de justicia de la nación, en el apartado VI, así como en el resolutivo tercero de la sentencia dictada al resolver la acción de inconstitucionalidad 93/2021, declaró la invalidez de este artículo indicado con mayúsculas, la cual surtió efectos el 13 de mayo de 2022 de acuerdo a las constancias que obran en la secretaría general de acuerdos de la suprema corte de justicia de la nación. Dicha sentencia puede ser consultada en la dirección electrónica http://www.scjn.gob.mx/).
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2023*
 
 El AGHET es un organismo público descentralizado no sectorizado, con personalidad jurídica y patrimonio propio, con autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y fines; con domicilio legal en la Ciudad de Tlaxcala.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2023*
 
 El AGHET es la entidad especializada en materia de archivos, que tiene por objeto promover la organización y administración homogénea de archivos, preservar, incrementar y difundir el patrimonio documental, con el fin de salvaguardar la memoria del Estado de corto, mediano y largo plazo; así como contribuir a la transparencia y rendición de cuentas.
 
@@ -1193,9 +1193,9 @@ XXXVIII. Organizar y participar en eventos nacionales e internacionales en la ma
 
 XXXIX. Las demás establecidas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 97 Bis.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Para el cumplimiento de su objeto, el AGHET contará con los siguientes
 
@@ -1223,13 +1223,13 @@ El Consejo Técnico estará formado por cinco integrantes designados por el Cons
 
 Los integrantes del Consejo Técnico no obtendrán remuneración, compensación o emolumento por su participación.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 #### CAPÍTULO III · DEL ÓRGANO DE GOBIERNO
 
 *ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 ###### Artículo 98 Bis.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 El Órgano de Gobierno es el cuerpo colegiado de administración del AGHET que, además de lo previsto en la Ley de las Entidades Paraestatales del Estado de Tlaxcala y las disposiciones reglamentarias, tendrá las siguientes atribuciones:
 
@@ -1239,9 +1239,9 @@ II. Emitir los lineamientos para el funcionamiento del Consejo Técnico y Cient�
 
 III. Las demás previstas en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 98 Ter.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 El Órgano de Gobierno estará integrado por las personas titulares de las siguientes dependencias:
 
@@ -1259,15 +1259,15 @@ Por cada persona titular propietaria habrá una persona titular suplente que deb
 
 La persona presidente, cuando lo considere, o a propuesta de alguna persona integrante del Órgano de Gobierno, podrá invitar a las sesiones a representantes de todo tipo de instituciones públicas o privadas, quienes intervendrán con voz, pero sin voto. Las personas integrantes del Órgano de Gobierno no obtendrán remuneración, compensación o emolumento por su participación.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 #### CAPÍTULO IV · DE LA PERSONA TITULAR DE LA
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 DIRECCIÓN GENERAL
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 98 Quáter.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 La persona titular de la Dirección General será nombrada por la persona titular del Poder Ejecutivo del Estado y deberá cubrir los siguientes requisitos:
 
@@ -1285,9 +1285,9 @@ VI. No haber sido titular de una Secretaría de Estado, Procuraduría General de
 
 Durante su gestión, la persona titular de la Dirección General no podrá desempeñar ningún otro empleo, cargo o comisión, con excepción de aquellos que puede desempeñar en las instituciones docentes, científicas o de beneficencia, siempre que sean compatibles con sus horarios, responsabilidades y actividades dentro del AGHET.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 98 Quinquies.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 La persona titular de la Dirección General, además de lo previsto en la Ley de las Entidades Paraestatales del Estado de Tlaxcala y las disposiciones reglamentarias correspondientes, tendrá las siguientes facultades:
 
@@ -1301,25 +1301,25 @@ IV. Nombrar y remover a las y los servidores públicos del AGHET, cuyo nombramie
 
 V. Las demás previstas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 #### CAPÍTULO V · DEL ÓRGANO DE VIGILANCIA
 
 *ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 ###### Artículo 98 Sexies.
 
-El AGHET contará con una Comisaría Pública, encargada del control y vigilancia, de conformidad con lo que establece la Ley Orgánica de la Administración Pública para el Estado de Tlaxcala, la Ley de las Entidades Paraestatales del Estado de Tlaxcala y ejercerá las facultades previstas en estos ordenamientos y las demás que le resulten aplicables.
-
 *ADICIONADO, P.O. 19 DE JUNIO DE 2023*
+
+El AGHET contará con una Comisaría Pública, encargada del control y vigilancia, de conformidad con lo que establece la Ley Orgánica de la Administración Pública para el Estado de Tlaxcala, la Ley de las Entidades Paraestatales del Estado de Tlaxcala y ejercerá las facultades previstas en estos ordenamientos y las demás que le resulten aplicables.
 
 #### CAPÍTULO VI · DEL PATRIMONIO DEL ARCHIVO
 
-GENERAL E HISTÓRICO DEL ESTADO DE TLAXCALA
-
 *ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
+GENERAL E HISTÓRICO DEL ESTADO DE TLAXCALA
+
 ###### Artículo 98 Septies.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 El patrimonio del AGHET estará integrado por:
 
@@ -1333,15 +1333,15 @@ III. Los demás ingresos, bienes, derechos y obligaciones que adquiera, se le as
 
 #### CAPÍTULO I · DE LA AUDITORÍA ARCHIVÍSTICA
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2023*
 
 La auditoría archivística es una herramienta de control y supervisión de los sistemas institucionales de archivos de cada sujeto obligado, a fin de verificar el cumplimiento de las normas que establece esta Ley, así como de los lineamientos que emita el Consejo Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 La auditoría archivística estatal tiene como objetivos los siguientes:
 

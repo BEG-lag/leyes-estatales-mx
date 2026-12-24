@@ -296,17 +296,17 @@ VIII. Las Asociaciones o Patronatos que se integren para promover la conservaci�
 
 IX. Las Comisiones Municipales relacionadas con el cuidado y protección del medio ambiente.
 
-*REFORMADA DEC. 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
-
 ###### ARTÍCULO 16.
+
+*REFORMADA DEC. 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
 
 Las atribuciones concurrentes que en materia de ordenamiento territorial y desarrollo urbano establece la presente Ley, serán ejercidas de manera coordinada por las autoridades estatales y municipales, en los ámbitos de su jurisdicción y competencia.
 
 Las dependencias y entidades de los gobiernos estatal y municipales ejercerán sus atribuciones relativas al ordenamiento territorial, al desarrollo urbano y la vivienda, de manera congruente con los objetivos y prioridades de los Planes Estatal y Municipales de Desarrollo, y de los diferentes programas de ordenamiento territorial y desarrollo urbano que de éstos se deriven.
 
-*REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
-
 ###### ARTICULO 17.
+
+*REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
 
 La coordinación y concertación que en materia ordenamiento territorial, de desarrollo urbano, vivienda, infraestructura vial, patrimonio natural, urbano y arquitectónico, se suscite por parte del Gobierno del Estado y de los ayuntamientos con las autoridades federales, se sujetará a las disposiciones
 
@@ -736,9 +736,9 @@ XXI. Crear Consejos Especializados con participación pública y social en cumpl
 
 XXII. Las demás que le señalen esta Ley y otras disposiciones jurídicas aplicables.
 
-*REFORMADA DEC. 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
-
 ###### ARTÍCULO 29.
+
+*REFORMADA DEC. 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
 
 Las Comisiones Municipales tendrán por objeto:
 
@@ -746,9 +746,9 @@ I. Participar y opinar en relación con los programas municipales de ordenamient
 
 II. Promover la participación de los particulares en las acciones para impulsar el ordenamiento territorial y el desarrollo urbano en sus municipios.
 
-*REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
-
 ###### ARTÍCULO 30.
+
+*REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014*
 
 Las Comisiones Municipales o Consejos Consultivos de Ordenamiento Territorial y de Desarrollo Urbano, funcionarán en forma permanente, teniendo su sede en las cabeceras municipales, y se integrarán por:
 
@@ -1148,9 +1148,9 @@ Las evaluaciones y autorizaciones de manifestación de impacto ambiental que oto
 
 La administración del desarrollo urbano, es el proceso de organización, ejecución, control y evaluación de las actividades que realizan las autoridades establecidas en esta Ley, en coordinación con los sectores social y privado de la Entidad, a fin de ordenar y regular los asentamientos humanos y el desarrollo urbano.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 En la formulación de los proyectos de programas de desarrollo urbano, o su actualización establecidos en esta Ley, la autoridad competente promoverá la participación social, de acuerdo con las siguientes bases:
 
@@ -1614,9 +1614,9 @@ Los propietarios de inmuebles sólo utilizarán los predios en forma que no pres
 
 La asignación de destinos determinará la utilidad pública y la procedencia de las acciones que conlleven a la adquisición por parte del municipio o del Estado de los predios y fincas, para proveer a la comunidad de los fines públicos establecidos en los mismos.
 
-*REFORMADO DECRETO 619, P.O. 29 DICIEMBRE 2019*
-
 ###### ARTICULO 121.
+
+*REFORMADO DECRETO 619, P.O. 29 DICIEMBRE 2019*
 
 La asignación de destinos de los programas parciales de urbanización expedidos conforme a las disposiciones del Capítulo ll del Título Octavo, tendrá por efecto la transmisión de la propiedad de las áreas de cesión para destinos, quedando afectados los predios únicamente a los fines públicos.
 
@@ -1690,9 +1690,9 @@ VII. Señalar las limitaciones, restricciones o lineamientos que a cada área o 
 
 En virtud de la concurrencia en la materia de desarrollo urbano, los Ayuntamientos expedirán los correspondientes dictámenes de vocación del suelo y el Gobierno del Estado verificará su congruencia, de conformidad con lo dispuesto en esta Ley.
 
-*REFORMADO DECRETO 619, P.O. 29 DICIEMBRE 2019*
-
 ###### ARTÍCULO 131.
+
+*REFORMADO DECRETO 619, P.O. 29 DICIEMBRE 2019*
 
 Los Ayuntamientos a través de sus Dependencias Municipales, de conformidad con sus planes o programas de desarrollo urbano, expedirán los dictámenes de vocación del suelo, respecto de todas las acciones de aprovechamiento urbano del suelo, como las obras, acciones, inversiones y servicios que en materia de desarrollo urbano se pretendan realizar en sus jurisdicciones.
 
@@ -1734,9 +1734,9 @@ XIII. Gasolinerías, gaserías, y estaciones de servicios especiales.
 
 La verificación a que se refiere la sección I de este artículo deberá ser emitida por la Secretaría, en un plazo no mayor de 7 días hábiles, contados a partir del día siguiente al de la presentación de la solicitud respectiva.
 
-*REFORMADA DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 133.
+
+*REFORMADA DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 El dictamen de vocación del suelo será solicitado al Ayuntamiento. La Dependencia Municipal elaborará el dictamen y procederá a gestionar ante la Secretaría la verificación de congruencia en los casos previstos por el artículo que antecede. Serán nulos de pleno derecho los dictámenes de vocación del suelo que expidan los Ayuntamientos, que no cuenten con la verificación de congruencia expedida por la Secretaría, en los términos y casos que establece esta Ley. Cuando el vocacionamiento sea improcedente la dependencia municipal lo hará constar por escrito.
 
@@ -2242,9 +2242,9 @@ I. La mayoría de los que concurran a la reunión de propietarios otorguen su co
 
 II. Tratándose de acciones en zonas declaradas afectas al patrimonio urbano y arquitectónico, no exista oposición formal de las asociaciones o patronatos previstas en la fracción VII del artículo 34 de esta Ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 196.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
 
 Una vez aprobados los proyectos de obras, presupuestos, bases de financiamiento y derrama, el Ayuntamiento procederá a la autorización del Proyecto Ejecutivo y su declaratoria de utilidad pública, fundada en los programas de desarrollo urbano.
 
@@ -2252,9 +2252,9 @@ Este acuerdo será publicado en la forma prevista en el artículo 71 de esta Ley
 
 #### Capítulo IV · De la ejecución de acciones por colaboración
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 197.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Una vez autorizado el Proyecto Ejecutivo de la obra propuesta, se procederá a someterla a concurso, mismo que se celebrará siguiendo los procedimientos que establece la Ley de Obras Publicas del Estado.
 
@@ -2376,15 +2376,15 @@ Para determinar las cuotas de colaboración y su recaudación, se aplicarán las
 
 La acción por cooperación y mejoras se aplica al financiamiento de obras de urbanización y edificación para destinos, que generen beneficios en forma general o indirecta a los propietarios o poseedores de predios o fincas de un centro de población o zona del mismo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 220.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 El derecho de cooperación, en cada caso, será decretado por el Congreso del Estado a propuesta de los gobiernos estatal o municipales, con fundamento en el Proyecto Ejecutivo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 221.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
 
 El Proyecto Ejecutivo de Urbanización o Edificación correspondiente a las obras que se propongan financiar mediante acciones de cooperación y mejoras, deberá incluir:
 
@@ -2620,9 +2620,9 @@ Todo aprovechamiento urbano del suelo deberá proyectarse y realizarse de acuerd
 
 Están obligadas a respetar y cumplir las disposiciones de este ordenamiento las personas físicas o morales propietarias de predios o fincas, quienes se desempeñen como promoventes y sus respectivos peritos, cuando pretendan realizar o realicen obras de urbanización, edificación, infraestructura o servicios en la Entidad, ya sean públicas o privadas, que se ejecuten en terrenos de cualquier régimen de propiedad pública, privada o social.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 254.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Las actividades normadas por la presente Ley sólo deberán realizarse mediante autorización expresa otorgada por el Ayuntamiento, previa expedición de Programa Parcial de Urbanización y su Proyecto Ejecutivo de Urbanización que se requieran de acuerdo al sistema y modalidades de aprovechamiento que se aplique, y una vez que, en cada caso se hayan otorgado las garantías y verificado los pagos que establezcan las Leyes Hacendarias y de Ingresos Municipales o se garantice el interés fiscal.
 
@@ -2684,9 +2684,9 @@ I. Obras de urbanización para la expansión urbana: las acciones técnicas de a
 
 II. Obras de urbanización para la renovación urbana: Las acciones técnicas de acondicionamiento del suelo en zonas comprendidas en los centros de población; y las relativas al mejoramiento, saneamiento y reposición de sus elementos, como la vialidad, redes de servicio o del paisaje urbano, pudiendo implicar un cambio en las relaciones de propiedad y tenencia del suelo, que requerirá ratificar su incorporación a la infraestructura municipal.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 261.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Las promociones inmobiliarias que requieran de obras de urbanización y edificación simultáneas, podrán obtener del Ayuntamiento sus respectivas autorizaciones y licencias, siempre y cuando cuenten con el Programa Parcial de urbanización y el Proyecto Ejecutivo de Urbanización para las áreas y predios donde se proyecte realizar dichas obras.
 
@@ -2750,15 +2750,15 @@ En la materia regulada por la presente Ley no se admite la gestión de negocios,
 
 Cuando el solicitante sea promotor inmobiliario, además de cumplir con los requisitos estipulados en los artículos que anteceden, deberá acompañar a la solicitud las copias de los convenios celebrados con los propietarios de los terrenos o poder suficiente para este trámite, en el caso de urbanizaciones para la expansión urbana; o de terrenos y edificios, en el caso de urbanizaciones para la renovación urbana, donde se acredite su interés en el trámite.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 272.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Para realizar obras de urbanización es indispensable que se haya expedido su correspondiente Programa Parcial de Urbanización y se haya autorizado su Proyecto Ejecutivo de Urbanización.
 
-*REFORMADO PRIMER PARRAFO P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 273.
+
+*REFORMADO PRIMER PARRAFO P.O. 4 DE OCTUBRE DE 1997*
 
 Toda solicitud para autorizar el Programa Parcial de Urbanización o el Proyecto Ejecutivo de Urbanización, deberá ir acompañada de la carta de aceptación de los peritos responsables.
 
@@ -2890,17 +2890,17 @@ V. Los estudios de la infraestructura urbana y servicios disponibles en la zona,
 
 VI. En su caso, los criterios de conservación patrimonial.
 
-*REFORMADO DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 279.
+
+*REFORMADO DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Cuando el promovente no acredite los requisitos para desempeñarse como urbanizador, la documentación esté incompleta o el proyecto de Programa Parcial no reúna los requisitos generales, la Dependencia Municipal, dentro de los diez días hábiles siguientes a la recepción de la solicitud, notificará al interesado las deficiencias por escrito, para que en término similar se subsanen las omisiones, de no hacerlo dentro de ese plazo, el proyecto se regresará al promovente con las anotaciones pertinentes a su solicitud. Si a juicio de la Dependencia Municipal el Programa Parcial es de aprobarse, en un término de cinco días hábiles lo turnará a la Comisión Municipal, para que ésta emita su opinión.
 
 Cuando el Ayuntamiento no cuente con la Comisión Municipal y se requiera la opinión correspondiente, deberá disponer su integración inmediata o si la complejidad del asunto lo amerita, el mismo ayuntamiento podrá solicitar a la Secretaría que sea la Comisión Estatal la que emita la opinión correspondiente, la que resolverá lo conducente en un plazo no mayor a 15 días hábiles.
 
-*REFORMADO DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 280.
+
+*REFORMADO DECRETO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Tan pronto la Comisión Municipal reciba el expediente respectivo, se convocara a reunión para emitir la resolución, la que se celebrara dentro de las siguientes tres semanas, debiendo su presidente proporcionar a cada uno de los integrantes, cuando menos una semana de anticipación, copia de los proyectos para su revisión. De no llevarse a cabo la reunión en el termino
 
@@ -2910,9 +2910,9 @@ previsto, se convocara a otra reunión extraordinaria a celebrarse dentro de la 
 
 La opinión de la Comisión Municipal de Desarrollo Urbano relativa a autorizar el Programa Parcial de Urbanización y su asignación de usos y destinos deberá remitirse al Presidente Municipal para que se someta a la consideración del Cabildo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 282.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Una vez formulado y presentado el proyecto de Programa Parcial de Urbanización así como su expediente debidamente integrado, el Ayuntamiento dispondrá de un plazo de seis semanas para emitir la resolución correspondiente al respecto, así como confirmar o modificar su nomenclatura.
 
@@ -2922,9 +2922,9 @@ El acuerdo del Ayuntamiento mediante el cual se apruebe el Programa parcial de u
 
 Transcurrido el plazo que establece este artículo, sin que el Ayuntamiento resuelva sobre la autorización de un proyecto de Programa Parcial de Urbanización, el urbanizador podrá insistir ante el Ayuntamiento, para que resuelva, disponiendo la autoridad Municipal de un plazo perentorio de dos semanas. Si transcurrido ese plazo el Ayuntamiento no acuerda la solicitud, el urbanizador podrá recurrir a la Comisión Estatal para que esta emita opinión técnica al respecto, y si el contenido de ésta fuera favorable a los intereses del urbanizador podrá ser utilizada para plantear la controversia ante las instancias jurisdiccionales competentes.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 283.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Una vez aprobado por el Ayuntamiento el Programa Parcial de Urbanización, deberá ser remitido por este a la Secretaría, para que a través de la Secretaría General de Gobierno sea presentado al Titular del Poder Ejecutivo del Estado, para efecto de su publicación en el Periódico Oficial "El Estado de Colima" y su inscripción en los términos de lo previsto en el artículo 71 de la presente Ley.
 
@@ -3056,9 +3056,9 @@ VI. La aceptación por otra parte del urbanizador del plazo no menor de dos año
 
 VII. El documento que acredite el pago del derecho correspondiente a este trámite, previsto en la Ley de Hacienda Municipal.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 288.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Cuando la documentación que presente el promovente, esté incompleta o el Proyecto Ejecutivo no reúna los requisitos generales, en ese mismo acto y por escrito, se harán las indicaciones para que se subsanen las omisiones. El expediente se regresará a su promovente con las anotaciones pertinentes a su solicitud.
 
@@ -3070,35 +3070,35 @@ Los Ayuntamientos, a fin de resolver las solicitudes de licencias o permisos par
 
 La Dependencia Municipal dictará el acuerdo que corresponda, debiendo notificarlo al urbanizador en un plazo de dos semanas.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 290.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Si la Dependencia Municipal niega la autorización del Proyecto Ejecutivo de Urbanización o determina la necesidad de practicar modificaciones, el urbanizador procederá a realizar las modificaciones o subsanar las deficiencias que le sean advertidas.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 291.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Si el urbanizador no fue notificado en el plazo que señala el artículo 289, o considera infundado el acuerdo que niegue la autorización del Proyecto Ejecutivo de Urbanización, podrá recurrir a la Comisión Estatal, quien hará saber su opinión al Presidente Municipal para que en base a ella, éste resuelva en definitiva.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 292.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Si el acuerdo de la Dependencia Municipal autoriza el Proyecto Ejecutivo de Urbanización, el urbanizador podrá solicitar se le expida la licencia o permiso para ejecutar las obras de urbanización, dentro de un plazo máximo de doce meses a partir de la fecha en que se le notifique.
 
 De no verificarse el trámite en ese término, el urbanizador deberá de volver a gestionar la autorización del Proyecto Ejecutivo de Urbanización.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 293.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 El urbanizador estará obligado a costear por su cuenta todas las obras de urbanización definidas conforme al propio Proyecto Ejecutivo de Urbanización, incluyendo las obras de infraestructura y equipamiento que correspondan a las áreas de cesión para destinos, determinadas en los reglamentos de zonificación aplicables, de acuerdo a lo señalado en el artículo siguiente.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 294.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Los urbanizadores ejecutarán o aportarán mediante convenio el equipamiento, las instalaciones y el mobiliario en los espacios verdes (EV) dentro de las áreas o predios a urbanizar, que se precisen en el Proyecto Ejecutivo de Urbanización, conforme a lo dispuesto en el artículo 146 del Reglamento estatal de Zonificación.
 
@@ -3126,9 +3126,9 @@ Para obtener la autorización correspondiente, los propietarios deberán enterar
 
 En los casos previstos en el artículo anterior, si conforme al Programa Parcial de Urbanización de la zona, se establece que las áreas de cesión para destinos, no representan una mejora efectiva a los fines públicos, ya sea por su extensión limitada o en consideración de los destinos y servicios ya disponibles, se podrá substituir la entrega de determinadas áreas de cesión para destinos, en forma total o parcial, por el pago del valor comercial que correspondería al terreno ya urbanizado, mediante avalúo realizado por perito reconocido y aceptado por el Ayuntamiento, previa opinión de la Comisión Estatal. Estos recursos se aplicarán a la adquisición de predios para equipamiento urbano o su mejoramiento, en la misma colonia, barrio o zona donde se localice el predio.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 299.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 El urbanizador podrá omitir en el proyecto de Programa Parcial de Urbanización la lotificación, conforme los objetivos de su proyecto. En tal caso, el proyecto de Programa Parcial no incluirá los elementos que se indican en la fracción VIII del artículo 276.
 
@@ -3152,9 +3152,9 @@ III. Urbanización progresiva: es aquella en la que el urbanizador o promovente 
 
 IV. En el caso de que no se hayan iniciado los trabajos de urbanización a la fecha de modificación de los instrumentos de planeación, y estos modifiquen el aprovechamiento del suelo de esa zona, la licencia de urbanización quedará sin efecto, en cuyo caso se deberá obtener nuevamente el dictamen de vocación de uso del suelo.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 301.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 El Ayuntamiento únicamente autorizara la urbanización progresiva cuando se trate de aprovechamientos habitacionales promovidos por dependencias y entidades de la Administración Publica Federal, Estatal y Municipal.
 
@@ -3222,9 +3222,9 @@ Para obtener la autorización de reinicio de obra, deberá presentar a la Depend
 
 En caso de contar con autorización para iniciar la promoción de venta, el urbanizador no podrá solicitar su suspensión.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 306.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Dentro de las dos semanas siguientes a la expedición de la licencia o permiso de urbanización, se deberá constituir ante la Tesorería Municipal la garantía que asegura la ejecución de las obras de urbanización y el cumplimiento de todas y cada una de las obligaciones que debe asumir en los términos de su Programa Parcial de Urbanización y el Proyecto Ejecutivo de Urbanización. Esta garantía será del orden del veinte por ciento del valor de las obras, mediante una fianza expedida por una compañía autorizada, por el tiempo necesario para ejecutar la urbanización y su municipalización.
 
@@ -3232,9 +3232,9 @@ Dentro de las dos semanas siguientes a la expedición de la licencia o permiso d
 
 Cuando el Ayuntamiento autorice que una obra de urbanización se realice por etapas, la garantía a que se refiere el artículo anterior, se constituirá antes de iniciar cada etapa, tomando como base para fijar su monto, el presupuesto de las obras de la etapa por ejecutar; actualizando los precios al momento en que ésta se pretenda iniciar.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 308.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 Cuando el urbanizador pretenda iniciar la promoción de venta de lotes o fincas antes de concluir las obras y obtener la incorporación municipal, deberá obtener la autorización expresa de la Dependencia Municipal, cumpliendo con los siguientes requisitos.
 
@@ -3246,9 +3246,9 @@ III.- Garantía por el cincuenta por ciento del valor de los lotes o fincas que 
 
 Si la Dependencia Municipal se niega a expedir la autorización a que se alude en el presente artículo, el promovente podrá recurrir ante la Comisión Estatal, quien previo análisis del caso hará saber su opinión al Presidente Municipal para que en base a ella, éste resuelva en definitiva.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 309.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Una vez autorizado por el Cabildo el Programa Parcial de Urbanización y previa autorización expresa de la Dependencia Municipal, el urbanizador podrá ejecutar trabajos de preparación del terreno, limpieza, despalme y habilitación de accesos.
 
@@ -3262,9 +3262,9 @@ Ninguna obra de urbanización que afecte en forma directa la vialidad en la zona
 
 La licencia que autorice las obras de urbanización precisará la fecha, lugar y número de señalamientos que se requieran colocar, así como la responsabilidad en que incurra el urbanizador por su incumplimiento.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 311.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 El Ayuntamiento deberá realizar la supervisión de la ejecución de las obras de urbanización que realicen los urbanizadores o promoventes, a efecto de verificar que se cumpla con las especificaciones y características autorizadas en el Programa Parcial de Urbanización y el Proyecto Ejecutivo.
 
@@ -3274,15 +3274,15 @@ La Secretaría cuando practique una inspección a obras de urbanización, comuni
 
 correspondiente, a fin de enterarlo de posibles anomalías en el proceso de ejecución de las obras.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 313.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 La ejecución del proyecto ejecutivo deberá hacerse bajo la responsabilidad directa de un ingeniero civil o arquitecto, con título legalmente expedido y que cuente con autorización para actuar como perito o director responsable de obra en la localidad donde se ubique la urbanización o edificación; para lo cual, deberá expresar su consentimiento por escrito ante el Ayuntamiento.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 314.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 El perito o director responsable designado por el urbanizador para la ejecución de las obras de urbanización, será responsable solidario de todas las acciones y obras a que se refiere el Proyecto Ejecutivo autorizado.
 
@@ -3290,9 +3290,9 @@ El perito o director responsable designado por el urbanizador para la ejecución
 
 Es obligación del urbanizador o promovente mantener en la obra, en lugar fijo y durante el horario de trabajo, el libro de bitácora debidamente foliado y autorizado por el Ayuntamiento respectivo, hasta la conclusión total de las obras de urbanización.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 316.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
 
 El urbanizador o promovente se obliga a realizar y reportar de inmediato las pruebas de calidad de los materiales, mano de obra y acabado de las obras de urbanización respectivas, de acuerdo al proyecto ejecutivo y a las que en su caso, les sean solicitadas por el Ayuntamiento correspondiente, a efecto de garantizar la buena calidad de las obras.
 
@@ -3306,9 +3306,9 @@ El urbanizador o promovente se obliga a observar las indicaciones que se deriven
 
 Cuando existan razones técnicas fundadas y se requiera la modificación del proyecto en sus especificaciones, deberá el urbanizador o promovente, proponerlas por escrito ante el Ayuntamiento correspondiente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 319.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE OCTUBRE DE 1997*
 
 El Proyecto Ejecutivo de Urbanización podrá modificarse, en tanto no contravenga los lineamientos y especificaciones del Programa Parcial de Urbanización, conforme las bases siguientes:
 
@@ -3382,9 +3382,9 @@ Cuando para conectar una urbanización en proyecto, con otras zonas urbanizadas,
 
 #### Capítulo IV · De la recepción de obras de urbanización para su integración municipal
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 328.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Una vez concluida la totalidad de las obras de urbanización y lo relativo en materia de impacto ambiental el urbanizador o promovente solicitará por escrito al Ayuntamiento, el dictamen técnico de la ejecución de dichas obras para su incorporación municipal.
 
@@ -3412,9 +3412,9 @@ El dictamen técnico correspondiente será expedido por el Ayuntamiento, debién
 
 En el caso de que el dictamen técnico no apruebe la totalidad de las obras de urbanización, el urbanizador o promovente deberá corregir a su costa, las anomalías que se desprendan de dicho dictamen, para que posteriormente solicite ante el Ayuntamiento el dictamen definitivo.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 330.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 Para el caso de las promociones de vivienda, la incorporación municipal de la urbanización o etapas solicitadas, surtirá efecto solamente mediante el Acuerdo que emita el Cabildo respecto del dictamen correspondiente que le someta a su consideración la Dependencia Municipal.
 
@@ -3440,9 +3440,9 @@ I. Para escriturar los predios a sus adquirentes y permitirles su ocupación, y
 
 II. Expedir licencias de construcción.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 332.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 No será requisito el acuerdo de incorporación municipal para:
 
@@ -3520,9 +3520,9 @@ VI. En su caso, la declaración del adquirente de que conoce el reglamento autor
 
 Los Notarios Públicos verificarán se incluyan estos rubros en los testimonios que expidan, con lo cual darán cumplimiento a lo ordenado en los artículos 11 y 12 de esta Ley.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 336.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 En todo tipo de publicidad comercial donde se oferten predios o fincas, en primera venta, preventa, apartado u otros actos de enajenación se deberá hacer referencia, al acuerdo del Ayuntamiento donde se autoricen las obras de urbanización y edificación en su caso, citando el numero y la fecha de la licencia o permiso, y de la autorización expresa de la autoridad municipal para realizar tales enajenaciones, previsto en la fracción X del artículo 333 de esta Ley.
 
@@ -3592,9 +3592,9 @@ Para los efectos de esta Ley, se entiende por municipalización, el acto formal 
 
 De acuerdo a lo dispuesto en el artículo anterior, sólo el Ayuntamiento será la autoridad competente para recibir los bienes inmuebles, equipo e instalaciones destinados a los servicios públicos y las obras de urbanización por lo que cualquier acto, contrato o convenio que se celebre por parte del urbanizador, con la asociación de vecinos u otra persona física o moral que contravenga esta disposición, será nulo de pleno derecho.
 
-*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
-
 ###### ARTICULO 348.
+
+*REFORMADO 59, P.O. 6, SUPL. 09, 24 ENERO 2004.*
 
 El urbanizador o promovente podrá solicitar al Ayuntamiento la municipalización de una urbanización, cuando:
 
@@ -3658,9 +3658,9 @@ Mientras no se realicen las obras a que se refiere el artículo anterior, el Ayu
 
 Las autorizaciones de fusiones, subdivisiones y relotificaciones se otorgarán por el Ayuntamiento, de conformidad con los programas de desarrollo urbano, los reglamentos de zonificación aplicables y las disposiciones de esta Ley.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 356.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 1997*
 
 La superficie mínima que garantiza la sustentabilidad de la actividad agropecuaria es de cinco hectáreas, por lo que todas aquellas subdivisiones y relotificaciones de predios donde los productos de la operación sean mayores a esa superficie, seguirán siendo rústicos y no requerirán autorización en los términos de la presente Ley.
 
@@ -3714,9 +3714,9 @@ Al solicitar el dictamen de vocación del suelo se proporcionará a la Dependenc
 
 localización referenciada a la zona donde se ubique y la propuesta de fusión, subdivisión o relotificación.
 
-*REFORMADO, P.O.. 4 DE OCTUBRE DE 1997*
-
 ###### ARTICULO 360.
+
+*REFORMADO, P.O.. 4 DE OCTUBRE DE 1997*
 
 El Ayuntamiento a través de la Dependencia Municipal, otorgará o negará la autorización de fusión, subdivisión o relotificación con fundamento en el dictamen y en caso afirmativo expedirá de inmediato el permiso correspondiente, previo pago del derecho que fije la Ley de Ingresos Municipal. La Dependencia municipal procederá a informar al Catastro y al Registro Público de la Propiedad y del Comercio de la nueva lotificación.
 
@@ -3962,9 +3962,9 @@ d) Suspensión del acto recurrido, y
 
 e) Autoridades competentes para resolver y términos para el efecto.
 
-*REFORMADO P.O. 28, SUPL. 3, 05 JULIO 2008*
-
 ###### ARTÍCULO 364 Bis.
+
+*REFORMADO P.O. 28, SUPL. 3, 05 JULIO 2008*
 
 Los Reglamentos de Construcción de los Ayuntamientos deberán especificar que los postes de las instalaciones eléctricas y sus retenidas e instalaciones telefónicas no obstruyan las rampas para discapacitados, así como el acceso a cocheras y el libre tránsito de los transeúntes por las banquetas.
 
@@ -4212,15 +4212,15 @@ A las personas que realicen alguna obra de reparación o modificación en bienes
 
 No se aplicará lo dispuesto en el artículo 395, a quienes el Ayuntamiento respectivo hubiere autorizado a ejecutar las obras de urbanización por etapas. En la autorización correspondiente, se determinarán las bases bajo las cuales dichas personas podrán enajenar los lotes producto de la urbanización, así como enajenar los departamentos, viviendas, casas, locales o áreas de que se componga.
 
-*REFORMADO DEC. 385, 16 NOV 2011*
-
 ###### ARTICULO 397 Bis.
+
+*REFORMADO DEC. 385, 16 NOV 2011*
 
 Se impondrán las sanciones administrativas señaladas en el artículo 392 del presente ordenamiento que correspondan, a quien dolosamente y sin el consentimiento de la autoridad correspondiente, haga un uso distinto al permitido del suelo u, obtenga un beneficio económico derivado de estas conductas, en las zonas comprendidas en los programas de ordenamiento territorial de los asentamientos humanos o en los programas de desarrollo urbano.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
-
 ###### ARTÍCULO 398.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
 
 Comete el delito de fraude especial, y se le impondrá prisión de seis meses a ocho años y multa equivalente de uno a diez mil unidades de medida
 

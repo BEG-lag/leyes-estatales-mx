@@ -1057,9 +1057,9 @@ El Reglamento establecerá el mecanismo de invitación correspondiente. Los invi
 
 #### CAPÍTULO III · DE LA ESTRUCTURA OPERATIVA DEL SISTEMA DE ATENCIÓN A VÍCTIMAS
 
-*REFORMADO, P.O. 10 DE MAYO DE 2022*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2022*
 
 La Comisión Ejecutiva Estatal de Atención a Víctimas del Estado de San Luis Potosí es un organismo público descentralizado con personalidad jurídica y patrimonio propios; con autonomía técnica, de gestión, y contará con los recursos que le asigne el Presupuesto de Egresos del Estado, del cual se procurará su progresividad con el fin de que no sea menor al del ejercicio fiscal anterior, con el objetivo de cumplir con las obligaciones de la Comisión Ejecutiva Estatal, así como con la reparación a las víctimas.
 
@@ -1157,9 +1157,9 @@ Las funciones de la Asamblea Consultiva estarán previstas en el Reglamento de l
 
 La Comisión Ejecutiva Estatal estará a cargo de un Comisionado Ejecutivo elegido por el voto de las dos terceras partes de los miembros presentes del Congreso del Estado, de la terna que enviará el Ejecutivo Estatal, previa consulta pública dirigida principalmente a los colectivos de víctimas, expertos y organizaciones de la sociedad civil y especialistas en la materia.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2023*
 
 Para ser Comisionada o comisionado Ejecutivo se requiere.
 
@@ -2083,9 +2083,9 @@ Dichas entidades deberán diseñar e implementar un sistema de seguimiento que l
 
 Todo procedimiento de ingreso, selección, permanencia, estímulo, promoción y reconocimiento de servidores públicos que, por su competencia, tengan trato directo o brinden su servicio a víctimas en cumplimento de medidas de asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia, deberá incluir dentro de los criterios de valoración, un rubro relativo a derechos humanos.
 
-*REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 164.
+
+*REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
 
 La Fiscalía General del Estado, y la Secretaría de Seguridad y Protección Ciudadana, deberán disponer, en conjunción con lo establecido por la Conferencia Nacional de Procuración de Justicia, lo pertinente para que los contenidos temáticos señalados en la Ley General de Víctimas, la presente Ley y sus reglamentaciones pertinentes sean parte de las estrategias, políticas y modelos de profesionalización, así como los de supervisión de los programas correspondientes en los institutos de capacitación.
 
@@ -2093,9 +2093,9 @@ La Fiscalía General del Estado, y la Secretaría de Seguridad y Protección Ciu
 
 Los servicios periciales deberán capacitar a sus funcionarios y empleados con el objeto de que la víctima reciba atención especializada de acuerdo al tipo de victimización sufrido, y tenga expeditos los derechos que le otorga la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de derechos humanos.
 
-*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2022*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO, P.O. 08 DE NOVIEMBRE DE 2022*
 
 Los institutos y academias que sean responsables de la capacitación, formación, actualización y especialización de los servidores públicos ministeriales, policiales y periciales, estatales y municipales, deberán coordinarse entre sí con el objeto de cumplir cabalmente los Programas Rectores de Profesionalización señalados en la Ley del Sistema de Seguridad Pública del Estado, la Ley Orgánica de la Fiscalía General del Estado de San Luis Potosí, y los lineamientos mínimos impuestos en el Título Noveno de esta Ley.
 

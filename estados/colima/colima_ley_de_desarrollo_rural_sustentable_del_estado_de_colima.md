@@ -53,9 +53,9 @@ VI. Fomentar el empleo de estrategias de mitigación y adaptación a los efectos
 
 Son sujetos de esta Ley: la población, los ejidos, las comunidades y las organizaciones, asociaciones o sistemas organizativos de carácter estatal, regional, distrital, municipal y comunitario de agroproductores, agroindustriales y de prestadores de servicios que incidan o se relacionen con el medio rural, que se constituyan o estén constituidos conforme a las leyes vigentes, y en general toda persona física o moral que de manera individual o colectiva realice preponderantemente actividades en el medio rural.
 
-*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 4.
+
+*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
 
 Para los efectos de la presente Ley se entenderá por:
 
@@ -159,17 +159,17 @@ XLIV. Sustentabilidad: El resultado positivo del actuar humano sobre los diferen
 
 XLV. Unidad productiva: El conjunto de recursos naturales, técnicos y económicos de uso racional que, a través de sistemas de producción basados en tecnologías, permitan una explotación eficiente con el propósito de satisfacer las necesidades individuales o colectivas de productores, integrados o no, bajo un régimen legal, con el objeto de realizar actividades de producción, distribución y consumo de bienes y servicios que propicien un desarrollo rural sustentable.
 
-*REFORMADO DECRETO 110, P.O. 57, 03 AGOSTO 2019*
-
 ###### Artículo 5.
+
+*REFORMADO DECRETO 110, P.O. 57, 03 AGOSTO 2019*
 
 El Gobierno del Estado impulsará, con el concurso de las organizaciones y agentes productivos, económicos y sociales, un proceso de transformación, tendente a lograr el desarrollo rural sustentable que mejore la calidad de vida de la población rural, promoviendo la diversificación de las actividades productivas, propiciando el uso óptimo, la conservación y el mejoramiento de los recursos naturales; así como el empleo de estrategias de mitigación y adaptación a los efectos del cambio climático.
 
 Los principios rectores que orientaran el fomento a la transformación y desarrollo económico y social, serán la promoción de la sustentabilidad, productividad, competitividad y rentabilidad del sector rural.
 
-*REFORMADO PRIMER PARRAFO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PARRAFO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
 
 El Gobierno del Estado en coordinación con los Gobiernos Federal y Municipales, impulsará políticas, programas y acciones en el medio rural, que serán considerados prioritarios para el desarrollo del Estado y que estarán orientadas a los siguientes objetivos:
 
@@ -231,9 +231,9 @@ Los programas y acciones de desarrollo rural sustentable que implemente y ejecut
 
 La diferenciación de productores se hará basándose en la tipología que establezca la Comisión Estatal Intersecretarial, con la participación del Consejo Estatal, en coordinación con el gobierno federal y el Consejo Mexicano, utilizando la información y metodología disponibles en las dependencias y entidades públicas y privadas competentes.
 
-*REFORMADO DECRETO 110. P.O. 57, 03 AGOSTO 2019*
-
 ###### Artículo 11.
+
+*REFORMADO DECRETO 110. P.O. 57, 03 AGOSTO 2019*
 
 Todas las acciones para el desarrollo rural sustentable que se realicen en el Estado de Colima se llevarán a cabo conforme a criterios de protección, conservación, restauración, aprovechamiento sustentable de los recursos naturales y la biodiversidad, así como la prevención y mitigación del impacto ambiental y cambio climático.
 
@@ -693,9 +693,9 @@ XVI. Fortalecer la organización social y productiva de las mujeres rurales; y
 
 XVII. Fortalecer la igualdad sustantiva entre mujeres y hombres en todas las políticas, programas, proyectos y acciones relacionadas con el desarrollo rural en los diversos niveles.
 
-*ADICIONADO DECRETO 94, P.O. 32, SUP. 2, 04 JUNIO 2016*
-
 ###### Artículo 44 bis.
+
+*ADICIONADO DECRETO 94, P.O. 32, SUP. 2, 04 JUNIO 2016*
 
 Como parte de las acciones para la soberanía, seguridad y autosuficiencia alimentaria, éstas deberán abarcar a todos los productores y agentes intervinientes, impulsando la integración de las cadenas productivas de alimentos.
 
@@ -867,9 +867,9 @@ DEL DESARROLLO RURAL
 
 El Gobierno del Estado, con la participación del Gobierno Federal, municipal y los sectores social y privado, impulsará las actividades económicas en el medio rural, conforme lo establece la Ley Federal, esta Ley y demás ordenamientos aplicables en la materia.
 
-*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 59.
+
+*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
 
 El Gobierno del Estado, a través de su participación en la Comisión Estatal Intersecretarial y en el Consejo Estatal, así como de los sectores social y privado del medio rural, impulsará y fomentará las actividades económicas en el ámbito rural, mediante la promoción, impulso y apoyo a las siguientes vertientes:
 
@@ -1151,9 +1151,9 @@ De igual forma se promoverá la construcción y mantenimiento de sistemas de tel
 
 El Gobierno del Estado con la participación y aprobación de los consejos estatal y municipales, atenderá prioritariamente a aquellos productores y demás sujetos de la sociedad rural que, teniendo potencial productivo, carecen de condiciones para el desarrollo rural sustentable, con objeto de impulsar la productividad de las unidades económicas, capitalizar las explotaciones e implantar medidas de mejoramiento tecnológico que hagan más eficientes, competitivas y sustentables las actividades económicas de los productores.
 
-*REFORMADA DECRETO 110, P.O. 57, 03 AGOSTO 2019*
-
 ###### Artículo 92.
+
+*REFORMADA DECRETO 110, P.O. 57, 03 AGOSTO 2019*
 
 Para impulsar la productividad rural, los apoyos a los productores prioritariamente se orientarán a complementar sus capacidades económicas a fin de realizar inversiones para la tecnificación del riego y la reparación y adquisición de equipos e implementos, así como la adquisición de material vegetativo mejorado para su utilización en la producción, la implantación de agricultura bajo condiciones controladas, el desarrollo de plantaciones, la implementación de normas sanitarias y de inocuidad y técnicas de control biológico, el impulso a la ganadería, la adopción de prácticas ecológicamente pertinentes y la conservación de los recursos naturales y el fomento a las estrategias de mitigación y adaptación al cambio climático, así como la contratación de servicios de asistencia técnica y las demás que resulten necesarias para fomentar el desarrollo rural sustentable.
 
@@ -1437,9 +1437,9 @@ VIII. La información sobre los mecanismos de cooperación con instituciones y o
 
 Y LOS SISTEMAS-PRODUCTO
 
-*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 121.
+
+*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
 
 El Gobierno del Estado mediante mecanismos de coordinación con la federación y municipios, promoverá y fomentará el desarrollo del capital social en el medio rural a través del impulso a la asociación y la organización económica y social de los productores y demás agentes de la sociedad rural, quienes tendrán el derecho de asociarse libre, voluntaria y democráticamente, debiendo, las organizaciones que se integren conforme a lo anterior, ser representativas, transparentes y rendir cuentas, con el objetivo de procurar la promoción y articulación de las cadenas de producción-consumo para lograr una vinculación eficiente y equitativa entre los agentes del desarrollo rural sustentable. Lo anterior, dando prioridad a los sectores de población más débiles económica, socialmente y también a sus organizaciones, a través de:
 
@@ -1507,9 +1507,9 @@ Para los objetivos de los Sistemas-Producto que se integren en los términos de 
 
 Con el propósito de planear la producción y comercialización, el Consejo Estatal, podrá constituir el sistema-producto que se requieran, con el objetivo de promover la productividad y competitividad, integrando cadenas de valor con la participación representativa de organizaciones de productores, comerciantes, industriales, instituciones públicas y demás agentes involucrados.
 
-*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 127.
+
+*REFORMADO DECRETO 545, P.O. 71, 29 SEPTIEMBRE 2018*
 
 Se reconocen como formas legales de organización económica y social, las reguladas por la presente Ley, por la Ley de Desarrollo Rural Sustentable, la Ley Agraria, por la Ley de Organizaciones Ganaderas y por la Ley de Asociaciones Agrícolas, así como las demás disposiciones legales que regulan su materia.
 
@@ -1563,15 +1563,15 @@ La sustentabilidad será criterio rector en el fomento a las actividades product
 
 Quienes hagan uso productivo de las tierras deberán seleccionar técnicas agroecológicas y cultivos que garanticen la conservación del suelo y faciliten el incremento de la productividad, de acuerdo con la aptitud de las tierras y las condiciones socioeconómicas de los productores, y considerando los principios que se establecen en el programa estatal de potencial productivo, y en el caso del uso de tierras de pastoreo, se deberán observar las recomendaciones oficiales de los índices de agostaderos.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 137.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 El Gobierno Estatal y Municipal fomentará el uso adecuado del suelo de acuerdo con sus características y potencial productivo, así como la tecnología agroecológica para la conservación y mejoramiento de las tierras y el agua.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 138.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 Quienes se dediquen a las actividades agrícolas deberán seleccionar cultivos, técnicas agroecológicas y sistemas de manejo que favorezcan la integridad física, económica y biológica de la tierra, su capacidad de infiltración hídrica, el ahorro de agua y la protección de los acuíferos.
 
@@ -1581,9 +1581,9 @@ El Consejo Estatal, promoverá un programa tendiente a la formación de una cult
 
 Los programas para la tecnificación del riego darán atención prioritaria a las regiones en las que se registre sobreexplotación de los recursos hidráulicos subterráneos o degradación de la calidad de las aguas, en correspondencia con los compromisos de organizaciones de productores de procurar el aprovechamiento de este recurso garantizando la sustentabilidad de la producción.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 139.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 El Gobierno Estatal, a través de los programas de fomento productivo estimulará a los prestadores de bienes y servicios para la adopción de técnicas y tecnologías agroecológicas que optimicen el uso del agua y la energía, incrementen la productividad sustentable y contribuyan a la mitigación y adaptación a los efectos del cambio climático.
 
@@ -1591,21 +1591,21 @@ El Gobierno Estatal, a través de los programas de fomento productivo estimular�
 
 El Gobierno Estatal, con la participación del Consejo Estatal delimitará las regiones de reconversión productiva que deberán atenderse de manera prioritaria cuando la fragilidad, la degradación o sobreexplotación de los recursos naturales así lo amerite.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 141.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 El Gobierno Estatal, en coordinación con los Gobiernos federal y municipal apoyarán de manera prioritaria a los productores de las regiones de reconversión delimitadas, especialmente a las ubicadas en las partes altas de las cuencas, a fin de que lleven a cabo la transformación de sus actividades productivas con base en el óptimo uso del suelo y agua mediante prácticas agroecológicas y agropecuarias que permitan asegurar una producción sustentable, así como la reducción de los siniestros, la pérdida de vidas humanas y de bienes por desastres naturales.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 142.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 Las políticas y programas de fomento a la producción agropecuaria atenderán prioritariamente el criterio agroecológico y de sustentabilidad en relación con el aprovechamiento de los recursos naturales, ajustando a las oportunidades de mercado, basándose en la normatividad vigente, así como los planteamientos de los productores en cuanto a la adopción de las prácticas y tecnologías para la producción.
 
-*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
-
 ###### Artículo 143.
+
+*REFORMADO DECRETO 134, P.O. 63, 03 SEPTIEMBRE 2022*
 
 En atención al criterio agroecológico y de sustentabilidad, el Gobierno del Estado en coordinación con el Gobierno Federal promoverá la reestructuración de unidades de producción rural en el marco previsto por la legislación aplicable en la materia, con objeto de que el tamaño de las unidades productivas resultantes, permita una explotación rentable mediante la utilización de técnicas productivas adecuadas a la conservación de los recursos naturales, conforme a la aptitud de los suelos y a consideraciones de mercado.
 

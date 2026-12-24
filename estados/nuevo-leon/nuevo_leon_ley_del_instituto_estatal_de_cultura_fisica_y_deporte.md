@@ -272,9 +272,9 @@ Por cada Consejero Vocal se podrá designar a su respectivo suplente, observando
 
 Por cada Consejero Vocal se podrá designar a su respectivo suplente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Los Vocales Consejeros, propietarios y suplentes, a que se refieren los incisos b) a 1) de la fracción IV del Artículo 8, serán nombrados por invitación del Gobernador del Estado, observando el principio de paridad de Género, a propuesta del Director General, previa consulta que este último realice entre los sectores de la comunidad involucrados con la cultura física y el deporte en el Estado.
 
@@ -304,9 +304,9 @@ VIII. Integrar comisiones y comités para la atención de asuntos específicos; 
 
 IX. Las demás que establezca esta Ley, otros ordenamientos legales y el Reglamento Interior del Instituto.
 
-*REFORMADO P.O. 29 DE OCTUBRE DE 2008*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. 29 DE OCTUBRE DE 2008*
 
 El Consejo de Cultura Física y Deporte celebrará sesiones ordinarias por lo menos cada dos meses y las extraordinarias que sean necesarias, cuando así convoquen el Presidente Honorario o el Presidente del Consejo de Cultura Física y Deporte.
 
@@ -470,13 +470,13 @@ XX. Ejercer dentro del ámbito estatal las atribuciones que le correspondan en v
 
 XXI. Las demás que establezca esta Ley, otros ordenamientos legales, el Reglamento Interior del Instituto, así como las derivadas de los acuerdos de la Junta de Gobierno.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 10 DE ENERO DE 2018*
-
 ##### Sección Tercera Bis · De las atribuciones de los directores
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 10 DE ENERO DE 2018*
 
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 Son atribuciones comunes para los titulares de las Direcciones, las siguientes:
 
@@ -504,9 +504,9 @@ XI. Asignar funciones y responsabilidades al personal a su cargo, conforme las d
 
 XII. Las demás que les confieran las disposiciones legales aplicables y el director general, en la espera de sus atribuciones.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
-
 ###### Artículo 18 Bis I.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 Son atribuciones para el Director de Planeación Estratégica, las siguientes:
 
@@ -536,9 +536,9 @@ XII. Proponer criterios para la planeación, ejecución, supervisión y evaluaci
 
 XIII. Promover métodos y acciones que permitan al organismo realizar las actividades operativas conforme a la planeación estratégica y mediante la aplicación de avances tecnológicos que faciliten su ejecución.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
-
 ###### Artículo 18 Bis II.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 Son atribuciones para el Director de Calidad en el Deporte, las siguientes:
 
@@ -552,9 +552,9 @@ IV. Generar estrategias para el empleo de las ciencias aplicadas en el desarroll
 
 V. Generar estrategias para el desarrollo del proceso de selección de los atletas que participan en eventos nacionales e internacionales
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
-
 ###### Artículo 18 Bis III.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 Son atribuciones para el Director de Educación y Formación Deportiva:
 
@@ -570,9 +570,9 @@ V. Establecer lineamientos de control para asegurar el buen funcionamiento de la
 
 VI. Establecer estrategias para el establecimiento del sistema estatal de capacitación.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
-
 ###### Artículo 18 Bis IV.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 Son atribuciones para el Director del Deporte Adaptado:
 
@@ -600,15 +600,15 @@ XI. Establecer lineamientos de control para asegurar el buen funcionamiento de l
 
 XII. Establecer estrategias para el establecimiento del sistema estatal de capacitación.
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2025*
-
 ###### Artículo 18 Bis V.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2025*
 
 Los Directores deberán establecer programas de detección e identificación temprana del alumnado con talento extraordinario en una determinada área deportiva, en las escuelas de educación básica del Estado.
 
-*REFORMADO P.O. 29 DE OCTUBRE DE 2008*
-
 ###### Artículo 19.
+
+*REFORMADO P.O. 29 DE OCTUBRE DE 2008*
 
 El Secretario del Consejo de Cultura Física y Deporte y el Secretario de la Junta de Gobierno, tendrán respectivamente las siguientes facultades:
 
@@ -642,9 +642,9 @@ VIII. Las demás que le sean encomendadas para el debido cumplimiento del objeto
 
 ##### Sección Cuarta · Del Comisario
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 A propuesta de la Contraloría y Transparencia Gubernamental, el Gobernador del Estado designara y removerá a un Comisario, quien deberá llevar a cabo las funciones de vigilancia y control interno del instituto, en los términos del la Ley de Administración Financiera para el Estado de Nuevo León y demás legislación aplicable.
 
@@ -694,9 +694,9 @@ El Instituto queda sometido a las reglas de contabilidad, presupuesto y gasto p�
 
 #### CAPÍTULO IV · DEL RÉGIMEN LABORAL
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales del Organismo con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

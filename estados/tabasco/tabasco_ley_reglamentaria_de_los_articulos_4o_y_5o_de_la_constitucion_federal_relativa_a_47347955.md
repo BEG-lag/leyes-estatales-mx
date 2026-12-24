@@ -233,9 +233,9 @@ II.- Poseer título legalmente expedido y debidamente registrado.
 
 III.- Obtener de la Dirección General de Profesiones, patente de ejercicio.
 
-*ADICIONADO P.O. 6 DE JULIO DE 1974*
-
 ###### Artículo 24 Bis.
+
+*ADICIONADO P.O. 6 DE JULIO DE 1974*
 
 El Ejecutivo del Estado podrá celebrar un convenio de coordinación con el Ejecutivo Federal, por conducto de la Secretaría deEducación Pública, para unificar el registro profesional entre esta Entidad y el Distrito y Territorios Federales, de acuerdo con las siguientes bases:
 
@@ -255,9 +255,9 @@ El mandato para asuntos judiciales o contencioso administrativo, general o espec
 
 Se exceptúan los casos de los gestores en asunto obrero, agrarios y cooperativos y en el caso de amparos en materia penal a que se refieren los artículos 26 y 27 de esta Ley.
 
-*ADICIONADO P.O. 6 DE JULIO DE 1974*
-
 ###### Artículo 25 Bis.
+
+*ADICIONADO P.O. 6 DE JULIO DE 1974*
 
 Para los efectos del artículo precedente el archivo del departamento de Profesiones en la entidad, quedará bajo la dependencia, vigilancia y demás efectos, de la Secretaría de Asuntos Juridicos y Sociales del Gobierno, facultándose para expedir y firmar las constancias necesarias, el C. Director de Asuntos Juridicos de la propia dependencia.
 

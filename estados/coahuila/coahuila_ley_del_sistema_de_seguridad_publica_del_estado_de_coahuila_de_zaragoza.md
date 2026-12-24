@@ -132,9 +132,9 @@ El Sistema Estatal combatirá las causas que generan la comisión de delitos y c
 
 El Estado garantizará la seguridad pública a través del diseño transversal de políticas de prevención y su implementación efectiva, que permita identificar y erradicar los factores de riesgo que originan la delincuencia, así como establecer los mecanismos necesarios para la reinserción social.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Función de seguridad pública
 
@@ -602,13 +602,13 @@ VII. Promover que la ciudadanía participe en el análisis de la problemática s
 
 VIII. Las demás que le confieran los otros ordenamientos aplicables.
 
-*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2017*
-
 ##### SECCIÓN I-A · DEL SECRETARIO DE GOBIERNO
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
+*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2017*
 
 ###### Artículo 39-A.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Atribuciones y deberes del Secretario de Gobierno
 
@@ -628,9 +628,9 @@ Atribuciones excepcionales del Ejecutivo
 
 Corresponde al Ejecutivo, ser el jefe supremo de las fuerzas de seguridad pública del Estado y de los municipios y asumir con tal carácter, cuando las circunstancias lo requieran y por el tiempo necesario, el mando directo e inmediato de todas las corporaciones de seguridad pública, en la totalidad o parte del territorio estatal e inclusive apoyarse en los elementos que presten servicios de seguridad privada en la entidad, en los términos de la Constitución Local.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
-
 ##### SECCIÓN II · DEL FISCAL GENERAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
 
 ###### Artículo 41.
 
@@ -656,13 +656,13 @@ VII. Propiciar la participación de la ciudadanía en el análisis de la problem
 
 VIII. Las demás que le confieran las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
-
 ##### SECCIÓN III · DE LA PERSONA TITULAR DE LA SECRETARÍA DE SEGURIDAD
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
 
 ###### Artículo 42.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Atribuciones y deberes de la persona titular de la Secretaría de Seguridad
 
@@ -3076,9 +3076,9 @@ Los resultados de las evaluaciones practicadas por el Centro Estatal, así como 
 
 #### CAPÍTULO I · DEL OBJETO, FUNCIONES Y ESTRUCTURA DEL CENTRO DE PROFESIONALIZACIÓN
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2020*
 
 Objeto y función general
 
@@ -3222,9 +3222,9 @@ Reubicación
 
 Las instituciones de seguridad pública implementarán medidas de registro y seguimiento para quienes sean separados del servicio por no obtener o no revalidar los certificados; asimismo, deberán establecer programas de reubicación laboral conforme a los criterios y lineamientos que al efecto expidan y de acuerdo a su disponibilidad presupuestal.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 200.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2020*
 
 Estructura del Centro de Profesionalización
 
@@ -3246,15 +3246,15 @@ Intervención subsidiaria del Centro de Profesionalización
 
 Los municipios solo podrán celebrar convenios con el Centro de Profesionalización a fin de subsidiar a través de éste las acciones de formación y capacitación de sus cuerpos de seguridad.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JUNIO DE 2025*
-
 ### TÍTULO TERCERO · DEL CENTRO DE COMUNICACIONES, CÓMPUTO, CONTROL, COMANDO E INTELIGENCIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JUNIO DE 2025*
 
 #### CAPÍTULO ÚNICO · REGULACIÓN
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 203.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Definición
 
@@ -3262,9 +3262,9 @@ El Centro de Comunicaciones, Cómputo, Control, Comando e Inteligencia es una un
 
 El Centro de Comunicaciones, Cómputo, Control, Comando e Inteligencia deberá de coordinarse en la ejecución de sus funciones con las instituciones de seguridad pública, protección civil, y demás autoridades que intervienen en la atención de emergencias, correspondiendo el mando operativo a la Secretaría de Seguridad.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 204.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 De la coordinación
 

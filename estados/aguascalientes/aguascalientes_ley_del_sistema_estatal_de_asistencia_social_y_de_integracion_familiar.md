@@ -19,9 +19,9 @@ congress_last_reform: '2026-11-30'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 25 DE ENERO DE 2016*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2016*
 
 Las disposiciones de la presente Ley son de orden público e interés social y tienen por objeto crear y establecer las bases y procedimientos de un Sistema Estatal de Asistencia Social, que promueve la prestación de los servicios de asistencia social, que establece la Ley Estatal de Salud y coordine el acceso de los mismos, así como la concurrencia y colaboración del Gobierno Federal, Gobierno Estatal y Municipal, y la participación de los sectores social y privado, según la competencia que establezca la Ley General de Salud y la Ley de Asistencia Social.
 
@@ -33,17 +33,17 @@ El Gobierno del Estado en forma prioritaria proporcionará servicios de asistenc
 
 Para los efectos de lo mencionado en el párrafo anterior, el Gobierno del Estado procurará proporcionar a los beneficiarios de esta Ley los servicios básicos en materia de asistencia social de acuerdo a los recursos disponibles, para lo cual deberá observar la normatividad técnica que emita la Secretaría de Salud del Gobierno Federal y por la Secretaría de Salud del Estado de Aguascalientes, en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2009*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2009*
 
 Para los efectos de esta Ley se entiende por asistencia social, al conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan al individuo, un desarrollo integral, así como a la protección física, mental y social de personas en estado de necesidad, desprotección o desventaja física, mental o por su condición migratoria tendiente a lograr su incorporación a una vida plena y productiva en sociedad, en cualquier lugar donde se encuentren.
 
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 22 DE JULIO DE 2024, PÁGINA 7.]*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 
 Tienen derecho a la asistencia social, las personas y familias que, por sus condiciones físicas, mentales, jurídicas, económicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar, entre los que se comprenden prioritariamente:
 
@@ -143,9 +143,9 @@ En el caso de la Fracción V, inciso g) del presente Artículo, los servicios de
 
 El Gobierno del Estado podrá participar en la prestación de servicios de asistencia social de competencia Federal o Municipal, siempre y cuando se convenga para ello.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 De acuerdo con lo dispuesto en la Ley General de Salud, corresponde a la Secretaría de Salud del Estado de Aguascalientes, como autoridad local en materia de salubridad general, organizar, operar, informar, supervisar y evaluar la prestación de los servicios de salud en materia de asistencia social, dentro de la jurisdicción territorial y con base a las normas técnicas que al efecto establezca la Secretaría de Salud del Gobierno Federal.
 
@@ -165,9 +165,9 @@ La operación de Servicios Básicos de Salud de Atención Local en materia de As
 
 En los términos del Artículo 7o. de esta Ley, los servicios de salud en materia de asistencia social que se prestan como servicios públicos a la población en general, a nivel Estatal o Municipal, por las instituciones de seguridad social y los de carácter social y privado, se seguirán rigiendo por los ordenamientos legales específicos que le sean aplicables y de manera supletoria por lo establecido en la presente Ley.
 
-*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Sistema Estatal de Asistencia Social tiene como objeto promover y apoyar, con la participación de los sectores público, privado y las comunidades, las acciones en favor de la persona y la familia como núcleo de la sociedad. Para su funcionamiento y coordinación, contará con un órgano colegiado el cual podrá emitir opiniones, recomendaciones y líneas de acción para la prestación de servicios de asistencia social.
 
@@ -313,9 +313,9 @@ Las instituciones particulares que presten servicios de asistencia social deber�
 
 #### CAPITULO II · Del Sistema para el Desarrollo Integral de la Familia del Estado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Gobierno del Estado contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propios, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes, el cual será el organismo rector de la asistencia social y el responsable de fomentar, promover e impulsar valores sociales y políticas públicas destinadas a fortalecer el desarrollo armónico de la familia como núcleo de la sociedad.
 
@@ -461,9 +461,9 @@ XXVI.- Promover acciones de capacitación, actualización y fortalecimiento inst
 
 XXVII.- Las demás que establezcan las disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En casos de desastre o siniestro, como inundaciones, terremotos, derrumbes, explosiones, incendios, contingencias sanitarias y otros fenómenos de la naturaleza por los que se causen daños a la población, el Organismo, sin perjuicio de las atribuciones que en auxilio de los damnificados lleven a cabo otras dependencias y entidades a la Administración Pública Federal, Estatal o Municipal, promoverá la atención inmediata de las acciones de los distintos sectores sociales que actúen en beneficio de aquéllos, en el ámbito de su competencia.
 
@@ -523,9 +523,9 @@ V.- Un Comisario Público, que será el órgano de vigilancia del organismo; y
 
 VI.- Un Órgano Interno de Control, que tiene a su cargo fiscalizar el ejercicio del gasto público, promover, evaluar y fortalecer el buen funcionamiento del control interno del Organismo, además de conocer de todos aquellos actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño de la función pública.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2021*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2021*
 
 El Consejo Directivo del Organismo estará integrado por las siguientes personas:
 
@@ -633,9 +633,9 @@ III.- Contribuir a la obtención de recursos que permitan el incremento del patr
 
 IV.- Designar a su Presidente y el Secretario de sesiones.
 
-*ADICIONADO, P.O. 1 DE MARZO DE 2021*
-
 ###### ARTICULO 29 A.
+
+*ADICIONADO, P.O. 1 DE MARZO DE 2021*
 
 El Órgano Ciudadano para la Familia es un órgano de consulta, investigación y opinión en materia de fortalecimiento del bienestar y desarrollo armónico de las familias en el Estado.
 
@@ -729,13 +729,13 @@ El Organismo emitirá opinión sobre el otorgamiento de subsidio a instituciones
 
 Las relaciones de trabajo entre el organismo y sus trabajadores se sujetarán a lo dispuesto por el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado, sus Municipios y Organismos Descentralizados.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JULIO DE 2015*
-
 #### CAPITULO III · De la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes
 
-*REFORMADO, P.O. 27 DE JULIO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JULIO DE 2015*
 
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 27 DE JULIO DE 2015*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes, contará con una Procuraduría que tendrá por objeto la prestación de servicios jurídicos y de orientación social, a favor de las personas a que se refiere el Artículo 4° de este ordenamiento.
 
@@ -833,9 +833,9 @@ VIII.- Promover el desarrollo de habilidades parentales en un marco de crianza p
 
 Para tal fin el Organismo implementará los Cursos Intensivos para Padres de Familia.
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 45 A.
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Para efectos del Artículo anterior, se entenderá por Cursos Intensivos para Padres de Familia los programas de carácter formativos-preventivos que tienen como finalidad que las madres y los padres o tutores comprendan la importancia de mejorar la integración familiar y cumplir a cabalidad el rol de padres y madres de familia; mediante la dignificación de la persona, la promoción de los valores y la comunicación familiar, ello con el propósito de fomentar la prevención de la violencia, adicciones, suicidios y embarazos no deseados.
 
@@ -989,9 +989,9 @@ V.- Otras actividades que coadyuven a la protección de la salud.
 
 Las instituciones privadas y personas físicas que llevan a cabo actividades de beneficencia, podrán acogerse a los beneficios de esta Ley, siempre y cuando ajusten su actividad a la misma y obtengan la acreditación del Organismo para su constitución y funcionamiento, conforme a esta ley.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2025*
-
 ###### ARTICULO 61 BIS.
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2025*
 
 Las instituciones privadas de asistencia social serán consideradas de interés público y tendrán los siguientes derechos:
 
@@ -1011,9 +1011,9 @@ g) Acceder a los beneficios dirigidos a las organizaciones sociales, que se deri
 
 h) Ser respetadas en el ejercicio de sus actividades, estructura y organización interna.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2025*
-
 ###### ARTICULO 61 TER.
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2025*
 
 Las instituciones privadas de asistencia social tendrán las siguientes obligaciones:
 
@@ -1035,9 +1035,9 @@ Corresponde al Organismo la defensa de los bienes destinados a la beneficencia, 
 
 #### CAPITULO II · De las Instituciones de Beneficencia Privada
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Las instituciones de beneficencia privada son creadas por particulares, su finalidad se considera de utilidad pública, no lucrativa y el Estado las reconoce como entidades subsidiarias de la asistencia social con personalidad jurídica propia y capacidad para poseer un patrimonio propio destinado a la realización de sus objetivos. Se entenderán por acciones no lucrativas y de utilidad pública, los actos ejecutados por las instituciones de beneficencia con fondos particulares, sin objeto de especulación y con un fin social y humanitario.
 
@@ -1167,9 +1167,9 @@ El Organismo está facultado para que los instrumentos que por disposición test
 
 Los herederos darán aviso al Organismo, de los bienes objeto de la sucesión que sean entregados a una institución particular.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTICULO 86.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El albacea o ejecutor testamentario no podrá gravar, ni enajenar los bienes de la sucesión en que tenga interés la beneficencia pública, sin previa autorización del Instituto de la Beneficencia Pública del Estado de Aguascalientes, la que sólo la dará si se justifica que dicha operación es necesaria para consolidarla.
 
@@ -1369,9 +1369,9 @@ Los empleados de las instituciones que manejen fondos estarán obligados a const
 
 A más tardar el primero de diciembre de cada año, los patronatos de las instituciones de beneficencia privada, deberán remitir al Organismo, la estimación de los ingresos probables, así como el Presupuesto de Egresos para el ejercicio anual siguiente, calculados en forma que establece el Reglamento de esta Ley. El ejercicio comprenderá de los meses de enero a diciembre de cada año.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2016*
-
 ###### ARTICULO 115 BIS.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2016*
 
 En lo que se refiere a la administración de recursos públicos que se otorguen, se observarán las normas establecidas en la Ley de Fomento a las Organizaciones de la Sociedad Civil del Estado de Aguascalientes.
 
@@ -1541,9 +1541,9 @@ Al declarar la extinción o liquidación de una institución, el Organismo resol
 
 El patronato de la institución protocolizará ante notario público la resolución que declare la disolución, así como el nombramiento de los liquidadores y enviará al Organismo la escritura pública una vez registrada.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2016*
-
 ###### ARTICULO 148.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2016*
 
 Los Notarios Públicos no autorizarán ningún documento donde se proceda a la liquidación de instituciones de beneficencia privada cuando no se ajusten a lo dispuesto en la presente Ley. Igual obligación tendrá el Director del Registro Público de la Propiedad y del Comercio, así como las autoridades judiciales que ordenen las inscripciones relativas.
 
@@ -1551,9 +1551,9 @@ Los Notarios Públicos no autorizarán ningún documento donde se proceda a la l
 
 Las instituciones de beneficencia privada no podrán ser objeto de concurso o liquidación judicial ni acogerse a los beneficios de ésta.
 
-*REFORMADA SU NUMERACIÓN, P.O. 25 DE ENERO DE 2016*
-
 ### TITULO TERCERO · DE LAS RESPONSABILIDADES
+
+*REFORMADA SU NUMERACIÓN, P.O. 25 DE ENERO DE 2016*
 
 #### CAPITULO I · De las Disposiciones Generales
 
@@ -1611,15 +1611,15 @@ IV.- Por la negativa a reformar los estatutos de su institución, cuando así lo
 
 V.- La distracción o inversión de fondos de la institución para fines personales o distintos a los asistenciales.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 156.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La resistencia de un patrono a separarse de sus funciones, una vez resuelta su remoción, se sancionará por el Organismo, con multa de cinco a treinta veces el valor diario de la unidad de medida y actualización, sin perjuicio de poner los hechos del conocimiento del Ministerio Público por la responsabilidad penal que pueda resultar.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 157.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 La violación a lo dispuesto por la fracción I del Artículo 153 de esta Ley se sancionará con una multa de hasta cincuenta veces el valor diario de la unidad de medida y actualización, que se hará efectiva a los responsables.
 
@@ -1641,9 +1641,9 @@ V.- Rendir informes que contengan hechos falsos;
 
 VI.- No cumplir, en su caso, con lo señalado por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### ARTICULO 159.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 La infracción a lo establecido en esta Ley por parte de los funcionarios y empleados del Organismo, será sancionada de acuerdo a lo establecido por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
@@ -1651,21 +1651,21 @@ La infracción a lo establecido en esta Ley por parte de los funcionarios y empl
 
 Cuando un vocal falte sin justificación a las sesiones, por más de cuatro veces en forma consecutiva, se le separará del cargo y se procederá a cubrir la vacante, en los términos del Reglamento de esta Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### ARTICULO 161.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Notarios Públicos que autoricen escrituras en las que intervengan instituciones de beneficencia o que en alguna forma afecten los intereses de alguna de ellas sin conocimiento del Organismo o el Instituto de la Beneficencia Pública del Estado de Aguascalientes, según corresponda, en los casos que conforme a la Ley sea necesaria la autorización para la celebración del acto, podrán ser sancionados en términos de la Ley del Notariado para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTICULO 162.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Los Notarios Públicos que no envíen al Organismo dentro del término de treinta días naturales contados a partir de su celebración aviso de testimonio de las escrituras a que se refiere el Artículo 78 de esta Ley, podrán ser sancionados por el Gobernador del Estado a través del Secretario General de Gobierno, con una amonestación y en caso de reincidencia con una multa de hasta treinta veces el valor diario de la unidad de medida y actualización.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### ARTICULO 163.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los jueces que no rindan al Organismo los informes que establezca esta Ley, no cumplan con las disposiciones de la misma, cuando conozcan de un juicio sucesorio en el que de alguna manera intervenga la beneficencia privada o pública, serán sancionados de acuerdo con lo establecido por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 

@@ -19,9 +19,9 @@ congress_last_reform: '2026-03-25'
 
 #### Capítulo I · Objeto, Ámbito de Aplicación y Sujetos de la Ley
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 1º.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 La presente Ley es de orden público y de observancia general en el Estado; tiene por objeto reglamentar el Título Décimo Segundo de la Constitución Política del Estado Libre y Soberano de San Luis Potosí, para establecer las responsabilidades administrativas de las Personas Servidoras Públicas, sus obligaciones, las sanciones aplicables por los actos u omisiones en que estos incurran y las que correspondan a los particulares vinculados con faltas administrativas graves y no graves, así como las autoridades competentes para su aplicación.
 
@@ -153,15 +153,15 @@ IV. Los particulares que formen parte o integren los consejos, patronatos, comit
 
 #### Capítulo II · Principios y Directrices que Rigen la Actuación de los Servidores Públicos
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE SEPTIEMBRE 2025*
 
 Todos los entes públicos están obligados a crear y mantener condiciones estructurales y normativas que permitan el adecuado funcionamiento del Estado en su conjunto, y la actuación ética y responsable de cada Persona Servidora Pública, en el marco del respeto a los derechos humanos, la buena administración pública y la perspectiva de género.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 DE SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 DE SEPTIEMBRE 2025*
 
 Las Personas Servidoras Públicas observarán en el desempeño de su empleo, cargo o comisión, los principios de, austeridad, disciplina, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, integridad, rendición de cuentas, eficacia, eficiencia y racionalidad en el uso de los recursos públicos que rigen el servicio público. Para la efectiva aplicación de dichos principios, las Personas Servidoras Públicas observarán las siguientes directrices:
 
@@ -261,9 +261,9 @@ II. Revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públ
 
 III. Presentar denuncias por hechos que las leyes señalen como delitos ante la Fiscalía Especializada en Materia de Delitos relacionados con Hechos de Corrupción.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 El Instituto de Fiscalización Superior del Estado será competente para investigar y substanciar el procedimiento por las faltas administrativas graves.
 
@@ -273,9 +273,9 @@ En caso de que el Instituto de Fiscalización Superior del Estado detecte posibl
 
 En los casos en que, derivado de sus investigaciones, se advierta la presunta comisión de delitos, presentarán las denuncias correspondientes ante el Ministerio Público competente.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2023*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2023*
 
 El Tribunal, además de las facultades y atribuciones conferidas en su legislación orgánica y demás normatividad aplicable, estará facultado para resolver la imposición de sanciones por la comisión de faltas administrativas graves, y de faltas de particulares, conforme a lo dispuesto en esta Ley.
 
@@ -301,9 +301,9 @@ No podrán imponerse dos veces por una sola conducta sanciones de la misma natur
 
 Para prevenir la comisión de faltas administrativas y hechos de corrupción, las contralorías y los órganos internos de control, considerando las funciones que a cada una de ellas les corresponden y previo diagnóstico que al efecto realicen, podrán implementar acciones para orientar el criterio que en situaciones específicas deberán observar los servidores públicos en el desempeño de sus empleos, cargos o comisiones, en coordinación con el Sistema Estatal Anticorrupción.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Los servidores públicos deberán observar el código de ética y el de conducta que al efecto sea emitido por las contralorías o los órganos internos de control, conforme a los lineamientos que emita el Sistema Estatal Anticorrupción, para que en la actuación de los servidores públicos impere una conducta digna que responda a las necesidades de la sociedad y que oriente su desempeño.
 
@@ -315,9 +315,9 @@ Los códigos a los que se hace referencia en el párrafo anterior, deberán hace
 
 Las contralorías y los órganos internos de control deberán evaluar anualmente el resultado de las acciones específicas que hayan implementado conforme a este capítulo y proponer, en su caso, las modificaciones que resulten procedentes. Asimismo, deberán valorar las recomendaciones que haga el Comité Coordinador del Sistema Estatal Anticorrupción, con el objeto de adoptar las medidas necesarias para el fortalecimiento institucional en su desempeño y control interno y con ello la prevención de faltas administrativas y hechos de corrupción. Deberán informar a dicho órgano de la atención que se dé a éstas y, en su caso, sus avances y resultados.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Los entes públicos deberán implementar los mecanismos de coordinación que en términos de la Ley del Sistema Estatal Anticorrupción, determine el Comité Coordinador, e informar a dicho órgano de los avances y resultados que estos tengan, a través de las contralorías y los órganos internos de control o su instancia equivalente.
 
@@ -327,15 +327,15 @@ Para la selección de los integrantes de los órganos internos de control se deb
 
 Los titulares de los órganos internos de control de los órganos constitucionales autónomos, así como de las unidades especializadas que los conformen, serán nombrados en términos de sus respectivas leyes.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Las contralorías y los órganos internos de control podrán suscribir convenios de colaboración con las personas físicas o morales que participen en contrataciones públicas, así como con las cámaras empresariales u organizaciones industriales o de comercio, con la finalidad de orientarlas en el establecimiento de mecanismos de autorregulación que incluyan la instrumentación de controles internos y un programa de integridad que les permita asegurar el desarrollo de una cultura de la ética, honestidad y buenas prácticas en su organización.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 En el diseño y supervisión de los mecanismos a que se refiere el artículo anterior, se considerarán las mejores prácticas internacionales sobre controles, ética, honradez e integridad en los negocios, además de incluir medidas que inhiban la práctica de conductas irregulares, que orienten a los socios, directivos y empleados de las empresas sobre el cumplimiento del programa de integridad y que contengan herramientas de denuncia y de protección a denunciantes.
 
@@ -547,9 +547,9 @@ La declaración de intereses deberá presentarse en los plazos a que se refiere 
 
 #### Capítulo I · Faltas Administrativas no Graves de los Servidores Públicos.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Incurrirá en falta administrativa no grave la Persona Servidora Pública cuyos actos u omisiones incumplan o transgredan lo contenido en las obligaciones siguientes:
 
@@ -601,9 +601,9 @@ La autoridad resolutora podrá abstenerse de imponer la sanción que corresponda
 
 #### Capítulo II · De las Faltas Administrativas Graves de los Servidores Públicos
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Las conductas previstas en el presente capítulo constituyen faltas administrativas graves de las Personas Servidoras Públicas, por lo que deberán abstenerse de realizarlas, mediante cualquier acto u omisión.
 
@@ -615,9 +615,9 @@ Incurrirá en cohecho el servidor público que exija, acepte, obtenga o pretenda
 
 También incurrirá en cohecho, el servidor público que se abstenga de devolver el pago en demasía de su legítima remuneración de acuerdo a los tabuladores que al efecto resulten aplicables, dentro de los 30 días naturales siguientes a su recepción o al requerimiento que se realice por parte del área encargada de su pago.
 
-*ADICIONADO P.O. 13 DE ENERO DE 2026*
-
 ###### ARTICULO 51 BIS.
+
+*ADICIONADO P.O. 13 DE ENERO DE 2026*
 
 Incurrirá en falta administrativa grave, la persona servidora pública responsable de un centro penitenciario, así como quien participe en la toma de decisiones en materia de seguridad y uso de tecnologías de dichos centros, que no establezca los procedimientos y las tecnologías correspondientes para inhibir la entrada y salida de llamadas de telefonía celular, de radiocomunicación, de transmisión de voz, datos o imagen, dentro de su perímetro, de conformidad con el artículo 38 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -653,13 +653,13 @@ Para efectos del artículo anterior, se considera información privilegiada la q
 
 La restricción prevista en el artículo anterior será aplicable inclusive cuando el servidor público se haya retirado del empleo, cargo o comisión, hasta por un plazo de un año.
 
+###### ARTÍCULO 56.
+
 *REFORMADO, P.O. 07 DE AGOSTO DE 2020*
 
 *REFORMADO, P.O. 24 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 09 DE FEBRERO DE 2023*
-
-###### ARTÍCULO 56.
 
 Incurrirá en abuso de funciones el servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere el artículo 51 de esta Ley o para causar perjuicio a alguna persona o al servicio público; o cuando realiza por sí , o a través de un tercero, alguna de las conductas descritas en el artículo 4º fracción XIII de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de San Luis Potosí.
 
@@ -699,9 +699,9 @@ Cometerá desacato el servidor público que, tratándose de requerimientos o res
 
 Igualmente, cometerán desacato los servidores públicos que, tratándose de requerimientos o resoluciones de autoridades laborales, retrasen deliberadamente y sin justificación el pago de un laudo laboral declarado firme y que no hayan hecho gestiones tendientes para su pago durante su administración. Conducta sancionada conforme lo establecido por el artículo 77 de esta Ley y, en caso de que la persona demandada ya no sea servidor público, se aplicarán las sanciones establecidas en la fracción IV del mismo numeral.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2023*
-
 ###### ARTÍCULO 62 BIS.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2023*
 
 Cometerá nepotismo el servidor público que, valiéndose de las atribuciones o facultades de su empleo, cargo o comisión, directa o indirectamente, designe, nombre o intervenga para que se contrate como personal de confianza, de estructura, de base o por honorarios en el ente público en que ejerza sus funciones, a personas con las que tenga lazos de parentesco por consanguinidad hasta el cuarto grado, de afinidad hasta el segundo grado, o vínculo de matrimonio o concubinato.
 
@@ -717,9 +717,9 @@ III. Revelen la identidad de un denunciante anónimo protegido bajo los precepto
 
 Para efectos de la fracción anterior, los servidores públicos que denuncien una falta administrativa grave, o sean testigos en el procedimiento, podrán solicitar medidas de protección que resulten razonables. La solicitud deberá ser evaluada y atendida de manera oportuna por el ente público donde presta sus servicios el denunciante.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 25 DE MARZO DE 2026*
-
 ###### ARTICULO 63 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 25 DE MARZO DE 2026*
 
 Será responsable de injerencia y/o intromisión sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en el artículo 70 Bis de la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí y se le sancionará de acuerdo en lo previsto en el Capítulo II, Título Cuarto de la Ley que nos ocupa.
 
@@ -885,9 +885,9 @@ V. La reincidencia en el incumplimiento de obligaciones, y
 
 VI. El monto del beneficio derivado de la infracción que haya obtenido el responsable.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2023*
-
 ###### ARTÍCULO 79 BIS.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2023*
 
 Si el beneficio indebidamente obtenido u otorgado a que hacen referencia los artículos 51 segundo párrafo, y 53 segundo párrafo, de esta Ley, no excede el equivalente a cinco mil veces el valor diario de la UMA, y además se ha devuelto la cantidad entregada o depositada en demasía conforme al tabulador aplicable, la falta administrativa será considerada no grave.
 
@@ -1071,15 +1071,15 @@ II. Solicitar el auxilio de la fuerza pública de cualquier orden de gobierno, l
 
 III. Arresto hasta por treinta y seis horas.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 El Instituto de Fiscalización Superior del Estado, investigará y, en su caso substanciará en los términos que determina esta Ley, los procedimientos de responsabilidad administrativa correspondientes. Asimismo, en los casos que proceda, presentará la denuncia correspondiente ante el Ministerio Público competente.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 En caso de que el Instituto de Fiscalización Superior del Estado tenga conocimiento de la presunta comisión de faltas administrativas distintas a las señaladas en el artículo anterior, dará vista a las contralorías o a los órganos internos de control que correspondan, a efecto de que procedan a realizar la investigación correspondiente.
 
@@ -1093,9 +1093,9 @@ Una vez calificada la conducta en los términos del párrafo anterior, se inclui
 
 Si no se encontraren elementos suficientes para demostrar la existencia de la infracción y la presunta responsabilidad del infractor, se emitirá un acuerdo de conclusión y archivo del expediente, sin perjuicio de que pueda abrirse nuevamente la investigación si se presentan nuevos indicios o pruebas y no hubiere prescrito la facultad para sancionar. Dicha determinación, en su caso, se notificará a los servidores públicos y particulares sujetos a la investigación, así como a los denunciantes cuando éstos fueren identificables, dentro los diez días hábiles siguientes a su emisión.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2023*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2023*
 
 Las autoridades substanciadoras, o en su caso, las resolutoras se abstendrán de iniciar el procedimiento de responsabilidad administrativa o de imponer sanciones administrativas, cuando de las investigaciones practicadas o derivado de la valoración de las pruebas aportadas en el procedimiento referido, adviertan que no existe daño ni perjuicio a la hacienda o al patrimonio de los entes públicos y que se actualiza alguna de las siguientes hipótesis:
 
@@ -1185,9 +1185,9 @@ La admisión del Informe de Presunta Responsabilidad Administrativa interrumpir�
 
 En caso de que con posterioridad a la admisión del informe las autoridades investigadoras adviertan la probable comisión de cualquier otra falta administrativa imputable a la misma persona señalada como presunto responsable, deberán elaborar un diverso Informe de Presunta Responsabilidad Administrativa y promover el respectivo procedimiento de responsabilidad administrativa por separado, sin perjuicio de que, en el momento procesal oportuno, puedan solicitar su acumulación.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La autoridad a quien se encomiende la substanciación y, en su caso, resolución del procedimiento de responsabilidad administrativa, deberá ser distinto de aquél o aquellos encargados de la investigación. Para tal efecto, las contralorías, los órganos internos de control, y el Instituto de Fiscalización, contarán con la estructura orgánica necesaria para realizar las funciones correspondientes de las autoridades investigadoras y substanciadoras, y garantizarán la independencia entre ambas en el ejercicio de sus funciones.
 
@@ -1381,9 +1381,9 @@ La presentación de los testigos será responsabilidad de la parte que los ofrez
 
 Quienes por motivos de edad o salud no pudieran presentarse a rendir su testimonio ante la autoridad resolutora, se les tomará su testificación en su domicilio o en el lugar donde se encuentren, pudiendo asistir las partes a dicha diligencia.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 05 SEPTIEMBRE 2025*
 
 Las personas representantes de elección popular, magistradas, magistrados, juezas y jueces del Poder Judicial del Estado, magistradas y magistrados del Tribunal de Disciplina Judicial, las y los miembros del Órgano de Administración Judicial del Poder Judicial del Estado, las Personas Servidoras Públicas que sean ratificados o nombrados con la intervención del Congreso del Estado, las y los titulares de las dependencias y entidades de la administración pública estatal, las y los titulares de los organismos a los que la Constitución Política del Estado otorgue autonomía, rendirán su declaración por oficio, para lo cual les serán enviadas por escrito las preguntas y repreguntas correspondientes.
 
@@ -1815,9 +1815,9 @@ IV. Una vez trascurrido el periodo de alegatos, el Tribunal, de oficio, declarar
 
 V. La resolución, deberá notificarse personalmente al presunto responsable. En su caso, se notificará a los denunciantes únicamente para su conocimiento, y al jefe inmediato o al titular de la dependencia o entidad, para los efectos de su ejecución, en un plazo no mayor de diez días hábiles.
 
-*DEROGADO CON EL ARTICULO QUE LO INTEGRA P.O. 10 DE AGOSTO DE 2021*
-
 #### Capítulo IV
+
+*DEROGADO CON EL ARTICULO QUE LO INTEGRA P.O. 10 DE AGOSTO DE 2021*
 
 ###### ARTÍCULO 209.
 
@@ -1873,9 +1873,9 @@ El recurso de reclamación procederá en contra de las resoluciones de las autor
 
 La reclamación se interpondrá ante la autoridad substanciadora o resolutora que haya dictado el auto recurrido, o ante el Tribunal según corresponda, dentro de los cinco días hábiles siguientes a aquél en que surta efectos la notificación de que se trate.
 
-*REFORMADO P.O. 18 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 216.
+
+*REFORMADO P.O. 18 DE SEPTIEMBRE DE 2024*
 
 Interpuesto el recurso de reclamación, se deberá correr traslado a las demás partes por el término de cinco días hábiles para que expresen lo que a su derecho convenga; la autoridad substanciadora; resolutora; o la Sala Superior, resolverán lo procedente dentro de los cinco días hábiles siguientes.
 

@@ -17,9 +17,9 @@ congress_last_reform: '2022-04-22'
 
 #### CAPITULO I · De las Disposiciones Generales
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 1º.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2014*
 
 Esta Ley es de orden público e interés general en el Estado de San Luis Potosí, y tiene por objeto regular la implementación y uso de la firma electrónica avanzada.
 
@@ -241,9 +241,9 @@ La información contenida en los documentos electrónicos será pública, en los
 
 Los datos personales e información que se refiera a la vida privada, serán protegidos por los sujetos mencionados en las fracciones I, II, III, IV y V del artículo 2º de esta Ley, en términos de la Ley de la materia y demás disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2014*
 
 Todo documento impreso con firma autógrafa podrá ser habilitado para tener un formato electrónico, mismo que tendrá validez sólo si cuenta con la firma electrónica avanzada y cumpla con los siguientes requisitos:
 

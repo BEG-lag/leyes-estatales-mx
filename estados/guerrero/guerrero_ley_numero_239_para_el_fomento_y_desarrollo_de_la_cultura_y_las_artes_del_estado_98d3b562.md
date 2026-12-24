@@ -1018,15 +1018,15 @@ Los espacios alternativos para la difusión cultural, son los que la sociedad ci
 
 Los Municipios, en el marco de su competencia, reglamentarán la operación de los espacios alternativos para la difusión cultural, señalando los requisitos para que obtengan reconocimiento jurídico, el trámite de permisos, requisitos para su operación, el uso de espacios públicos e incentivos fiscales, cuando sea el caso.
 
-*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 104.
+
+*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
 
 El Estado y los Municipios dentro del ámbito de sus respectivas competencias, protegerán el valor cultural de las artesanías guerrerenses, para ello, elaborarán y ejecutarán programas y acciones que impulsen la producción artesanal y su comercialización municipal, estatal, nacional e internacional, permitiendo la inclusión de distintos grupos poblacionales, sobre todo en aquéllos que por razón de género, edad, discapacidad o cualquier otra condición física o mental, económica y social se encuentren en situación de vulnerabilidad, garantizando en todo momento el respeto y la sana convivencia.
 
-*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 105.
+
+*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
 
 Sin menoscabo de las atribuciones previstas en la Ley Orgánica de la Administración Pública del Estado de Guerrero en vigor, la presente Ley y demás disposiciones legales aplicables, la Secretaría de Cultura, en apoyo a las distintas secretarías y dependencias de la Administración Pública Estatal y a los Ayuntamientos, llevarán a cabo:
 
@@ -1042,9 +1042,9 @@ V. La elaboración de programas de difusión, gestión, formación y capacitaci�
 
 En las acciones que ésta realice, deberá observar y garantizar el cumplimiento de todas aquellas disposiciones que le sean obligatorias en razón de equidad, transparencia, derechos humanos, cumplimiento, y demás disposiciones legales e instrumentos internacionales que así lo prevean.
 
-*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
-
 ###### ARTÍCULO 106.
+
+*ADICIONADO, P.O. No. 90, DE FECHA MARTES 08 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Cultura, con la intervención que corresponda a las secretarías y dependencias del Poder Ejecutivo y a los Ayuntamientos, se ocuparán de contribuir para:
 

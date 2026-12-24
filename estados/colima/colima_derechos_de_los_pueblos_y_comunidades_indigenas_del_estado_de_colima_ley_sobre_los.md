@@ -741,9 +741,9 @@ El Estado y los municipios, en el ámbito de sus respectivas competencias, y en 
 
 Las comunidades podrán asociarse en términos de esta Ley para acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en la Constitución Política de los Estados Unidos Mexicanos, y con las limitaciones que al respecto ésta previene, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan.
 
-*REFORMADO DECRETO 118, P.O. 41, SUP. 4, 16 JUNIO 2016*
-
 ###### Artículo 60.
+
+*REFORMADO DECRETO 118, P.O. 41, SUP. 4, 16 JUNIO 2016*
 
 La Secretaría General de Gobierno del Estado, en coordinación con la Secretaría de Cultura del Gobierno del Estado, un representante de la Procuraduría General de Justicia del Estado, un representante del Poder Judicial, un representante de la Comisión Legislativa de Derechos Humanos, Asuntos Indígenas y Atención al Migrante, un representante por municipio de los grupos indígenas que existan en el mismo, nombrado por la Comisión de Asuntos Indígenas del Ayuntamiento de que se trate, el cronista municipal de cada Ayuntamiento, y dos historiadores de reconocido prestigio en la Entidad, y demás personal idóneo de instituciones académicas, gubernamentales y privadas que se considere conveniente; conformarán una comisión investigadora para desarrollar planes de trabajo encaminados a la investigación documental y de campo sobre los usos, costumbres y especificaciones culturales de los diversos pueblos indígenas de la Entidad, con el objeto de que realicen un estudio autorizado para ser tomado en consideración por las autoridades encargadas de procurar e impartir justicia en aquellos asuntos en que personas indígenas sean parte, individual o colectivamente.
 

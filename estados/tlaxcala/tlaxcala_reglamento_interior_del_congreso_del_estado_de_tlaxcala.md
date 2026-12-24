@@ -43,21 +43,21 @@ V. Legislatura: en los términos de lo establecido en el Artículo 3 de la Ley O
 
 VI. Ley Orgánica: la Ley Orgánica del Poder Legislativo del Estado de Tlaxcala.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Sus disposiciones son obligatorias para los diputados, la Junta de Coordinación y Concertación Política, la Mesa Directiva, la Comisión Permanente, las comisiones, grupos parlamentarios y representantes de partido, así como para sus órganos técnicos y administrativos.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Los casos no previstos y su interpretación administrativa, serán resueltos por el pleno del Congreso, la Comisión Permanente o la Junta de Coordinación y Concertación Política, en su caso, con excepción de la actividad parlamentaria y conducción de las sesiones concedidas a la Mesa Directiva por la Ley Orgánica del Poder Legislativo.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2015*
 
 El tratamiento que recibirá el Congreso será el de "Congreso del Estado de Tlaxcala”.
 
@@ -65,15 +65,15 @@ El tratamiento que recibirá el Congreso será el de "Congreso del Estado de Tla
 
 #### Capítulo I · De la Comisión Instaladora
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 En la sesión de clausura del último período ordinario de sesiones de la legislatura que concluye sus trabajos, el Pleno del Congreso nombrará a la comisión permanente, que también fungirá como comisión instaladora de la Legislatura entrante.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO] P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 6.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO] P.O. 10 DE MAYO DE 2018*
 
 Para cumplir lo previsto en el artículo 15 de la Ley Orgánica, la Comisión Instaladora se reunirá en junta previa a la preparatoria, a más tardar el día veinticinco de agosto del año de la elección para:
 
@@ -85,17 +85,17 @@ II. Entregar las credenciales de identificación y los pases de acceso a los dip
 
 III. Citar a los diputados electos, por conducto de la Secretaría Parlamentaria, a la Junta Preparatoria, previa a la instalación de la legislatura entrante.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 El día veintinueve de agosto del año de la elección, a las diecisiete horas, los diputados electos, se reunirán en el recinto oficial para celebrar Junta Preparatoria, previa presentación de los documentos citados en las fracciones I y II del artículo anterior; la secretaría a su vez lo informará oportunamente a los secretarios de la comisión instaladora, quienes elaborarán la lista de presentes y lo informarán al presidente para el efecto que declare la existencia del quórum legal.
 
 #### Capítulo II · Del Inicio de la Legislatura
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Si no concurre la mayoría de los diputados propietarios, la Mesa Directiva convocará a nueva reunión preparatoria para el día siguiente, a las diez horas; citará en forma verbal a los presentes y por escrito a los ausentes, apercibiéndolos para que acudan a ella, pues de no reunirse mayoría se celebrará la sesión con quienes asistan.
 
@@ -105,9 +105,9 @@ A continuación, el presidente de la Mesa Directiva rendirá la protesta de ley 
 
 Antes de concluir la sesión de instalación el presidente de la Mesa Directiva nombrará las dos comisiones que comuniquen al titular del Poder Ejecutivo y al Poder Judicial, a través del Presidente del Tribunal Superior de Justicia del Estado de Tlaxcala, la instalación de la Legislatura; el presidente dará por concluida la sesión y fijará día y hora para que se verifique la próxima sesión, y citará verbalmente a los diputados que estén presentes y por escrito a los diputados electos que no hubieren asistido.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2021*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 30 DE AGOSTO DE 2021*
 
 Concluida la sesión de instalación, se reunirán los integrantes de la comisión instaladora y de la Mesa Directiva electa, así como el Contralor Interno del Congreso del Estado, para proceder al acto de entrega y recepción de los recursos humanos, financieros y materiales de la legislatura saliente, para tal efecto los titulares de los órganos técnicos y administrativos del Congreso, presentarán ante dicha comisión los inventarios y la demás documentación necesaria; ésta verificará la existencia física de los bienes inventariados, su estado de conservación y ubicación, levantándose las actas necesarias hasta concluir satisfactoriamente con el procedimiento administrativo señalado en la Ley de la materia.
 
@@ -187,9 +187,9 @@ El Pleno del Congreso se erigirá en colegio electoral según los casos y proced
 
 Durante los recesos del año legislativo funcionará una Comisión Permanente compuesta de un presidente, dos secretarios y un vocal, los que serán electos por el Pleno mediante cédula y a mayoría de votos, de acuerdo con lo previsto en la Ley.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 La Comisión Permanente funcionará en los períodos siguientes:
 
@@ -209,9 +209,9 @@ La Comisión Permanente comunicará por escrito a los poderes Ejecutivo y Judici
 
 Son atribuciones de la Comisión Permanente, las previstas en la Constitución y la Ley Orgánica.
 
-*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
 
 Para cumplir las atribuciones que le competen, la Comisión Permanente sesionará públicamente de manera ordinaria los días viernes de cada semana a las 10:00 horas y podrá convocar a sesiones extraordinarias o privadas, presenciales o electrónicas, cuando así lo acuerden los miembros de la misma.
 
@@ -227,9 +227,9 @@ Para que las sesiones de la Comisión Permanente tengan quórum, se requiere la 
 
 La Comisión Permanente adoptará sus resoluciones por mayoría de votos de sus miembros presentes, en caso de empate el presidente de la misma tendrá el voto de calidad.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 Bajo la dirección de la Comisión permanente se elegirá la Mesa Directiva que presidirá la sesión extraordinaria o el periodo ordinario o extraordinario de sesiones a los cuales convoque.
 
@@ -277,19 +277,19 @@ Las resoluciones que durante la sesión adopte el presidente de la Mesa Directiv
 
 Si durante la sesión el presidente de la Mesa Directiva no observa o viola alguna de las disposiciones de este Reglamento, podrá ser reemplazado por el vicepresidente o por quien hiciere sus veces; pero se requerirá, el acuerdo del Pleno en votación nominal, previa moción de algún diputado apoyada por dos diputados más. La exclusión tendrá efectos solamente en la sesión de que se trate.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE OCTUBRE DE 2010*
-
 #### Capítulo IV · De la Junta de Coordinación y Concertación Política
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE OCTUBRE DE 2010*
 
 ###### Artículo 33.
 
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
+
 La Junta de Coordinación y Concertación Política, es el Órgano Superior de Gobierno y Dirección del Congreso, se integra en la forma y términos previstos por la Constitución Política del Estado y la Ley Orgánica y tiene a su cargo establecer los lineamientos para el desarrollo de las funciones legislativas, políticas y administrativas del Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 Además de las facultades que la Ley Orgánica le confiere a la Junta de Coordinación y Concertación Política, ésta tendrá las atribuciones siguientes:
 
@@ -317,9 +317,9 @@ X. Autorizar las credenciales de los diputados propietarios y entregarlas firmad
 
 ##### Sección Primera · Integración
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 Las Comisiones Ordinarias se integran en los términos previstos por -la Ley Orgánica y para el desempeño de sus funciones contarán con un Secretario Técnico, nombrado por éstas a propuesta de su presidente. La Junta de Coordinación y Concertación Política está facultada para verificar el cumplimiento del perfil profesional y experiencia de los Secretarios Técnicos.
 
@@ -345,15 +345,15 @@ VI. Entregar con la debida anticipación al Secretario Parlamentario, los proyec
 
 ##### Sección Segunda · Atribuciones
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Las comisiones ordinarias tendrán la competencia que específicamente, para cada una, se establece en los Artículos subsecuentes, sin perjuicio de que conozcan y dictaminen respecto de los asuntos que directamente les asigne el presidente de la Mesa Directiva, el Pleno, la Junta de Coordinación y Concertación Política o la Comisión Permanente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Las comisiones ordinarias conocerán de las iniciativas de reforma o expedición de leyes y asuntos que se relacionen con su materia y en términos de Ley son las siguientes:
 
@@ -513,9 +513,9 @@ V. Substanciar los trámites en los asuntos relativos a límites territoriales e
 
 (DEROGADO, P.O. 28 DE OCTUBRE DE 2015)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Corresponde a la Comisión de Movilidad, Comunicaciones y Transporte el conocimiento de:
 
@@ -545,9 +545,9 @@ VI. Las demás que le encomienden el Pleno del Congreso del Estado.
 
 (DEROGADO, P.O. 28 DE OCTUBRE DE 2015)
 
-*ADICIONADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 12 DE OCTUBRE DE 2010*
 
 A la Comisión de Asuntos Migratorios le compete conocer de los asuntos siguientes:
 
@@ -565,9 +565,9 @@ VI. Proponer proyectos e iniciativas, programas y demás mecanismos que contribu
 
 VII. Proponer las Leyes necesarias para la prevención y erradicación de la violencia hacia los migrantes y emigrantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 La Comisión de Derechos Humanos, Grupos Vulnerables y Derechos de Niñas, Niños y Adolescentes, conocer de los asuntos relacionados con:
 
@@ -611,9 +611,9 @@ XI. Analizar la eficacia de la legislación en materia de grupos vulnerables.
 
 (DEROGADO, P.O. 28 DE OCTUBRE DE 2015)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Corresponde a la Comisión Juventud y Deporte:
 
@@ -625,9 +625,9 @@ III. Apoyar a la juventud en la gestión de sus asuntos, demandas, opiniones y p
 
 IV. Proponer las medidas necesarias para la prevención y erradicación de la fármacodependencia y adicciones entre los jóvenes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Corresponde a la Comisión de Educación, Cultura, Ciencia y Tecnología:
 
@@ -647,9 +647,9 @@ III. Promover y fomentar activamente la pluriculturalidad del Estado de Tlaxcala
 
 IV. Conocer de los asuntos relativos a la Educación Pública del Estado en todos sus niveles y modalidades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 A la Comisión para la Igualdad de Género y Contra la Trata de Personas le corresponde:
 
@@ -851,9 +851,9 @@ I. Coadyuvar con las autoridades de salud en la implementación de programas sob
 
 II. Colaborar con los organismos públicos y privados de salud en el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 La Comisión de Protección Civil, Seguridad Pública, Prevención y Reinserción Social conoce de los asuntos siguientes:
 
@@ -875,9 +875,9 @@ V. Revisar y actualizar el marco jurídico relativo a la protección civil, a fi
 
 VI. De la orientación al público en general sobre protección civil y seguridad pública.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 A la Comisión de Trabajo, Competitividad, Seguridad Social y Previsión Social; le corresponde:
 
@@ -901,9 +901,9 @@ I. Conocer de la política en materia de turismo del Estado, y
 
 II. Coadyuvar en los programas que realicen las dependencias del Gobierno del Estado en materia de turismo.
 
-*ADICIONADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 62 Bis.
+
+*ADICIONADO, P.O. 12 DE OCTUBRE DE 2010*
 
 A la Comisión de Información Pública y Protección de Datos Personales le corresponde:
 
@@ -919,9 +919,9 @@ III. Elaborar los proyectos de iniciativa de reformas y adiciones a la Constituc
 
 IV. Elaborar los dictámenes con Proyecto de Decreto o Acuerdos sobre los asuntos que le sean turnados, según sea el caso.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 62 Ter.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
 
 A la Comisión de Medio Ambiente y Recursos Naturales, le corresponde:
 
@@ -937,9 +937,9 @@ V. Promover y fomentar la preservación de los recursos naturales y procurar las
 
 VI. Las demás que le confiera este Reglamento, las Leyes aplicables o le asigne la Mesa Directiva, la Comisión Permanente o la Junta de Coordinación y Concertación Política.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2023*
-
 ###### Artículo 62 Quáter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2023*
 
 Corresponde a la Comisión del Bienestar y Desarrollo Social:
 
@@ -957,9 +957,9 @@ II. La elaboración de investigaciones, foros y documentos que sean alternativas
 
 III. Las demás que le confiera este Reglamento, las Leyes aplicables o le asigne la Mesa Directiva, la Comisión Permanente o la Junta de Coordinación y Concertación Política.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 62 Quinquies.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
 
 Corresponde a la Comisión de Fomento Artesanal y MIPYMES:
 
@@ -967,9 +967,9 @@ I. Conocer y dictaminar en los asuntos que se refieran al desarrollo y fomento d
 
 II. Promover y fomentar la inversión en micro, pequeñas y medianas empresas.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 62 Sexies.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
 
 Corresponde a la Comisión de la Familia y su Desarrollo Integral:
 
@@ -987,9 +987,9 @@ VI. Las demás que le confiera este Reglamento, las Leyes aplicables o le asigne
 
 ##### Sección Tercera · Procedimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE DICIEMBRE DE 2020*
 
 Al recibir las comisiones los asuntos que les turnen, su presidente acusará el recibo correspondiente con copia para los demás integrantes de la comisión, citándolos a una sesión privada, presencial o electrónica, en la que se dará a conocer el contenido del asunto recibido, se designará por turno al diputado que actuará como ponente y se acordará el procedimiento a seguir para obtener la información necesaria que permita la elaboración del dictamen correspondiente. En caso de falta de ponente, se nombrará a quien lo sustituya.
 
@@ -999,15 +999,15 @@ Si el caso lo permite, podrán realizarse consultas y foros de participación so
 
 Las demás sesiones de las comisiones deberán ser públicas, salvo que el asunto requiera tratarse en privado, previo acuerdo unánime de los integrantes de la comisión.
 
-*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
 
 Las comisiones sesionarán de forma presencial o electrónica, mediante convocatoria por escrito de su presidente, dada a conocer con una anticipación de veinticuatro horas, durante los períodos ordinarios de sesiones, y de cuarenta y ocho horas durante los recesos, salvo casos de urgencia. Cuando se trate de sesiones electrónicas, la convocatoria podrá ser remitida a través del correo institucional de los diputados integrantes.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 65.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE MAYO DE 2018*
 
 Las convocatorias a sesiones contendrán, por lo menos, lo siguiente:
 
@@ -1015,23 +1015,23 @@ I. Proyecto de orden del día, y
 
 II. Fecha, hora y lugar de su realización.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 El presidente de cada comisión convocará a una sesión por lo menos una vez al mes, así mismo podrá hacerlo a solicitud de cualquier integrante de la misma. Si a la sesión no concurre el presidente, uno de los vocales la presidirá.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 El quórum de las sesiones de las comisiones será de simple mayoría; si pasados treinta minutos de la hora señalada no se integrare el quórum, podrán sesionar con los diputados presentes. Sus resoluciones serán tomadas por simple mayoría y en caso de empate el presidente tendrá el voto de calidad.
 
 Los presidentes de comisión informarán al presidente de la Mesa Directiva de las faltas y retardos de los diputados, para los efectos previstos en la Ley.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 Las actas de las sesiones de las comisiones serán elaboradas por el Secretario Técnico de cada una de aquellas y firmadas por el presidente y los vocales integrantes de las mismas.
 
@@ -1071,21 +1071,21 @@ Los legisladores que no hubieran estado presentes en la sesión de comisión, po
 
 La discusión y aprobación del dictamen ocurrirá en sesión diferente.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 75 Bis.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2018*
 
 Las comisiones podrán emitir acuerdos internos para atender aquellos asuntos que se les hayan turnado y consideren que deba prevenirse a los promoventes, disponer lo necesario para complementar la información o documentación recibida; así como los que carezcan de materia o aquellos cuyo seguimiento y resolución, en su caso, interesa sólo al Congreso del Estado.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 75 Ter.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2018*
 
 Todo Acuerdo Interno deberá estar fundado y motivado, en función de criterios normativos, financieros, operativos, técnicos o de otra índole que consideren las Comisiones.
 
-*ADICIONADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 75 Quater.
+
+*ADICIONADO, P.O. 10 DE MAYO DE 2018*
 
 Al aprobarse el Acuerdo Interno deberá ser firmado por la mayoría de los Diputados integrantes de la Comisión, y se entregará a quien deba cumplirlo.
 
@@ -1097,9 +1097,9 @@ Toda comisión presentará su dictamen por escrito de los asuntos de su competen
 
 En atención a la importancia y complejidad de los asuntos, las comisiones deberán rendir su dictamen en el plazo que en cada caso se les asigne, pero si vencido el término no se hubiere rendido el dictamen, la comisión informará sobre los motivos del impedimento y podrá solicitar una prórroga al órgano que le haya encomendado el asunto, el que decidirá lo que corresponda.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 76 Bis.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2015*
 
 Las comisiones que dictaminen un número mayor a cincuenta expedientes parlamentarios en el año legislativo, tendrán derecho a un estímulo económico anual.
 
@@ -1107,9 +1107,9 @@ Las comisiones que dictaminen un número mayor a cincuenta expedientes parlament
 
 Si alguna Comisión no emite el dictamen dentro del término o prórroga señalados para tal efecto, el presidente de la Mesa Directiva en sesión privada le requerirá a que lo presente en la pública siguiente; en caso contrario, se procederá a nombrar nueva comisión para el despacho de ese expediente.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 Cualquier diputado del Congreso puede asistir sin voto a las sesiones y reuniones de las comisiones y exponer libremente en ellas su parecer sobre el asunto en estudio.
 
@@ -1131,23 +1131,23 @@ Las comisiones, durante el receso, estudiarán y dictaminarán las iniciativas q
 
 Si por motivo de su competencia debiera turnarse un asunto a dos o más comisiones estas podrán dictaminar conjuntamente, en caso de que haya acuerdo en su proposición.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 83.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE MAYO DE 2018*
 
 Cuando trabajen comisiones unidas, la presidencia de las sesiones será rotativa en los términos que lo acuerden las mismas.
 
 Los Acuerdos serán tomados por mayoría de votos de los presentes, en caso de empate el presidente en turno tendrá voto de calidad.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 Sólo con autorización del presidente de la Mesa Directiva, las comisiones podrán sesionar en horas en que el Pleno sesione; sin embargo, se podrá ordenar la suspensión de la sesión de Comisión o comisiones si el Pleno requiriese la comparecencia de los diputados respectivos.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Aprobado el dictamen, el presidente de la comisión lo turnará al presidente de la Mesa Directiva y a la Junta de Coordinación y Concertación Política en un plazo que no excederá de tres días hábiles, para que, de ser procedente, se publique y enliste en el Orden del Día de la sesión que corresponda, a efecto de ordenar la lectura en los términos de este ordenamiento.
 
@@ -1183,9 +1183,9 @@ III. Cuando se hubiere cumplido el objeto de una comisión especial, quien la pr
 
 IV. Sin perjuicio de lo dispuesto en la fracción anterior, será responsabilidad del Secretario Parlamentario informar a la Mesa Directiva, con la debida anticipación a efecto de que en la sesión final de la legislatura, se proceda a declarar la extinción de aquellas comisiones especiales que a esa fecha no hubieren alcanzado su objeto;
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 No obstante lo dispuesto en el artículo anterior, los presidentes de la Mesa Directiva y de la Comisión Permanente, de acuerdo con la Junta de Coordinación y Concertación Política, podrán nombrar comisiones especiales de cortesía cuando el protocolo de una sesión solemne así lo requiera, limitándose su objeto a esa sesión en particular.
 
@@ -1193,9 +1193,9 @@ No obstante lo dispuesto en el artículo anterior, los presidentes de la Mesa Di
 
 #### Capítulo I · De las Sesiones del Pleno
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 En cada año legislativo el Congreso del Estado tendrá dos periodos ordinarios de sesiones que establece la Ley Orgánica, sin perjuicio de celebrar las sesiones extraordinarias que determine.
 
@@ -1259,9 +1259,9 @@ En estas sesiones no se tratará ningún otro asunto diferente al que las hubier
 
 En la (sic) sesiones solemnes se observará el ceremonial correspondiente para cada caso según lo dispuesto en este Reglamento.
 
-*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
 
 Las sesiones ordinarias, extraordinarias o solemnes que se lleven a cabo bajo la modalidad presencial o electrónica se desarrollarán bajo el orden del día o la convocatoria emitida por la o el presidente de la Mesa Directiva o de la Comisión Permanente.
 
@@ -1335,15 +1335,15 @@ VIII. Los asuntos y temas que deriven de los supuestos mencionados en la fracci�
 
 El orden del día contendrá como mínimo los puntos relativos a la instalación, pase de lista, quórum, discusión de los asuntos, la preferencia a que se refiere el Artículo anterior, clausura de la sesión y firma del acta correspondiente.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 El presidente se reunirá antes de cada sesión con los integrantes de la Mesa Directiva y con la Junta de Coordinación y Concertación Política para complementar, en su caso, el orden del día y para ordenar el desahogo de los asuntos en el curso de la sesión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 111.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 Toda convocatoria deberá contener el orden del día acordado por el presidente de la Mesa Directiva y la Junta de Coordinación y Concertación Política y enviarse por escrito o por correo electrónico a cada uno de los diputados previa a la sesión, por conducto de la Secretaría Parlamentaria, dentro de las veinticuatro horas.
 
@@ -1375,9 +1375,9 @@ IV. En su oportunidad, el dictamen que emita la comisión pasará a segunda lect
 
 Las iniciativas provenientes de las comisiones en asuntos de su competencia, tendrán el carácter de dictámenes y pasarán a discusión del Pleno, una vez incluidas en el orden del día.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 116.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 Las iniciativas de Ley o Decreto presentadas al Pleno por uno o más diputados, por las comisiones ordinarias en asuntos que no sean de su competencia, por los particulares, así como las propuestas que los mismos hicieren, que no fueran iniciativas de Ley, Decreto o Acuerdo se sujetarán al procedimiento siguiente:
 
@@ -1389,9 +1389,9 @@ II. Apertura de un turno de oradores en el que harán uso de la palabra tres en 
 
 III. Inmediatamente se preguntará al Pleno si admite a discusión o desecha el proyecto. En el primer caso se turnará a la comisión que corresponda; en el segundo, el proyecto no se presentará durante ese mismo período de sesiones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 En los casos de urgencia, cuando se evidencie que se encuentra en riesgo la estabilidad política, económica y social del Estado y sean de obvia y urgente resolución o que esté por concluir algún período de sesiones, calificado por el voto de las dos terceras partes de los diputados presentes, podrá el Pleno dar curso a las iniciativas y ponerlas a discusión inmediatamente después de su lectura.
 
@@ -1401,9 +1401,9 @@ Sólo en estos casos podrá ser dispensado el requisito de turno a comisión par
 
 En la reforma o abrogación de las Leyes, se observarán los mismos trámites establecidos para su formación.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Los documentos con los que se de cuenta al Pleno, que no estén dentro de las hipótesis a que se refiere los artículos anteriores, así como la correspondencia proveniente de instituciones públicas o privadas o de particulares serán tramitados tan luego sean leídos por la Secretaría de la Mesa Directiva, en caso de que a consideración del presidente de la Mesa Directiva considere que es necesaria una resolución, turnará aquél a una comisión ordinaria para su estudio y se informará al peticionario del trámite de su solicitud, en un término no mayor de quince días.
 
@@ -1447,9 +1447,9 @@ Cuando los dictámenes se refieran a la proposición de una iniciativa de Ley, D
 
 Solo para el caso de los dictámenes derivados de las iniciativas con proyectos de leyes de ingresos de los municipios, podrá dispensarse la lectura de los mismos, siempre y cuando el dictamen se haya publicado en la gaceta parlamentaria por lo menos cuarenta y ocho horas de anticipación a la sesión que corresponda. La comisión competente deberá presentar ante el pleno una síntesis de cada uno de los dictámenes de las leyes de ingreso de los municipios y se procederá a su discusión y, en su caso, aprobación, en los términos que establece la Ley Orgánica del Poder Legislativo y el presente Reglamento.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 Los dictámenes se entregarán a la Junta de Coordinación y Concertación Política para que ésta ordene a la Secretaría Parlamentaria la remisión por correo electrónico o en su caso la impresión de las copias necesarias que serán entregadas a los diputados, y acuerde con la Presidencia de la Mesa Directiva o la Comisión Permanente; en su caso, la inclusión de su análisis y discusión en el orden del día.
 
@@ -1457,9 +1457,9 @@ Los dictámenes se entregarán a la Junta de Coordinación y Concertación Polí
 
 Los dictámenes aprobados por el Pleno que se refieran a iniciativas de Ley o Decreto, se remitirán por conducto de la Mesa Directiva al Ejecutivo para que los sancione y mande publicar.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2018*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2018*
 
 Cuando los dictámenes contengan Acuerdos en su parte resolutiva, se sujetarán a discusión y aprobación mediante votación económica o electrónica.
 
@@ -1529,9 +1529,9 @@ Cuando se presente dictamen aprobado por la mayoría de la comisión y el voto p
 
 Para hablar en contra se dará la preferencia al autor del voto en particular.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 133.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE OCTUBRE DE 2010*
 
 Desechado un dictamen por el pleno, en lo general o en uno de sus artículos volverá a la comisión para que lo reforme en el sentido de la discusión, en los términos de lo dispuesto por la Constitución Política del Estado Libre y Soberano de Tlaxcala.
 
@@ -1583,9 +1583,9 @@ El presidente de la Mesa Directiva es el único facultado para interrumpir al or
 
 En los casos de discusión de dictámenes de mayoría o de minoría, votos particulares, proyectos de Leyes o Acuerdos, los diputados harán uso de la palabra hasta por cinco minutos y para el caso de hacerlo más tiempo, el cual no podrá exceder de diez minutos, el presidente de la Mesa Directiva decidirá sobre la ampliación.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 140.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. 07 DE DICIEMBRE DE 2020*
 
 Los oradores en sesión presencial o electrónica, observarán las reglas siguientes:
 
@@ -1661,9 +1661,9 @@ Las votaciones serán: electrónicas, económicas, por cédula y nominales.
 
 En las sesiones electrónicas, el voto será económico, es decir, la diputada o diputado secretario de la Mesa Directiva pasará lista, y la diputada o el diputado nombrado, expresará el sentido de su voto.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2018*
-
 ###### Artículo 146 Bis.
+
+*ADICIONADO, P.O. 26 DE ENERO DE 2018*
 
 La votación electrónica será la que realicen los diputados a través del sistema de votación electrónica.
 
@@ -1691,9 +1691,9 @@ Las votaciones serán nominales tratándose de Leyes.
 
 La votación nominal se hará del modo siguiente: El secretario de la derecha del presidente dirá: \`\`POR LA AFIRMATIVA'', y el de la izquierda, en igual forma \`\`POR LA NEGATIVA''. Después, cada diputado iniciando por la derecha se pondrá de píe y dirá en voz alta su apellido y también su nombre si fuere necesario para distinguirse de otros, añadiendo la expresión \`\`SI'' o \`\`NO'' cuando se trate de votar en un asunto. El secretario de la derecha del presidente anotará los que aprueben, y el de la izquierda los que reprueben, cada uno de ellos llevará un escrutinio de los votos emitidos; concluida la votación, el secretario de la derecha preguntará dos veces si falta algún ciudadano diputado por votar y no faltando dirá: \`\`SE PROCEDE A TOMAR LA VOTACION DE LA MESA DIRECTIVA'', votando entonces dichos secretarios y el presidente; los primeros harán el cómputo de votos y leerán las listas que hubiesen formado, a fin de rectificar cualquier error, dando a conocer al Pleno el resultado de la elección, y el presidente hará la declaración que corresponda conforme al resultado obtenido.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2018*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2018*
 
 La votación electrónica o económica, servirá para todas las demás votaciones no especificadas en los artículos anteriores.
 
@@ -1715,9 +1715,9 @@ Los empates en las votaciones que no sean para elegir personas, se decidirán co
 
 Para la elección de candidatos a ocupar un cargo o comisión, será necesaria la mayoría de votos que señale la Ley respectiva. En caso de que no se obtuviere la mayoría necesaria, salvo disposición expresa en contrario, se repetirá la discusión en la misma sesión, votándose nuevamente y si en esta segunda votación tampoco se obtuviere el número de votos requerido, se tendrá por no aceptada la propuesta, requiriéndose, en consecuencia, nueva proposición.
 
-*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 07 DE DICIEMBRE DE 2020*
 
 Ningún diputado podrá retirarse del salón o de la sesión electrónica, según corresponda, cuando se esté votando, ni excusarse de votar, con la sola excepción de lo preceptuado en el artículo siguiente. Si alguno se negare a dar su voto, el presidente lo exhortará para que lo haga, estando obligado aquél a exponer los motivos que tenga para abstenerse y si a juicio del Pleno fueren de tomarse en consideración, quedará exceptuado de votar; pero en caso contrario deberá hacerlo y si se negare, la Presidencia ordenará que su voto se compute entre los de la mayoría sin perjuicio de aplicarle la pena señalada para los que desintegren el quórum.
 
@@ -1809,9 +1809,9 @@ Las actas en las que se asienten los asuntos tratados por el Pleno, en sesiones 
 
 Para la debida conservación, archivo e historia del proceso legislativo estatal, la Secretaría Parlamentaria, conservará el \`\`Diario de los Debates''.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2015*
-
 ###### Artículo 178.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2015*
 
 El Congreso contará con una publicación oficial denominada "Diario de los Debates del Congreso del Estado de Tlaxcala" la que deberá contener: La sesión, el sumario, nombre de quien la preside, copia fiel del acta de la sesión del pleno anterior, versión de las discusiones en el orden que se desarrollen e inserción de todos los documentos a los que se les dé lectura y aquellos documentos en que se dispense su lectura.
 
@@ -1825,9 +1825,9 @@ El Congreso, a través de la Secretaría Parlamentaria, garantizará que los dip
 
 #### Capítulo X · De la Gaceta Parlamentaria
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 179.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 La Unidad de Prensa y Relaciones Públicas, bajo la supervisión de la Junta de Coordinación y Concertación Política, hará la más amplia difusión de los actos mediante los cuales lleven a cabo el cumplimiento de las funciones que la Constitución, la Ley Orgánica y este Reglamento les encomiendan; a través de la gaceta parlamentaria.
 
@@ -1855,9 +1855,9 @@ IV. El proceso de recopilación sistemática de cualquier información históric
 
 V. El contenido de las fracciones anteriores se encaminarán a los temas o asuntos determinados e indispensables para otorgar un sustento lógico jurídico a los proyectos de Ley.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2010*
 
 La Junta de Coordinación y Concertación Política y el presidente de la Mesa Directiva al acordar el programa legislativo de cada período de sesiones, determinarán cuales iniciativas de Ley o de reformas, adiciones o derogaciones que se incluirán en etapa prelegislativa y establecerán las bases generales para su desahogo.
 
@@ -1907,9 +1907,9 @@ Una vez obtenido el resultado del diagnóstico, se iniciará el proceso de redis
 
 Para el cumplimiento de esta etapa, las comisiones ordinarias podrán contar con el asesoramiento del Instituto de Estudios Legislativos y la colaboración de instituciones u organismos públicos y privados.
 
-*ADICIONADO, CAPÍTULO ÚNICO CON SUS ARTÍCULOS, P.O. 30 DE AGOSTO DE 2021*
-
 ### Título Sexto · Del Órgano Interno de Control
+
+*ADICIONADO, CAPÍTULO ÚNICO CON SUS ARTÍCULOS, P.O. 30 DE AGOSTO DE 2021*
 
 #### Capítulo Único · Atribuciones y Organización del Órgano Interno de Control
 

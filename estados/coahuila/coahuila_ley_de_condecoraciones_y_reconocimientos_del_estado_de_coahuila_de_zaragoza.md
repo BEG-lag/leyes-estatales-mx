@@ -28,9 +28,9 @@ Se entiende por condecoración: al galardón que puede materializarse a través 
 
 Se entiende por reconocimiento: al galardón que puede materializarse en un diploma o placa grabada, en razón de acciones específicas que por su importancia y trascendencia sean motivo de reconocimiento por parte de la Legislatura y que pueden ser entregadas en cualquier momento del ejercicio constitucional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE OCTUBRE DE 2023*
 
 Las personas acreedoras a las condecoraciones y reconocimientos previstos por esta Ley, serán personas físicas nacidas o avecindadas en el Estado de Coahuila de Zaragoza o bien personas morales, que tengan domicilio en la entidad o que desarrollen sus actividades en la misma. Tratándose de personas físicas, podrán ser reconocidas en vida o post mortem.
 
@@ -130,9 +130,9 @@ Esta medalla se otorgará a los estudiantes universitarios de cualquier grado qu
 
 También podrá otorgarse a quienes por sus acciones, sus producciones o trabajos docentes, de investigación o de divulgación, hayan contribuido a enriquecer el acervo científico o tecnológico, en el campo de las ciencias, la tecnología o la innovación en cualquiera de sus ramas.
 
-*ADICIONADO, P.O. 8 DE ABRIL DE 2022*
-
 ##### Sección IX · Condecoración al Mérito a la Salud.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2022*
 
 ###### ARTÍCULO 14 Bis.
 
@@ -142,9 +142,9 @@ Este reconocimiento podrá concederse en vida o post-mortem.
 
 #### CAPÍTULO III · De las Postulaciones.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 La Junta de Gobierno será la encargada de expedir la convocatoria en la que se incluyan las condiciones y términos para el otorgamiento de las condecoraciones y reconocimientos.
 
@@ -152,9 +152,9 @@ La Oficialía Mayor será el órgano responsable de recibir y registrar las cand
 
 Cada Comisión de acuerdo con su materia, será la encargada de conocer y analizar los expedientes, y elaborar el dictamen que proponga a la persona ante el Pleno para el otorgamiento de las condecoraciones establecidas en la presente Ley. En el caso de que dos o más comisiones se consideren competentes para conocer de alguna de las condecoraciones podrán trabajar en Comisiones Unidas.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Para el cumplimiento de sus funciones, las comisiones tendrán las atribuciones siguientes:
 
@@ -174,9 +174,9 @@ La Comisión correspondiente, podrá auxiliarse, para el análisis de las propue
 
 #### CAPÍTULO IV · Del Procedimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE OCTUBRE DE 2023*
 
 El Congreso del Estado, por conducto de la Junta de Gobierno, emitirá en el último año de la legislatura la convocatoria para proponer candidaturas, invitando a las organizaciones civiles, los colegios de profesionistas, las universidades, los medios de comunicación y a la sociedad en general, en los siguientes términos:
 
@@ -194,9 +194,9 @@ V. La Comisión correspondiente emitirá el dictamen respectivo, que deberá de 
 
 Los expedientes de las candidaturas se integrarán por la Oficialía Mayor, quien llevará un registro de los mismos.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Las sesiones de las comisiones en las que se delibere sobre a quién deba otorgarse las condecoraciones o reconocimientos serán privadas. La sesión del Pleno del Congreso del Estado en las que se discutan y voten los dictámenes de la Comisión se celebrarán en el mismo año que se expida la convocatoria.
 
@@ -208,9 +208,9 @@ Una vez aprobados los dictámenes por el Pleno, los acuerdos respectivos serán 
 
 El Congreso del Estado, por sí o a propuesta de la Comisión correspondiente, podrá declarar desierta una o varias de las categorías.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Las personas ganadoras de las condecoraciones sólo podrán obtenerla una vez en cada categoría y no podrán participar en más de una categoría por convocatoria.
 

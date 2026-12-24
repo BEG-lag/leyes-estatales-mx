@@ -19,9 +19,9 @@ congress_last_reform: '2014-11-28'
 
 Naturaleza y objeto de la ley
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Las disposiciones de la presente Ley son de orden público y tienen por objeto regular la prestación del servicio de Defensoría Pública, a fin de garantizar el derecho a una defensa adecuada y de calidad para la población, así como la estructura, funcionamiento y atribuciones del órgano especializado en esta materia.
 
@@ -35,17 +35,17 @@ Las disposiciones de la presente Ley son de aplicación en el territorio del est
 
 Órgano para aplicar la Ley
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La Defensoría Pública tendrá a su cargo la aplicación de las disposiciones de la presente Ley, para proporcionar obligatoria y gratuitamente, los servicios jurídicos para una defensa adecuada y de calidad, a las personas inculpadas en el proceso penal, y de asesoría, orientación, conciliación y mediación a la sociedad en general.
 
 Principios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La Defensoría Pública se regirá por los principios de igualdad procesal, legalidad, gratuidad, calidad, confidencialidad, continuidad, obligatoriedad, indivisibilidad, probidad, responsabilidad profesional y justicia restaurativa.
 
@@ -129,9 +129,9 @@ La Defensoría Pública en el desempeño de sus funciones gozará de independenc
 
 EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Garantías para el ejercicio de la defensa
 
@@ -373,9 +373,9 @@ III. Recibir por sí o por interpósita persona, dinero o cualquier otro tipo de
 
 EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Impedimentos para ser defensor
 
@@ -561,9 +561,9 @@ V. Recibir, registrar y canalizar los informes de las investigaciones; y
 
 VI. Las demás que se establezcan en el Reglamento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
-
 #### Capítulo VII · Impedimentos y excusas
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
 
 ###### Artículo 26.
 
@@ -625,9 +625,9 @@ La Defensoría Pública podrá, con cargo a La partida presupuestal correspondie
 
 Momento de otorgar la fianza
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La fianza será otorgada una vez que se verifique que el monto de la misma está comprendido dentro del límite fijado y que la persona inculpada, procesada o sentenciada no goza de su libertad por falta del recurso económico que le impida cumplir con la obligación o sanción impuesta, por ser de escasos recursos económicos.
 

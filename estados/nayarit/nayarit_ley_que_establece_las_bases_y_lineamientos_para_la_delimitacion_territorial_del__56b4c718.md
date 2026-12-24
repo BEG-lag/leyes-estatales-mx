@@ -17,9 +17,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 La presente Ley es de orden público y tiene por objeto regular lo dispuesto por los artículos 2, párrafo segundo, 4, 5 y 91 de la Constitución Política del Estado Libre y Soberano de Nayarit en materia de delimitación territorial del Estado de Nayarit y sus municipios.
 
@@ -35,9 +35,9 @@ Los municipios pueden arreglar entre sí, a través de Convenios, sus respectivo
 
 Cuando los municipios no logren acordar sus límites por Convenio, podrán utilizar la vía contenciosa ante la Sala Constitucional-Electoral, esta se substanciará de conformidad con las disposiciones de la presente Ley.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 En caso de considerarlo necesario, el Poder Legislativo del Estado de Nayarit o la Sala Constitucional-Electoral podrán solicitar el apoyo del Instituto Nacional de Estadística y Geografía con base en la Ley del Sistema Nacional de Información Estadística y Geográfica, el Instituto Catastral y Registral del Estado de Nayarit o las Direcciones Catastrales respectivas de los municipios del Estado, para implementar lo ordenado en la presente Ley en materia de delimitación territorial.
 
@@ -123,15 +123,15 @@ El Congreso discutirá y votará el dictamen en los términos de la Ley Orgánic
 
 #### CAPÍTULO III · DE LA RESOLUCION DE CONFLICTOS DE DELIMITACIÓN TERRITORIAL ENTRE MUNICIPIOS POR VIA CONTENCIOSA
 
-*REFORMADA SU DENOMINACIÓN, P.O. 17 DE ABRIL DE 2013*
-
 ##### SECCIÓN PRIMERA · DE LA SOLICITUD DE INTERVENCION DE LA SALA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE ABRIL DE 2013*
 
 CONSTITUCIONAL-ELECTORAL
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Cuando no sea posible resolver conflictos de límites entre municipios por Convenio, cualquiera de ellos podrá acudir ante la Sala Constitucional-Electoral para que resuelva de la demanda planteada.
 
@@ -153,9 +153,9 @@ VI. Firmas autógrafas de los servidores públicos facultados para representar a
 
 VII. Los demás aspectos que se consideren convenientes.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 La demanda se presentará ante la Sala Constitucional-Electoral mediante oficio suscrito por el Presidente municipal, anexándole copia certificada del acta de la sesión de cabildo en la que se haya discutido el conflicto de límites y se haya aprobado por la mayoría calificada del Ayuntamiento optar por la vía contenciosa, debiendo acompañar las pruebas que estimen necesarias para establecer los límites intermunicipales.
 
@@ -175,9 +175,9 @@ II. Se contarán sólo los días hábiles, y
 
 III. No correrán en los días en que se suspendan oficialmente las labores en la Sala Constitucional-Electoral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
 
 Las comunicaciones oficiales que deban girarse para la resolución de los conflictos materia de esta Ley, se entregarán personalmente mediante notificación a cargo del personal de la Sala Constitucional-Electoral o mediante correo en pieza certificada con acuse de recibo. En casos urgentes, podrá ordenarse que la notificación se realice por vía telegráfica.
 
@@ -199,17 +199,17 @@ Las partes en su primer escrito deberán señalar domicilio en la Capital del Es
 
 Las notificaciones que no fueren hechas en la forma establecida en esta Ley serán nulas.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Las comunicaciones que las partes dirijan a la Sala Constitucional-Electoral deberán entregarse personalmente, en todo caso se deberán sellar los escritos y señalar claramente el día y hora de recibo, con la mención de si se reciben o no documentos anexos.
 
 Las demandas o promociones sujetas a término podrán presentarse fuera del horario de labores, ante la Secretaría General de Acuerdos del Tribunal Superior de Justicia o ante la oficina o persona designada por ésta.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Las partes deberán comparecer ante la Sala Constitucional-Electoral por conducto del Presidente Municipal o el Síndico, en su caso, ambos podrán acreditar delegados comunes por medio de oficio para que hagan promociones, concurran a las audiencias y en ellas rindan pruebas, formulen alegatos y lleven a cabo los procedimientos previstos en esta Ley.
 
@@ -241,35 +241,35 @@ IV. Por Convenio entre las partes que acredite que ha dejado de existir el acto 
 
 ##### SECCIÓN TERCERA · DE LA INSTRUCCION
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Recibida la demanda, el Presidente de la Sala Constitucional-Electoral designará, según el turno que corresponda, al magistrado instructor a fin de que ponga el proceso en estado de resolución.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 El magistrado instructor examinará el escrito de demanda y, si encontrare motivo manifiesto e indudable de improcedencia, lo desechará de plano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
 
 Admitida la demanda, el magistrado instructor, ordenará emplazar a la parte demandada, para que dentro del término de treinta días presente su contestación.
 
 Al contestar la demanda, la parte demandada podrá, en su caso, reconvenir al actor, aplicándose al efecto lo dispuesto en esta Ley para la demanda y contestación.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 El actor podrá ampliar su demanda dentro de los quince días siguientes al de la contestación, o hasta antes de la fecha de cierre de instrucción si apareciere un hecho superveniente. La ampliación de la demanda y su contestación se tramitará conforme a lo previsto para la demanda y la contestación.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Si los escritos de demanda, contestación, reconvención o ampliación fueren obscuros o irregulares, el magistrado instructor prevendrá a los promoventes para que subsanen las irregularidades dentro del plazo de cinco días contados a partir del día siguiente en que surta efectos la notificación de dicha prevención.
 
@@ -277,21 +277,21 @@ Si los escritos de demanda, contestación, reconvención o ampliación fueren ob
 
 La falta de contestación de la demanda o, en su caso, de la reconvención, dentro del plazo respectivo, hará presumir como ciertos los hechos que se hubieren señalado en ellas, salvo prueba en contrario, siempre que se trate de hechos directamente imputados al actor o al demandado, según corresponda.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Habiendo transcurrido el plazo para contestar la demanda y, en su caso, su ampliación o contestación a la reconvención, el magistrado instructor señalará fecha para la audiencia de ofrecimiento de pruebas, que deberá verificarse dentro de los quince días siguientes al día en que hayan transcurrido los plazos antes señalados. El magistrado instructor podrá ampliar el término de celebración de la audiencia, cuando la importancia y trascendencia del asunto lo amerite.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Las partes podrán ofrecer todo tipo de pruebas, excepto la confesional y aquellas que sean contrarias a derecho. En cualquier caso, corresponderá al magistrado instructor desechar de plano aquellas pruebas que no guarden relación con la controversia.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Las pruebas deberán desahogarse en un plazo no mayor de noventa días, excepto la documental, que podrá ofrecerse y presentarse en la audiencia final, sin perjuicio de que el magistrado instructor tenga por ofrecidas en tiempo las que se hayan acompañado a la demanda, contestación, ampliación o reconvención, en su caso. El plazo señalado en el presente artículo, podrá ampliarse por el magistrado instructor por un término igual, cuando la naturaleza de las pruebas requiera de mayor evaluación.
 
@@ -303,15 +303,15 @@ La prueba pericial deberá ofrecerse exhibiendo el cuestionario para los peritos
 
 Al promoverse esta prueba, el magistrado instructor aprobará al perito o peritos propuestos por las partes y designará al o los que considere pertinentes en caso que el dictamen presentado por las partes sea discordante. Correrá a cargo de la parte oferente el pago de los peritos designados por el magistrado instructor; si ambas partes la ofrecieron, cada una aportará el 50% del pago respectivo. Estos deberán estar acreditados en la lista de los reconocidos por el Tribunal Superior de Justicia del Estado de Nayarit, o en caso de que no existan peritos calificados en la lista mencionada, deberán acreditar su experiencia en el arte u oficio que sea de su dominio.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Hasta en tanto no se hubiere declarado el cierre de instrucción respectivo, el magistrado instructor podrá ordenar el desahogo de pruebas para mejor proveer. Asimismo, el magistrado instructor podrá requerir a las partes para que proporcionen los informes o aclaraciones que estime necesarios para la mejor resolución del asunto.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Concluida la instrucción, el magistrado instructor señalará fecha para la audiencia final de alegatos y presentación de pruebas documentales, que deberá verificarse dentro de los treinta días siguientes al día en que se declare concluida aquella.
 
@@ -319,25 +319,25 @@ Concluida la instrucción, el magistrado instructor señalará fecha para la aud
 
 La audiencia final se celebrará con o sin la asistencia de las partes o de sus representantes legales. Abierta la audiencia se procederá a recibir por su orden, las pruebas documentales y los alegatos por escrito de las partes.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 Concluida la audiencia final de alegatos y presentación de pruebas documentales, el magistrado instructor en un plazo no mayor de cuarenta y cinco días, que comenzará a contar a partir del día siguiente de la audiencia final, procederá a elaborar el proyecto de sentencia para ponerla a consideración de la Sala Constitucional-Electoral en términos de lo previsto por esta Ley.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2013*
 
 En cualquier etapa de la instrucción y hasta la conclusión del plazo a que se refiere al artículo anterior, las partes podrán convenir la solución del conflicto limítrofe. Para tal efecto, comunicarán por escrito su decisión al magistrado instructor, el cual suspenderá el trámite correspondiente. En tal caso, se procederá en los términos previstos por los artículos 6, 7, 8 y 9 de la presente Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 17 DE ABRIL DE 2013*
-
 ##### SECCIÓN CUARTA · DE LA SENTENCIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE ABRIL DE 2013*
 
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2013*
 
 La sentencia que emita la Sala Constitucional-Electoral deberá contener como elementos mínimos los siguientes:
 
@@ -349,17 +349,17 @@ II. Deberá considerar los alcances y efectos de los resolutivos, fijando con pr
 
 III. En su caso, el término en el que el demandado debe realizar el cumplimiento de la resolución.
 
-*REFORMADO Y REUBICADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO Y REUBICADO, P.O. 17 DE ABRIL DE 2013*
 
 Las resoluciones deberán notificarse a más tardar el día siguiente al en que se hubiesen pronunciado, mediante publicación en estrados o por oficio entregado en el domicilio de las partes según sea el caso, por conducto del actuario o mediante correo en pieza certificada con acuse de recibo, o por medios electrónicos, cuando así lo señalen las partes.
 
 #### CAPÍTULO IV · DE LA DELIMITACIÓN TERRITORIAL DEL ESTADO DE NAYARIT
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2013*
-
 ###### ARTÍCULO 39.
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2013*
 
 Los límites que no han sido reconocidos mediante decreto del Congreso de la Unión, sentencia de la Suprema Corte de Justicia de la Nación, o por el Congreso del Estado de Nayarit, estarán sujetos a la determinación oficial, apegándose en todo momento a la Constitución general y a las resoluciones que recaigan al efecto por las autoridades competentes, cuidando en todo momento el interés del Estado de Nayarit, mediante el siguiente procedimiento:
 

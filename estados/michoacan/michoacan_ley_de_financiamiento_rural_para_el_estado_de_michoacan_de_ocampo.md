@@ -161,9 +161,9 @@ El Sistema Estatal propiciará las condiciones para prever los recursos necesari
 
 El Sistema Estatal tiene como objetivo coadyuvar en el establecimiento de las condiciones para que todos los proyectos sustentables de los micro, pequeños y medianos empresarios del sector rural del Estado de Michoacán cuenten con la posibilidad de tener acceso a formas de financiamiento suficiente.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2023*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2023*
 
 Se impulsará el desarrollo económico a través de un sistema integral que contribuya al fomento de la capitalización, la generación de oportunidades de empleo, mejoramiento del nivel de ingresos económicos y la calidad de vida de las y los michoacanos, estableciendo políticas y programas públicos para el campo, que tengan como eje la perspectiva de género, la inclusión y la paridad.
 
@@ -179,9 +179,9 @@ III. Las Entidades de ahorro y crédito popular; y,
 
 IV. Los intermediarios financieros no bancarios.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2022*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2022*
 
 La organización del Sistema Estatal será dependiente de la Secretaría y concentrará sus funciones en la gestión con las instituciones e intermediarios financieros bancarios y no bancarios, el establecimiento de oficinas, sucursales y ventanillas bancarias, en municipios y comunidades con elevados niveles de emigración y los de alta y muy alta marginación que no cuenten con servicios bancarios y financieros.
 
@@ -347,23 +347,23 @@ Podrá contarse con Comités Técnicos, integrados por servidores públicos y, e
 
 ### TÍTULO V · De las Operaciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE OCTUBRE DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE OCTUBRE DE 2019*
 
 Los lineamientos y políticas de operación en el Sistema Estatal facilitarán, que las organizaciones productivas, empresas y productores rurales se beneficien del financiamiento por vía del crédito, préstamos sin interés y subsidios. Se privilegiarán a los pequeños productores y agentes económicos con bajos ingresos, las zonas del Estado con menor desarrollo económico y social y los proyectos productivos que sean altamente generadores de empleo; observando en cada caso, las características de la documentación requerida para la contratación, el monto de captación de aportaciones y el tipo de garantías que se requieren.
 
 La Secretaría hará una amplia difusión de los servicios que presta y sus servidores públicos orientarán, apoyando a los solicitantes de créditos para las gestiones ágiles que se requieran realizar.
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
 
 Son sujetos de financiamiento las personas físicas o morales, legalmente constituidas con capacidad jurídica para contratar crédito dedicadas a actividades agropecuarias, forestales, pesqueras o a cualquier otra actividad económica vinculada al medio rural, principalmente en los municipios con mayor emigración; que realicen aportaciones, cuenten con solvencia económica y moral, que aseguren la total recuperación del financiamiento con el aval de la representación regional a que correspondan.
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
 
 Los sujetos deberán contar preferentemente con un nivel adecuado de garantías que soporten la total recuperación del financiamiento, que no reporten adeudos vencidos con instituciones de banca múltiple o de desarrollo ni que tengan claves de prevención en una sociedad de información crediticia. En su caso, el Municipio o el Gobierno del Estado, podrán aportar la garantía líquida y servir como aval en las operaciones crediticias; privilegiando el servicio a aquellos productores clasificados como de bajos ingresos.
 
@@ -475,9 +475,9 @@ La Secretaría atendiendo la agenda de ejercicio de buen gobierno y para efectos
 
 ### TÍTULO VII · Sanciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Toda persona podrá denunciar ante las siguientes instancias: Secretaría de la Contraloría y Desarrollo Administrativo Estatal, Fiscalía General del Estado, Fiscalía General de la República, Secretaría De Hacienda y Crédito Público, y ante cualquier otra dependencia u autoridad competente, todo hecho, acto u omisión que:
 

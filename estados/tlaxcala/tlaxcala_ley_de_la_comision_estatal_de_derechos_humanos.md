@@ -19,9 +19,9 @@ congress_last_reform: '2019-06-18'
 
 #### CAPITULO UNICO · GENERALIDADES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 Esta ley es de orden público, interés social y aplicación general en el territorio tlaxcalteca en materia de derechos humanos, en los términos establecidos por el artículo 102, apartado B) de la Constitución Política de los Estados Unidos Mexicanos y la del Estado.
 
@@ -33,15 +33,15 @@ Las normas estatales relativas a los derechos humanos serán interpretadas de co
 
 El Estado deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la Ley.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 2.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 La Comisión Estatal de Derechos Humanos es un organismo autónomo, con personalidad jurídica y patrimonio propio; su objetivo es la protección observancia, promoción, estudio y divulgación de los derechos humanos, de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2001*
-
 ###### ARTICULO 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2001*
 
 La Comisión Estatal de Derechos Humanos conocerá de quejas por actos u omisiones de naturaleza administrativa, provenientes de cualquier servidor público estatal o municipal en ejercicio de sus funciones que presuntamente viole estos derechos. Y si de la investigación de la queja aparece la responsabilidad del servidor público, formulará recomendación pública y no vinculatoria. Asimismo podrá hacer denuncias y quejas de hechos violatorios de los derechos humanos ante las autoridades respectivas.
 
@@ -49,15 +49,15 @@ La Comisión Estatal de Derechos Humanos conocerá de quejas por actos u omision
 
 No tendrá competencia en asuntos electorales y jurisdiccionales.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 4.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Serán sujetos de las responsabilidades establecidas en las leyes correspondientes las autoridades o servidores públicos que ejerzan censura o prohíban las comunicaciones dirigidas a la Comisión Estatal de Derechos Humanos o escuchen o interfieran las conversaciones que se establezcan con servidores públicos de dicha Comisión.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 5.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 La defensa y promoción de los derechos humanos se regirá por los principios de universalidad, interdependencia, indivisibilidad y progresividad. Los procedimientos que se sigan ante este organismo, deberán ser breves y sencillos y estarán sujetos sólo a las formalidades esenciales que requiera la documentación de los expedientes respectivos; de acuerdo con los principios de inmediatez, concentración y rapidez, estableciéndose, en la medida de lo posible, el contacto directo con quejosos y servidores públicos, para evitar la dilación de las comunicaciones escritas.
 
@@ -71,15 +71,15 @@ La Comisión Estatal de Derechos Humanos, en el desempeño de sus funciones y en
 
 #### CAPITULO I · DE SU INTEGRACION
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 La Comisión Estatal de Derechos Humanos se integrará, por un Presidente, un Consejo Consultivo, Visitadurías, una Secretaría Ejecutiva y el personal técnico y administrativo necesario para el desarrollo de sus funciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### ARTICULO 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
 
 Asistirá al Presidente de la Comisión Estatal, un Consejo Consultivo, de carácter honorífico, integrado por cuatro miembros, designados por mayoría de los diputados presentes, los cuales deberán reunir los siguientes requisitos:
 
@@ -123,17 +123,17 @@ IX.- No ser miembro activo del Ejército y Fuerzas Armadas del País.
 
 X. Al momento de la designación, no desempeñar cargo de dirección nacional o estatal de algún partido político.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 La Legislatura del Congreso, o bien la Comisión Permanente en su caso, a través de las Comisiones de Puntos Constitucionales, Gobernación y Justicia y Asuntos Políticos, así como la de Derechos Humanos, convocarán abiertamente a todas aquellas personas que estén interesadas y reúnan los requisitos del artículo anterior, a efecto de que se inscriban ante dichas comisiones ordinarias y participen en la selección que harán las mismas, las cuales tendrán las más amplias facultades para investigar la procedencia en el cumplimiento de los requisitos y la idoneidad de la personalidad de los aspirantes. Las autoridades y particulares, a quienes se requiera información al respecto, deberán proporcionarla de inmediato; de no hacerlo así, la Legislatura, por conducto de sus instancias de gobierno, podrá solicitar a la autoridad competente se imponga a los omisos, si son del ámbito local, alguna de las medidas de apremio que señale el Código de Procedimientos Civiles del Estado, aplicado de forma supletoria.
 
 La convocatoria se expedirá cuando menos con un mes de anticipación a la elección y será debidamente publicitada en los periódicos, Oficial del Gobierno del Estado y los de mayor circulación.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 El Presidente de la Comisión será electo por el voto de las dos terceras partes del total de los integrantes de la Legislatura del Congreso.
 
@@ -159,9 +159,9 @@ VIII. No ser Ministro de algún culto religioso, y
 
 IX. No ser miembro activo del Ejército y Fuerzas Armadas del País.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 10 BIS.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 El presidente y los consejeros serán electos cuando menos diez días hábiles antes de que concluya el periodo de los salientes y durarán en su encargo cuatro años. Solo el Presidente podrá ser reelecto por una sola vez para otro periodo igual, para lo cual se seguirá el procedimiento establecido en el artículo 9 de esta Ley.
 
@@ -193,9 +193,9 @@ V.- Tener título de Licenciado en Derecho expedido legalmente y contar con tres
 
 VI. No haber sido sancionado en el desempeño de su empleo, cargo o comisión en la Administración Pública Federal, Estatal o Municipal con motivo de una recomendación de los Organismos Públicos de protección y defensa de derechos humanos.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Las funciones de los servidores públicos de la Comisión Estatal de Derechos Humanos, son incompatibles con cualquier cargo, comisión, empleo público o privado, a excepción de actividades académicas.
 
@@ -203,15 +203,15 @@ Las funciones de los servidores públicos de la Comisión Estatal de Derechos Hu
 
 El Presidente de la Comisión Estatal de Derechos Humanos y los Visitadores, no podrán ser detenidos, sancionados o juzgados por las opiniones o recomendaciones que emitan, ni tampoco por los actos que realicen en ejercicio de las facultades propias de sus cargos, que les asigne esta Ley.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 El Presidente podrá ser destituido y, en su caso, sujeto a responsabilidades, sólo por causas graves y mediante los procedimientos establecidos en el Título VIII de la Constitución Política del Estado. En ese supuesto o en el de renuncia, el Presidente será sustituido interinamente por el Primer Visitador General, en los términos que señale el Reglamento Interior, en tanto se determina otro titular de la Comisión Estatal de Derechos Humanos por el Congreso del Estado.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Para ser titular de la Secretaría Ejecutiva, deberá reunir los mismos requisitos que esta Ley establece para ser visitador.
 
@@ -309,9 +309,9 @@ IV.- En materia administrativa, los análogos o señalados en las Fracciones ant
 
 Todos los demás actos u omisiones procedimentales diferentes a los señalados en las Fracciones anteriores, serán considerados con el carácter de administrativos, y en consecuencia, susceptibles de ser reclamados ante la Comisión Estatal de Derechos Humanos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
-
 ### TITULO CUARTO · DE LAS FACULTADES DEL CONSEJO Y DE LOS SERVIDORES PUBLICOS DE LA COMISION ESTATAL DE DERECHOS HUMANOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
 
 #### CAPITULO I · DE LAS FACULTADES DEL CONSEJO
 
@@ -345,21 +345,21 @@ VIII.- Solicitar al Presidente de la Comisión Estatal información adicional so
 
 IX.- Opinar sobre el proyecto de presupuesto para el ejercicio del año siguiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 El Consejo se reunirá cuando menos una vez al mes en sesión ordinaria y en sesión extraordinaria cuando sea necesario, mediante convocatoria de su Presidente. Las resoluciones se tomarán por mayoría de votos de los miembros presentes, teniendo el Presidente voto de calidad en caso de empate.
 
 El Presidente podrá convocar a sesión extraordinaria por sí mismo o a solicitud de por lo menos tres de los integrantes de dicho Consejo, cuando se estime que haya razones de importancia para ello.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
-
 #### CAPITULO II · DE LOS SERVIDORES PUBLICOS DE LA COMISION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
 
 ###### ARTICULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 El Presidente de la Comisión Estatal de Derechos Humanos tendrá las siguientes facultades y obligaciones:
 
@@ -437,9 +437,9 @@ IV.- Realizar las investigaciones y estudios necesarios para formular los proyec
 
 V.- Las demás que le sean conferidas en otros Ordenamientos legales, reglamentarios y por el Presidente de la Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### ARTICULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
 
 Tanto el Presidente, como los Visitadores Generales y Adjuntos, y la Secretaria Ejecutiva, tendrán en sus actuaciones fe pública para certificar la veracidad de los hechos en relación con las quejas presentadas ante la Comisión.
 
@@ -453,9 +453,9 @@ Los Visitadores adjuntos auxiliarán en sus funciones a los Visitadores Generale
 
 #### CAPITULO I · DE LA QUEJA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2006*
 
 Toda persona podrá presentar quejas por presuntas violaciones a derechos humanos, ya sea directamente o por medio de su representante, aún cuando se trate de menores de edad, personas con capacidades diferentes o adolescentes.
 
@@ -465,9 +465,9 @@ Cuando los interesados estén privados de su libertad o se desconozca su parader
 
 Las organizaciones no gubernamentales legalmente constituidas, cuyo objeto principal sea la defensa de los derechos humanos, podrán acudir ante la Comisión para hacer del conocimiento de presuntas violaciones a derechos humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 Las quejas sólo podrán presentarse durante el plazo de un año, a partir de que se hubiera cometido el acto u omisión presuntamente violatorios de derechos humanos o de que el quejoso hubiera tenido conocimiento de los mismos; el plazo podrá ampliarse en casos graves a juicio de la propia Comisión.
 
@@ -477,9 +477,9 @@ En casos de presuntas violaciones a los derechos a la vida, a la libertad y a la
 
 Para la presentación y atención de quejas ante la Comisión Estatal de Derechos Humanos, y en los casos que ésta considere urgentes, todos los días y horas son hábiles.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Las quejas se presentaran por escrito y deberán contener como mínimo los datos siguientes:
 
@@ -495,9 +495,9 @@ En casos urgentes o cuando el quejoso no pueda escribir o sea menor de edad, pod
 
 Cuando los quejosos se encuentren privados de su libertad, sus escritos deberán ser remitidos a la Comisión Estatal de Derechos Humanos o a la Comisión Nacional de Derechos Humanos, según corresponda, por los encargados de los Centros de Detención, Internamiento o de Reinserción Social del Estado, o por la Autoridad o servidor público de mayor jerarquía del lugar donde se encuentren los quejosos; asimismo, podrán ser entregados directamente a los visitadores; de igual modo, podrán presentar su queja por vía telefónica, de no ser apoyados, quienes tenga esta encomienda, podrán incurrir en responsabilidad administrativa.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 La formulación de quejas, así como las resoluciones finales que emita la Comisión, no afectaran el ejercicio de otros derechos y medios de defensa que puedan corresponder conforme a los ordenamientos aplicables, no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia deberá hacerse saber a los interesados en el Acuerdo de admisión de la instancia.
 
@@ -509,9 +509,9 @@ Se pondrán a disposición de los quejosos formularios que faciliten la presenta
 
 En el supuesto de que los quejosos no puedan señalar a las autoridades o servidores públicos que consideren les hayan afectado sus derechos humanos, la queja será admitida, si procede, bajo la condición de que se logre la identificación en la investigación de los hechos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
-
 ###### ARTICULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2011*
 
 La Comisión registrará en el Sistema de Registro, Seguimiento y Consulta, las quejas que se presenten, expidiendo un acuse de recibo de las mismas en su caso.
 
@@ -529,9 +529,9 @@ La Comisión Estatal de Derechos Humanos, por conducto de su Presidente, de mane
 
 #### CAPITULO II · DEL PROCEDIMIENTO
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Una vez admitida y registrada la queja ante la Comisión, ésta deberá ponerla en conocimiento de las autoridades o servidores públicos señalados como probables responsables y de su superior jerárquico.
 
@@ -555,9 +555,9 @@ Dichas medidas pueden ser de carácter preventivo, precautorio, de conservación
 
 Desde el momento en que se conozca la presunta violación a los derechos humanos, personal acreditado de la Comisión, establecerá contacto directo con la autoridad señalada como responsable de la presunta violación a derechos humanos, a efecto de conciliar entre las partes involucradas y lograr una solución inmediata del conflicto.
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Admitida la queja por presuntas violaciones a derechos humanos, la Comisión procurará la conciliación de las partes siempre con la anuencia del quejoso y dentro del respeto a sus derechos humanos que se consideren afectados; que de lograrse, dará origen a la conclusión del expediente, siempre que la autoridad o servidor público acredite dentro del término de quince días hábiles, haber dado cumplimiento a las medidas conciliatorias. Dicho plazo podrá ser ampliado cuando así lo requiera la naturaleza del asunto.
 
@@ -579,15 +579,15 @@ VI.- Efectuar todas las demás acciones que se juzguen convenientes para el asun
 
 #### CAPITULO III · DE LAS PRUEBAS
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Para el efecto de documentar debidamente las evidencias en el expediente de queja por presuntas violaciones a derechos humanos, la Comisión Estatal de Derechos Humanos podrá admitir o solicitar la rendición y desahogo de las pruebas que resulten indispensables con la sola condición de que éstas se encuentren previstas como tales en el orden jurídico mexicano.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 44 BIS.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2015*
 
 La instrucción del expediente de queja no podrá durar más de seis meses, salvo acuerdo fundado del visitador del conocimiento que amplié el plazo.
 
@@ -595,27 +595,27 @@ La instrucción del expediente de queja no podrá durar más de seis meses, salv
 
 Las pruebas que se presenten, tanto por los interesados como por las autoridades o servidores públicos a los que se imputen violaciones a derechos humanos, o bien que la Comisión se allegue de oficio, serán valoradas en su conjunto de acuerdo con los principios de la lógica, la experiencia y de la legalidad, a fin de que puedan producir convicción sobre los hechos reclamados.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Las conclusiones del expediente, que serán la base de las resoluciones, estarán fundamentadas solamente en la documentación y pruebas que obren en el propio expediente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
-
 #### CAPITULO IV · DE LAS RESOLUCIONES DE LA COMISION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE JULIO DE 2015*
 
 ###### ARTICULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 La Comisión Estatal de Derechos Humanos, dictará Acuerdos de trámite, en el curso de las investigaciones que realice, los cuales serán obligatorios para los particulares y autoridades o servidores públicos que deban comparecer o aportar información o documentos y su incumplimiento traerá aparejadas las sanciones y responsabilidades señaladas en el Título Sexto, Capítulo III de esta Ley.
 
 Asimismo, en el caso en que se compruebe que las autoridades o servidores públicos no hayan cometido las violaciones de derechos humanos que se les hubiese imputado, la Comisión dictará el respectivo oficio de no responsabilidad.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Concluida la investigación, el Visitador correspondiente formulará en su caso, un proyecto de resolución final en la cual se analizarán los hechos, los argumentos y pruebas, así como los elementos de convicción y las diligencias practicadas, a fin de determinar si las autoridades o servidores públicos han violado o no los derechos humanos de los afectados al haber incurrido en actos u omisiones ilegales, irrazonables, injustas, inadecuadas o erróneas, o hubiesen dejado sin respuesta las solicitudes presentadas por los interesados durante un período que exceda notoriamente los plazos fijados por la (sic) Leyes.
 
@@ -647,15 +647,15 @@ El plazo podrá ser ampliado cuando la naturaleza de la recomendación así lo r
 
 La autoridad o servidor público que haya aceptado la recomendación emitida por la Comisión, tendrá la responsabilidad de su total cumplimiento; en caso contrario, se hará del conocimiento de la opinión pública.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 Cuando de las recomendaciones emitidas por la Comisión Estatal de Derechos Humanos que hayan sido aceptadas por autoridades o servidores públicos resulte evidente la frecuencia de ciertas violaciones a derechos humanos, la Comisión estará facultada para investigar de oficio el área de actuación con que se relacionen dichas investigaciones, para efecto de formular pronunciamientos generales dirigidos a prevenir su recurrencia e instrumentar las medidas idóneas en términos de las fracciones V y VI del artículo 18 de esta Ley.
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 La Comisión no estará obligada (sic) entregar ninguna de sus pruebas a la autoridad a la cual dirigieron una Recomendación o a algún particular. Si dichas pruebas le son solicitadas, resolverá si son de entregarse o no, excepto en los casos en que el quejoso o sus familiares en línea ascendente o descendente en cualquier grado o colaterales hasta el segundo grado, ofrezcan como medio de convicción en un procedimiento jurisdiccional las pruebas o Constancias que integraron la queja ventilada ante la propia Comisión.
 
@@ -669,9 +669,9 @@ Contra las resoluciones definitivas o por omisiones o inacción de la Comisión,
 
 #### CAPITULO V · DE LAS NOTIFICACIONES
 
-*REFORMADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 14 DE JULIO DE 2015*
 
 La Comisión Estatal de Derechos Humanos, notificará oportuna y fehacientemente a los quejosos de los resultados de la investigación, la recomendación que haya dirigido a las autoridades o servidores públicos de las violaciones respectivas, la aceptación y la ejecución de la misma, y en su caso, el oficio de no responsabilidad y de observaciones.
 
@@ -689,9 +689,9 @@ El Presidente de la Comisión Estatal de Derechos Humanos, rendirá un informe a
 
 La difusión del informe a que se refiere el presente Artículo estará a cargo de la propia Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2015*
 
 Los informes anuales del Presidente de la Comisión Estatal de Derechos Humanos, deberán contener una descripción resumida del número y características de las quejas que se hayan presentado, los efectos de labor de conciliación, las investigaciones realizadas, las recomendaciones emitidas que hayan sido aceptadas, cumplidas, no aceptadas y las pendientes de cumplir, los oficios de no responsabilidad y de observaciones, que se hubiesen emitido, los resultados logrados así como las estadísticas, programas y demás asuntos que se consideren de interés.
 
@@ -749,9 +749,9 @@ IV.- Elaborar material audiovisual y editorial para dar a conocer sus funciones 
 
 La Comisión Estatal de Derechos Humanos tendrá acceso, en los términos de las Leyes respectivas, a la radio y televisión para la divulgación de sus funciones.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2015*
-
 ###### ARTICULO 67 BIS.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2015*
 
 Las autoridades estatales y municipales elaboraran y ejecutaran un programa de capacitación y difusión de los derechos humanos entre su personal mismo que será remitido a la Comisión para su conocimiento.
 
@@ -761,9 +761,9 @@ La Comisión Estatal de Derechos Humanos orientara a las autoridades y servidore
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2011*
 
 Las relaciones laborales entre la Comisión Estatal de Derechos Humanos y su personal, estará regulado por las disposiciones contenidas en la Ley Laboral de los Servidores Públicos del Estado de Tlaxcala y sus Municipios.
 

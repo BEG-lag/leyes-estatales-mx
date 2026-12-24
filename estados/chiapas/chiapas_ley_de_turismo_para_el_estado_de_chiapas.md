@@ -523,9 +523,9 @@ En caso de que el Prestador de Servicios Turísticos incumpla parcial o totalmen
 
 Del Consejo Consultivo de Turismo
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 15.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 El Consejo es el órgano técnico de consulta en materia turística del Estado, con funciones de vinculación entre los Prestadores de Servicios Turísticos y las instancias de Gobierno involucradas en la Materia Turística; será el encargado de asesorar, gestionar y apoyar en los proyectos de Inversión Pública Estatal, vigilando su congruencia con la necesidad del entorno en el que se desarrolla la Materia Turística.
 
@@ -647,15 +647,15 @@ Por cada persona integrante del Consejo del sector público, habrá una persona 
 
 Todos los integrantes del Consejo tienen el carácter de honoríficos y por tanto no recibirán emolumento o contraprestación alguna por su participación.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 17.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Para el cumplimiento de su objeto, el Consejo establecerá un plan de trabajo, el cual deberá ser acorde con la Ley General, la Ley, los Planes Nacional y Estatal de Desarrollo, así como las demás disposiciones aplicables.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 18.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 El Consejo tendrá las Atribuciones siguientes:
 
@@ -731,23 +731,23 @@ XXVI.- Proponer la modificación de la Marca Destino oficial del Estado, incluye
 
 XXVII.- Las demás que le sean encomendadas expresamente por la persona Titular del Ejecutivo Estatal, el Reglamento y las demás Leyes aplicables en la materia.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 #### Capítulo IV · De los Consejos Municipales de Turismo
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 ###### Artículo 19.
 
 Los Ayuntamientos, deberán conformar Consejos Municipales, con el objeto de coordinar, proponer y formular las estrategias y acciones de la Administración Pública Municipal, con el fin de lograr un desarrollo integral de la Actividad Turística en su demarcación territorial; así como fortalecer el Consejo.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 20.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Los Ayuntamientos deberán instalar los Consejos Municipales noventa días hábiles contados a partir del inicio de su administración.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 21.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 El Consejo Municipal estará presidido por el Presidente Municipal y por representantes de asociaciones u organizaciones pertenecientes al Sector Turístico Municipal, conforme a lo establecido en las disposiciones reglamentarias.
 
@@ -757,9 +757,9 @@ El Consejo Municipal podrá invitar a instituciones y entidades públicas, priva
 
 Los Consejos Municipales, en coordinación con los cabildos y/o consejos municipales correspondientes, podrán proponer la identificación de zonas con potencial turístico dentro de su territorio, considerando criterios de identidad cultural, vocación productiva, biodiversidad y atractivo natural o patrimonial.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 22.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 El Consejo Municipal tendrá las atribuciones siguientes:
 
@@ -789,15 +789,15 @@ X. Evaluar el informe que rinda el titular del área responsable sobre el desarr
 
 XI. Las demás que establezcan esta Ley, su Reglamento y las disposiciones legales y reglamentarias aplicables.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 23.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Los Consejos Municipales, podrán constituir las comisiones y comités técnicos que se requieran para el cumplimiento de sus objetivos.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 24.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Los Consejos Municipales para su funcionamiento y organización interna, se regirán por lo dispuesto en la presente Ley y el Reglamento.
 
@@ -857,9 +857,9 @@ Los titulares de cada una de las Unidades de Vinculación, brindarán atención 
 
 #### Capítulo VII · De las Rutas Turísticas
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 34.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Secretaría deberá constituir y apoyar el desarrollo de Rutas Turísticas; para tales efectos, se deberán realizar estudios que determinen la viabilidad de una ruta, tomando en consideración las sugerencias de los Ayuntamientos, Dependencias Estatales, Federales, organizaciones de la sociedad civil, las propuestas que genere el Consejo, así como a los Prestadores de Servicios Turísticos.
 
@@ -893,9 +893,9 @@ El Turismo Social se integra por un conjunto de acciones e instrumentos que ejec
 
 La Secretaría fomentará el Turismo Social mediante el diseño y promoción de programas que incentiven el deseo de conocer y realizar Actividades Turísticas, otorgando facilidades que hagan accesibles los Servicios Turísticos, bajo los principios de economía, seguridad y calidad.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 40.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Secretaría podrá celebrar acuerdos con Prestadores de Servicios Turísticos que cuenten con el Registro Nacional de Turismo, para lograr una oferta atractiva y accesible de paquetes, planes y Rutas Turísticas a precios y condiciones asequibles que fortalezcan el desarrollo del Turismo Social.
 
@@ -1071,9 +1071,9 @@ X. Promover la creación de patronatos o asociaciones encargadas de la organizac
 
 XI. Los demás que la normatividad aplicable, políticas públicas o programas en la materia establezcan, y aquellos que la Secretaría estime pertinentes.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 70.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Secretaría en coordinación con el Consejo, fomentarán la integración regional de los sectores productivos a través del Turismo como eje rector, con el objetivo de generar cadenas de valor, impulsando el desarrollo de actividades complementarias y de proveeduría que permitan una interacción eficiente entre la Actividad Turística y los mercados locales.
 
@@ -1161,13 +1161,13 @@ III. Proveer entre los Prestadores de Servicios Turísticos, los elementos bási
 
 IV. Promover la capacitación, certificación y profesionalización especializada y actualizada, en los diferentes rubros de prestación de Servicios y Segmentos Turísticos tales como: hotelería, alimentos y bebidas, agencias de viajes, transportadoras turísticas, guías de Turistas, entre otros.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 #### Capítulo IV · De la Marca Destino del Estado
 
 *REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 ###### Artículo 83.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Marca Destino constituye un activo estratégico de interés público turístico, orientado al fortalecimiento de la identidad, promoción, competitividad, posicionamiento y continuidad de la política turística estatal.
 
@@ -1175,15 +1175,15 @@ La Marca Destino constituye un activo estratégico de interés público turísti
 
 La persona Titular del Poder Ejecutivo del Estado, previa propuesta del Consejo, deberá establecer la marca destino oficial del Estado de Chiapas con sus elementos gráficos, narrativos, audiovisuales, distintivos y lineamientos institucionales asociados.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 85.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Secretaría será la responsable de coordinar la implementación, promoción, protección y aprovechamiento institucional de la Marca Destino.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 86.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Marca Destino deberá observar principios de:
 
@@ -1201,9 +1201,9 @@ VI. Cohesión promocional; y
 
 VII. Protección del posicionamiento turístico estatal.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 87.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 El Consejo deberá emitir opinión técnica y estratégica a la persona titular del Poder Ejecutivo respecto a:
 
@@ -1219,15 +1219,15 @@ V. Las acciones necesarias para fortalecer su permanencia y reconocimiento.
 
 #### Capítulo V · De los Consejos Regionales de Turismo y Centros de Distribución Turística
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 88.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Para efectos de la presente Ley, el desarrollo turístico del Estado se organizará bajo principios de regionalización, coordinación intermunicipal, sostenibilidad, competitividad y participación social.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 89.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Los Consejos Regionales fungirán como órganos honoríficos de consulta, participación, coordinación y vinculación entre los sectores público, privado, académico, social y comunitario, orientados al fortalecimiento del desarrollo turístico regional del Estado; mismos que tendrán las atribuciones siguientes:
 
@@ -1271,9 +1271,9 @@ VI. Tonalá.
 
 Estos centros fungirán como nodos estratégicos para la articulación regional, conectividad, movilidad turística, integración de servicios y fortalecimiento de las cadenas de valor del sector turístico estatal.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 91.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 La Secretaría promoverá la instalación y funcionamiento de los Consejos Regionales de Turismo, procurando una representación equilibrada de:
 
@@ -1295,19 +1295,19 @@ Los Consejos Regionales de Turismo sesionarán de manera ordinaria por lo menos 
 
 Para la integración, funcionamiento, mecanismos de coordinación y delimitación territorial de los Consejos Regionales de Turismo, se estará a lo dispuesto por el Reglamento de la presente Ley.
 
-(SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
-
 #### Capítulo VI · Se Deroga
 
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
 
 ###### Artículo 92.
 
-Se Deroga.
-
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
 
+Se Deroga.
+
 ###### Artículo 93.
+
+(SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
 
 Se Deroga.
 
@@ -1411,9 +1411,9 @@ La Secretaría, para el cumplimiento de la presente Ley, podrá realizar Visitas
 
 El personal encargado de realizar las Visitas de Verificación y Vigilancia, deberá acreditarse con documento oficial y orden por escrito, debidamente fundada y motivada, en la que deberán precisarse la fecha, lugar o zona, comunidad, domicilio y ubicación precisa de los Prestadores de Servicios Turísticos que habrán de verificarse, el objeto de la visita, aspectos a verificar, nombre y firma de la autoridad competente que emite la orden, y el nombre del Verificador Turístico.
 
-*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
-
 ###### Artículo 109.
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 Las visitas de verificación y vigilancia podrán ser realizadas por el personal que designe la Secretaría, con el propósito de supervisar, orientar y fomentar el cumplimiento de las disposiciones establecidas en la presente Ley y su reglamento.
 
@@ -1527,8 +1527,6 @@ Quedará bajo responsabilidad del recurrente la presentación de testigos, dict�
 
 Las resoluciones que pongan fin al recurso administrativo podrán ser impugnadas en los términos del Libro Segundo de la Ley de Procedimientos Administrativos para el Estado de Chiapas.
 
-(SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
-
 ### Título Octavo · Se Deroga.
 
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
@@ -1539,9 +1537,9 @@ Las resoluciones que pongan fin al recurso administrativo podrán ser impugnadas
 
 ###### Artículo 129.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
+
+Se Deroga
 
 #### Capítulo II · Se Deroga
 
@@ -1549,17 +1547,19 @@ Se Deroga
 
 ###### Artículo 130.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
+
+Se Deroga
 
 ###### Artículo 131.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
 
+Se Deroga
+
 ###### Artículo 132.
+
+(SE DEROGA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026)
 
 Se Deroga
 

@@ -379,9 +379,9 @@ V. Las demás acciones relacionadas con las atribuciones de la Fiscalía General
 
 El informe una vez que se haya entregado será público, y será difundido para conocimiento de la sociedad, conforme a las disposiciones constitucionales y legales aplicables. La difusión estará a cargo de la propia Fiscalía General.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Causas graves de remoción del Fiscal General
 

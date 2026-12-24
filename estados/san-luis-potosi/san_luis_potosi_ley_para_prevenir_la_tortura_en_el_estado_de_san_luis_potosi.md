@@ -21,9 +21,9 @@ congress_last_reform: '2022-09-09'
 
 La presente Ley es de orden público e interés social, y tiene por objeto la prevención de la tortura en todo el territorio del Estado de San Luis Potosí, en materia del fuero común.
 
-*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
 
 Para los efectos de la presente Ley, el delito de tortura se tipifica y sanciona en los términos que señala el artículo 329 del Código Penal del Estado de San Luis Potosí.
 
@@ -43,9 +43,9 @@ En todo lo no previsto por esta Ley, serán aplicables supletoriamente las dispo
 
 #### CAPITULO II · DE LA PREVENCION DE LA TORTURA
 
-*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
 
 Con el objeto de fomentar una cultura de prevención de la tortura, la Secretaría de Seguridad y Protección Ciudadana, la Fiscalía General del Estado, así como las direcciones de seguridad pública municipales, en el ámbito de su competencia, implementarán las acciones siguientes
 
@@ -97,9 +97,9 @@ En la implementación de la prevención de la tortura y demás acciones que deri
 
 #### CAPITULO III · DE LA REPARACION DEL DAÑO
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 El responsable por el delito de tortura estará obligado a cubrir los gastos de asesoría legal, médicos, funerarios, de rehabilitación o de cualquier otra índole, que haya erogado la víctima o sus familiares, como consecuencia del delito, en los términos de los códigos, Penal Federal, Penal del Estado; y Nacional de Procedimientos Penales; así como Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos a Penas Crueles, Inhumanos o Degradantes.
 

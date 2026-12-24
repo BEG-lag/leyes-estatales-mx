@@ -156,17 +156,17 @@ Voto: Es la manifestación de la voluntad de una o un legislador a favor, en con
 
 #### CAPÍTULO PRIMERO · DE LA CONFORMACIÓN
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Poder Legislativo del Estado se deposita en el Congreso del Estado y está integrado por representantes populares, que se denominan Diputadas y Diputados.
 
 Se integra por el número de Diputadas y Diputados, según los principios de mayoría relativa y de representación proporcional, que establece la Constitución Política del Estado.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El ejercicio de las funciones de las Diputadas y Diputados durará tres años y constituye una Legislatura, la que se identificará con el número ordinal sucesivo que le corresponda, representado gráficamente en número romano. El año legislativo se computará del uno de septiembre al treinta y uno de agosto siguiente.
 
@@ -204,17 +204,17 @@ DECRETO No. 706
 
 III. Cuando por causas especiales de alguna enfermedad epidémica o pandemia, la autoridad sanitaria disponga, de manera estricta, medidas colectivas para prevenir contagios, incluidos el aislamiento de personas y el distanciamiento físico entre estas, previa aprobación de la mayoría calificada del Pleno, se podrán realizar sesiones de manera virtual para desahogar los asuntos correspondientes. En los periodos de receso, la Conferencia acordará lo conducente.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Ninguna autoridad podrá ejecutar mandamiento judicial o administrativo sobre los bienes destinados al servicio del Congreso del Estado, ni sobre la persona o bienes de las Diputadas y Diputados en el interior de las instalaciones del Palacio Legislativo, salvo los relativos a pensión alimenticia.
 
 #### CAPÍTULO TERCERO · DEL REGISTRO DE LOS DIPUTADOS ELECTOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El registro de las Diputadas y Diputados Electos se hará ante la Comisión Permanente, en funciones de Comisión de Instalación, por conducto de la Secretaría de Servicios Parlamentarios del Congreso del Estado, mediante la presentación y entrega de los originales o copias certificadas de sus Constancias de Mayoría y Validez de la Elección o de asignación por el Principio de Representación Proporcional, según sea el caso; además, se deberán acompañar o exhibir, original o copia certificada de los siguientes documentos:
 
@@ -228,9 +228,9 @@ IV. Currículum Vitae y resumen autorizado para su publicación en el portal de 
 
 V. En su caso, las notificaciones de las sentencias inatacables del Órgano Jurisdiccional Electoral.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Secretaría Parlamentaria del Congreso del Estado hará el inventario de las constancias de mayoría y validez que acrediten a las Diputadas y Diputados electos por el principio de mayoría relativa y de las Constancias de Asignación Proporcional, expedidas en los términos de la Ley de la materia; así como de las notificaciones de las sentencias inatacables del Órgano Jurisdiccional Electoral sobre los comicios de Diputaciones.
 
@@ -248,17 +248,17 @@ La nueva Legislatura se instalará en sesión solemne, el día uno de septiembre
 
 A la sesión solemne de instalación deberán acudir las personas titulares de los Poderes Ejecutivo y Judicial del Estado. La persona titular del titular del Poder Ejecutivo se sentará a la derecha de la Presidenta o Presidente de la Mesa Directiva y la Magistrada o Magistrado Presidente del Tribunal Superior de Justicia del Poder Judicial del Estado, a la izquierda de la Presidenta o Presidente de la Mesa Directiva.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En la sesión de instalación de la Comisión Permanente del último periodo de receso de la Legislatura saliente, de la Presidenta o Presidente de la Mesa Directiva realizará la declaratoria siguiente: “…se declara instalada la Comisión Permanente en Comisión de Instalación de la (número ordinal que corresponde a la Legislatura entrante) Legislatura del Congreso del Estado.”
 
 Lo anterior, sin perjuicio de que siga realizando, paralelamente, sus funciones Constitucionales como Comisión Permanente.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Congreso del Estado para los efectos de notificaciones y comunicados respecto a los procedimientos en trámite, de Diputadas y Diputados electos comunicará al Instituto Electoral y de Participación Ciudadana y al Tribunal Electoral del Estado la declaratoria de la instalación de la Comisión Permanente en funciones de Comisión de Instalación.
 
@@ -290,9 +290,9 @@ Para los efectos de la presente fracción, la Comisión de Instalación cuidará
 
 VII. Dar cumplimiento, en lo que corresponda, al procedimiento de instalación.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para la sesión de instalación de la Legislatura entrante, convocada para el día uno de septiembre del año de la renovación, se procederá conforme a los siguientes preceptos:
 
@@ -330,9 +330,9 @@ VII. Las Diputadas y Diputados electos que no hubieren asistido a las sesiones d
 
 En caso de que las Diputadas y Diputados electos y formalmente convocados, sin que haya mediado justificación previamente calificada por la Presidenta o Presidente de la Mesa, no se presentarán a rendir la protesta constitucional en las fechas convocadas, la Presidenta o Presidente de la Mesa procederá en los términos del artículo 47 de la Constitución Política del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Los acuerdos y resoluciones del Congreso del Estado, en que hubiesen participado Diputadas y Diputados cuya elección anulen las autoridades electorales con posterioridad, tendrán plena validez.
 
@@ -348,9 +348,9 @@ La inmunidad constitucional iniciará una vez que se rinda la protesta constituc
 
 Las Diputadas y Diputados son inviolables por las opiniones que manifiesten en el desempeño de sus cargos y jamás podrán ser reconvenidos o enjuiciados por ellas ni por el sentido de sus votos y no podrá exigírseles responsabilidad legal alguna.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados son responsables por los delitos que cometan durante el tiempo de su encargo y por las acciones, omisiones, faltas e infracciones en que incurran en el ejercicio de ese mismo cargo; no podrán ser detenidos ni ejercitarse en su contra la acción penal hasta que, seguido el procedimiento constitucional, se decida la separación del cargo y la sujeción a la acción de los tribunales comunes.
 
@@ -358,23 +358,23 @@ En demandas del orden civil, mercantil y laboral, las Diputadas y Diputados no g
 
 En los casos de faltas e infracciones de orden administrativo en que incurran las Diputadas y Diputados durante el ejercicio del cargo, les serán aplicables los requisitos, trámites y procedimientos establecidos en la legislación respectiva.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Una vez conocida la detención de una Diputada o Diputado o cualquier otra actuación de autoridad judicial o administrativa que obstaculice o impida el desempeño del cargo, la Presidenta o Presidente de la Mesa Directiva realizará de inmediato las acciones necesarias tendientes a salvaguardar la inmunidad constitucional, así como la integración y buen funcionamiento del Congreso del Estado.
 
 #### CAPÍTULO SEXTO · DE LOS DERECHOS, PRERROGATIVAS Y OBLIGACIONES DE LOS DIPUTADOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados tendrán la misma categoría e iguales derechos, obligaciones y prerrogativas, sin importar su filiación política o sistema de elección.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Son derechos y prerrogativas de las Diputadas y Diputados:
 
@@ -422,17 +422,17 @@ DECRETO No. 706
 
 En términos del Artículo 4o. de la Constitución General, las Diputadas y los Diputados participarán en la integración de los órganos del Congreso del Estado bajo el principio de igualdad. Al efecto, los órganos responsables y los Grupos y Representaciones Parlamentarias observarán que las propuestas para la integración de las instancias de trabajo legislativo y parlamentario se realicen atendiendo al principio de paridad de género y la representatividad de los Grupos y Representaciones Parlamentarias.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados recibirán periódicamente la dieta y remuneraciones que se aprueben en el presupuesto correspondiente y que les permitan desempeñar con eficiencia y dignidad el cargo para el que fueron electos. La dieta y las demás prestaciones a las que tengan derecho, serán iguales para todas las Diputadas y Diputados.
 
 Las dietas serán personales y sólo podrán ser objeto de descuento por Secretaría Financiera, previa autorización de la Presidenta o Presidente de la Mesa Directiva o instrucción de la Junta de Coordinación Política o por mandato judicial, tendiente al cumplimiento coactivo de obligaciones personales, en términos de Ley
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Son obligaciones de las Diputadas y Diputados:
 
@@ -490,23 +490,23 @@ XVII. Las demás que establezcan la Constitución Política General, la Constitu
 
 En el ámbito de sus atribuciones, cada Diputada y Diputado será gestor y promotor del pueblo y auxiliará a sus representados en sus demandas sociales y en los asuntos de interés general, a fin de lograr su oportuna solución.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Los derechos y obligaciones de las Diputadas y Diputados sólo podrán suspenderse por causa grave calificada por el Pleno del Congreso del Estado, previo el procedimiento legal respectivo, en el que se respeten sus derechos de audiencia, de legalidad y de debido proceso.
 
 #### CAPÍTULO SÉPTIMO · DEL RÉGIMEN DE RESPONSABILIDADES DE LOS DIPUTADOS Y LA DISCIPLINA PARLAMENTARIA
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En el desempeño de su cargo las Diputadas y Diputados serán sujetos de las responsabilidades de orden político, penal, administrativo y de la disciplina parlamentaria en los términos que establecen la Constitución General, la Constitución Política del Estado, la Ley de Responsabilidades de los Servidores Públicos del Estado y de los Municipios de Guerrero, la Ley de Transparencia y Acceso a la Información Pública del Estado de Guerrero, el Código Penal del Estado de Guerrero, esta Ley Orgánica y su Reglamento y demás disposiciones aplicables vigentes.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las sanciones consistentes en la destitución o inhabilitación de una o un Diputado o la separación de su cargo, se determinarán y aplicarán conforme a los procedimientos señalados en los artículos 52, 195, 196 y 197 de la Constitución Política del Estado.
 
@@ -518,9 +518,9 @@ Los Grupos y Representaciones Parlamentarias, tratándose de faltas administrati
 
 Las faltas administrativas en que incurran las demás personas servidoras públicas del Congreso, serán sancionadas por el Órgano Interno de Control, conforme a los procedimientos establecidos al efecto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las sanciones disciplinarias a las que pueden hacerse acreedores las Diputadas y Diputados, son:
 
@@ -536,9 +536,9 @@ IV. Suspensión del cargo.
 
 La Diputada o Diputado contra quien se inicie un proceso disciplinario tendrá derecho de audiencia y se sujetará al procedimiento establecido en el Reglamento de esta Ley Orgánica; excepción hecha de la amonestación pública, la que será impuesta al momento de la infracción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados serán amonestados públicamente por la Presidenta o Presidente de la Mesa Directiva, dejando constancia de ello en el acta de la sesión correspondiente y en el Diario de los Debates, cuando:
 
@@ -548,9 +548,9 @@ II.- Hagan uso indebido de la tribuna.
 
 Acumuladas tres amonestaciones, procederá la suspensión del cargo por quince días.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La dieta de las Diputadas y Diputados será disminuida de uno a treinta días, cuando se den las siguientes hipótesis:
 
@@ -568,9 +568,9 @@ Cuando la falta se haya calificado como justificada, quedará asentada en esos t
 
 Cuando una Diputada o Diputado falte a más de siete sesiones consecutivas del Pleno o de la Comisión Permanente, sin causa justificada, se iniciará el procedimiento respectivo para determinar si la ausencia es definitiva, y, de ser así, se llamará de manera inmediata a su suplente para culminar el periodo constitucional.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para los efectos del artículo anterior, se considera falta justificada de una Diputada o Diputado:
 
@@ -596,17 +596,17 @@ El incumplimiento de lo dispuesto en la fracción X del artículo 26 de la prese
 
 La licencia es la anuencia que otorga el Congreso, o en su caso la Comisión Permanente, a la decisión de las Diputadas y Diputados de separarse temporalmente del ejercicio de su cargo.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para obtener licencia, las Diputadas y Diputados presentarán ante el Presidente solicitud por escrito, con firma autógrafa y con señalamiento de la causa. Dicha solicitud será resuelta por el Pleno en la sesión inmediata.
 
 Durante el tiempo de la licencia, conforme al Artículo 47, fracción IV, de la Constitución Política del Estado, las Diputadas y Diputados estarán suspendidos temporalmente de su inmunidad constitucional y cesarán en el ejercicio de sus funciones representativas y no gozarán, por tanto, de los derechos inherentes al cargo, tampoco de las obligaciones y garantías.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados tendrán derecho a solicitar y, en su caso, obtener licencia del Pleno por las siguientes causas:
 
@@ -624,9 +624,9 @@ V. Otras diversas a las señaladas en las fracciones anteriores.
 
 Conforme a las solicitudes presentadas, el Pleno decidirá el otorgamiento de las licencias tomando en consideración la debida integración del Congreso.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Aprobada la licencia, la Presidenta o Presidente de la Mesa Directiva llamará de manera inmediata al suplente para que asuma el ejercicio del cargo Diputada o Diputado. Una vez que rinda la protesta constitucional, entrará en funciones hasta en tanto la o el propietario se encuentre en posibilidad de reasumir el cargo.
 
@@ -634,9 +634,9 @@ Para reincorporarse al ejercicio de las actividades legislativas, la Diputada o 
 
 ##### SECCIÓN II · DE LAS SUPLENCIAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La suplencia en el ejercicio del cargo de Diputada o Diputado se hará efectiva cuando el propietario:
 
@@ -654,17 +654,17 @@ VI. Opte por el ejercicio de otro cargo de elección popular.
 
 ##### SECCIÓN III · DE LAS VACANTES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La vacante en el cargo de Diputada o Diputado se concretará con la declaración que haga la Presidenta o Presidente de la Mesa Directiva por la ausencia definitiva de la Diputada o Diputado propietario y suplente.
 
 Las vacantes de cualquier Diputada o Diputado se cubrirán conforme a lo dispuesto por el Artículo 47 de la Constitución Política del Estado, respetando en todo momento la paridad de género en el cargo a ocupar. Si la vacante se presenta respecto de la fórmula completa que corresponda al principio de representación proporcional, ésta se cubrirá por aquella fórmula de candidatas o candidatos del mismo partido y del mismo género que siga en el orden consecutivo de la lista respectiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La vacante de Diputada o Diputado a que se refiere el Artículo anterior, se originará por las siguientes causas:
 
@@ -704,23 +704,23 @@ La Comisión Permanente sesionará durante los periodos de receso, en los que po
 
 La convocatoria para celebrar periodo de sesiones extraordinarias, además de fijar la fecha de inicio del período, deberá señalar el o los asuntos que en el mismo se tratarán, no pudiendo agregar otros con posterioridad, ni durante el desarrollo del periodo.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El día de la instalación de los períodos ordinarios de Sesiones se reunirán las Diputadas y Diputados a la hora señalada para la apertura de los mismos, a cuyo acto se podrá invitar a la Persona Titular del Poder Ejecutivo del Estado y a la Presidenta o Presidente del Tribunal Superior de Justicia.
 
 Una vez que las Diputadas y Diputados y personas invitadas hayan tomado sus respectivos lugares, la Presidenta o Presidente del Congreso, hará la siguiente declaración: "La (número ordinal sucesivo que le corresponda) Legislatura al Honorable Congreso del Estado Libre y Soberano de Guerrero, hoy, siendo las \_\_\_\_\_\_ horas con \_\_\_\_\_\_ minutos del (día, mes y año), declara formalmente instalado y da por iniciados los trabajos del (primero o segundo) período ordinario de Sesiones, correspondiente al (primero, segundo o tercer) año de su ejercicio constitucional".
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Si el período que se abra o clausure es de sesiones ordinarias o extraordinarias, la Presidenta o Presidente hará la declaratoria expresa en ese sentido.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La apertura y clausura de los períodos de sesiones, se comunicarán a la Persona Titular del Poder Ejecutivo del Estado, a la Presidencia del Tribunal Superior de Justicia, a los Ayuntamientos del Estado; al Poder Ejecutivo Federal, por conducto de la Secretaría de Gobernación; a los Poderes Legislativo y Judicial de la Federación, y a las Legislaturas de las Entidades Federativas.
 
@@ -732,17 +732,17 @@ A las Sesiones que no tengan el carácter de secretas, podrá acudir el público
 
 No se permitirá el acceso a quienes se encuentren en estado de ebriedad, bajo los efectos de alguna droga o porten armas.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las personas asistentes al Recinto Oficial observarán el mayor respeto, silencio y compostura; por ningún motivo podrán tomar parte en las deliberaciones, ni interrumpir los trabajos parlamentarios y legislativos del Congreso del Estado, ni realizar manifestaciones de ningún género.
 
 La infracción a lo dispuesto en el párrafo anterior, será sancionada por la Presidenta o Presidente de la Mesa, ordenando abandonar el salón a o las personas responsables; si la conducta observada pudiera constituir la comisión de algún delito, mandará detener a quien o quienes la cometan y, bajo la custodia correspondiente, se pondrán a disposición de la autoridad competente.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Si las disposiciones ordenadas por la Presidenta o Presidente de la Mesa no bastaran para contener el desorden en el Recinto Oficial, de inmediato levantará la sesión y podrá continuarla en secreto en espacio alterno.
 
@@ -756,15 +756,15 @@ Cuando sin mediar autorización se hiciere presente la fuerza pública, la Presi
 
 Ninguna persona o autoridad, interna o externa, tendrá acceso o permanecerá en las instalaciones del Recinto cuando porte arma blanca o de fuego; salvo los casos que autoricen conjuntamente, las Presidentas y/o Presidentes de la Mesa y de la Junta de Coordinación Política.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Cuando asistan a las Sesiones del Congreso del Estado invitadas e invitados especiales, Senadoras, Senadores, Diputadas y Diputados Federales o personas servidoras públicas de los poderes Ejecutivo o Judicial de la Federación o del Estado, ocuparán el lugar que les asigne la Mesa Directiva.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El uso de la tribuna del Congreso del Estado corresponderá exclusivamente a las Diputadas y Diputados, las personas servidoras públicas, las y los invitados especiales y quienes deban intervenir conforme a la Ley, en los términos que señala el presente ordenamiento, su Reglamento y las demás disposiciones aplicables.
 
@@ -838,15 +838,15 @@ El Proyecto de orden del día de cada sesión se hará del conocimiento de las D
 
 Abierta la sesión, se someterá a consideración la propuesta de Orden del Día acordada en la Conferencia.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Si por falta de quórum no pudiera iniciarse una sesión una hora después de la señalada, la Presidenta o Presidente de la Mesa Directiva ordenará se pase lista a las Diputadas y Diputados presentes y se giren comunicaciones a los ausentes, previniéndoles para que acudan a la sesión. Si realizado nuevamente el pase de lista no hubiere quórum se disolverá la reunión y la Presidenta o Presidente de la Mesa Directiva convocará para otra fecha. Lo anterior, sin perjuicio de la sanción a que se hagan acreedores los ausentes
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Mientras la Secretaria o Secretario de la Mesa Directiva esté dando cuenta de los asuntos, la otra o el otro anotarán en los expedientes los trámites que sobre los mismos recaigan.
 
@@ -854,21 +854,21 @@ Mientras la Secretaria o Secretario de la Mesa Directiva esté dando cuenta de l
 
 Cuando el Congreso del Estado se reúna en períodos de Sesiones extraordinarias, se ocupará exclusivamente del asunto o asuntos contenidos en la convocatoria y orden del día aprobadas para tal efecto.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Congreso del Estado se erigirá en Gran Jurado cuando se ocupe de los asuntos a que se refiere el Artículo 195 de la Constitución Política Local. En la apertura de la sesión correspondiente, la Presidenta o Presidente de la Mesa Directiva hará la declaratoria en ese sentido.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En la sesión de clausura del período ordinario de Sesiones, después de aprobada el acta de la sesión anterior, se dará cuenta de los asuntos que hubiere en cartera y se resolverán los que hayan sido dictaminados o se declaren de urgente y obvia resolución. Los demás se turnarán a la Comisión o Comité que correspondan, para su estudio o dictamen. La Presidenta o Presidente del Congreso del Estado rendirá el informe sobre los trabajos realizados en el período que se clausura.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En la primera quincena de octubre de cada año y en la primera de julio del último año de su ejercicio constitucional, la Persona Titular del Poder Ejecutivo del Estado enviará al Congreso del Estado su informe anual sobre el estado que guarda la administración.
 
@@ -890,9 +890,9 @@ En el supuesto señalado en el numeral 2 del artículo 73 de la Constitución Po
 
 #### CAPÍTULO DÉCIMO SEGUNDO · DE LA ASISTENCIA Y EL QUÓRUM
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y los Diputados registrarán su asistencia a cada sesión a través del sistema electrónico; si no es posible la operación del mismo, la Secretaria o Secretario de la Mesa Directiva procederá al pase de lista o al registro de firmas.
 
@@ -904,9 +904,9 @@ La Presidenta o Presidente de la Mesa Directiva ordenará hacer avisos cinco min
 
 Los avisos a que se refiere el párrafo anterior deberán ser perceptibles en el edificio donde se ubica el salón de Sesiones.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La sesión iniciará una vez que se declare el quórum, el cual se constituirá con la asistencia de la mitad más una o uno de los integrantes del Congreso.
 
@@ -916,17 +916,17 @@ Si durante el desarrollo de una sesión alguna Diputada o Diputado reclamara el 
 
 Los asuntos que queden pendientes en una sesión así concluida, se integrarán en el Orden del Día de la siguiente sesión.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Se considerará inasistencia a una sesión cuando la Diputada o Diputado no registre su asistencia conforme a lo señalado en el artículo 62 de esta Ley. Asimismo, si no se encontrare presente durante las votaciones nominales.
 
 En cualquiera de los supuestos anteriores, si la Diputada o Diputado se incorpora con posterioridad al inicio de la sesión podrá participar en ella.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados dispondrán de tres días hábiles a partir del siguiente cuando se produzca la inasistencia para, en su caso, remitir a la o el Presidente de la Mesa Directiva la correspondiente solicitud de justificación, con los medios que la acrediten.
 
@@ -934,15 +934,15 @@ En ningún caso la Presidenta o Presidente de la Mesa Directiva justificará má
 
 Para los periodos de Sesiones extraordinarias la Presidenta o Presidente establecerá y validará el número de inasistencias justificables.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El control de la asistencia estará a cargo de las y los Secretarios de la Mesa Directiva, con el auxilio de los Órganos competentes de apoyo técnico. En todo caso, la Presidenta o Presidente de la Mesa Directiva comunicará a la Secretaría las inasistencias justificadas.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Al finalizar cada sesión, la Secretaría o Secretario de la Mesa Directiva elaborará un registro con lo siguiente:
 
@@ -952,9 +952,9 @@ II. Los nombres de las Diputadas y Diputados que se encuentran en los supuestos 
 
 III. Los nombres de quienes previamente justificaron su inasistencia u obtuvieron permiso de la Presidenta o Presidente de la Mesa Directiva.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Secretaría o Secretario de la Mesa Directiva firmará el registro referido en el artículo anterior. Dicho registro se incorporará al acta de la sesión, con la mención de que las Diputadas y Diputados que no asistieron contarán, en su caso, con el plazo establecido en el artículo 65 de esta Ley Orgánica, para remitir su solicitud de justificación.
 
@@ -970,23 +970,23 @@ Transcurrido el plazo previsto para la remisión de la justificación de inasist
 
 La Secretaría entregará el reporte a la Mesa Directiva, para que la Presidenta o Presidente ordene su publicación en la Gaceta y en la página de Internet del Congreso.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Dentro de los veinte días hábiles siguientes a la clausura de cada período de sesiones, la Secretaría o Secretario formulará un informe final de las inasistencias sin justificar, el cual se publicará en la Gaceta y en la página de Internet del Congreso.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Mesa Directiva ordenará el descuento en la dieta correspondiente de quien no haya justificado su inasistencia, lo que no será materia de deliberación ni votación en el Pleno.
 
 #### CAPÍTULO DÉCIMO TERCERO · ORDEN DEL DÍA
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Proyecto de Orden del Día de una sesión es el listado formulado por la Conferencia con los asuntos que se presenten para el conocimiento, trámite o resolución del Pleno. El Pleno por el voto de la mayoría absoluta de las Diputadas y Diputados presentes aprobará el Proyecto de Orden del Día que le someta a consideración la Presidenta o Presidente de la Mesa Directiva.
 
@@ -1064,9 +1064,9 @@ En el Orden del Día se distinguirán los asuntos que deban ser votados de aquel
 
 En casos justificados, previamente a la sesión o durante la misma, la Mesa Directiva podrá modificar la prelación en el desahogo de apartados o asuntos incluidos en el Orden del Día.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La solicitud para incluir un asunto en el Proyecto de Orden del Día se remitirá a la Presidenta o Presidente, con la indicación de la Diputada, Diputado, Diputadas y Diputados que lo promuevan, observando los siguientes requisitos:
 
@@ -1092,9 +1092,9 @@ Previo a la aprobación del Orden del Día, los Grupos y Representaciones Parlam
 
 #### CAPÍTULO DÉCIMO CUARTO · DEL USO DE LA PALABRA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados harán uso de la palabra en tribuna, previa autorización de la Presidenta o Presidente, de acuerdo con el Orden del Día, para los siguientes efectos y sujetándose a los tiempos que para cada caso se indica:
 
@@ -1128,9 +1128,9 @@ X.- Intervenciones en agenda política, hasta por quince minutos, y
 
 XI.- Conmemoración de efemérides, hasta por diez minutos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 79 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las y los Diputados harán uso de la palabra desde su curul, previa autorización de la Presidenta o Presidente de la Mesa Directiva, por un tiempo máximo de tres minutos, en los siguientes casos:
 
@@ -1160,17 +1160,17 @@ Si durante su intervención una Diputada o Diputado presentara al Pleno cualquie
 
 DECRETO 262 Las Diputadas y Diputados que pertenezcan a una comunidad indígena, podrán hacer uso de la palabra en Tribuna en su lengua originaria cuando presenten alguna iniciativa de ley o de Decreto, para lo cual previamente lo harán saber a la Mesa Directiva, a fin de que ésta tome las previsiones correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados podrán solicitar a la Presidenta o Presidente que les permita hacer a la o el orador preguntas relacionadas con el asunto de que se trata. Si la Presidenta o Presidente admite la solicitud y la o el orador acepta la pregunta, se desahogarán en los tiempos reglamentarios.
 
 La respuesta a una pregunta no dará lugar a réplica.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En el desarrollo del debate se concederá la palabra a una Diputada o Diputado cuando se le aluda de manera personal. Para estos efectos el solicitante intervendrá inmediatamente después de la o el orador.
 
@@ -1180,27 +1180,27 @@ En el caso de alusiones personales, deberán haberse hecho de manera nominal o d
 
 La rectificación de hechos se limitará exclusivamente a enunciar los que, habiendo sido referidos, se estimen incorrectos y a exponer clara y concisamente las razones que se tengan para ello.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las observaciones al Orden del Día las formularán las Diputadas y Diputados y la Presidenta o Presidente de la Mesa Directiva las atenderá en lo conducente.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las precisiones al acta de la sesión anterior las harán las Diputadas y Diputados previo a que se someta a votación el Proyecto correspondiente, señalando, de forma breve y directa, las modificaciones que se sugieren o las incorrecciones observadas. En su caso, la Presidenta o Presidente de la Mesa Directiva ordenará a la Secretaria o Secretario hacer las modificaciones conducentes.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La solicitud de una Diputada o Diputado para aclaración de procedimiento, rectificación o ampliación de turno, en su caso, será atendida por la Presidenta o Presidente de la Mesa Directiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En el uso de la palabra, una Diputada o un Diputado sólo podrá ser interrumpido por la Presidenta o Presidente en los siguientes casos:
 
@@ -1220,23 +1220,23 @@ VI.- Ante la formulación de alguna moción, y,
 
 VII.- Para llamar al orden al Pleno, a alguna o alguno de sus integrantes, al personal de apoyo o al público asistente al salón de sesiones.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En el uso de la palabra la Diputada o Diputado se dirigirá al Pleno; por tanto, quedarán prohibidos los diálogos.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Diputada o Diputado que no se encuentre en el salón de Sesiones cuando sea su turno en el uso de la palabra, se le otorgará al final de la lista de oradoras y oradores en el apartado que corresponda del Orden del Día.
 
 En el supuesto de que la Diputada o Diputado no esté presente al finalizar la lista de oradoras y oradores, se considerará que declina su participación.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados en el uso de la palabra se abstendrán de proferir ofensas o injurias
 
@@ -1258,17 +1258,17 @@ Ningún asunto será objeto de debate en el Pleno sin la previa publicación en 
 
 No serán objeto de debate los asuntos meramente informativos, ni los que se turnen a Comisiones, salvo que por acuerdo del Pleno se les dispense de dicho trámite por considerarse de urgente resolución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El número y el orden de participaciones en la discusión, los establecerá la Presidenta o Presidente de la Mesa Directiva conforme a esta Ley y su Reglamento.
 
 En los debates que por su trascendencia así lo ameriten, el Pleno, a propuesta de la Mesa Directiva, podrá determinar que se desarrollen bajo acuerdo especial que los regule en cuanto a número, orden y duración de las intervenciones.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Previo al desahogo del Orden del Día, para los asuntos que requieran discusión, la Presidenta o Presidente de la Mesa Directiva, en acuerdo con los Grupos y Representaciones parlamentarias, elaborará la lista de oradores con las Diputadas y Diputados que intervengan y el sentido en que lo harán.
 
@@ -1290,9 +1290,9 @@ En los asuntos en que sólo se registren oradoras y oradores en contra, podrá i
 
 De no registrarse oradoras y oradores o de considerarse suficientemente discutido el asunto, se someterá de inmediato a votación cuando así proceda
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La o el Presidente de la Mesa Directiva, tomando en consideración el desarrollo del debate, informará sobre la lista de oradoras y oradores pendientes en el uso de la palabra y anunciará que al agotarse dicha lista se preguntará al Pleno si el asunto se considera suficientemente discutido.
 
@@ -1326,9 +1326,9 @@ La votación del Pleno es el conjunto de sufragios emitidos por las Diputadas y 
 
 El voto se emitirá a favor, en contra o en abstención. Para aprobar o desechar el asunto de que se trate sólo contarán los votos emitidos a favor o en contra.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las decisiones en el Pleno se adoptarán por mayoría absoluta o por mayorías calificadas o especiales, sea de la totalidad de los integrantes del Congreso del Estado o de las Diputadas y Diputados presentes, según lo dispongan la Constitución Política del Estado, esta Ley Orgánica, su Reglamento y demás disposiciones aplicables.
 
@@ -1346,9 +1346,9 @@ Se someterán a votación los siguientes asuntos: los previamente dictaminados y
 
 El Pleno por el voto de las dos terceras partes de las Diputadas y diputados presentes, podrá, por urgente u obvia resolución, dispensar la publicación en la Gaceta o, en su caso, la lectura de Dictámenes o Proyectos, a propuesta justificada de la Presidenta o Presidente de la Mesa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Antes de cada votación, la Presidenta o Presidente explicará el objeto de la misma al Pleno
 
@@ -1368,9 +1368,9 @@ II. Será económica cuando se pongan de pie o levanten la mano para expresar el
 
 III. Será por cédula cuando se elijan personas a través de una papeleta que se deposita en una urna, por regla general, salvo los casos que la Junta de Coordinación apruebe se vote de una forma distinta, así como las excepciones que se indican en esta Ley Orgánica y su Reglamento.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La votación nominal se realizará a través del Sistema Electrónico o, en su caso, en voz alta por cada Diputada y Diputado.
 
@@ -1396,15 +1396,15 @@ Se votarán nominalmente los Dictámenes de las Comisiones con los Proyectos de 
 
 Se votarán también en forma nominal cuando así lo acuerde la Mesa Directiva; lo solicite una Diputada o Diputado; o bien, cuando se haya realizado previamente una votación económica y quedarán dudas de su resultado.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Mesa Directiva podrá someter a consideración del Pleno que la discusión o votación en lo general de Dictámenes o Proyectos se realice de manera conjunta y en un solo momento, cuando los ordenamientos o su articulado aborden materias similares.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La votación por cédula se realizará conforme al siguiente procedimiento:
 
@@ -1418,9 +1418,9 @@ IV.- Concluido lo anterior, las y los Secretarios extraerán las cédulas de la 
 
 V.- La Secretaria o Secretario informará el resultado a la Presidenta o Presidente de la Mesa Directiva, quien lo dará a conocer al Pleno, hará la declaratoria formal y ordenará el trámite que proceda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Si el resultado fuera un empate en una votación, se decretará un breve receso para lograr los entendimientos necesarios y se volverá a someter a votación el asunto; si por segunda ocasión existe el empate, el asunto se discutirá y votará nuevamente en la sesión siguiente. Si subsiste el empate a la Presidenta o Presidente de la Mesa Directiva tendrá voto de calidad.
 
@@ -1428,9 +1428,9 @@ Cuando la Constitución Política del Estado o alguna Ley establezcan una mayor�
 
 #### CAPÍTULO DÉCIMO SÉPTIMO · DE LAS MOCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las mociones son propuestas a la Presidenta o Presidente de la Mesa formuladas por las Diputadas y Diputados para plantear una cuestión específica relacionada con el desarrollo de la sesión en general, o con la discusión de un asunto en lo particular.
 
@@ -1450,9 +1450,9 @@ V.- De remoción.
 
 La moción de orden será resuelta por la Presidenta o Presidente de la Mesa Directiva. La suspensiva, la de urgente resolución, la de procedimiento y la de remoción se someterán, de ser el caso, al voto del Pleno.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La moción de orden tiene como objetivo que las sesiones del Congreso del Estado se realicen con apego a las normas que las regulan.
 
@@ -1508,9 +1508,9 @@ La moción de urgente resolución la planteará alguna Diputada o Diputado a la 
 
 Al presentar una moción de urgente resolución, su autora o autor necesariamente deberá explicar sucintamente las consideraciones que motivan y justifiquen su solicitud
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La moción de urgente resolución se desahogará antes de que la Presidenta o Presidente dicte el trámite u otorgue el turno correspondiente.
 
@@ -1522,9 +1522,9 @@ De aprobarse la moción, la Presidenta o Presidente de la Mesa Directiva pondrá
 
 En una sesión no se admitirá más de una moción de urgente resolución sobre el mismo asunto.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La moción de procedimiento tiene como propósito reclamar las resoluciones de la Presidenta o Presidente de la Mesa Directiva que se aparten de la normatividad aplicable o para proponer el trámite que deba darse a un asunto o asuntos determinados. Para ello se consultará el voto del Pleno, conforme a lo siguiente:
 
@@ -1536,19 +1536,19 @@ III.- Se formará una lista hasta con dos oradoras u oradores a favor y dos en c
 
 IV.- Concluidas las intervenciones se consultará al Pleno si es de aprobarse o no la moción, a fin de proceder en consecuencia.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La moción para solicitar la remoción de una o un integrante de la Mesa se desahogará en los términos previstos en esta Ley Orgánica y su Reglamento.
 
-(SE REFORMA LA DENOMINACIÓN DE ESTE TÍTULO, P.O. EDICIÓN No. 26 DE FECHA MARTES 31 DE MARZO DE 2020)
-
 ### TÍTULO TERCERO · DE LA COMPETENCIA DEL CONGRESO DEL ESTADO
 
-(SE REFORMA CAPÍTULO, P.O. EDICIÓN No. 26 MARTES 31 DE MARZO DE 2020)
+(SE REFORMA LA DENOMINACIÓN DE ESTE TÍTULO, P.O. EDICIÓN No. 26 DE FECHA MARTES 31 DE MARZO DE 2020)
 
 #### CAPÍTULO PRIMERO · DE LAS ATRIBUCIONES
+
+(SE REFORMA CAPÍTULO, P.O. EDICIÓN No. 26 MARTES 31 DE MARZO DE 2020)
 
 ###### ARTÍCULO 116.
 
@@ -1628,23 +1628,23 @@ XVIII. Expedir las leyes que rijan las relaciones laborales del Estado y de los 
 
 XIX. Expedir las leyes que sean necesarias para hacer efectivas las facultades anteriores.
 
-*ADICIONADO CAPÍTULO CON SUS RESPECTIVAS SECCIONES Y ARTÍCULOS, P.O. EDICIÓN No. 26 MARTES 31 DE MARZO DE 2020*
-
 #### CAPÍTULO SEGUNDO · DE LA DESIGNACIÓN DE LOS TITULARES DE LOS ÓRGANOS INTERNOS DE CONTROL DE LOS ÓRGANOS CONSTITUCIONALES AUTÓNOMOS.
+
+*ADICIONADO CAPÍTULO CON SUS RESPECTIVAS SECCIONES Y ARTÍCULOS, P.O. EDICIÓN No. 26 MARTES 31 DE MARZO DE 2020*
 
 ##### SECCIÓN PRIMERA · DE SU NATURALEZA CONSTITUCIONAL
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 116 BIS.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Conforme a lo previsto en la fracción XLIV, del artículo 61, de la Constitución Política del Estado Libre y Soberano de Guerrero, corresponde al Congreso del Estado designar, por el voto de las dos terceras partes de sus integrantes presentes a las personas titulares de los órganos autónomos contemplados en el Título Octavo de la Constitución Política del Estado Libre y Soberano de Guerrero, con excepción del Tribunal Electoral del Estado de Guerrero.
 
 ##### SECCIÓN SEGUNDA · DEL PROCESO PARA SU DESIGNACIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTICULO 116 TER.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La designación de las personas titulares de los Órganos Internos de Control se llevará a cabo de conformidad con el procedimiento siguiente:
 
@@ -1766,9 +1766,9 @@ Al Pleno del Congreso del Estado le corresponde tomar las decisiones que conform
 
 La Mesa Directiva es el órgano colegiado encargado de dirigir las funciones del Pleno y de la Comisión Permanente, en su caso, en las sesiones que se celebren durante su ejercicio constitucional.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Corresponde a la Mesa Directiva, bajo la autoridad de su Presidenta o Presidente, conducir las Sesiones y asegurar el debido desarrollo de los debates, discusiones y votaciones del Pleno, así como garantizar que en los trabajos legislativos prevalezca lo dispuesto en la Constitución Política del Estado y la Ley Orgánica.
 
@@ -1804,9 +1804,9 @@ Las convocatorias para la designación de las personas titulares de los Órganos
 
 ##### SECCIÓN II · DE SU INTEGRACIÓN, DURACIÓN Y ELECCIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Mesa Directiva será electa por el Pleno y ejercerá sus funciones por un año legislativo; se integrará con una Presidencia, primera y segunda Vicepresidencias, dos Secretarías propietarias y dos Secretarías suplentes.
 
@@ -1818,9 +1818,9 @@ Las diputadas y diputados coordinadores de los Grupos no podrán formar parte de
 
 Quien resulte electa Presidenta o Presidente de la Mesa Directiva, durante el año de su encargo, no podrá integrar ni presidir alguna Comisión o Comité
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 123.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Para la elección de la Mesa Directiva, los Grupos y Representaciones Parlamentarias postularán a quienes deban integrarla, cuidando que las candidatas y candidatos cuenten con experiencia en la conducción de asambleas.
 
@@ -1832,21 +1832,21 @@ DECRETO No. 706 Además de lo anterior, en la integración de la Mesa Directiva 
 
 La elección de la Mesa Directiva se llevará a cabo en la última sesión del último periodo ordinario de sesiones del correspondiente año del ejercicio constitucional y entrará en funciones en la primera sesión del Primer Periodo Ordinario del siguiente año del ejercicio constitucional.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 125.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La conformación de la Mesa Directiva se comunicará a las personas Titulares de los Poderes Ejecutivo y Judicial del Estado, a los tres Poderes de la Unión, a las Legislaturas de las Entidades Federativas y a los Ayuntamientos de la Entidad.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 126.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las faltas de la Presidenta o Presidente a la sesión, serán suplidas por la Primera o Primer Vicepresidente y las de éste por la Segunda o Segundo Vicepresidente, con todas las facultades y obligaciones correspondientes
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las faltas de las Secretarias y Secretarios propietarios serán cubiertas por sus suplentes, en caso de ausencia de éstos, se cubrirán por quienes designe el Pleno o la Comisión Permanente.
 
@@ -1854,9 +1854,9 @@ Las faltas de las Secretarias y Secretarios propietarios serán cubiertas por su
 
 Si la ausencia de la Diputada o Diputado titular fuera definitiva, se procederá con la elección del cargo, en los mismos términos que para la elección de la Mesa Directiva. La Diputada o el Diputado o Diputadas y Diputados que resulten electas y electos, lo serán solo por el periodo que resta del año legislativo correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 129.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las y los integrantes de la Mesa Directiva podrán ser removidos del cargo, con el voto de las dos terceras partes de las y los integrantes del Pleno, por alguna de las siguientes causas:
 
@@ -1876,9 +1876,9 @@ Aprobada la remoción, se elegirá para concluir el año legislativo, a la o el 
 
 ##### SECCIÓN III · DE SU PRESIDENTE
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 130.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Mesa Directiva es la Presidenta o Presidente del Congreso del Estado y expresa su unidad. Salvaguarda la inmunidad constitucional de las Diputadas y Diputados y la inviolabilidad del Recinto Oficial.
 
@@ -1886,9 +1886,9 @@ La Presidenta o Presidente al dirigir las sesiones, velará por el equilibrio en
 
 La Presidenta o Presidente de la Mesa Directiva, ante todo, hará prevalecer el interés general del Congreso del Estado por encima de los intereses particulares o de grupo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 131.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Además de las citadas en el artículo precedente, son atribuciones de la Presidenta o Presidente de la Mesa Directiva:
 
@@ -1974,9 +1974,9 @@ XXIX. Expedir conjuntamente con por lo menos una Secretaria o Secretario, los no
 
 XXX. Las demás que dispongan la Constitución Política del Estado, esta Ley Orgánica y su Reglamento; así como las que sean necesarias para el pleno ejercicio de sus facultades y atribuciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En el caso de iniciativas preferentes la Presidenta o Presidente de la Mesa Directiva tendrá las siguientes atribuciones:
 
@@ -1990,21 +1990,21 @@ IV. Emitir la declaratoria de publicidad inmediatamente después de concluido el
 
 V. Proceder en los términos establecidos en el segundo párrafo del artículo 67 de la Constitución Política del Estado, para el caso en que la Comisión o Comisiones no formulen el dictamen respectivo dentro del plazo establecido, de tal forma que sean atendidas antes de que concluya el periodo respectivo.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 133.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Conforme a la declaración de la Gobernadora o Gobernador Electo del Estado Libre y Soberano de Guerrero que hubiere hecho el Instituto Electoral y de Participación Ciudadana, corresponde a la Presidenta o Presidente de la Mesa: disponer la elaboración inmediata del Bando Solemne; darlo a conocer al Pleno en la sesión próxima inmediata; ordenar su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero; y, tomar las medidas necesarias para que se difunda en los Órganos Oficiales de los Ayuntamientos de la Entidad y se fije en las principales oficinas públicas del Estado y de los Municipios.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Mesa Directiva permanecerá sentado en su lugar, cuando haga uso de la palabra en el ejercicio de sus atribuciones, no será así cuando en el uso de sus derechos de Diputada o Diputado, presente iniciativas o proposiciones o participe en el debate; en tales casos, hará uso de la Tribuna en el turno que le corresponda, en los términos que prevea esta Ley Orgánica y su Reglamento.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 135.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las resoluciones de la Presidenta o Presidente de la Mesa Directiva podrán ser impugnadas por cualquiera de las Diputadas y Diputados, debiéndose tomar el acuerdo respectivo por mayoría de votos.
 
@@ -2012,9 +2012,9 @@ Este voto será consultado cuando alguna o algún integrante del Congreso del Es
 
 ##### SECCIÓN IV · DE SUS VICEPRESIDENTES
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 136.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Son atribuciones de las Vicepresidentas y Vicepresidentes de la Mesa Directiva:
 
@@ -2024,9 +2024,9 @@ II. Las demás previstas en la Ley Orgánica, su Reglamento y demás disposicion
 
 ##### SECCIÓN V · DE SUS SECRETARIOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Son atribuciones de las Secretarias y Secretarios de la Mesa Directiva:
 
@@ -2068,9 +2068,9 @@ XVII. Las demás que se deriven de esta Ley y los ordenamientos relativos a la a
 
 #### CAPÍTULO CUARTO · DE LA COMISIÓN PERMANENTE
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Comisión Permanente será electa por el voto de las dos terceras partes de las Diputadas y Diputados presentes en la penúltima sesión de cada período ordinario de Sesiones, misma que se integrará por las Diputadas y Diputados que formen parte de la Mesa Directiva y siete Vocales. Por cada Vocal Propietario se elegirá un suplente. En la integración de la Comisión Permanente se deberán observar los principios de proporcionalidad, paridad de género y pluralidad.
 
@@ -2080,9 +2080,9 @@ La Mesa Directiva observará, en lo conducente, las normas que rigen su actuaci�
 
 (N.DE E. en el Decreto 241, se repite el artículo 138, con otro contenido es el art,139)
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 139.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Comisión Permanente será electa por el voto de las dos terceras partes de las Diputadas y Diputados presentes en la penúltima sesión de cada período ordinario de Sesiones, misma que se integrará por las Diputadas y Diputados que formen parte de la Mesa Directiva y siete Vocales. Por cada Vocal Propietario se elegirá un suplente. En la integración de la Comisión Permanente se deberán observar los principios de proporcionalidad, paridad de género y pluralidad.
 
@@ -2090,9 +2090,9 @@ La Comisión Permanente será electa por el voto de las dos terceras partes de l
 
 La instalación e integración de la Comisión Permanente se comunicará oficialmente a los Poderes Ejecutivo y Judicial del Estado, a los tres Poderes de la Unión, a las Legislaturas de las Entidades Federativas, así como a los Ayuntamientos de la Entidad.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Comisión Permanente para celebrar sus sesiones, requerirá la presencia de la mayoría absoluta de sus miembros y sesionará, al menos, una vez en la quincena, en los días y a las horas que la Presidenta o Presidente de la Mesa indique formalmente.
 
@@ -2114,9 +2114,9 @@ III. Discutir y aprobar, en su caso, las proposiciones que presenten sus integra
 
 IV. Las demás que sean necesarias para el ejercicio de sus atribuciones.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En el último día de su ejercicio, la Comisión Permanente deberá tener formado un inventario que contenga la memoria, oficios, comunicados, turnos y demás documentos que hubiere recibido o expedido durante el receso del Pleno. La Presidenta o Presidente de la Mesa rendirá un informe al Pleno sobre ello.
 
@@ -2130,9 +2130,9 @@ La Junta de Coordinación Política es la expresión de la diversidad política 
 
 La Junta de Coordinación Política fungirá como órgano de coordinación a fin de optimizar el ejercicio de las funciones legislativas, políticas, administrativas y en general de todas aquellas que se estimen necesarias para la buena marcha del Congreso del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Junta de Coordinación Política la integrarán las Diputadas y Diputados Coordinadores de los Grupos Parlamentarios y de las Representaciones Parlamentarias, los cuales gozarán de voz y adoptarán sus decisiones por consenso, y en caso de no alcanzarlo, las Diputadas y diputados que la integran resolverán mediante el sistema de voto ponderado, conforme al cual cada integrante representará tantos votos como Diputadas y Diputados tenga su Grupo o Representación Parlamentaria.
 
@@ -2158,9 +2158,9 @@ Las reuniones de la Junta de Coordinación se realizarán en privado y podrá ce
 
 A las reuniones de la Junta concurrirá la persona titular de la Secretaría Parlamentaria, con voz pero sin voto quien, con el auxilio de la persona titular de la Secretaría Técnica, preparará los documentos necesarios para las reuniones, levantará el acta correspondiente y llevará el registro de los acuerdos que se adopten.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En caso de ausencia temporal o definitiva de la Presidenta o Presidente de la Junta de Coordinación, el Grupo Parlamentario al que pertenezca informará de inmediato, tanto a la Presidenta o Presidente de la Mesa Directiva como a la propia Junta de Coordinación, el nombre de la Diputada o Diputado que lo sustituirá, quien ocupará dicho cargo.
 
@@ -2244,9 +2244,9 @@ XX. Las demás que sean necesarias para el desempeño de sus atribuciones y obli
 
 Las convocatorias para la designación de las personas titulares de los Órganos Internos de Control que expidan la Universidad Autónoma de Guerrero y el Tribunal Electoral del Estado de Guerrero, se regirán exclusivamente de conformidad con su normatividad interna.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Junta de Coordinación Política, tendrá las siguientes obligaciones y atribuciones:
 
@@ -2326,9 +2326,9 @@ II. Auxiliar a la Presidenta o Presidente en el desempeño de sus funciones; y,
 
 III. Las demás que le señale esta Ley Orgánica o las que le encomiende la Junta de Coordinación o su Presidenta o Presidente.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 152.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Son atribuciones y obligaciones de las y los Vocales:
 
@@ -2340,9 +2340,9 @@ III. Las demás que le encomiende la Junta de Coordinación o su Presidenta o Pr
 
 #### CAPÍTULO SEXTO · DE LA CONFERENCIA PARA LA DIRECCIÓN Y PROGRAMACIÓN DE LOS TRABAJOS LEGISLATIVOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 153.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Conferencia constituye el órgano de decisión, dirección y programación de los trabajos legislativos del Congreso del Estado, con la finalidad de desarrollar ordenadamente el trabajo de la Legislatura y se integrará con las Diputadas y Diputados integrantes de la Junta de Coordinación Política y la Presidenta o Presidente de la Mesa Directiva. A sus reuniones podrán ser convocados las Presidentas y Presidentes de Comisiones o Comités o cualquier otra diputada o diputado que lo solicite, cuando exista algún asunto de su competencia.
 
@@ -2376,17 +2376,17 @@ V. Las demás que se deriven de esta Ley y de los ordenamientos relativos.
 
 #### CAPÍTULO SÉPTIMO · DE LOS GRUPOS PARLAMENTARIOS Y LAS REPRESENTACIONES PARLAMENTARIAS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados, según su afiliación de Partido, a efecto de garantizar la libre expresión de las corrientes ideológicas representadas en el Congreso del Estado, podrán constituirse en Grupos Parlamentarios o Representaciones Parlamentarias.
 
 Los Grupos Parlamentarios y las Representaciones Parlamentarias, conducirán sus actividades dentro de los cauces legales, ajustarán su conducta a los principios del Estado Democrático y respetarán la libre participación de los demás Grupos o Representaciones y los derechos de las Diputadas y Diputados.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 156.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Solo podrá haber un Grupo o Representación por cada Partido Político representado.
 
@@ -2426,17 +2426,17 @@ Hecha del conocimiento del Pleno la información citada en el párrafo anterior,
 
 No se podrán formar Grupos o Representaciones Parlamentarias después de haberse formulado la declaratoria correspondiente por parte de la Presidenta o Presidente de la Mesa Directiva. Los Grupos y Representaciones Parlamentarias que por cualquier causa dejen de tener el mínimo de integrantes que establece esta Ley Orgánica se consideran disueltos para todos los efectos legales y reglamentarios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 158.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los Grupos, las Representaciones y las Diputadas y Diputados Independientes tendrán que presentar al Pleno, sus Agendas Legislativas en los primeros treinta días de la Legislatura.
 
 Las agendas legislativas serán turnadas a la Junta de Coordinación para la elaboración del Programa Anual de Trabajo Legislativo del Congreso del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Durante el ejercicio de la Legislatura, las Coordinadoras y Coordinadores de los Grupos y Representantes Parlamentarios, según sea el caso, comunicarán a la Presidenta o Presidente de la Mesa Directiva, las modificaciones que ocurran en la integración de su Grupo o en el carácter de la Representación, mismas que deberán hacerse del conocimiento del Pleno y de la Junta de Coordinación, publicarlas en el Portal Oficial.
 
@@ -2444,9 +2444,9 @@ El escrito a través del cual se realice la comunicación de la modificación, d
 
 La comunicación y sus anexos, deberán hacerse del conocimiento del Pleno y de la Junta de Coordinación Política, ordenándose su publicación en el Portal Oficial.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 160.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Congreso del Estado, dentro de sus posibilidades presupuestarias, pondrá a disposición de cada Grupo o Representación Parlamentaria, los apoyos necesarios para su funcionamiento, atendiendo al número de Diputadas y Diputados que las integren.
 
@@ -2460,9 +2460,9 @@ El Congreso del Estado contará con las Comisiones y Comités ordinarios y espec
 
 Las Comisiones Ordinarias son Órganos constituidos por el Pleno, que a través de la elaboración de Dictámenes, informes, opiniones o resoluciones, contribuyen a que el Congreso del Estado cumpla sus atribuciones constitucionales y legales.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021)DECRETO No. 706*
-
 ###### ARTÍCULO 162.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021)DECRETO No. 706*
 
 Las Comisiones y Comités ordinarios tendrán el carácter de permanentes y sus integrantes serán designados dentro de los primeros quince días del primer año de ejercicio constitucional y podrán modificarse solo en los casos que esta Ley Orgánica y su Reglamento señalen, para ese efecto, los Grupos y Representaciones Parlamentarias presentarán a la Junta sus propuestas respectivas, en ellas se privilegiarán la experiencia y la idoneidad de cada uno de sus integrantes para el mejor aprovechamiento de sus capacidades en el trabajo legislativo. En términos de sus respectivas integraciones se observará el principio de paridad de género.
 
@@ -2478,9 +2478,9 @@ Las Comisiones y Comités, deberán sesionar por lo menos una vez al mes, y cuan
 
 Las reuniones a que se refiere el presente Artículo se deberán llevar a cabo en fecha distinta a la celebración de Sesiones del Pleno, salvo anuencia expresa de la Junta de Coordinación o de la Mesa Directiva.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 164.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Cada Comisión y Comité Ordinario se integrará por cinco Diputadas y Diputados. Al proponer la integración de las Comisiones y Comités, la Junta de Coordinación postulará a las Diputadas y Diputados que asumirán la Presidencia, la Secretaría y las Vocalías, procurando que en su integración se refleje la proporcionalidad y pluralidad de los Grupos y Representaciones Parlamentarias en el Congreso del Estado.
 
@@ -2490,9 +2490,9 @@ A propuesta de la Junta de Coordinación, podrá incrementarse la integración d
 
 La integración de las Comisiones Especiales se hará en la forma prevista en este artículo.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y los Diputados solo podrán presidir una Comisión o Comité Ordinario. Para estos efectos, no se computará la pertenencia a las Comisiones Especiales.
 
@@ -2500,21 +2500,21 @@ La Presidenta o Presidente de la Mesa Directiva durante el año para el que haya
 
 Las Comisiones de Presupuesto y Cuenta Pública y de Vigilancia y Evaluación de la Auditoria Superior del Estado, se integrarán con Diputadas y Diputados, que no hubiesen ejercido recursos Públicos durante los cinco años inmediatos anteriores a los del ejercicio de su cargo o que tuvieren conflicto de interés en los asuntos competencia de estas Comisiones
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Coordinadora o Coordinador del Grupo Parlamentario o de la Representación a la que pertenezcan las Diputadas y Diputados miembros de Comisiones podrá solicitar su sustitución temporal o definitiva. La sustitución temporal será aprobada por la Junta de Coordinación y la definitiva por el Pleno.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 167.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 A las sesiones de las Comisiones o Comités asistirán sus integrantes con derecho a voz y voto; las Diputadas y Diputados podrán asistir a las sesiones de las Comisiones o Comités de las que no son integrantes, solo con derecho a voz. En las sesiones de las Comisiones de Examen Previo e Instructora solo asistirán sus integrantes y aquellas personas que sean parte en los asuntos en desahogo, de acuerdo al procedimiento instaurado en la Ley de Responsabilidades de los Servidores Públicos del Estado y de los Municipios de Guerrero.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 168.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Presidentas y Presidentes de las Comisiones y de los Comités, previo acuerdo de la mayoría de sus integrantes, podrán invitar a reunión de trabajo, solicitar información y/o documentación a las personas titulares de las Dependencias, Entidades y Órganos con Autonomía Técnica de los Poderes Ejecutivo, Legislativo y Judicial; de los Órganos Autónomos; así como, de los Ayuntamientos del Estado, cuando se trate de un asunto sobre su ramo o área de trabajo y sus atribuciones.
 
@@ -2522,9 +2522,9 @@ Las Presidentas y Presidentes de las Comisiones y de los Comités, previo acuerd
 
 La persona servidora pública deberá remitir la información y/o documentación requerida en un plazo no mayor de 15 días naturales a partir de recibida la solicitud, si en dicho plazo no lo hiciere se le hará un segundo requerimiento por un plazo adicional de 5 días naturales. Si transcurrido el segundo plazo persiste la omisión sin causa justificada, se le informará a la Presidencia de la Junta de Coordinación Política para que por su conducto haga del conocimiento de su superior jerárquico para los efectos conducentes, y de ser el caso, solicitar la comparecencia de la servidora o servidor público omisivo, así como la vista al órgano interno de control o su equivalente del ente público para los efectos legales conducentes en términos de la Ley de Responsabilidades Administrativas para el Estado de Guerrero.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados tendrán que excusarse o podrán ser recusados, ante cualquier asunto que conozca la Comisión o Comité del que forme parte, cuando tengan conflicto de intereses, ya sea directamente o de su cónyuge o familiares en línea recta sin limitación de grado y consanguíneos hasta el cuarto grado.
 
@@ -2534,9 +2534,9 @@ Las Diputadas y Diputados solo podrán ser recusados para participar en algún a
 
 Cuando los asuntos se turnen a las Comisiones para efectos de opinión, éstas deberán emitirla y enviarla en un plazo máximo de cinco días hábiles a la Comisión Dictaminadora. En su caso, dichas Comisiones podrán asistir a las reuniones de la Comisión Dictaminadora por invitación o a petición propia, para proveer de los elementos que sean necesarios para la emisión del dictamen definitivo, en el cual considerarán las opiniones vertidas, con las formalidades que esta Ley Orgánica y su Reglamento señalen.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 171.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para el desempeño de sus funciones cada Comisión y Comité, podrá contar con una Secretaria o Secretario Técnico designado a propuesta de la Presidenta o Presidente de la Comisión o Comité Respectivo. La Presidenta o Presidente de la Junta de Coordinación, expedirá su nombramiento correspondiente.
 
@@ -2544,9 +2544,9 @@ La persona que asuma la titularidad de la Secretaría Técnica de cada Comisión
 
 Derivado de lo anterior y en razón a las características del cargo, la Secretaria o Secretario Técnico será contratado, durante el periodo de la Legislatura respectiva, preferentemente mediante la prestación de servicios profesionales.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Secretaria o Secretario Técnico asistirá a la Presidenta o y a la Secretaria o Secretario de las Comisiones y Comités, en la planeación, ejecución, control y seguimiento de las actividades a desarrollar.
 
@@ -2580,9 +2580,9 @@ XIII. Acordar lo necesario con la Presidenta o Presidente de la Comisión o Comi
 
 XIV. Elaborar, previamente al término de la Legislatura, la Memoria de Labores y el acta de entrega a la Secretaría Parlamentaria de los asuntos que hayan sido turnados a la Comisión o Comité y la documentación referente a los mismos.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 173.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Secretarias y Secretarios técnicos deberán contar con título profesional, así como tener conocimientos y experiencia en las materias de competencia de la Comisión o Comité que corresponda.
 
@@ -2654,17 +2654,17 @@ b) Investigadora; y,
 
 c) Protocolarias o de Cortesía.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de cada Comisión y Comité a través de la Secretaria o Secretario Técnico, será responsable de los documentos y expedientes relativos a los asuntos que se le turnen; al recibirlos deberá firmar el libro de registro que para tal efecto lleve la Secretaría Parlamentaria.
 
 Si por razón de su competencia tuviera que turnarse un asunto a dos o más Comisiones, éstas actuarán unidas y dictaminarán conjuntamente.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Presidentas y Presidentes de las Comisiones desempeñarán las funciones siguientes:
 
@@ -2700,9 +2700,9 @@ X. Solicitar la publicación en la Gaceta de las convocatorias a las sesiones de
 
 XI. Las demás que se deriven de esta Ley, su Reglamento, los acuerdos del Congreso del Estado y otras disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Cuando haya cambios en la Presidencia de una Comisión, la Presidenta o Presidente saliente transferirá al entrante, con el auxilio de la Secretaria o Secretario Técnico, el inventario y los archivos.
 
@@ -2720,9 +2720,9 @@ III. El catálogo de los recursos materiales asignados a la Comisión, y,
 
 IV. La memoria de labores de la Comisión, que se publicará en la Gaceta. Un ejemplar de la misma se entregará al Archivo Histórico y Memoria Legislativa y otro a la Biblioteca.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 181.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Secretarias y Secretarios de las Comisiones cumplirán las funciones siguientes:
 
@@ -2740,9 +2740,9 @@ En caso de ausencia de la Secretaria o Secretario, la Presidenta o Presidente de
 
 ##### SECCIÓN III · DE LAS SESIONES DE LAS COMISIONES
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Una vez instaladas, las Comisiones sesionarán para que la Presidencia informe, en su caso, de los asuntos pendientes recibidos de la Legislatura anterior.
 
@@ -2754,9 +2754,9 @@ La Mesa Directiva y la Junta de Coordinación podrán coadyuvar con las Presiden
 
 Cuando las Comisiones acuerden el carácter público de alguna de sus reuniones, la convocatoria respectiva deberá emitirse a través de la Gaceta, en la que se asentará tal carácter.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
 
 Las reuniones de las Comisiones serán ordinarias y extraordinarias. Para las primeras se emitirá convocatoria al menos con cuarenta y ocho horas previas a su realización, mediante la publicación respectiva en la Gaceta y el envío directo a cada integrante, a través de los medios de comunicación acordados, de manera ágil y garantizando su accesibilidad.
 
@@ -2782,9 +2782,9 @@ V. Rúbrica de la Presidenta o Presidente o, en su caso, de quien convoque. Junt
 
 Junto con la convocatoria se enviarán a los integrantes de cada Comisión los documentos que sustenten el desahogo del Orden del Día.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de cada Comisión, previo acuerdo de la mayoría de sus integrantes, podrá declarar permanente una sesión cuando la urgencia en el despacho de un asunto así lo amerite.
 
@@ -2804,9 +2804,9 @@ Las reuniones de Comisiones se celebrarán en las instalaciones del Congreso del
 
 Las reuniones de las Comisiones podrán ser transmitidas por internet u otros medios de comunicación.
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las actas de las sesiones de las Comisiones contendrán por lo menos: el nombre de quien las haya presidido y de la Secretaria o Secretario actuante; la relación de las Diputadas y Diputados presentes y, en su caso, de las personas invitadas; las horas de inicio y de conclusión; la síntesis de asuntos tratados conforme al Orden del Día, con referencia a los resultados de las votaciones y los acuerdos adoptados.
 
@@ -2814,9 +2814,9 @@ Las actas serán suscritas por la Presidenta o Presidente y la Secretaria o Secr
 
 ##### SECCIÓN IV · DE LA ASISTENCIA Y EL QUÓRUM
 
-*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La asistencia a las sesiones de Comisión se acreditará por sus integrantes presentes mediante su firma en la hoja de registro.
 
@@ -2986,9 +2986,9 @@ Las Comisiones de Examen Previo e Instructora, deberán integrarse por cinco Dip
 
 Las competencias de las Comisiones Ordinarias conciernen en lo general a sus respectivas denominaciones; en su caso corresponden a las atribuidas a cada una de las dependencias y entidades de la administración pública estatal y municipal, los órganos autónomos o cualquier otro ente público, según el instrumento de su creación. En lo particular el Reglamento fijará las demás que le corresponda.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 197.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 A la Comisión Especial Investigadora le corresponde dictaminar en el caso de incumplimiento de las obligaciones y responsabilidades de las Diputadas y Diputados, en los términos de la presente Ley Orgánica.
 
@@ -3028,9 +3028,9 @@ Para la creación, integración y funcionamiento de los Comités, serán aplicab
 
 ##### SECCIÓN I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 200.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para el debido cumplimiento de sus funciones parlamentarias y su administración, el Congreso del Estado contará y se auxiliará con órganos administrativos y técnicos cuyas personas titulares serán designados y removidos en los términos de esta Ley Orgánica y demás ordenamientos.
 
@@ -3092,9 +3092,9 @@ Las personas titulares de los órganos administrativos y técnicos, integrarán 
 
 Las funciones de los órganos técnicos y administrativos conciernen en lo general a sus respectivas denominaciones. En lo particular el reglamento y demás ordenamientos fijarán las que le correspondan.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 203.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las personas titulares de los órganos administrativos y técnicos a que se refiere las fracciones de la I a la II, la IV, y de la VI a la VIII del artículo anterior, serán nombraas (SIC) y removidas por el Pleno del Congreso del Estado con la mayoría absoluta de las Diputadas y Diputados presentes en la sesión, a propuesta de la Junta de Coordinación.
 
@@ -3132,9 +3132,9 @@ VII. Servicios Jurídicos, que comprenden los de: asesoría y atención de asunt
 
 Para el otorgamiento de los servicios a su cargo, se constituirán las Direcciones o Unidades que se requieran, conforme a la disponibilidad presupuestal y realizarán las funciones que se establezcan en el Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La persona titular de la Secretaría de Servicios Parlamentarios velará por la imparcialidad de los servicios a su cargo y realizará la compilación y registro de los acuerdos, precedentes y prácticas Parlamentarias.
 
@@ -3164,9 +3164,9 @@ V. Cumplir las demás funciones que le confieren esta Ley y los ordenamientos re
 
 La Secretaría de Servicios Financieros y Administrativos, es el órgano que tiene a su cargo los asuntos administrativos del Congreso del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 207.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La persona Titular de la Secretaría Financiera será responsable de administrar el presupuesto de egresos con eficiencia, eficacia, económica, transparencia y honradez, de acuerdo a la estructura programática y calendarización correspondientes.
 
@@ -3204,19 +3204,19 @@ XIII. Atender los procesos de fiscalización; y,
 
 XIV. Las demás que expresamente le confiera esta Ley Orgánica, su Reglamento y las que le encomiende el Pleno, la Comisión Permanente o la Presidencia de la Junta de Coordinación, según sea el caso.
 
-*REFORMADA, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 208.
+
+*REFORMADA, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La persona titular de la Secretaría de Servicios Financieros y Administrativos, al iniciar su cargo, otorgará la fianza correspondiente para caucionar la administración de los fondos del presupuesto del Congreso del Estado que se le confíen.
 
-*REFORMADA, P.O. No. 61 ALCANCE IV, DE FECHA MARTES 31 DE JULIO DE 2018*
-
 ##### SECCIÓN V · DE LA AUDITORÍA SUPERIOR DEL ESTADO
 
-*REFORMADO, P.O. No. 61 ALCANCE IV, DE FECHA MARTES 31 DE JULIO DE 2018*
+*REFORMADA, P.O. No. 61 ALCANCE IV, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 ###### ARTÍCULO 209.
+
+*REFORMADO, P.O. No. 61 ALCANCE IV, DE FECHA MARTES 31 DE JULIO DE 2018*
 
 La Auditoría Superior del Estado es el órgano con autonomía técnica, auxiliar del Poder Legislativo, que tiene por objeto el control y fiscalización superior de los ingresos, los egresos, el manejo, la custodia y la aplicación de fondos y recursos de los Poderes del Estado, de los Municipios y de los entes públicos fiscalizables estatales y municipales; así como el cumplimiento de los objetivos contenidos en los programas estatales y municipales a través de los informes que se rendirán en los términos que disponga la Ley.
 
@@ -3272,9 +3272,9 @@ FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706
 
 ##### SECCIÓN VII · DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 216.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Órgano Interno de Control es un órgano dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. Tendrá a su cargo prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas de las personas servidoras públicas del H. Congreso del Estado y de particulares vinculados con faltas graves; para sancionar aquellas distintas a las que son competencia del Poder Legislativo del Estado de Guerrero; revisar el ingreso, egreso, manejo, custodia, aplicación de recursos públicos estatales; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía de Combate a la Corrupción del Estado de Guerrero.
 
@@ -3284,9 +3284,9 @@ La persona Titular del Órgano Interno de Control será designado por las dos te
 
 En el desempeño de su cargo, a la persona titular del Órgano Interno de Control se sujetará a los principios previstos en la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
-*REFORMADO, PRIMER PÁRRAFO P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
-
 ###### ARTÍCULO 217.
+
+*REFORMADO, PRIMER PÁRRAFO P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
 
 El Órgano Interno de Control propondrá a la Junta de Coordinación, las políticas, manuales de organización y funciones de ese Órgano y de los demás Órganos Técnico-Administrativos del Congreso del Estado, que permitan optimizar y eficientar los recursos humanos y materiales, así como la calidad de los servicios que se prestan.
 
@@ -3294,9 +3294,9 @@ El Órgano Interno de Control propondrá a la Junta de Coordinación, las polít
 
 En el desempeño de sus funciones, el Órgano Interno de Control contará con el apoyo y la colaboración de las personas Titulares de los Órganos Técnico-Administrativos y de la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III, VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
-
 ###### ARTÍCULO 218.
+
+*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III, VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
 
 El Órgano Interno de Control, tendrá las siguientes atribuciones:
 
@@ -3344,9 +3344,9 @@ XIX. Las demás que le confieran otros ordenamientos.
 
 En el desempeño de sus funciones, el Órgano Interno de Control contará con el apoyo y la colaboración de las personas Titulares de los Órganos Técnico-Administrativos y de la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### Artículo 218 BIS.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El titular del Órgano Interno de Control deberá reunir los siguientes requisitos:
 
@@ -3366,17 +3366,17 @@ VII. No estar inhabilitada para desempeñar un empleo, cargo o comisión en el s
 
 VIII. No haber sido Secretaria o Secretario de Estado, Fiscal General del Estado, Oficial Mayor de un ente público, Diputada o Diputado Local, Gobernadora o Gobernador de Estado, dirigente, integrante de órgano rector, alta o alto ejecutivo o responsable del manejo de los recursos públicos de algún partido político, ni haber sido postulada o postulado para cargo de elección popular en los cuatro años anteriores a la propia designación.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### Artículo 218 TER.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La persona Titular del Órgano Interno de Control deberá poner en conocimiento de las autoridades superiores competentes, los actos u omisiones en que incurran autoridades y personas servidoras públicas, durante y con motivo de las investigaciones que realiza dicha Unidad, para efectos de la aplicación de las sanciones administrativas que deban imponerse. La autoridad superior deberá informar al Peno (sic) las medidas o sanciones disciplinarias impuestas.
 
 Las y los Integrantes del Pleno solicitarán al Órgano Interno de Control correspondiente, en cualquier caso, el inicio del procedimiento de responsabilidades que de conformidad con lo previsto en la Ley Número 465 de Responsabilidades Administrativas del Estado de Guerrero deba instruirse en contra de la persona servidora pública respectiva.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### Artículo 218 QUATER.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La persona titular del Órgano Interno de Control durará en su encargo cuatro años y podrá ser designada por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo los requisitos previstos en esta Ley y el procedimiento establecido en la Ley Orgánica del Poder Legislativo del Estado de Guerrero, Número 231.
 
@@ -3390,9 +3390,9 @@ La persona titular del Órgano Interno de Control del Poder Legislativo será su
 
 Tratándose de las demás personas servidoras públicas adscritas al Órgano Interno de Control del Poder Legislativo serán sancionados por la persona titular del Órgano Interno de Control, o la persona servidora pública adscrita en quien delegue la facultad, en términos de la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### Artículo 218 SEXIES.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Órgano Interno de Control deberá inscribir y mantener actualizada la información correspondiente del Sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal; de todas las personas servidoras públicas del H. Congreso del Estado de Guerrero, de conformidad con la Ley Número 464 del Sistema Estatal Anticorrupción y la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
@@ -3400,9 +3400,9 @@ La persona titular del Órgano Interno de Control se abstendrá de desempeñar c
 
 ##### SECCIÓN VIII · DE LA DIRECCIÓN DE COMUNICACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 219.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Dirección de Comunicación tendrá a su cargo atender, estudiar, diseñar y ejecutar las estrategias de comunicación social de manera institucional para el Poder Legislativo del Estado; así como difundir las actividades legislativas, fortalecer la imagen del Congreso del Estado y de las Diputadas y Diputados en sus relaciones con los medios de comunicación, de conformidad con esta Ley Orgánica y su Reglamento.
 
@@ -3410,9 +3410,9 @@ La Dirección dependerá de la Presidencia de la Junta de Coordinación Polític
 
 *ADICIONADO TERCER PÁRRAFO, P.O. EDICIÓN No. 33 ALCANCE III 23 DE ABRIL DE 2021) D-706 La Dirección diseñará y ejecutará las estrategias de comunicación social de manera institucional del Poder Legislativo del Estado para cerrar la brecha de accesibilidad de información de las personas con discapacidad auditiva o discapacidad de lenguaje.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 220.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Corresponde a la persona titular de la Dirección de Comunicación del Congreso del Estado, lo siguiente:
 
@@ -3460,9 +3460,9 @@ El Comité de Transparencia será el órgano superior de esta Unidad.
 
 ##### SECCIÓN X · DE LA UNIDAD PARA LA IGUALDAD DE GÉNERO
 
-*REFORMADO P.O. EDICIÓN No. 50 ALCANCE II, VIERNES 21 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 222.
+
+*REFORMADO P.O. EDICIÓN No. 50 ALCANCE II, VIERNES 21 DE JUNIO DE 2024*
 
 La Unidad para la Igualdad de Género es el órgano técnico responsable de fomentar, planear, y dirigir las acciones para institucionalizar la perspectiva de género y el enfoque de derechos humanos dentro del Congreso del Estado, para asegurar la observancia de los derechos fundamentales, así como la igualdad sustantiva entre mujeres y hombres; la no discriminación en todas las áreas del recinto legislativo; así como promover ambientes laborales libres de violencia, en cualquiera de sus modalidades.
 
@@ -3532,9 +3532,9 @@ En el caso de las Diputadas y Diputados, la iniciativa podrá ser suscrita por u
 
 La Mesa Directiva, cuidará que las Iniciativas cumplan con las normas que regulan su presentación.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 230.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El derecho de presentar una iniciativa conlleva también el de retirarla. Cuando la iniciativa haya sido suscrita por más de una o un legislador, se requerirá que la totalidad de las y los firmantes manifiesten su voluntad de retirarla; en caso contrario, sólo se tomará nota de quienes retiran su firma.
 
@@ -3582,9 +3582,9 @@ Una propuesta que involucre disposiciones de la Constitución Política del Esta
 
 Las Iniciativas que se refieran a modificaciones a esta Ley se presentarán en forma separada de cualquier otra.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 234.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La presentación de una iniciativa ante el Pleno consistirá en una explicación sucinta de su propósito y contenido. El texto completo se publicará en la Gaceta y el Diario de los Debates.
 
@@ -3594,23 +3594,23 @@ Si la o el autor de una iniciativa no se encuentra presente al momento que corre
 
 La, el, las o los autores de una iniciativa podrán solicitar a la Presidenta o Presidente que le dé turno a Comisiones, sin intervención en el Pleno.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 235.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Iniciativas suscritas por la persona Titular del Poder Ejecutivo del Estado, el Tribunal Superior de Justicia, los Ayuntamientos, los Órganos Autónomos y la ciudadanía, presentadas conforme a la Ley, se publicarán en la Gaceta y se dará cuenta al Pleno en la sesión inmediata a su recepción y se turnarán a Comisiones.
 
 #### CAPITULO TERCERO · DE LA INICIATIVA POPULAR
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 236.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El derecho de iniciar leyes o decretos compete a las Ciudadanas y/o ciudadanos en un número equivalente a cuando menos al 0.2 % de la lista nominal de electores vigente en el Estado de Guerrero.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 237.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La iniciativa popular, además de los requisitos que establece la Ley número 684 de Participación Ciudadana del Estado Libre y Soberano de Guerrero, deberá:
 
@@ -3648,9 +3648,9 @@ En caso de que el comité representante de las y los promoventes impugne la reso
 
 IV. En el supuesto de que se verifique el cumplimiento del porcentaje señalado en la fracción I, la Presidenta o Presidente de la Mesa Directiva, turnará la iniciativa a comisión para su análisis y dictamen; y seguirá el proceso legislativo ordinario. Cumplidos los plazos en los términos que establece el proceso legislativo ordinario, sin que haya dictamen de las comisiones, la Mesa Directiva incluirá el asunto en el Orden del Día de la sesión inmediata siguiente
 
-*REFORMADO PRIMER PÁRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 239.
+
+*REFORMADO PRIMER PÁRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En el proceso legislativo de dictamen, la Presidenta o Presidente de la comisión deberá convocar al comité representante designado por las y los ciudadanos, para que asista a una reunión de la comisión que corresponda, a efecto de que exponga el contenido de su propuesta.
 
@@ -3672,9 +3672,9 @@ Toda iniciativa o Proyecto de Ley o Decreto se turnará a Comisiones, para su an
 
 Los Proyectos que formule la Comisión de Estudios Constitucionales y Jurídicos, que se refieran al régimen interior del Congreso, se someterán directamente al Pleno como dictamen y se sujetará a las reglas establecidas en esta Ley Orgánica, para su discusión y votación.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 242.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Una vez que se presente al Pleno una iniciativa o Proyecto, se turnará a Comisiones conforme a lo siguiente:
 
@@ -3684,9 +3684,9 @@ II. La Secretaria o Secretario de la Mesa Directiva, hará constar por escrito e
 
 En casos excepcionales fuera de sesión, la Presidenta o Presidente de la Mesa Directiva turnará directamente las Iniciativas, Proyectos o asuntos a las Comisiones competentes y dará cuenta al Pleno en la sesión inmediata siguiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 243.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Presidenta o Presidente de la Mesa Directiva turnará a Comisiones las Iniciativas o Proyectos para efectos de dictamen o de opinión. Las Diputadas y Diputados proponentes podrán solicitar se turne a una o varias comisiones, en este caso la Presidenta o Presidente de la Mesa Directiva, resolverá lo conducente.
 
@@ -3718,9 +3718,9 @@ Si la opinión no se presenta en tiempo y forma, se entenderá que la opinante d
 
 Un dictamen no se supeditará a la emisión de una opinión.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 247.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La rectificación de turno modificará el trámite dado a una iniciativa o Proyecto al retirarlos de una Comisión para asignarlos a otra u otras, en atención a una correspondencia más idónea.
 
@@ -3734,17 +3734,17 @@ Cuando alguna Diputada o Diputado considere procedente la rectificación o ampli
 
 #### CAPÍTULO QUINTO · DE LOS DICTÁMENES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 248.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los dictámenes legislativos son los documentos formulados en Comisiones, por los cuales se propone al Pleno una decisión sobre las Iniciativas o Proyectos turnados por la Presidenta o Presidente de la Mesa Directiva.
 
 Al emitir dictamen las Comisiones propondrán aprobar, modificar o desechar, parcial o totalmente, Iniciativas o Proyectos.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 249.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Inmediatamente después de que se reciba una iniciativa o Proyecto, la o el, las o los Presidentes de la o las Comisiones respectivas lo harán del conocimiento de sus integrantes para recabar sus comentarios y propuestas, con la finalidad de proceder a dictaminar.
 
@@ -3752,9 +3752,9 @@ La Comisión acordará la organización y el método de trabajo para el estudio 
 
 Cuando sea procedente se considerarán otras Iniciativas y Proyectos relacionados que estén pendientes de dictaminar, siempre que traten los mismos temas y materias.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 250.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En el proceso de emisión del dictamen, las Comisiones podrán convocar a audiencias públicas o reuniones, con el fin de escuchar a la autora, autor o autoras y autores de la iniciativa, a especialistas en la materia, representantes de organizaciones y grupos interesados, así como a ciudadanas y ciudadanos.
 
@@ -3780,9 +3780,9 @@ La opinión será analizada en el dictamen, independientemente de su carácter n
 
 Para su publicación conjunta, las Comisiones anexarán al dictamen copia de la opinión recibida.
 
-*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
-
 ###### ARTÍCULO 252.
+
+*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
 
 Cuando un asunto se turne a dos o más Comisiones, el Proyecto de dictamen formulado por la Comisión coordinadora se someterá a la consideración de las otras dictaminadoras, a fin de incorporar sus observaciones y propuestas.
 
@@ -3796,9 +3796,9 @@ En las discusiones y votaciones de Proyectos de dictamen en las reuniones de Com
 
 Cuando las circunstancias para el desahogo de una iniciativa o Proyecto así lo requieran, las Comisiones podrán acordar un formato especial para la formulación y discusión de un dictamen.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 254.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Todo Dictamen deberá ser firmado por las y los integrantes de las Comisiones; las firmas en el dictamen sin otra indicación se considerarán a favor del mismo
 
@@ -3806,17 +3806,17 @@ De no presentar voto particular, las Diiputadas (SIC) y Diputados que voten en c
 
 Si una, uno o más integrantes de las Comisiones disienten de la mayoría a favor del dictamen, podrán presentar voto particular en los términos de esta Ley.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 255.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados podrán cambiar a favor de un dictamen sus respectivos votos emitidos en contra o en abstención, hasta antes de que se publique en la Gaceta. No podrán cambiar los votos aprobatorios.
 
 En su caso, la modificación del voto se concretará en el sentido de su firma en el dictamen y se realizará por conducto de la Presidenta o Presidente de la Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 256.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El dictamen que se presente al Pleno por conducto de la Presidenta o Presidente de la Comisión Dictaminadora contendrá los siguientes elementos:
 
@@ -3846,9 +3846,9 @@ X. Lugar y fecha de la reunión de las Comisiones Unidas para emitirlo.
 
 Al dictamen se acompañará de todos los documentos pertinentes.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 258.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Una vez aprobado en Comisiones todo dictamen, independientemente del sentido en que se emita, se remitirá dentro de los tres días hábiles siguientes a su aprobación a la Presidenta o Presidente de la Mesa Directiva para su inscripción en el Proyecto de Orden del Día, publicación en la Gaceta y posterior debate y votación en el Pleno.
 
@@ -3876,9 +3876,9 @@ El trámite de los dictámenes en el Pleno se desarrollará conforme a las norma
 
 Cuando la naturaleza de un dictamen así lo requiera, el Pleno podrá, previa propuesta de la Mesa Directiva, acordar una modalidad especial para el debate correspondiente. Dicho acuerdo no puede cancelar el debate ni inhibir los derechos de las y los legisladores previstos en la Constitución Política del Estado, esta Ley Orgánica y su Reglamento.
 
-*REFORMADOPRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 261.
+
+*REFORMADOPRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los dictámenes con Proyecto de Ley o Decreto se debatirán y votarán sólo después de haberse efectuado dos lecturas ante el Pleno en diferentes sesiones. A propuesta de la Presidenta o Presidente de la Mesa Directiva, el Pleno podrá dispensar la lectura parcial o total de un dictamen
 
@@ -3886,15 +3886,15 @@ La publicación de un dictamen en la Gaceta surtirá efectos de primera lectura.
 
 Durante la lectura de un dictamen a cargo de una Secretaria o ecretario (SIC) de la Mesa, no procederá interrupción alguna, salvo por moción de procedimiento.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 262.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Previo al inicio del debate sobre un dictamen, las Comisiones involucradas podrán designar a una o uno de sus integrantes para presentarlo al Pleno, en el tiempo disponible en la presente Ley Orgánica. Dicha presentación no surtirá efectos de primera ni segunda lecturas. En la presentación de un dictamen no procederán interrupciones a la o el orador.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 263.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Por acuerdo de la Mesa Directiva, cuando la relevancia o interés general de un dictamen lo amerite, al inicio del debate en lo general los Grupos y Representaciones Parlamentarias podrán designar a una o uno de sus integrantes para que intervenga con el propósito de fijar su posición al respecto.
 
@@ -3908,9 +3908,9 @@ Cuando el texto normativo del dictamen conste de un solo Artículo, se debatirá
 
 El debate se realizará en lo general y, de ser el caso, en lo particular, durante la sesión en que se programe el trámite del dictamen. Cuando su extensión u otras circunstancias así lo hagan recomendable, la Presidenta o Presidente de la Mesa Directiva, podrá proponer al Pleno que el debate en lo particular se realice en la sesión inmediata siguiente.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 265.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Los debates en lo general se refieren a la totalidad o sentido fundamental del dictamen y se sujetarán a lo siguiente:
 
@@ -3932,9 +3932,9 @@ VIII. Cuando únicamente se registren oradoras u oradores para intervenir en un 
 
 IX. Cuando se agote la lista de las y los oradores registrados o el asunto se apruebe por el Pleno como suficientemente discutido, la Presidenta o Presidente de la Mesa Directiva declarará concluido el debate en lo general, y se procederá a la votación del dictamen.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 266.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Concluido el debate en lo general, la Presidenta o Presidente de la Mesa Directiva, abrirá el registro para la reserva de Artículos o la presentación de adiciones al texto normativo del dictamen, las cuales serán objeto de debate y votación en lo particular.
 
@@ -3950,9 +3950,9 @@ Los debates en lo particular también se referirán a propuestas de adición de 
 
 Cada Artículo o grupo de Artículos reservado o propuesta de adición, se debatirá y resolverá sucesivamente en el orden que les corresponde dentro del cuerpo normativo del dictamen.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 268.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para los debates en lo particular sobre Artículos reservados o adiciones, la Presidenta o Presidente de la Mesa Directiva, procederá a desahogar cada propuesta registrada, de la manera siguiente:
 
@@ -3976,9 +3976,9 @@ Si un dictamen que proponga la aprobación total o parcial de una iniciativa o P
 
 Si no existe voto particular, se dará por concluido el debate y se someterá a votación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 270.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En el caso de que no sea aprobado en lo general un dictamen y no exista voto particular, se someterá a consideración del Pleno si se devuelve a la Comisión respectiva. Si la votación fuere afirmativa, regresará a la Comisión para un nuevo análisis, si fuere negativa se desechará de plano y la Presidenta o Presidente de la Mesa Directiva ordenará se archive como asunto total y definitivamente concluido.
 
@@ -4016,9 +4016,9 @@ En el caso de las iniciativas que no sean dictaminadas, se estará a lo dispuest
 
 #### CAPÍTULO SEXTO · DE LOS VOTOS PARTICULARES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 274.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los votos particulares constituyen la expresión de las minorías de una o más Comisiones dictaminadoras, o de una, uno, varias o varios de sus integrantes, en sentido diverso al dictamen suscrito por la mayoría.
 
@@ -4048,9 +4048,9 @@ VII. Firmas autógrafas de su autora, autor o autores; y
 
 VIII. Lugar y fecha de su emisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 276.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los votos particulares se presentarán ante la Presidenta o Presidente de la Comisión Dictaminadora o de la coordinadora de los trabajos de dictamen.
 
@@ -4078,9 +4078,9 @@ Corregido el texto, se notificará para su revisión a la Presidenta o President
 
 #### CAPÍTULO SÉPTIMO · DE LOS PLAZOS PARA EMITIR DICTAMEN
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
-
 ###### ARTÍCULO 279.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 33 ALCANCE III DE FECHA VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
 
 Las Iniciativas de decreto, así como todo asunto turnado a Comisiones deberán ser dictaminados dentro de un plazo no mayor a treinta días hábiles contados a partir del siguiente al de la recepción del turno, con las salvedades que establece esta Ley Orgánica y su Reglamento. En casos excepcionales, un desastre natural o emergencia sanitaria, el Pleno considera que la trascendencia de la o las iniciativas, puntos de acuerdo o proyectos, coadyuvan con la debida atención de ésta, autorizará a la Mesa Directiva otorgar a la Comisión o Comisiones que se turne, un plazo máximo de cinco días hábiles para la elaboración del respectivo dictamen.
 
@@ -4096,9 +4096,9 @@ Para efectos del cómputo de los plazos para dictaminar, los días hábiles incl
 
 Cuando la Constitución General, la Constitución del Estado, las Leyes o los Decretos establezcan plazos, términos o mecanismos específicos para la expedición de determinados ordenamientos, las Comisiones Dictaminadoras deberán tomarlos en consideración para efectos de la planeación de sus trabajos.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 281.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Transcurridos el plazo para dictaminar, la Presidenta o Presidente de la Mesa Directiva podrá emitir excitativa a las Comisiones que corresponda, en los términos de esta Ley Orgánica.
 
@@ -4128,9 +4128,9 @@ Se presentará una excitativa por cada iniciativa, proyecto o proposición cuyo 
 
 La Presidenta o Presidente de la Comisión que dictamine o coordine los trabajos de dictamen informará a la Presidenta o Presidente el estado que guarda el asunto respectivo.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 283.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Vencidos los plazos y prórrogas sin que se hubiere presentado el dictamen ni exista causa justificada para ello, hecha la excitativa a la que se refiere el artículo anterior, a solicitud de la y el o las y los proponentes, la Presidenta o Presidente por única vez reasignará el turno dirigiéndolo a la Comisión o Comisiones Dictaminadoras que resulten pertinentes.
 
@@ -4154,9 +4154,9 @@ Al iniciar una Legislatura la Mesa Directiva presentará al Pleno, dentro de las
 
 #### CAPÍTULO OCTAVO · DE LA EXPEDICIÓN DE LAS LEYES Y DECRETOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 286.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Una vez que el Congreso del Estado apruebe una Ley o Decreto, se registrará en su Libro de Leyes y dentro de un plazo máximo de diez días hábiles, la turnará a la persona titular del Poder Ejecutivo y al encargado de la gaceta parlamentaria, para los efectos procedentes.
 
@@ -4196,15 +4196,15 @@ La Ley o Decreto así remitidos, no requerirán la incorporación de la exposici
 
 #### CAPÍTULO NOVENO · DE LA SANCIÓN, PROMULGACIÓN, PUBLICACIÓN Y ENTRADA EN VIGOR
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 288.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Recibida la Ley o Decreto respectivo, de conformidad con el Artículo 91, fracción VII, Constitucional, la persona Titular del Poder Ejecutivo del Estado, contará con un plazo de hasta diez días hábiles siguientes al de la fecha de recepción, para formular y notificar al Congreso del Estado, las observaciones correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 289.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 De no formularse y notificarse las observaciones en el plazo establecido, se reputará sancionada y promulgada la Ley o el Decreto, y la persona Titular del Poder Ejecutivo del Estado ordenará su publicación en un plazo no mayor de treinta días hábiles posteriores. Si al concluir este último plazo no se publicare, la Presidenta o Presidente de la Mesa Directiva ordenará dentro de los diez días hábiles siguientes su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero, sin que se requiera refrendo.
 
@@ -4232,15 +4232,15 @@ Cuando un Proyecto de Ley o Decreto fuere devuelto al Congreso del Estado con la
 
 Si las observaciones sólo fueron parciales, el estudio y dictamen versará exclusivamente sobre éstas.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 292.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La publicación de las Leyes o Decretos, se efectuará en el Periódico Oficial del Gobierno del Estado, en los plazos que se establecen en esta Ley Orgánica y será suscrita por la persona Titular del Poder Ejecutivo del Estado y refrendada por la persona titular de la Secretaría General de Gobierno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 293.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La persona Titular del Poder Ejecutivo del Estado no podrá efectuar observaciones a las resoluciones del Congreso del Estado siguientes:
 
@@ -4272,9 +4272,9 @@ El proceso de discusión y dictamen en Comisiones y debate y votación en el Ple
 
 El debate de dictámenes o proyectos de reformas o adiciones a la Constitución en el Pleno del Congreso del Estado se realizará por cada Artículo al cual se refieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 295.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Cuando el Congreso del Estado apruebe un proyecto de reformas o adiciones a la Constitución el Presidente de la Mesa Directiva procederá de la siguiente forma:
 
@@ -4342,9 +4342,9 @@ XIV. Realizar las demás funciones y actividades que le atribuyan la Constituci�
 
 #### CAPÍTULO SEGUNDO · DEL NOMBRAMIENTO, DESIGNACIÓN, APROBACIÓN, RATIFICACIÓN U OBJECIÓN DE NOMBRAMIENTOS Y DE LAS REMOCIONES DE LAS LICENCIAS DE SERVIDORES PÚBLICOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Corresponde al Congreso del Estado el nombramiento, la designación, la aprobación, ratificación y la objeción de nombramientos, así como la remoción y el otorgamiento de licencias de aquellas personas servidoras públicas que establece la Constitución Política del Estado, esta Ley Orgánica y otras Leyes, conforme lo dispongan dichos ordenamientos
 
@@ -4352,9 +4352,9 @@ Corresponde al Congreso del Estado el nombramiento, la designación, la aprobaci
 
 Para el procedimiento respectivo y siempre que no existan disposiciones expresas que lo prevean en la Constitución o las Leyes correspondientes, se estará a lo dispuesto por la presente Ley Orgánica y su Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 300.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Una vez que se reciba la comunicación oficial sobre una vacante o se actualice el supuesto jurídico para que el Congreso del Estado ejerza sus facultades de nombramiento, designación, aprobación o ratificación de un nombramiento respecto de un determinado cargo público, la Presidenta o Presidente de la Mesa Directiva dará cuenta al Pleno o a la Comisión Permanente y se procederá conforme a lo siguiente:
 
@@ -4406,9 +4406,9 @@ En el caso de los nombramientos directos de alguna persona servidora pública, s
 
 Cuando finalice un período de Sesiones ordinarias del Congreso del Estado, sin que se hubiera concluido el trámite de algún nombramiento que sea también competencia de la Comisión Permanente, la Mesa Directiva dará cuenta a esta con el expediente relativo para los efectos procedentes.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 301.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Cuando la Constitución o las Leyes prevean la intervención del Congreso del Estado para aprobar o negar las solicitudes de licencia o las renuncias de personas Servidoras y Servidores Públicos, su remoción o para dar el visto bueno sobre determinados nombramientos, el procedimiento se sujetará al ordenamiento relativo y, en lo conducente, a lo que establece este Capítulo.
 
@@ -4420,9 +4420,9 @@ En los términos del Artículo 73 de la Constitución Política del Estado, la P
 
 El Congreso del Estado analizará en sesiones subsecuentes el informe presentado por la Persona Titular del Poder Ejecutivo del Estado en la forma y modalidades en los términos previstos a continuación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 303.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El Congreso del Estado también ejercerá atribuciones de control mediante las comparecencias de las personas Servidoras Públicas que prevén los Artículos 61 fracción XXXIII, 62 fracción VIII, 73 y 89 de la Constitución Política del Estado, sea para la glosa del informe sobre el estado que guarda la administración pública, o para informar o responder preguntas e interpelaciones.
 
@@ -4434,9 +4434,9 @@ Las preguntas tendrán por objeto obtener información sobre un tema específico
 
 La interpelación tendrá como objeto obtener de una persona servidora pública la explicación sobre políticas de interés general.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 304.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El Congreso del Estado realizará el análisis del informe anual que la Persona Titular del Poder Ejecutivo del Estado presente por escrito sobre el estado general que guarda la administración pública de la entidad.
 
@@ -4460,17 +4460,17 @@ Una vez cumplido el programa para el análisis del informe gubernamental, la Pre
 
 El objeto, la presentación, el contenido y la periodicidad de los demás informes que los entes Públicos obligados remitan al Congreso del Estado se sujetarán, en cada caso, a lo que disponga el ordenamiento aplicable y, en su caso, serán aplicables las reglas anteriores.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 307.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 En el contexto del informe gubernamental, el Congreso del Estado podrá convocar a comparecer a las personas servidoras públicas obligados para que informen o respondan preguntas o interpelaciones. Asimismo, podrá hacerlo para el análisis de leyes o de asuntos referidos a los respectivos ramos o actividades de dichos personas servidoras públicas.
 
 En el caso de las preguntas e interpelaciones, también podrán hacerse por escrito.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 308.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Cuando por acuerdo del Pleno deban comparecer personas servidoras públicas conforme al Artículo 89 de la Constitución Política del Estado, la comunicación oficial del Congreso del Estado señalará si la comparecencia será ante el Pleno o en Comisiones y el objeto de la reunión, anexando, en su caso, la documentación concerniente al asunto que se examine en la comparecencia.
 
@@ -4480,9 +4480,9 @@ De ser el caso, con el citatorio se enviarán a las y los comparecientes las pre
 
 En el caso de que la Junta de Coordinación o las Comisiones enfrenten alguna dificultad u obstrucción debida a la persona servidora pública compareciente, la Junta de Coordinación se dirigirá en queja a la persona Titular del Poder Ejecutivo del Estado o del órgano autónomo de que se trate, para los efectos procedentes.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 309.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados podrán formular preguntas e interpelaciones a las personas servidoras públicas referidas en el Artículo 89 constitucional, sin mediar comparecencia, para ello se presentarán por escrito y firmadas por las Diputadas y Diputados que las formulen en lo individual o en grupo.
 
@@ -4492,9 +4492,9 @@ De aprobar el Pleno la pregunta o interpelación, la Presidenta o Presidente de 
 
 La respuesta por escrito deberá remitirse dentro del plazo de diez días hábiles siguientes a la notificación. Si la respuesta no se emite en el plazo previsto o no satisface el sentido de la pregunta o de la interpelación, la Presidenta o Presidente de la Mesa Directiva lo informará al Pleno para que, en su caso, determine acordar la comparecencia de la persona servidora pública involucrada.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 310.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las preguntas e interpelaciones que formulen las Diputadas y Diputados al compareciente, ya sea por escrito o en forma verbal, deberán ser concisas y expresarse de tal modo que permitan una respuesta similar, que representen el interés público y referirse al marco de atribuciones y competencias de la persona servidora pública, entidad u organismo a quien se dirija. Las respuestas deberán ser breves y directamente vinculadas con la pregunta o interpelación hechas.
 
@@ -4504,9 +4504,9 @@ Cuando una persona servidora pública no responda satisfactoriamente o evada las
 
 La Mesa Directiva ordenará a las Secretarías Parlamentaria y Financiera proveer el apoyo necesario para el mejor desarrollo de las comparecencias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 311.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los informes que la Constitución o las Leyes ordenan a las dependencias, entidades, órganos autónomos o a personas servidoras públicas presentar al Congreso del Estado de manera periódica, serán turnados a las Comisiones competentes y se publicarán en la Gaceta.
 
@@ -4528,9 +4528,9 @@ Los acuerdos parlamentarios aprobados por el Pleno se publicarán en la Gaceta.
 
 La vigencia de cada acuerdo parlamentario se establecerá en el régimen transitorio correspondiente. Algunos acuerdos serán de observancia obligatoria sólo en el transcurso de la Legislatura que los apruebe, en tanto que otros serán permanentes hasta que se disponga lo contrario.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 313.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados, los Grupos y las Representaciones Parlamentarias podrán presentar proposiciones con punto de acuerdo con el objeto de atender asuntos que no constituyan Iniciativas de Ley o Decreto.
 
@@ -4574,9 +4574,9 @@ El Congreso del Estado, podrá erigir nuevos Municipios dentro de los existentes
 
 Para los efectos del párrafo anterior, la Comisión correspondiente podrá ordenar la práctica de cualquier diligencia probatoria y solicitar la asesoría y el apoyo de expertos en la materia o de otras dependencias y entidades públicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 318.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Iniciado el trámite, una vez cubiertos los requisitos que establece la Ley Orgánica del Municipio Libre y presentada la iniciativa del Decreto de erección suscrita por la persona Titular del Poder Ejecutivo del Estado, las y los ciudadanos que representen por lo menos el 5% del total inscrito en el padrón electoral que corresponda al municipio o Municipios afectados que se pretende escindir, deberán solicitar formalmente al Congreso del Estado someter a referéndum entre las y los ciudadanos del municipio o Municipios afectados, la erección del nuevo municipio. Este requisito será indispensable para erigir nuevos Municipios. Tanto la solicitud de referéndum como el procedimiento, se sujetarán a lo dispuesto por la ley de participación ciudadana del Estado Libre y Soberano de Guerrero.
 
@@ -4602,9 +4602,9 @@ Para modificar los límites de los Municipios, suprimirlos o fusionarlos serán 
 
 #### CAPÍTULO SÉPTIMO · DEL PROCEDIMIENTO ESPECIAL EN MATERIA DE DERECHOS HUMANOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 321.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 La Comisión de los Derechos Humanos del Estado, en forma oportuna, hará del conocimiento de la Comisión legislativa de Derechos Humanos, la no aceptación o el incumplimiento u omisión injustificada de las recomendaciones aceptadas por cualquier persona servidora pública, la que tendrá derecho a expresar ante la misma, las razones de su conducta o bien justificar los hechos u omisiones en que hubiere incurrido, previo informe que le sea requerido.
 
@@ -4614,9 +4614,9 @@ Los hechos que haga del conocimiento la Comisión de los Derechos Humanos del Es
 
 El procedimiento iniciará con la solicitud formal presentada por la Comisión de los Derechos Humanos del Estado, en la que se expresarán los antecedentes y consideraciones pertinentes, asimismo deberán acompañarse las documentales necesarias para ilustrar el caso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 323.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Comisión Legislativa de Derechos Humanos, si lo considera necesario, someterá a consideración del Pleno la solicitud de comparecencia de la o las autoridades respectivas y establecerá el formato de la comparecencia, en el que se deberá incluir la participación de la Presidenta o Presidente de la Comisión de los Derechos Humanos del Estado y el requerimiento de un informe a la autoridad cuya comparecencia se solicita, así como para que acompañe la documentación que estime pertinente.
 
@@ -4634,15 +4634,15 @@ MARTES 06 DE MAYO DE 2025)
 
 Las Preseas y reconocimientos previstos en este Capítulo se otorgarán en correspondencia pública de una conducta o de una trayectoria vital ejemplares; por servicios notables prestados en beneficio de la humanidad, de la Nación, del Estado, de la comunidad o de cualquier persona; o por la realización de obras científicas, artísticas o culturales singularmente destacadas.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 325.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Preseas y reconocimientos podrán concederse con carácter póstumo, para lo cual, se entregará simbólicamente el pergamino y las Preseas o Medalla al o los familiares del homenajeado, que sean designados por la misma familia en el acto que para el efecto se realice. De no haber sido localizado familiar alguno, la o el director de una institución educativa vinculada con la vida del homenajeado o que lleve el nombre de éste, podrá recibir el reconocimiento y guardarlo en el lugar de honor que corresponda en la institución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 326.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Los reconocimientos se podrán otorgar en los términos previstos en este Capítulo, a las y los ciudadanos ya sea considerados como personas en lo individual o en grupo, a las personas morales y a las instituciones, que con su actuar hayan dado prestigio al Estado de Guerrero, o contribuido significativamente al desarrollo político, económico, social o cultural de Guerrero o de la Nación.
 
@@ -4728,9 +4728,9 @@ Para el estudio y dictaminación de la iniciativa la Presidenta o Presidente de 
 
 #### CAPÍTULO NOVENO · DEL ANÁLISIS Y APROBACIÓN DEL PLAN ESTATAL DE DESARROLLO
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 332.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El análisis y la aprobación del Plan Estatal de Desarrollo se sujetarán al siguiente procedimiento:
 
@@ -4756,15 +4756,15 @@ El seguimiento de los objetivos y metas trazados en el Plan Estatal de Desarroll
 
 ##### SECCIÓN I · DE LA SUBSTANCIACIÓN DE LOS PROCEDIMIENTOS DE RESPONSABILIDAD DE LOS SERVIDORES PÚBLICOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 334.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para la substanciación de las denuncias de juicio político o para la declaración de procedencia que se presenten en contra de las personas servidoras públicas, a que se refieren el Artículo 195 numeral 1 de la Constitución Política del Estado, se observarán estrictamente las reglas que se establecen en la Ley de Responsabilidades de los Servidores Públicos, así como las disposiciones contenidas en el presente Capítulo.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 335.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las Comisiones competentes, para el cumplimiento de sus atribuciones podrán auxiliarse de los diversos órganos del Congreso del Estado y podrán habilitar notificadores que lleven a cabo toda clase de notificaciones y emplazamientos. La Secretaria o Secretario de la Comisión, rubricará las hojas que integren el expediente y las foliará adecuadamente.
 
@@ -4808,15 +4808,15 @@ II. . La suspensión, es la sanción que consiste en la privación temporal del 
 
 III. . La revocación, consiste en la anulación del mandato de uno o más de las y los integrantes del Ayuntamiento; implica a su vez, su destitución
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 339.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Los procedimientos para la suspensión o desaparición de un Ayuntamiento; la suspensión o revocación del cargo o mandato de una, uno o más de sus integrantes, se seguirán conforme a las causales y trámite que señala la Ley Orgánica del Municipio Libre del Estado e invariablemente deberán dar lugar a la presentación de las pruebas idóneas; y las y los implicados, tendrán derecho a ofrecer y desahogar pruebas y alegar lo que a su derecho convenga.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 340.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Cuando se suspenda a un ayuntamiento se llamará a las y los suplentes o se procederá conforme a la Ley
 
@@ -4824,17 +4824,17 @@ En la declaración de desaparición de un ayuntamiento, si no procediera la cele
 
 ##### SECCIÓN III · DE LA SUSPENSIÓN O REVOCACIÓN DEL CARGO O MANDATO DE MIEMBROS DE LOS AYUNTAMIENTOS
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 341.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Decretada la suspensión o revocación del mandato de una, uno o más de los integrantes del Ayuntamiento, éste llamará a la o el suplente o las y los suplentes para que rindan la protesta y ocupen el cargo correspondiente, dentro del plazo de cinco días hábiles siguientes a la notificación de la resolución del Congreso del Estado.
 
 #### CAPÍTULO DÉCIMO PRIMERO · DE LA EXPEDICIÓN DEL BANDO SOLEMNE DE GOBERNADOR ELECTO
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 342.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Conforme a la declaración de Gobernadora o Gobernador Electo del Estado Libre y Soberano de Guerrero que hubiere hecho la autoridad competente, corresponde a la Presidenta o Presidente de la Mesa Directiva disponer la elaboración inmediata del Bando Solemne; darlo a conocer al Pleno en la sesión más próxima; ordenar su publicación en el Periódico Oficial del Gobierno del Estado y tomar las medidas necesarias para que se difunda en las principales oficinas públicas del Estado y de los Municipios, así como a los tres Poderes de la Unión y del resto de las Entidades Federativas.
 
@@ -4856,9 +4856,9 @@ La Presidencia de la Mesa Directiva deberá administrar un sistema electrónico 
 
 #### CAPÍTULO DÉCIMO TERCERO · DE LAS CONTROVERSIAS CONSTITUCIONALES Y DE LAS ACCIONES DE INCONSTITUCIONALIDAD
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 344.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para la sustanciación de las controversias constitucionales previstas en el Artículo 105 fracción I, de la Constitución General, se seguirá el siguiente procedimiento:
 
@@ -4898,9 +4898,9 @@ Las acciones de ceremonial y el protocolo estarán a cargo de la Conferencia, co
 
 En los casos de sesiones y ceremonias en las que se reciban personas invitadas o visitantes, la Conferencia conformará las Comisión de cortesía que se requeran (SIC) y establecerá su función
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 349.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Cuando asista a alguna sesión solemne la Presidenta o Presidente de la República o su representante, ocupará el lugar situado a la derecha de la Presidenta o Presidente de la Mesa Directiva; la persona titular del Poder Ejecutivo del Estado, el de la derecha de aquél y la Presidenta o Presidente del Tribunal Superior de Justicia al lado izquierdo de la Presidenta o Presidente de la Mesa Directiva.
 
@@ -4912,17 +4912,17 @@ Si se tratara de la sesión solemne en la que la persona titular del Poder Ejecu
 
 En el momento de rendir protesta la persona titular del Poder Ejecutivo del Estado, las Diputadas y Diputados, incluyendo a quien presida la Mesa Directiva y demás asistentes a la sesión, deberán estar de pie.
 
-*ADICIONADO P.O. EDICIÓN No. 57, MARTES 19 DE JULIO DE 2022) DECRETO 212*
-
 ###### Artículo 349 Bis.
+
+*ADICIONADO P.O. EDICIÓN No. 57, MARTES 19 DE JULIO DE 2022) DECRETO 212*
 
 Una vez realizada la toma de Protesta de la persona que asuma la titularidad del Poder Ejecutivo, deberá emitir un pronunciamiento donde establecerá las posturas ideológicas, políticas y administrativas, que conducirán el ejercicio gubernamental en el periodo de su mandato.
 
 Posteriormente, las Representaciones y Grupos Parlamentarios que integren la Legislatura, deberán fijar postura respecto a la conducción ideológica, política y administrativa del Poder Ejecutivo en el periodo gubernamental de que se trate.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 350.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Se designará una Comisión de Cortesía, para introducir al recinto y acompañar posteriormente a su lugar o fuera del mismo, a las personas en los supuestos que a continuación se mencionan:
 
@@ -4936,17 +4936,17 @@ III. A quienes así lo determine la Presidenta o Presidente de la Mesa Directiva
 
 Tratándose de sesiones solemnes, las Secretarias y Secretarios de la Mesa Directiva deberán dejar vacantes los lugares que les correspondan y ocuparán los que al efecto se les habiliten para cumplir con sus funciones.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 352.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 En las sesiones a las que acudan gobernadoras y gobernadores de otras Entidades, personas funcionarias de alto nivel de la Federación, del Estado o de otras Entidades Federativas, de los Municipios, integrantes del cuerpo diplomático y consular, o quien así lo determine la Presidenta o Presidente de la Mesa Directiva, se destinarán lugares preferentes para dichas personas.
 
 Cuando se otorgue por la Presidenta o Presidente de la Mesa Directiva el uso de la palabra a quien no tenga calidad de Diputada o Diputado, se le asignará un lugar específico.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 353.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Las visitas de cortesía al Congreso del Estado que no impliquen asistencia a una sesión, por parte de representantes diplomáticos u otras personalidades, las atenderá la Presidenta o Presidente o quien designe para tal propósito entre los demás integrantes de la Mesa Directiva.
 
@@ -4982,17 +4982,17 @@ El personal del Congreso del Estado estará obligado a dar el uso que correspond
 
 #### CAPÍTULO TERCERO · DEL CABILDEO
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 357.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Se entiende por cabildeo la actividad que realizan personas dedicadas a promover intereses legítimos de particulares, ante los Órganos directivos y Comisiones del Congreso del Estado o ante Diputadas y Diputados en lo individual o en conjunto, con el propósito de influir en decisiones que les corresponden en ejercicio de sus facultades.
 
 Las Comisiones y las Diputadas y Diputados informarán por escrito a la Mesa Directiva, para su conocimiento, de las actividades realizadas ante ellos por cabilderos en la promoción de sus intereses.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 358.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 Las Diputadas y Diputados o el personal de apoyo no podrán aceptar dádivas o pagos en efectivo o en especie por parte de persona alguna que realice cabildeo o participe de cualquier otro modo para influir ilícitamente en las decisiones del Congreso del Estado.
 
@@ -5002,9 +5002,9 @@ Toda infracción a esta norma será castigada en términos de las Leyes de respo
 
 #### CAPÍTULO PRIMERO · DE LA COMUNICACIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE II, MARTES 07 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 359.
+
+*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE II, MARTES 07 DE JUNIO DE 2024*
 
 La Dirección de Comunicación será la responsable de difundir la información oficial sobre las actividades desarrolladas por el Pleno, los Órganos Directivos, las Comisiones y los Comités del Congreso, así como por las Diputadas y los Diputados, en los términos de esta Ley Orgánica, su Reglamento y demás disposiciones aplicables.
 
@@ -5016,9 +5016,9 @@ Integrará para su presentación y aprobación por la Junta de Coordinación Pol
 
 La Dirección de comunicación atenderá en igualdad de condiciones a las personas representantes de los medios de información y les brindarán las facilidades necesarias para el desempeño de sus tareas.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 360.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 Para facilitar el desempeño de sus actividades, las personas representantes de los medios de información asistirán a las Sesiones debidamente acreditados ante la Dirección de Comunicación y ocuparán los lugares que les sean asignados.
 
@@ -5036,21 +5036,21 @@ MARTES 23 DE MAYO DE 2023)
 
 #### CAPÍTULO PRIMERO BIS · DEL CANAL DE RADIO Y TELEVISIÓN DEL CONGRESO
 
-*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
-
 ###### Artículo 361 BIS.
+
+*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
 
 Para la difusión de las actividades a que hace referencia el artículo 361, el Congreso del Estado contará con un órgano denominado “Canal de Radio y Televisión del Congreso”, el cual funcionará con base en los permisos y las autorizaciones que le asigne la autoridad competente y de conformidad con las normas técnicas aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
-
 ###### Articulo 361 TER.
+
+*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
 
 EL Canal de Radio y Televisión del Congreso del Estado, es el órgano técnico desconcentrado de difusión de la actividad legislativa, el cual contribuiría a la información, el análisis y las discusiones amplias y públicas de la situación Estatal y Municipal vinculada con los trabajos legislativos.
 
-*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
-
 ###### Artículo 361 QUATER.
+
+*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
 
 Para el cumplimiento de sus fines, el Canal de Radio y Televisión del Congreso, se sujetará a lo siguiente:
 
@@ -5068,17 +5068,17 @@ IV. El Canal de Radio y televisión del Congreso, podrá recibir por concepto de
 
 V. Establecer convenios de colaboración y coordinación con las dependencias y entidades del Estado y de la Federación, para efectos de su buen funcionamiento.
 
-*REFORMADA, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
-
 ###### Articulo 361 QUINQUIES.
+
+*REFORMADA, P.O. EDICIÓN No. 41 ALCANCE II, MARTES 23 DE MAYO DE 2023*
 
 El órgano superior del Canal de Radio y Televisión del Congreso será la Junta de Coordinación Política.
 
 #### CAPÍTULO SEGUNDO · DE LA GACETA PARLAMENTARIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 362.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 La Gaceta Parlamentaria es el órgano informativo oficial del Congreso del Estado y contará con un Consejo Directivo, formado por los miembros de la Conferencia y por las Secretarios y/o Secretarios Parlamentarios y Financiero; la Presidenta o Presidente de la Junta de Coordinación lo será del Consejo
 
@@ -5206,9 +5206,9 @@ La administración de los Tableros de Avisos y Notificaciones corresponderá a l
 
 #### CAPÍTULO QUINTO · DE LA BIBLIOTECA SIERVO DE LA NACIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 367.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 El Congreso del Estado conformará, mantendrá y acrecentará el acervo bibliográfico y de otros contenidos científico, cultural o informativo, de la Biblioteca Siervo de la Nación, para contribuir al cumplimiento de las atribuciones del propio Congreso del Estado, sus Comisiones y diputadas y diputados. Estos acervos tendrán carácter público.
 
@@ -5218,9 +5218,9 @@ VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706
 
 #### CAPITULO SEXTO · DE LA SEGURIDAD Y VIGILANCIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
-
 ###### Artículo 368.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 47 ALCANCE I, 13 DE JUNIO DE 2025*
 
 El Congreso del Estado, tendrá una Dirección de Seguridad y Vigilancia Interna, y será la encargada de la protección de las y los trabajadores, visitantes así como de las Diputadas y Diputados que se encuentren en el interior del recinto oficial, así como de los bienes muebles e inmuebles propiedad del Congreso del Estado, conforme al protocolo de seguridad y vigilancia del poder legislativo.
 

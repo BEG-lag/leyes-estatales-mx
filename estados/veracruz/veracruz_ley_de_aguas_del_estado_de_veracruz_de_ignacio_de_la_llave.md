@@ -19,9 +19,9 @@ congress_last_reform: '2020-02-04'
 
 #### CAPÍTULO I · DEL OBJETO DE LA LEY
 
-*REFORMADO, PRIMER PÁRRAFO; 23 DE AGOSTO DE 2018*
-
 ###### Artículo 1.
+
+*REFORMADO, PRIMER PÁRRAFO; 23 DE AGOSTO DE 2018*
 
 La presente Ley es de orden público e interés social y tiene por objeto reglamentar el artículo 8 de la Constitución Política del Estado, en materia de aguas de jurisdicción estatal, así como establecer las bases de coordinación entre los ayuntamientos y el Ejecutivo del Estado, en caso de aguas de jurisdicción nacional estarán a los dispuesto por la legislación federal respectiva.
 
@@ -57,9 +57,9 @@ VI. Convenir la asunción del ejercicio de sus funciones, la ejecución y operac
 
 Los ayuntamientos y el Ejecutivo del estado estarán obligados a fomentar el uso racional del recurso hidráulico y el establecimiento de sistemas de información necesarios para su mejor explotación, uso o aprovechamiento, los vecinos del estado serán responsables por el uso del agua en los términos de la presente ley.
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 Los ayuntamientos, de conformidad con lo dispuesto por la Ley Orgánica del Municipio Libre, esta ley y demás leyes del estado, prestarán, directamente o a través de sus correspondientes Organismos Operadores, los servicios públicos de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales. Asimismo, administrarán las aguas propiedad de la nación que tuvieren asignadas, hasta antes de su descarga en cuerpos y corrientes que no sean de su propiedad.
 
@@ -197,9 +197,9 @@ En cualquier caso, la prestación del servicio se ajustará a criterios de gener
 
 #### CAPÍTULO II · DEL SISTEMA VERACRUZANO DEL AGUA
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 6.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 El Sistema Veracruzano del Agua se integra por el conjunto de políticas, instrumentos, planes, programas, proyectos, obras, acciones, bases y normas que regulan la explotación, uso y aprovechamiento de las agua en el territorio del estado de Veracruz y la prestación de los servicios públicos de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales.
 
@@ -271,13 +271,13 @@ En los casos de utilidad pública, la Comisión y los Organismos Operadores Muni
 
 El Ejecutivo del Estado, por sí o a promoción de la Comisión o del Organismo Operador Municipal respectivo, podrá decretar la expropiación o la ocupación temporal correspondiente, sujetándose a las Leyes sobre la materia.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 30 DE JULIO DE 2007*
-
 #### CAPITULO III · DE LA PROGRAMACIÓN HIDRAÚLICA EN EL ESTADO
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
+*REFORMADA SU DENOMINACIÓN, G.O. 30 DE JULIO DE 2007*
 
 ###### Artículo 12.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 La conducción, planeación, formulación, promoción, instauración, ejecución y evaluación de la Programación Hidráulica en el Estado comprenderá:
 
@@ -295,23 +295,23 @@ VI. La medición sistemática de la ocurrencia del agua, el aprovechamiento del 
 
 La programación hidráulica del Estado se constituirá en el subprograma específico por Entidad, correspondiente al Estado de Veracruz, a que se refiere la Ley federal de la materia.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 Corresponderá a la Comisión del Agua del Estado de Veracruz, a través del Consejo del Sistema Veracruzano del Agua la formulación, seguimiento, evaluación y actualización de la programación hidráulica en el Estado, con la participación de los gobiernos estatal y municipales y los usuarios.
 
 En las disposiciones reglamentarias de esta Ley, se establecerán los procedimientos para la participación de las autoridades estatales, municipales y los usuarios dela gua en el proceso de programación hidráulica.
 
-*ADICIONADO, G.O. 30 DE JULIO DE 2007*
-
 ### TÍTULO SEGUNDO · DE LAS AUTORIDADES ESTATALES Y MUNICIPALES
+
+*ADICIONADO, G.O. 30 DE JULIO DE 2007*
 
 #### CAPITULO I · DE LAS AUTORIDADES ESTATALES
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El Ejecutivo del Estado tendrá las atribuciones siguientes:
 
@@ -329,13 +329,13 @@ VI. Establecer las vedas de control y protección de cuerpos de agua de jurisdic
 
 VII. Las demás que expresamente le señale la presente Ley y otras disposiciones legales aplicables.
 
-*ADICIONADA, G.O. 30 DE JULIO DE 2007*
-
 ##### SECCIÓN PRIMERA · DEL LA COMISIÒN DEL AGUA DEL ESTADO DE VERACRUZ.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
+*ADICIONADA, G.O. 30 DE JULIO DE 2007*
 
 ###### Artículo 15.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 Se crea la Comisión del Agua del Estado de Veracruz como un organismo público descentralizado, dotado de autonomía de gestión, personalidad jurídica y patrimonio propios, cuya organización y funcionamiento se regirá por las disposiciones de esta ley y su reglamento; su domicilio se localizará en la ciudad de Xalapa-Enríquez. La Comisión fungirá como Organismo Operador Estatal, será responsable de la coordinación, plantación y supervisión del Sistema Veracruzano del Agua y tendrá las atribuciones siguientes:
 
@@ -389,9 +389,9 @@ XXIII. Establecer, organizar, supervisar y operar el Sistema de Información Hid
 
 XXIV. Integrar los balances hidráulicos superficiales y subterráneos, de acuerdo con las normas aplicables, y definir la disponibilidad por cuencas, subcuencas y acuíferos, para apoyar la integración de los planes de desarrollo estatal y municipales.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 16.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El patrimonio de la Comisión estará constituida por:
 
@@ -411,9 +411,9 @@ VII. Los demás bienes y derechos que adquiera por cualquier título legal.
 
 Los bienes de la Comisión, afectos directamente a la prestación de los servicios públicos de suministro de agua en bloque, agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, serán inembargables e imprescriptibles.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 La administración de la Comisión estará a cargo de:
 
@@ -423,9 +423,9 @@ II. El Director General.
 
 La Comisión tendrá el personal técnico y administrativo que requiera para su funcionamiento, en términos de lo señalado por las disposiciones legales, reglamentarias y presupuestales aplicables.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El consejo de Administración se integrará por los siguientes miembros;
 
@@ -445,9 +445,9 @@ El Consejo de Administración, previo acuerdo de sus integrantes, podrá invitar
 
 El Consejo de Administración será presidido por el Gobernador del Estado o, en sus ausencias, por quién éste designe de entre sus demás miembros; sesionará por lo menos una vez cada tres meses y tomará sus resoluciones por mayoría de votos de sus miembros presentes. Sólo en caso de empate el Presidente tendrá voto de calidad.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El Consejo de Administración tendrá las siguientes atribuciones indelegables:
 
@@ -477,9 +477,9 @@ XII. Aprobar y expedir el reglamento interior de la Comisión, así como los man
 
 XIII. Las demás que le otorguen la presente ley y las disposiciones legales aplicables.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 Al frente de la Comisión habrá un Director General, quien deberá cumplir con los requisitos siguientes:
 
@@ -495,9 +495,9 @@ IV. Derogada.
 
 V. No tener antecedentes penales por la comisión de delitos realizados con dolo, excepto en los que se haya concedido los beneficios de conmutación o suspensión condicional de la sanción.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El Gobernador del Estado nombrará y removerá libremente al Director General, quien tendrá las siguientes atribuciones:
 
@@ -553,41 +553,41 @@ XX. Firmar los títulos de Concesión que se emitan por la administración de la
 
 XXI. Las demás que señale expresamente esta Ley o las aplicables.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 La Comisión para el manejo y mejor desempeño de sus funciones contará con el personal necesario e indispensable que será designado libremente por el Director General.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El órgano de vigilancia de la Comisión se integrará y tendrá las atribuciones que el reglamento de esta ley disponga y su titular será designado en términos de la legislación aplicable.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 La Comisión, a petición de los Ayuntamientos, podrá prestar transitoriamente, de conformidad con lo dispuesto por la Constitución Federal, la Constitución Local y demás legislación aplicable, los servicios públicos de suministro de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, así como realizar la construcción, operación, conservación y mantenimiento de la infraestructura hidráulica correspondiente.
 
 La Comisión, durante el período de operación transitoria a que se refiere el párrafo anterior, tendrá las facultades que expresamente le otorguen la presente ley y demás disposiciones legales aplicables a los organismos operadores municipales.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 25.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 El Director General designará y removerá libremente a quienes estén al frente de las Oficinas Operadoras de la Comisión a través de los cuales preste el servicio de suministro de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 Para cumplir con la atribución de coordinar, planear y supervisar la programación hidráulica estatal, la Comisión integrará un órgano consultivo denominado Consejo del Sistema Veracruzano del Agua.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El Consejo del Sistema Veracruzano del Agua será presidido por el Gobernador del Estado y se integrará con los vocales siguientes:
 
@@ -631,17 +631,17 @@ IX. Un Secretario Técnico del Consejo, que será el Director General de la Comi
 
 Previo acuerdo del Consejo, podrán participar en sus sesiones, titulares de los Organismos operadores Municipales, regionales, representantes de organizaciones del sector social y privado, así como de las dependencias, entidades u órganos de naturaleza estatal o federal en la Entidad, vinculados directamente con la materia de aguas.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 El Consejo se reunirá en sesión ordinaria cada tres meses, así como las extraordinarias que, a juicio de sus integrantes, sean necesarias.
 
 El Consejo tomará sus resoluciones mediante el voto de la mayoría de sus miembros presentes y, solo en caso de empate, el Presidente tendrá voto de calidad.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2007*
-
 ###### Artículo 29.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2007*
 
 Corresponde al Consejo del sistema Veracruzano del Agua:
 
@@ -659,9 +659,9 @@ VI. Las demás que sean compatibles con su objeto.
 
 #### CAPÍTULO II · DE LAS AUTORIDADES MUNICIPALES
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 30.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 Los Ayuntamientos o, en su caso, los organismos operadores municipales a que se refiere el artículo 3 de esta ley, prestarán los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales. Asimismo, realizarán la construcción de las obras públicas necesarias para la prestación de dichos servicios y cobrarán al usuario las tarifas o cuotas correspondientes; realizarán acciones tendientes a la generación de agua y ala declaratoria de zonas de conservación a las que se determinen como de recarga de mantos y promoverán el pago de los servicios ambientales.
 
@@ -785,9 +785,9 @@ Por cada representante propietario se nombrará un suplente, en el caso de los u
 
 Se podrá invitar a las sesiones del Órgano de Gobierno, a representantes de las dependencias federales, estatales o municipales, vinculados directamente con la materia de agua, los que participarán con voz, pero sin voto.
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 38.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 El Órgano del Gobierno tendrá las siguientes atribuciones indelegables:
 
@@ -845,9 +845,9 @@ Los acuerdos y resoluciones se tomarán por mayoría de votos de los asistentes 
 
 El Órgano de Gobierno celebrará sesiones ordinarias al menos una vez al mes y las extraordinarias que sean necesarias, cuando las convoquen el Presidente o la mayoría de sus miembros.
 
-*REFORMADO; PRIMER PÁRRAFO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO; PRIMER PÁRRAFO, G.O. 23 DE AGOSTO DE 2018*
 
 Al frente del Organismo Operador habrá un Director, quien deberá cumplir con los requisitos que establece la Ley Orgánica del Municipio Libre, deberá contar con conocimientos técnicos en el ramo o experiencia técnica no menor a 3 años, en cualquiera de los supuestos, estos deben ser comprobados; el Director será designado y removido por el Ayuntamiento, a propuesta del Órgano de Gobierno, y tendrá las siguientes atribuciones:
 
@@ -903,17 +903,17 @@ El informe a que se refiere el párrafo anterior, deberá contener en forma expl
 
 ##### SECCIÓN SEGUNDA · DE LOS ORGANISMOS OPERADORES INTERMUNICIPALES
 
-*REFORMADO, G.O. 09 DE ENERO DE 2007*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
 Dos o más ayuntamientos podrán crear un Organismo Operador Intermunicipal, en términos de lo dispuesto en la Ley Orgánica del Municipio Libre.
 
 Tratándose de entidades paramunicipales que funjan como Organismo Operadores Municipales en alguno de los ayuntamientos interesados, éstos solicitarán, previo acuerdo de cabildo, autorización del Congreso del Estado para coordinarse en la prestación de los servicios públicos a que se refiere esta ley. Cuando se trate de la formación de organismos Operadores Intermunicipales con municipios de otros estados, los ayuntamientos requerirán que el convenio respectivo sea aprobado por el Congreso del Estado.
 
-*REFORMADO, G.O. 09 DE ENERO DE 2007*
-
 ###### Artículo 43.
+
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
 El instrumento de creación de la entidad paramunicipal determinará, conforme a la legislación las condiciones para prestar el servicio público en forma intermunicipal.
 
@@ -921,9 +921,9 @@ Dicho instrumento precisará las reglas para designar al presidente del órgano 
 
 El Organismo Operador Intermunicipal tendrá, en lo aplicable, la estructura, operación y administración de los organismos operadores municipales, el cual se subrogará en las responsabilidades y asumirá los derechos y obligaciones de los organismos que se extingan.
 
-*ADICIONADO, G.O. 09 DE ENERO DE 2007*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
 Las normas que regulan los derechos por la prestación del servicio público; la aplicación de las sanciones por infracciones a esta ley; la planeación, programación y presupuestación del gasto público; la administración financiera, así como de recursos humanos y materiales; la contabilidad gubernamental y la integración de la cuenta pública; la administración y contratación de deuda pública, así como el dominio y administración de los bienes del Organismo Operador Intermunicipal, se sujetarán a lo dispuesto en el Código Hacendario Municipal del Estado de Veracruz de Ignacio de la Llave, aún cuando los ayuntamientos participantes tengan su propio Código Hacendario Municipal.
 
@@ -933,9 +933,9 @@ Los Organismos Operadores Intermunicipales entregarán mensualmente al Congreso 
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 Se considera de interés público la promoción y fomento de la participación organizada del sector social y del sector privado para el financiamiento, construcción, ampliación, rehabilitación, mantenimiento, conservación, operación y administración de la infraestructura hidráulica del estado de Veracruz-Llave, así como para la prestación de los servicios públicos de suministro de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales; y las acciones que promuevan el reúso de las aguas tratadas.
 
@@ -1169,9 +1169,9 @@ III. A solicitud del usuario, para hacer trabajos de remodelación, construcció
 
 IV. El usuario no cumpla con las obligaciones contenidas en la presente ley;
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 76.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
 
 El prestador del servicio dictaminará y autorizará la factibilidad del otorgamiento del servicio a nuevos fraccionamientos o conjuntos habitacionales, comerciales, industriales o mixtos, considerando la disponibilidad del agua y la infraestructura para su prestación.
 
@@ -1237,9 +1237,9 @@ Para la contratación, conexión y prestación del servicio de drenaje y alcanta
 
 Corresponde a los usuarios no domésticos que efectúen descargas de aguas residuales a los sistemas de drenaje y alcantarillado, reintegrarlas en condiciones para su aprovechamiento y mantener el equilibrio ecológico de los ecosistemas o, en su caso, cubrir al prestador del servicio los costos por el servicio de tratamiento de agua.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 85.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
 
 Para efectos de lo dispuesto en el artículo anterior, los organismos operadores, en el ámbito de sus respectivas atribuciones y en coordinación con las autoridades competentes, deberán:
 
@@ -1281,15 +1281,15 @@ La construcción de la obras y el costo de la operación de los sistemas municip
 
 El Organismo Operador podrá supervisar que los proyectos y obras realizadas por los usuarios no domésticos, para el tratamiento y disposición de aguas residuales que se descarguen en el sistema de drenaje y alcantarillado, cumplan con las disposiciones en esa materia.
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 90.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 No efectuarán el pago de las cuotas y tarifas por tratamiento y disposición de aguas residuales a que se refiere el artículo 103 de esta ley, los propietarios o poseedores de los predios responsables de las descargas que demuestren que éstas cumplen con las diversas disposiciones aplicables en materia de calidad de aguas residuales, comprobación que se hará en la forma y términos que determine el reglamento de la presente ley;
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 91.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
 
 Los Organismos Operadores elaborarán y notificarán a las autoridades competentes y al Consejo, el inventario de las descargas de aguas residuales no domésticas que se vierten al sistema de drenaje y alcantarillado a su cargo, en el que se incluirán los volúmenes y condiciones particulares de descarga autorizados.
 
@@ -1371,9 +1371,9 @@ El órgano de gobierno del organismo operador o el concesionario podrán, a su j
 
 El órgano de gobierno del organismo operador o el concesionario deberán establecer las reglas para el otorgamiento de los subsidios, la forma de acreditación y la condición de que por ningún motivo se extenderá el beneficio del subsidio a más de un inmueble por persona.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 09 DE ENERO DE 2007*
-
 ###### Artículo 101.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 09 DE ENERO DE 2007*
 
 Las tarifas para el cobro de los servicios de suministro de agua potable, drenaje, alcantarillado y tratamiento de aguas residuales, una vez aprobados se publicarán en la Gaceta Oficial del Estado y en la tabla de avisos del Ayuntamiento del municipio correspondiente. El Consejo vigilará la correcta aplicación de las metodologías y dictaminará lo conducente, pudiendo hacer observaciones al prestador de los servicios.
 
@@ -1409,9 +1409,9 @@ El cálculo de las cuotas por consumo de agua potable se efectuará aplicando la
 
 Cuando no se pueda determinar el volumen de agua, como consecuencia de la descompostura del medidor por causas no imputables al usuario, la tarifa de agua se pagará conforme a la cantidad de metros cúbicos usados en promedio de los tres últimos períodos, o en su defecto, del último periodo pagado, en los casos que determine el reglamento.
 
-*REFORMADO; G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 105.
+
+*REFORMADO; G.O. 23 DE AGOSTO DE 2018*
 
 La determinación y pago de la cuota por consumo de agua, alcantarillado y saneamiento, se realizará por períodos mensuales y se deberá efectuar dentro del mes siguiente al período que se cubre. La falta de pago de los servicios, de dos periodos consecutivos faculta al prestador a requerir el pago y en caso de incumplimiento, suspenderlo hasta que se cubra el adeudo y los gastos por el restablecimiento del servicio.
 
@@ -1447,9 +1447,9 @@ Además de las señaladas en el artículo 1 de esta Ley, se estiman aguas de jur
 
 La jurisdicción estatal de las aguas a que se refiere el párrafo anterior, subsistirá aun cuando las agua no cuenten con la declaratoria respectiva, emitida por el Ejecutivo del Estado; asimismo, subsistirá la propiedad de esas aguas, cuando mediante la construcción de obras, sean desviadas del cauce o de vaso originales, o se impida su afluencia a ellos. Las aguas residuales provenientes del uso de las aguas de jurisdicción estatal tendrán el mismo carácter.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 109.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE JUNIO DE 2006*
 
 El Ejecutivo del estado, a través de la Comisión y con base en los lineamientos que establezca el Consejo del Sistema Veracruzano del Agua, vigilará que la explotación, uso, aprovechamiento, distribución y control de las aguas de jurisdicción estatal, se realice en los términos de la presente ley y demás legislación aplicable.
 
@@ -1749,9 +1749,9 @@ III. Definir las normas técnicas y realizar las acciones necesarias para evitar
 
 Las disposiciones contenidas en este capítulo serán aplicables para los organismos operadores de los servicios de agua potable, drenaje y tratamiento y disposición de aguas residuales, respecto de las obras que realicen para mejorar prestación del servicio.
 
-*REFORMADO, G.O. 6 DE JUNIO DE 2006*
-
 ###### Artículo 137.
+
+*REFORMADO, G.O. 6 DE JUNIO DE 2006*
 
 Los usuarios de las aguas de jurisdicción estatal, y los de los servicios públicos de agua potable, drenaje y tratamiento y disposición de aguas residuales, deberán conservar y mantener en óptimo estado sus instalaciones hidráulicas para evitar fugas y desperdicios de agua, así como para contribuir a la prevención y control de la contaminación del recurso y pago de los servicios ambientales.
 
@@ -1897,9 +1897,9 @@ XXVI. No registrar las instalaciones u obras hidráulicas ante la Comisión; o
 
 XXVII. Incurrir en cualesquiera otra violación a los preceptos que señala esta ley y su reglamento.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 149.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 Las faltas a que se refiere al artículo anterior, serán sancionadas administrativamente por la autoridad estatal, municipal o los organismos operadores, con multas equivalentes a Unidades de Medida y Actualización vigente y en el momento en que se cometa la infracción:
 

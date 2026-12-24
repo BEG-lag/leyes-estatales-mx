@@ -291,9 +291,9 @@ IV. El Jurado de Procedencia acordará, por el voto de las dos terceras partes d
 
 2\. Si el Jurado de Procedencia acuerda que no ha lugar a proceder penalmente, o no se integra la mayoría calificada que exige el numeral anterior para la resolución condenatoria, se ordenará archivar el expediente como asunto totalmente concluido.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 8 DE AGOSTO DE 2007*
-
 ###### Artículo 36.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 8 DE AGOSTO DE 2007*
 
 1\. Si el Jurado de Procedencia acuerda proceder penalmente, el servidor público será privado del fuero constitucional, y quedará inmediatamente separado de su empleo, cargo o comisión, y sujeto a la jurisdicción de los tribunales competentes.
 

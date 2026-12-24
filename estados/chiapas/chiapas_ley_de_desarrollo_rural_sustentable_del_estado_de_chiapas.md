@@ -159,9 +159,9 @@ Las acciones para el desarrollo rural se realizarán conforme a criterios de pre
 
 ### TITULO II · De los Órganos de la Ley
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 Para los propósitos de esta Ley se crea la Comisión Intersecretarial para el Desarrollo Rural Sustentable del Estado de Chiapas que será presidida por la persona Titular del Poder Ejecutivo y en su ausencia por la persona Titular de la Secretaría del Campo.
 
@@ -193,9 +193,9 @@ l) Secretaría de la Mujer e Igualdad de Género.
 
 Las demás que se determine necesario para la operación de la Comisión.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 10.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 La Comisión Intersecretarial Estatal propondrá a la persona Titular del Poder Ejecutivo Estatal las políticas y criterios necesarios para la formulación de programas y acciones de las dependencias y entidades del sector público. Además, evaluará periódicamente los programas relacionados con el desarrollo rural sustentable.
 
@@ -203,9 +203,9 @@ La Comisión Intersecretarial Estatal sesionará al menos una vez al año con el
 
 La Comisión Intersecretarial Estatal podrá proponer nuevos programas de fomento agropecuario y desarrollo rural sustentable para su inclusión en el Proyecto de Presupuesto de Egresos del ejercicio fiscal correspondiente, según las necesidades y prioridades del sector.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 11.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 Se crea el Consejo Estatal para el Desarrollo Rural Sustentable del Estado de Chiapas como un órgano de consulta, concertación y participación de los sectores público, social y privado, encargado de coadyuvar en la planeación, seguimiento y evaluación de las políticas, programas y acciones en materia agropecuaria, así como en la determinación de inversiones y apoyos públicos que impulsen el desarrollo económico y social en el medio rural de la entidad.
 
@@ -217,9 +217,9 @@ El Consejo Estatal será presidido por el Titular del Poder Ejecutivo del Estado
 
 #### Capítulo I · De la Planeación
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 13.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 La planeación del desarrollo rural sustentable se llevará a cabo conforme al Plan Estatal de Desarrollo y la Ley de Planeación del Estado de Chiapas, respetando los principios de participación democrática y de inclusión social.
 
@@ -227,9 +227,9 @@ Esta planeación se deberá enfocar en la sostenibilidad, el respeto a los derec
 
 El Estado promoverá la participación activa de las organizaciones de productores, pueblos y comunidades indígenas y afromexicanas, mujeres y jóvenes rurales en la planificación, ejecución y evaluación de políticas y programas de desarrollo rural.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 14.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 La planeación para el desarrollo rural deberá considerar la situación actual y futura de la población rural en un horizonte de corto, mediano y largo plazo, promoviendo la resiliencia climática y la sostenibilidad económica.
 
@@ -479,9 +479,9 @@ Se deberán desarrollar formas de aprovechamiento y mejoramiento de los recursos
 
 Quienes hagan uso productivo de las tierras deberán seleccionar técnicas y cultivos que garanticen la conservación o incremento de la productividad, de acuerdo con la aptitud de las tierras y las condiciones socioeconómicas de los productores.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 38.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 Los ejidatarios, comuneros, pueblos y comunidades indígenas y afromexicanas, propietarios o poseedores de los predios que realicen actividades agropecuarias dentro del sector rural deberán dejar el 10% de la totalidad de la superficie para la conservación de los recursos naturales.
 
@@ -501,9 +501,9 @@ La Comisión Intersecretarial Estatal, con la participación del Consejo Estatal
 
 Los programas para la tecnificación del riego que realicen los diferentes órdenes de gobierno darán atención prioritaria a las regiones en las que se registre sobreexplotación de los recursos hidráulicos subterráneos o degradación de la calidad de las aguas, en correspondencia con los compromisos de los productores de ajustar la explotación de los recursos en términos que garanticen la sustentabilidad de la producción.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 42.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 Serán materia de asistencia técnica y capacitación, la preservación y recuperación de las prácticas y los conocimientos tradicionales, vinculados al aprovechamiento sustentable de los recursos naturales, respetando usos y costumbres, tradición y tecnologías en el caso de los pueblos y comunidades indígenas y afromexicanas.
 
@@ -527,9 +527,9 @@ En atención a los criterios de sustentabilidad, la Secretaría promoverá la re
 
 Las instancias competentes establecerán los procedimientos para señalar las tierras frágiles y preferentemente forestales, donde los apoyos y acciones del Estado estarán orientadas a la selección de cultivos y técnicas sustentables de manejo de las tierras.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
-
 ###### Artículo 48.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM. 101 DE FECHA 15 DE ABRIL DEL 2026*
 
 Los ejidatarios, comuneros, pueblos y comunidades indígenas y afromexicanas, propietarios o poseedores de los predios que habiten en áreas naturales protegidas de jurisdicción estatal, tendrán prioridad para obtener los permisos, licencias y autorizaciones para desarrollar obras o actividades económicas en los términos de la Ley Ambiental para el Estado de Chiapas, de la Ley para la Adaptación y Mitigación ante el Cambio Climático en el Estado de Chiapas, de la Ley de Desarrollo Forestal Sustentable para el Estado de Chiapas, de las Normas Técnicas Ambientales Estatales y demás ordenamientos legales que resulten aplicables.
 

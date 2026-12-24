@@ -19,9 +19,9 @@ congress_last_reform: '2026-06-05'
 
 #### Capítulo I · Del Objeto y Competencia
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 Esta Ley es reglamentaria del artículo 81 de la Constitución Local y tiene por objeto regular el proceso de los siguientes medios de control constitucional:
 
@@ -37,9 +37,9 @@ IV. Acción contra la omisión legislativa.
 
 El Pleno del Tribunal Superior de Justicia del Estado, como Tribunal de Control Constitucional, es el órgano competente para conocer y resolver los medios a que se refiere el Artículo anterior.
 
-*REFORMADO , 05 DE JUNIO DE 2026*
-
 ###### Artículo 3.
+
+*REFORMADO , 05 DE JUNIO DE 2026*
 
 Para los efectos de la presente Ley se entenderá por:
 
@@ -57,23 +57,23 @@ VI. Tribunal: El Tribunal de Control Constitucional.
 
 #### Capítulo II · De las Formalidades Judiciales e Impedimentos
 
-*REFORMADO 05 DE JUNIO DE 2026*
-
 ###### Artículo 4.
+
+*REFORMADO 05 DE JUNIO DE 2026*
 
 En los procesos regulados por esta Ley serán aplicables, en lo conducente, las formalidades judiciales que prevé el Código Nacional para los juicios ordinarios.
 
-*REFORMADO , 05 DE JUNIO DE 2026*
-
 ###### Artículo 5.
+
+*REFORMADO , 05 DE JUNIO DE 2026*
 
 Los Magistrados del Tribunal deberán excusarse cuando se encuentren legalmente impedidos para actuar. Las partes sólo podrán recusarlos con expresión de causa. Los impedimentos y el procedimiento para las excusas y las recusaciones se ajustarán a lo dispuesto en el Código Nacional.
 
 #### Capítulo III · De los Términos
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 Los términos para promover los juicios de competencia constitucional y para ejercitar las acciones de inconstitucionalidad, se sujetarán a lo establecido en la Constitución Local. Tratándose de juicios de competencia contra normas, el término podrá contarse desde que se publique dicha norma, si se considera autoaplicativa o desde su primer acto de aplicación, a elección del actor
 
@@ -141,9 +141,9 @@ Las autoridades que participen en los procesos a que se refiere esta Ley, deber�
 
 Las autoridades no podrán otorgar poder o mandato alguno; sin embargo bajo su más estricta responsabilidad, podrán acreditar delegados para que concurran a las audiencias y en ellas desahoguen pruebas y expresen alegatos verbales, así como para recibir las notificaciones que les correspondan.
 
-*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2004*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2004*
 
 Para que sean admitidas a trámite las demandas, reconvenciones, ampliaciones y contestaciones que presenten el Poder Legislativo, los Ayuntamientos o Concejos Municipales, la Comisión Estatal de Derechos Humanos, la Universidad Autónoma de Tlaxcala y en general cualquier autoridad colegiada, así como los partidos políticos, darán contestación a través de sus representantes legítimos.
 
@@ -161,9 +161,9 @@ Siempre que dos o más personas, o autoridades litiguen unidas, deberán designa
 
 #### Capítulo I · De las Partes
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2008*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2008*
 
 Tendrán el carácter de actores en los medios de control constitucional:
 
@@ -257,9 +257,9 @@ Transcurrido el plazo para contestar la demanda y en su caso, su ampliación o l
 
 La falta de contestación de la demanda, de la reconvención o de su ampliación dentro del plazo respectivo, hará presumir como ciertos los hechos que se hubieren señalado en ellas, salvo prueba en contrario. Queda a cargo del actor la obligación de probar la inconstitucionalidad reclamada, a no ser que la norma o acto impugnados sean en si mismos, violatorios de garantías.
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 29.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 Se admitirán todas las pruebas que establece el Código Nacional, a excepción de la confesional mediante posiciones y de la declaración de partes.
 
@@ -279,9 +279,9 @@ Las audiencias se celebrarán con o sin la asistencia de las partes. Abierta la 
 
 En cualquier momento, el Magistrado instructor podrá allegarse pruebas para mejor proveer, ordenando su desahogo. Asimismo, podrá requerir a las partes para que le proporcionen los informes o aclaraciones que estime necesarios para la resolución del asunto.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2008*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2008*
 
 Dentro de los tres días siguientes a la conclusión de la audiencia de pruebas y alegatos, el magistrado instructor deberá presentar su proyecto de resolución al Presidente del Tribunal para que éste, dentro de las setenta y dos horas siguientes, convoque al pleno de dicho Tribunal a fin de discutir el asunto y emitir la resolución definitiva.
 
@@ -299,9 +299,9 @@ Se deberá notificar a las partes a más tardar dentro de las veinticuatro horas
 
 Las sentencias deberán dictarse en un término no mayor de noventa días naturales, contados a partir del día siguiente de la presentación de la demanda, la contravención a lo anterior se sancionará conforme a las leyes respectivas a la materia.
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 Las sentencias además de ajustarse a la formalidad y procedimientos que determina el Código Nacional, cumplirán con los requisitos siguientes:
 
@@ -345,9 +345,9 @@ V. El Tribunal decidirá lo que corresponda, con el mismo número de votos de lo
 
 VI. La resolución deberá engrosarse a los autos, dentro de las veinticuatro horas siguientes en que se haya emitido, y en igual término deberá notificarse a las partes.
 
-*REFORMADO , 05 DE JUNIO DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO , 05 DE JUNIO DE 2026*
 
 Dentro de los tres días siguientes de haberse notificado a las partes una sentencia, y en su caso la aclaración de la misma, el Presidente del Tribunal ordenará su publicación, así como la de los votos particulares que se hayan formulado, como está previsto en la Constitución Local.
 
@@ -503,15 +503,15 @@ Admitida la incidencia, se correrá traslado a todas las partes para que contest
 
 Transcurrido el término para contestar, se fijará día y hora para la celebración de una audiencia incidental de desahogo de las pruebas y expresión de alegatos, la que se llevará a cabo a más tardar dentro de los diez días siguientes.
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 57.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 Los incidentes de previo y especial pronunciamiento, se resolverán dentro del término de tres días siguientes al de la audiencia incidental de pruebas y alegatos; ordenándose la reposición o continuación del procedimiento, según corresponda.
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 58.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 Tratándose del incidente de reposición de autos, el Magistrado instructor ordenará certificar la existencia anterior y la falta posterior del expediente, quedando facultado para llevar a cabo las investigaciones necesarias, dando vista a la persona titular de la Fiscalía General de Justicia del Estado de Tlaxcala para que inicie la Carpeta de Investigación a que haya lugar.
 
@@ -553,9 +553,9 @@ El recurso de revocación deberá interponerse dentro de los tres días siguient
 
 En el escrito correspondiente se expresarán los agravios que cause la resolución recurrida, exhibiéndose una copia de ese escrito para cada una de las partes. Las pruebas pertinentes se ofrecerán al interponer el recurso y al contestarlo, respectivamente.
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 63.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 Dicho recurso se interpondrá ante el Magistrado Instructor, el que decidirá en tres días lo que corresponda. De admitirse se correrá traslado a las demás partes para que dentro de tres días aleguen lo que a su derecho convenga.
 
@@ -569,9 +569,9 @@ Cuando se impugnen las resoluciones a que se refieren las Fracciones I, II, IV y
 
 #### Capítulo I · Juicio de Protección Constitucional
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 El juicio de protección constitucional tiene por objeto nulificar las normas y actos de las autoridades que violen las disposiciones contenidas en la Constitución Local, y en la demás legislación que de ella emane, en perjuicio de los particulares. La promoción de este medio de control será siempre optativa para el interesado.
 
@@ -597,9 +597,9 @@ Si el acto reclamado emana de un procedimiento del orden penal, bastará para la
 
 Si apareciere que el promovente del juicio carece del carácter con que se ostentó, el Presidente del Tribunal le impondrá una multa de tres a treinta días de salario y ordenará la ratificación de la demanda. Si el actor no la ratificare, se tendrá por no presentada y quedarán sin efecto las providencias dictadas. Si la ratificare, se tramitará el juicio, entendiéndose las diligencias directamente con el actor mientras no designe apoderado.
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 Para que pueda surtir efectos la suspensión en materia penal, al concederse ésta, se tomará en cuenta lo que disponen al respecto la Constitución Federal y el Código Nacional de Procedimientos Penales, en cuanto a sus alcances, restricciones y montos de la caución.
 
@@ -625,9 +625,9 @@ La sentencia que conceda la protección al particular, tendrá por objeto restit
 
 #### Capítulo II · Juicio de Competencia Constitucional
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 El juicio de competencia constitucional procederá en los casos a que se refiere la fracción II del artículo 81 de la Constitución Local.
 
@@ -645,9 +645,9 @@ Si se presentare una demanda en que se planteen cuestiones relativas a los lími
 
 #### Capítulo III · Acciones de Inconstitucionalidad
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 76.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 Las acciones de inconstitucionalidad podrán ejercitarse en los supuestos previstos en las fracciones III y IV del artículo 81 de la Constitución Local.
 
@@ -657,9 +657,9 @@ La demanda deberá contestarse dentro del término de diez días; debiéndose ad
 
 En este proceso no podrá ampliarse la demanda, ni presentarse reconvención alguna.
 
-*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 78.
+
+*REFORMADO PRIMER PÁRRAFO, 05 DE JUNIO DE 2026*
 
 El porcentaje de participación que la Constitución Local requiere a los Diputados y Munícipes para ejercitar las acciones de inconstitucionalidad, se calculará tomando en cuenta sólo a quienes estén en funciones de propietarios; excluyendo las vacantes no sustituidas al momento de presentarse la demanda.
 
@@ -685,9 +685,9 @@ En todos los casos, al admitirse la demanda se solicitará al Director del Peri�
 
 #### Capítulo IV · De la Acción Contra la Omisión Legislativa
 
-*REFORMADO, 05 DE JUNIO DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADO, 05 DE JUNIO DE 2026*
 
 La acción contra la omisión legislativa se ajustará a lo dispuesto en la fracción VI del artículo 81 de la Constitución Local.
 

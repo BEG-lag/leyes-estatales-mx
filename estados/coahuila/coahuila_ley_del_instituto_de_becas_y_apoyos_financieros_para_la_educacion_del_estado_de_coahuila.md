@@ -24,9 +24,9 @@ La función de este Instituto es de interés público y social.
 
 Para los efectos de esta ley, el Instituto de Becas y Apoyos Financieros para la Educación del Estado de Coahuila, se identificará como el Instituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
 
 El Instituto tendrá por objeto promover, coordinar, difundir y ejecutar las acciones necesarias para otorgar becas, estímulos económicos y apoyos financieros de naturaleza educativa, científica o de investigación, a estudiantes destacados o que no cuenten con los recursos económicos para asistir a los centros educativos oficiales o particulares en que cursen o hayan de cursar sus estudios en cualquier nivel educativo, así como a los que se encuentren en situación de vulnerabilidad, por ser personas con discapacidad, personas desplazadas, refugiadas, migrantes, víctimas de delito o violaciones graves a derechos humanos.
 

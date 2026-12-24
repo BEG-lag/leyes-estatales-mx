@@ -19,9 +19,9 @@ congress_last_reform: '2026-05-06'
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La presente Ley es de orden público e interés social, y tiene por objeto regular la estructura, actividades, procesos, procedimientos y recursos procesales en materia registral.
 
@@ -39,9 +39,9 @@ II. Las normas legales con las cuales el Estado proporcionará el servicio de da
 
 III. Las bases normativas para la organización y funcionamiento de la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Todos los bienes inmuebles ubicados dentro del territorio del Estado de Tabasco, deberán estar manifestados y requisitados en el catastro e inscritos en la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas.
 
@@ -79,9 +79,9 @@ X. FE PÚBLICA REGISTRAL: Establece que el Registrador y los servidores público
 
 XI. OPONIBILIDAD: Facultad del legítimo titular del derecho real consignado en la inscripción de exhibir su derecho como prevalente y prioritario frente a terceros contra prueba en contrario.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Los Servidores Públicos de la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas, cumplirán los principios registrales, así como, el Programa Informático, los procesos y procedimientos que se utilicen en las Oficinas Registrales.
 
@@ -187,25 +187,23 @@ Son aplicables de manera supletoria en lo conducente, los Códigos Civil y de Pr
 
 #### CAPÍTULO PRIMERO · DE LA COORDINACIÓN CATASTRAL Y REGISTRAL
 
-*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 8.
+
+*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Se deroga.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 9.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La Coordinación tiene por objeto llevar a cabo la función registral en el Estado de Tabasco, de una manera profesional, responsable, oportuna, transparente, ágil y sencilla, con apoyo en los medios tecnológicos que le permitan proporcionar un servicio que garantice seguridad jurídica a las transacciones inmobiliarias, mobiliarias y a las personas de derecho privado y público, concediéndoles la publicidad registral.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 10.
 
-La Coordinación funcionará con una oficina central en la capital del Estado, que estará a cargo de un Coordinador que se auxiliará de los servidores públicos y de los registradores encargados de las Oficinas Registrales que se establezcan en el Estado y del personal que sea necesario para su funcionamiento, conforme a las atribuciones y delimitaciones y circunscripción territorial que se determine en el Reglamento Interior de la Secretaría.
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
-*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+La Coordinación funcionará con una oficina central en la capital del Estado, que estará a cargo de un Coordinador que se auxiliará de los servidores públicos y de los registradores encargados de las Oficinas Registrales que se establezcan en el Estado y del personal que sea necesario para su funcionamiento, conforme a las atribuciones y delimitaciones y circunscripción territorial que se determine en el Reglamento Interior de la Secretaría.
 
 #### CAPÍTULO SEGUNDO · Se deroga
 
@@ -213,21 +211,21 @@ La Coordinación funcionará con una oficina central en la capital del Estado, q
 
 ###### Artículo 11.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 12.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 13.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 #### CAPÍTULO TERCERO · Se deroga
 
@@ -235,33 +233,33 @@ Se deroga.
 
 ###### Artículo 14.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 15.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 16.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 17.
 
-Se deroga.
-
 *DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
+Se deroga.
 
 ###### Artículo 18.
 
-Se deroga.
+*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+Se deroga.
 
 #### CAPÍTULO CUARTO · NOMBRAMIENTO Y REQUISITOS PARA SER COORDINADOR
 
@@ -269,15 +267,17 @@ Se deroga.
 
 ###### Artículo 19.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 Para la administración de la Coordinación se designará un quién será nombrado y removido por el Gobernador del Estado.
 
 *REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Las ausencias temporales del Coordinador, serán cubiertas conforme a lo establecido en el Reglamento Interior de la Secretaría.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 20.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Para ser Coordinador se requiere:
 
@@ -293,15 +293,15 @@ V. Ser ciudadano tabasqueño con reconocida probidad; y
 
 VI. No ser ministro de culto religioso.
 
-*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 21.
+
+*DEROGADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Se deroga.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ### TÍTULO TERCERO · DE LOS SERVICIOS REGISTRALES DE LA COORDINACIÓN
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 #### CAPÍTULO PRIMERO · EL SERVICIO REGISTRAL
 
@@ -309,9 +309,9 @@ Se deroga.
 
 El servicio registral es público y eminentemente declarativo a fin de brindar la publicidad de los actos jurídicos. Éste se iniciará con la presentación de la solicitud de los interesados en los formatos autorizados, acompañada de los documentos correspondientes con las formalidades requeridas por la ley, así como acreditando el pago de los derechos respectivos.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 23.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Los servicios registrales que otorga la Coordinación son los siguientes:
 
@@ -373,17 +373,17 @@ c) Búsquedas de Antecedentes Registrales por índices de libro o de conclusión
 
 Los documentos registrables son los establecidos en el Libro Segundo, Título Octavo, Capitulo II del Código Civil para el Estado de Tabasco, concernientes a los títulos sujetos a registro y de los efectos legales de los mismos, así como los que se dispongan en otras leyes. También serán sujetos de dicho registro las medidas cautelares dictadas por el juez competente, previa petición a éste del agente del Ministerio Público legitimado para el caso, en los términos de la Ley de Extinción de Dominio del Estado de Tabasco.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 26.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Sólo se registrarán actos en la Coordinación u Oficina Registral que le corresponda por su circunscripción; no podrán ser inscritos títulos traslativos de dominio ó gravámenes sobre bienes inmuebles sin que estén previamente inscritos.
 
 Los documentos que conforme a la Ley sean registrables y no se registren, sólo producirán efectos entre quienes los otorguen; pero no podrán producir efectos en perjuicio de tercero, el cual sí podrá aprovecharlos en cuanto le fueren favorables.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 27.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Los actos jurídicos y las sentencias provenientes del extranjero que sean sujetos de inscripción en la Coordinación, se inscribirán cuando reúnan los requisitos señalados por el Código Procesal y si éstos estuvieren redactados en idioma distinto al Español, deberán acompañarse de traducción efectuada por peritos autorizados, de la legalización o apostille respectivo ante el consulado de México en el extranjero.
 
@@ -391,17 +391,17 @@ Los actos jurídicos y las sentencias provenientes del extranjero que sean sujet
 
 El Servicio Registral sólo se prestará con la presentación de documentos originales o copias certificadas de los mismos.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 29.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Toda calificación y posterior inscripción de los actos jurídicos que se efectúen en la Coordinación se presume que se realizan bajo la buena fe registral.
 
 #### CAPÍTULO SEGUNDO · DEL PROGRAMA INFORMÁTICO
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 30.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La Coordinación, para el cumplimiento de sus fines y una adecuada prestación del servicio registral, contará con un programa informático en su oficina central y en las registrales, que se integrará con una base de datos de almacenamiento, a través de la cual se realizará la captura, almacenamiento, custodia, seguridad, consulta, reproducción, digitalización, verificación, administración y transmisión. De la información contenida en dicho programa se expedirán las constancias y certificaciones de los actos procedentes.
 
@@ -409,9 +409,9 @@ La Coordinación, para el cumplimiento de sus fines y una adecuada prestación d
 
 Para este efecto, la Coordinación contará con un Manual del Usuario del Sistema en el que se especificaran los usos y formas de efectuar su manejo, y sus respectivos manuales de organización y de procedimientos que especifiquen las funciones y atribuciones de cada unidad y servidor público que intervenga en el procedimiento registral.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 31.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 En el sistema informático que se utilice en la Coordinación se señalará a que clasificación corresponde cada inscripción, referenciada a su Folio y el orden de prelación.
 
@@ -447,9 +447,9 @@ Al comenzar a utilizarse cada folio se le dará el número progresivo que le cor
 
 A cada inmueble que se pretenda inscribir, se le adjudicará una carátula propia y un Folio.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 35.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El folio que expida la Coordinación, será entregado en papel de seguridad.
 
@@ -493,9 +493,9 @@ III. La fusión de predios.
 
 Los derivados de las fracciones de predios, divisiones, subdivisiones, fraccionamientos y régimen de condominio, darán origen a un nuevo folio real.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 40.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El sistema Informático proporcionará la información necesaria para la generación de índices de búsqueda, por folio, por ubicación del inmueble o por propietario, por nombre o denominación social, útiles para su consulta al público o al personal de la Secretaría.
 
@@ -595,9 +595,9 @@ Una vez realizada la inscripción en el folio, se expresarán las característic
 
 #### CAPÍTULO CUARTO · DE LA FIRMA ELECTRÓNICA Y LA FE PÚBLICA REGISTRAL
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 43.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La firma electrónica se concederá por la Secretaría a través
 
@@ -619,17 +619,17 @@ La firma electrónica es única e intransferible de la persona que la recibe; el
 
 La Secretaría llevará un control de los certificados de firma electrónica vigente.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 46.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La Coordinación enviará un registro de firmas autógrafas de los registradores, a la Procuraduría Fiscal para actualizar el acervo de los servidores públicos a quienes les esté encomendada la fe pública registra.
 
 #### CAPÍTULO QUINTO · DE LA CLASIFICACIÓN DE INSCRIPCIONES.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 47.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La Coordinación, de acuerdo a la naturaleza y objeto de los actos jurídicos a registrar, clasificará las inscripciones en:
 
@@ -691,9 +691,9 @@ No se procederá a inscribir ningún derecho accesorio a una propiedad sin que p
 
 Cuando se trate de servidumbre, ésta se realizará tanto en el folio del predio sirviente como en el del dominante, con la diferencia de expresar en cada una, cuál inmueble tiene un carácter y cuál otro.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 52.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Cuando se divida o fraccione un inmueble inscrito en la Coordinación, se generará un número diferente de folio para la parte que se separa a favor del nuevo dueño, pero haciéndose breve mención de esta circunstancia en la carátula de marginales de la inscripción antigua y refiriéndose a la nueva, quedando ésta como su antecedente.
 
@@ -717,9 +717,9 @@ Cuando en un mismo título conste la propiedad de distintos inmuebles, se inscri
 
 En los títulos en que deban constar planos o croquis de los inmuebles, se acompañará un ejemplar digitalizado o en su defecto se anexará un duplicado.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 57.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Una vez inscrito en el área de gestión documental de la oficina central o de las registrales que le corresponda cualquier título de propiedad a favor de una persona, no se podrá inscribir ningún otro anterior a favor de persona distinta cuando la inscripción sea de derechos o accesorios adquiridos con anterioridad.
 
@@ -747,9 +747,9 @@ VI. Las servidumbres; y
 
 VII. Las restricciones o limitaciones al uso o libre disposición de las partes o bien que por mandamiento expreso de la Ley o resolución judicial o administrativa deban ser inscritas debidamente fundadas y motivadas para este efecto.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 60.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Todas las anotaciones de gravámenes o limitaciones que se efectúen en la Coordinación, se capturarán en el formato de captura respectiva, numeradas en el orden correspondiente.
 
@@ -757,9 +757,9 @@ Siempre que se inscriba, en cualquier concepto que sea, algún derecho constitui
 
 Las inscripciones hipotecarias o sus cancelaciones, una vez capturadas y señaladas, deberán referenciarse hacia la carátula del inmueble que le corresponde bajo su Folio respectivo, con el número consecutivo que le corresponda en la misma.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 61.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Cuando se trate de la inscripción de embargos sobre inmuebles, decretados por autoridades judiciales o administrativas, deberán presentarse ante la oficina central o las registrales que resulte competente, copias certificadas por duplicado de las diligencias respectivas, para que una de ellas se agregue al libro de Duplicados.
 
@@ -891,9 +891,9 @@ Se exceptúan de ser inscritos en este apartado, los poderes de las personas jur
 
 #### CAPÍTULO DÉCIMO TERCERO · DEL PROCEDIMIENTO REGISTRAL
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 73.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El interesado o su representante o bien el Fedatario público, en el Área de Gestión Documental de la Oficina Central o de las Registrales que corresponda, presentará su solicitud en el formato autorizado, acompañada del testimonio o documentos legibles, en original o copia certificada, de los señalados en la ley en el que conste el acto a Inscribir, en dos tantos, y acreditando haber efectuado el pago de los impuestos y derechos que se encuentran establecidos en la Ley de Hacienda del Estado.
 
@@ -923,9 +923,9 @@ Los documentos traslativos de dominio deberán ser inscritos ante el Registro P�
 
 El Reglamento de esta Ley especificará los tiempos de respuesta y entrega de documentos de acuerdo a cada trámite.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 74.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 La Coordinación reconoce como titular de los bienes o derechos para efectuar la inscripción, el que figura como tal en el título o en la inscripción anterior, salvo prueba en contrario.
 
@@ -933,9 +933,9 @@ Tiene derecho a exigir de la Coordinación la inscripción a favor de una person
 
 No se realizarán inscripciones en tanto no esté cubierto dicho supuesto de hecho.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Articulo 75.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 No se aceptará el trámite de inscripción, por lo que no se generará prelación alguna, y se denegará el servicio sin responsabilidad para la Coordinación y su personal cuando:
 
@@ -953,9 +953,9 @@ V. Si le faltare alguno de los documentos exigidos por la ley; y
 
 VI. Si el testimonio se encuentra mutilado, con tachaduras o enmendaduras.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 76.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Se denegará la inscripción sin responsabilidad para la Coordinación y el Registrador, cuando de la calificación de los documentos se desprenda que:
 
@@ -1007,9 +1007,9 @@ Si durante la vigencia de las anotaciones correspondientes a los avisos menciona
 
 El aviso preventivo no cerrará el folio.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 82.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El servidor público con facultades de registrador procederá a la suspensión de la inscripción en el sistema informático de la Coordinación en los casos que en un documento se encuentren defectos u omisiones subsanables, para lo cual emitirá un reporte de prevención al interesado para que en el término de seis días hábiles contados a partir del día siguiente de notificada la prevención, subsane la deficiencia.
 
@@ -1037,9 +1037,9 @@ Aquellos que no sean retirados dentro de los treinta días naturales siguientes 
 
 De la resolución que determine la suspensión o la denegación del servicio, el Registrador o funcionario con facultades de registrador, en un término máximo de setenta y dos horas, la hará del conocimiento del superior jerárquico correspondiente fundando y motivando su determinación.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 87.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 En el programa informático de la Coordinación se consideran formatos de captura donde se realizan los siguientes actos registrales:
 
@@ -1063,9 +1063,9 @@ Los tiempos de substanciación de los trámites por servicios registrales se exp
 
 #### CAPÍTULO DÉCIMO CUARTO · DE LA RESPONSABILIDAD DE LOS SERVIDORES PÚBLICOS
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 90.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Los servidores públicos con cargo de registrador o quien ostente la fe pública registral y demás personal de la Coordinación, independientemente de la responsabilidad penal o civil en la que incurran, serán sancionados administrativamente por los supuestos siguientes:
 
@@ -1079,17 +1079,17 @@ IV. Si cometen omisiones al extender los informes mencionados, salvo si el error
 
 Los trámites en los que el Registrador o servidores públicos tengan interés directo, no podrán ser atendidos por éste, recusándose de conocer y debiendo hacerlo del conocimiento del superior jerárquico a fin de que sean asignados a otra persona; el incumplimiento de este supuesto hará acreedor al servidor público de las sanciones que se precisen en la normatividad aplicable.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 91.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Las conductas en que incurran los servidores públicos de la Coordinación que se encuentren contenidas dentro de la esfera administrativa y que sean motivo de responsabilidad, serán sancionadas de acuerdo a lo establecido por el capítulo respectivo de la Ley de Responsabilidades de los Servidores Públicos del Estado de Tabasco, sin perjuicio de la responsabilidad civil y penal a que se refiere el artículo 1314 del Código Civil vigente.
 
 Las acciones u omisiones sancionadas por las leyes penales, se atenderán con apego a lo establecido por el Código Penal para el Estado de Tabasco.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 92.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Incurrirán en actos de responsabilidad administrativa aquellos servidores públicos y demás personal de la Coordinación que, en el ejercicio de sus funciones o en el desarrollo de sus responsabilidades nieguen ó impidan injustificadamente el cumplimiento del servicio registral.
 
@@ -1101,9 +1101,9 @@ daño patrimonial al Gobierno del Estado de Tabasco. Lo anterior no
 
 eximirá de la responsabilidad penal en que se incurra.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 93.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Cuando se efectúe la realización u omisión de alguna conducta sancionada por la ley, el órgano de control interno de la Secretaría deberá tomar las acciones necesarias a fin de que:
 
@@ -1123,23 +1123,23 @@ IV. Las resoluciones que con motivo de un procedimiento de responsabilidad se im
 
 La omisión en la atención de una queja o denuncia por parte del órgano de control interno de la Secretaría, hace acreedor a las sanciones señaladas por la Ley de Responsabilidades al servidor público que omita atenderla.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 94.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El Secretario y el órgano de control interno de la Secretaría recibirán las quejas presentadas en contra de la Coordinación los servidores públicos adscritos a ésta, otorgando el trámite que corresponda.
 
 Dicha queja se atenderá bajo el principio de la confidencialidad.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 95.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Las quejas que se presenten serán resueltas por la autoridad competente en términos de la Ley de Responsabilidades.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Es pública la acción para denunciar cualquier irregularidad de los servidores públicos de la Coordinación. El ejercicio de esa acción no dispensará al quejoso o interesado de ejercitar en tiempo y forma las acciones de carácter civil o penal que le correspondan, ante los tribunales de justicia, para la defensa de sus propios derechos.
 
@@ -1151,9 +1151,9 @@ Es pública la acción para denunciar cualquier irregularidad de los servidores 
 
 Contra los actos que nieguen o rechacen una inscripción, procederá el Recurso Administrativo de Revocación.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 98.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El recurso de Revocación se interpondrá en el domicilio sede de la autoridad emisora, dentro de los seis días hábiles siguientes al que se hubiere efectuado la notificación de la negativa o rechazo de la inscripción, una vez recibido se turnará de manera inmediata a la Procuraduría Fiscal para los efectos señalados en el presente Capítulo.
 
@@ -1165,9 +1165,9 @@ El cómputo para presentar el recurso de revocación será en días hábiles, en
 
 Tratándose del último día hábil, dicho plazo se entenderá hasta las 24 horas del mismo en que se deberá de presentar en el domicilio particular del servidor público legalmente autorizado para dichos efectos. En este supuesto, se habrá de comunicar, por quien estuviere obligado, con toda inmediatez la interposición del recurso procedente a la instancia superior administrativa que corresponda.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 99.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 El recurso de revocación será substanciado y resuelto por la Procuraduría Fiscal.
 
@@ -1193,15 +1193,15 @@ VIII. La firma del recurrente o de su representante. Si el primero no supiera o 
 
 Son admisibles en este recurso toda clase de pruebas, excepto la testimonial, la confesional y las que fueren contrarias al Derecho.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 101.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Si el escrito mediante el cual se interponga el recurso fuere obscuro o irregular, o no cumpliera con alguno de los requisitos señalados en el artículo anterior, la Procuraduría Fiscal, en un término de tres días contados a partir del día en que haya sido recibido por ésta, señalará mediante proveído, prevención para que sea substanciado en el término de seis días a partir del día siguiente de la notificación; de no hacerlo, se desechará el recurso y se pondrán a disposición los autos para la devolución de los documentos originales y copias simples que se hayan exhibido.
 
-*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
-
 ###### Artículo 102.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Una vez admitido el recurso con las formalidades de ley, el Registrador procederá, en el formato respectivo del Sistema Informático de la Coordinación, a efectuar una anotación preventiva que indique que se está llevando a cabo un procedimiento de revocación.
 

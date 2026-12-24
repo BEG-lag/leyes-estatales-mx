@@ -45,9 +45,9 @@ El procedimiento penal se sujetará al principio de verdad histórica. El Minist
 
 El Ministerio Público y el juzgador, como autoridades que conducen el procedimiento en sus respectivas etapas, atenderán en forma oportuna y suficiente los legítimos intereses y derechos del ofendido y sus causahabientes, proveyéndolos con la asistencia jurídica que requieran, en los términos del artículo 17, escuchando sus pretensiones y, en su caso, restituyéndoles en el ejercicio de los derechos y el disfrute de los bienes afectados por el delito, conforme a las previsiones de la ley.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El Ministerio Público observará la más rigurosa objetividad en el desarrollo de la averiguación previa. En todo caso procurará el conocimiento de la verdad sobre los hechos constitutivos del delito y la responsabilidad de sus autores. Está obligado a recabar y desahogar con diligencia las pruebas sobre los hechos, la participación delictuosa y otros puntos sujetos al procedimiento, que sean pertinentes para establecer la verdad histórica y resolver, con este fundamento, lo que proceda sobre el ejercicio de la acción. En caso de duda, razonable sobre la responsabilidad del indicado, de modo que ésta pueda considerarse probable, Ministerio Público ejercitará la acción penal. En su desempeño en todo el procedimiento. El ministerio Público ajustará su actuación a los principios de legalidad y buena fe.
 
@@ -59,9 +59,9 @@ El Juez procurará obtener el conocimiento de todos los elementos que deba consi
 
 #### CAPÍTULO I · SUJETOS PROCESALES
 
-*REFORMADA P.O. 7172 SPTO. C 01-JUNIO-2011*
-
 ###### ARTÍCULO 8.
+
+*REFORMADA P.O. 7172 SPTO. C 01-JUNIO-2011*
 
 Corresponde a los tribunales del Estado de Tabasco, según la organización y competencia previstos por la ley, resolver sobre los delitos del orden común y de aquellas materias respecto de las cuales la Constitución Federal, así como las leyes que de ella emanen, les otorguen competencia, cometidos en esta Entidad Federativa, conforme a la pretensión planteada por el Ministerio Público, y aplicar las sanciones que procedan en el caso concreto.
 
@@ -85,9 +85,9 @@ La policía judicial actuará bajo la autoridad y el mando inmediato del Ministe
 
 Los peritos que auxilien al Ministerio Público gozarán de plena autonomía técnica para la elaboración de sus dictámenes.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En el ejercicio de sus atribuciones, el Ministerio Público recibirá las denuncias y querellas que se presenten por hechos probablemente delictuosos cometidos en el Estado de Tabasco, realizará las investigaciones conducentes a comprobar los elementos del cuerpo del delito y la probable responsabilidad del indiciado, dictará las medidas convenientes para la protección del ofendido y la preservación de los legítimos intereses de éste y, en general, de las víctimas de la conducta delictiva, resolverá o solicitará el aseguramiento de objetos relacionados con el delito y la adopción de medidas precautorias, ejercitará la acción penal, aportará las pruebas de sus pretensiones, las relativas a la personalidad del inculpado, las correspondientes a la reparación del daño y requerirá la aplicación de sanciones, propondrá la liberación de quienes resulten inocentes, hará las promociones y formulará los recursos pertinentes en el procedimiento judicial, y vigilará el debido cumplimiento de las sentencias.
 
@@ -109,9 +109,9 @@ Las autoridades del Estado de Tabasco deberán brindar a los tribunales y al Min
 
 El inculpado gozará de las garantías y derechos que la ley le asigna, y actuará en la averiguación previa y en el proceso por sí mismo y con intervención de su defensor. Para el desempeño de su cometido, éste se halla facultado para intervenir en todas las diligencias del procedimiento, desde el inicio de la averiguación previa, conforme a la naturaleza de aquéllas.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El ofendido podrá ejercitar ante el juzgador penal la acción civil de reparación de daños y perjuicios ocasionados por el hecho sometido a su jurisdicción. Cuando el ofendido no ejercite la acción, lo hará el Ministerio Público de oficio o a solicitud de aquél. La reclamación de daños y perjuicios se substanciará como procedimiento especial en los términos previstos por este Código.
 
@@ -127,13 +127,13 @@ Para los efectos previstos en el artículo precedente, y en general para brindar
 
 El asesor jurídico del ofendido tendrá en lo conducente, los mismos derechos y obligaciones que tiene un defensor de oficio.
 
-*ADICIONADO P.O. 7206 SPTO. F 28-SEPTIEMBRE-2011*
-
 #### CAPÍTULO I BIS · DE LAS ÓRDENES DE PROTECCIÓN
 
 *ADICIONADO P.O. 7206 SPTO. F 28-SEPTIEMBRE-2011*
 
 ###### Artículo 17 Bis.
+
+*ADICIONADO P.O. 7206 SPTO. F 28-SEPTIEMBRE-2011*
 
 El ministerio público y el Juez dispondrán de las órdenes de protección establecidas en los artículos 24, 25, 26, 27 y 28 del Título Tercero de la Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia, en función del interés superior de la víctima, como actos de urgente aplicación, precautorias y cautelares, debiendo otorgarse a solicitud de la víctima o cualquier persona, de manera inmediata por la autoridad competente que conozca los hechos constitutivos de delitos por motivo de violencia de género.
 
@@ -145,9 +145,9 @@ Para establecer la competencia de los tribunales en el conocimiento de los delit
 
 Cuando proceda la acumulación y los procesos acumulables se sigan ante jueces de paz y jueces de primera instancia, la competencia para conocer del conjunto recaerá en éste último. Si los procesos se siguen en diversos juzgados del mismo nivel en la organización de los tribunales, será competente para resolver sobre el conjunto el juzgador que conoce del más antiguo.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 La competencia en materia penal es improrrogable e irrenunciable. Sin embargo, cuando se hubiese ejercitado la acción penal con detenido ante Juez incompetente, y por las circunstancias del caso fuese imposible el inmediato traslado de aquél ante el que sea competente, quien recibió la consignación realizará válidamente los actos que se deban desarrollar hasta el auto de término constitucional, resolverá sobre la libertad provisional del indiciado, lo que corresponda acerca de la libertad de éste en el caso de detención irregular al que se refiere el párrafo sexto del artículo 16 Constitucional, dictará auto que proceda y pondrá el proceso y al indiciado en libertad o detenido según determine, así como los objetos relacionados con aquél, si los hubiere, a disposición de quien deba conocer.
 
@@ -199,9 +199,9 @@ A quien deba intervenir en un procedimiento penal y no conozca suficientemente e
 
 En estos casos, la falta de intérprete o traductor se sancionará con la nulidad del acto, independientemente de que los participantes hubiesen otorgado su conformidad para actuar sin la asistencia de aquéllos. Asimismo, se sancionará al servidor público que debió hacer u ordenar la designación de esos auxiliares, en la forma que dispongan las normas sobre responsabilidades de servidores públicos.
 
-*REFORMADO P.O. 21 DE FEBRERO DE 1998*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. 21 DE FEBRERO DE 1998*
 
 Las diligencias se desarrollarán en la sede oficial de la autoridad que las presida o practique, a no ser que por la naturaleza de las actuaciones se estime necesario realizarlas en otro lugar, de ser así se hará la declaración correspondiente, expresando los motivos para la designación del lugar, y se dejará constancia además en el acta que se levante para documentar dichas actuaciones. La transgresión de estas normas, independientemente de la conformidad que hubiesen manifestado los participantes, se sancionará en la forma prevista por el artículo precedente.
 
@@ -231,9 +231,9 @@ Los autos que contengan resoluciones de mero trámite deberán dictarse dentro d
 
 Las autoridades que presidan o practiquen una diligencia actuarán asistidas de secretario o de dos testigos, cuando no dispongan de aquél. De lo contrario, la actuación será nula, aunque la consientan quienes en ella intervengan.
 
-*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
 
 Las promociones que se hagan por escrito deberán estar firmadas por su autor o llevar la huella dactilar de éste, si son objetadas deberán ser ratificadas por el mismo. Independientemente de lo anterior, cuando se estime necesario, también se podrá ordenar la ratificación de las promociones.
 
@@ -441,9 +441,9 @@ Podrá citarse por teléfono o mediante comunicación trasmitida por fax o por c
 
 #### CAPÍTULO IX · AUDIENCIAS
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Las audiencias serán públicas, salvo que el tribunal en forma fundada y motivada determine que deban realizarse de otra forma, por razones de seguridad, orden o moral. Deberán concurrir el Ministerio Público, el inculpado y su defensor, el asesor legal del ofendido, y este en su caso. Cuando no concurra un Ministerio Público o el inculpado, el tribunal diferirá la audiencia, sin perjuicio de hacer uso de las correcciones y las medidas de apremio que estime pertinentes. Si el ausente es el defensor del inculpado o el asesor del ofendido, considerará la posibilidad y conveniencia de designar en el acto un defensor de oficio o un asesor legal público, según corresponda, para que intervengan en la misma audiencia o en la posterior que se determine. Si no se presenta el ofendido, a juicio del Juez o la Sala, que realizará la audiencia, pero el tribunal de que se trate lo exhortará para que se presente en las subsecuentes y adoptará las medidas para garantizarle el derecho de comparecer y estar enterado de la marcha del proceso.
 
@@ -663,9 +663,9 @@ Si el testigo se encontrare fuera del lugar sede del tribunal, pero en el distri
 
 Cuando el testigo estuviere impedido para comparecer, el juzgador podrá trasladarse dentro de los límites de su competencia territorial, o requerir a la autoridad judicial más próxima al lugar donde se encuentra el testigo para que tome a éste su declaración, sin perjuicio de las normas específicas aplicables conforme a este Código.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Si el testigo estuviere fuera del ámbito de competencia territorial del juzgador, se le examinará por exhorto dirigido al Juez de su residencia. Si se ignora ésta, se encargará a la policía del lugar donde este ubicado el último domicilio del que se tenga conocimiento para que averigüe el paradero del testigo y lo cite. Si esta investigación no tuviere éxito, el Ministerio Público o el Juez, podrán hacer la citación mediante publicación en un periódico de mayor circulación
 
@@ -697,9 +697,9 @@ Cuando sea necesario el reconocimiento de un objeto o de una situación o circun
 
 #### CAPÍTULO VII · CAREO
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Cuando el inculpado lo solicite será careado en presencia del Juez con las personas que formulan imputaciones en su contra. Estas declararán en su presencia, si estuvieren en el lugar del juicio. En este caso, el inculpado podrá formularles las preguntas que desee y que resulten conducentes para su defensa. Asimismo, se practicarán careos entre quienes intervienen en el proceso cuando exista contradicción entre las respectivas declaraciones.
 
@@ -717,9 +717,9 @@ Si la víctima o el ofendido son menores de edad, no estarán obligados a carear
 
 Son públicos los documentos a los que el Código de Procedimientos Civiles del Estado o cualesquiera otras leyes locales o federales atribuyan esa naturaleza. Asimismo, lo son aquéllos que con tal carácter procedan del extranjero. Se deberá contar con la legalización de éstos, cuando el documento se transmita por la vía diplomática, si ello implica acreditación del carácter público del documento conforme a la ley extranjera aplicable.
 
-*REFORMADO P.O. 21 DE FEBRERO DE 1998*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO P.O. 21 DE FEBRERO DE 1998*
 
 Los documentos privados son aquellos que no reúnen las características a las que se refiere el artículo anterior. Cuando el Ministerio Público o el Juez lo estimen pertinente o sean objetados, deberán ser reconocidos por la persona a quien se atribuya ser su autor, o se cotejarán, para acreditar su validez en el procedimiento, con otros reconocidos o indubitables. Para tal fin, se mostrarán íntegros a la persona señalada como autor del documento.
 
@@ -781,9 +781,9 @@ e) Que no haya sido obligado por fuerza o miedo, ni impulsado por engaño, error
 
 Los tribunales apreciarán el valor de los indicios, según la naturaleza de los hechos y el enlace lógico y natural más o menos necesario que exista entre la verdad conocida y la que se busca.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Se condenará al inculpado cuando se pruebe que existieron todos los elementos del delito que se le imputa y la responsabilidad correspondiente, y que no haya causas que excluyan la incriminación o extingan la pretensión punitiva. En caso de duda, se debe absolver.
 
@@ -895,9 +895,9 @@ No se requiere apoderado para la presentación de denuncias. Tratándose de deli
 
 #### CAPÍTULO II · DILIGENCIAS DE AVERIGUACIÓN PREVIA
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 119.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Iniciada la averiguación, el Ministerio Público o la autoridad que legalmente lo sustituya y actúe en su auxilio, adoptarán las medidas conducentes a probar la existencia de los elementos del cuerpo del delito en el caso que se investiga, las circunstancias en que se cometió éste, y la identidad y responsabilidad de quienes participaron en él, así como a salvaguardar los legítimos intereses del ofendido, asegurar las personas y cosas relacionadas con los hechos y, en general, desarrollar legalmente la averiguación, conforme a la naturaleza y finalidades de ésta.
 
@@ -919,9 +919,9 @@ Serán aplicables al defensor durante la averiguación previa, en lo procedente,
 
 Sin perjuicio de lo previsto en este Capítulo, cuando el Ministerio Público tenga conocimiento de un delito perseguible por querella, procurará la conciliación entre el inculpado y el ofendido, actuando por sí mismo o requiriendo la intervención de quien esté en condiciones de promover esa conciliación, en virtud de su autoridad moral y del ascendiente que tenga sobre aquéllos. Si se trata de individuos pertenecientes a un grupo étnico indígena, tomará en cuenta los usos y costumbres del grupo para requerir la intervención del conciliador.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El Ministerio Público cuidará de que se preste al ofendido, a la víctima y al inculpado, la atención médica de urgencia que requieran con motivo de la comisión del delito, en su caso. Para ello, el Ministerio Público solicitará la intervención de las autoridades correspondientes.
 
@@ -945,9 +945,9 @@ En la averiguación previa, el Ministerio Público recibirá las pruebas que el 
 
 Cuando una autoridad distinta del Ministerio Público practique actuaciones de averiguación previa en auxilio del órgano investigador, por encomienda de éste o por ministerio de ley, deberá remitir a aquél todo lo actuado y poner a su disposición a los detenidos, en su caso, sin demora.
 
-*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
 
 Si el Ministerio Público estima necesario el arraigo del indiciado, lo solicitará fundada y motivadamente al órgano jurisdiccional. Este resolverá lo que proceda. Si se decreta el arraigo, el afectado podrá ocurrir al Juez para alegar lo que a su derecho corresponda. El Juez en una sola audiencia escuchará al Ministerio Público y determinará si mantiene la medida o la levanta. El arraigado otorgará garantía patrimonial de sujetarse a las condiciones inherentes a esa medida. El juzgador fijará el monto de la garantía según las características del caso. La constitución de aquélla se hará, en lo conducente, conforme a las disposiciones de este Código sobre caución para el disfrute de la libertad provisional. Si el arraigado no constituye la garantía, el juzgador dispondrá que se integre con afectación de bienes inmuebles o muebles que pertenezcan al indiciado, o de una parte de las percepciones que éste reciba por cualquier título jurídico.
 
@@ -973,9 +973,9 @@ En su resolución, aquel tribunal se limitará a apreciar si están reunidos los
 
 La resolución de no ejercicio de la acción será firme cuando el interesado no actúe según lo previsto en este artículo y cuando se confirme la determinación del Ministerio Público, una vez desarrollado el procedimiento de impugnación respectivo.
 
-*DEROGADA P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 131.
+
+*DEROGADA P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Si no hay detenido y se trata de delitos cometidos con dolo, cuya punibilidad máxima sea de cinco años de prisión, sanción no privativa de la libertad o alternativa que incluya una sanción diversa de la prisión, el Ministerio Público dispondrá de dieciocho meses para integrar la averiguación y ejercitar la acción, contados a partir de la formulación de la denuncia o la querella. En los demás casos, tratándose de delitos dolosos, el plazo al que se refiere este párrafo será de cinco años. En el supuesto de delitos culposos, el plazo se reducirá en seis meses. Los plazos previstos en este artículo se entienden sin perjuicio de las reglas de prescripción establecidas en el Código Penal.
 
@@ -983,9 +983,9 @@ Si transcurren los plazos antes señalados sin que se ejercite la acción, se ar
 
 #### CAPÍTULO III · EJERCICIO DE LA ACCIÓN PENAL
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El Ministerio Público ejercitará la acción penal, en forma motivada y fundada, cuando a su juicio se hayan comprobado los elementos que integran el cuerpo del delito y la probable responsabilidad del indiciado, citando la jurisprudencia aplicable y solicitando, en su caso, la aprehensión o la presentación del inculpado. En el escrito de consignación precisará la fecha y hora en que se formule, puntualizará los hechos, examinará la responsabilidad que por ellos se atribuya, señalará las pruebas que acrediten aquéllos y ésta, relacionando cada elemento del cuerpo del delito, así como los datos en que se sustenta la probable responsabilidad, con los medios de prueba que los acrediten, formulará los señalamientos que procedan sobre las características y personalidad del inculpado y de la víctima, lo relativo a la existencia y monto de los daños y perjuicios causados, para los efectos de la reparación correspondiente, expondrá los elementos que sea debido tomar en cuenta para conceder o negar la libertad provisional y fijará el monto de la caución respectiva, señalará la filiación del inculpado, su domicilio o el lugar en el que pueda ser localizado y manifestará cuanto resulte pertinente para obtener del juzgador las resoluciones que legalmente correspondan.
 
@@ -993,9 +993,9 @@ El Ministerio Público ejercitará la acción penal, en forma motivada y fundada
 
 El Ministerio Público no podrá ejercitar la acción penal en contra de un inculpado y por unos hechos delictivos que hubiesen quedado comprendidos en consignación practicada con anterioridad, cualquiera que hubiese sido la resolución judicial recaída a este respecto, salvo cuando se trate de la modificación o ampliación del ejercicio de la acción a las que se refiere el artículo 159.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Cuando estén comprobados los elementos del cuerpo del delito y la participación del inculpado en los hechos y se considere que éste se halla en estado de inimputabilidad, el Ministerio Público podrá disponer, bajo su estricta responsabilidad, que sea internado en un establecimiento de salud, si esto es indispensable conforme a las circunstancias del caso, o lo entregará al cuidado de quienes tengan legalmente la obligación de hacerse cargo de él, quienes otorgarán para tal efecto la caución que fijará el Ministerio Público en forma individualizada. El Ministerio Público escuchará al defensor y recibirá las pruebas que éste promueva, conducentes a sostener los legítimos intereses del inculpado.
 
@@ -1011,9 +1011,9 @@ El Ministerio Público promoverá el sobreseimiento y la libertad absoluta del i
 
 #### CAPÍTULO IV · ELEMENTOS DEL TIPO PENAL Y PROBABLE RESPONSABILIDAD
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 137.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Para comprobar los elementos del cuerpo del delito, se establecerá la adecuación de los hechos acreditados con los elementos objetivos o externos que constituyen la materialidad del hecho que la ley señale como delito.
 
@@ -1025,9 +1025,9 @@ En los casos en que la ley incorpore en la descripción de la conducta prevista 
 
 La probable responsabilidad del indicado, se tendrá por acreditada cuando de los medios probatorios existentes, se deduzca su obrar doloso o culposo en el delito que se le imputa y no exista acreditada en su favor alguna causa de exclusión del delito o que extinga la pretensión punitiva.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Para comprobar la existencia de los elementos del cuerpo del delito y la probable responsabilidad ó del delito y la plena responsabilidad del inculpado, en su caso, el Ministerio Público y el Juez tendrán plena libertad para emplear los medios de prueba que estimen adecuados, según su criterio, aún de aquellos no comprendidos en la ley, siempre que esos medios no estén reprobados por ésta.
 
@@ -1147,9 +1147,9 @@ Cuando proceda la externación del inculpado, el encargado del establecimiento d
 
 #### CAPÍTULO I · NORMAS GENERALES PARA LA INSTRUCCIÓN
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 151.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En la instrucción se ofrecerán, ordenarán y desahogarán, según corresponda, por instancia de las partes o de oficio, las pruebas conducentes al esclarecimiento de los elementos que integran el delito y de la responsabilidad del inculpado, y lo relativo a la existencia y cuantía de daños y perjuicios ocasionados por el delito, para los efectos de la acción reparadora. Asimismo, el juzgador observará las circunstancias del delito y del ofendido que deban ser tomadas en cuenta, conforme al Código Penal, para la individualización de las sanciones, en su caso.
 
@@ -1199,9 +1199,9 @@ Si por datos posteriores a su solicitud, el Ministerio Público estima que ya no
 
 La cancelación no impide que continúe la averiguación y que posteriormente se solicite de nuevo la orden, salvo que deba sobreseerse el proceso en virtud de la naturaleza del hecho que determine la cancelación. La solicitud del Ministerio Público, una vez confirmada por el superior jerárquico, estará sujeta a lo previsto en el artículo 130 de este Código.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Cuando el Ministerio Público considere que deben modificarse los hechos por los que se hizo la consignación, y todavía no se ha ejecutado la orden de captura o presentación, lo hará saber al juzgador, modificando o ampliando, para ello, el ejercicio de la acción penal. Si la orden fue ejecutada, el Ministerio Público formulará el pedimento de modificación del cuerpo del delito o la ampliación mencionadas, del que se dará vista al inculpado cuando se le informe acerca de los cargos que se formulan en su contra, para que los conozca y pueda defenderse de ellos.
 
@@ -1219,9 +1219,9 @@ La detención de servidores públicos se comunicará al superior jerárquico de 
 
 Si se concede la suspensión definitiva en amparo contra una orden de aprehensión o de presentación para emitir declaración preparatoria que aún no se hubiese ejecutado, el tribunal que la libró solicitará al que concedió la suspensión que haga comparecer al inculpado en su presencia dentro del plazo que para ese efecto disponga, para que rinda declaración preparatoria y para los demás efectos del procedimiento.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 163.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En cuanto el detenido quede a disposición del juzgador, una vez radicada la causa el Juez procederá de inmediato a determinar si la detención fue realizada en los términos que prescribe la Constitución, y antes de que rinda declaración le hará saber el derecho que tiene a nombrar defensor o a defenderse por sí mismo, en los términos que establece la fracción IX del apartado A del artículo 20 Constitucional y la garantía que le asiste para que el defensor comparezca y realice una defensa adecuada en todos los actos del proceso. Si el inculpado nombró defensor en la averiguación previa, este mismo en forma preferente, se tendrá por designado en el proceso, salvo que el propio inculpado resuelva otra cosa. Asimismo, se le auxiliará para lograr la presencia inmediata del defensor, a fin de que asuma la defensa.
 
@@ -1263,9 +1263,9 @@ Cuando se trate de delitos perseguibles por querella, el juzgador podrá promove
 
 #### CAPÍTULO III · AUTOS DE PROCESAMIENTO Y DE LIBERTAD POR FALTA DE ELEMENTOS PARA PROCESAR
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Dentro de setenta y dos horas contadas desde el momento en que el inculpado quedó a disposición de la autoridad judicial, y una vez tomada la declaración preparatoria, en caso de que el inculpado quisiere rendirla, se dictará auto de formal prisión si quedaron acreditados los elementos del cuerpo del delito y la probable responsabilidad del inculpado. Para ello se estará a lo dispuesto en el artículo 137.
 
@@ -1279,9 +1279,9 @@ En el transcurso del período de ampliación, el Ministerio Público puede hacer
 
 Si el delito que se atribuye al inculpado no está sancionado con prisión, o amerita sanción alternativa o no privativa de libertad, el Juez dictará auto de sujeción a proceso una vez satisfechos los requisitos exigidos para el de formal prisión.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 171.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En los casos mencionados en los dos artículos precedentes, el auto de procesamiento que corresponda se dictará por los delitos que aparezcan comprobados, tomando en cuenta los hechos materia de la consignación y considerando el cuerpo del delito y la probable responsabilidad correspondientes, aun cuando con ello se modifique la clasificación hecha en promociones o resoluciones anteriores.
 
@@ -1329,9 +1329,9 @@ En todo caso, el Juez exhortará a las partes, sin perjuicio de los derechos que
 
 Transcurridos los plazos señalados para la instrucción, o antes si no hubiese diligencias que practicar, el tribunal declarará cerrada aquélla y mandará poner el proceso a la vista de las partes para que formulen conclusiones.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 179.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En sus conclusiones, que entregará por escrito, el Ministerio Público analizará los hechos punibles y la responsabilidad del inculpado, relacionando cada uno de los elementos del delito y de la responsabilidad con los medios probatorios que los acrediten en forma particular; formulará las consideraciones pertinentes acerca de la existencia y cuantía de daños y perjuicios causados por el delito; formulará las consideraciones jurídicas pertinentes para fundar sus pretensiones, invocando la ley, la jurisprudencia o la doctrina aplicables; analizará los datos que sea preciso tomar en cuenta para la individualización de las sanciones, conforme al Código Penal, y con este fundamento expreso hará el pedimento que corresponda.
 
@@ -1339,9 +1339,9 @@ En sus conclusiones, que entregará por escrito, el Ministerio Público analizar
 
 Si el defensor del inculpado es perito en Derecho, presentará sus conclusiones en la forma prevista para el Ministerio Público. Si no lo hace, incurrirá en responsabilidad en los términos previstos en la legislación aplicable. Cuando el defensor no sea perito en derecho o el inculpado se defienda por sí mismo, el defensor de oficio que los asesore coadyuvará con ellos en la formulación de conclusiones.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 181.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Primero formulará conclusiones el Ministerio Público y después la defensa. Ambos lo harán con vista de todo el proceso, y la defensa, además, con conocimiento de las conclusiones del Ministerio Público.
 
@@ -1419,9 +1419,9 @@ La resolución definitiva sólo surtirá efectos en lo que respecta a los hechos
 
 #### CAPÍTULO I · REGLAS GENERALES
 
-*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
-
 ###### ARTÍCULO 190.
+
+*REFORMADO PRIMER PARRAFO P.O. 21 DE FEBRERO DE 1998*
 
 Las resoluciones jurisdiccionales sólo son impugnables en los casos y términos previstos por la ley. Están legitimados para impugnar, con las salvedades que ésta dispone, quienes sean parte en el proceso, así como el ofendido y su asesor legal en el procedimiento principal, por lo que respecta a puntos relevantes para el ejercicio de sus derechos, independientemente de las facultades de impugnación que tiene dentro del procedimiento especial de reparación.
 
@@ -1439,9 +1439,9 @@ El Procurador fijará los lineamientos a los que deba ajustarse el Ministerio P�
 
 Cuando el inculpado o su defensor y el ofendido o su asesor legal manifiesten su inconformidad con una resolución, se entenderá interpuesto el recurso que proceda. Si es errónea la elección del recurso que haga cualquiera de dichos participantes, se tendrá por interpuesto el que corresponda para impugnar la resolución.
 
-*REFORMADO P.O. 6 DE ABRIL DEL 2002*
-
 ###### ARTÍCULO 194.
+
+*REFORMADO P.O. 6 DE ABRIL DEL 2002*
 
 Los recursos tienen por consecuencia, bajo las previsiones de este título, confirmar, revocar, anular o modificar la resolución recurrida. Para ello el Juez o la Sala del Tribunal competente, examinará los motivos y fundamentos de la resolución combatida, su conformidad con la ley aplicable, la apreciación que contenga acerca de los hechos a los que se refiere y la debida observancia, en su caso, de las normas relativas a la admisión y valoración de la prueba. Tratándose de la apelación la Sala que conozca del recurso al pronunciar su fallo, podrá confirmar, revocar o modificar la resolución apelada, asimismo en los casos procedentes, podrá anularla y como consecuencia de ello ordenar, en su caso, la reposición del procedimiento.
 
@@ -1539,9 +1539,9 @@ Si el tribunal considera que se debe cambiar el efecto en que se admitió, lo de
 
 En todo caso se resolverá con audiencia de las partes.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 204.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Resuelto el punto al que se refiere el artículo anterior, el Tribunal citará Agente del Ministerio Público, al inculpado si tuviere en el lugar, al defensor nombrado, al ofendido y a su asesor jurídico, para la audiencia de vista y abrirá un plazo de cinco días para el ofrecimiento de pruebas, que se desahogarán en aquélla. Son admisibles todas las pruebas que no se hubiesen rendido en primera instancia, si quien las ofrece acredita, a satisfacción del tribunal, que no tuvo conocimiento o acceso a ellas. La documental pública es admisible en todo momento, hasta antes de que se dicte sentencia, sin perjuicio de acreditar su autenticidad en artículo especial, cuando fuese cuestionada.
 
@@ -1561,9 +1561,9 @@ Si apelaron el ofendido o sus derechohabientes, el tribunal precisará en su res
 
 #### CAPÍTULO IV · NULIDAD
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 207.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 En el recurso de apelación, la Sala podrá decretar la reposición del procedimiento a petición de la parte que no hubiese incurrido en la causa que la motive.
 
@@ -1573,9 +1573,9 @@ No obstante, si la Sala encuentra que hubo violación del procedimiento que dej�
 
 #### CAPÍTULO V · REPOSICIÓN DEL PROCEDIMIENTO
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 208.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Habrá lugar a la reposición del procedimiento, a partir del acto en que se causó el agravio:
 
@@ -1597,9 +1597,9 @@ VIII. Por haberse negado a alguna de las partes los recursos procedentes, o por 
 
 IX. Por haberse tenido en cuenta una diligencia que conforme a la ley sea nula, si no fue posible impugnarla oportunamente mediante recurso de nulidad.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 La reposición del procedimiento se promoverá ante el Juez de primera instancia por la parte que no hubiese incurrido en la causa que motiva la reposición, al notificarse la sentencia definitiva o dentro de los cinco días siguientes a la fecha en que la notificación surta efectos.
 
@@ -1611,9 +1611,9 @@ No obstante lo indicado en el primer párrafo de este artículo, si el Tribunal 
 
 La reposición del procedimiento se substanciará con efectos suspensivo y devolutivo si en el proceso recayó sentencia condenatoria, y con efectos ejecutivo y devolutivo, si la sentencia fue absolutoria.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 210.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Cuando la sala encuentre que el Juez de primera instancia violo inexcusablemente la ley del procedimiento, pondrá los hechos en conocimiento del Consejo de la Judicatura o del Ministerio Publico según corresponda, en virtud de la naturaleza de la violación.
 
@@ -1621,9 +1621,9 @@ Asimismo, la Sala impondrá una corrección disciplinaria al defensor que hubies
 
 #### CAPÍTULO IV · NULIDAD
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 211.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 La nulidad de una actuación se reclamará en el acto o dentro de los tres días siguientes a la conclusión de aquélla. Se tramitará con efectos suspensivo y retentivo, y se substanciará en la forma prevista para los incidentes diversos.
 
@@ -1683,9 +1683,9 @@ Dentro de los cinco días siguientes a la presentación de la solicitud, el Trib
 
 Concluida la audiencia, el tribunal dispondrá de cinco días para resolver. Si se reconoce la inocencia, quedará anulada la sentencia condenatoria, se dará aviso al tribunal que condenó para que haga la anotación correspondiente en la sentencia y se publicará en el Boletín Judicial una síntesis del fallo que reconoció la inocencia. En caso de hallarse recluido el sentenciado, se le pondrá en inmediata libertad.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 220.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Cuando una ley suprima un delito o modifique la naturaleza, duración, cuantía o modalidades de la sanción, quien pudiere resultar beneficiado por la nueva norma ocurrirá a la autoridad de la que dependa su situación jurídica para que ésta disponga la aplicación de la ley posterior más favorable. En estos casos, dicha autoridad podrá actuar de oficio.
 
@@ -1693,9 +1693,9 @@ Cuando una ley suprima un delito o modifique la naturaleza, duración, cuantía 
 
 #### CAPÍTULO I · REGLAS GENERALES
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 221.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El sobreseimiento y la desacreditación de las pruebas que sirvieron para establecer los elementos del cuerpo del delito aparejan la conclusión del proceso y la libertad absoluta del inculpado. Aquél se resolverá en el principal y ésta se tramitará en incidente por separado. Asimismo, se dispondrá la libertad absoluta del inculpado cuando se esté en los casos previstos por los artículos 174 y 220.
 
@@ -1819,9 +1819,9 @@ La libertad bajo protesta se revocará por las mismas causas que implican la rev
 
 #### CAPÍTULO IV · LIBERTAD POR DESACREDITACIÓN DE PRUEBAS
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 233.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 Procederá la libertad del inculpado en cualquier estado de la instrucción, después del auto de procesamiento y hasta el cierre de aquélla, cuando queden plenamente desacreditadas las pruebas en las que se sustentó dicho auto, relativas a los elementos del cuerpo del delito o a la probable responsabilidad del inculpado, sin que hayan aparecido otras que prueben dichos extremos.
 
@@ -1833,9 +1833,9 @@ Cualquiera de las partes puede solicitar la libertad, por desacreditación de pr
 
 Cuando se decrete la liberación del inculpado por haberse desacreditado las pruebas relativas a su probable responsabilidad en el delito imputado, el Ministerio Público podrá solicitar al juzgador la práctica de nuevas diligencias y requerir, con apoyo en éstas, el libramiento de orden de reaprehensión o presentación. Si transcurre el tiempo previsto en el artículo 174 sin que se dicte dicha orden, la libertad será definitiva.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 236.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 La solicitud del Ministerio Público para que se conceda la libertad por desacreditación de pruebas implica petición de sobreseimiento cuando se pida en relación con las pruebas referentes a los elementos del cuerpo del delito. En consecuencia, se procederá conforme a lo previsto para la promoción respectiva.
 
@@ -1959,9 +1959,9 @@ V. En los demás casos en que la ley lo ordene expresamente.
 
 Cuando se presente una causa de suspensión, el Juez hará la declaratoria respectiva. Cualquiera de las partes podrá promover la suspensión del procedimiento. En todo caso, ésta se resolverá por separado del principal, con audiencia de las partes o sólo de sus representantes, según la naturaleza del motivo que determine la suspensión. En la audiencia, las partes presentarán las pruebas que consideren pertinentes y alegarán lo que a su derecho convenga.
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 254.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 La suspensión fundada en la fracción I del artículo 252 no impide la práctica de diligencias para acreditar los elementos que integran el cuerpo del delito y la probable responsabilidad. Estas diligencias se podrán repetir, si el juzgador lo estima pertinente, cuando se obtenga la captura del inculpado. La sustracción de cualquiera de los inculpados a la acción de la justicia, no impide que continúe el procedimiento en relación con los demás.
 
@@ -2027,9 +2027,9 @@ En los casos de suspensión del procedimiento por demencia del inculpado o sustr
 
 #### CAPÍTULO II · PROCEDIMIENTOS RELATIVOS A INIMPUTABLES Y FARMACODEPENDIENTES
 
-*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
-
 ###### ARTÍCULO 264.
+
+*REFORMADO P.O. 9 DE NOVIEMBRE DEL 2002*
 
 El procedimiento y las medidas pertinentes en caso de inimputabilidad del agente cuando cometió el delito, se sustentan en la comprobación de los elementos del cuerpo del delito correspondiente al delito que se le atribuya, así como de su participación en el hecho punible bajo cualquiera de los títulos previstos en el Código Penal como supuestos de responsabilidad delictuosa.
 

@@ -19,21 +19,21 @@ congress_last_reform: '2022-03-28'
 
 #### CAPITULO I · DE LAS FUNCIONES DEL NOTARIO
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 1986*
 
 El Notariado es una función de orden público. Estará bajo la potestad del Poder Ejecutivo por conducto de la Secretaría de Gobierno y su ejercicio se encomendará a los Notarios Públicos.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2015*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2015*
 
 Es facultad del Titular del Poder Ejecutivo del Estado expedir nombramiento de notario público, bajo los criterios y formalidades de selección, designación y permanencia establecidos en la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
 
 El Notario es el profesional del Derecho investido de fe pública para hacer constar los actos y hechos jurídicos a los que los interesados deban o quieran dar autenticidad conforme a las leyes, revistiéndolos de solemnidad y formas legales. Se le denominará Notario Titular, Notario Adscrito o Notario Sustituto, de conformidad con lo dispuesto en esta Ley.
 
@@ -113,17 +113,17 @@ II.- El cargo de ministro de cualquier culto; y,
 
 III.- Todo empleo, cargo o comisión dependiente de los poderes de la Federación, Estado o Municipio, organismos descentralizados o de participación estatal o empleos particulares.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 Queda prohibido a los notarios conservar en depósito sumas de dinero o documentos que representen numerario, con motivo de los actos o hechos en que intervengan. Cuando reciban dinero lo deberán depositar dentro de las 48 horas siguientes en la Secretaría de Finanzas o en la oficina de rentas o en cualquier institución bancaria del lugar. Si los documentos son cobrables por el Notario, dentro del mismo término los hará efectivos y depositará su importe en la forma indicada, salvo en los casos de protesto que se regirán por las leyes de la materia.
 
 Se exceptúan de esta prohibición únicamente las cantidades que se destinen al pago de impuestos o derechos de las operaciones que ante él se efectúen, el cual deberá hacerlo dentro del término que establece la Ley.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los notarios, en el ejercicio de sus funciones, reciben las confidencias de sus clientes; en consecuencia, deben guardar reserva sobre lo pasado ante ellos, quedando sujetos a las disposiciones del Código Penal sobre secreto profesional, salvo los informes que obligatoriamente establezcan las leyes respectivas y los actos que deben inscribirse en el Registro Público de la Propiedad.
 
@@ -135,9 +135,9 @@ El notario, como profesional del Derecho, ilustra a las partes en materia juríd
 
 El notario está obligado a prestar sus servicios, en días y horas hábiles, cuando fuere requerido para ello, salvo las excepciones que esta Ley señala.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 14 bis.
+
+*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 1986*
 
 El Ejecutivo del Estado podrá requerir a los notarios de la Entidad en la prestación de servicios notariales, cuando se trate de satisfacer demandas de interés social. A este efecto, el Ejecutivo Estatal fijará las condiciones a las que deberá sujetarse la prestación de dichos servicios.
 
@@ -149,9 +149,9 @@ Lo dispuesto en este precepto por ser de orden público no es objeto de pacto en
 
 #### CAPITULO II · DE LOS NOTARIOS Y SU CIRCUNSCRIPCION
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 En la capital del Estado los notarios de número no podrán ser menos de diez; de cuatro en Zamora, Uruapan, Apatzingán y La Piedad; de tres en Zacapu y Zitácuaro; de dos en Jiquilpan, Sahuayo, Puruándiro, Los Reyes, Lázaro Cárdenas, Pátzcuaro, Tacámbaro, Ario de Rosales y Ciudad Hidalgo y de uno en las demás cabeceras de Distrito o de Municipalidad.
 
@@ -187,9 +187,9 @@ El notario será de número y llevará el que le corresponda, atento al orden qu
 
 ### TITULO SEGUNDO · DEL NOMBRAMIENTO DE LOS NOTARIOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Para obtener el nombramiento de Notario, el solicitante deberá reunir los requisitos siguientes:
 
@@ -253,17 +253,17 @@ Si ninguno de los aspirantes obtuviera calificación mayor a ocho, el concurso s
 
 k. El resultado de este proceso y el nombramiento otorgado por el Titular del Poder Ejecutivo, será publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo y en los tres periódicos de mayor circulación en el Estado, por tres días consecutivos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 Los requisitos anteriores se acreditarán, en su orden, con:
 
 Copia certificada del acta de nacimiento; acta expedida por la autoridad competente; constancia de la autoridad política del lugar; certificado de residencia otorgado por la autoridad municipal, título debidamente registrado o copia certificada del mismo; certificado emitido por dos médicos oficiales; y, constancia de la Fiscalía General del Estado.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Cuando estuviera vacante alguna notaría o fuere creada una nueva, el Ejecutivo del Estado publicará por única ocasión en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo y en los tres periódicos de mayor circulación en el Estado, durante los tres días siguientes, convocatoria pública abierta para ocupar dicho cargo, con una anticipación de cuarenta y cinco días naturales a la fecha de los exámenes.
 
@@ -285,9 +285,9 @@ Con independencia de lo anterior, para cubrir la vacante de una notaría ya auto
 
 En todo caso, quien asuma la titularidad asumirá también la responsabilidad de los trámites, compromisos y obligaciones, legales y fiscales, a que haya lugar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 1986*
 
 Cuando el Ejecutivo del Estado haya expedido nombramiento de notario al solicitante, éste para iniciar el ejercicio de sus funciones deberá satisfacer los siguientes requisitos:
 
@@ -309,33 +309,33 @@ IV.- Obligarse a establecer su oficina notarial y su domicilio en el lugar en qu
 
 La garantía a que se refiere la fracción I del artículo anterior, podrá constituirse con depósito en efectivo, hipoteca o fianza en bienes raíces. El notario en cualquier tiempo podrá sustituir la garantía otorgada, por otra, con aprobación del Ejecutivo del Estado.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El depósito se hará en la Secretaría de Finanzas y Administración, la hipoteca se constituirá con intervención de Notario Público y la fianza se otorgará ante el Secretario de Gobierno.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 El Notario al iniciar el ejercicio de sus funciones dará aviso a la Secretaría de Gobierno, Supremo Tribunal de Justicia, Fiscalía General del Estado, Secretaría de Hacienda y Crédito Público, Dirección del Registro Público de la Propiedad, Dirección del Notariado y Archivo General de Notarías, Dirección de Gobernación y al Consejo de Notarios de Michoacán.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Cumplidos los requisitos que señala esta Ley, se registrará el nombramiento respectivo en la Secretaría de Gobierno, en el Registro Público de la Propiedad y en la Dirección del Notariado y Archivo General de Notarías, haciéndose la publicación del mismo en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 La oficina del notario se denominará NOTARÍA PÚBLICA NÚMERO... A CARGO DE .............................y Notario Adscrito ............................, si lo hubiese. Estará abierta cuando menos siete horas al día y en lugar visible habrá un rótulo que contendrá la inscripción indicada.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 29 BIS.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2020*
 
 Para ser Notario Adscrito se requiere:
 
@@ -353,29 +353,29 @@ El Notario Adscrito únicamente podrá obtener la patente de Notario Titular en 
 
 El Notario Titular tendrá, en todo tiempo, el derecho de revocar el nombramiento del Notario Adscrito que él mismo haya propuesto. Al efecto, bastará que el Notario Titular notifique la revocación a la Secretaría de Gobierno del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
 
 El Notario, Titular o Adscrito, deberá tener su propio sello para el ejercicio de su función, el cual deberá ser autorizado por la Dirección del Notariado y Archivo General de Notarías; ostentará el escudo nacional en el centro y tendrá inscritos en derredor el nombre, apellidos, número de la notaría, lugar de residencia y, en su caso, la palabra «Adscrito».
 
 El sello deberá ser de forma circular y con diámetro de cuatro centímetros.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 En el nombramiento del Notario se expresará la autoridad que lo otorgue, lugar y fecha de la expedición, nombre y apellidos de la persona a que se refiere, el lugar de su residencia y el número de la notaría que le corresponda. Deberá también llevar la firma completa del interesado y su fotografía, que se cancelará con el sello de la Secretaría de Gobierno.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La Secretaría de Gobierno, el Registro Público de la Propiedad y la Dirección del Notariado y Archivo General de Notarías, llevarán un libro que se denominará Registro de Notarios, en el cual se tomará razón de las altas y bajas.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 En caso de que se pierda o altere el sello, el Notario de inmediato dará aviso a la Secretaría de Gobierno, a la Dirección del Registro Público de la Propiedad y a la Dirección del Notariado y Archivo General de Notarías, y se proveerá de otro, en el que se pondrá un signo especial que lo distinga del anterior. Si se encontrare el antiguo sello, lo entregará personalmente al Director del Notariado y Archivo General de Notarías, para que ahí se destruya, levantándose de esta diligencia un acta por duplicado. Lo mismo se hará con el sello del Notario que fallezca. Un ejemplar de esta acta quedará depositado en el archivo y otro en poder del Notario que lo sustituya.
 
@@ -383,9 +383,9 @@ En caso de que se pierda o altere el sello, el Notario de inmediato dará aviso 
 
 #### CAPITULO I · DEL PROTOCOLO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 El protocolo está constituido por volúmenes de hasta doscientas hojas denominadas folios, los cuales deberán ser numerados y sellados, donde el Notario debe asentar y autorizar las escrituras públicas con sus respectivos apéndices y anexos que contengan los actos y hechos jurídicos.
 
@@ -393,9 +393,9 @@ El protocolo está constituido por volúmenes de hasta doscientas hojas denomina
 
 *DEROGADO TERCER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La numeración de los instrumentos será progresiva, incluyendo aquellos que tengan la mención de "no pasó", los que se encuadernarán junto con los firmados.
 
@@ -403,9 +403,9 @@ La numeración de los instrumentos será progresiva, incluyendo aquellos que ten
 
 Los expedientes y documentos que se protocolicen deberán agregarse al apéndice del instrumento respectivo y serán considerados como un solo documento.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La Dirección del Notariado y Archivo General de Notarías imprimirá, autorizará y entregará los folios a los notarios, quienes cubrirán el costo respectivo.
 
@@ -415,9 +415,9 @@ Los folios deberán imprimirse en papel seguridad, con numeración progresiva y 
 
 La Dirección del Notariado y Archivo General de Notarías, con la opinión del Colegio de Notarios, determinará los mecanismos pertinentes para el debido control de la autorización de los folios y propondrán el costo de los mismos.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los folios de los volúmenes medirán al menos, veintiún centímetros de ancho por treinta y cuatro centímetros de largo.
 
@@ -425,21 +425,21 @@ Las posibles anotaciones se inscribirán después de la autorización. Si no hub
 
 Los instrumentos, volúmenes y apéndices que integren el protocolo deberán ser numerados progresivamente. Los folios deberán utilizarse en forma consecutiva por ambas caras, salvo los que sean inutilizados, y los instrumentos que se asienten en ellos se ordenarán en forma sucesiva y cronológica por el Notario, y se encuadernarán en volúmenes que se integrarán por doscientos folios, excepto cuando el Notario deba asentar un instrumento con el cual rebasaría ese número, en cuyo caso deberá dar por terminado el volumen sin asentar dicho instrumento, iniciando con éste el volumen siguiente, previa razón de terminación del volumen en uso, la que se asentará en el siguiente folio que se agregará al final del volumen que se da por terminado, sin que este contenga doscientos folios.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Para asentar las escrituras y actas en los folios, deberán utilizarse procedimientos de escritura o impresión que sean firmes, indelebles y legibles. La parte utilizable del folio deberá aprovecharse al máximo posible, no deberán dejarse espacios en blanco y las líneas que se impriman deberán estar a igual distancia unas de otras, salvo cuando se trate de la reproducción de documentos, la que podrá hacerse ya sea transcribiendo a renglón cerrado o reproduciendo su imagen por cualquier medio firme e indeleble, incluyendo fotografías, planos y en general cualquier documento gráfico.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Al hacer uso de un folio, en su frente, se pondrá a la cabeza, hacia el lado izquierdo de la misma, el sello del Notario. Nunca podrá sellarse folio alguno por separado, sino que deberán sellarse entrelazados una vez que formen un volumen. Cuando se inutilice un folio, se cruzará con líneas de tinta en ambas caras y se colocará al final del respectivo instrumento.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Al iniciar la formación de una decena de volúmenes, el Notario hará constar la fecha en que se inicia, el número que le corresponda dentro de la serie de los que sucesivamente se hayan abierto en la Notaría a su cargo, y la mención de que los volúmenes de la misma se formarán con los instrumentos autorizados por el Notario o por quien legalmente lo substituya en sus funciones, de acuerdo con esta Ley. La hoja en la que se asiente la razón a que se refiere este artículo no irá foliada y se encuadernará antes del primer folio del volumen con el cual se inicia la decena. El Notario asentará su sello y firma y contará con un término de 5 días hábiles para dar el aviso de inicio a la Dirección del Notariado y Archivo General de Notarías, mencionando el número de folio y el número del instrumento notarial con que dicha decena de volúmenes se inicie.
 
@@ -459,33 +459,33 @@ De este acto, comprendiendo el inventario, se levantará y firmará un acta por 
 
 El notario no puede ejercer sus funciones mientras lo sustituyen o se encuentre suspendido en el ejercicio de ellas.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los volúmenes del protocolo y demás documentos del archivo del Notario sólo se mostrarán a quienes acrediten interés jurídico. Las escrituras, en particular, sólo podrán leerse a quienes hubieren intervenido en ellas o justifiquen sus derechos. Cuando se trate de disposiciones testamentarias el Notario podrá informar a los herederos, legatarios y albacea, únicamente después de la muerte del testador, en los casos que proceda legalmente.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La clausura del protocolo se efectuará siempre con asistencia de un interventor que nombrará el Secretario de Gobierno y con la de un Agente del Ministerio Público designado por el Fiscal General del Estado, funcionarios que deberán también suscribir las razones asentadas por el Director del Notariado y Archivo General de Notarías, levantándose por triplicado un inventario pormenorizado de los libros o volúmenes, apéndices y demás documentos pertenecientes a la notaría, para enviar un ejemplar a la Secretaría de Gobierno, otro a la Dirección del Notariado y Archivo General de Notarías y el último, al Notario que estuvo encargado del oficio.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Dentro de los treinta y cinco días hábiles siguientes a la integración de una decena de volúmenes, el Notario deberá asentar en una hoja adicional, que deberá agregarse al final del último volumen una razón de cierre en la que se indicará la fecha del asiento, el número de folios utilizados e inutilizados, la cantidad de los instrumentos asentados, y de ellos los autorizados, los pendientes de autorizar y los que no pasaron, y pondrá al calce de la misma su firma y sello. A partir de la fecha en que se asiente la razón mencionada, el Notario dispondrá de un plazo máximo de cuatro meses para encuadernar la decena de volúmenes y enviarla a la Dirección del Notariado y Archivo General de Notarías, el que revisará solamente la exactitud de la razón a que se refiere dicho artículo, debiendo devolver los volúmenes al Notario dentro de los cinco días hábiles siguientes a la fecha de entrega, con la certificación de cierre correspondiente, de lo que la Dirección del Notariado y Archivo General de Notarías informará al Consejo de Notarios.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los folios y los volúmenes que integren el protocolo deberán estar siempre en la notaría, salvo en los casos determinados por la Ley o cuando el Notario recabe firmas fuera de ella, lo cual se hará cuando fuera necesario a juicio del Notario. Cuando hubiere necesidad de sacar los folios o volúmenes de la notaría, lo hará el propio Notario. Si alguna autoridad con facultades legales ordena la vista de aquéllos, el acto se efectuará en la misma oficina del Notario y siempre en presencia de éste. En el caso de que un volumen del protocolo ya se encuentre en la Dirección del Notariado y Archivo General de Notarías, la inspección se llevará a cabo en éste, previa citación del respectivo Notario.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El Notario llevará un legajo para cada uno de los volúmenes del protocolo, en donde irá depositando los documentos que se refieran a las escrituras. El contenido de estos legajos se denominará Apéndice, el cual se considera como parte del protocolo.
 
@@ -495,9 +495,9 @@ Los documentos del apéndice se arreglarán por legajos, poniéndose en cada uno
 
 Los apéndices se encuadernarán ordenadamente y se empastarán, procurando que contengan la misma cantidad de instrumentos y los tomos respectivos indicarán los números de las escrituras que contengan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 Los documentos del apéndice no podrán desglosarse, los conservará el Notario y los remitirá con el volumen respectivo del protocolo, cuando éste deba ser entregado a la Dirección del Notariado y Archivo General de Notarías, en el término de cinco años contados a partir de la fecha en que se puso la certificación de cierre, en donde quedarán definitivamente.
 
@@ -507,29 +507,29 @@ El notario podrá expedir copia certificada de los documentos del apéndice, que
 
 La Dirección del Notariado y Archivo General de Notarías, dará aviso al Secretario de Gobierno cuando los notarios no cumplan lo dispuesto por este artículo.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Además del protocolo, los notarios tendrán obligación de llevar un índice por duplicado de las escrituras públicas pasadas ante su fe, por orden progresivo, en el cual se expresará: Nombre y apellidos de los otorgantes, número del acta, naturaleza del acto o hecho jurídico, volumen y fecha. Cuando deban entregar los volúmenes del protocolo a la Dirección del Notariado y Archivo General del Notarías, también depositarán un ejemplar de dicho índice en la misma Dirección y el otro lo conservará el Notario.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los volúmenes del protocolo, apéndices y en general todos los archivos de las notarías pertenecen al Estado. Los notarios serán depositarios de ellos y los conservarán hasta que deban entregarlos a la Dirección del Notariado y Archivo General de Notarías.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La pérdida o destrucción total o parcial de los volúmenes del protocolo, deberá ser comunicada de inmediato por el Notario o interesado al Registro Público de la Propiedad y a la Dirección del Notariado y Archivo General de Notarías, aportando las pruebas necesarias que lo acrediten. Justificada cualquiera de esas circunstancias, este último ordenará al Notario la reposición a su costa de los documentos respectivos.
 
 En los casos de fallecimiento del Notario, la reposición se hará por el Director del Notariado y Archivo General de Notarías, a solicitud y a costa del interesado.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La reposición de los volúmenes del protocolo se hará de plano y sin trámite alguno, con el testimonio o con las copias certificadas de los testimonios respectivos, que a costa del Notario o del interesado expida el Director del Registro Público de la Propiedad o la Dirección del Notariado y Archivo General de Notarías o se aporten por aquellos para el objeto señalado.
 
@@ -591,9 +591,9 @@ e) La fecha o fechas en que firmaron la escritura los otorgantes o la persona o 
 
 f) Los hechos que presencie el notario y que sean integrantes del acto que autorice, como entrega de dinero o de títulos y otros efectos.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 57 BIS.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Los notarios están obligados a informar sobre el otorgamiento o revocación de los poderes, mandatos, y actos de apoderamiento pasados ante su fe, dentro de los cinco días hábiles siguientes al otorgamiento del instrumento de que se trate.
 
@@ -683,9 +683,9 @@ III.- La expedición de copias certificadas, certificación de toda clase de doc
 
 IV.- En los demás casos en que otra Ley lo autorice expresamente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Las enajenaciones de bienes inmuebles cuyo valor fiscal sea mayor a 1 500 veces el veces el (sic) valor diario de la Unidad de Medida y Actualización y la constitución o transmisión de derechos reales estimados en más de esa suma o que garanticen un crédito por mayor cantidad que la mencionada, para su validez, deberán constar en escritura pública.
 
@@ -693,17 +693,17 @@ Las enajenaciones de bienes inmuebles cuyo valor fiscal sea mayor a 1 500 veces 
 
 La obligación que tiene el notario de redactar por escrito las cláusulas de los testamentos públicos abiertos, no implica el deber de escribirlas por sí mismo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 Siempre que se otorgue un testamento, el Notario ante quien se celebre dicho acto jurídico dará aviso provisional por vía electrónica del testamento otorgado dentro de las veinticuatro horas siguientes, posteriormente y por escrito remitirá el documento dentro de los ocho días hábiles siguientes, el aviso se realizará ante la Dirección del Notariado y Archivo General de Notarías, quien deberá llevar registro electrónico y físico de las inscripciones relativas, con los datos que se mencionan.
 
 Los testamentos públicos cerrados se presentarán al notario en tres ejemplares en sobres debidamente asegurados. Uno quedará depositado en la notaría; otro se remitirá a la Dirección del ramo y el tercero lo conservará el testador. En cada sobre el notario asentará la certificación procedente.
 
-*ADICIONADO, P.O. 12 DE AGOSTO DE 2009*
-
 ###### ARTICULO 78 bis.
+
+*ADICIONADO, P.O. 12 DE AGOSTO DE 2009*
 
 El aviso contendrá:
 
@@ -737,9 +737,9 @@ XIV. Antecedentes sucesorios o notariales; y,
 
 XV. Los demás datos que permitan la mejor identificación de la voluntad sucesoria.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 78 ter.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los presuntos herederos podrán concurrir ante la Dirección del
 
@@ -751,9 +751,9 @@ Cuando un instrumento contenga evidente injusticia para alguno de los contratant
 
 #### CAPITULO III · DE LOS INSTRUMENTOS PRIVADOS
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTICULO 80.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Los contratos de compra-venta, mutuo, permuta, donación de hipoteca, cuando el valor fiscal de los bienes o el precio de las operaciones no exceda el equivalente a mil quinientas veces el valor diario de la Unidad de Medida y Actualización, podrán otorgarse en instrumento privado.
 
@@ -887,9 +887,9 @@ El notario podrá expedir a los interesados un primer testimonio, un segundo o d
 
 Cuando el notario expida un testimonio pondrá al margen del protocolo una anotación que contendrá la fecha de la expedición, el número ordinal que corresponda a éste, para quién se expide y a qué título.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 105.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 Las razones puestas por el Registro Público de la Propiedad al calce de los testimonios, podrán ser extractadas o transcritas por el Notario en una anotación que se hará después de la autorización de la escritura o acta notarial en el instrumento correspondiente.
 
@@ -949,21 +949,21 @@ V.- Faltare algún otro requisito que produzca la nulidad por disposición expre
 
 #### CAPITULO I · DE LAS LICENCIAS
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Los notarios podrán separarse del ejercicio de sus funciones o ausentarse del lugar de su residencia en cada semestre, por diez días hábiles consecutivos o alternados, dando aviso a la Secretaría de Gobierno y a la Dirección del Notariado y Archivo General de Notarías.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 La Secretaría de Gobierno podrá conceder licencia al notario que la solicite para separarse de su cargo, misma que podrá ser renunciable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 112.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
 
 Cuando la Secretaría de Gobierno conceda una licencia a un Notario o éste sea suspendido y no cuente con Notario Adscrito que lo sustituya, podrá designar sustituto si lo estima necesario. Ordenará la publicación correspondiente en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo, comunicando esa circunstancia al Director del Registro Público de la Propiedad y al Director del Notariado y Archivo General de Notarías.
 
@@ -989,15 +989,15 @@ III.- Los impedimentos físicos o mentales transitorios, que coloquen al notario
 
 IV.- Las demás prevenidas por la Ley.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 114.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El Juez que dicte auto de formal prisión por delito doloso o preterintencional en contra de un Notario, inmediatamente remitirá copia certificada de la resolución a la Secretaría de Gobierno.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 En el caso de la fracción III del artículo 113, tan luego como la Secretaría de Gobierno tenga conocimiento de que un Notario adolece de impedimento físico o mental, designará a dos médicos oficiales para que determinen la naturaleza del padecimiento y si éste lo imposibilita temporal o definitivamente para el ejercicio de sus funciones.
 
@@ -1035,15 +1035,15 @@ X.- Impedimento físico definitivo; y,
 
 XI.- No acreditar por segunda ocasión consecutiva su certificación.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El nombramiento expedido en favor del Notario quedará sin efecto si dentro del término de treinta días siguientes al de la protesta que haya rendido ante el Secretario de Gobierno, no procede a iniciar sus funciones y a fijar su residencia en el lugar que conforme a esta Ley, debe desempeñarlas.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 El nombramiento expedido en favor del Notario quedará sin efectos sin mayor trámite cuando, sin solicitud de licencia previa:
 
@@ -1057,15 +1057,15 @@ III. Asuma cualquier empleo, cargo o comisión dependiente de los poderes de la 
 
 El notario al renunciar a su cargo ante el Gobernador del Estado, quedará impedido para intervenir como abogado en los litigios que se relacionen con las escrituras o actos notariales que hubiere autorizado.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 120.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El oficial del registro civil remitirá a la Secretaría de Gobierno copia certificada del acta de defunción de un Notario, tan luego como tenga conocimiento de su fallecimiento.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 121.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 La autoridad judicial que dicte sentencia en contra de un Notario, remitirá copia certificada al Secretario de Gobierno.
 
@@ -1077,9 +1077,9 @@ Siempre que se promueva judicialmente la interdicción de un
 
 *Notario, por no hallarse expedito en el uso de sus facultades mentales, el Juez respectivo enviará copia certificada de la resolución al Secretario de Gobierno.*
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 123.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 Las causales de las fracciones III, IV, y VI del artículo 116, previa denuncia presentada ante el Director del Notariado y Archivo General de Notarías e investigación realizada por él mismo, serán resueltas por el Secretario de Gobierno, quien garantizará el derecho de audiencia al denunciado y escuchará la opinión del Consejo de Notarios.
 
@@ -1087,29 +1087,29 @@ Las causales de las fracciones III, IV, y VI del artículo 116, previa denuncia 
 
 La declaración que el notario queda cesado de su cargo, la hará el Gobernador en los términos del artículo 133, excepto en los casos de las fracciones I, II, V, VII, VIII, IX y X del artículo 116 de esta Ley, en los que la declaración se hará de plano fundándose en los documentos y copias certificadas correspondientes.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 125.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Cuando un Notario dejare de prestar sus servicios por cualquier causa, el Secretario de Gobierno mandará publicar el hecho por una vez en Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 126.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Al cesar el Notario en sus funciones, se recogerá el sello, protocolo, los folios no utilizados y cuanto documento exista en su oficina pública.
 
 La Secretaría de Gobierno designará el funcionario que se encargue de formular el inventario y remitir a la Dirección del Notariado y Archivo General de Notarías los objetos y documentos citados, o en su caso, entregarlos al Notario que se designe, notificando a la Dirección del Registro Público de la Propiedad.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 127.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 En el caso de separación o suspensión del Notario por un término mayor de seis meses, el sello de la notaría deberá depositarse en la Dirección del Notariado y Archivo General de Notarías, subsistiendo el sello del Notario Adscrito en caso de que lo hubiese.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 128.
+
+*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Cuando cese en sus funciones un Notario, el Secretario de Gobierno podrá nombrar Notario sustituto para que culmine los asuntos pendientes de trámite, autorizando con sello propio y asentando razón de ello en cada caso.
 
@@ -1127,9 +1127,9 @@ De la responsabilidad civil conocerán los jueces de primera instancia, a pedime
 
 El Ejecutivo del Estado determinará la responsabilidad administrativa en que incurran los notarios por violación de los preceptos de esta Ley, y la hará efectiva por conducto de los órganos administrativos correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 131.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 1986*
 
 El Ejecutivo del Estado aplicará a los notarios las siguientes sanciones administrativas por violaciones a los preceptos de esta Ley, según la gravedad y circunstancias del caso;
 
@@ -1145,15 +1145,15 @@ III.- Suspensión del cargo hasta por tres años; y,
 
 IV.- Cese.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 132.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 Para aplicar a los notarios las sanciones administrativas que establecen las fracciones I y II del artículo anterior, la Secretaría de Gobierno ordenará que se practique una investigación con cuyo resultado, tomando en cuenta la gravedad y demás circunstancias que concurran en el caso de que se trate, previa audiencia del interesado, dictará la resolución correspondiente, contra la que procederá recurso de revocación, el cual será presentado ante el Ejecutivo Estatal, dentro de los cinco días hábiles siguientes contados a partir de su notificación y será resuelto a más tardar dentro de los noventa días naturales posteriores a su presentación.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### ARTICULO 133.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 Tratándose de actos u omisiones de los notarios que por su gravedad motiven la suspensión o cesación del cargo que desempeñan, antes de dictarse la resolución sobre el particular, se observará el procedimiento siguiente: se ordenará la investigación respectiva en los términos de esta Ley y emplazará al presunto infractor para que dentro del término de veinte días rinda su informe, aporte las pruebas y formule alegatos que a sus intereses convengan; el Ejecutivo del Estado, de considerarlo conveniente y dando cuenta con el resultado de la investigación, solicitará la opinión del Consejo de Notarios, la que deberá emitirse en el plazo de cinco días; con los elementos referidos y dentro del término de diez días dictará la resolución definitiva, contra la que procederá recurso de revocación, en los términos establecidos en el artículo anterior.
 
@@ -1187,9 +1187,9 @@ Los notarios en ejercicio en el Estado se constituirán en un organismo que se d
 
 Para la constitución del organismo a que se refiere el artículo anterior se estará a lo dispuesto por la legislación civil vigente y por lo que establece la Ley Reglamentaria de los artículos Quinto y Noveno de la Constitución General de la República.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTICULO 137.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 El Colegio de Notarios será representado por un Consejo que estará integrado por los siguientes miembros: Presidente, Secretario, Tesorero y tres Vocales, lo anterior atendiendo la perspectiva de género, quienes durarán en sus funciones dos años y serán electos por mayoría, mediante el voto individual y público que cada notario emita en asamblea del Colegio, la que se celebrará cada primer sábado del mes de diciembre, del año en que corresponda renovar el Consejo Directivo.
 
@@ -1207,9 +1207,9 @@ Los cargos del Consejo de Notarios son gratuitos e irrenunciables sin causa just
 
 *notariales. La suspensión o cesación del notario implica la del cargo de consejero.*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2015*
-
 ###### ARTICULO 140.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2015*
 
 Son atribuciones del Consejo de Notarios:
 
@@ -1237,9 +1237,9 @@ VIII. Las demás que les confiere esta Ley y sus reglamentos.
 
 #### CAPITULO I · DEL ARCHIVO GENERAL DE NOTARIAS
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 141.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 Se establece en la ciudad de Morelia, una Dirección del Notariado y Archivo General de Notarías; el titular del mismo será designado por el Gobernador del Estado, y dependerá de la Secretaría de Gobierno.
 
@@ -1259,9 +1259,9 @@ V.- Los archivos de los notarios cuyo titular haya fallecido; y,
 
 VI.- Los demás documentos propios de la dependencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 143.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2013*
 
 Serán obligaciones y atribuciones del Director del Notariado y Archivo General de Notarías, las siguientes:
 
@@ -1289,15 +1289,15 @@ X.- Guardar personalmente las llaves de los muebles en que estén los libros y d
 
 XI.- Las demás atribuciones que sean propias y naturales del cargo, o que las leyes le impongan.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 144.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El Director del Notariado y Archivo General de Notarías tendrá especial cuidado de ordenar los volúmenes y demás documentos relativos a cada notaría, separándolos de manera que no haya confusión entre ellos.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 145.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El Director del Notariado y Archivo General de Notarías usará un sello semejante al de los notarios que diga: "Michoacán de Ocampo. Dirección del Notariado y Archivo General de Notarías".
 
@@ -1307,9 +1307,9 @@ El Director del Notariado y Archivo General de Notarías usará un sello semejan
 
 Se practicarán inspecciones ordinarias a las notarías cuando se considere necesario, y extraordinarias cuando exista denuncia debidamente fundada, para el caso concreto de que se trate.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 147.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El Gobernador del Estado y el Secretario de Gobierno podrán ordenar, indistintamente, la práctica de las diligencias señaladas en el artículo anterior al Director del Notariado y Archivo General de Notarías o a cualquier otro funcionario.
 
@@ -1329,9 +1329,9 @@ IV.- En toda investigación se hará constar si los documentos notariales se enc
 
 El comisionado hará constar en el acta las irregularidades que observe; consignará en general los puntos en que la Ley no haya sido fielmente cumplida y los datos y fundamentos que el notario exponga en relación con los hechos consignados.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2013*
-
 ###### ARTICULO 150.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2013*
 
 El acta a que se refiere el artículo anterior, se levantará por quintuplicado, un tanto será remitido al Secretario de Gobierno, otro al Director del Registro Público de la Propiedad, otro a la Dirección del Notariado y Archivo General de Notarías, el cuarto al Consejo de Notarios y el último quedará en poder del Notario.
 
@@ -1341,13 +1341,13 @@ El acta a que se refiere el artículo anterior, se levantará por quintuplicado,
 
 ### TITULO OCTAVO · DE LA CONCURRENCIA NOTARIAL EN LOS PROCEDIMIENTOS JURISDICCIONALES
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 #### CAPITULO I · DE LOS ACTOS MATERIA DE ESTOS PROCEDIMIENTOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 ###### ARTICULO 151.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2020*
 
 Los notarios, en forma concurrente con la autoridad jurisdiccional y administrativa según corresponda, podrán autorizar los actos y dar fe de los hechos que a continuación se enumeran, siempre y cuando no se haya promovido o se promueva, durante su trámite, cuestión alguna entre partes determinadas:
 
@@ -1375,35 +1375,35 @@ En el trámite y substanciación de los procedimientos señalados en las fraccio
 
 En caso de suscitarse controversia irreconciliable entre las partes durante la tramitación de los asuntos señalados, de forma inmediata el notario deberá de turnar el asunto al órgano jurisdiccional o autoridad competente.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 #### CAPITULO II · NORMAS NOTARIALES DE TRAMITACION SUCESORIA
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 ###### ARTICULO 152.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Sin perjuicio de lo dispuesto por el artículo 1129 del Código de Procedimientos Civiles, las sucesiones en las que no hubiere controversia alguna y cuyos herederos fueren mayores de edad, menores emancipados o personas jurídicas, podrán tramitarse ante Notario.
 
 El que se oponga al trámite de una sucesión, o crea tener derechos contra ella, los deducirá conforme lo previene el Código de Procedimientos Civiles. El Juez competente, de estimarlo procedente, lo comunicará al Notario para que, en su caso, a partir de esa comunicación se abstenga de proseguir con la tramitación.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 153.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Si la sucesión fuere testamentaria, la tramitación notarial podrá llevarse a cabo, independientemente de cual hubiere sido el último domicilio del autor de la sucesión o el lugar de su fallecimiento, siempre y cuando se actualicen las hipótesis previstas en la primera parte del artículo anterior; si hubiere legatarios incapaces podrá tramitarse notarialmente la sucesión en el caso que los legados hayan sido pagados o garantizados su pago total, lo cual deberá hacerse constar en el instrumento.
 
 En este caso, deberán obtenerse previamente los informes del Archivo, así como de la oficina respectiva del último domicilio del autor de la sucesión, en caso de que hubiere sido fuera del Estado de Michoacán, a fin de acreditar que el testamento presentado al Notario por todos los herederos, es el último otorgado por el testador.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 154.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 La sucesión intestamentaria podrá tramitarse ante Notario si el último domicilio del autor de la sucesión fue el Estado de Michoacán, o si se encuentran ubicados en la entidad uno o la mayor parte de los bienes, lo cual declararán los interesados bajo su responsabilidad, una vez que se hubieren obtenido del Archivo, constancias de no tener depositado testamento o informe de que se haya otorgado alguno, y previa acreditación de los herederos de su entroncamiento con el autor de la sucesión mediante las partidas del Registro Civil correspondiente. Podrán tramitar esta sucesión, el o la cónyuge, los ascendientes, descendientes y colaterales hasta el cuarto grado; fuera de estos casos, la sucesión deberá tramitarse por la vía judicial.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 155.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Si hubiere testamento se exhibirá el testimonio correspondiente y la copia certificada del acta de defunción del autor de la sucesión; el heredero o herederos instituidos y el albacea designado, si lo hubiere, podrán manifestar expresamente y de común acuerdo ante el Notario de su elección:
 
@@ -1417,27 +1417,27 @@ IV. Que reconocen por sí y entre sí sus derechos hereditarios que les sean atr
 
 V. Su intención de proceder por común acuerdo.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 156.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 El Notario podrá hacer constar también la aceptación o renuncia del cargo de albacea instituido por el autor del testamento, así como las designaciones de albacea que en su caso hagan todos los herederos de común acuerdo, y la aceptación del cargo. También los acuerdos de los herederos para la constitución en su caso de la caución o el relevo de esa obligación. Una vez aceptado el cargo, el albacea procederá a la formación de inventario y avalúo en términos de ley.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 157.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 También podrá hacer constar el Notario, la renuncia o repudio de derechos que haga alguno de los herederos o legatarios. Los emancipados podrán aceptar o repudiar sus derechos hereditarios.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 158.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 El instrumento de aceptación de herencia podrá otorgarse aún sin la comparecencia de los legatarios instituidos, siempre que los herederos se obliguen al pago de los legados. No se podrá llevar a cabo la adjudicación de bienes sin que se hubiesen pagado o garantizado los legados.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 159.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Si no hubiere testamento, los herederos, en el orden de derechos previsto por el Código Civil, comparecerán todos ante Notario en compañía de dos testigos idóneos; exhibirán al Notario copias certificadas del acta de defunción del autor de la sucesión y las que acrediten su entroncamiento; declararán bajo protesta de decir verdad sobre el último domicilio del finado, y que no conocen de la existencia de persona alguna diversa de ellos con derecho a heredar en el mismo grado o en uno preferente al de ellos mismos.
 
@@ -1445,33 +1445,33 @@ El Notario procederá a tomar la declaración de los testigos por separado, en l
 
 Acto seguido, se procederá en los mismos términos previstos por el artículo anterior, para lo relativo a la aceptación o repudio de los derechos hereditarios, el nombramiento de albacea y la constitución o relevo de la caución correspondiente.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 160.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 El Notario está obligado a dar a conocer las declaraciones de los herederos a que se refieren los artículos anteriores, mediante dos publicaciones que se harán en un diario de circulación nacional, de diez en diez días, con la mención del número de la publicación que corresponda. Estas publicaciones podrán ser suplidas por otra u otras publicaciones en medios electrónicos u otro medio de comunicación masiva que acuerden el Colegio y las autoridades competentes, salvaguardando siempre la debida publicidad y garantía de audiencia de los posibles interesados.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 161.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Una vez hechas las publicaciones a que se refiere el artículo anterior, de lo que se dejará constancia en el instrumento, el o los albaceas presentarán al Notario el inventario y avalúos de los bienes que forman el acervo hereditario del autor de la sucesión para que, con la aprobación de todos los coherederos, en su caso, se realice su protocolización.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 162.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Los herederos y albacea otorgarán las escrituras de partición y adjudicación tal como haya sido ordenado por el autor de la sucesión en su testamento. A falta de éste, conforme a las disposiciones de la Ley de la materia para los intestados, como los propios herederos convengan.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 163.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Contra los acuerdos, resoluciones y determinaciones que los notarios tomen en los procedimientos a que se refiere este Título, no cabrá recurso alguno, sin que por lo anterior se agravien los derechos de los interesados, quienes pueden hacerlos valer en la vía judicial competente.
 
-*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
-
 ###### ARTICULO 164.
+
+*ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
 Siempre que alguno de los procedimientos a que se refiere este Título, sea interrumpido en su trámite por cualquier causa, el Notario sentará en el expediente del mismo la razón correspondiente.
 

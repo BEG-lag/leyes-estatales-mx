@@ -25,15 +25,15 @@ Las disposiciones de esta Ley, son de orden público e interés social y tienen 
 
 El Gobierno Estatal y los Ayuntamientos deben considerar dentro de sus planes, programas y presupuestos, las acciones y recursos para el desarrollo de las actividades deportivas.
 
-*REFORMADO, P. O. 15 DE ENERO DE 2025*
-
 ###### Artículo 2 Bis.
+
+*REFORMADO, P. O. 15 DE ENERO DE 2025*
 
 Se entiende por Deporte, la práctica de actividades físicas e intelectuales que los habitantes del Estado de Nuevo León, de manera individual o en conjunto, organizada o no, profesional o no, realizadas en instalaciones públicas o privadas, o en el medio natural, realizan con propósitos competitivos o de esparcimiento en apego a su reglamentación, con la finalidad de desarrollar en el individuo.
 
-*ADICIONADO, P. O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 2 Bis 1.
+
+*ADICIONADO, P. O. 11 DE DICIEMBRE DE 1996*
 
 La Función Social del Deporte es la de fortalecer la interacción e integración de la Sociedad, con el propósito de desarrollar de manera armónica las aptitudes físicas e intelectuales de las personas y contribuir a fomentar la solidaridad como valor social.
 
@@ -41,9 +41,9 @@ La Función Social del Deporte es la de fortalecer la interacción e integració
 
 El Sistema Estatal del Deporte está constituído por las acciones, recursos y procedimientos que se destinan a impulsar, fomentar y desarrollar el deporte en el Estado.
 
-*ADICIONADO, P. O. 15 DE ENERO DE 2025*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, P. O. 15 DE ENERO DE 2025*
 
 El ejercicio y desarrollo del derecho a la cultura física y del deporte tienen como base los siguientes principios:
 
@@ -153,9 +153,9 @@ Las instituciones educativas del Estado tanto públicas como privadas, dedicadas
 
 Corresponde a los Ayuntamientos la organización, desarrollo y fomento del deporte en su localidad.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2025*
 
 Los municipios se integran tanto al Sistema Estatal del Deporte como al Sistema Nacional del Deporte para alcanzar los siguientes fines:
 
@@ -229,15 +229,15 @@ Las instituciones Públicas y Privadas promoverán el deporte en sus planteles, 
 
 Se. instituye el Servicio Social, tanto para los egresados de las Facultades de Organización Deportiva de las Instituciones Educativas de nivel superior con similares profesiones, consistente en prestar sus servicios profesionales por el tiempo establecido por cada institución educativa, en el desarrollo de los Programas Deportivos Municipales del Estado de Nuevo León
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Para dar caba(SIC) cumplimiento a dicha función se establecerán mecanismos de coordinación entre las Autoridades Deportivas y Educativas con la finalidad de llevar a cabo la eficaz prestación del Servicio Social de los Egresados de las Facultades de Organización Deportiva.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 23 Bis 1.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 El Servicio Social en materia del deporte se llevará a cabo prioritariamente en áreas de menor desarrollo económico y social, como lo son los Municipios del Sur y Norte del Estado que queden comprendidos fuera del área Metropolitana, contando para ello con un incentivo mensual en dinero o en especie para la manutención y transportación del prestador del servicio, el cual será otorgado por el Sistema Estatal del Deporte, a través de un fondo que será constituido por el Ejecutivo Estatal, quien procurará la participación del Sector Privado en el mismo. Dicho fondo tendrá como finalidad captar recursos financieros y materiales que permitan alcanzar las metas de los prestadores del Servicio Social.
 
@@ -245,13 +245,13 @@ El Servicio Social en materia del deporte se llevará a cabo prioritariamente en
 
 El Ejecutivo del Estado y los Ayuntamientos promoverán la creación y fomento de uno o más patronatos integrados por los sectores social y/o privado, a fin de que coadyuven al desarrollo y ejecución de los Programas Deportivos.
 
-*REFORMADA SU DENOMINACION, P. O. 11 DE DICIEMBRE DE 1996*
-
 #### CAPITULO IV · De los Integrantes del Sistema Estatal del Deporte
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
+*REFORMADA SU DENOMINACION, P. O. 11 DE DICIEMBRE DE 1996*
 
 ###### Artículo 25.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Se consideran integrantes del Sistema Estatal del Deporte:
 
@@ -261,9 +261,9 @@ b) Deportista:- Los habitantes del Estado de Nuevo León que realicen actividade
 
 c) Organismos Deportivos:- Agrupación de personas físicas o morales que cuenten o no con personalidad jurídica, que su propósito sea la práctica de algún deporte o tenga por objeto desarrollar y fomentar actividades que se vinculen con el deporte y cuyo fin no implique necesariamente competencia deportiva.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Los individuos, personas morales, agrupaciones de personas físicas y entidades sociales podrán formar libremente asociaciones deportivas, sin más requisitos que los establecidos en el Código Civil del Estado.
 
@@ -321,9 +321,9 @@ Las Ligas, Clubes y Asociaciones que no cumplan con los preceptos de esta Ley, s
 
 El Programa Estatal del Deporte será formulado por el Ejecutivo del Estado conforme a las disposiciones de esta Ley y tendrá el carácter de instrumento rector de las actividades deportivas del Sistema Estatal del Deporte.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 36 Bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 El Programa Estatal del Deporte establecerá los objetivos, lineamientos y acciones, así como la participación de los Municipios, de los Sectores Social y Privado con el fin de ordenar la planificación, organización y desarrollo del deporte y la recreación a través de su práctica en el Estado y de manera especifica contendrá:
 
@@ -335,9 +335,9 @@ III.- Los proyectos y acciones específicas en virtud de las cuales se instrumen
 
 IV.- Las acciones que cada uno de los integrantes del Sistema deberá realizar de acuerdo a su ámbito de competencia y naturaleza.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 El Programa Estatal del Deporte deberá formularse de acuerdo a los siguientes sectores:
 
@@ -365,9 +365,9 @@ En la elaboración del Programa Estatal del Deporte podrán participar conforme 
 
 #### CAPITULO VI · DE LOS FOMENTOS Y ESTIMULOS AL DEPORTE
 
-*REFORMADO, P.O. 15 DE ENERO DE 2025*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2025*
 
 Dentro del Sistema Estatal del Deporte los deportistas tendrán los siguientes derechos:
 
@@ -415,15 +415,15 @@ XIV. El acceso, la igualdad de trato y oportunidades en la práctica deportiva s
 
 XV. Los demás que le otorgue esta Ley u otros ordenamientos legales.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Los menores de edad, tendrán derecho a recibir por parte del Estado, la asesoría jurídica necesaria para la celebración de cualquier acto jurídico relacionado con el desarrollo de actividades deportivas, en los términos de la fracción III del artículo 42 de la presente Ley.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2018*
-
 ###### Artículo 39 BIS 1.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
 El Sistema Estatal del Deporte en coordinación con el Ejecutivo Estatal deberá otorgar y promover en el ámbito de sus respectivas competencias, estímulos, ayudas, becas, subvenciones y reconocimientos a los deportistas. Para ello establecerán los criterios y bases para su otorgamiento a los que se harán acreedores.
 
@@ -467,9 +467,9 @@ IV.- Asistencia; y
 
 V.- Gestoría.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Se crea el premio al mérito deportivo que será entregado anualmente por el Ejecutivo del Estado o por la persona que éste designe.
 
@@ -477,31 +477,31 @@ Se crea el premio al mérito deportivo que será entregado anualmente por el Eje
 
 El otorgamiento y goce de los beneficios a que se refiere este capítulo, estarán sujetos al cumplimiento de esta Ley y se otorgarán conforme a las bases y el reglamento que establezca el Ejecutivo del Estado.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE DICIEMBRE DE 1996*
-
 #### CAPITULO VI Bis · De la Cultura del Deporte
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE DICIEMBRE DE 1996*
 
 ###### Artículo 43 Bis.
 
-Se entiende por Cultura del Deporte, la manifestación social producto de valores, conocimientos y recursos generados en su desarrollo, orientada a realizar acciones permanentes fundadas en la investigación, en los requerimientos y en las posibilidades sociales, para extender sus beneficios a todos los sectores de la población.
-
 *ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
+
+Se entiende por Cultura del Deporte, la manifestación social producto de valores, conocimientos y recursos generados en su desarrollo, orientada a realizar acciones permanentes fundadas en la investigación, en los requerimientos y en las posibilidades sociales, para extender sus beneficios a todos los sectores de la población.
 
 ###### Artículo 43 Bis 1.
 
-Los integrantes del Sistema del Deporte del Estado, deberán de fomentar la cultura del deporte y promover su difusión a través de los distintos medios de comunicación. En esta tarea, se destacarán los beneficios y valores del deporte, propiciando con ello un conocimiento especializado, así como un manejo objetivo en apoyo a la información y formación de la sociedad.
-
 *ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
+
+Los integrantes del Sistema del Deporte del Estado, deberán de fomentar la cultura del deporte y promover su difusión a través de los distintos medios de comunicación. En esta tarea, se destacarán los beneficios y valores del deporte, propiciando con ello un conocimiento especializado, así como un manejo objetivo en apoyo a la información y formación de la sociedad.
 
 ###### Artículo 43 Bis 2.
 
+*ADICIONADO, P.O. 11 DE DICIEMBRE DE 1996*
+
 La cultura del deporte en el Estado, se asociará a la participación social, a la libre y respetuosa manifestación de las ideas y a la conveniencia del compromiso colectivo.
 
-*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 43 bis 3.
+
+*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 La Charrería será considerada como parte del patrimonio cultural deportivo del Estado y sus municipios, y en el ámbito de sus competencias deberán preservarla, apoyarla, promoverla, fomentarla y estimularla, celebrando convenios de coordinación y colaboración entre ellos y con las Asociaciones Deportivas, Estatales y Municipales correspondientes.
 
@@ -531,9 +531,9 @@ Las Asociaciones, Ligas y Clubes deben apoyar con recursos propios la construcci
 
 En la construcción de Instalaciones Deportivas deberán tomarse en cuenta las que sean necesarias para el Deporte Infantil que contarán con las especificaciones técnicas y arquitectónicas para su desarrollo.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 11 DE DICIEMBRE DE 1996*
 
 Se procederá en las nuevas construcciones de Instalaciones Deportivas, y en la rehabilitación de los actuales espacios y acondicionamientos arquitectónicos para la realización del Deporte para los Discapacitados, así como el acondicionamiento de accesos y servicios para ellos mismos. Las Instalaciones actuales deberán acondicionarse para cumplir con este precepto.
 
@@ -693,19 +693,19 @@ Cuando sea evidente que algún participante en justas deportivas caiga en casos 
 
 Las sanciones en el ámbito deportivo son independientes de la responsabilidad civil o penal a que dé lugar el uso de substancias o métodos tipo doping.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE MARZO DE 2025*
-
 #### Capítulo IX BIS · DE LA PREVENCIÓN DE LA VIOLENCIA EN EL DEPORTE
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE MARZO DE 2025*
 
 ###### Artículo 74 Bis.
 
-Las disposiciones previstas en este Capítulo, serán aplicables a todos los eventos deportivos, sin perjuicio de dar cumplimiento a otros ordenamientos que en materia dicten la Federación, el Estado y los Municipios.
-
 *ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
+Las disposiciones previstas en este Capítulo, serán aplicables a todos los eventos deportivos, sin perjuicio de dar cumplimiento a otros ordenamientos que en materia dicten la Federación, el Estado y los Municipios.
+
 ###### Artículo 74 Bis 1.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Para efectos de la presente ley, se consideran actos o conductas violentas los siguientes:
 
@@ -721,15 +721,15 @@ V. La facilitación dolosa de medios técnicos, económicos, materiales o tecnol
 
 VI. Las demás que determine esta Ley y otros ordenamientos legales.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 2.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Se crea la Comisión Especial contra la Violencia en el Deporte que será la encargada de elaborar y conducir las políticas generales contra la violencia en el ámbito deportivo.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 3.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 La Comisión deberá estar integrada por:
 
@@ -745,9 +745,9 @@ V. Dos representantes de las diversas instituciones educativas del Estado, una p
 
 El funcionamiento, la designación de los representantes y la operación de la Comisión estará regulado conforme al Reglamento de la Ley General de Cultura, Física y Deporte.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 4.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Las atribuciones de dicha Comisión Especial además de las que se establezcan en el reglamento respectivo, serán:
 
@@ -777,9 +777,9 @@ XII. Informar a las autoridades competentes sobre los riesgos de violencia que s
 
 XIII. Las demás que determine esta Ley y otros ordenamientos legales.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 5.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 La Comisión podrá contar con Comités de Apoyo Técnico y podrán participar dependencias o entidades de la Administración Pública Estatal y los municipios, a fin de colaborar, apoyar y desarrollar planes y estudios que aporten eficacia a las acciones encaminadas en la prevención de la violencia en el deporte. Asimismo, podrán participar personas destacadas en ámbito deportivo.
 
@@ -811,15 +811,15 @@ II. Cumplir con las indicaciones señaladas por el organizador, mismas que deber
 
 Con estricto respeto a las disposiciones y procedimientos previstos en las leyes u ordenamientos en materia de responsabilidades administrativas, civiles y penales aplicables de carácter federal, estatal y municipal, los asistentes o espectadores que cometan actos que generen violencia u otras acciones sancionables al interior o en las inmediaciones de los espacios destinados a la realización de la cultura física, el deporte y en las que se celebren eventos deportivos en cualquiera de sus modalidades, serán sujetos a la aplicación de la sanción correspondiente conforme a los ordenamientos referidos por la autoridad competente.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 9.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Los deportistas, entrenadores, técnicos, directivos y demás personas, en el ámbito de la disciplina deportiva, deberán actuar conforme a las disposiciones y lineamientos que para prevenir y erradicar la violencia en el deporte emita la Comisión Especial, así como los establecidos en las disposiciones reglamentarias y estatutarias emitidas por las Asociaciones Deportivas Nacionales respectivas.
 
-*ADICIONADO, P.O. 14 DE MARZO DE 2025*
-
 ###### Artículo 74 Bis 10.
+
+*ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 Los integrantes del Sistema Estatal del Deporte, podrán revisar continuamente sus disposiciones reglamentarias y estatutarias a fin de promover y contribuir a controlar los factores que puedan provocar estallidos de violencia por parte de deportistas y espectadores.
 

@@ -37,9 +37,9 @@ III. Director General: El Director General del Organismo; y
 
 IV. Reglamento Interior: El Reglamento Interior del Organismo.
 
-*REFORMADO, P.O. 07 DE FEBRERO DE 2009*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 07 DE FEBRERO DE 2009*
 
 El Organismo, a través de la Junta de Gobierno, el Director General y servidores públicos facultados por el Organismo, es la autoridad competente para aplicar las normas y atribuciones que en materia de áreas naturales protegidas, y de la vida silvestre, pesca deportiva y recreativa, inspección y vigilancia recursos naturales y parques públicos, le encomienden la Ley Orgánica de la Administración Pública para el Estado de Nuevo León, la Ley Ambiental del Estado de Nuevo León y su Reglamento, y las demás Leyes y ordenamientos estatales y federales que resulten aplicables, así como los instrumentos jurídicos mediante los cuales, la Federación otorgue al Gobierno del Estado, la facultad de aplicar y regular las disposiciones y atribuciones que las propias Leyes federales establecen en las materias de vida silvestre y pesca.
 
@@ -79,9 +79,9 @@ Para la realización de su objeto, el Organismo podrá establecer oficinas regio
 
 #### CAPÍTULO II · DE LAS ATRIBUCIONES Y ESTRUCTURA ORGÁNICA DEL ORGANISMO
 
-*REFORMADO, P.O. 07 DE FEBRERO DE 2009*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 07 DE FEBRERO DE 2009*
 
 Para el debido cumplimiento de su objeto, el Organismo tendrá las siguientes atribuciones:
 
@@ -141,9 +141,9 @@ Además, contará con un Director General y con la estructura administrativa y o
 
 El Organismo contará con un Consejo de Participación Ciudadana incluyente, plural y de carácter honorífico, representativo de la sociedad civil, que sesionará semestralmente, como mínimo.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2009*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 21 DE FEBRERO DE 2009*
 
 El Consejo será un órgano asesor, consultor, propositivo y promotor de las acciones que se emprendan en beneficio del aprovechamiento sustentable de la vida silvestre, recursos pesqueros, parques, áreas verdes y áreas naturales protegidas de competencia estatal, en el marco de esta Ley.
 
@@ -389,9 +389,9 @@ XXI. Las demás que determine esta Ley, la Ley Ambiental del Estado de Nuevo Le�
 
 ##### SECCIÓN CUARTA · DEL COMISARIO
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 A propuesta de la Contraloría y Transparencia Gubernamental, el Gobernador del Estado designará y removerá al Comisario, de conformidad con la normatividad estatal aplicable.
 
@@ -457,9 +457,9 @@ También podrá establecer mecanismos financieros y fondos económicos de apoyo 
 
 El Organismo queda sometido a las reglas de contabilidad, presupuesto y gasto público, aplicables a la Administración Pública Estatal, de conformidad a lo establecido por la Ley de la Administración Financiera para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales del Organismo con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

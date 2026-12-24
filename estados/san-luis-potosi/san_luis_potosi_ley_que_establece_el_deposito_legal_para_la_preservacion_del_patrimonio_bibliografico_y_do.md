@@ -23,9 +23,9 @@ La presente Ley tiene por objeto la integración y conservación del patrimonio 
 
 Para los efectos del artículo anterior, los autores, editores y productores de los materiales señalados en la presente Ley, en el Estado de San Luis Potosí, estarán obligados a integrar el patrimonio bibliográfico y documental estatal, con el depósito legal de ejemplares de sus obras.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2021*
 
 Se dará cumplimiento con el depósito legal, con la entrega de cuando menos dos ejemplares de cada edición o producción de materiales de interés general, divulgación publica y contenido social, cultural, artístico, científico y tecnológico a la Colección de Bibliografía Potosina del Centro de Documentación Histórica “Lic. Rafael Montejano y Aguiñaga” de la Universidad Autónoma de San Luis Potosí, que para tales fines y efectos, se establece como depositaria legal.
 
@@ -53,9 +53,9 @@ I.- Entregar el material en los términos establecidos para ello, y.
 
 II.- Presentar una relación anual de sus obras publicadas o editadas.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2021*
 
 El Centro de Documentación Histórica “Lic. Rafael Montejano y Aguiñaga” de la Universidad Autónoma de San Luis Potosí, en la recepción de los materiales objeto del depósito legal, deberá:
 
@@ -101,9 +101,9 @@ En los casos de omisión al cumplimiento del depósito legal, la institución de
 
 Si en ese término no se cumple con la obligación de entrega, la misma institución mediante informe justificado comunicará la persistencia de la omisión a la Secretaría de Educación del Gobierno del Estado, para que esta a su vez, lo haga del conocimiento de la Secretaría de Finanzas, a efecto de que imponga las sanciones a que hubiere lugar, conforme a la disposición legal aplicable.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2018*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2018*
 
 Los autores, editores y productores que incumplan con la obligación del depósito legal, desatendiendo los requerimientos para ello, serán acreedores a una multa de dos veces el precio de venta al público del material omitido. En el caso de obras de distribución gratuita, la sanción no será menor de tres, ni mayor de cinco días de la unidad de medida y actualización vigente, de acuerdo a la importancia del material.
 
@@ -111,9 +111,9 @@ Los autores, editores y productores que incumplan con la obligación del depósi
 
 El pago de la multa por el incumplimiento de la entrega, no releva al infractor de su obligación de contribuir al depósito legal con el material requerido.
 
-*REFORMADO, P.O. 22 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 22 DE JUNIO DE 2021*
 
 El monto de las multas impuestas por omisión al depósito legal, será transferido a un fondo establecido a favor del Centro de Documentación Histórica “Lic. Rafael Montejano y Aguiñaga” de la Universidad Autónoma de San Luis Potosí, el que será destinado precisamente para la adquisición de materiales que incrementen el acervo cultural objeto del deposito legal.
 

@@ -667,9 +667,9 @@ Es responsabilidad de los Ayuntamientos definir las partidas presupuestales y pr
 
 Las autoridades que administren los recursos públicos sujetos a presupuesto participativo, son responsables de la trasgresiones a las leyes o reglamentos que se ocasionen en su ejecución o administración. Tal supuesto no exime de la responsabilidad que pudiere derivarse en la acción u omisión del servidor público que tenga a su cargo la vigilancia del ejercicio del presupuesto participativo.
 
-*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
-
 ###### Artículo 80.
+
+*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
 
 Tanto el mecanismo de votación como el lugar en que se lleve a cabo deben ser incluyentes para personas con discapacidad y adultos mayores; además de garantizar al público en general la mínima carga posible en la etapa de votación.
 

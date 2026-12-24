@@ -51,9 +51,9 @@ V. Puesto de nueva creación: Es la plaza creada para un trabajador de reciente 
 
 VI. Puesto existente: Todas las plazas creadas con anterioridad a la entrada en vigor de la presente Ley.
 
-*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2018*
 
 La presente Ley tiene por objeto:
 
@@ -75,15 +75,15 @@ Los puestos de nueva creación deberán permanecer disponibles por un periodo de
 
 #### CAPITULO II · Del Fomento al Empleo y Campo Aplicativo
 
-*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 5.
+
+*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2018*
 
 El patrón que contrate a un trabajador de reciente ingreso para ocupar algún puesto de nueva creación o contrate a jóvenes recién egresados de los niveles Técnico Superior o Educación Superior para su primera experiencia laboral, aun cuando no sea para un puesto de nueva creación, tendrá derecho a exentar el Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal respecto de dicho trabajador, siempre y cuando cumpla con los requisitos establecidos en esta Ley. Este beneficio no es aplicable a ninguna entidad o dependencia pública.
 
-*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 5 Bis.
+
+*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2018*
 
 Para impulsar el fomento de puestos de nueva creación para los jóvenes estudiantes y egresados del nivel superior e incentivar a los patrones a contratarlos, las autoridades responsables deberán:
 
@@ -97,9 +97,9 @@ III. Impulsar la capacitación de los jóvenes estudiantes y egresados del nivel
 
 La exención a que se refiere el artículo anterior sólo será aplicable tratándose de trabajadores, que perciban diariamente hasta seis veces el salario mínimo general vigente en la zona del Estado en donde se haya dado la contratación.
 
-*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2018*
 
 El patrón que contrate a trabajadores de recién ingreso y/o contrate a jóvenes recién egresados de los niveles Técnico Superior o Educación superior para su primera experiencia laboral, conforme a lo dispuesto en esta Ley, no perderá el beneficio que la misma otorga en el caso de que termine la relación laboral con el trabajador, en términos de la Ley Federal del Trabajo, siempre y cuando el puesto de nueva creación que quede vacante sea ocupado por otro trabajador de recién ingreso.
 
@@ -151,9 +151,9 @@ III. No mantener a disposición de las autoridades competentes la información r
 
 Cuando se comenta alguna de las infracciones a que se refiere el artículo anterior, se perderán los beneficios otorgados en la presente Ley respecto de todos los trabajadores de reciente ingreso que se hubieren contratado con apego a la misma, desde el momento en que quede firme la determinación de la infracción por la Secretaría.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Al patrón que incurra en alguna de las infracciones referidas en el artículo 9, se le aplicará una multa de hasta 200 Unidades de Medida y Actualización vigente.
 

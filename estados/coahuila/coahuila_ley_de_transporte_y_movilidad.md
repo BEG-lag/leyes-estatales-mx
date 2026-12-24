@@ -339,9 +339,9 @@ XXII. Las demás que le confieran esta Ley y sus normas reglamentarias.
 
 ##### SECCIÓN I · DEL PROGRAMA DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2019*
 
 La Secretaría planeará el adecuado funcionamiento del servicio público de transporte y promoverá en los términos de la Ley de la materia el uso del transporte no motorizado, colaborando con las autoridades municipales en la planeación y ejecución de acciones en favor de peatones y ciclistas.
 

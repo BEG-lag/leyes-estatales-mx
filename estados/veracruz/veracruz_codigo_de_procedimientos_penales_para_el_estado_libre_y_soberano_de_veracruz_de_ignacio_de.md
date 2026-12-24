@@ -4764,9 +4764,9 @@ El Ministerio Público o, en su caso, el juez, desde su primera intervención, i
 
 El juez, a petición de las partes, podrá suspender el proceso penal hasta por treinta días para que éstas puedan concretar el acuerdo. En caso de que la concertación se interrumpa, cualquiera de las partes puede solicitar la continuación del proceso.
 
-*REFORMADO, G.O. 30 DE JULIO DE 2013*
-
 ###### Artículo 517.
+
+*REFORMADO, G.O. 30 DE JULIO DE 2013*
 
 Auxilio de especialistas El Ministerio Público o el juez, para facilitar el acuerdo de las partes, de oficio o a solicitud de las mismas, las remitirá al Centro Estatal de Justicia Alternativa de Veracruz en términos de la legislación correspondiente, para que participe en la resolución del acuerdo reparatorio.
 

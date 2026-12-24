@@ -175,9 +175,9 @@ II. Definir los objetivos, estrategias, metas, acciones e indicadores para el de
 
 III. Dar seguimiento y evaluar la ejecución de los instrumentos del sistema de planeación en los ámbitos estatal y municipal, respectivamente, así como recomendar acciones de mejora para los instrumentos del Sistema de Planeación.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 9 DE OCTUBRE DE 2023*
 
 Los Consejos Consultivos Ciudadanos Regionales y los Consejos Consultivos Ciudadanos Municipales para el desarrollo del Estado de Nayarit, tendrán por objeto:
 
@@ -577,21 +577,21 @@ V. Tomar en cuenta los efectos de las políticas fiscal, financiera y crediticia
 
 VI. Aquellas que el titular del Poder Ejecutivo del Estado determine y las que establezcan las disposiciones aplicables.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 37.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 9 DE OCTUBRE DE 2023*
 
 Corresponde a la Secretaría para la Honestidad y Buena Gobernanza y a las Contralorías Municipales, el control, vigilancia y evaluación del desempeño de los recursos destinados a la consecución de los objetivos y prioridades del Sistema de Planeación, disponiendo las medidas necesarias para su aplicación de conformidad con las atribuciones que la Ley le confiere.
 
 Asimismo, vigilará y supervisará que los recursos federales transferidos al Estado y los que éste transfiere a su vez a los Municipios, en los términos que ordena la Ley o dispongan los convenios relativos, se apliquen con apego a la normatividad administrativa y técnica.
-
-*DEROGADO, P.O. 9 DE OCTUBRE DE 2023*
 
 #### CAPÍTULO VII
 
 *DEROGADO, P.O. 9 DE OCTUBRE DE 2023*
 
 ###### Artículo 38.
+
+*DEROGADO, P.O. 9 DE OCTUBRE DE 2023*
 
 DEROGADO, P.O. 9 DE OCTUBRE DE 2023
 
@@ -679,17 +679,17 @@ VI. La Agenda Digital Municipal, y
 
 VII. Plan Estratégico Municipal.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 El Plan Estatal de Desarrollo y los planes municipales de desarrollo, contendrán los objetivos y estrategias sectoriales, especiales y regionales para el desarrollo de la entidad y los municipios por un periodo de al menos veinticinco años; para su formulación el IPLANAY y los institutos municipales deberán establecer el proceso metodológico y consultivo, y concluir su evaluación y actualización en el penúltimo año de la administración en turno, con la finalidad de entregar las bases para los programas de gobierno de las siguientes administraciones.
 
 El Plan Estatal de Desarrollo deberá ser aprobado por la Junta de Gobierno del IPLANAY, y por el titular del Ejecutivo del Estado; los planes municipales de desarrollo por las Juntas de Gobierno de los Institutos Municipales y por los Ayuntamientos.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Los Programas de Gobierno Municipal contendrán los objetivos, estrategias y metas que sirvan de base a las actividades del Poder Ejecutivo del Estado y de los Municipios, de forma que aseguren el cumplimiento del Plan Estatal de Desarrollo y los planes municipales de Desarrollo.
 
@@ -701,15 +701,15 @@ DEROGADO, P.O. 4 DE ABRIL DE 2023
 
 Los Programas de Gobierno de los municipios, deberán ser elaborados con la coordinación de los Institutos Municipales y aprobados por las Juntas de Gobierno de los institutos municipales y por los Ayuntamientos, dentro del plazo que marca la Ley Municipal para el Estado de Nayarit; y se actualizarán de ser necesario, con el mismo proceso que se llevó a cabo en su elaboración.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 El Plan Estatal de Desarrollo, deberá ser remitido en versión física o digital, al Congreso del Estado por el Titular del Poder Ejecutivo, para su conocimiento. Dicho documento tendrá valor histórico, por lo que deberán ser transferidos en original, de conformidad con su ciclo vital, al Archivo Histórico.
 
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2022*
 
 Los Planes Municipales de Desarrollo y el Programa de Gobierno Municipal, deberán ser remitidos en versión física o digital por los Presidentes Municipales al Congreso y al Titular del Poder Ejecutivo, dentro de un plazo de quince días contados a partir de la fecha de su publicación.
 
@@ -717,27 +717,27 @@ Dichos documentos tendrán valor histórico, por lo que deberán ser transferido
 
 Asimismo, en el mismo plazo serán publicados en la página oficial de cada Ayuntamiento y en sus respectivas Gacetas Municipales.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Los programas de los municipios indicarán los programas sectoriales, especiales, regionales e institucionales, los cuales deberán ser elaborados con la coordinación y asesoría del IPLANAY y los institutos municipales, por las dependencias de la administración pública estatal y municipal.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 Los programas referidos en el artículo anterior, se aprobarán por las Juntas de Gobierno de los institutos municipales y por los Ayuntamientos, respectivamente.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
 
 Los programas sectoriales, especiales, regionales e institucionales tendrán vigencia equivalente al periodo de gobierno de la administración estatal o municipal que los apruebe, deberán estar alineados con el Plan Estatal de Desarrollo, y Planes Municipales de Desarrollo y ser actualizados de acuerdo al plan de trabajo que el IPLANAY e Institutos Municipales establezcan para el Sistema de Planeación.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
 
 Los programas sectoriales se sujetarán a los objetivos, metas y estrategias del Plan Estatal de Desarrollo, Plan Estratégico y del Programa de Gobierno estatal y municipal correspondiente, y regirán el desempeño de las dependencias y entidades de la administración pública estatal y municipal comprendidas en el sector de que se trate.
 
@@ -753,9 +753,9 @@ Los programas institucionales serán asesorados por el IPLANAY y la Secretaría,
 
 La Secretaría de Administración y Finanzas establecerá con las Dependencias correspondientes el sistema de programación del gasto público.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
 
 El IPLANAY deberá elaborar los programas regionales para impulsar el desarrollo de cada región de la Entidad en función de los objetivos, estrategias y metas de desarrollo establecidas en el Plan Estatal de Desarrollo.
 
@@ -773,9 +773,9 @@ Los instrumentos de planeación en materia de desarrollo urbano, del Estado, mun
 
 Una vez aprobados los planes y programas del Sistema de Planeación por la Junta de Gobierno del IPLANAY y el titular del Ejecutivo del Estado y las Juntas de Gobierno de los institutos municipales y por los Ayuntamientos en el ámbito de sus respectivas competencias, se publicarán en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2023*
 
 Las Dependencias y Entidades de la Administración Pública Estatal y municipal elaborarán programas y presupuestos anuales que deberán ser congruentes con el Plan Estatal de Desarrollo y los programas de los que se derivan.
 
@@ -783,9 +783,9 @@ Los programas operativos anuales regirán las actividades de cada una de ellas y
 
 La integración, seguimiento, evaluación y actualización de los programas presupuestarios deberán atenerse a la metodología, alcance y cronograma que establezca para tal fin la Secretaría.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2023*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2023*
 
 El Plan Estatal de Desarrollo, y los programas derivados serán obligatorios para las Dependencias y Entidades del Poder Ejecutivo; misma situación que debe observarse a nivel municipal.
 
@@ -827,9 +827,9 @@ La participación ciudadana para la elaboración y actualización de los planes 
 
 El IPLANAY establecerá los mecanismos, criterios, términos y condiciones a que deberán someterse los procesos de participación ciudadana.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
 
 El Poder Ejecutivo del Estado y los Ayuntamientos, emitirán los lineamientos que determinen la organización para la participación social en los Consejos Consultivos Ciudadanos Municipales, respectivamente, a través de los Institutos de Planeación.
 

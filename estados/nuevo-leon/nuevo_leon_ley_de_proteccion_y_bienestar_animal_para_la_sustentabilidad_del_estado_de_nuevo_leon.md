@@ -17,9 +17,9 @@ congress_last_reform: '2025-06-27'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 La presente Ley es de observancia general en el Estado de Nuevo León; sus disposiciones son de orden público e interés social, tienen por objeto proteger a los animales, brindarles alojamiento, desarrollo natural, salud y evitarles el maltrato, la crueldad, el sufrimiento y la zoofilia.
 
@@ -27,9 +27,9 @@ La presente Ley es de observancia general en el Estado de Nuevo León; sus dispo
 
 El Gobierno del Estado, la Secretaría, las Secretarías de Salud y Educación, así como los Municipios, deberán implementar anualmente programas específicos para difundir la cultura y las conductas de trato adecuado y respetuoso a los animales. En dichos programas se deberán contemplan actividades preferentemente para llevarse a cabo mensualmente.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Es competencia de esta Ley:
 
@@ -231,9 +231,9 @@ XLIX. Espacio amigable con animales de compañía: Todo establecimiento que se d
 
 L. Insignia de espacio amigable con animales de compañía: Distintivo otorgado por la Secretaría, a todos aquellos establecimientos que cumplen con las condiciones de trato digno y respetuoso, así como de salubridad para albergar animales de compañía en sus instalaciones durante la estancia de los clientes o usuarios.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 En todo lo no previsto en la presente Ley, se aplicarán de manera supletoria las disposiciones contenidas en la Ley General de Vida Silvestre, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley Ambiental del Estado de Nuevo León, la Ley Estatal de Salud, la Ley para la Protección de los Derechos de las Personas con Discapacidad y demás Leyes, Reglamentos, Normas Oficiales y ordenamientos jurídicos relacionados con esta materia que no se opongan a la misma, quedando exceptuadas de esta Ley, los animales de producción, las peleas de gallos, las corridas de toros, novillos o becerros y las charreadas, siempre y cuando se sujeten a las disposiciones legales que expida la autoridad municipal.
 
@@ -241,9 +241,9 @@ En todo lo no previsto en la presente Ley, se aplicarán de manera supletoria la
 
 La Secretaría, las autoridades de salud municipal o quien haga las funciones de ésta, podrán suscribir los convenios de colaboración que sean necesarios para establecer mecanismos para que los particulares, las organizaciones de la sociedad civil e instituciones educativas presten su apoyo para alcanzar los fines que persigue esta Ley.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 En el caso de los animales que se reporten y detecten como abandonados y cuyo dueño se ignore, la autoridad competente procederá al aseguramiento temporal precautorio de los mismos, debiendo ser retenidos y custodiados en lugares adecuados para garantizar su cuidado y bienestar. En caso de así estimarlo conveniente, se podrán entregar en custodia a organizaciones de la sociedad civil.
 
@@ -251,9 +251,9 @@ Para recuperar un animal asegurado, el propietario, poseedor o encargado del mis
 
 En caso de que el animal no sea reclamado en un plazo máximo de 10 días hábiles por su propietario, poseedor o encargado, la Secretaría ó la autoridad competente deberán promover su adopción a través de su entrega a organizaciones de la sociedad civil o a cualquier persona interesada en custodiar al animal para brindarle cuidado y garantizar su bienestar. La autoridad no podrá sacrificar al animal que no sea reclamado en ese plazo, salvo que se trate de un sacrificio humanitario, en términos del artículo 3, fracciones XLV y XLVI, de esta Ley.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Todo propietario, poseedor o encargado de un animal, así como todo aquél que habite o transite por el Estado, queda sujeto a las disposiciones de esta Ley y su Reglamento, así como de los ordenamientos aplicables.
 
@@ -265,9 +265,9 @@ Quien posea un animal considerado potencialmente peligroso deberá solicitar aut
 
 Los propietarios de animales potencialmente peligrosos, deberán de contar con un seguro de responsabilidad civil para cubrir los daños que en su caso pudiera ocasionar. El incumplimiento de esta disposición será sujeta de sanción administrativa de acuerdo a la presente Ley.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Todas las dependencias de Gobierno ubicadas en el Estado, sean estas federales, estatales, municipales o de organismos constitucionalmente autónomos, así como las personas físicas y morales de carácter privado que no sean de uso particular como casa habitación, están obligadas a dar acceso irrestricto a sus instalaciones, oficinas, comercios y negocios a los animales identificados como animales de asistencia cuando los mismos vayan en compañía de sus propietarios, poseedores o encargados, debiendo brindarles en todo momento las facilidades necesarias a estos animales y a sus propietarios, poseedores o encargados. La salvedad será que se ponga en riesgo la salud o integridad física del animal, de su propietario o de ambos, o en el caso de que se trate de áreas de restricción sanitaria.
 
@@ -281,9 +281,9 @@ Toda persona física o moral que realice actividades de adiestramiento, medicina
 
 La aplicación de esta Ley corresponde al Ejecutivo del Estado a través de la Secretaría, de la Secretaría de Salud, del Organismo Público Descentralizado Parques y Vida Silvestre o de la Unidad administrativa que realice sus funciones y los Municipios.
 
-*REFORMADO, 01 DE FEBRERO DE 2021*
-
 ###### Artículo 11.
+
+*REFORMADO, 01 DE FEBRERO DE 2021*
 
 Son facultades y atribuciones de la Secretaría, en relación a la presente Ley, las siguientes:
 
@@ -379,13 +379,13 @@ V. Educar y capacitar en coordinación con la Secretaría en materia de protecci
 
 VI. Las demás atribuciones que le otorgué esta Ley, su Reglamento y las normas jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE ENERO DE 2020*
-
 #### CAPÍTULO III · DEL REGISTRO DE ANIMALES Y DE LAS OBLIGACIONES DE LOS PROPIETARIOS Y POSEEDORES DE ANIMALES
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE ENERO DE 2020*
 
 ###### Artículo 15.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Todo propietario, poseedor o encargado de animales, deberá inscribirlo en el Registro de Animales dentro de los primeros 60-sesenta días naturales de tutela. Para tal efecto, el Registro será coordinado, operado y actualizado por la Secretaría, en conjunto con los municipios y con el Consejo Ciudadano de Protección y Bienestar Animal, bajo reserva a lo que disponga la Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León, en relación a los datos personales.
 
@@ -593,9 +593,9 @@ En caso de animales silvestres en cautiverio, el propietario, poseedor o encarga
 
 La Secretaría establecerá los mecanismos para el funcionamiento del Registro de Animales y la manera en cómo se administrará, para efecto de quienes participen en el mismo.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Todo propietario, poseedor o encargado de un animal está obligado a que éste porte una identificación permanente de cualquier tipo y que pueda ser identificable por la autoridades, mismas que regularán los tipos de identificación dependiendo del animal de que se trate.
 
@@ -639,21 +639,21 @@ XIII. (SIC) Promover la cultura, protección, atención y buen trato a los anima
 
 XIII. Las demás que establezca la normatividad aplicable.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE JUNIO DE 2025*
-
 #### CAPÍTULO III BIS · DE LOS ANIMALES DE COMPAÑÍA CONVENCIONALES EN ESPACIOS AMIGABLES
 
-*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE JUNIO DE 2025*
 
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
 
 Todo propietario que ingrese a espacios amigables con animales de compañía convencional deberá ser mayor de edad, o en el caso de poseedores menores de edad, deberán estar acompañados en todo momento por una persona mayor de edad.
 
 Este requisito será dispensable cuando la necesidad y derecho de la persona con discapacidad, requiera el ingreso de su animal de compañía para su apoyo.
 
-*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 16 Bis 1.
+
+*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
 
 Para el ingreso responsable o permanencia dentro de los lugares de espacio amigable con animales de compañía, el propietario de un animal tendrá las siguientes obligaciones:
 
@@ -667,23 +667,23 @@ IV. Identificar al animal de compañía de acuerdo con el Código Universal de C
 
 V. Las demás previstas en esta Ley y su reglamento.
 
-*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 16 Bis 2.
+
+*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
 
 El propietario de un animal deberá asumir la responsabilidad civil, administrativa o penal que se derive por cualquier acto que genere su animal de compañía, y se deberá ajustar al reglamento.
 
 #### CAPÍTULO IV · DE LOS ESPECTÁCULOS QUE UTILICEN ANIMALES
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Se prohíbe el uso de animales en cualquier tipo de eventos o espectáculos públicos o privados, en instalaciones fijas, móviles o itinerantes, así como de recreación en instituciones educativas, ferias y kermeses en donde los animales sufran miedo, se les involucre en actos de violencia, maltrato o sufrimiento, así como cualquier acto que infrinja un daño o represente un peligro para su vida, integridad física o mental o salud del animal.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Se recomienda que en todos los lugares que involucren recreación, exhibición, venta y cautiverio de animales, tales como tiendas, mercados, ferias, zoológicos, bio-parques, colecciones privadas de animales y otros similares, tengan áreas de enriquecimiento ambiental para promover el bienestar de los animales, cumpliendo con la legislación correspondiente. Además, las instalaciones fijas donde se realicen espectáculos o competencias donde participen animales deberán estar debidamente registradas ante la Secretaría.
 
@@ -693,9 +693,9 @@ Se considera área de enriquecimiento ambiental un lugar apto que vaya conforme 
 
 Las instalaciones fijas donde se realicen espectáculos o competencias donde participen animales deberán estar debidamente registradas ante la Secretaría.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Queda estrictamente prohibido el uso de animales silvestres en los circos tanto fijos como itinerantes, en los términos de lo dispuesto por el artículo 78 de la Ley General de Vida Silvestre.
 
@@ -705,25 +705,25 @@ Los predios e instalaciones que manejen vida silvestre en forma confinada, como 
 
 Quién realice o lleve a cabo espectáculos, eventos o competencias en donde se utilicen animales, deberá contar con un Médico Veterinario responsable.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Queda estrictamente prohibido el privar de alimento, agua, aire, luz o espacio adecuado y suficiente a animales utilizados en espectáculos, eventos o competencias públicas o privadas antes de su inicio y una vez concluidos, salvo por prescripción expedida por escrito por parte de un Médico Veterinario Zootecnista, misma que deberá estar debidamente justificada.
 
-*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE JUNIO DE 2023*
-
 #### CAPÍTULO IV BIS · DE LOS PARQUES ZOOLÓGICOS
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
+*ADICIONADO EL CAPÍTULO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE JUNIO DE 2023*
 
 ###### Artículo 21 Bis.
 
-Los parques zoológicos son establecimientos públicos o privados que tienen carácter permanente y mantienen animales vivos de especies silvestres para su exposición.
-
 *ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
+Los parques zoológicos son establecimientos públicos o privados que tienen carácter permanente y mantienen animales vivos de especies silvestres para su exposición.
+
 ###### Artículo 21 Bis 1.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Los parques zoológicos quedan obligados, sin menoscabo de las señaladas en la Ley General de Vida Silvestre y la Ley General del Equilibrio Ecológico y la Protección al Ambiente, al cumplimiento de las medidas de bienestar de los animales en cautividad, profilácticas y ambientales indicadas a continuación:
 
@@ -735,9 +735,9 @@ III. Prevenir la transmisión de plagas y parásitos de procedencia exterior a l
 
 IV. Tomar las medidas necesarias para evitar la huida de los animales del parque zoológico; en particular de especies potencialmente invasoras, con el fin de prevenir posibles amenazas ambientales y alteraciones genéticas a las especies, subespecies y poblaciones autóctonas, así como a los hábitats y los ecosistemas.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 2.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Los parques zoológicos deberán contar, en términos de las leyes generales en la materia, con los siguientes programas.
 
@@ -767,41 +767,41 @@ b) La asistencia clínica de los animales del parque zoológico que estén enfer
 
 c) Un plan de nutrición adecuada de los animales.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 3.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Los parques zoológicos contarán con el personal necesario especializado y los medios materiales adecuados para la ejecución de las medidas de bienestar, profilácticas, ambientales y de seguridad suficientes para cumplir con las obligaciones que se señalan en esta Ley y las leyes generales en la materia.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 4.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Tanto el personal como los medios materiales señalados en el artículo anterior, deberán ser acordes con las necesidades derivadas de las colecciones de animales de cada parque zoológico.
 
 La formación continua del personal a cargo de los animales estará basada en la evaluación del conocimiento de los animales silvestres, de su conservación y especialmente de su bienestar.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 5.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Independientemente de los planes de Manejo señalados en la Ley General de Vida Silvestre, los parques zoológicos del Estado dispondrán de un registro público actualizado de sus colecciones de animales, adecuado a las especies y subespecies a las que éstos pertenezcan.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 6.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 En dicho registro deberán figurar, al menos, los datos relativos a las entradas y salidas de animales, muertes y causa del fallecimiento, nacimientos, origen y destino, y los necesarios para su identificación y localización.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 7.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 En el caso de sobrepoblación de una o más especies o subespecies de animales, el parque zoológico, en el marco de lo señalado en Ley General de Vida Silvestre y la Ley General del Equilibrio Ecológico y la Protección al Ambiente, podrán establecer mecanismos de intercambio de ejemplares con otros parques, públicos o privados, o podrán reintroducirlos a su hábitat natural, si previamente se les preparó para vivir en la naturaleza.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
-
 ###### Artículo 21 Bis 8.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2023*
 
 Queda estrictamente prohibido:
 
@@ -837,15 +837,15 @@ II. Proporcionar albergue y custodia temporal a los animales asegurados con moti
 
 III. Establecer y operar albergues para animales.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Todos los animales rescatados de la calle, por parte de los Centros de Atención, Protección y Bienestar Animal, que sean entregados en custodia temporal o definitiva por una autoridad, o que sean donados por un particular por su incapacidad manifiesta o comprobada para cuidarlo, y por cualquier otra situación similar donde un animal no cuente con un hogar y propietario definitivo, podrán entregarse a las organizaciones civiles que así lo soliciten y que cuenten con un convenio suscrito para tal efecto con la Secretaría.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Todo animal rescatado por las autoridades de la calle o que se encuentre en condiciones de abandono, será canalizado a los Centros de Atención, Protección y Bienestar Animal, o bien, a las organizaciones de la sociedad civil que lo soliciten y que hayan celebrado un convenio de colaboración con la Secretaría para la custodia temporal de animales.
 
@@ -853,9 +853,9 @@ Todo animal rescatado por las autoridades de la calle o que se encuentre en cond
 
 CONTRA LOS ANIMALES
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2022*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2022*
 
 Será sujeto de sanción cualquier acto de maltrato o crueldad contra los animales, cuando afecten su salud o apariencia física, altere su comportamiento o instinto natural o le causen la muerte.
 
@@ -961,9 +961,9 @@ Toda persona que ejecute conductas de maltrato o crueldad contra de un animal es
 
 Dicha reparación del daño, de ser el caso, incluirá la atención médica veterinaria, medicamentos, tratamientos o intervención quirúrgica.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Adicionalmente a las prohibiciones establecidas en el artículo 19, y demás aplicables de esta Ley y de otros ordenamientos jurídicos, queda prohibido el uso de animales vivos para realizar prácticas o competencias de tiro al blanco, para verificar su agresividad o para entrenar animales de guardia, protección o de ataque.
 
@@ -1043,9 +1043,9 @@ Queda prohibido la tenencia temporal o definitiva de animales silvestres, salvaj
 
 Los predios e instalaciones que manejen ejemplares de vida silvestre en el Estado, como zoológicos, bioparques y colecciones privadas deberán contar con los planes de manejo correspondientes y la autorización federal respectiva.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Queda prohibida la enajenación o transmisión de dominio de animales por cualquier medio, sea onerosa o gratuita, en los siguientes casos:
 
@@ -1169,9 +1169,9 @@ La vida laboral de los animales de carga, tiro y monta no será mayor de 15 año
 
 La vida laboral de los animales de carga, tiro y monta podrá ser menor a 15 años a partir de su fecha de nacimiento, siempre que se determine que el animal en cuestión no se encuentra en condiciones de salud óptimas para continuar sus labores, debiendo considerar para tal efecto la edad fisiológica, la salud y la integridad física y emocional del animal, para lo cual se deberá contar con un dictamen con firma y cédula profesional de un Médico Veterinario Zootecnista, mismo que deberá contener una justificación debida.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Toda persona que sea propietaria, encargada o posea un animal de carga, tiro o monta, debe procurarle alimentación, cuidado y resguardo apropiados, así como los tratamientos veterinarios profesionales, preventivos y curativos, en los términos previstos en la presente Ley y en las normas jurídicas aplicables.
 
@@ -1193,9 +1193,9 @@ III. Proporcionar al equino la atención y paseo necesario para ejercitarse, seg
 
 IV. Proporcionar los servicios médicos veterinarios necesarios según su especie, tanto preventivos como curativos, mismos que no deberán ser espaciados por más de un año natural.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Los vehículos de tracción animal quedaran prohibidos para su uso en todo el estado salvo que sean utilizados en labores propias del campo.
 
@@ -1219,9 +1219,9 @@ Para las labores de tiro, carga o monta permitidas en los artículos 48 y 50, qu
 
 Los arreos, sillas, y demás implementos utilizados en los animales de carga, tiro y monta, deberán ser uncidos sin maltrato y adecuados en tamaño y condiciones, evitando que provoquen lesiones al animal.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Los animales utilizados para monta en zonas conurbadas o recreativas, con calles empedradas o asfaltadas, deberán de ser herrados con el tipo de herraduras y accesorios que no impliquen que el animal se resbale o se le dificulte el movimiento para su traslado.
 
@@ -1245,29 +1245,29 @@ Al final de la jornada de trabajo, se deberán dar los cuidados propios de la es
 
 En el caso de los equinos, está prohibido tusar las crines y colas, a menos que se trate de una indicación médico veterinaria que justifique este procedimiento, para lo cual se deberá contar con un dictamen con firma y cédula profesional de un Médico Veterinario Zootecnista, mismo que deberá contener una justificación debida.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 Los lugares donde se alojen los animales, así como aquellos de donde beban agua o se alimenten, deberán estar cubiertos del sol y la lluvia, así como distribuidos en el alojamiento de forma conveniente, observando las disposiciones de esta Ley, su Reglamento y de las demás normas jurídicas aplicables.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 55 Bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Es obligación del propietario o poseedor del animal de carga, tiro o monta inscribirlo en el Registro Animal conforme a lo dispuesto en artículo 15 de esta Ley, con el fin de que la Secretaría expida carnet de registro y para que cada semestre sea acreditado su buen estado de salud y capacidad de trabajo, estado nutricional, desparasitación semestral, condición de aplomos y control de vacunación por un Médico Veterinario Zootecnista.
 
 Durante las jornadas de trabajo será obligatorio para el propietario, poseedor o encargado del animal, llevar siempre consigo dicho carnet de registro, así como mostrarlo a los inspectores de los Municipios o de la Secretaría en caso de ser requerido.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 55 Bis 1.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Las organizaciones civiles legalmente constituidas y las instituciones educativas podrán celebrar convenios con la Secretaría para que los animales de carga, tiro y monta que sean asegurados y decomisados pasen a su custodia o puedan allegarse, a través de terceros, de lugares y recursos adecuados para su estancia y mantenimiento.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 55 Bis 2.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 La Secretaría, los Municipios y el Consejo Ciudadano de Protección y Bienestar Animal diseñarán y llevarán a cabo un programa de sustitución o reemplazo progresivo de animales de carga y tiro por vehículos automotores, de tracción humana u otras alternativas disponibles, considerando programas que incluyan en la medida de posibilidad de cada municipio el beneficio social de las personas y sus familias que utilizan a estos animales como parte de su trabajo y sustento.
 
@@ -1315,13 +1315,13 @@ Los adiestradores de animales de compañía potencialmente peligrosos contarán 
 
 Durante el entrenamiento de un animal de compañía, se deberán evitar el hacinamiento, confinamiento en espacios reducidos, dejar de proporcionar agua y alimento, u otras técnicas similares que pongan en peligro el bienestar animal.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JUNIO DE 2025*
-
 #### CAPÍTULO XI · DE LOS CENTROS DE ATENCIÓN, PROTECCIÓN Y BIENESTAR ANIMAL
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE JUNIO DE 2025*
 
 ###### Artículo 66.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El Estado, en coordinación con la Federación y los Municipios, podrá establecer Centros de Atención, Protección y Bienestar Animal cuyas funciones serán:
 
@@ -1357,9 +1357,9 @@ Asimismo, deberán atender los reportes de la ciudadanía o de alguna autoridad 
 
 La vacunación antirrábica se proporcionará durante todo el año, debiendo entregar un comprobante oficial original y foliado de la aplicación de la vacuna antirrábica, con fecha de aplicación y vencimiento, firma y cédula de un Médico Veterinario Zootecnista.
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2023*
-
 ###### Artículo 67 Bis.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2023*
 
 El propietario o poseedor del animal de compañía deberá aplicar anualmente la vacuna antirrábica a través de un médico veterinario zootecnista con el fin de que obtenga el certificado de vacunación antirrábica.
 
@@ -1367,9 +1367,9 @@ El propietario o poseedor del animal de compañía deberá aplicar anualmente la
 
 La Secretaria y las demás autoridades competentes, deberán notificar oportunamente a la comunidad sobre las fechas de las campañas de vacunación a domicilio, a través de los medios que se estimen apropiados para la correcta cobertura en los Municipios del Estado.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los Centros de Atención, Protección y Bienestar Animal proporcionarán servicio permanente y gratuito de esterilización, aplicación de vacunas y de eutanasia previamente determinada por un médico veterinario o bajo su supervisión.
 
@@ -1377,21 +1377,21 @@ Los Centros de Atención, Protección y Bienestar Animal proporcionarán servici
 
 Dichos servicios deberán ser sin restricción para todos y difundidos ampliamente a la población.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Las instalaciones y quirófanos del Centro de Atención, Protección y Bienestar Animal deberán contar con un esquema de fumigación y desinfección permanente para evitar el contagio de animales.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El Centro de Atención, Protección y Bienestar Animal deberá realizar campañas constantes de educación y tenencia responsable, así como proporcionar información y pláticas a la población en general sobre: zoonosis, cuidado de animales de compañía, alimentación, hidratación y bienestar animal, así como informar sobre la adopción de perros y gatos a través de las organizaciones de la sociedad civil registradas para tal efecto.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Cuando el propietario, poseedor o responsable de un animal sano exprese la imposibilidad para brindar los cuidados adecuados al mismo podrá solicitar su resguardo y disponibilidad de adopción en los Centros de Atención, Protección y Bienestar Animal.
 
@@ -1411,9 +1411,9 @@ Así mismo a través de las redes sociales de los Centros, promoverán la difusi
 
 Los Centros de Atención, Protección y Bienestar Animal deberá dar parte de inmediato a la Secretaría sobre las capturas de animales y de sus particularidades, con el fin de que la Secretaría evalúe e imponga las sanciones administrativas correspondientes a los propietarios, poseedores o encargados de los animales capturados en los términos de esta Ley.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los animales sin reporte de extravío serán alojados en los Centros de Atención, Protección y Bienestar Animal por un plazo de hasta 10 días naturales, en términos de lo dispuesto por el tercer párrafo del artículo 6 de esta Ley.
 
@@ -1437,9 +1437,9 @@ III. Si el animal fue motivado por el agredido a través de sustos, golpes o mal
 
 Ningún animal podrá ser sacrificado considerando únicamente su raza, sino que el Médico Veterinario Zootecnista responsable del Centro deberá tomar en cuenta todos los elementos relacionados con el ataque, para determinar el destino del animal.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 A excepción de los plazos establecidos en los artículos 6 y 74 de la presente Ley, y con el objetivo de identificar enfermedades o comportamientos que pongan en peligro a los propietarios o a la comunidad, los animales ingresados en los Centros de Atención, Protección y Bienestar Animal, deberán de cumplir con un periodo de estadía para observación clínica que determine el médico veterinario responsable del Centro, que tendrá como mínimo 72 horas y máximo de 10 días naturales. Periodo necesario para determinar previa firma de responsiva, si se regresa a sus propietarios cuando los hubiera, o se procede al Sacrificio Humanitario en los casos que ameriten.
 
@@ -1451,9 +1451,9 @@ Cuando el Centro determine el sacrificio humanitario del animal agresor, los pro
 
 En el caso de que la opinión técnica emitida por el Organismo descrito en el párrafo anterior sea contraria a la anteriormente emitida por los Centros de Atención, Protección y Bienestar Animal, será atribución de la Secretaría de Salud del Estado determinar en un plazo de hasta 5 días hábiles posteriores, de manera fundada y motivada, si procede la liberación a sus dueños o el procedimiento de Sacrificio Humanitario.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El procedimiento de eutanasia se realizará en animales que hayan ingresado a los Centros de Atención, Protección y Bienestar Animal en los siguientes supuestos:
 
@@ -1473,15 +1473,15 @@ V. Cuando los animales agresores, en un período de observación de 10 días nat
 
 VI. Cuando una autoridad de salud así lo ordene por medio de una resolución, conforme al cuarto párrafo del artículo 76 de la presente Ley.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El procedimiento de sacrificio de emergencia de animales en los Centros de Atención, Protección y Bienestar Animal se realizará después de que el animal haya sido valorado por un Médico Veterinario Zootecnista, considerando que cuente con lesiones que no sean compatibles con la vida, o enfermedades terminales o condición que le produzcan un sufrimiento excesivo y siguiendo los procedimientos establecidos en la norma oficial aplicable.
 
-*REFORMADO, P.O. 01 DE JULIO DE 2020*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 01 DE JULIO DE 2020*
 
 Salvo la eutanasia de emergencia, está prohibido proceder al sacrificio en la vía pública, o en contravención del Sacrificio Humanitario.
 
@@ -1495,9 +1495,9 @@ Para cumplir con lo anterior, el personal de los Centros de Atención, Protecci�
 
 La Secretaría será responsable de coordinarse con las autoridades competentes para el tratamiento y destino de los animales decomisados, con base en las leyes, reglamentos, disposiciones aplicables y los convenios suscritos.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Las organizaciones de la sociedad civil dedicadas a la protección, defensa y bienestar de los animales, podrán solicitar a los Centros de Atención, Protección y Bienestar Animal la donación de perros y gatos clínicamente sanos, que hayan sido entregados voluntariamente o que hayan sido capturados y no sean reclamados por su propietario, poseedor o encargado una vez transcurrido el período establecido en la presente Ley, con la finalidad de ofrecerlos en adopción.
 
@@ -1515,41 +1515,41 @@ IV. Contar con un Médico Veterinario Zootecnista responsable, personal debidame
 
 V. Contar con instalaciones adecuadas y suficientes, ya sea propias o de terceros.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los responsables de los Centros de Atención, Protección y Bienestar Animal deberán ser Médicos Veterinarios Zootecnistas con cédula profesional vigente y no haber sido sancionados por ejercer algún tipo de maltrato o crueldad animal, lo cual acreditarán a través de la constancia emitida por la Secretaría en los términos de la fracción III del artículo 11 de esta Ley.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El personal encargado de llevar a cabo los diversos procedimientos y actividades en los Centros de Atención, Protección y Bienestar Animal deberá capacitarse en las áreas de bienestar animal, técnicas de captura, traslado, adopción responsable y sacrificio humanitario para proporcionar un trato digno, respetuoso, y un manejo responsable de los perros y gatos.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los Centros de Atención, Protección y Bienestar Animal deberán contar con los expedientes actualizados de todo su personal, los cuales deberán contar con al menos copias simples de su título y cédula profesional, diplomados, especialidades u otros que lo avalen. Dichos expedientes contendrán los resultados de las evaluaciones psicológicas periódicas practicadas a su personal y la constancia de no existencia de sanción por ejercer algún tipo de maltrato o crueldad animal emitida por la Secretaría en los términos de la fracción III del artículo 11 de esta Ley.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 85 Bis.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los Centros de Atención, Protección y Bienestar Animal deberán de contar con los expedientes actualizados de todos los animales que ingresen al Centro, el cual deberá de incluir todos los procedimientos que tuvieron los dichos animales durante su custodia. Dichos expedientes deberán de ser compartidos de forma expedita, previo oficio de solicitud, a la persona que demuestre un interés legítimo, así como al Consejo Ciudadano.
 
 Además, el Centro publicará en estrados para consulta de las personas interesadas, la relación de animales ingresados, egresados y de aquellos sometidos al sacrificio humanitario, teniendo dicha información actualizada de forma diaria. Para realizar lo anterior podrá auxiliarse de cualquier medio visual que permita una identificación de los animales enlistados.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Los Centros de Atención, Protección y Bienestar Animal deberán contar con la separación física de las áreas, y de mantenerlas limpias, desinfectadas y libres de olores que puedan causar molestia a los vecinos.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 86 Bis.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 En los Centros de Atención, Protección y Bienestar Animal deberán de considerarse las siguientes medidas de buen trato y seguridad para los animales:
 
@@ -1573,9 +1573,9 @@ IX. Las placas y medidas de identificación, tales como tatuajes, chips de ident
 
 X. Se debe privilegiar la adopción de los animales, para lo cual se trabajará en colaboración con las organizaciones civiles y la ciudadanía.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 86 Bis 1.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 En relación con los empleados que trabajan en los Centros de Control Canino y Felino:
 
@@ -1647,9 +1647,9 @@ IV. Cuando medie orden de una autoridad competente para practicar la eutanasia a
 
 PRÁCTICAS PROFESIONALES CON ANIMALES
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 Las instituciones de educación superior, colegios profesionales de medicina y centros de investigación e innovación tecnológica podrán llevar a cabo actividades de docencia y experimentación con animales en el Estado, y podrán solicitar a los Centros de Atención, Protección y Bienestar Animal la donación de perros y gatos que hayan sido destinados al procedimiento de eutanasia.
 
@@ -1703,9 +1703,9 @@ Cualquier persona física o moral, organización no gubernamental y asociación 
 
 La autoridad competente exhortará de manera permanente a la sociedad en general a denunciar hechos u omisiones que produzcan o puedan producir maltrato a los animales o alterar su bienestar en violación a la presente Ley.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
 
 La denuncia se realizará mediante escrito libre o por vía telefónica o electrónica, utilizando preferentemente los formatos que para tal efecto estipule la Secretaría, y deberá contener la siguiente información:
 
@@ -2039,13 +2039,13 @@ La Secretaría radicará el recurso en un plazo de 5 días hábiles y fijará fe
 
 Transcurrido el plazo para el desahogo de las pruebas y presentación de alegatos, la Secretaría deberá resolver el recurso de inconformidad en un plazo de 15 días hábiles.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 2020*
-
 #### CAPÍTULO XIX · DEL CONSEJO CIUDADANO DE PROTECCIÓN Y BIENESTAR ANIMAL
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 2020*
 
 ###### Artículo 134.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 La Secretaría integrará un órgano de consulta denominado Consejo Ciudadano de Protección y Bienestar Animal, en el que participarán representantes de la ciudadanía en general, de organizaciones de la sociedad civil, instituciones académicas, colegios de médicos veterinarios zootecnistas y de biólogos, asociaciones públicas y privadas, órganos empresariales y autoridades competentes en la materia.
 
@@ -2053,9 +2053,9 @@ Dicho órgano ciudadano tendrá funciones de asesoría, evaluación, seguimiento
 
 Cuando la Secretaría deba resolver un asunto sobre el cual el Consejo Ciudadano hubiese emitido una opinión, observación o recomendación, deberá exponer de manera fundada y motivada las causas de aceptación o rechazo de la misma.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 135.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 El Consejo Ciudadano de Protección y Bienestar Animal será integrado de manera plural e incluyente por los siguientes 16 miembros, con derecho a voz y voto:
 
@@ -2067,9 +2067,9 @@ III. Cuatro representantes, dos mujeres y dos hombres, de las instituciones acad
 
 IV. Cuatro representantes de los colegios de médicos veterinarios zootecnistas y de biólogos, dos mujeres y dos hombres.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 136.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Para la elección de los integrantes del Consejo Ciudadano, el Congreso del Estado deberá publicar una convocatoria dirigida a las personas mencionadas en el artículo anterior, mismas que deberán cumplir con los siguientes requisitos:
 
@@ -2083,29 +2083,29 @@ IV. Presentar un escrito libre, en el que justifiquen su intención de formar pa
 
 La convocatoria establecerá el método de selección que establezca el Congreso del Estado, el cual en un primer término se revisará en la Comisión de Medio Ambiente.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 137.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Los integrantes del Consejo Ciudadano durarán en su encargo 3-tres años, con posibilidad de reelección hasta por un periodo igual. Su designación y el término de su encargo serán de forma escalonada, con el objetivo de que no se pierda la experiencia acumulada en dicho Consejo.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 138.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Por cada Consejero designado, se designará un suplente, quien fungirá en el Consejo en casos de ausencia definitiva del Consejero propietario.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 139.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Cada integrante Propietario deberá acudir por lo menos, a dos terceras partes de las sesiones ordinarias y extraordinarias que celebre el Consejo Ciudadano.
 
 Si se transgrede la disposición anterior, el integrante Propietario será destituido y el Congreso del Estado procederá designar al Suplente, quien durará el cargo por el periodo que reste a quien sustituye.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 140.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Serán invitados permanentes del Consejo Ciudadano un representante por cada una de los siguientes entes públicos, quienes tendrán únicamente derecho a voz:
 
@@ -2123,29 +2123,29 @@ VI. Dirección de Salud y/o de Protección Civil de un Municipio de la Región N
 
 Los invitados permanentes mencionados en este artículo podrán participar en las sesiones del Consejo Ciudadano, con derecho a voz, pero sin voto, así como podrán presentar propuestas y opiniones al mismo en cualquier tiempo, mismas que deberán ser discutidas a más tardar en la segunda reunión del Consejo posterior a la presentación de la propuesta u opinión.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 141.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 El Presidente del Consejo Ciudadano deberá ser una persona con amplia trayectoria en el campo de la protección y el bienestar animal, así como de reconocida calidad moral. El cargo de Presidente será honorífico y tendrá una duración de 3-tres años, pudiéndose prorrogar hasta por un periodo igual.
 
 El cargo de Presidente del Consejo Ciudadano tendrá como principal misión el representar los intereses de la protección y bienestar animal, así como vigilar el cumplimiento de esta Ley, su Reglamento y demás normas aplicables y que las decisiones de las autoridades competentes se apliquen con estricto apego a derecho.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 142.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 El Consejo Ciudadano de Protección y Bienestar Animal sesionará ordinariamente cada tres meses y extraordinariamente cuando sea convocado por acuerdo y propuesta de la tercera parte más uno de sus miembros o por el Presidente.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 143.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Todas las sesiones del Consejo Ciudadano deberán ser públicas, salvo que medie una orden judicial en contrario. Para garantizar el principio de publicidad y máxima transparencia, todas las sesiones deberán transmitirse en vivo por Internet y estar disponibles para su posterior consulta por cualquier persona; asimismo, deberá publicarse en Internet el orden del día de la sesión con por lo menos 24 horas naturales de anticipación, salvo que se trate de una sesión convocada en forma urgente, en cuyo caso deberá publicarse el orden del día de la sesión antes de la hora de inicio de la sesión, sin mediar plazo mínimo.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2025*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2025*
 
 El Consejo Ciudadano de Protección y Bienestar Animal tendrá las siguientes atribuciones:
 
@@ -2185,13 +2185,13 @@ XVI. Expedir su Reglamento Interior y su Manual de Organización, así como mand
 
 XVII. Las demás previstas en esta Ley, su Reglamento y el Reglamento Interior del Consejo Ciudadano de Protección y Bienestar Animal.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 2020*
-
 #### CAPÍTULO XX · FIDEICOMISO MIXTO DE PROTECCIÓN Y BIENESTAR ANIMAL
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 2020*
 
 ###### Artículo 145.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 El Gobierno del Estado de Nuevo León, a través de la Secretaría, de la Secretaría de Salud y de la Secretaría de Finanzas y Tesorería General del Estado, así como de los Gobiernos Municipales, de organizaciones de la sociedad civil y de asociaciones protectoras de animales, constituirá un Fidecomiso Mixto con las siguientes aportaciones:
 
@@ -2201,21 +2201,21 @@ II. Aportación del 100 (cien por ciento) por ciento de multas, derechos, produc
 
 III. Las aportaciones diversas, tanto en efectivo como en especie, por parte de los sectores productivos y de la sociedad civil en su conjunto, con el fin de fomentar actividades que promuevan la protección y el bienestar animal, así como la educación y la tenencia responsables de animales.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 146.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Las cláusulas del Fideicomiso Mixto deberán contemplar una serie de disposiciones que garanticen a las partes contratantes el efectivo y adecuado uso del patrimonio, así como la administración transparente y la constante supervisión sobre la aplicación racional de los recursos para lograr los objetivos.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 147.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 Los objetivos del Fideicomiso Mixto serán el financiamiento a mediano y largo plazo de las actividades educativas en materia de bienestar animal, tenencia responsable, campañas de vacunación y esterilización de animales de compañía, sacrificio humanitario de animales, programa de reemplazo de animales de carga y tiro por vehículos automotores y demás programas tendientes a lograr una mayor y más efectiva protección y bienestar animal integral y sostenible.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2020*
-
 ###### Artículo 148.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
 
 El Fideicomiso Mixto deberá contar con un Comité Técnico integrado por:
 
@@ -2259,19 +2259,19 @@ V. Un representante del Congreso del Estado de Nuevo León, que será un integra
 
 VI. Un representante del Consejo Ciudadano de Protección y Bienestar Animal, que será quien tenga el carácter de Presidente del mismo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE JUNIO DE 2025*
-
 #### CAPÍTULO XXI · DE LOS ESPACIOS AMIGABLES CON ANIMALES DE COMPAÑÍA
 
-*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE JUNIO DE 2025*
 
 ###### Artículo 149.
 
-Se denomina establecimiento amigable con animales de compañía, a todo lugar que permite el ingreso de mascotas de manera responsable y ordenada, ofreciendo trato digno y responsable para los animales de compañía y sus dueños.
-
 *ADICIONADO, P.O. 27 DE JUNIO DE 2025*
 
+Se denomina establecimiento amigable con animales de compañía, a todo lugar que permite el ingreso de mascotas de manera responsable y ordenada, ofreciendo trato digno y responsable para los animales de compañía y sus dueños.
+
 ###### Artículo 150.
+
+*ADICIONADO, P.O. 27 DE JUNIO DE 2025*
 
 Todo establecimiento que sea considerado como amigable con animales de compañía, deberá contar con lo siguiente:
 

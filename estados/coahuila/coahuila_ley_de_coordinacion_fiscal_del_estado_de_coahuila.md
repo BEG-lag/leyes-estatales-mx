@@ -44,9 +44,9 @@ COMISIÓN: La Comisión Permanente Estatal de Funcionarios Fiscales.
 
 #### CAPÍTULO II · DE LA COLABORACIÓN FISCAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2012*
 
 El Ejecutivo del Estado, por medio de la Administración y los municipios, podrá celebrar convenios de colaboración administrativa en las siguientes funciones:
 
@@ -74,9 +74,9 @@ XI. Intervención en Juicios.
 
 El ejercicio de las facultades que se convengan será exclusivamente en los ingresos federales coordinados, contribuciones estatales y municipales, así como en los ingresos por concepto de multas administrativas no fiscales impuestas por autoridades federales o estatales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2010*
 
 En los Convenios a que se refiere el artículo anterior, se especificarán los ingresos de que se trate, las facultades que ejercerán y las limitaciones de las mismas.
 
@@ -96,9 +96,9 @@ La Administración conservará la facultad de fijar a los municipios los criteri
 
 Las autoridades fiscales estatales serán consideradas, en el ejercicio de las facultades que se deleguen en los Convenios o acuerdos respectivos, como autoridades fiscales municipales. En contra de los actos que realicen cuando actúen de conformidad con este precepto, sólo procederán los recursos y medios de defensa que establezcan las leyes municipales.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La recaudación de los ingresos estatales se hará por las oficinas autorizadas por la Administración o por los municipios, según se establezca en los convenios o acuerdos respectivos.
 
@@ -112,9 +112,9 @@ La falta de entero en los plazos establecidos dará lugar a que las cantidades r
 
 COORDINACIÓN HACENDARIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2012*
 
 El Gobierno del Estado por sí o por conducto de la Administración y los ayuntamientos del Estado, participarán en el desarrollo, vigilancia y perfeccionamiento del Sistema de Coordinación Fiscal del Estado, a través de:
 
@@ -128,9 +128,9 @@ II. La Comisión Permanente Estatal de Funcionarios Fiscales.
 
 La Reunión Estatal de Funcionarios Fiscales se constituye como instancia de coordinación de los Ayuntamientos del Estado entre sí y con el Gobierno del Estado de Coahuila, para la adopción de los sistemas de su administración tributaria.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La Reunión Estatal de Funcionarios Fiscales, se integrará por:
 
@@ -146,9 +146,9 @@ V El Titular de la Administración Fiscal General, y
 
 VI El Secretario Técnico, que será designado por el Secretario de Finanzas.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La Reunión será presidida por el Titular de la Administración Fiscal General o por quien éste designe, y desarrollará sus trabajos de acuerdo a las bases que la propia reunión determine. Las sesiones serán, cuando menos anualmente y se llevarán a cabo en el lugar que determinen sus integrantes. Será convocada por el Titular de la Administración o por el funcionario de la Administración que tenga a bien designar el propio Secretario Ejecutivo.
 
@@ -174,9 +174,9 @@ VI. Los demás que determine la propia Reunión Estatal de Funcionarios Fiscales
 
 DE FUNCIONARIOS FISCALES
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La Comisión Permanente Estatal de Funcionarios Fiscales, se integrará por:
 
@@ -212,9 +212,9 @@ En ningún caso podrá un representante del Municipio ser reelecto como miembro 
 
 Los representantes de los Municipios, miembros de la Comisión Permanente Estatal de Funcionarios Fiscales, durarán en su encargo dos años, pero continuarán en funciones aún después de terminado su periodo, en tanto no sean elegido quien deba sustituirlos.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2012*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2012*
 
 La Comisión Permanente Estatal de Funcionarios Fiscales, se reunirá de manera ordinaria cada trimestre y de forma extraordinaria cuando sea necesario, debiendo ser convocada con cinco días de anticipación por el Titular de la Administración o por tres de los miembros de dicha Comisión.
 

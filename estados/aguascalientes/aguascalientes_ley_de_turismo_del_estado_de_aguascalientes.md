@@ -27,9 +27,9 @@ La presente Ley es de orden público, interés social y tiene como objeto regula
 
 Para tal efecto, se atenderá la competencia y coordinación con los Gobiernos Federal, Estatales y Municipales que, en su caso se requieran, así como con el Buró de Congresos y Visitantes de Aguascalientes, considerando a los sectores privado y social de la población.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -133,9 +133,9 @@ XVIII. Fortalecer la protección integral de los derechos de niñas, niños y ad
 
 XIX. Promover y fomentar una cultura turística responsable, preventiva y de protección de niñas, niños y adolescentes entre los prestadores de servicios turísticos, así como entre la población en general.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
-
 ###### Artículo 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
 
 La Secretaría, además de las atribuciones señaladas en la Ley Orgánica de la Administración Pública Estatal, tendrá las siguientes:
 
@@ -243,9 +243,9 @@ Para efectos del presente artículo, se considerarán también servicios turíst
 
 La prestación de servicios turísticos en el Estado se regirá por lo convenido entre el prestador de servicio y el turista, observándose las disposiciones de la presente Ley y sus reglamentos, así como de la legislación federal de la materia.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2010*
-
 ###### Artículo 8º.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2010*
 
 Los turistas y visitantes que se internen en el Estado y los prestadores de servicios turísticos que operen en su territorio, gozarán por este sólo hecho, de la protección de esta Ley.
 
@@ -439,9 +439,9 @@ La información contenida en el registro a que se refiere la fracción XIX del p
 
 La verificación del cumplimiento de lo dispuesto en la fracción XIX del presente artículo corresponderá a las autoridades municipales competentes, en el ámbito de sus atribuciones y conforme a su normativa aplicable.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2024*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2024*
 
 Los prestadores de servicios turísticos que brinden el servicio de hospedaje a que se refiere la fracción I del artículo 6º de esta ley, además de los deberes establecidos en el artículo anterior, deberán implementar medidas adicionales de seguridad útiles para la protección de personas menores de edad, previa prestación del servicio.
 
@@ -733,9 +733,9 @@ Los prestadores y operadores de servicios turísticos de naturaleza o alternativ
 
 #### CAPITULO VII · Del Turismo Social
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2025*
 
 El turismo social comprende todos aquellos programas o acciones que instrumente la Secretaría a través de los cuales se facilite la participación en el turismo de los grupos de personas en situación de pobreza extrema, trabajadoras, niñas, niños y adolescentes, jóvenes, estudiantes, personas adultas mayores, mujeres en situación de violencia o madres jefas de familia y otros que, por razones físicas, económicas, sociales o culturales, tienen acceso limitado a disfrutar del patrimonio y los servicios turísticos.
 
@@ -757,19 +757,19 @@ Las Instituciones, dependencias y entidades del sector público promoverán entr
 
 Además recomendarán y procurarán que los sectores social y privado participen en programas que hagan posible el turismo de sus trabajadores en temporadas y condiciones convenientes.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JULIO DE 2024*
-
 #### CAPITULO VIII · Del Turismo Enológico
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JULIO DE 2024*
 
 ###### Artículo 48 Bis.
 
+*ADICIONADO, P.O. 1 DE JULIO DE 2024*
+
 El turismo enológico es la actividad turística en donde se promueve la exposición y degustación de vinos del Estado con fines de concurso, competencia, así como la realización de actividades culturales orientadas al conocimiento de la elaboración del vino, desde la siembra de la semilla de la vid, hasta su embotellado.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 08 DE JUNIO DE 2026*
-
 #### CAPÍTULO IX · Del Turismo Rural y Comunitario
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 08 DE JUNIO DE 2026*
 
 ###### Artículo 48 Ter.
 
@@ -781,9 +781,9 @@ La Secretaría impulsará y promoverá el turismo rural y comunitario de cada Mu
 
 #### CAPITULO I · De la Planificación de la Actividad Turística
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 En la planeación, promoción y fomento del turismo, corresponde a la Secretaría y al Buró, en el ámbito de su competencia, proteger, mejorar, incrementar y difundir los atractivos turísticos del Estado a nivel nacional e internacional.
 
@@ -791,9 +791,9 @@ En la planeación, promoción y fomento del turismo, corresponde a la Secretarí
 
 Las dependencias y entidades de la administración pública estatal y de los municipios, participarán en la planeación, promoción y fomento del turismo en los términos de esta Ley de conformidad con los acuerdos y convenios que al efecto se suscriban.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Se considera de interés público prioritario, la formulación y adecuación periódica de un Programa Estatal de Turismo, cuya integración estará a cargo de la Secretaría, atendiendo las propuestas y recomendaciones del Buró y de los Consejos Consultivos de Turismo. El programa tendrá por objeto fijar los principios normativos fundamentales para la planeación, fomento y desarrollo del turismo en el Estado, así como asegurar la congruencia entre los propósitos y las acciones en materia turística, mediante la planeación, programación, presupuestación y evaluación de las actividades correspondientes.
 
@@ -807,29 +807,29 @@ El Programa Estatal de Turismo deberá contener un diagnóstico y prospectiva de
 
 El Programa Estatal de Turismo y sus adecuaciones, previa aprobación por parte del Ejecutivo del Estado, se publicará en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría evaluará, cuando menos una vez al año, el seguimiento del Programa Estatal de Turismo, con la participación del Buró y de los Consejos Consultivos de Turismo.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría, a efecto de establecer una adecuada organización a nivel estatal, coordinará sus programas con los ayuntamientos de la entidad, con el Buró y con los Consejos Consultivos de Turismo, dando la participación que corresponda a las dependencias y entidades paraestatales de la Federación y del Estado, así como a los demás integrantes del sector turístico.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría y el Buró participarán y coadyuvarán, en el ámbito de sus competencias, en los esfuerzos que realicen los gobiernos municipales, así como los sectores social y privado, dentro del proceso integral de planeación turística de cada ayuntamiento.
 
 #### CAPITULO II · De la Promoción y Fomento a la Actividad Turística
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Buró, escuchando a la Secretaría elaborará el Programa Anual de Promoción Turística del Estado.
 
@@ -837,9 +837,9 @@ El Buró, escuchando a la Secretaría elaborará el Programa Anual de Promoción
 
 La Secretaría, en coordinación con los organismos del sector turístico, será la encargada de asesorar, fomentar, promover y apoyar los proyectos de inversión turística que se pretendan realizar en la entidad, así mismo, se coordinará con las dependencias y entidades de los tres ámbitos de Gobierno, para la elaboración de estudios y proyectos para la creación de infraestructura de interés turístico.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría, con el apoyo del Consejo Consultivo Estatal de Turismo y el Buró promoverá ante los sectores público, social y privado, la creación de empresas dedicadas a la actividad turística, identificando las posibilidades de factibilidad económica y financiera para nuevos centros de desarrollo, buscando un balance con las necesidades específicas de la zona y la protección y conservación de los recursos naturales y culturales.
 
@@ -867,21 +867,21 @@ La Secretaría colaborará con las dependencias y entidades que tengan a su carg
 
 Para efectos del Artículo anterior, la Secretaría difundirá por los medios de comunicación a su alcance, los atractivos turísticos del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para la promoción y fomento de los atractivos turísticos del Estado, la Secretaría podrá apoyar al Buró en coordinar y atraer eventos deportivos, culturales, sociales, congresos y convenciones, ferias y exposiciones, y otros similares que generan flujos de turismo.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría promoverá la formación de patronatos y asociaciones para la organización de ferias, festividades y eventos de atracción turística, que no competan a otras instancias u organismos de gobierno, así como la de aquellos grupos constituidos específicamente para el fomento de turismo.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los patronatos, asociaciones, comités y demás organizaciones que se formen con el fin de promover y fomentar el turismo, recibirán apoyo y asesoría de la Secretaría, del Buró, así como de las dependencias, organismos y entidades estatales y municipales.
 
@@ -893,9 +893,9 @@ La Secretaría celebrará convenios con los prestadores de servicios turísticos
 
 Las dependencias y entidades públicas estatales y municipales, deberán poner en conocimiento de la Secretaría, los proyectos turísticos de inversión nacional o extranjera que tengan interés en establecerse en la Entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría en coordinación con el Buró, impulsará ante el Poder Ejecutivo la celebración de acuerdos de colaboración con otras dependencias federales, estatales y municipales, y los demás integrantes del sector turístico, a fin de facilitar, multiplicar e intensificar las acciones de promoción turística.
 
@@ -903,21 +903,21 @@ Asimismo, realizará campañas de publicidad turística de alto impacto, con obj
 
 También emprenderá campañas orientadas al desarrollo de la cultura turística y conciencia entre la población de la importancia del turismo y del turista en la economía estatal.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría concertará, en conjunto con el Buró, ante las autoridades e instancias federales competentes, empresas del ramo y ante otros organismos nacionales e internacionales de promoción turística, la realización de campañas conjuntas de publicidad y difusión de las zonas, destinos, productos, atractivos y sitios turísticos del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La Secretaría y el Buró podrán asesorar a los particulares en las actividades publicitarias que realicen, proporcionándoles la información correspondiente, así como apoyarlos en sus promociones, mediante campañas participativas.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Con la finalidad de promover y difundir los lugares históricos, las riquezas naturales, difundir las tradiciones, nuestra cultura, la gastronomía y el folklore, el Buró, en coordinación con la Secretaría y las demás autoridades competentes en la materia, promoverá y fomentará las acciones de personas físicas y morales, tanto públicas como privadas, nacionales y extranjeras para la realización de obras cinematográficas y televisivas.
 
@@ -969,9 +969,9 @@ V. Cuadros informativos, mapas, guías y demás documentos y datos necesarios pa
 
 VI. Los demás aspectos que sean necesarios, a juicio de la Secretaría, para contar con un sistema completo y actualizado de información turística.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para efectos del artículo anterior, la Secretaría deberá integrar, analizar, evaluar y difundir la información que recabe y, con base en ello, proponer al Buró, un programa permanente de difusión turística a nivel local, nacional e internacional.
 
@@ -1071,9 +1071,9 @@ La Secretaría, en el marco de los convenios de coordinación que al efecto cele
 
 #### CAPITULO II · De las Sanciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2021*
-
 ###### Artículo 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2021*
 
 Las violaciones de los particulares a la presente Ley, a sus reglamentos, a las Normas Oficiales Mexicanas y demás disposiciones legales que le atribuyan competencia a la Secretaría serán sancionadas por ésta, sin perjuicio de otras sanciones que correspondan por violaciones a las leyes y ordenamientos federales, estatales y municipales.
 

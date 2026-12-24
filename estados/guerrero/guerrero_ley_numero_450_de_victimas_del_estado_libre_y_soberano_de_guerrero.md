@@ -42,9 +42,9 @@ VI. Establecer los deberes y obligaciones específicos a cargo de las autoridade
 
 VII. Establecer las sanciones respecto al incumplimiento por acción o por omisión de cualquiera de sus disposiciones.
 
-*ADICIONADO, P. O. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P. O. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
 
 Los principios rectores y obligatorios de cumplimiento de la presente ley son:
 
@@ -248,9 +248,9 @@ Las instituciones públicas de los gobiernos Estatal y municipales en el ámbito
 
 #### Capítulo I · Medidas de Ayuda Inmediata
 
-*REFORMADO PRIMER PÁRRAFO, P. O. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
 
 La gravedad del daño sufrido por las víctimas y el nivel de riesgo o peligro en el que se encuentre serán los criterios que determinarán la prioridad en su asistencia y atención preferencial, para la prestación de servicios, programas y en la implementación de acciones por las instituciones encargadas de brindarles atención y tratamiento.
 
@@ -266,9 +266,9 @@ III. A través de los programas sociales y económicos que opera el Estado y los
 
 IV-Cualquier otro que tenga como finalidad la satisfacción de dichas medidas de ayuda en coordinación con las autoridades de los tres niveles de gobierno.
 
-*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. EDICIÓN No. 69, DE FECHA VIERNES 27 DE AGOSTO DE 2021*
 
 Las instituciones hospitalarias públicas, estatales y municipales tienen la obligación de dar atención de emergencia de manera inmediata a las víctimas que lo requieran, dando una atención preferente cuando se trate de casos graves, con independencia de su capacidad socioeconómica o nacionalidad y sin exigir condición previa para su admisión.
 

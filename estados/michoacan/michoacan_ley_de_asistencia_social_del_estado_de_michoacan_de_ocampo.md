@@ -18,15 +18,15 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La presente Ley es de orden público e interés social, y tiene por objeto definir, regular y fijar las bases y procedimientos de la asistencia social, promover el desarrollo integral de la familia, apoyar la formación, subsistencia, y desarrollo de las personas que carezcan de integración familiar o de familia, así como organizar y dotar de competencia al Sistema para el Desarrollo Integral de la Familia estableciendo las bases concurrentes con el Ejecutivo del Estado, el Sistema Estatal de Desarrollo Social, los Gobiernos Municipales y los sectores privado y social.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Para los efectos de esta Ley se entiende por:
 
@@ -40,21 +40,21 @@ IV. Secretaría: Secretaría de Desarrollo Social en el Estado; y,
 
 V. Sistema: Sistema Estatal de Desarrollo Social al que se refiere la Ley de Desarrollo Social para el Estado de Michoacán.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponde al Estado y Gobiernos Municipales, en el marco de la corresponsabilidad con los sectores privado y social, y bajo los principios de la política de desarrollo social a que se refiere la Ley de la materia, proporcionar los servicios de asistencia social, así como apoyar en su formación y subsistencia a los individuos carentes de familiares esenciales.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Para los efectos de esta Ley, se entienden como servicios de asistencia social el conjunto de acciones y programas del gobierno y la sociedad, tendientes a la atención de los individuos, familias o grupos de población en situación de riesgo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTICULO 5o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
 
 Son sujetos de atención de los servicios de asistencia social, los siguientes:
 
@@ -106,9 +106,9 @@ XIII. Personas afectadas por desastres; y,
 
 XIV. Las demás que consideren las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 5° BIS.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2020*
 
 Los sujetos de atención de los servicios de asistencia social, tendrán los siguientes derechos:
 
@@ -126,9 +126,9 @@ VI. Presentar peticiones, quejas denuncias y/o querellas, a través de su repres
 
 VII. Es responsabilidad del Estado, el implementar políticas públicas a nivel estatal y municipal, tendientes a la detección oportuna de las conductas de maltrato a las niñas, niños y adolescentes en el seno familiar, así como cualquier tipo de conductas de maltrato psicológico, físico, sexual, emocional, patrimonial ocasionadas por el mismo medio socioeconómico donde se desarrollan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
 
 Se deberá entender como servicios básicos en materia de asistencia social de manera enunciativa más no limitativa, los siguientes:
 
@@ -180,9 +180,9 @@ El Sistema para el Desarrollo Integral de la Familia Michoacana, Organismo Públ
 
 (DEROGADO, P.O. 31 DE AGOSTO DE 2007)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ABRIL DE 2017*
-
 ###### ARTICULO 9o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ABRIL DE 2017*
 
 El Organismo para el logro de sus objetivos tendrá las siguientes funciones:
 
@@ -252,9 +252,9 @@ XVIII. Facilitar las visitas de las niñas y niños a sus madres que se encuentr
 
 XIX. Las demás que establezcan las disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Las funciones del Organismo son de orden público y por lo tanto, habrá de coordinar acciones con dependencias y entidades federales, el Sistema Estatal de Desarrollo Social y los gobiernos municipales, así como con instituciones privadas y sociales.
 
@@ -348,9 +348,9 @@ II. Asumir la Presidencia del Voluntariado del Organismo; y
 
 III. Convocar a sesiones al Patronato del Organismo.
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 1987*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 19 DE NOVIEMBRE DE 1987*
 
 La Junta de Gobierno estará integrada por el Presidente del Patronato, quien la presidirá, y por los titulares de la Oficialía Mayor, Secretaría de Educación, Coordinación de Programación y Tesorería General del Estado, así como por el Jefe de los Servicios Coordinados de Salud Pública en el Estado y los Delegados de la Compañía Nacional de Subsistencias Populares, Instituto Mexicano del Seguro Social e Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
@@ -360,9 +360,9 @@ El Director General del Organismo será Secretario Ejecutivo de la Junta y concu
 
 Por cada miembro propietario de la Junta habrá un suplente, designado por aquél, quien lo substituirá en sus ausencias temporal (sic).
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 1987*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 19 DE NOVIEMBRE DE 1987*
 
 La Junta celebrará sesiones ordinarias dos veces al año y extraordinarias cuando lo estime necesario la Presidencia; funcionará con la asistencia de por lo menos cinco de sus miembros y las resoluciones se tomarán por mayoría de votos de los asistentes, teniendo la Presidencia de la Junta voto de calidad en caso de empate.
 
@@ -456,15 +456,15 @@ En todo caso, se considerarán empleados de confianza los titulares de la Presid
 
 #### CAPITULO III · DE LA COORDINACION Y CONCERTACION
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Con el propósito de asegurar la adecuada coordinación de acciones en el ámbito de la prestación de los servicios de salud en materia de asistencia social y con el objeto de favorecer prioritariamente a los grupos sociales en situación de riesgo, el Gobierno del Estado, con la participación del Organismo, celebrará convenios o acuerdos dentro del marco del Convenio Único de Desarrollo para la coordinación de acciones a nivel estatal o municipal, con las entidades y dependencias de la Administración Pública Federal, en los términos de la Ley de Planeación y de la Ley General de Salud.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 Con el objeto de ampliar la cobertura y la calidad de los servicios de salud en materia de asistencia social a nivel estatal y municipal, el Gobierno del Estado a través de la Secretaría de Salud en su conjunto o del Organismo, promoverán la celebración de convenios con los gobiernos municipales, a fin de:
 
@@ -478,15 +478,15 @@ IV. Coordinar y proponer programas para el establecimiento y apoyo de la Benefic
 
 V. Fortalecer el patrimonio de los sistemas Municipales para el Desarrollo Integral de la Familia.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 El Organismo y los integrantes competentes del Sistema, promoverán ante los gobiernos municipales, el establecimiento de mecanismos idóneos que permitan una interrelación sistemática entre los distintos órdenes de gobierno a fin de conocer las demandas de servicios básicos de salud en materia de asistencia social, para los grupos sociales en situación de riesgo y coordinar su oportuna atención.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2007*
 
 El Ejecutivo del Estado, a través del Organismo, celebrará convenios o contratos para la concertación de acciones de asistencia social con los sectores social y privado, con objeto de coordinar su participación en la realización de programas de asistencia social que coadyuven a la realización de los objetivos a que se refiere esta Ley, la Ley de Desarrollo (sic) para el Estado de Michoacán y demás relativas. La concertación en todo caso deberá ajustarse a las siguientes bases:
 
@@ -516,21 +516,21 @@ Asimismo, el Organismo certificará y reconocerá la calidad en los servicios de
 
 A propuesta del Organismo, el Gobierno del Estado dictaminará el otorgamiento de estímulos fiscales para inducir las acciones de los sectores social y privado en la prestación de servicios de salud en materia de asistencia social.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 El Gobierno del Estado, a través del Organismo o el Consejo Consultivo por cuenta propia, promoverán la organización y participación activa de la comunidad en la atención de aquellos casos de salud, que por sus características requieran de acciones de asistencia social. Dichas acciones se llevarán a cabo bajo los principios de equidad, solidaridad e integralidad, tomando especial atención en las comunidades afectadas por la marginación.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 2007*
 
 El Ejecutivo Estatal a través de la Secretaria o el Organismo, promoverán la organización y participación de la comunidad para que con base en los principios a que se refiere esta Ley, coadyuve en la prestación de servicios asistenciales para el desarrollo integral de la familia.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 34.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2017*
 
 La participación de la comunidad a que se refiere el artículo anterior, tiene por objeto fortalecer su estructura, propiciando la solidaridad entre las necesidades reales de la población. Dicha participación, será a través de las siguientes acciones:
 

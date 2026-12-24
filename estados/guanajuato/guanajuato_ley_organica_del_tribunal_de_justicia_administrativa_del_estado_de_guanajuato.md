@@ -61,9 +61,9 @@ VI. Las demás atribuciones que le confiera esta Ley y otras disposiciones legal
 
 Bajo ninguna circunstancia se entenderá que la atribución del Tribunal de Justicia Administrativa del Estado de Guanajuato para imponer sanciones a particulares por actos u omisiones vinculadas con faltas administrativas graves se contrapone o menoscaba la facultad que cualquier ente público posea para imponer sanciones a particulares en los términos de la legislación aplicable.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 El Tribunal de Justicia Administrativa del Estado de Guanajuato contará con seis salas unitarias, de las cuales una será especializada en materia de responsabilidades administrativas, así como los funcionarios jurisdiccionales y administrativos necesarios para el efectivo ejercicio de sus atribuciones.
 
@@ -121,9 +121,9 @@ El Tribunal de Justicia Administrativa del Estado de Guanajuato tendrá competen
 
 #### Capítulo Único · Disposiciones Generales
 
-*PARRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 10.
+
+*PARRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 El Tribunal se compondrá por los magistrados propietarios y, en su caso, por magistrados supernumerarios en funciones, designados en los términos del artículo 63 fracción XXI de la Constitución Política para el Estado de Guanajuato y funcionará en Pleno o en salas.
 
@@ -183,9 +183,9 @@ IV. El Magistrado que pretenda el haber de retiro deberá solicitarlo ante el Co
 
 V. Al fallecer el Magistrado beneficiario del haber de retiro antes de recibirlo, se otorgará éste a quien haya designado como beneficiario, o en su defecto, a sus herederos legítimos.
 
-*PARRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 15.
+
+*PARRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 Los magistrados supernumerarios desempeñarán el despacho de los asuntos de la sala en las faltas temporales del Magistrado Propietario o en las definitivas, en tanto se hace un nuevo nombramiento.
 
@@ -201,9 +201,9 @@ Las faltas definitivas de los Magistrados se comunicarán de inmediato al Gobern
 
 Tratándose de la ausencia temporal del Magistrado de la Sala Especializada o cuando se trate de la ausencia definitiva, el Pleno del Tribunal determinará cuál de los magistrados propietarios existentes asumirá la adscripción de dicha sala hasta en tanto se realice el nombramiento correspondiente.
 
-*ARTÍCULO ADICIONADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 15 A.
+
+*ARTÍCULO ADICIONADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 Los magistrados supernumerarios que no se encuentren en funciones podrán ser autorizados por el Pleno para auxiliar a las salas del Tribunal en la emisión de resoluciones.
 
@@ -229,9 +229,9 @@ El Pleno del Tribunal de Justicia Administrativa del Estado de Guanajuato tramit
 
 Los Magistrados, Secretario General de Acuerdos, Secretario General Adjunto, Secretarios de Estudio y Cuenta, Proyectistas y Actuarios, estarán impedidos para desempeñar cualquier otro cargo de la Federación, Estado o Municipios, excepto los de carácter docente u honorífico. También estarán impedidos para litigar, salvo en causa propia, de su cónyuge, de sus ascendientes o de sus descendientes hasta cuarto grado, así como de intervenir, por motivo de su encargo, en la atención, tramitación o resolución de asuntos en los que tenga interés personal, familiar o de negocios, incluyendo aquellos de los que pueda resultar algún beneficio para él, su cónyuge o parientes consanguíneos o por afinidad hasta el cuarto grado, o parientes civiles, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el servidor público o las personas antes referidas formen o hayan formado parte.
 
-*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 13 DE DICIEMBRE 2023*
-
 ### TÍTULO TERCERO · ORGANIZACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL
+
+*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 13 DE DICIEMBRE 2023*
 
 DE JUSTICIA ADMINISTRATIVA
 
@@ -343,9 +343,9 @@ El Presidente del Tribunal de Justicia Administrativa del Estado de Guanajuato d
 
 En sus faltas temporales, que no excedan de quince días, será suplido por los demás Magistrados en el orden sucesivo atendiendo a la sala de su adscripción. En las faltas que excedan de dicho término y hasta por seis meses improrrogables, el Pleno elegirá al Magistrado que deba sustituirlo; cuando la falta sea definitiva, se elegirá nuevo Presidente para concluir el periodo.
 
-*REFORMADO; P.O. 13 DICIEMBRE 2023*
-
 ###### Artículo 26 A.
+
+*REFORMADO; P.O. 13 DICIEMBRE 2023*
 
 El Magistrado que tome protesta como Presidente del Tribunal, se separará de la sala de su adscripción, la que será ocupada por el Magistrado que designe el Pleno.
 
@@ -719,9 +719,9 @@ Los defensores de oficio estarán impedidos para desempeñar otro cargo público
 
 Las faltas temporales de los defensores de oficio, serán suplidas por quien acuerde el Consejo Administrativo.
 
-*CAPITULO ADICIONADO CON ARTÍCULO, P.O. 13 DICIEMBRE 2023*
-
 #### Capítulo VIII · Unidad de Conciliación
+
+*CAPITULO ADICIONADO CON ARTÍCULO, P.O. 13 DICIEMBRE 2023*
 
 ###### Artículo 42 A.
 

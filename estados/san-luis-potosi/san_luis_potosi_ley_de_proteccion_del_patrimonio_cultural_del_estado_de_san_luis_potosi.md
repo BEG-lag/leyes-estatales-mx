@@ -27,9 +27,9 @@ La presente Ley es de interés social y sus disposiciones son de orden público;
 
 Es de utilidad pública la protección del patrimonio cultural en el Estado; entendiéndose por ésta el conjunto de actividades que hagan posible la investigación, registro, resguardo, conservación, restauración, recuperación, puesta en valor, promoción y difusión del mismo.
 
-*REFORMADO, P.O. 09 DE MAYO DE 2019*
-
 ###### ARTÍCULO 3º.
+
+*REFORMADO, P.O. 09 DE MAYO DE 2019*
 
 Para efectos de esta Ley se considera patrimonio cultural estatal, el conjunto de manifestaciones materiales e inmateriales generadas a través del tiempo, desde la prehistoria hasta cincuenta años antes de la fecha que transcurre al momento de su aplicación, por los diferentes grupos sociales que se han asentado en territorio del Estado y que por sus cualidades de significación social o documental, constituyen valores de identidad y autenticidad de la sociedad de donde surgen.
 
@@ -319,9 +319,9 @@ h) SECTUR.
 
 i) CEDH.
 
-*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 Los integrantes de la COTEPAC tendrán nombramiento honorífico.
 
@@ -459,41 +459,41 @@ V. Impactos positivos de la declaratoria.
 
 Además de lo anterior, los elementos previstos en el artículo 22 del Reglamento de esta Ley.
 
+###### ARTÍCULO 33.
+
 *REFORMADO, P.O. 10 DE MARZO DE 2015*
 
 *REFORMADO, P.O. 22 DE MARZO DE 2018*
-
-###### ARTÍCULO 33.
 
 Las propuestas a que se refiere el artículo anterior deberán ser presentadas ante la SECULT, misma que las turnará a la COTEPAC para su opinión correspondiente, y una vez que ésta se manifieste al respecto, la SECULT elaborará el proyecto de decreto administrativo, para someterlo a la consideración del titular del Ejecutivo del Estado.
 
+###### ARTÍCULO 34.
+
 *REFORMADO, P.O. 10 DE MARZO DE 2015*
 
 *REFORMADO, P.O. 22 DE MARZO DE 2018*
-
-###### ARTÍCULO 34.
 
 El titular del Ejecutivo Estatal tiene la facultad para decretar declaratorias de patrimonio cultural, sobre los bienes contemplados en el artículo 7º de esta Ley; y sólo el Ejecutivo tendrá la facultad de revocarlas.
 
+###### ARTÍCULO 35.
+
 *REFORMADO, P.O. 10 DE MARZO DE 2015*
 
 *REFORMADO, P.O. 22 DE MARZO DE 2018*
-
-###### ARTÍCULO 35.
 
 El titular del Ejecutivo del Estado, mediante decreto, administrativo expedirá la declaratoria correspondiente, que deberá publicarse en el Periódico Oficial del Estado; asimismo, lo notificará en forma personal al interesado o solicitante; a los organismos responsables de su cuidado; y a los posibles afectados que tengan interés jurídico. En caso de ignorarse nombre o domicilio de éstos últimos, surtirá efectos de notificación personal la citada publicación oficial.
 
+###### ARTÍCULO 36.
+
 *REFORMADO, P.O. 10 DE MARZO DE 2015*
 
 *REFORMADO, P.O. 22 DE MARZO DE 2018*
 
-###### ARTÍCULO 36.
-
 En el decreto administrativo se ordenará la inscripción de la declaratoria en el Registro Estatal del Patrimonio Cultural, a cargo de la SECULT y, en su caso, indicarse su asociación con el bien inmueble a que pertenecen o pertenecieron.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
 
 La SECULT deberá solicitar al Director del Registro Público de la Propiedad, la inscripción de las declaratorias que se refieren a bienes inmuebles en la sección correspondiente; procediendo el registrador a realizar la anotación marginal en el libro de bienes inmuebles, a fin de destacar que el mismo está protegido por la presente Ley. Dicha anotación no implica que se afecten o transgredan los derechos de propiedad.
 
@@ -501,9 +501,9 @@ La SECULT deberá solicitar al Director del Registro Público de la Propiedad, l
 
 La revocación de las declaratorias se emitirá cuando el bien de que se trate deje de formar parte del patrimonio cultural en el Estado, en cumplimiento a una resolución emitida por autoridad competente.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
 
 La revocación deberá ser expedida con un acto de la misma naturaleza jurídica con el que fue dictada la declaratoria, y además de publicarse en el Periódico Oficial del Estado, deberá ordenarse la cancelación de su inscripción, tanto en el Registro Estatal del Patrimonio Cultural, como en la anotación marginal en el Registro Público de la Propiedad, en su caso.
 
@@ -515,9 +515,9 @@ La revocación deberá ser expedida con un acto de la misma naturaleza jurídica
 
 Del Patrimonio Cultural Material
 
-*REFORMADO, P.O. 09 DE MAYO DE 2019*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 09 DE MAYO DE 2019*
 
 Se considera patrimonio cultural material en el Estado, al conjunto de bienes materiales públicos y privados que se generan en una sociedad, en un tiempo y lugar determinados, ya sea por sus valores de documento histórico, significación social, características de expresión o simbolismo, de acuerdo a la Declaratoria Estatal o por determinación de esta Ley.
 
@@ -571,15 +571,15 @@ VII. Todos aquellos bienes culturales cuya conservación y salvaguarda represent
 
 Del Patrimonio Cultural Inmaterial
 
-*REFORMADO, P.O. 09 DE MAYO DE 2019*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 09 DE MAYO DE 2019*
 
 Se considera patrimonio cultural inmaterial, al conjunto de bienes inmateriales y bienes materiales temporales, que forman parte del quehacer cultural de una sociedad en un tiempo y espacio determinados, los cuales por sus valores de significación social, características de expresión y simbolismo constituyen elementos de identificación y conocimiento de la sociedad de la cual emanaron, de acuerdo a la Declaratoria Estatal o por determinación de esta Ley.
 
-*REFORMADO, P.O. 09 DE MAYO DE 2019*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 09 DE MAYO DE 2019*
 
 Por determinación de esta Ley, el patrimonio cultural inmaterial en el Estado se integra por:
 
@@ -667,9 +667,9 @@ Los bienes del patrimonio cultural en el Estado no podrán alterarse en sus cara
 
 Las autoridades estatales y municipales podrán realizar las obras o adquisiciones que consideren necesarias, para la protección conservación y salvaguarda de los bienes que integran el patrimonio cultural en el Estado, previa autorización, asesoría y supervisión de las instancias competentes, de acuerdo a las disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2011*
 
 Cuando exista enajenación de bienes inmuebles declarados patrimonio cultural en el Estado, el Registro Público de la Propiedad tendrá la obligación de comunicar a los notarios públicos correspondientes, en la certificación sobre la existencia o libertad de gravámenes que reporte el inmueble o derecho que expida, la circunstancia de que dichos bienes se encuentran protegidos por esta Ley, con el propósito de que los adquirentes estén enterados de sus obligaciones y derechos.
 
@@ -719,9 +719,9 @@ III. Los notarios públicos que intervengan con motivo de actos traslativos de d
 
 IV. Los técnicos o profesionistas autores de proyectos, directores de obras o actuaciones, que contribuyan por negligencia o dolo a la pérdida de bienes culturales o sus valores.
 
-*REFORMADO, P.O. 09 DE MAYO DE 2019*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 09 DE MAYO DE 2019*
 
 De conformidad con lo preceptuado en este Ordenamiento, al que por voluntad propia y sin la autorización de la autoridad competente, realice trabajos materiales por excavación, remoción o por cualquier otro medio que dañe, destruya o deteriore el patrimonio material en el Estado, la sanción pecuniaria que señala la fracción III del artículo 63 de esta Ley, se calculará de la siguiente manera:
 
@@ -741,9 +741,9 @@ III. Cuando el valor de lo dañado exceda de mil quinientas veces del valor diar
 
 Las sanciones pecuniarias previstas en el artículo anterior, se aplicarán sin perjuicio de la responsabilidad que resulte de acuerdo a la legislación penal aplicable.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2018*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2018*
 
 Para estimar la cuantía del daño a un bien cultural inmueble, se atenderá únicamente al valor intrínseco del bien dañado, pero si por alguna circunstancia no fuere estimable en dinero, o si por su naturaleza no fuese posible fijar su valor, la sanción pecuniaria será de cincuenta a tres mil días de la unidad de medida y actualización vigente.
 

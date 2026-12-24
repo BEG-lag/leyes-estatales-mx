@@ -1409,9 +1409,9 @@ Para iniciar cualquier procedimiento administrativo o jurisdiccional relativo a 
 
 La falta de garantía no impedirá la continuación del procedimiento. Solamente tendrá efectos en relación con la suspensión que se llegue a solicitar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 La autoridad jurisdiccional o administrativa que conozca de una actuación notoriamente improcedente o como táctica meramente dilatoria, podrá imponer a quien la promueva una multa administrativa de cien y hasta dos mil veces el valor diario de la Unidad de Medida y Actualización, vigente en la fecha de promoción de la actuación o su equivalente.
 

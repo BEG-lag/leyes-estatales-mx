@@ -132,9 +132,9 @@ XIII. Contar con interpretación y traducción cuando su idioma sea distinto al 
 
 XIV. Las demás que les confieran las normas jurídicas aplicables.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2021*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2021*
 
 Tratándose de niñas, niños y adolescentes migrantes no acompañados, la protección y respeto de los derechos humanos será preponderante para todas las autoridades del Estado y los Municipios.
 
@@ -146,15 +146,15 @@ La matrícula consular es un documento que reconocerán y aceptarán los órgano
 
 #### CAPÍTULO TERCERO · DE LAS POLÍTICAS PÚBLICAS PARA LOS MIGRANTES
 
-*REFORMADO, P.O. 18 DE MAYO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2021*
 
 Las políticas públicas deberán atender las materias de cultura, educación, juventud, equidad de género, salud, justicia, turismo, desarrollo económico, medio ambiente, rural y social, entre otras que los beneficien.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2021*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2021*
 
 En la generación de las políticas públicas a cargo de los órganos del Estado, conforme a sus respectivos ámbitos de competencia, se observará como criterio obligatorio el reconocer, promover y garantizar los derechos establecidos en la Legislación General, Federal, Estatal y la presente Ley, bajo los principios de universalidad, progresividad, interdependencia, indivisibilidad, igualdad y equidad de género e interés superior de la niñez, así como:
 
@@ -736,9 +736,9 @@ III. Signar las actas de las sesiones a las que asistan.
 
 #### CAPÍTULO PRIMERO · DEL BANCO DE DATOS DE MIGRANTES EN EL ESTADO DE MICHOACÁN DE OCAMPO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2021*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2021*
 
 La Secretaría integrará, organizará y operará el Banco de Datos de Migrantes del Estado de Michoacán de Ocampo, mediante un registro detallado de los migrantes y sus familias en el extranjero; para su elaboración contará con el apoyo de los órganos del Estado de Michoacán, y se coordinará con las diversas entidades de la Administración Pública Federal, Federaciones y Clubes de Migrantes y deberá contener como mínimo:
 

@@ -77,9 +77,9 @@ VIII.- Expedir constancias de aportación deducibles de impuestos, previa solici
 
 La Fundación tendrá las atribuciones necesarias para alcanzar su objeto y las demás que señalan las disposiciones legales o reglamentarias.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2005*
 
 La Fundación contará con un Consejo Superior que estará integrado por el titular del Poder Ejecutivo, quien lo presidirá; dos Presidentes Municipales del Estado, el Director General del Instituto, el Secretario General de Gobierno, el Secretario de Finanzas, el Secretario de Gestión e Innovación, el Secretario de Desarrollo Social, el Secretario de Planeación y Desarrollo Regional, el Secretario de Desarrollo Económico, el Director General de la Fundación, un representante del S.N.T.E., un representante de la A.E.P.F.; y, un representante de la Unión Nacional de Padres de Familia, así como miembros distinguidos del sector privado y social a invitación del titular del Ejecutivo. Por cada representante se designará a su suplente.
 

@@ -1137,9 +1137,9 @@ XII. Las demás que expresamente le confieran los ordenamientos legales o que de
 
 #### CAPÍTULO X · Del Órgano Superior de Fiscalización del Estado y la Dirección de Control y Evaluación
 
-*Reformado P.O. 8659 “M” 30-Agosto-2025*
-
 ###### Artículo 96.
+
+*Reformado P.O. 8659 “M” 30-Agosto-2025*
 
 Para el mejor ejercicio de la función de control del gasto, el Congreso se auxiliará de un órgano desconcentrado, denominado Órgano Superior de Fiscalización del Estado, dotado de autonomía técnica y de gestión para el ejercicio de sus facultades, encargado de revisar y fiscalizar las cuentas del erario estatal y municipal, de las fuentes de financiamiento contenidas en el presupuesto de egresos correspondiente, recursos federales, estatales, municipales, contrataciones, subsidios, donativos, fideicomisos, fondos, mandatos, asociaciones públicas o privadas o cualquier otra figura jurídica u otorgamiento de garantía sobre empréstito, cuya competencia, organización y atribuciones se sujetarán a la Constitución, a la Ley de Fiscalización Superior del Estado de Tabasco y demás disposiciones jurídicas aplicables.
 
@@ -1193,27 +1193,27 @@ X. En la sesión correspondiente del Congreso, se presentará al Pleno la propue
 
 XI. Aprobado el dictamen, la persona candidata cuyo nombramiento se apruebe en los términos del presente Capítulo, rendirá la protesta constitucional ante el Pleno o Comisión Permanente del Congreso en la misma sesión, o en la inmediata siguiente.
 
-*Adicionado P.O. 8667 “H” 27-Sep-2025*
-
 #### CAPÍTULO XII · De la Responsabilidad de los Titulares de los Órganos Internos de Control
 
 *Adicionado P.O. 8667 “H” 27-Sep-2025*
 
 ###### Artículo 98 Bis.
 
-El Congreso a través de la Dirección de Asuntos Jurídicos, investigará y sustanciará, los procedimientos relativos a las faltas administrativas no graves cometidas por los titulares de los Órganos Internos de Control de los organismos con autonomía reconocida en la Constitución del Estado y una vez concluido el procedimiento lo remitirá a la Junta de Coordinación Política, para que emita el acuerdo o dictamen correspondiente el cual será sometido a la consideración del Pleno.
-
 *Adicionado P.O. 8667 “H” 27-Sep-2025*
 
+El Congreso a través de la Dirección de Asuntos Jurídicos, investigará y sustanciará, los procedimientos relativos a las faltas administrativas no graves cometidas por los titulares de los Órganos Internos de Control de los organismos con autonomía reconocida en la Constitución del Estado y una vez concluido el procedimiento lo remitirá a la Junta de Coordinación Política, para que emita el acuerdo o dictamen correspondiente el cual será sometido a la consideración del Pleno.
+
 ###### Artículo 98 Ter.
+
+*Adicionado P.O. 8667 “H” 27-Sep-2025*
 
 El Congreso a través de la Dirección de Asuntos Jurídicos, será competente para investigar, sustanciar y remitir las constancias respectivas, del procedimiento instaurado con motivo de faltas administrativas graves cometidas por los titulares de los órganos internos de control de los organismos con autonomía reconocida, cuya sanción corresponde al Tribunal de Justicia Administrativa, de conformidad con lo dispuesto por la Ley General de Responsabilidades Administrativas y demás normas jurídicas aplicables.
 
 En el ejercicio de sus funciones, dicha dirección deberá garantizar la separación entre las áreas encargadas de la investigación y la de sustanciación de los procedimientos, en los términos previstos por la Ley General de Responsabilidades Administrativas.
 
-*Adicionado P.O. 8667 “H” 27-Sep-2025*
-
 ###### Artículo 98 Quáter.
+
+*Adicionado P.O. 8667 “H” 27-Sep-2025*
 
 Cualquier persona, podrá presentar denuncia en contra de los titulares de los Órganos Internos de Control de cualquiera de los organismos constitucionales autónomos, cuando se presuma que haya incurrido en algún supuesto de responsabilidad administrativa, debiendo acompañar las pruebas que la sustenten.
 

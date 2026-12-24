@@ -25,17 +25,17 @@ pending_reforms:
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 1o.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Esta Ley es de orden público y de observancia general, tiene por objeto la organización y regulación del funcionamiento del Poder Judicial del Estado, a quien corresponde interpretar y aplicar las leyes en asuntos civiles, familiares, laborales, penales del Fuero Común, y en materia de justicia para adolescentes; así como en materia federal, cuando la Constitución Política de los Estados Unidos Mexicanos y las leyes federales lo faculten, y ejercer las atribuciones de carácter administrativo.
 
 Asimismo, garantizar el derecho a una efectiva impartición de justicia en materia civil, penal, familiar, laboral y para adolescentes por medio de magistrados y jueces independientes, imparciales, especializados y profesionales.
 
-*REFORMADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 2o.
+
+*REFORMADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 El Poder Judicial del Estado se integra por el Tribunal Superior de Justicia, el Consejo de la Judicatura, el Instituto de la Defensoría Pública, los Juzgados de Primera Instancia, los Juzgados de Paz y demás órganos relativos a la Administración de Justicia que establece esta Ley.
 
@@ -163,9 +163,9 @@ VII.- Las Salas Unitarias de Justicia para Adolescentes tendrán jurisdicción y
 
 VIII.- Las Salas Penales Unitarias tendrán jurisdicción y competencia que determine el Pleno del tribunal Superior de Justicia.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 7o.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Los Jueces de Primera Instancia tienen jurisdicción y competencia en el Distrito Judicial de su adscripción y residirán en la cabecera distrital del mismo, con excepción de los jueces especializados en justicia para adolescentes, que residirán en la capital del Estado y tendrán jurisdicción y competencia en todo el territorio estatal.
 
@@ -229,9 +229,9 @@ ZARAGOZA, comprende las municipalidades de Alpoyeca, Cualác, Huamuxtitlán, y X
 
 #### CAPITULO I · DEL TRIBUNAL SUPERIOR DE JUSTICIA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 69 ALCANCE II, DE FECHA MARTES 28 DE AGOSTO DE 2018*
-
 ###### ARTICULO 9o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 69 ALCANCE II, DE FECHA MARTES 28 DE AGOSTO DE 2018*
 
 El Tribunal Superior de Justicia del Estado estará integrado, al menos, por veinticinco magistrados, incluyendo a los especializados, conforme lo determine el Pleno del Tribunal, de acuerdo con las necesidades del servicio. Funcionará en Pleno o en Salas. Uno de los magistrados será Presidente del Tribunal y no integrará Sala. Otro de los magistrados integrará el Consejo de la Judicatura sin funciones jurisdiccionales.
 
@@ -239,9 +239,9 @@ El Tribunal Superior de Justicia del Estado estará integrado, al menos, por vei
 
 (Se deroga)
 
-*ARTICULO REFORMADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 10.
+
+*ARTICULO REFORMADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 El Presidente del Tribunal Superior de Justicia será electo por el Pleno de entre sus miembros en la primera sesión del mes de noviembre cada tres años; iniciará sus funciones el día uno de diciembre del año que corresponda, previa protesta que rinda ante el Pleno del Tribunal.
 
@@ -261,9 +261,9 @@ En los días hábiles, el horario del Poder Judicial para el despacho de los asu
 
 #### CAPITULO II · DEL PLENO DEL TRIBUNAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 69 ALCANCE II, DE FECHA MARTES 28 DE AGOSTO DE 2018*
-
 ###### ARTICULO 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 69 ALCANCE II, DE FECHA MARTES 28 DE AGOSTO DE 2018*
 
 El Pleno del Tribunal estará integrado por Magistrados, para sesionar bastará con la asistencia del cincuenta por ciento más uno de ellos; sus resoluciones se tomarán por unanimidad o por mayoría de votos de los magistrados presentes, el Presidente tendrá voto de calidad en caso de empate. Los acuerdos que emita serán obligatorios.
 
@@ -423,9 +423,9 @@ XLVI.- Las demás que le confieran las Leyes”.
 
 #### CAPITULO III · DEL PRESIDENTE DEL TRIBUNAL
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Son atribuciones y obligaciones del Presidente del Tribunal:
 
@@ -485,9 +485,9 @@ XXII.- Las demás atribuciones que le confieran las leyes.
 
 La Presidencia del Tribunal, para el despacho de los asuntos de su competencia, contará con el personal a que se refiere el artículo 15 de esta Ley.
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Las faltas temporales del Presidente del Tribunal, no mayores de treinta días, serán cubiertas por el magistrado de mayor antigüedad en el Pleno. Si la falta excede de ese término, el Pleno designará un Presidente interino, de conformidad con lo dispuesto en el artículo 103.2 de la Constitución Política del Estado Libre y Soberano de Guerrero.
 
@@ -501,9 +501,9 @@ Los acuerdos del Presidente pueden reclamarse por la parte interesada ante el Tr
 
 #### CAPITULO IV · DE LAS SALAS DEL TRIBUNAL
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Las Salas colegiadas, en la primera semana del mes de diciembre de cada año, elegirán de entre sus integrantes a un Presidente, que podrá ser reelecto. Las faltas temporales de éste serán cubiertas por el magistrado integrante de la Sala que elija ésta.
 
@@ -551,9 +551,9 @@ V.- A las Salas de Justicia para Adolescentes, los jueces de la misma materia.
 
 El Pleno del Tribunal podrá modificar las anteriores adscripciones para la buena marcha de la administración de justicia. Asimismo adscribirá a los Juzgados de Paz a los de Primera Instancia.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 La Sala Civil, en los asuntos de los juzgados de su adscripción, conocerán:
 
@@ -575,9 +575,9 @@ VI.- De los asuntos de extinción de dominio; y
 
 VII.- De los demás asuntos que le encomiende el Pleno, las leyes y el Reglamento Interior del Tribunal Superior de Justicia.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Las Salas Penales, en su carácter de tribunales de alzada, en los asuntos de los Juzgados de su adscripción, conocerán:
 
@@ -601,9 +601,9 @@ V.- De los conflictos de competencia entre juzgadores de la misma materia; y
 
 VI.- De los demás asuntos que les encomiende el Pleno, las leyes y el Reglamento Interior del Tribunal Superior de Justicia.
 
-*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 26 Bis.
+
+*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 La Sala Penal Unitaria, en los asuntos de los juzgados y tribunal de su adscripción, conocerán:
 
@@ -633,9 +633,9 @@ V.- De los conflictos de competencia entre juzgadores de la misma o diferente ma
 
 VI.- De los demás asuntos que le encomiende el Pleno, las leyes y el Reglamento Interior del Tribunal Superior de Justicia.
 
-*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 27 Bis.
+
+*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Las Salas Unitarias de Justicia para Adolescentes, como tribunales de alzada, en los asuntos de los jueces de su adscripción, conocerán:
 
@@ -651,21 +651,21 @@ V.- De los conflictos de competencia entre juzgadores de la misma materia, y
 
 VI.- De los demás asuntos que prevean las leyes y el Reglamento Interior del Tribunal Superior de Justicia, o les asigne el Pleno del Tribunal.
 
-*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTICULO 28.
 
-(Se deroga)
-
 *DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
+
+(Se deroga)
 
 ###### ARTICULO 29.
 
-(Se deroga)
-
 *DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
+(Se deroga)
+
 ###### ARTICULO 30.
+
+*DEROGADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 (Se deroga)
 
@@ -673,13 +673,13 @@ VI.- De los demás asuntos que prevean las leyes y el Reglamento Interior del Tr
 
 Las Salas del Tribunal Superior de Justicia, tendrán Secretarios de Acuerdos, Secretarios de Acuerdos Auxiliares, Actuarios, Proyectistas y demás personal que sea necesario de conformidad a la capacidad presupuestal.
 
-*REFORMADA DENOMINACIÓN P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
-
 #### CAPITULO V · DE LOS JUECES
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
+*REFORMADA DENOMINACIÓN P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 ###### ARTICULO 32.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 En cada Cabecera de Distrito habrá cuando menos un Juzgado de Primera Instancia de jurisdicción mixta; excepto en aquellos en que la demanda del servicio exija el establecimiento de Juzgados por materia, que podrá ser Civil, Familiar, Penal o de justicia para adolescentes.
 
@@ -687,9 +687,9 @@ En cada Cabecera de Distrito habrá cuando menos un Juzgado de Primera Instancia
 
 Los Juzgados y Tribunales en materia penal del sistema acusatorio y los de justicia para adolescentes, así como los Tribunales Laborales tendrán la demarcación territorial que se determinen en la normatividad correspondiente.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los juzgados de primera instancia se integrarán con un juez, secretarios de acuerdos y demás personal que sea necesario para el cumplimiento de sus funciones. No obstante, los tribunales de enjuiciamiento y de justicia para adolescentes se integrarán con el número de jueces y personal especializado que se requieran de acuerdo a las necesidades del trabajo y así lo determine el Pleno del Tribunal Superior de Justicia.
 
@@ -709,9 +709,9 @@ Los Jueces de Primera Instancia, durarán en su cargo seis años contados a part
 
 Podrán ser designados nuevamente por otro período de seis años y en caso de que fueran ratificados concluído (SIC) este segundo período, solamente podrán ser privados de sus cargos en los términos del Título Décimo Tercero de la Constitución Política local.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 35.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Para ser Juez de Primera Instancia, se requiere cumplir con los mismos requisitos de los Magistrados del Tribunal Superior de Justicia, con excepción de la edad y tiempo de ejercicio de la profesión, que serán de treinta años de edad y de cinco años, al menos, en la antigüedad del título y cédula profesionales
 
@@ -749,9 +749,9 @@ Los aspirantes a ocupar el cargo, deberán someterse a examen de oposición teó
 
 Se exceptuarán del examen de oposición a quienes hayan fungido como Jueces de Primera Instancia o Magistrados del Tribunal Superior de Justicia, siempre que no exceda de seis años de la separación del cargo a la fecha en que solicita su nuevo ingreso.
 
-*ADICIONADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTÍCULO 35 Bis.
+
+*ADICIONADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Son atribuciones y facultades de los jueces, las siguientes:
 
@@ -763,9 +763,9 @@ III. Remitir periódicamente los informes de labores al Consejo de la Judicatura
 
 IV. Enviar oportunamente al archivo judicial los expedientes concluidos y cuya entrega no deba hacerse a otra dependencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 35 Ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los tribunales de enjuiciamiento estarán integrados por el número de jueces necesarios para proporcionar un servicio público, independiente, imparcial, especializado, profesional y eficiente.
 
@@ -789,9 +789,9 @@ Los jueces de control, tribunales de enjuiciamiento, y jueces de ejecución pena
 
 El Consejo de la Judicatura regulará la distribución de los asuntos entre los tribunales, por razón de la materia o territorio, para equiparar el trabajo, con el objeto de mejorar el servicio y obtener el resultado más eficiente.
 
-*ADICIONADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
-
 ###### ARTICULO 35 Quáter.
+
+*ADICIONADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 Corresponde a los jueces coordinadores:
 
@@ -867,9 +867,9 @@ XVIII.- Participar en los cursos y seminarios que se organicen para la capacitac
 
 XIX.- Las demás atribuciones que se deriven de la ley o le asigne el Pleno del Tribunal Superior de Justicia.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
-
 ###### ARTICULO 36.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 Los Jueces, protestarán ante el Presidente del Tribunal Superior de Justicia del Estado.
 
@@ -955,23 +955,23 @@ V.- De los demás asuntos que les competan de acuerdo con las leyes.
 
 Los Jueces de Primera Instancia con competencia en materia penal tendrán, a su vez, competencia para conocer de la materia de justicia para adolescentes en los términos que determine el Pleno del Tribunal Superior de Justicia del Estado conforme a sus atribuciones y siempre que cumplan con los requisitos establecidos en la Ley de la materia.
 
-*ARTICULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 40 Bis.
+
+*ARTICULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los jueces en materia penal y en materia de justicia para adolescentes podrán ser de control, de enjuiciamiento y de ejecución.
 
 En ningún caso un juez de control podrá fungir como juez o tribunal de enjuiciamiento en un mismo asunto.
 
-*ADICIONADO, P.O. No. 57, DE FECHA 19 DE JULIO DE 2011*
-
 ###### ARTICULO 40 Ter.
+
+*ADICIONADO, P.O. No. 57, DE FECHA 19 DE JULIO DE 2011*
 
 Los Jueces de Primera Instancia en materia de justicia para adolescentes conocerán de los asuntos que le consigne el Ministerio Público especializado en dicha materia y que les correspondan de acuerdo con la Ley, así como de los demás casos que esta Ley y otros ordenamientos aplicables les confieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 40 Quáter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los jueces de control dictarán las resoluciones y realizarán los actos de carácter jurisdiccional que corresponda en las etapas de investigación e intermedia o de preparación del juicio, y resolverán respecto de las solicitudes de medidas cautelares, providencias precautorias y técnicas, y de procedimientos de investigación de la autoridad que requieran control judicial, con sujeción a lo que disponga el Código Nacional de Procedimientos Penales, la Ley de Justicia para Adolescentes del Estado y demás disposiciones aplicable
 
@@ -981,9 +981,9 @@ Los tribunales de enjuiciamiento presidirán la audiencia de juicio oral y deter
 
 Los jueces de ejecución tendrán a su cargo el control y supervisión de la legalidad en la aplicación y ejecución de las sanciones y medidas impuestas conforme a las leyes respectivas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 40 Quintus.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los jueces de control tendrán las siguientes atribuciones y obligaciones:
 
@@ -1007,9 +1007,9 @@ VII.- Facilitar y autorizar, en su caso, de oficio o a solicitud de parte, la so
 
 VIII. Las demás que le otorgue la Ley.
 
-*ARTÍCULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 40 Sextus.
+
+*ARTÍCULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los tribunales de enjuiciamiento tienen las atribuciones y obligaciones siguientes:
 
@@ -1033,9 +1033,9 @@ IX.- Condenar a la reparación del daño cuando haya emitido sentencia condenato
 
 X.- Las demás que esta ley y otros ordenamientos aplicables les confieran.
 
-*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 40 Septies.
+
+*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los juzgados de ejecución penal tendrán la competencia, facultades y obligaciones que les confieren las leyes respectivas, y en especial:
 
@@ -1061,9 +1061,9 @@ X. Resolver, por vía de incidente, los reclamos que formulen los internos sobre
 
 XI. Las demás que les confieran las leyes.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 40 Octies.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Los Jueces Laborales conocerán:
 
@@ -1073,17 +1073,17 @@ II.- De los asuntos que señalen la Ley Federal del Trabajo y otras disposicione
 
 III.- De las demás cuestiones que les encomienden esta Ley y otros preceptos normativos.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 41.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Todos los Juzgados en Materia Penal y de justicia para adolescentes realizarán guardias en días inhábiles.
 
 Cuando en una Cabecera de Distrito Judicial funcionen dos o más Juzgados en materia Penal o de justicia para adolescentes, todos realizarán guardias en días inhábiles.
 
-*REFORMADA P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 42.
+
+*REFORMADA P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Los Jueces Mixtos de Primera Instancia conocerán de los mismos asuntos que, conforme a los artículos 38, 39, 40 y 40 ter de esta Ley, conozcan los Jueces de Primera Instancia en Materia Civil, Familiar y Penal y de justicia para adolescentes.
 
@@ -1093,9 +1093,9 @@ También les es aplicable lo previsto en el párrafo primero del artículo anter
 
 Cuando por excusa o recusación deje de conocer un Juez de Primera Instancia, conocerá del asunto el Juez que siga en número de igual materia y grado dentro del propio Distrito. Cuando en éste no exista un Juez de la materia que pueda conocer, o dejen de hacerlo los que existan, conocerá el Juez de otra materia que por turno designe el Presidente del Tribunal. Cuando se trate de excusa o recusación de un Juez Mixto de Primera Instancia, conocerá el Juez del mismo grado del distrito más próximo que designe el Tribunal en Pleno, prefiriéndose al del ramo al que concierne el asunto, si lo hubiere.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 44.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son atribuciones y obligaciones de los Jueces de Primera Instancia y los Jueces de Tribunales Laborales, en lo conducente, las siguientes:
 
@@ -1139,9 +1139,9 @@ XVI.- De los impedimentos, excusas y recusaciones de los Jueces de Paz; y
 
 XVII.- Las demás que les señalen las leyes, el Reglamento Interior del Tribunal Superior de Justicia y las que les confiera el Tribunal en Pleno.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 45.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Los Jueces de Primera Instancia, actuarán con Secretarios de Acuerdos y a falta de éstos, con testigos de asistencia, que al igual que aquéllos, tendrán fe pública, salvo en los casos en que por disposición de Ley, los jueces sean fedatarios de sus propios actos.
 
@@ -1211,9 +1211,9 @@ Los Jueces de Paz actuarán con Secretarios de Acuerdos o testigos de asistencia
 
 Los Secretarios, tendrán fe pública en todo lo relativo al ejercicio de su cargo; igual fe tendrán los empleados que, en cada caso, autorice el Tribunal Superior de Justicia, Sala, Magistrado o Juez para desempeñar funciones secretariales.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 53.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Para ser Secretario General o Auxiliar de Acuerdos del Tribunal Superior de Justicia; se requieren los mismos requisitos que se exigen para ser Juez de Primera Instancia, excepto el examen de oposición.
 
@@ -1271,9 +1271,9 @@ IV.- Auxiliar al Secretario de Acuerdos de la Sala en sus funciones;
 
 V.- Las demás que les confiera esta Ley, el Reglamento Interior, el Pleno o el Presidente del Tribunal o los de las Salas.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 57.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Los Proyectistas tendrán a su cargo la elaboración de los proyectos que les encomienden los Magistrados o Jueces de su adscripción. Los Secretarios de Estudio elaborarán los proyector que les encomienden los jueces de Tribunales Laborales
 
@@ -1327,9 +1327,9 @@ XIV.- Las que les señale el Reglamento Interior del Tribunal Superior de Justic
 
 El Pleno del Tribunal Superior de Justicia podrá autorizar, en casos justificados, al Secretario de acuerdos, encargado del despacho, en cualquier materia, para que emita sentencia definitiva.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 59 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son atribuciones y obligaciones de los Secretarios Instructores de los Tribunales Laborales, las siguientes:
 
@@ -1371,15 +1371,15 @@ XVIII.- Disponer la tramitación inmediata del escrito de emplazamiento a huelga
 
 XIX.- Las demás que le confiera esta Ley, la Ley Federal del Trabajo, los acuerdos emitidos por el Pleno del Consejo de la Judicatura, las que le asigne el Juez y demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 59 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Los Secretarios Auxiliares de los Tribunales Laborales apoyarán a los Secretarios Instructores en el cumplimiento de su función.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 60.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son obligaciones y atribuciones de los Secretarios Actuarios de los Juzgados Civiles, Familiares y Laborales, las siguientes:
 
@@ -1405,9 +1405,9 @@ Los Secretarios y demás empleados de la Administración de Justicia del Estado,
 
 Los Secretarios, Proyectistas, Actuarios y demás empleados del Poder Judicial, en bien de la Administración de Justicia, tienen la obligación de asistir a sus labores en horas del despacho y también en las extraordinarias cuando la función lo requiera, desempeñando las mismas con eficacia conforme a las órdenes que reciban.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 64.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 En aquellos Distritos Judiciales en los que se establezcan dos o más Juzgados Civiles, Familiares Laborales o Penales, funcionará previo acuerdo del Consejo de la Judicatura, una Oficialía de Partes Común, la cual recibirá y turnará alternativamente y por riguroso orden numérico al Juzgado que corresponda para su conocimiento y trámite respectivo los asuntos de su competencia.
 
@@ -1431,9 +1431,9 @@ IV.- El sistema salarial, y
 
 V.- Los programas para la capacitación, actualización y desarrollo de los servidores públicos del Poder Judicial.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 66.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 La carrera judicial comprende las siguientes categorías:
 
@@ -1469,17 +1469,17 @@ f).- Secretario de Acuerdos y Proyectista de Juzgado de Paz; y
 
 g).- Actuario.
 
-*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 67.
+
+*REFORMADO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Las designaciones para cubrir las plazas vacantes de Jueces de Primera Instancia, Jueces de Control, de Ejecución y de Justicia Integral para Adolescentes, Jueces de Paz, Secretarios de Acuerdos, Proyectistas y Actuarios de Primera Instancia; de Secretarios Instructores, Secretarios de Estudio, Secretarios Auxiliares de Instrucción y de Sala, y Actuarios de Tribunales Laborales, ya sean definitivas o de carácter interino, deberán realizarse en la forma y bajo las condiciones establecidas en la presente Ley y en el Reglamento correspondiente.
 
 #### CAPITULO IX · DE LOS IMPEDIMENTOS
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Los magistrados, jueces de primera instancia, jueces de control, de enjuiciamiento, de ejecución, de justicia para adolescentes, jueces de tribunales laborales y jueces de paz y los miembros del Consejo de la Judicatura, independientemente de las causas de impedimento que señalen las normas procedimentales, están impedidos para conocer de los asuntos sometidos a su consideración, por alguna de las siguientes causas:
 
@@ -1555,9 +1555,9 @@ X.- Los Coordinadores, Jefes y Subjefes de Departamento u Oficina; y
 
 XI.- En general todo aquel Servidor Público que ejecute una función de Dirección o Administración dentro del Poder Judicial.
 
-*ARTÍCULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 71.
+
+*ARTÍCULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Los magistrados del Tribunal Superior de Justicia al retirarse tendrán derecho a un haber de retiro de carácter vitalicio equivalente al cien por ciento durante los dos primeros años y al setenta por ciento durante el resto del tiempo, del ingreso mensual que corresponda a los magistrados en activo.
 
@@ -1647,9 +1647,9 @@ Los nombramientos de los Consejeros serán hechos preferentemente entre aquellas
 
 Tratándose de los Consejeros designados por el Pleno del Tribunal Superior de Justicia y por los jueces de primera instancia, deberán gozar, además, con reconocimiento en el ámbito judicial.
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 El Consejo de la Judicatura funcionará en Pleno o en comisiones y tendrá competencia para expedir por sí, o a solicitud del Pleno del Tribunal Superior de Justicia, acuerdos generales para el adecuado ejercicio de sus funciones o de la función jurisdiccional y proponer al Pleno del Tribunal citado las medidas que estime conducentes para eficientar la administración de justicia.
 
@@ -1677,9 +1677,9 @@ En todos aquellos casos en los que no sea posible la resolución de un asunto en
 
 El reglamento interior del Consejo de la Judicatura desarrollará las bases previstas en este artículo.
 
-*ADICIONADO, P.O. No. 57, DE FECHA 19 DE JULIO DE 2011*
-
 ###### ARTICULO 78 bis.
+
+*ADICIONADO, P.O. No. 57, DE FECHA 19 DE JULIO DE 2011*
 
 El Pleno del Consejo de la Judicatura se integrará con los cinco consejeros, pero bastará la presencia del presidente y dos más de sus miembros para que haya quórum para sesionar y validos los acuerdos que ahí se tomen.
 
@@ -1809,9 +1809,9 @@ III.- Conocer de los informes de actividades que realice el Instituto; y
 
 IV.- Establecer las políticas para el otorgamiento de apoyos a los servidores públicos del Poder Judicial.
 
-*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 80 Bis.
+
+*ADICIONADO P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Corresponde al Consejo de la Judicatura evaluar el desempeño de los jueces del Tribunal Superior de Justicia, para la ratificación de éstos, con base a los elementos siguientes:
 
@@ -1829,9 +1829,9 @@ La evaluación se sujetará además de los principios de legalidad y objetividad
 
 El magistrado que sea evaluado se le concederá el derecho de audiencia, a efecto de que ofrezca las pruebas documentales y demás datos que estime pertinentes
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Son Atribuciones del Presidente del Consejo de la Judicatura, las siguientes:
 
@@ -2033,21 +2033,21 @@ III.- Contar con la experiencia docente, por lo menos de tres años, a nivel de 
 
 IV.- Gozar de buena reputación.
 
-*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 91 bis.
+
+*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 El Centro Estatal de Mecanismos Alternativos de Solución de Controversias se regirá por la Ley de la materia y demás disposiciones legales aplicables.
 
-*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTICULO 91 ter.
+
+*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 El Director del Centro Estatal y demás servidores públicos del mismo, serán nombrados por el Pleno del Consejo de la Judicatura a propuesta de su presidente, quienes decidirán también sobre sus ausencias y remociones conforme a las disposiciones de esta Ley y demás ordenamientos legales aplicables.
 
-*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
-
 ###### ARTÍCULO 91 quáter.
+
+*ADICIONADO, P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011*
 
 Para ser Director del Centro Estatal de Mecanismos Alternativos de Solución de Controversias se requiere:
 
@@ -2067,13 +2067,13 @@ VII.- Haber aprobado los programas de capacitación y evolución, tanto psicomé
 
 Los responsables de los centros regionales de mecanismos alternativos de solución de controversias deberán satisfacer los mismos requisitos que se exigen para ser director, con excepción de los previstos en las fracciones III y IV de este artículo, bastando con que tengan veinticinco años de edad y práctica profesional de tres años.
 
-*REFORMADO DOMINACIÓN DEL CAPÍTULO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
-
 #### CAPÍTULO VII · DE LA UNIDAD DE ESTADÍSTICA, EVALUACIÓN, INFORMÁTICA, COMUNICACIÓN DIGITAL Y SEGUIMIENTO.
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
+*REFORMADO DOMINACIÓN DEL CAPÍTULO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
 
 ###### ARTÍCULO 92.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
 
 La Unidad de Estadística, Evaluación, Informática, Comunicación Digital y Seguimiento tendrá las siguientes atribuciones:
 
@@ -2097,9 +2097,9 @@ VIII.- Auxiliar en todas aquellas actividades de la Administración de Justicia,
 
 IX.- Colocar digital y gratuitamente los edictos y las publicaciones en la página WEB, del Tribunal Superior de Justicia que estén relacionadas con notificaciones, edictos, resoluciones, avisos u otras comunicaciones de los diversos órganos del Tribunal Superior de Justicia del Estado de Guerrero, conforme a lo que disponga la Ley. Su consulta para el público deberá ser de fácil acceso y se ordenará por rubro temático, actualizando sus contenidos de forma regular y archivando sus historiales respectivos para su consulta.
 
-*REFORMADO PRIMER PÁRRAFO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
-
 ###### ARTICULO 93.
+
+*REFORMADO PRIMER PÁRRAFO P.O. No. EDICIÓN EXTRAORDINARIA, DE FECHA JUEVES 26 DE SEPTIEMBRE DE 2019*
 
 Para ser jefe de la Unidad de Estadística, Evaluación, Informática, Comunicación Digital y Seguimiento, se requiere:
 
@@ -2221,9 +2221,9 @@ VII.- De toda visita de inspección deberá levantarse acta circunstanciada, en 
 
 El acta levantada por el visitador será entregada al Consejo de la Judicatura, a fin de que determine lo que corresponda.
 
-*ADICIONADO AL TITULO CUARTO CON SUS RESPECTIVOS ARTÍCULOS DEL 106 Bis AL ARTÍCULO 106 Nonies, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 #### CAPÍTULO XI · DEL INSTITUTO DE LA DEFENSORÍA PÚBLICA DEL ESTADO DE GUERRERO.
+
+*ADICIONADO AL TITULO CUARTO CON SUS RESPECTIVOS ARTÍCULOS DEL 106 Bis AL ARTÍCULO 106 Nonies, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 ###### ARTÍCULO 106 Bis.
 
@@ -2403,9 +2403,9 @@ El Administrador General y los Administradores de Tribunal serán considerados p
 
 #### CAPITULO I · DE LAS INASISTENCIAS Y SUPLENCIAS
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 107.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Los Magistrados del Tribunal Superior de Justicia, en los casos de recusación, impedimento, excusa legal o falta temporal por licencia, serán sustituidos de conformidad con lo estipulado por la Constitución Política Local. Las faltas de los Jueces de Primera Instancia por renuncia, término del encargo, cambio de adscripción, licencia o vacaciones, serán cubiertas por el Secretario del Juzgado que para ese efecto determine el Presidente del Tribunal y aquél tendrá todas las facultades del Titular, pero para dictar sentencia definitiva deberá ser autorizado previamente, en casos justificados, por el Pleno del Tribunal Superior de Justicia. Si la licencia dura más de treinta días se designará Juez Interino. Las faltas de los Jueces de Tribunales Laborales, generadas en los mismos supuestos que las de los Jueces de Primera Instancia, serán cubiertas por un Juez de la misma materia.
 
@@ -2523,9 +2523,9 @@ IV.- No remitir al archivo general del Tribunal, al terminar el año, los expedi
 
 Por la comisión de las faltas señaladas en este artículo, por la primera vez, se aplicará sanción de apercibimiento; por la segunda, multa hasta de cincuenta días de salario mínimo y por tercera ocasión, suspensión hasta por tres meses.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 114 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son faltas de los Secretarios Instructores de los Tribunales Laborales las siguientes:
 
@@ -2547,9 +2547,9 @@ VIII.- Incumplir las demás obligaciones que les señalen las disposiciones lega
 
 Por la comisión de las faltas señaladas en este artículo, por la primera vez, se aplicará sanción de apercibimiento; por la segunda, multa hasta de cincuenta días de salario mínimo y por tercera ocasión, suspensión hasta por tres meses.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 114 Ter.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son faltas de los Secretarios de Estudio de los Tribunales Laborales las siguientes:
 
@@ -2559,9 +2559,9 @@ II.- Descuidar la conservación de los expedientes que les hayan sido turnados; 
 
 III.- Abstenerse de dar cuenta a su superior de las faltas u omisiones que hubiesen observado en el personal a su cargo. Por la comisión de las faltas señaladas en este artículo, por la primera vez, se aplicará sanción de apercibimiento; por la segunda, multa hasta de cincuenta días de salario mínimo y por tercera ocasión, suspensión hasta por tres meses.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 114 Quater.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son faltas de los Secretarios Auxiliares de Instrucción de los Tribunales Laborales las siguientes:
 
@@ -2573,9 +2573,9 @@ III.- Abstenerse de dar cuenta a su superior de las faltas u omisiones que hubie
 
 IV.- Incumplir las demás obligaciones que les señalen las disposiciones legales aplicables. Por la comisión de las faltas señaladas en este artículo, por la primera vez, se aplicará sanción de apercibimiento; por la segunda, multa hasta de cincuenta días de salario mínimo y por tercera ocasión, suspensión hasta por tres meses.
 
-*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 114 Quinquies.
+
+*ADICIONADO, P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 Son faltas de los Secretarios Auxiliares de Sala de los Tribunales Laborales las siguientes:
 
@@ -2589,9 +2589,9 @@ IV.- Abstenerse de dar cuenta a su superior de las faltas u omisiones que hubies
 
 V.- Incumplir las demás obligaciones que les señalen las disposiciones legales aplicables. Por la comisión de las faltas señaladas en este artículo, por la primera vez, se aplicará sanción de apercibimiento; por la segunda, multa hasta de cincuenta días de salario mínimo y por tercera ocasión, suspensión hasta por tres meses.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTICULO 115.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 También se consideran faltas de los Secretarios Actuarios de las Salas, de los Juzgados y de los Tribunales Laborales, y de los Secretarios de Acuerdos de los Ramos Civil y Familiar, cuando realicen funciones de Actuario, las siguientes:
 
@@ -2633,9 +2633,9 @@ Todas las disposiciones contenidas en este capítulo, serán aplicadas a los ser
 
 #### CAPITULO IV · DE LAS QUEJAS Y DENUNCIAS
 
-*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 Siempre que se presente una denuncia o queja en contra de algún servidor público del Poder Judicial del Estado, el Consejo de la Judicatura, en un término no mayor de treinta días hábiles, instrumentará el proceso respectivo y dictará resolución dentro del término de diez días hábiles. La queja presentada en contra de un juzgador por la omisión de un acto procesal en el proceso penal acusatorio, se tramitará y resolverá por el Consejo de la Judicatura en los términos establecidos por el Código Nacional de Procedimientos Penales.
 
@@ -2761,15 +2761,15 @@ En caso de incumplimiento a la excitativa de justicia, el servidor público se h
 
 En contra de esta resolución no procede recurso alguno.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
-
 ### TITULO SEXTO · DE LAS VISITAS A LOS JUZGADOS, CENTROS DE REINDERCIÓN SOCIAL Y CENTROS DE INTERNAMIENTO PARA ADOLESCENTES
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 #### CAPITULO UNICO · DE LAS VISITAS GENERALES, ESPECIALES Y EXTRAORDINARIAS.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022*
 
 El Consejo de la Judicatura deberá practicar por lo menos una visita general cada año a los Juzgados de Primera Instancia, Tribunales Laborales y Juzgados de Paz, de lo cual deberán rendir informe al Pleno del Tribunal Superior de Justicia del Estado.
 
@@ -2783,9 +2783,9 @@ Las visitas especiales tendrán por objeto percatarse de las irregularidades que
 
 Las visitas de que trata el artículo anterior, serán presididas por el Visitador designado y autorizadas por sus respectivos Secretarios. En caso de que el Consejo de la Judicatura estime conveniente que no asista el Secretario, el visitador que la presida, designará a los testigos de asistencia, con quienes actuará.
 
-*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
-
 ###### ARTÍCULO 143.
+
+*REFORMADO P.O. No. 57, DE FECHA MARTES 19 DE JULIO DE 2011.*
 
 Las visitas a los Centros de Reinserción Social, tendrán por objeto que los indiciados, procesados y sentenciados, manifiesten las quejas que tuvieren tanto por lo que respecta al estado de sus procesos, como al tratamiento que reciban dentro de la prisión.
 

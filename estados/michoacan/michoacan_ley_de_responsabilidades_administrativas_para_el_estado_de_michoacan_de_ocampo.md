@@ -539,15 +539,15 @@ Para efectos del artículo anterior, se considera información privilegiada la q
 
 La restricción prevista en el artículo anterior será aplicable inclusive cuando el Servidor Público se haya retirado del empleo, cargo o comisión, hasta por un plazo de un año.
 
-*REFORMADO, P.O. 7 DE JULIO DE 2020*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 7 DE JULIO DE 2020*
 
 Incurrirá en abuso de funciones el servidor público que ejerza atribuciones que no tenga conferidas o se valga de las que tenga, para realizar o inducir actos u omisiones arbitrarios, para generar un beneficio para sí o para las personas a las que se refiere la presente Ley o para causar perjuicio a alguna persona o al servicio público; así como cuando realiza por sí o a través de un tercero, alguna de las conductas descritas en el artículo 9 Bis de la Ley por una Vida Libre de Violencia para las Mujeres en el Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2021*
-
 ###### Artículo 57 bis.
+
+*ADICIONADO, P.O. 25 DE ENERO DE 2021*
 
 Al servidor público que incurra en filtrar, revelar o trasmitir audios, videos, fotografías o imágenes a cualquier persona que no tenga derecho a conocer o participar en la investigación administrativa, será responsable de los daños que ello ocasione al Estado o a particulares, con independencia del delito que con ello comete
 
@@ -1257,9 +1257,9 @@ Las preguntas que se formulen a los testigos, así como sus correspondientes res
 
 Los testigos podrán ser tachados por las partes en la vía incidental en los términos previstos en esta Ley.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 Son pruebas documentales todas aquellas en las que conste información de manera escrita, visual o auditiva, sin importar el material, formato o dispositivo en la que esté plasmada o consignada. La Autoridad Resolutora del asunto podrá solicitar a las partes que aporten los instrumentos tecnológicos necesarios para la apreciación de los documentos ofrecidos cuando éstos no estén a su disposición. En caso de que las partes no cuenten con tales instrumentos, dicha autoridad podrá solicitar la colaboración de la Fiscalía General del Estado, o bien, de las instituciones públicas de educación superior, para que le permitan el acceso al instrumental tecnológico necesario para la apreciación de las pruebas documentales.
 
@@ -1291,9 +1291,9 @@ III. Los documentos cuya letra, firma o huella digital haya sido declarada en la
 
 IV. Las letras, firmas o huellas digitales que hayan sido puestas en presencia de la Autoridad Resolutora en actuaciones propias del procedimiento de responsabilidad, por la parte cuya firma, letra o huella digital se trate de comprobar.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Autoridad Substanciadora o Resolutora podrá solicitar la colaboración de la Fiscalía General del Estado, para determinar la autenticidad de cualquier documento que sea cuestionado por las partes.
 
@@ -1345,9 +1345,9 @@ Presentados los dictámenes por parte de los peritos, la Autoridad Resolutora co
 
 Las partes absolverán los costos de los honorarios de los peritos que ofrezcan.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 176.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 De considerarlo pertinente, la Autoridad Resolutora del asunto podrá solicitar la colaboración de la Fiscalía General del Estado, o bien, de instituciones públicas de educación superior, para que, a través de peritos en la ciencia, arte, técnica, industria, oficio o profesión adscritos a tales instituciones, emitan su dictamen sobre aquellas cuestiones o puntos controvertidos por las partes en el desahogo de la prueba pericial, o sobre aquellos aspectos que estime necesarios para el esclarecimiento de los hechos.
 

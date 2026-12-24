@@ -17,9 +17,9 @@ congress_last_reform: '2026-11-20'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO P.O. DEL EDO. EL 25 DE MARZO DE 2026*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO P.O. DEL EDO. EL 25 DE MARZO DE 2026*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de San Luis Potosí. Tiene por objeto promover y fomentar el desarrollo económico sustentable; incrementar la competitividad; estimular y retener la inversión local, nacional y extranjera; así como conservar y aumentar el empleo; y la implementación e innovación tecnológica, garantizando en todo momento la igualdad sustantiva entre hombres y mujeres.
 
@@ -169,11 +169,11 @@ La Secretaría, en coordinación con las secretarías de, Desarrollo Urbano, Viv
 
 #### CAPÍTULO II · Del Programa General de Desarrollo Económico Sustentable y la Competitividad
 
+###### ARTÍCULO 6°.
+
 *REFORMADO, P.O. 02 DE DICIEMBRE DE 2021*
 
 *REFORMADO, P.O. 31 DE JULIO DE 2023*
-
-###### ARTÍCULO 6°.
 
 La política para el desarrollo económico y la competitividad del Estado, así como el Programa General de Desarrollo Económico Sustentable y la Competitividad, tendrán una visión de largo plazo, ponderando los objetivos, lineamientos y estrategias establecidos en el Plan Estatal de Desarrollo, y se constituirán dentro de las disposiciones y principios de orden ambiental, laboral, y social, así como de la Agenda para el Desarrollo Sostenible, el principio de sustentabilidad contenido en esta Ley, y los instrumentos internacionales.
 
@@ -309,17 +309,17 @@ VIII. Fomentar el apoyo económico para el emprendimiento e impulso de negocios 
 
 IX. Las demás que correspondan al Consejo Potosino de Ciencia y Tecnología, que se orienten a impulsar el desarrollo económico y elevar la competitividad del Estado.
 
-*ADICIONADO, P.O. 25 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 13 BIS.
+
+*ADICIONADO, P.O. 25 DE FEBRERO DE 2022*
 
 Los municipios, de manera gradual y en acuerdo a la medida de sus capacidades presupuestarias, proveerán conexión de internet gratuita en las plazas públicas de su demarcación. La infraestructura utilizada para dicho acceso, se deberá usar también para favorecer el uso de internet por parte de micro, pequeñas y medianas empresas.
 
 La provisión del servicio de internet gratuito, también se podrá realizar por medio de acuerdos y convenios específicos conforme a lo establecido en la Ley de Asociaciones Público-Privadas para la prestación de Servicios del Estado y Municipio de San Luis Potosí.
 
-*ADICIONADO, P.O. 09 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 13 TER.
+
+*ADICIONADO, P.O. 09 DE SEPTIEMBRE DE 2024*
 
 La inclusión de campañas de comunicación social, propaganda electoral y propaganda política que realicen los ayuntamientos del Estado, y las personas físicas o morales que reciban o ejerzan recursos públicos o realicen actos de autoridad en el ámbito local, que proporcionen el servicio público gratuito de conexión a la red internet, deberán apegarse a lo establecido en la Ley de Comunicación Social para el Estado y Municipios de San Luis Potosí, y a lo dispuesto en la Ley Electoral del Estado de San Luis Potosí, así como a las demás legislaciones estatales aplicables.
 
@@ -329,9 +329,9 @@ La inclusión de campañas de comunicación social, propaganda electoral y propa
 
 El Consejo es el órgano permanente de consulta, análisis, asesoría, opinión y proposición de, prioridades en la política económica, y otorgamiento de estímulos e incentivos para el desarrollo económico en el Estado.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2022*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2022*
 
 El Consejo estará integrado de manera honorífica y permanente por las siguientes personas:
 
@@ -431,9 +431,9 @@ El Consejo sesionará válidamente con la concurrencia de la mayoría de sus mie
 
 #### CAPÍTULO V · De los Consejos Regionales para el Desarrollo Económico Sustentable y la Competitividad de los Municipios
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2019*
 
 Los consejos regionales funcionarán en las cuatro zonas que comprende el Estado: altiplano; centro; media; y huasteca; como órganos técnicos y de consulta encargados de estudiar, analizar y proponer alternativas para el desarrollo de las actividades productivas de los municipios que las integran con la prioridad de potenciar la vocación productiva de cada región.
 
@@ -653,9 +653,9 @@ XVIII. Generen nuevas fuentes de empleos bien remunerados para connacionales rep
 
 XIX. Tengan procedencia nacional o extranjera, que se encuentren establecidos en alguna Entidad federativa y pretendan transferir o crear actividades de manufactura en la entidad, y cuyo mercado primario sea un país o países distintos a la república mexicana.
 
-*ADICIONADO, P.O. 09 DE JULIO DE 2020*
-
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO, P.O. 09 DE JULIO DE 2020*
 
 Cuando los sujetos de esta Ley tengan excedentes consistentes en alimentos con motivo de sus actividades, podrán donarlos a las instituciones autorizadas para recibir donativos deducibles conforme a la ley garantizando su calidad, higiene y previo a su fecha de caducidad, a fin de ser aptos para el consumo, cumpliendo con la normatividad aplicable; además de informar a éstos las condiciones y mecanismos para su recolecta y posterior entrega.
 
@@ -817,9 +817,9 @@ Toda industria que pretenda instalarse o ampliar su planta productiva, deberá r
 
 Para que las industrias puedan instalarse en el Estado será necesario que no rebasen los límites máximos permisibles de emisiones de contaminantes a la atmósfera, y deberán contar con mecanismos adecuados para controlar sus emisiones de humos, gases, vapores, polvos, olores, ruidos, vibraciones, energía térmica y lumínica, a fin de no contaminar el medio ambiente, más allá de los niveles legalmente permisibles en el Estado.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2020*
 
 El Ejecutivo del Estado, a través de las autoridades correspondientes, realizará la reglamentación y programas específicos para la modernización de los procesos industriales, así como de las actividades humanas, con la finalidad de desarrollar la alta eficiencia sustentable, mediante la implementación de mejores prácticas a favor del ambiente y eficiencia energética, permitido con ello a la industria de la transformación ser más competitiva.
 
@@ -829,9 +829,9 @@ El Ejecutivo del Estado, a través de las autoridades correspondientes, realizar
 
 La Secretaría, con la participación del Consejo, del sector privado, y organismos empresariales, alentará una cultura exportadora que promueva los productos de calidad, así como la competitividad de empresas, mercados, servicios, regiones y sectores.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 DE DICIEMBRE 2025*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 DE DICIEMBRE 2025*
 
 La Secretaría fomentará la participación de los productos potosinos en los mercados nacionales e internacionales, mediante mecanismos de promoción, identificación de oportunidades comerciales, actividades de mercado, ferias, exposiciones y eventos especializados. Asimismo, promoverá el fortalecimiento de redes empresariales, cadenas productivas y esquemas de comercialización para los sectores prioritarios definidos en el Programa General de Desarrollo Económico Sustentable y la Competitividad.
 
@@ -879,15 +879,15 @@ La Secretaría promoverá la producción y el empleo en el Estado y sus municipi
 
 La Secretaría, en coordinación con los organismos empresariales y las entidades públicas y privadas, tales como, la Secretaría de Economía; el Comité Nacional de Productividad e Innovación Tecnológica; el Consejo Nacional de Ciencia y Tecnología, y cualquier otro organismo con el que se celebren convenios, promoverá los programas conducentes para elevar de manera permanente la competitividad de las micro pequeñas y medianas empresas del Estado.
 
-*REFORMADO P.O. DEL EDO. EL 25 DE MARZO DE 2026*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO P.O. DEL EDO. EL 25 DE MARZO DE 2026*
 
 Los apoyos a las micro, pequeñas y medianas empresas en la Entidad se otorgarán garantizando en todo momento la igualdad sustantiva entre hombres y mujeres.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2016*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2016*
 
 La Secretaría emprenderá, entre otras, las siguientes acciones:
 
@@ -1027,9 +1027,9 @@ VI. Impulsar incubadoras de empresas y formación para las mujeres emprendedoras
 
 VII. Incentivar la economía de las comunidades indígenas por medio de programas, y desarrollo de capacidades locales y regionales, así como otorgamiento de créditos.
 
-*ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### ARTÍCULO 70 BIS.
+
+*ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2020*
 
 En circunstancias que lo ameriten, y bajo la autorización del titular del Poder Ejecutivo del Estado, la Secretaría de Desarrollo Económico implementará esquemas estratégicos de apoyos para MIPYMES, que podrán incluir tanto aspectos fiscales como apoyos directos, de acuerdo con la situación, con el fin de preservar y proteger la actividad económica y las fuentes de trabajo en la Entidad; y para ello deberá establecer condiciones de accesibilidad de pago en créditos y obligaciones fiscales.
 
@@ -1105,9 +1105,9 @@ El beneficiario que haya sido sancionado no tendrá derecho, en lo sucesivo, a p
 
 #### CAPÍTULO XV · Del Recurso de Revisión
 
-*REFORMADO, P.O. 25 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 25 DE FEBRERO DE 2022*
 
 Contra los actos o resoluciones de la Secretaría procederá el recurso de revisión, en los términos establecidos en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 

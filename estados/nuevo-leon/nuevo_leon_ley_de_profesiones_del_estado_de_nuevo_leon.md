@@ -242,9 +242,9 @@ III.- Poseer título profesional legalmente expedido y registrado, con las salve
 
 IV.- Contar con la cédula para el ejercicio profesional correspondiente, sea ésta expedida por la Federación o por el Estado.
 
-*REFORMADO, P.O. 17 DE FEBRERO DE 1999*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1999*
 
 Los Extranjeros podrán ejercer en el Estado de Nuevo León las profesiones que son objeto de esta Ley, con sujeción a lo previsto en los tratados internacionales de que México sea parte y en lo que no se oponga, a la presente Ley y a la Legislación Mexicana aplicable.
 
@@ -420,31 +420,31 @@ La prestación de los servicios profesionales de índole social señalados en la
 
 El Ejecutivo del Estado, por conducto del Departamento de Profesiones, tomando en cuenta los planes formulados evaluará anualmente los programas relativos a la prestación de los servicios profesionales de índole social con la participación de los Colegios Profesionales e Instituciones universitarias o de enseñanza superior.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE FEBRERO DE 2012*
-
 #### Capítulo VIII Bis · De las Prácticas Profesionales
 
-*ADICIONADO, P.O. 22 DE FEBRERO DE 2012*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE FEBRERO DE 2012*
 
 ###### ARTÍCULO 40 Bis.
 
-Para los efectos de esta Ley, por Prácticas Profesionales se entiende la actividad de carácter temporal y formativo que realicen los estudiantes o egresados de las profesiones señaladas en el Artículo 5 de esta Ley, fuera de la Institución Educativa con el fin de desarrollar, perfeccionar y de esta forma consolidar las competencias adquiridas en el aula.
-
 *ADICIONADO, P.O. 22 DE FEBRERO DE 2012*
+
+Para los efectos de esta Ley, por Prácticas Profesionales se entiende la actividad de carácter temporal y formativo que realicen los estudiantes o egresados de las profesiones señaladas en el Artículo 5 de esta Ley, fuera de la Institución Educativa con el fin de desarrollar, perfeccionar y de esta forma consolidar las competencias adquiridas en el aula.
 
 ###### ARTÍCULO 40 Bis I.
 
-Las instituciones educativas promoverán los mecanismos necesarios con los sectores público y privado, con el fin de que sus estudiantes o egresados adquieran aptitudes, capacidades y experiencia de calidad.
-
 *ADICIONADO, P.O. 22 DE FEBRERO DE 2012*
+
+Las instituciones educativas promoverán los mecanismos necesarios con los sectores público y privado, con el fin de que sus estudiantes o egresados adquieran aptitudes, capacidades y experiencia de calidad.
 
 ###### ARTÍCULO 40 Bis II.
 
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2012*
+
 Las empresas o instituciones del sector público o privado que participen en la formación de aptitudes, capacidades y experiencia de calidad de estudiantes o egresados a través de las prácticas profesionales a que se refiere el Artículo 40 Bis de esta Ley, deberán extender al concluir el período de práctica una constancia de terminación, y que además describa las habilidades y capacidades adquiridas por el practicante durante dicho período.
 
-*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 40 Bis III.
+
+*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2024*
 
 En caso de una contingencia sanitaria, la prestación del Servicio Social y de las Prácticas Profesionales se podrá ejercer de acuerdo a los protocolos dictados por la Secretaría de Salud del Estado.
 
@@ -666,9 +666,9 @@ Para la aplicación de sanciones, el departamento de Profesiones del Estado toma
 
 Cuando a juicio del Departamento de Profesiones la falta sea leve, se amonestará al infractor y se le prevendrá con la aplicación de una multa para el caso de reincidencia.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 58o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 La comisión de las faltas a que se refiere el artículo 54 de esta Ley se sancionará, a juicio del Departamento de Profesiones, con multa entre un mínimo de cinco y un máximo de veinticinco veces el valor diario de la Unidad de Medida y Actualización.
 

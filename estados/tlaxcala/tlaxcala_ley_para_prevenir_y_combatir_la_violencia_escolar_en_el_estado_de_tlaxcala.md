@@ -83,9 +83,9 @@ Los principios rectores de esta Ley constituyen el marco conforme al cual las au
 
 #### CAPÍTULO II · CARACTERES GENERALES DE LA VIOLENCIA ESCOLAR
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 La violencia escolar es toda acción u omisión intencionadamente dañina ejercida entre miembros de la comunidad educativa y que se produce dentro de los espacios físicos que le son propios a ésta, o bien en otros espacios directamente relacionados, por tanto, puede presentarse dentro o fuera de la institución educativa.
 
@@ -105,15 +105,15 @@ V. Sexual. Acción u omisión que amenaza, pone en riesgo o lesiona la libertad,
 
 VI. Intimidación cibernética. Violencia psico-emocional implementada a partir del uso de plataformas virtuales y herramientas tecnológicas, tales como las redes sociales, correo electrónico, mensajes de texto enviados por aparatos celulares, foros, servidores que almacenan videos o fotografías, páginas de internet, teléfono y demás medios tecnológicos, incluyendo la suplantación de identidad por esa vía de comunicación, que se ejerce en forma repetitiva y hostil.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 El acoso escolar es una forma específica de la violencia escolar y que consiste en la intimidación o el maltrato entre escolares, de forma repetida y mantenida en el tiempo, con la intención de humillar y someter abusivamente a una víctima indefensa, a través de agresiones físicas, verbales, psicológicas y/o sociales.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Los rasgos que distinguen o identifican al acoso escolar son los siguientes:
 
@@ -157,15 +157,15 @@ IV. Establecer en sus reglamentos y disposiciones internas, los mecanismos adecu
 
 El personal docente, administrativo y directivos escolares de las instituciones educativas dependientes del Estado de Tlaxcala, que tengan conocimiento de casos de violencia en cualquiera de las manifestaciones definidas en esta Ley o de la comisión de algún delito en agravio de los estudiantes, lo comunicarán de inmediato y, en su caso, presentarán la denuncia correspondiente, ante la autoridad competente e informarán a los padres de familia o a quien ejerza la representación legal de los estudiantes involucrados.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 9 BIS.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 Toda denuncia deberá ser atendida y se formulará por la autoridad escolar correspondiente, a solicitud del estudiante o estudiantes afectados, y, en su caso, por el conocimiento de hechos de violencia en agravio de algún estudiante.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 9 TER.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 La denuncia deberá contener la información siguiente:
 
@@ -391,9 +391,9 @@ VIII. Realizar estudios estadísticos e investigaciones referentes al acceso a l
 
 IX. Las demás que se señalen en esta Ley y en otros ordenamientos legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Corresponde a la Procuraduría para la Protección de Niñas, Niños y Adolescentes:
 
@@ -541,13 +541,13 @@ IV. Las demás atribuciones que conforme a esta Ley y otras disposiciones aplica
 
 ### TÍTULO TERCERO · DE LA COORDINACIÓN INTERINSTITUCIONAL
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE DICIEMBRE DE 2016*
-
 #### CAPÍTULO I · DEL GRUPO INTERINSTITUCIONAL PARA LA PREVENCIÓN Y EL COMBATE DE LA VIOLENCIA ESCOLAR
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE DICIEMBRE DE 2016*
 
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 El grupo interinstitucional para la prevención y el combate de la violencia escolar, es el órgano especializado de consulta, análisis, asesoría, seguimiento, evaluación y de coordinación, en la ejecución de las políticas, planes y acciones en materia de prevención y combate a la violencia escolar.
 
@@ -569,9 +569,9 @@ VII. Sistema para el Desarrollo Integral de la Familia del Estado de Tlaxcala.
 
 La designación del representante se hará por el titular de cada dependencia.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 El grupo interinstitucional para la prevención y el combate de la violencia escolar estará coordinado por el representante de la Secretaría de Educación Pública y será el encargado de realizar las acciones siguientes:
 
@@ -617,15 +617,15 @@ XIV. Las previstas en el artículo 60 de la Ley de los Derechos de Niñas, Niño
 
 El Programa para Prevenir y Combatir la Violencia Escolar será el resultado de la política pública instrumentada por el Estado, que tiene por objeto establecer los mecanismos, estrategias, lineamientos y acciones necesarias para garantizar de manera eficaz y oportuna un ambiente de igualdad y libre de violencia en el entorno escolar.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Para el diseño de este programa, la Secretaría de Educación Pública procurará la participación de los diversos sectores de la sociedad, sin perjuicio de la intervención del grupo interinstitucional para la prevención y el combate de la violencia escolar.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 La ejecución del programa corresponderá a la Secretaría de Educación Pública; sin embargo, los integrantes de grupo interinstitucional para la prevención y el combate de la violencia escolar, deberán participar de igual forma en su ejecución desde el ámbito de sus atribuciones.
 
@@ -655,9 +655,9 @@ IX. Las demás acciones que el grupo interinstitucional para la prevención y el
 
 ### TÍTULO CUARTO · DE LA PREVENCIÓN DE LA VIOLENCIA ESCOLAR
 
-*REFORMADA SU DENOMINACIÓN P.O. 12 DE DICIEMBRE DE 2023*
-
 #### CAPÍTULO I · DE LA CONCEPCIÓN Y OBJETO DE LA PREVENCIÓN
+
+*REFORMADA SU DENOMINACIÓN P.O. 12 DE DICIEMBRE DE 2023*
 
 DE LA VIOLENCIA ESCOLAR
 
@@ -691,39 +691,39 @@ VII. Promover la comunicación entre estudiantes, autoridades escolares, persona
 
 VIII. Dar a conocer a todos los involucrados las conductas que implican violencia escolar, las causas de su origen y consecuencias.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 #### CAPÍTULO II · DE LA CAPACITACIÓN
 
 *ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 ###### ARTÍCULO 39 BIS.
 
-En las instituciones educativas, se implementarán las acciones necesarias para realizar la capacitación del personal directivo, académico, docente y administrativo de las instituciones educativas, tanto públicas como privadas, conforme a lo previsto en el Programa para Prevenir, Combatir y Erradicar la Violencia Escolar.
-
 *ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
+En las instituciones educativas, se implementarán las acciones necesarias para realizar la capacitación del personal directivo, académico, docente y administrativo de las instituciones educativas, tanto públicas como privadas, conforme a lo previsto en el Programa para Prevenir, Combatir y Erradicar la Violencia Escolar.
+
 ###### ARTÍCULO 39 TER.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 En las instituciones educativas se realizarán los talleres de capacitación al personal directivo y docente, administrativo y de apoyo que estimen pertinentes de conformidad a la suficiencia presupuestal que se haya asignado, para la prevención y atención del acoso y violencia escolar, conforme a
 
 protocolos definidos, concretos y ejecutables que al efecto establezca el Programa para Prevenir, Combatir y Erradicar la Violencia Escolar.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 QUÁTER.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 Los directivos de las instituciones educativas informarán a la Secretaría de Educación Pública del Estado, respecto a la realización de los talleres, anexando el temario desarrollado, así como la lista de asistentes.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 QUINQUIES.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 La Secretaría de Educación Pública del Estado supervisará que los talleres se realicen con los estándares de calidad, la metodología y herramientas pedagógicas apropiadas.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 SEXIES.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 Cada plantel de las instituciones educativas, con la participación de personas profesionales de la psicología y el trabajo social, deberá:
 
@@ -737,25 +737,25 @@ IV. Realizar una evaluación de la capacitación proporcionada, así como de los
 
 Las instituciones educativas deberán, en su caso, detectar las deficiencias y, a partir de éstas, redefinir las estrategias y elaborar el programa específico de capacitaciones, en materia de prevención y combate al acoso y la violencia escolar, para el lapso lectivo siguiente, tendiente a continuar la actividad de formación integral de los alumnos, con base en el respeto irrestricto a los derechos humanos.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 SEPTIES.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 El programa de capacitación específico de cada institución educativa, establecerá, como mínimo, un taller o actividad académica semestral para los estudiantes, y a cargo de personas profesionales de la psicología, la pedagogía u otra profesión idónea, acorde a la temática.
 
 Asimismo, en ese programa se preverá, por lo menos, un taller semestral, dirigido a las madres y padres de familia o tutores, también a cargo de personas profesionales en la materia.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 OCTIES.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 Al inicio de cada ciclo escolar, semestre o periodo lectivo, los directivos de los planteles de las instituciones educativas presentarán, ante la Secretaría de Educación Pública del Estado, su programa de capacitación específico.
 
 La Secretaría de Educación Pública del Estado verificará que los programas específicos de capacitación de los planteles educativos sean acordes al Programa para Prevenir, Combatir y Erradicar la Violencia Escolar.
 
-*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 39 NONIES.
+
+*ADICIONADO P.O. 12 DE DICIEMBRE DE 2023*
 
 Las personas profesionales de la psicología, pedagogía, trabajo social y de cualquier otra materia que se requiera su intervención para la realización de las actividades indicadas en este Capítulo, podrán estar formalmente adscritas al plantel o institución educativa de que se trate u obtenerse la prestación de sus servicios mediante el apoyo que al respecto brinden las entidades de los gobiernos Estatal o Municipal que cuenten con ellas.
 

@@ -20,9 +20,9 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 #### Capítulo Único
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Esta ley tiene por objeto regular la organización y funcionamiento del Poder Judicial del Estado. Los órganos jurisdiccionales de dicha administración conocerán de asuntos civiles, extinción de dominio, mercantiles en jurisdicción concurrente, familiares, laborales, penales, de justicia integral para adolescentes del fuero común y, en su caso, de los acuerdos reparatorios o convenios que resulten de los mecanismos alternativos de solución de controversias, promoviendo su uso de acuerdo con la legislación en la materia. Conocerán de asuntos del orden federal, cuando la ley los faculte expresamente para ello.
 
@@ -566,9 +566,9 @@ El Consejo también podrá habilitar a jueces de control y tribunales de enjuici
 
 #### Capítulo Segundo · Primera Instancia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Los juzgados de Primera Instancia conocerán de todos los negocios que no sean de la competencia de los juzgados menores o comunales. El Consejo determinará las materias de que conocerá cada uno, pudiendo determinar la existencia de juzgados mixtos, de instrucción, así como jueces de oralidad en las materias civil, familiar, mercantil y laboral, cuando la carga de trabajo especializado de la materia lo requiera y lo permita el presupuesto.
 
@@ -586,9 +586,9 @@ También son jueces de primera instancia los jueces de control y tribunal de enj
 
 Son Jueces de primera instancia los jueces especializados en materia laboral.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 39 Bis.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Los jueces de oralidad en las materias civil, penal, familiar, mercantil y laboral, tendrán fe pública, en todas aquellas audiencias y diligencias orales que les corresponda presidir con motivo de sus funciones en esta modalidad.
 
@@ -678,29 +678,29 @@ III. Los demás asuntos mercantiles que determine el Consejo.
 
 Los juzgados de Primera Instancia que conozcan de la materia penal serán competentes para todos los delitos que no correspondan a los juzgados menores o comunales, así como de los recursos y demás diligencias que les encomiende la normatividad procesal penal aplicable.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Los juzgados de primera instancia especializados en materia laboral, conocerán de todos aquellos conflictos que el artículo 123, apartado A, fracción XXXI, de la Constitución Política de los Estados Unidos Mexicanos, que (sic) no tenga reservados como competencia del Poder Judicial de la Federación.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 44 Ter.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Los Juzgados de primera instancia especializados en materia laboral, se integrarán con un juez, un secretario instructor y los secretarios.
 
 Así como los empleados que estime conveniente el Consejo, conforme a la Ley Federal de Trabajo y de acuerdo a su capacidad presupuestal.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 44 Quater.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 El número de juzgados especializados en materia laboral, así como su competencia territorial, será determinada por el Consejo según la necesidad y capacidad presupuestal disponible.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 44 Quinquies.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Las Funciones del Secretario Instructor serán dentro de la fase escrita del procedimiento y hasta antes de la Audiencia Preliminar, dictando los siguientes acuerdos:
 
@@ -848,9 +848,9 @@ El Relator del tribunal de juicio oral será asignado de entre los tres jueces q
 
 En cada región judicial habrá el número de jueces de ejecución que determine el Consejo, acorde a su presupuesto.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Al Juez de ejecución le corresponde vigilar y garantizar jurisdiccionalmente el estricto cumplimiento de las normas que regulan la ejecución de las penas y medidas de seguridad en materia penal tanto de adultos como de adolescentes.
 
@@ -886,9 +886,9 @@ XI. Las demás que les encomienden las disposiciones normativas aplicables.
 
 Para los efectos de este artículo el Juez de ejecución podrá solicitar la colaboración necesaria de cualquier autoridad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MAYO DE 2017*
 
 La administración de los juzgados y tribunales de enjuiciamiento en materia penal tanto de adultos como de adolescentes, así como de ejecución de sanciones, estará a cargo de la Dirección de Gestión del Sistema de Justicia Penal Acusatorio y Oral, cuya función esencial será planificar, organizar, implementar, controlar y dirigir un equipo multidisciplinario de gestión que permita desarrollar con efectividad en todo el territorio del Estado, el sistema de justicia de que se trate, la cual tendrá las atribuciones siguientes:
 
@@ -934,9 +934,9 @@ El Juez, en caso de retiro forzoso, tendrá derecho al haber por retiro señalad
 
 #### Capítulo Tercero · Juzgados Especializados en Justicia Penal para Adolescentes
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 La justicia especializada para adolescentes contará con:
 
@@ -950,9 +950,9 @@ Tendrán la competencia que señala la Ley Nacional del Sistema Integral de Just
 
 Su número, denominaciones y circunscripciones territoriales las determinará el Consejo, acorde a las posibilidades presupuestales.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Las funciones para los jueces de control y Tribunal de enjuiciamiento unitario, serán las mismas que las establecidas para el sistema penal acusatorio y oral, establecidas en los artículos 47 y 48 de esta misma Ley, aplicando las reglas especiales para adolescentes que marca la Ley de la materia.
 
@@ -960,21 +960,21 @@ Las funciones para los jueces de control y Tribunal de enjuiciamiento unitario, 
 
 (DEROGADO, P.O. 4 DE MAYO DE 2017)
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Remitir los registros de las causas penales, de las sentencias no impugnadas, a la Comisión de Vigilancia y Disciplina del Consejo del Poder Judicial, para que conozca de los mismos respecto de la responsabilidad oficial.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Los jueces de control y de Tribunal de enjuiciamiento en justicia penal para adolescentes deberán cumplir con requisitos suficientes de especialización en la materia, conforme a los criterios de formación que establezca el Consejo, además de los señalados por la Constitución y esta Ley.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Los jueces de control y de Tribunal de enjuiciamiento en justicia penal para adolescentes deberán someterse para su ingreso a concurso de oposición de conformidad con lo establecido en esta ley y el reglamento específico, durarán en su encargo tres años y solo podrán ser removidos en los términos de la normatividad aplicable.
 
@@ -1190,9 +1190,9 @@ El Centro Estatal de Justicia Alternativa prestará sus servicios conforme a sus
 
 #### Capítulo Primero · Disposiciones Generales
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 La administración, vigilancia y disciplina del Poder Judicial, está a cargo del Consejo, en los términos que establece la Constitución y esta Ley. El Consejo posee autonomía técnica y de gestión. El control sobre la fiscalización de los ingresos y egresos estará a cargo de la Contraloría Interna.
 
@@ -1244,9 +1244,9 @@ Concluidos los procedimientos de elección o designación se notificará al Cong
 
 #### Capítulo Segundo · Atribuciones del Consejo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 90.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
 
 Son atribuciones del Consejo
 
@@ -1456,9 +1456,9 @@ Las visitas de inspección ordinarias, se realizarán por lo menos una vez al a�
 
 Corresponde a la Comisión de Vigilancia, por conducto de su Presidente, formular y proponer al Consejo los criterios generales de evaluación periódica de los juicios iniciados, en trámite y concluidos dentro del Poder Judicial, basados por lo menos en los criterios de rendimiento, eficiencia, eficacia y profesionalismo; asimismo, deberá llevar el control de las evaluaciones y verificar la autenticidad de los datos que se proporcionen en los informes estadísticos correspondientes.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2017*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2017*
 
 Los jueces de primera instancia del sistema tradicional, enviarán oportunamente a la Comisión de Vigilancia y Disciplina, para los efectos de la responsabilidad oficial, los procesos penales concluidos por resolución que no haya sido recurrida.
 
@@ -1554,17 +1554,17 @@ La organización y funcionamiento del Archivo Histórico dependerá del Institut
 
 #### Capítulo Segundo · Contraloría Interna
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Para auxiliarse en las funciones de control administrativo, el Consejo contará con una Contraloría Interna que tendrá a su cargo la vigilancia control y evaluación administrativa del Poder Judicial. Igualmente llevará el registro y seguimiento de la situación patrimonial de los servidores públicos del Poder Judicial. Corresponde a la Contraloría vigilar que la administración del presupuesto del Poder Judicial sea eficaz, honesta y ajustada a la normatividad aplicable, informando del resultado de las auditorías y revisiones que practique al Consejo.
 
 El Reglamento Interior determinará los procedimientos y demás atribuciones que le correspondan al Órgano Interno de Control.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
 
 La Contraloría Interna coadyuvará con la Comisión de Vigilancia y Disciplina. El Contralor será designado por el Pleno del Consejo y ratificado por el Congreso con el voto de las dos terceras partes de los diputados presentes, durará en su encargo cinco años y no podrá ser reelecto, será removido en los términos y por las causas previstas en la Constitución y en la normatividad de la materia, estará adscrito administrativamente a la Presidencia y tendrá las siguientes atribuciones:
 
@@ -1598,15 +1598,15 @@ IV. El Consejo garantizará que quienes califiquen el examen, no conozcan la ide
 
 V. El Consejo remitirá al Congreso la designación, acompañada del expediente debidamente foliado y pormenorizado, en el que se incluirá la documentación que acredita el cumplimiento de los requisitos constitucionales, el examen practicado y su resultado.
 
-*REFORMADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 23 DE JULIO DE 2018*
 
 Cuando derivado del ejercicio de las funciones de la Contraloría Interna, se presuma la existencia de responsabilidad, será sancionado de conformidad con la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 23 DE JULIO DE 2018*
-
 ###### Artículo 109 bis.
+
+*ADICIONADO, P.O. 23 DE JULIO DE 2018*
 
 Para ser titular del Órgano de Control se deberán cumplir los siguientes requisitos:
 
@@ -1668,9 +1668,9 @@ Esta información se regirá bajo los principios y condiciones señalados en la 
 
 El reglamento respectivo determinará la forma y términos de los registros, índices y libros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2021*
 
 Los expedientes o registros en papel depositados en el Archivo Judicial y que carezcan de valor histórico conforme a los criterios establecidos en la legislación en materia de archivos y el reglamento respectivo, por tratarse de juicios o procesos definitivamente concluidos, en materia laboral, civil, mercantil, familiar y penal, así como aquellos en que se hubiere desechado la demanda, se destruirán pasados seis meses a partir de que se haya determinado que carece de valor histórico. De esta información se mantendrá su respaldo digital.
 
@@ -1696,9 +1696,9 @@ El ingreso, permanencia y promoción de los servidores públicos del Poder Judic
 
 El ingreso y promoción para las categorías que conforman la Carrera Judicial, se realizarán invariablemente mediante concurso de oposición.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2021*
 
 La Carrera Judicial está integrada por las siguientes categorías:
 
@@ -2170,9 +2170,9 @@ Las sanciones previstas en esta ley se aplicarán con independencia de las sanci
 
 Con independencia de si la queja o denuncia da o no lugar a una sanción, la Comisión de Vigilancia y Disciplina dictará las providencias oportunas para la corrección inmediata del hecho que dio origen a la queja o denuncia.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 170.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Si el Consejo determina que la imputación fue interpuesta con dolo, se impondrá al quejoso, su representante o ambos, una multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de interponerse la queja.
 

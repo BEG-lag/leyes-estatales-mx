@@ -19,9 +19,9 @@ congress_last_reform: '2023-04-13'
 
 #### Capítulo Primero · Disposiciones Generales
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Esta Ley es de orden público y tiene por objeto regular la estructura, organización, atribuciones y funcionamiento del Poder Legislativo del Estado Libre y Soberano de Tlaxcala.
 
@@ -33,9 +33,9 @@ El Congreso del Estado expedirá los reglamentos y disposiciones complementarias
 
 Esta ley, su reglamentación, sus reformas y adiciones, no necesitarán de la sanción del Gobernador del Estado, ni podrán ser objeto de observaciones.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El cargo de Diputado local propietario o de suplente en funciones de propietario, es incompatible con cualquier otro cargo o empleo federal, estatal o municipal remunerado u honorifico, exceptuando los relacionados con la docencia e investigación científica, o de dirigencia partidista.
 
@@ -55,9 +55,9 @@ Cada Legislatura comenzará el ejercicio de su mandato a partir de la fecha en q
 
 También se comunicará al H. Congreso de la Unión, a las legislaturas de las entidades federativas, a la Asamblea Legislativa del Distrito Federal y a los ayuntamientos del Estado.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 Cada año legislativo del Congreso del Estado se contará del día treinta de agosto del año de que se trate al veintinueve de agosto del año siguiente; habrá dos periodos de sesiones ordinarias, el primero iniciará el treinta de agosto y concluirá el día quince de diciembre, ambas fechas del año de inicio, y el segundo iniciará el día quince de enero y concluirá el treinta de mayo, ambas fechas de (sic) año de conclusión.
 
@@ -69,9 +69,9 @@ I. Legislatura en Pleno, y
 
 II. Comisión Permanente.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El voto de los legisladores en Pleno, en Comisión Permanente, en comités y en comisiones ordinarias o especiales, es personal, obligatorio e indelegable y bajo ninguna circunstancia pueden abstenerse de emitirlo, ya sea en sentido afirmativo o negativo, salvo en aquellos asuntos que involucren interés personal o de sus familiares consanguíneos o por afinidad, en cuyo caso deberán excusarse previamente y por escrito fundando el motivo de su excusa para no votar. Salvo disposición prevista en esta Ley.
 
@@ -183,9 +183,9 @@ VI. Fungir como órgano de enlace para la entrega y recepción de los bienes del
 
 #### Capítulo Segundo · De la Constitución de la Legislatura
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 La comisión instaladora con vista en los resultados de calificación de la elección de diputados, citará a los electos, cuando menos con tres días de anticipación, para que de manera posterior se presenten a la sesión de instalación, la que deberá verificarse a las diecisiete horas del día veintinueve de agosto del año de la elección, con la presencia de por lo menos la mayoría simple de los diputados propietarios electos.
 
@@ -343,9 +343,9 @@ IV. Suspensión de la condición de Diputado.
 
 El Diputado contra quien se solicite la sanción disciplinaria, tendrá invariablemente el derecho de audiencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Los diputados serán apercibidos, por el Presidente de la Mesa Directiva o de la Comisión Permanente y, en su caso por el Presidente de la Junta de Coordinación y Concertación Política, según corresponda en los casos siguientes:
 
@@ -479,9 +479,9 @@ Si el delito se cometiera durante el receso o después de levantada la sesión, 
 
 #### Capítulo Primero · De la Mesa Directiva
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 La Mesa Directiva del Congreso del Estado será electa por las dos terceras partes de los integrantes de la Legislatura y estará integrada por un Presidente, el cual tendrá el carácter de Presidente del Congreso dentro y fuera del Recinto Oficial, un vicepresidente, dos secretarios y dos prosecretarios.
 
@@ -489,15 +489,15 @@ El vicepresidente y los prosecretarios suplirán las faltas o separación moment
 
 La Mesa Directiva funcionará durante todo el periodo ordinario; así como, en sesiones o periodos extraordinarios.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Los diputados que formen parte de la Junta de Coordinación y Concertación Política no formarán parte de la Mesa Directiva, salvo lo previsto en esta Ley para el Presidente de la Mesa Directiva o, en su caso, el Presidente de la Comisión Permanente.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2018*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2018*
 
 En la sesión de inicio de los periodos de sesiones, salvo al comienzo de la Legislatura, los diputados elegirán a la Mesa Directiva que funcionará, precisamente, durante el periodo de sesiones de que se trate. La elección se hará por el voto de las dos terceras partes de la Legislatura en votación por cédula.
 
@@ -613,9 +613,9 @@ XI. Las demás que les encomiende esta Ley, su Reglamento, el Presidente de la M
 
 #### Capítulo Segundo · De la Comisión Permanente
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 En los periodos de receso de la Legislatura funcionará la Comisión Permanente del Congreso del Estado, integrada por cuatro diputados en los términos siguientes: Un Presidente, que será al mismo tiempo el representante legal del Congreso, dos secretarios y un vocal.
 
@@ -623,9 +623,9 @@ En los periodos de receso de la Legislatura funcionará la Comisión Permanente 
 
 Los integrantes de la Comisión Permanente se elegirán mediante votación por cédula y por mayoría de votos.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 La Comisión Permanente se instalará el mismo día de su elección y sesionará públicamente los viernes de cada semana a las diez horas.
 
@@ -647,9 +647,9 @@ VI. Fungir como Comisión Instaladora de la legislatura que deba sucederla cuand
 
 VII. Las demás que le confiera la Constitución Política del Estado y esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Para la instalación y funcionamiento de la Comisión Permanente será necesaria la presencia de cuando menos el Presidente y dos de los integrantes.
 
@@ -667,9 +667,9 @@ El Presidente de la Comisión Permanente, en los casos que lo estime necesario, 
 
 #### Capítulo Tercero · De los Grupos Parlamentarios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 Grupo parlamentario es la forma de organización que podrán adoptar los diputados con igual filiación de partido; se integrará cuando menos con dos diputados y sólo habrá uno por cada partido político. Un solo Diputado será representante de partido. Los grupos parlamentarios tendrán idénticos derechos en forma proporcional al número de sus integrantes.
 
@@ -685,9 +685,9 @@ La Junta de Coordinación y Concertación Política, se pronunciará respecto de
 
 En el supuesto de que un Diputado se separe del grupo parlamentario del cual formaba parte, sin que con ello se deje de cumplir con el requisito numérico a que se refiere el primer párrafo de este artículo, el Diputado que se separe o el grupo parlamentario al que haya pertenecido lo hará del conocimiento a la Junta de Coordinación y Concertación Política.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2015*
 
 El voto del Diputado que deje de pertenecer a un grupo parlamentario, se le restará de la ponderación ante la Junta de Coordinación y Concertación Política a su anterior grupo, así como, ante el Comité de Administración.
 
@@ -733,9 +733,9 @@ Los coordinadores de los grupos parlamentarios realizarán las tareas de interre
 
 La Junta de Coordinación y Concertación Política es el órgano colegiado en el que se encuentra expresada la pluralidad del Poder Legislativo del Estado de Tlaxcala. A través de ella se impulsan los entendimientos y convergencias políticas con las instancias y órganos, necesarios para alcanzar acuerdos que lleven al Pleno a adoptar las decisiones que constitucional y legalmente le corresponden.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 La Junta de Coordinación y Concertación Política se integrará con los diputados coordinadores de cada uno de los grupos parlamentarios, los representantes de partido y con el Diputado que resulte electo como presidente de la misma. El Presidente de la mesa directiva y, en su caso, el de la Comisión Permanente, asistirán únicamente con voz.
 
@@ -749,27 +749,27 @@ En el caso de que ningún grupo parlamentario se encuentre en el supuesto señal
 
 En caso de no obtener la ratificación, se procederá a la elección, por mayoría simple de votos, de un Diputado de entre todos los integrantes de la Legislatura.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Las decisiones de la Junta de Coordinación y Concertación Política se tomarán por mayoría de votos de los coordinadores y representantes de partido. Para este efecto, tendrán voto ponderado en relación al número de diputados que representan. El Presidente de la Junta de Coordinación y Concertación Política ordinariamente votará y solo en casos de empate, tendrá voto de calidad.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 66 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Los coordinadores de Grupo Parlamentario y los Representantes de Partido están obligados a asistir inobjetablemente y de manera puntual a todas y cada una de las sesiones de la Junta de Coordinación y Concertación Política, salvo por causas comprobables de imposibilidad física atribuibles a su estado de salud.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 66 Ter.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Bajo ninguna circunstancia los coordinadores de Grupo Parlamentario y los Representantes de Partido podrán abstenerse de emitir su voto ponderado, ya sea en sentido a favor o en contra en todas y cada una de las decisiones que tengan que ser votadas en la Junta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE DICIEMBRE DE 2020*
 
 La Junta de Coordinación y Concertación Política se instalará a más tardar, en la segunda sesión ordinaria que celebre el Congreso del Estado al inicio de la Legislatura. Sesionará de forma presencial, o, en su caso, de forma electrónica, vía internet a través de video conferencia, cuando por caso fortuito, emergencia sanitaria, situación de emergencia o fuerza mayor, resulte imposible llevar a cabo la sesión en el Recinto Oficial, por lo menos una vez a la semana durante los periodos de sesiones y con la periodicidad que acuerde durante los recesos.
 
@@ -843,17 +843,17 @@ IV. Los asuntos que debe conocer el Congreso del Estado en materia de cuenta pú
 
 El Presidente de la Mesa Directiva y la Junta de Coordinación y Concertación Política, para elaborar el programa legislativo de cada período, promoverán en el receso inmediato anterior, las reuniones necesarias con el Ejecutivo del Estado, el Tribunal Superior de Justicia, los ayuntamientos y los titulares de los órganos públicos autónomos.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El programa legislativo se someterá a la aprobación del Pleno a más tardar en la segunda sesión ordinaria de cada período de sesiones.
 
 #### Capítulo Quinto · Del Comité de Administración
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Para la integración del Comité de Administración de la Legislatura, el Pleno la constituirá en la primera sesión ordinaria de cada año; para ello cada grupo parlamentario propondrá a un Diputado de entre ellos se elegirá un Presidente por mayoría simple de votos. Su duración será por un año.
 
@@ -891,21 +891,21 @@ XI. Las demás que le sean conferidas por esta Ley, el Pleno o la Comisión Perm
 
 Para el debido funcionamiento del Comité de Administración, contará con el Apoyo de un Secretario Técnico que cuente con título profesional legalmente expedido en alguna de las ramas de las ciencias económico-administrativas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
-
 #### Capítulo Sexto · Del Comité de Transparencia y de la Unidad de Transparencia
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
 
 ###### Artículo 75.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Pleno del Congreso del Estado, a propuesta de la Junta de Coordinación y Concertación Política, constituirá un Comité de Transparencia que será la instancia encargada de coordinar y supervisar las acciones tendientes a garantizar el acceso a la información que sea clasificada como pública.
 
 El Comité de Transparencia organizará y facilitará el acceso a la información pública a través de la Unidad de Transparencia. Para efectos del presente artículo, la Secretaría Parlamentaria del Congreso del Estado fungirá como Unidad de Transparencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Comité de Transparencia se conformará por dos diputados, uno que fungirá como Presidente y otro con carácter de vocal, así como por los titulares o encargados de los órganos técnicos y administrativos del Congreso del Estado, quienes fungirán como integrantes. Un Secretario Técnico quien auxiliará en las funciones del comité, quien deberá contar con los conocimientos profesionales en alguna de las áreas de las ciencias sociales, título y cedula Profesional legalmente expedido.
 
@@ -915,9 +915,9 @@ El Pleno del Congreso designará a un nuevo Diputado Presidente del Comité de T
 
 Este Comité durará en sus funciones durante todo el periodo que comprenda la legislatura correspondiente.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Para efectos de la organización del Comité de Transparencia por cuanto se refiere a su régimen interno, emisión y formalidades de sus convocatorias, quórum, desarrollo de sesiones, derechos de sus integrantes, votaciones, así como la substanciación de las solicitudes de información presentadas ante el Congreso del Estado y demás aspectos generales de funcionamiento, se observará lo dispuesto en su Reglamento interno.
 
@@ -939,15 +939,15 @@ En ningún caso algún Diputado podrá dejar de formar parte de las comisiones o
 
 Las comisiones, una vez integradas, llevarán a cabo su sesión de instalación. El acta correspondiente se remitirá a la Unidad de Transparencia del Congreso y se le dará la difusión correspondiente.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 78 Bis.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Cada Comisión Ordinaria contará con un Secretario Técnico nombrado por su Presidente con base a su perfil y experiencia profesional.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 Los integrantes de las comisiones podrán ser removidos por las inasistencias o cuando se estime necesario para el adecuado funcionamiento de las comisiones, por las dos terceras partes de los diputados presentes en sesión del Pleno de que se trate, podrá removerse del cargo a los integrantes de las comisiones, haciéndose el nombramiento del Diputado o diputados sustitutos, en el mismo acto, a propuesta del coordinador del Grupo Parlamentario correspondiente o de la Junta de Coordinación y Concertación Política.
 
@@ -955,9 +955,9 @@ Los integrantes de las comisiones podrán ser removidos por las inasistencias o 
 
 Para expedir los proyectos que se les requieran, las comisiones podrán convocar a los demás diputados y allegarse las opiniones de la ciudadanía en general, así como de especialistas para ilustrar su juicio. De igual manera podrán solicitar, por conducto de su Presidente, la información y las copias de documentos que obren en poder de las dependencias públicas del Gobierno del Estado y para celebrar entrevistas con los servidores públicos de los Gobiernos Federal, Estatal y Municipales.
 
-*REFORMADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Las Comisiones laborarán en la sala de Comisiones, en el cubículo del Presidente de la Comisión, dentro del Palacio Legislativo, o en un lugar distinto dentro del Estado, cuando por caso fortuito, emergencia sanitaria, situación de emergencia o fuerza mayor, resulte imposible llevar a cabo la sesión en el Recinto Oficial, o celebrar sesiones de forma electrónica, vía internet a través de videoconferencia, y expedirán sus dictámenes por escrito, en los que propondrán materialmente el contenido de la Ley, Decreto o acuerdo que deba expedirse.
 
@@ -1051,9 +1051,9 @@ XXIX. Fomento Artesanal y MIPYMES;
 
 XXX. Comisión de la Familia y su Desarrollo Integral.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 La creación de comisiones especiales se hará por el Pleno o la Comisión Permanente, cuando se estime necesario para hacerse cargo de un asunto específico. El acuerdo que las establezca señalará su objeto, el número y nombre de los diputados integrantes que las conformarán y el plazo para efectuar las tareas que se les hayan encomendado. Cumplido su objeto se extinguirán. Agotado el objeto de una Comisión Especial o al final de la Legislatura, el Presidente de la Comisión informará lo conducente al Pleno y se hará la declaración de su extinción a través de la Mesa Directiva o de la Comisión Permanente.
 
@@ -1111,9 +1111,9 @@ Inmediatamente después que el Congreso del Estado instaurado en jurado de proce
 
 La declaración de procedencia en contra de cualquier miembro de los ayuntamientos, determinará quién lo supla o, en caso de declararse desaparecido un Ayuntamiento, quienes constituyan el Consejo Municipal.
 
-*ADICIONADO CAPITULO NOVENO Y SUS ARTICULOS, P.O. 30 DE AGOSTO 2021*
-
 #### Capítulo Noveno · De la Iniciativa Preferente
+
+*ADICIONADO CAPITULO NOVENO Y SUS ARTICULOS, P.O. 30 DE AGOSTO 2021*
 
 ###### Artículo 94 Bis.
 
@@ -1197,9 +1197,9 @@ V. Contar con título y cédula profesional, que acredite la especialidad que re
 
 La Secretaría Parlamentaria se encargará de la coordinación y supervisión de los servicios parlamentarios del Congreso en las funciones relativas al protocolo, conducción de sesiones, elaboración de actas del Pleno y compilación del diario de los debates.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El titular de la Secretaría Parlamentaria debe ser licenciado en derecho o en cualquiera de las ramas de las ciencias sociales, con título profesional legalmente expedido
 
@@ -1285,15 +1285,15 @@ VII. Las demás que la Mesa Directiva, la Junta de Coordinación y Concertación
 
 #### Capítulo Cuarto · Del Instituto de Estudios Legislativos
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El Instituto de Estudios Legislativos será el órgano de consulta encargado de asesorar técnicamente a las comisiones ordinarias y especiales en la elaboración de iniciativas y dictámenes; así como la vigilancia, mantenimiento, o conservación y actualización del acervo y colecciones bibliográficas del Congreso. Asimismo deberá realizar las investigaciones necesarias en las etapas legislativas.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El titular del Instituto de Estudios Legislativos debe contar con título de licenciado en derecho.
 
@@ -1383,9 +1383,9 @@ VI. Las demás que le sean encomendadas por el Presidente del Congreso y la Junt
 
 La Dirección de Comunicación Social y Relaciones Públicas, es el órgano encargado de la difusión y comunicación de las actividades tanto al interior como al exterior del Congreso.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El titular de la Dirección de Comunicación Social y Relaciones Públicas deberá contar con título de licenciado en ciencias de la comunicación legalmente expedido.
 
@@ -1433,9 +1433,9 @@ Las relaciones laborales del Congreso con sus empleados se regirán por la Ley L
 
 Los diputados no serán sujetos a las disposiciones legales de carácter laboral.
 
-*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
-
 ###### Artículo 120.
+
+*ADICIONADO, P.O. 28 DE OCTUBRE DE 2015*
 
 El Poder Legislativo del Estado establecerá el Servicio Profesional de Carrera Legislativa bajo los principios de eficiencia, compatibilidad, mérito, capacidad, idoneidad, rectitud, probidad, constancia y profesionalismo.
 
@@ -1461,9 +1461,9 @@ V. Los programas para la capacitación, actualización y desarrollo de los servi
 
 VI. Así como todos aquellos lineamientos necesarios para su cumplimiento
 
-*ADICIONADO TITULO SÉPTIMO, CAPITULO ÚNICO Y SUS ARTÍCULOS, P.O. 30 DE AGOSTO 2021*
-
 ### TÍTULO SÉPTIMO · ÓRGANO INTERNO DE CONTROL
+
+*ADICIONADO TITULO SÉPTIMO, CAPITULO ÚNICO Y SUS ARTÍCULOS, P.O. 30 DE AGOSTO 2021*
 
 #### Capítulo Único · Disposiciones Generales
 

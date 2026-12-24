@@ -29,9 +29,9 @@ El Instituto Estatal de las Mujeres es un organismo público descentralizado de 
 
 El objeto general del Instituto es promover y fomentar las condiciones que posibiliten la no discriminación, la equidad, la igualdad de oportunidades, de trato entre los géneros, de la toma de decisiones y de los beneficios del desarrollo; el ejercicio pleno de todos los derechos de las mujeres y su participación equitativa en la vida política, económica y social del Estado.
 
-*REFORMADO, P.O. 31 DE MARZO DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 31 DE MARZO DE 2017*
 
 Esta Ley garantiza a todas las mujeres que se encuentren en el territorio del Estado de Nuevo León, sin importar origen étnico, regional-nacional, idioma, edad, discapacidad, condición social, condiciones de salud, convicciones, preferencias sexuales, estado civil, color, cultura, capacidad económica, religión, dogma o cualesquier otra, su derecho a los programas, servicios y acciones que se deriven del presente ordenamiento, bajo los principios de:
 
@@ -457,9 +457,9 @@ VI. Las demás que establezca esta Ley, otros ordenamientos legales y el Reglame
 
 ##### Sección Quinta · Del Órgano de Vigilancia y Control Interno del Instituto
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Articulo 24.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 A propuesta de la Contraloría y Transparencia Gubernamental, el Gobernador del Estado Designara y removerá a un Comisario o Comisaria quien deberá llevar a cabo las funciones de vigilancia y control interno del Instituto Estatal de las Mujeres, de conformidad con la normatividad estatal aplicable.
 
@@ -487,13 +487,13 @@ V. Las demás necesarias para el ejercicio de las anteriores, así como las que 
 
 Las facultades del Comisario o Comisaria se señalan sin perjuicio de aquellas que le correspondan a otras dependencias de la Administración Pública Estatal conforme a las leyes en vigor.
 
-*ADICIONADA, CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 10 DE MARZO DE 2021*
-
 ##### Sección Sexta
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2021*
+*ADICIONADA, CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 10 DE MARZO DE 2021*
 
 ###### Artículo 26 Bis.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2021*
 
 El Consejo de Alerta de Violencia de Género contra las Mujeres en el Sistema Estatal de Movilidad, es un órgano interinstitucional de carácter honorífico, que tendrá por objeto la elaboración de un Plan de Acción Inmediata para la Erradicación de Cualquier tipo de Violencia contra la Mujeres en el Sistema Estatal de Movilidad y se integrará por:
 
@@ -515,9 +515,9 @@ VIII. El presidente municipal de municipio no metropolitano, que integre la Junt
 
 IX. Las autoridades, instituciones, ciudadanos u Organismos de la Sociedad Civil, que considere necesarios para el cumplimiento del objeto de dicho Consejo. El número de participantes y procedimiento de selección se determinará en el Reglamento del Instituto.
 
-*ADICIONADO, P.O. 10 DE MARZO DE 2021*
-
 ###### Artículo 26 Bis 1.
+
+*ADICIONADO, P.O. 10 DE MARZO DE 2021*
 
 El Consejo de Alerta de Violencia de Género contra las Mujeres en el Sistema Estatal de Movilidad, tendrá las atribuciones siguientes:
 
@@ -577,9 +577,9 @@ La gestión del Instituto queda sometida a las reglas de contabilidad, presupues
 
 #### Capítulo V · Del Régimen Laboral
 
-*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2010*
 
 La participación de personas y de representantes de agrupaciones o asociaciones de los sectores social, privado y académico en el Consejo de Participación Ciudadana, es honorífica, por lo que no tendrán el carácter de servidores públicos. Las relaciones laborales del Organismo con el personal que tenga el carácter de servidor público, se regirán por la Ley del Servicio Civil del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 

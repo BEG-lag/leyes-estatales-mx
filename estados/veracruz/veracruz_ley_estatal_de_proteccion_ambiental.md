@@ -267,9 +267,9 @@ III.- Los que se deriven de los reglamentos municipales y demás disposiciones r
 
 Las atribuciones en materia de ordenamiento, conservación, preservación y restauración del equilibrio ecológico y protección al ambiente, serán ejercidas de manera concurrente por el Estado y los Municipios; quienes en todo caso respetarán lo dispuesto en las leyes generales y ordenamientos que de ellas se deriven y aplicarán las normas oficiales mexicanas que se expidan en la materia.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 6.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
 
 Es facultad de la persona titular del Ejecutivo Estatal ejercer, a través de la Secretaría y la Procuraduría, las atribuciones que se establecen en el presente artículo, salvo aquellas que le correspondan de manera exclusiva a su titular por disposición de esta Ley y demás ordenamientos aplicables:
 
@@ -379,9 +379,9 @@ IX. Solicitar a los municipios el inventario de áreas verdes de su competencia,
 
 X. Las demás que establezcan esta Ley y otros ordenamientos aplicables.
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Corresponde a las autoridades municipales del Estado, en el ámbito de su competencia, las siguientes atribuciones:
 
@@ -475,9 +475,9 @@ XIX. Atender los demás asuntos que esta Ley y la normatividad ambiental le conf
 
 #### CAPÍTULO III · DE LA COORDINACIÓN
 
-*REFORMADO, PRIMER PÁRRAFO; 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMER PÁRRAFO; 21 DE DICIEMBRE DE 2012*
 
 El Ejecutivo Estatal, a través de la Secretaría o de la Procuraduría, en el marco de sus respectivas atribuciones, podrá celebrar acuerdos o convenios de coordinación con la Federación, con el objeto de asumir las siguientes funciones:
 
@@ -915,9 +915,9 @@ VII.- El uso de materiales y tecnologías de construcción apropiados al medio a
 
 ##### SECCIÓN QUINTA · DE LA EVALUACIÓN DEL IMPACTO AMBIENTAL
 
-*REFORMADO, PRIMER PÁRRAFO G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 39.
+
+*REFORMADO, PRIMER PÁRRAFO G.O. 21 DE DICIEMBRE DE 2012*
 
 La evaluación del impacto ambiental es el procedimiento a través del cual la Secretaría establece y la Procuraduría controla las condiciones a que se sujetará la realización de obras y actividades públicas y privadas, que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en las disposiciones aplicables para proteger el ambiente y conservar, preservar y restaurar los ecosistemas, a fin de evitar o reducir al mínimo sus efectos negativos sobre el ambiente. Para ello, en los casos que determine el Reglamento que al efecto se expida, quienes pretendan llevar a cabo alguna de las siguientes obras o actividades requerirán previamente la autorización en materia de impacto ambiental de la Secretaría y se someterán al control de la Procuraduría:
 
@@ -997,9 +997,9 @@ V.- Medidas de prevención y mitigación para los impactos ambientales identific
 
 La autoridad podrá requerir a los interesados la presentación de información complementaria.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 41.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
 
 Para efectos del artículo 39 de esta Ley, los interesados deberán presentar a la Secretaría una manifestación de impacto ambiental, que en su caso deberá ir acompañada de un estudio de riesgo de la obra o actividad y de sus modificaciones, consistente en las medidas técnicas preventivas y correctivas para mitigar los efectos adversos al equilibrio ecológico durante su ejecución, operación normal y en caso de accidente.
 
@@ -1061,37 +1061,37 @@ V.- La Secretaría podrá revocar una autorización si se comprueba que existe i
 
 La Procuraduría, previo procedimiento respectivo, podrá sancionar en los términos del artículo 212 de esta Ley, si comprueba que existe incumplimiento de lo asentado en el estudio de impacto ambiental o de las condicionantes asentadas en la resolución o impactos ambientales no considerados y originados por el desarrollo de la actividad.
 
-*REFORMADO, G.O. 21 DE DICIEMBE DE 2012*
-
 ###### Artículo 46.
+
+*REFORMADO, G.O. 21 DE DICIEMBE DE 2012*
 
 La Procuraduría, en coordinación con el Ayuntamiento y durante la realización y operación de las obras o actividades autorizadas, vigilará el cumplimiento de las medidas de mitigación o de las condicionantes, en los términos de la resolución correspondiente.
 
 La Secretaría podrá exigir el otorgamiento de fianza que garantice el cumplimiento de las condiciones establecidas en la autorización en aquellos casos expresamente señalados en el Reglamento que al efecto se expida.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 47.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
 
 La Secretaría requerirá que las manifestaciones de impacto ambiental, presentadas para su evaluación, sean elaboradas por equipos, conformados por profesionales debidamente acreditados, de por lo menos tres disciplinas.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 48.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2010*
 
 Las personas que presten servicios de impacto ambiental serán responsables ante la Secretaría de los informes, manifestaciones de impacto ambiental y estudios de riesgo que elaboren, quienes declararán, bajo protesta de decir verdad, que en ellos se incorporan las mejores técnicas y metodologías existentes, así como la información y medidas de prevención y mitigación más efectivas.
 
 Asimismo, los informes, las manifestaciones de impacto ambiental y los estudios de riesgo podrán ser presentados por los interesados, instituciones de investigación, colegios o asociaciones profesionales, en este caso la responsabilidad respecto del contenido del documento corresponderá a quien lo suscriba.
 
-*DEROGADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 49.
+
+*DEROGADO, G.O. 22 DE FEBRERO DE 2010*
 
 Derogo.
 
-*DEROGADO, G.O. 22 DE FEBRERO DE 2010*
-
 ###### Artículo 50.
+
+*DEROGADO, G.O. 22 DE FEBRERO DE 2010*
 
 Derogo.
 
@@ -1141,9 +1141,9 @@ V.- Promoverá la creación de centros regionales de apoyo a la mediana y peque�
 
 VI.- Eximirá, en su caso, a los productores y empresas de la obligación de verificación obligatoria a que se refiere la presente Ley.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 55.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La Secretaría y la Procuraduría garantizarán el derecho a la información de los interesados, poniendo a su disposición los programas preventivos y correctivos derivados de las auditorías ambientales practicadas, en términos de lo dispuesto por el artículo anterior. En todo caso, deberán observarse las disposiciones legales relativas a la confidencialidad de la información industrial y comercial.
 
@@ -1191,9 +1191,9 @@ XII. Diseñar, editar y producir materiales de difusión, divulgación, informac
 
 XIII. Promover la coordinación entre las diferentes instancias oficiales y no gubernamentales, involucradas con el quehacer ambiental y educativo en la entidad, con la finalidad de optimizar recursos humanos, materiales y económicos, para así estar en posibilidad de lograr en un menor tiempo la concientización de la sociedad sobre los problemas ambientales y su participación en las posibles alternativas de solución.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 05 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 59.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 05 DE SEPTIEMBRE DE 2007*
 
 La Secretaría en coordinación con la Secretaría de Educación y los municipios Estado, promoverán que las Instituciones de Educación superior y los organismos dedicados a la investigación científica y tecnológica, desarrollen planes y programas en la formación de profesionales e investigadores que estudien las causas y los efectos de deterioro ambiental y sus alternativas de solución, además:
 
@@ -1431,9 +1431,9 @@ II.- Establecerán o en su caso promoverán la utilización de mecanismos para c
 
 III.- Establecerán los incentivos económicos y los estímulos fiscales para quienes destinen sus predios a acciones de preservación, conservación y restauración de los ecosistemas y su biodiversidad en términos del artículo 73 de la presente Ley.
 
-*ADICIONADA, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ##### SECCIÓN QUINTA · ÁREAS VERDES
+
+*ADICIONADA, G.O. 23 DE NOVIEMBRE DE 2017*
 
 ###### Artículo 82 Bis.
 
@@ -1457,33 +1457,33 @@ VIII. Áreas de valor ambiental; y
 
 IX. Las demás análogas.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Ter.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Corresponde a los municipios la construcción, rehabilitación, administración, preservación, protección, restauración, forestación, reforestación, fomento y vigilancia de las áreas verdes establecidas en las fracciones I a la V y a la Secretaría cuando se trate de las áreas previstas en las fracciones VI a la IX, todas del precepto anterior, siempre y cuando no estén ubicadas dentro de los límites administrativos de la zona urbana de los centros de población y poblados rurales de los municipios focalizados en suelo de conservación, mismas que se consideren competencia de los municipios, así como cuando se trate de los recursos forestales, evitando su erosión y deterioro ecológico con el fin de mejorar el ambiente y la calidad de vida de toda persona del Estado de Veracruz, de conformidad con los criterios, lineamientos y normatividad que para tal efecto expida la propia Secretaría.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Quater.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Los municipios procurarán el incremento de áreas verdes de su competencia, en proporción equilibrada con los usos de suelo distintos a áreas verdes, espacios abiertos y jardinados o en suelo de conservación existentes en su demarcación territorial, e incorporarlos a los programas municipales de desarrollo urbano.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Quinquies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Los municipios deberán garantizar un porcentaje mayor de cinco metros cuadrados de área verde por habitante, no deberán permitir por ningún motivo su disminución.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Sexies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Los municipios que no cuenten con 5 metros cuadrados de área verde por habitante deberán incrementarlo buscando alcanzar este objetivo con alternativas para la creación de nuevas áreas verdes como son: Azoteas verdes, barrancas, retiro de asfalto innecesario en explanadas, camellones, áreas verdes verticales y jardineras en calles secundarias.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Septies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Queda prohibido, en los parques y jardines, plazas jardinadas o arboladas, zonas con cualquier cubierta vegetal en la vía pública, alamedas y arboledas, jardines, barrancas, áreas de valor ambiental y áreas naturales protegidas:
 
@@ -1495,21 +1495,21 @@ III. La extracción de tierra y cubierta vegetal, así como el alambrado o cerca
 
 IV. El depósito de cascajo y de cualquier otro material proveniente de edificaciones que afecte o pueda producir afectaciones a los recursos naturales de la zona.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Octies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Las áreas verdes bajo las categorías de parques, jardines, alamedas y arboledas, áreas análogas, establecidas en los programas de desarrollo urbano, deberán conservar su extensión y en caso de modificarse para la realización de alguna obra pública deberán ser compensadas con superficies iguales o mayores a la extensión modificada en el lugar más cercano.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Nonies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 La construcción de edificaciones en las áreas verdes previstas en las fracciones VI a IX del artículo 82 Bis de la presente Ley, podrá ser autorizada o realizada por la autoridad competente, para su protección, fomento y educación ambiental, para lo cual se requerirá de la emisión de un dictamen técnico preliminar en el que se determinen las acciones y medidas que habrán de considerarse y, en su caso, ordenarse en la autorización correspondiente, a efecto de evitar que se generen afectaciones a los recursos naturales de la zona durante el desarrollo de la construcción.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Decies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 La Secretaría establecerá el inventario general de las áreas verdes del Estado de Veracruz, con la finalidad de conocerlas, protegerlas y preservarlas, así como para proponer a los municipios, según su competencia, el incremento de dichas áreas en zonas donde se requiera, el cual deberá contener, por lo menos:
 
@@ -1525,23 +1525,23 @@ V. Las demás que se establezcan en el Reglamento.
 
 Los municipios llevarán el inventario de áreas verdes de su competencia en su demarcación territorial, en los términos establecidos en el párrafo anterior, y lo harán del conocimiento de la Secretaría para su integración en el inventario general al que se refiere el presente artículo, proporcionando anualmente las actualizaciones correspondientes. Dicho inventario formará parte del Registro Estatal de Espacios Naturales Protegidos.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Undecies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Las autoridades municipales y estatales, así como las dependencias de gobierno estatal y municipal, instalarán en la medida de sus posibilidades azoteas verdes en las edificaciones de que sean propietarios.
 
 Las azoteas verdes se sujetarán a la normatividad que para tal efecto establezca la Secretaría.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Duodecies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 Todos los trabajos de mantenimiento, mejoramiento, fomento, forestación, reforestación y conservación a desarrollarse en las áreas verdes deberán sujetarse a la normatividad que establezca la Secretaría.
 
-*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 82 Terdecies.
+
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 En caso de dañar un área verde, el responsable deberá reparar los daños causados, en los siguientes términos:
 
@@ -1641,15 +1641,15 @@ Declarada un área natural protegida, solo podrá modificarse su extensión y lo
 
 ##### SECCIÓN PRIMERA · GENERALIDADES
 
-*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 95.
+
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 El Registro Estatal de Espacios Naturales Protegidos estará conformado por el Sistema Estatal de Áreas Naturales Protegidas y el Sistema Estatal de Áreas Privadas y Sociales de Conservación y el Inventario General de las Áreas Verdes del Estado.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 07 DE FEBRERO DE 2007*
-
 ###### Artículo 96.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 07 DE FEBRERO DE 2007*
 
 La Secretaría constituirá un Consejo Estatal de Espacios Naturales Protegidos, que estará integrado por representantes de la misma Secretaría y de otras dependencias y entidades de la Administración Pública Estatal, representantes de las áreas privadas y sociales de conservación, así como de instituciones académicas y centros de investigación, agrupaciones de productores y empresarios, organizaciones no gubernamentales y de otros organismos de carácter social y privado, así como personas físicas, con reconocido prestigio en la materia.
 
@@ -1847,9 +1847,9 @@ En las licencias o permisos que se expidan para la utilización del suelo, se ap
 
 #### CAPÍTULO I · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DE LA ATMÓSFERA
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 121.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La Secretaría y la Procuraduría, en el ámbito de sus respectivas competencias, promoverán la participación efectiva de la sociedad en los programas y medidas destinadas a la prevención y control de la contaminación atmosférica; y garantizarán, asimismo, el derecho a la información ambiental en materia de emisiones contaminantes de fuentes fijas y móviles, niveles y resultados de monitoreos de la calidad del aire.
 
@@ -1875,9 +1875,9 @@ La Secretaría establecerá y aplicará las medidas de prevención y control de 
 
 Por su parte, la Procuraduría hará lo propio respecto a las medidas de control y vigilancia.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 125.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 En materia de prevención de la contaminación atmosférica producida por fuentes fijas y móviles, la Secretaría ejercerá las atribuciones siguientes:
 
@@ -1909,9 +1909,9 @@ XI. Promover ante los responsables de la operación de fuentes contaminantes, la
 
 XII. Las demás que les confieran las disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 125 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 En materia de control de la contaminación atmosférica producida por fuentes fijas, la Procuraduría tendrá las facultades siguientes:
 
@@ -2029,9 +2029,9 @@ La Secretaría podrá convenir con los responsables de las fuentes fijas de comp
 
 ##### SECCIÓN II · EMISIÓN DE CONTAMINANTES GENERADOS POR FUENTES MÓVILES
 
-*REFORMADO, PRIMER PÁRRAFO; 16 DE JULIO 2014*
-
 ###### Artículo 139.
+
+*REFORMADO, PRIMER PÁRRAFO; 16 DE JULIO 2014*
 
 Los propietarios de los vehículos automotores de uso privado y de servicio público empadronados, registrados, emplacados o autorizados para circular por las autoridades correspondientes del Estado, deberán:
 
@@ -2059,9 +2059,9 @@ Las autoridades competentes podrán establecer medidas de tránsito y vialidad p
 
 Las emisiones de contaminantes generadas por fuentes móviles, que circulen en el territorio estatal, no deberán rebasar los límites máximos permisibles señalados en las Normas Oficiales Mexicanas.
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 142.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 La omisión de la verificación de las emisiones contaminantes generadas por los vehículos automotores, en términos del artículo 139 fracción IV de esta Ley, o la falta de cumplimiento de las medidas que para el control de emisiones se establezcan, será objeto de sanciones que irán de los veinte a los cincuenta días de salario mínimo general vigente en el área geográfica que corresponda, en los términos establecidos en la presente Ley, el Programa de Verificación Vehicular Obligatoria, la Ley de Tránsito y Transporte para el Estado de Veracruz de Ignacio de la Llave y su Reglamento, y las demás disposiciones jurídicas que resulten aplicables.
 
@@ -2125,9 +2125,9 @@ XV.- Realizará en coordinación con las autoridades correspondientes actos de i
 
 XVI. Se deroga.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 143 Bis.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
 
 En materia de prevención y control de la contaminación atmosférica producida por fuentes móviles dentro del territorio del Estado, la persona titular del Ejecutivo, máxima autoridad en materia ambiental, asistida por la Secretaría de Medio Ambiente, en coordinación con SEFIPLAN, establecerán, en el respectivo ámbito de sus competencias, el Programa de Verificación Vehicular Obligatoria, el cual deberá determinar, cuando menos, lo siguiente:
 
@@ -2191,9 +2191,9 @@ IX.- Formularán y aplicarán, con base en las Normas Oficiales Mexicanas y esta
 
 X.- Ejercerán las demás facultades que les confieren las disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 145 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La Procuraduría y las autoridades municipales correspondientes en materia de contaminación atmosférica, en el ámbito de sus respectivas competencias, tendrán las siguientes atribuciones:
 
@@ -2205,27 +2205,27 @@ III. Imponer las sanciones y medidas correctivas de su competencia por infraccio
 
 IV. Las demás que les confieran las disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 146.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 En el ámbito de competencia de la Secretaría y de la Procuraduría, tanto para las fuentes fijas o móviles de contaminación atmosférica, será obligatoria la verificación, de acuerdo con los criterios que así se establezcan en los programas, normas, reglamentos y disposiciones administrativas correspondientes, determinando el número de verificaciones anuales dependiendo el grado de riesgo de las actividades industriales o de servicios de que se trate, las cuales nunca podrán ser inferiores de una al año.
 
 Asimismo, la Procuraduría llevará un padrón de empresas cuyas actividades se consideren como contaminantes, a efecto de dar cumplimiento a lo previsto en el párrafo anterior.
 
-*ADICIONADO. G.O. 22 DE FEBRERO DE 2010*
-
 ### TÍTULO QUINTO · PROTECCIÓN AL AMBIENTE
+
+*ADICIONADO. G.O. 22 DE FEBRERO DE 2010*
 
 #### CAPÍTULO I · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DE LA ATMÓSFERA
 
-*REFORMADA SU DENOMINACIÓN, G.O. 16 DE JULIO DE 2014*
-
 ##### SECCIÓN III · DE LOS VERIFICENTROS
 
-*REFORMADO, G.O. 15 DE MAYO DE 2026*
+*REFORMADA SU DENOMINACIÓN, G.O. 16 DE JULIO DE 2014*
 
 ###### Artículo 146 Bis.
+
+*REFORMADO, G.O. 15 DE MAYO DE 2026*
 
 Se requiere de concesión para establecer, equipar, operar y explotar un Verificentro. Las concesiones serán otorgadas por la SEFIPLAN hasta por un plazo de veinte años y podrán ser prorrogadas hasta por un plazo similar al señalado originalmente, atendiendo al cumplimiento de las obligaciones de la concesión respectiva.
 
@@ -2277,15 +2277,15 @@ VIII. Dejar de prestar servicios de manera continua hasta por seis meses; y
 
 IX. Cualquier otra práctica que se realice con la finalidad de modificar los resultados objeto de la verificación.
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 2.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Los concesionarios de verificentros deberán otorgar una fianza, a través de institución legalmente facultada para ello, para garantizar el cumplimiento de las obligaciones y condiciones establecidas en esta Ley, su Reglamento, el Programa de Verificación Vehicular y la concesión correspondiente, así como el buen uso de la documentación que acredite la verificación de los vehículos y el pago de multas correspondientes, por el equivalente a cinco mil días de salario mínimo general vigente en el área geográfica que corresponda. Esta garantía deberá mantenerse en vigor durante todo el período de la concesión.
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 3.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Las concesiones para establecer, equipar, operar y explotar verificentros tendrán la vigencia que se indique en el título de concesión respectivo y sólo podrá darse por terminada cuando:
 
@@ -2297,9 +2297,9 @@ III. Proceda la revocación de la concesión en los términos de la presente Ley
 
 Cuando los incumplimientos que se detecten en los verificentros sean atribuibles a los proveedores de maquinaria y servicios, éstos serán responsables en términos de lo dispuesto por esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 4.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 16 DE JULIO DE 2014*
 
 Los verificentros estarán obligados a:
 
@@ -2363,9 +2363,9 @@ XV. Corroborar que el equipo y programa de cómputo que se instale para proporci
 
 Cuando los Verificentros incumplan con alguna de las normas establecidas en la presente Ley, las autoridades competentes, en el ámbito de sus respectivas materias, podrán iniciar los procedimientos administrativos que correspondan, con base en la documentación e información que proporcionen o con la que dispongan, de acuerdo a las formalidades establecidas por el Programa de Verificación Vehicular Obligatoria y el Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave. En su caso, se aplicarán las sanciones correspondientes, pudiendo derivar, de ser procedente, en la revocación de la concesión otorgada.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 5.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
 
 Por cada verificación vehicular que realicen los concesionarios, éstos expedirán a los interesados una constancia con los resultados, la cual contendrá la siguiente información:
 
@@ -2389,15 +2389,15 @@ VI. Las demás que señalen el Programa de Verificación Vehicular Obligatoria, 
 
 El original de la constancia de verificación vehicular se entregará al propietario o poseedor de la fuente emisora de contaminantes, adhiriendo inmediatamente, en caso de ser aprobatoria, el documento respectivo en un lugar visible de la propia fuente.
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 7.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Los proveedores de equipos y servicios a los concesionarios para la operación de los verificentros deberán contar con la autorización de la Secretaría.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 8.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 16 DE JULIO DE 2014*
 
 Los proveedores de equipos, programas de cómputo y servicios para la operación de verificentros de emisiones generadas por fuentes móviles están obligados a:
 
@@ -2417,9 +2417,9 @@ VI. Presentar y mantener en vigor una fianza de cinco mil días de salario míni
 
 VII. Prestar sus servicios de conformidad con los contratos autorizados por la Secretaría.
 
-*ADICIONADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 146 Bis 9.
+
+*ADICIONADO, G.O. 16 DE JULIO DE 2014*
 
 En materia de prevención y control de la contaminación atmosférica, se sancionarán las siguientes acciones u omisiones:
 
@@ -2591,13 +2591,13 @@ El Gobierno del Estado y los Ayuntamientos, se coordinarán con las autoridades 
 
 La información que se recabe deberá ser incorporada al Sistema Nacional de Información Ambiental establecido por la Federación, en los términos de los acuerdos de coordinación respectivos.
 
-*ADICIONADO, G.O. 10 DE JULIO DE 2026*
-
 #### CAPÍTULO II BIS · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL SUELO Y DE LOS ECOSISTEMAS TERRESTRES
 
 *ADICIONADO, G.O. 10 DE JULIO DE 2026*
 
 ###### Artículo 163 Bis.
+
+*ADICIONADO, G.O. 10 DE JULIO DE 2026*
 
 Para la prevención y control de la contaminación del suelo y la protección de los ecosistemas terrestres se considerarán los siguientes criterios:
 
@@ -2829,9 +2829,9 @@ IV.- Participar en la elaboración de los programas en los que se consideren acc
 
 El Gobierno del Estado promoverá la participación y corresponsabilidad de la sociedad en los procesos de formulación y aplicación de la política ambiental y sus instrumentos, en acciones de información y vigilancia, y en general, en las acciones ecológicas que emprenda.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 183.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Para los efectos del artículo anterior, la Secretaría y la Procuraduría, en el ámbito de sus respectivas atribuciones, conjunta o separadamente:
 
@@ -2859,13 +2859,13 @@ V. Impulsarán el fortalecimiento de la conciencia ecológica a través de la re
 
 VI. Propondrán a las Comisiones Municipales de Ecología mecanismos adecuados para intensificar la participación de representantes de los sectores de la sociedad, así como de organizaciones e instituciones.
 
-*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 #### CAPÍTULO II · Consejo Ciudadano para la Conservación del Medio Ambiente y el Desarrollo Sustentable
 
 *REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 ###### Artículo 184.
+
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 El Consejo Ciudadano para la Conservación del Medio Ambiente y el Desarrollo Sustentable será el órgano de decisión, consulta, asesoría, promoción y proposición de acciones de la Secretaría. Sus resoluciones estarán dirigidas al cuidado y protección del medio ambiente, así como a la procuración del desarrollo sustentable, en términos de esta Ley y demás disposiciones aplicables.
 
@@ -2889,9 +2889,9 @@ El Congreso del Estado por medio de la Comisión Permanente de Medio Ambiente, R
 
 El Consejo Ciudadano para la Conservación del Medio Ambiente y el Desarrollo Sustentable será el órgano que sesionará de manera ordinaria, por lo menos, cada tres meses y de manera extraordinaria las veces que sean necesarias para el cumplimiento de sus fines. Sus decisiones se tomarán por mayoría de votos, privilegiando en todo momento el diálogo.
 
-*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 185.
+
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 El Consejo Ciudadano para la Conservación del Medio Ambiente y el Desarrollo Sustentable tendrá las siguientes atribuciones:
 
@@ -2913,13 +2913,13 @@ VIII. Impulsar y organizar foros de consulta ciudadana para el análisis de la p
 
 IX. Fomentar la cultura de la protección al ambiente y programas de educación ambiental en el Estado.
 
-*REFORMADA SU DENOMINACIÓN, G.O. 15 DE JULIO DE 2011*
-
 #### CAPÍTULO III · DE LOS CONSEJOS MUNICIPALES DE MEDIO AMBIENTE Y DESARROLLO SUSTENTABLE
 
-*REFORMADO, G.O. 15 DE JULIO DE 2011*
+*REFORMADA SU DENOMINACIÓN, G.O. 15 DE JULIO DE 2011*
 
 ###### Artículo 186.
+
+*REFORMADO, G.O. 15 DE JULIO DE 2011*
 
 En cada municipio del Estado se integrará un Consejo Consultivo Municipal de Medio Ambiente y Desarrollo Sustentable, como órgano de consulta, asesoría, promoción y proposición de acciones, dirigidas al cuidado y protección del medio ambiente y a la procuración del desarrollo sustentable, en términos de esta Ley y demás disposiciones aplicables.
 
@@ -2951,9 +2951,9 @@ El Consejo designará de entre sus miembros a un Secretario Técnico, quien ser�
 
 El Consejo Consultivo sesionará de manera ordinaria, por lo menos, cada tres meses y de manera extraordinaria las veces que sean necesarias para el cumplimiento de sus fines. Sus decisiones se tomarán por mayoría de votos, privilegiando en todo momento el diálogo. En caso de empate, quien presida tendrá voto de calidad. El Ayuntamiento podrá emitir el reglamento interior del Consejo Consultivo.
 
-*ADICIONADO, G.O. 16 DE JULIO DE 2011*
-
 ###### Artículo 186 Bis.
+
+*ADICIONADO, G.O. 16 DE JULIO DE 2011*
 
 Los Consejos Consultivos Municipales de Medio Ambiente y Desarrollo Sustentable tendrán las siguientes atribuciones:
 
@@ -3053,15 +3053,15 @@ Cualquier autoridad de las enumeradas en el artículo 194 de esta ley, que tenga
 
 #### CAPÍTULO II · INSPECCIÓN Y VIGILANCIA
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 197.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La Procuraduría o la autoridad municipal correspondiente realizarán los actos de inspección y vigilancia en cumplimiento de las disposiciones contenidas en el presente ordenamiento, así como las que del mismo se deriven.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 198.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2012*
 
 Las autoridades competentes a que se refiere este capítulo contarán con personal debidamente autorizado para hacer visitas de inspección, sin perjuicio de lo establecido en el artículo anterior; quienes al realizarlas deberán estar provistos del documento oficial que los acredite, así como de la orden escrita debidamente fundada y motivada, en la que se precisará:
 
@@ -3149,9 +3149,9 @@ Si de los hechos investigados apareciera la posible comisión de un delito, la a
 
 #### CAPÍTULO III · DE LAS SANCIONES ADMINISTRATIVAS
 
-*REFORMADO, G.O. 16 DE JULIO DE 2014*
-
 ###### Artículo 212.
+
+*REFORMADO, G.O. 16 DE JULIO DE 2014*
 
 Las violaciones a esta Ley, sus reglamentos y las disposiciones que de ella emanen, serán sancionadas administrativamente por la autoridad competente con una o más de las siguientes sanciones:
 
@@ -3179,9 +3179,9 @@ VII. Impedir la circulación de vehículos, remitiéndolos en su caso a los dep�
 
 En los casos de reincidencia, se aplicará como mínimo el doble de la sanción que se haya impuesto la primera vez, y como máximo, el doble de la sanción máxima establecida en el artículo 212 de esta ley. Esta disposición solamente será aplicable en los casos a que se refieren las fracciones I y II del Artículo 212.
 
-*REFORMADO, G.O. 07 DE FEBRERO DE 2007*
-
 ###### Artículo 214.
+
+*REFORMADO, G.O. 07 DE FEBRERO DE 2007*
 
 Los ingresos que se obtengan de las multas por infracciones a lo dispuesto en esta Ley, sus reglamentos y demás disposiciones que de ella se deriven, así como los que se obtengan del remate en subasta pública o la venta directa de los bienes decomisados, se destinarán a la integración de fondos para desarrollar programas vinculados con la inspección, vigilancia, conservación, restauración, educación e investigación ambiental en las materias a que se refiere esta Ley.
 
@@ -3217,9 +3217,9 @@ Cuando proceda como sanción el decomiso o clausura temporal o definitiva, total
 
 En los casos en que se imponga como sanción la clausura temporal, la autoridad que la aplique deberá indicar al infractor las medidas correctivas y acciones que debe llevar a cabo para subsanar las irregularidades que motivaron dicha sanción, así como los plazos para su realización.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 219.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La Secretaría y la Procuraduría, en el ámbito de sus respectivas competencias y de manera conjunta o separada, podrán promover ante las autoridades federales, estatales o municipales competentes, con base en los estudios que hagan para ese efecto, la limitación o suspensión de la instalación o funcionamiento de industrias, comercios, servicios, desarrollos urbanos, turísticos, de transporte o cualquier actividad que afecte o pueda afectar el ambiente, los recursos naturales o causar desequilibrio ecológico o pérdida de la biodiversidad.
 
@@ -3301,9 +3301,9 @@ La resolución del recurso se fundamentará en Derecho y examinará todos y cada
 
 #### CAPÍTULO V · DE LA DENUNCIA POPULAR
 
-*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 227.
+
+*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
 
 Todas las personas físicas y morales, grupos sociales, organizaciones no gubernamentales, asociaciones y sociedades podrán denunciar ante la Secretaría, la Procuraduría o ante los ayuntamientos, las conductas o hechos u omisiones que produzcan o puedan producir desequilibrios ecológicos o daños al ambiente, que hayan contravenido las disposiciones de la presente Ley y de los demás ordenamientos que regulen materias relacionadas con la protección al ambiente y la preservación y restauración del equilibrio ecológico.
 
@@ -3349,15 +3349,15 @@ Cuando una denuncia popular no implique violaciones a la normatividad ambiental,
 
 En caso de que no se compruebe que los actos, hechos u omisiones denunciadas producen o pueden producir daños al ambiente o a los recursos naturales o contravengan las disposiciones de la presente Ley, la autoridad lo hará del conocimiento del denunciante, a efecto de que éste emita las observaciones que juzgue convenientes.
 
-*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 230.
+
+*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
 
 Si en la localidad no existiere representante de la Secretaría o de la Procuraduría, la denuncia podrá presentarse ante la autoridad municipal que corresponda, debiéndose remitir con la mayor brevedad para su atención y trámite a la autoridad competente.
 
-*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 231.
+
+*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
 
 La Secretaría, la Procuraduría y los Ayuntamientos estarán facultados en el ámbito de sus atribuciones para iniciar las acciones que procedan ante las autoridades competentes, cuando conozcan de actos, hechos u omisiones que constituyan violaciones a la legislación administrativa o penal que corresponda.
 
@@ -3369,9 +3369,9 @@ Sin perjuicio de las sanciones penales o administrativas que procedan, toda pers
 
 Cuando por infracción a las disposiciones de esta Ley se hubieren ocasionado daños o perjuicios, el o los interesados, podrán solicitar a la Secretaría, la formulación de un dictamen técnico el cual tendrá valor de prueba plena en caso de ser presentado en juicio.
 
-*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 234.
+
+*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
 
 En aquellos casos en que, como resultado del ejercicio de sus atribuciones, la Secretaría, la Procuraduría o los ayuntamientos tengan conocimiento de actos u omisiones que pudieran constituir delitos ambientales conforme a lo previsto en el Código Penal para el Estado y la demás legislación aplicable, formularán ante el Ministerio Público la querella o denuncia correspondiente.
 

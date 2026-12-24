@@ -289,9 +289,9 @@ LIV. Vehículos: A las Sociedades de Inversión, Fondos Mutuos, Fideicomisos de 
 
 Las disposiciones de esta Ley que se refieran a la base y porcentaje de las aportaciones de las Entidades Públicas Patronales y de los Afiliados, son de aplicación estricta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 Las controversias entre el Instituto y las Entidades Públicas Patronales serán resueltas por el Tribunal de Justicia Administrativa del Estado de Aguascalientes.
 
@@ -423,9 +423,9 @@ XI. Subsidios y aportaciones periódicas o eventuales hechas a su favor por los 
 
 XII. Cualquier otra percepción de la cual el Instituto resulte beneficiario, así como cualquier otro ingreso que le señalen las Leyes.
 
-*REFORMADA, P.O. 05 DE OCTUBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADA, P.O. 05 DE OCTUBRE DE 2026*
 
 El Patrimonio Inmobiliario del Instituto será de dos tipos:
 
@@ -507,9 +507,9 @@ Todas las reservas financieras del Instituto, serán administradas a través de 
 
 El Fideicomiso Maestro deberá contar con las subcuentas necesarias, dependiendo del número de fondos que administre, las cuales deberán ser manejadas con total independencia cada una de ellas y serán identificadas o se denominarán de acuerdo a su naturaleza específica.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las reservas financieras solo podrán ser invertidas de acuerdo a las políticas y estrategias de inversión y manejo de las mismas previamente aprobadas por la Junta Directiva en atención a los elementos que le sean proporcionados por los comités de Inversiones, Riesgos y de Evaluación de Proyectos Estratégicos conforme a lo establecido en el Reglamento para la Administración de Recursos Financieros e Inversiones del Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, en los siguientes instrumentos:
 
@@ -549,9 +549,9 @@ Para efectos de esta fracción, los Proyectos Estratégicos no podrán fracciona
 
 Asimismo, para los financiamientos directos, será necesario que el monto de la inversión a valor presente se garantice con las participaciones que correspondan al ente solicitante en términos de la Ley de Coordinación Fiscal.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los comités de Inversiones, Riesgos y de Evaluación de Proyectos Estratégicos de Inversión en el Estado establecidos en el Reglamento Interior del Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, deberán vigilar que toda inversión de las reservas financieras del Instituto se realice en las mejores condiciones de mercado, seguridad, rendimiento y liquidez, tomando como base el Índice Nacional de Precios al Consumidor, siempre que se garantice el valor del dinero en el tiempo y la viabilidad de los Fondos respectivos según la valuación actuarial.
 
@@ -621,9 +621,9 @@ Los integrantes de la Junta Directiva no gozarán de ningún tipo de compensaci�
 
 Los integrantes de la Junta a que se refieren las Fracciones V, VI y VII del Artículo anterior permanecerán en su cargo tres años pudiendo al término ser ratificados, siempre y cuando se encuentren en funciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Gobernador del Estado o la persona que designe para tales efectos, presidirá la Junta Directiva, y los demás miembros actuarán como vocales, quienes se encontraran en el orden establecido en el Artículo 27 de esta Ley.
 
@@ -673,9 +673,9 @@ XIII. Aprobar anualmente, a propuesta del Director General, las adecuaciones e i
 
 XIV. En general, realizar todos aquellos actos y operaciones autorizados por esta Ley y los que fueran necesarios para la mejor administración y gobierno del Instituto.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 30 Bis.
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2025*
 
 El Instituto, previa aprobación de su Junta Directiva, podrá celebrar convenios de portabilidad con otros institutos de seguridad social o con Entidades que operen otros sistemas compatibles con el previsto en la presente ley, mediante los cuales se establezcan:
 
@@ -801,9 +801,9 @@ El Director General ejercerá las facultades y atribuciones que le confiere esta
 
 ##### SECCIÓN TERCERA · Las Unidades Administrativas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 El Director de Inversiones y Riesgos, deberá reunir los siguientes requisitos:
 
@@ -849,15 +849,15 @@ La Dirección contará con las áreas o unidades administrativas para su adecuad
 
 ##### SECCIÓN CUARTA · El Órgano de Vigilancia
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Órgano de Vigilancia tiene a su cargo el estudio del ejercicio eficiente de los recursos, la evaluación de gestión, y en general, del desempeño de las actividades del Instituto; estará integrado por un Comisario Público Propietario y un Suplente, designados por el Gobernador del Estado, quien escuchará las propuestas que le formulen los titulares de la Secretaría General de Gobierno y de la Contraloría del Estado, para tal efecto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Comisario Público evaluará el desempeño general y por funciones del Instituto, realizará estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de Gasto Corriente, Prestaciones, Inversiones y Egresos en general, así como en la solvencia actuarial de los fondos del Instituto y lo referente a sus ingresos.
 
@@ -883,15 +883,15 @@ II. Los parientes consanguíneos del Director General en línea recta sin limita
 
 ##### SECCIÓN QUINTA · El Órgano Interno de Control
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Instituto contará en su estructura orgánica con un Órgano Interno de Control, mismo que tendrá a su cargo la fiscalización del ejercicio del gasto público, la promoción, la evaluación y el fortalecimiento del buen funcionamiento del control interno del Instituto, y el conocimiento de todos aquellos actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño de la función pública. Actuará en el ámbito de su competencia y ejercerá sus funciones conforme a lo establecido por la Ley General de Responsabilidades Administrativas, la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes y las demás disposiciones relativas y aplicables, para su correcto funcionamiento.
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Para el ejercicio de sus funciones, el Órgano Interno de Control contará con las siguientes Autoridades:
 
@@ -935,9 +935,9 @@ Las relaciones de trabajo entre el Instituto y su personal se regirán por las d
 
 El personal del Instituto gozará de las prestaciones de seguridad y servicios sociales establecidos en la presente Ley, en los términos que la misma señala.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Tendrán carácter de trabajadores de confianza del Instituto, además de los Técnicos Profesionales "A" y "B", todos aquellos que se mencionen con ese carácter en el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios y Organismos Descentralizados.
 
@@ -997,9 +997,9 @@ En tales casos, las instituciones o empresas con las que se hubiesen suscrito es
 
 El derecho a las Prestaciones Económicas de cualquier naturaleza nace cuando el Servidor Público, Pensionado, sus familiares derechohabientes o sus beneficiarios se encuentren en los supuestos consignados en esta Ley y satisfagan los requisitos que en la misma y en sus reglamentos se señalen y en su caso causen.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
 
 El Instituto deberá de cumplir con la obligación de otorgar las Prestaciones de Seguridad y Servicios Sociales, independientemente de que las Entidades Públicas Patronales no estén al corriente en el pago de las cuotas, aportaciones y retenciones establecidas en la presente Ley y en la Tabla de Aportaciones para el Fondo de Prestaciones Económicas, ambas para el año que corresponda su debido cobro, por lo que, en caso de que las Entidades Públicas Patronales se encuentren en dicho incumplimiento, el Instituto deberá iniciar inmediatamente los procedimientos administrativos, judiciales y de cualquier otra naturaleza para lograr su pago.
 
@@ -1037,9 +1037,9 @@ Las solicitudes para la obtención de las pensiones a que se refiere esta Ley de
 
 La falta de resolución dentro del plazo señalado en el párrafo que antecede, traerá como consecuencia el reconocimiento total de los derechos reclamados a partir del día 61, en caso de resultar procedente la pensión solicitada.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El derecho a obtener una pensión en cualquiera de las modalidades a que se refiere esta Ley, se origina en el momento en que se cumplen conjuntamente los siguientes requisitos:
 
@@ -1051,9 +1051,9 @@ III. Se obtenga resolución favorable, la que deberá ser hecha del conocimiento
 
 El derecho al cobro de la pensión, será exigible, a partir de la fecha que se determine en la resolución a que se refiere la fracción III de este artículo.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El Instituto verificará la supervivencia de los pensionados y sus beneficiarios cuando menos una vez al año, por cualquiera de los medios siguientes:
 
@@ -1183,9 +1183,9 @@ I. Siempre y cuando hayan cotizado sobre dicha prestación; y
 
 II. Esta prestación se otorgará con base en los porcentajes en que se hubiera otorgado la pensión.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 En los casos en que el servidor público o ex servidor público que hubiera trabajado en forma discontinua en la misma o en diferentes Entidades Públicas Patronales, se sumarán los períodos de trabajo hasta completar el número de años que se requiera para tener derecho a la pensión.
 
@@ -1229,9 +1229,9 @@ V. La política de inversión será determinada por la Junta Directiva del Insti
 
 #### CAPÍTULO II · Las Prestaciones en Particular
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE ENERO DE 2025*
-
 ##### SECCIÓN PRIMERA · Atención y Bases del Servicio a la Salud
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE ENERO DE 2025*
 
 ###### Artículo 71.
 
@@ -1287,13 +1287,13 @@ III. Los hijos del Servidor Público o Pensionados hasta la edad de veinticinco 
 
 Al Servidor Público que se le otorgue el carácter de pensionado deberá continuar gozando de los servicios de atención a la salud brindados por la institución que se tenga contratada para otorgar éstos y el costo de esta prestación será a cargo de la Entidad Pública Patronal de su última adscripción como Servidor Público en activo.
 
-*ADICIONADA, P.O. 13 DE ENERO DE 2025*
-
 ##### SECCIÓN PRIMERA BIS · Medicina del Trabajo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
+*ADICIONADA, P.O. 13 DE ENERO DE 2025*
 
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 La Dirección de Prestaciones, Afiliación y Medicina, a través del área competente dentro del Instituto, establecerá las medidas concretas en el renglón de salud en el trabajo, la cual tendrá, entre otras, las siguientes funciones:
 
@@ -1335,9 +1335,9 @@ Asimismo, los trabajadores afiliados deberán presentarse a exámenes subsecuent
 
 ##### SECCIÓN SEGUNDA · La Pensión o Indemnización por Riesgos de Trabajo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 79.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Serán considerados como riesgos de trabajo los accidentes y enfermedades profesionales a que están expuestos los servidores públicos en el ejercicio o con motivo del trabajo.
 
@@ -1353,9 +1353,9 @@ Asimismo, serán consideradas como enfermedades de trabajo todo estado patológi
 
 Para efectos de esta Ley se adopta la tabla de enfermedades de trabajo, así como la tabla de valuaciones de incapacidades permanentes que establece la Ley Federal del Trabajo.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los riesgos del trabajo pueden producir:
 
@@ -1381,9 +1381,9 @@ IV. Los que sean resultado de un intento de suicidio o efecto de una riña en qu
 
 V. Cuando la incapacidad tenga su origen en actividades ajenas a las encomendadas al Servidor Público por la entidad de su adscripción.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. CON SUS FRACCIONES], P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 82.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. CON SUS FRACCIONES], P.O. 13 DE ENERO DE 2025*
 
 El servidor público que sufra un riesgo de trabajo, tiene derecho a las siguientes prestaciones en dinero:
 
@@ -1421,9 +1421,9 @@ Si el afectado se inconforma con la calificación, podrá designar un perito mé
 
 En el supuesto de que el afiliado haya sufrido un Riesgo de Trabajo o Invalidez por Enfermedad General y tuviere que someterse a una nueva evaluación para determinar las secuelas derivadas del riesgo o bien se tuviera que someter a una intervención quirúrgica y éste se rehusare a hacerlo, el afiliado perderá automáticamente el derecho a las prestaciones que otorga el Instituto, por ser una consecuencia imputable a su causa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Al declararse la incapacidad permanente, sea parcial o total, se concederá al servidor público la pensión que corresponda con carácter provisional, hasta por un período de dos años.
 
@@ -1435,9 +1435,9 @@ Durante ese período el servidor público o el Instituto podrán solicitar la re
 
 Cuando se reúnan dos o más incapacidades permanentes parciales, el servidor público o sus beneficiarios, no tendrán derecho a recibir una pensión mayor de la que hubiese correspondido por incapacidad permanente total.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Al ser declarada una Incapacidad Permanente Parcial, se concederá al incapacitado una pensión calculada conforme a la tabla establecida en la Ley Federal del Trabajo atendiendo al Sueldo Base de Cotización que percibía el Servidor Público al ocurrir el riesgo.
 
@@ -1453,9 +1453,9 @@ Al declararse una Incapacidad Permanente Parcial o Total se concederá la pensi�
 
 El Servidor Público Incapacitado está obligado en todo tiempo a someterse a los reconocimientos, tratamientos y demás exámenes médicos que determinen el Instituto y la institución médica que preste los servicios.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Si el riesgo de trabajo trae como consecuencia la muerte del servidor público, sus beneficiarios recibirán una pensión equivalente al cien por ciento del sueldo base de cotización del servidor público a la fecha de su fallecimiento.
 
@@ -1467,9 +1467,9 @@ II. La concubina o concubinario, solo o en concurrencia con los hijos del servid
 
 III. Los hijos si no han contraído matrimonio hasta los dieciocho años o hasta los veinticinco años si estudian en instituciones de nivel medio superior o superior reconocidas oficialmente; a los hijos que se encuentren totalmente incapacitados, se les otorgará la pensión en tanto subsista la incapacidad, de conformidad con el dictamen médico correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 El importe de las pensiones descritas en la presente Ley se distribuirá entre los dependientes económicos del Servidor Público o pensionado fallecidos, de la siguiente manera:
 
@@ -1517,9 +1517,9 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuges
 
 Cuando un solicitante, ostentándose como cónyuge supérstite del Servidor Público o Pensionado reclame un beneficio que se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio que sirvió de base para el otorgamiento de la pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá pensión, la cual percibirá a partir de la fecha en que se reciba la solicitud en el Instituto, sin que tenga derecho a reclamar las cantidades cobradas por el primer beneficiario.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
 
 Si el hijo pensionado llegara a los dieciocho años y no pudiera mantenerse por su propio trabajo debido a que se trate de una persona con discapacidad, el pago de la pensión se prorrogará por el tiempo que subsista su inhabilitación. En tal caso, el hijo pensionado estará obligado a someterse a los reconocimientos y tratamientos que le prescriba la institución que otorgue los servicios médicos, en coordinación con el Área de Medicina del Trabajo del Instituto y a las investigaciones que en cualquier tiempo ordene el Instituto para los efectos de determinar su estado de invalidez, haciéndose acreedor, en caso contrario, a la suspensión de la pensión.
 
@@ -1573,9 +1573,9 @@ El cómputo de los años de servicio se hará considerando uno sólo de los empl
 
 Toda fracción de más de seis meses de aportaciones se considerará como año completo para efectos del otorgamiento de la pensión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Para el cómputo final del tiempo de cotización y servicio, una vez cumplido el periodo mínimo para acceder a cualquiera de las pensiones que esta Ley prevé cuando resulte una fracción que exceda de seis meses, se tomará como año completo.
 
@@ -1587,9 +1587,9 @@ II. Las licencias o permisos, sin goce de sueldo, que conceda el titular de la E
 
 Solamente podrá computarse como período cotizado cuando se hubieren cubierto íntegramente cuotas y aportaciones patronales y del afiliado durante el tiempo de la propia licencia o suspensión.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El monto de la Pensión de Retiro por Edad y Antigüedad en el servicio será igual al porcentaje del sueldo base de cotización promedio que el Servidor Público haya disfrutado durante los últimos tres años, de conformidad con la siguiente tabla:
 
@@ -1627,9 +1627,9 @@ El monto de la Pensión de Retiro por Edad y Antigüedad en el servicio será ig
 
 Tienen derecho a la pensión por invalidez los Servidores Públicos que se inhabiliten física o mentalmente por causas ajenas al desempeño de su cargo o empleo, si hubieran cotizado al Instituto por lo menos durante ocho años.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El derecho al pago de la pensión comenzará a partir de la fecha en la que el Servidor Público cause baja motivada por su invalidez y su importe se calculará aplicando lo dispuesto en el Artículo 101 de esta Ley. Para los servidores públicos que no tengan quince años de aportaciones como mínimo, al promedio del sueldo base de cotización que el Servidor Público haya disfrutado durante los últimos tres años, le aplicarán los siguientes porcentajes:
 
@@ -1667,9 +1667,9 @@ I. Cuando el estado de invalidez sea consecuencia de un acto intencional del ser
 
 II. Cuando el estado de invalidez sea anterior a la fecha del alta del servidor público en el servicio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 107.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Durante la invalidez el Instituto podrá solicitar en cualquier momento la revisión de la misma, para determinar si subsiste o no tal estado y, como consecuencia si deja de otorgarse la pensión correspondiente.
 
@@ -1685,9 +1685,9 @@ Si el Servidor Público no fuera restituido en su empleo o no se le asignará ot
 
 Si el servidor público no aceptara reingresar al servicio en tales condiciones, o bien estuviera desempeñando cualquier trabajo remunerado, que implique la incorporación al régimen de esta Ley, se dejará de pagar la pensión.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. CON SUS FRACCIONES], P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. CON SUS FRACCIONES], P.O. 13 DE ENERO DE 2025*
 
 La pensión por invalidez se extingue:
 
@@ -1745,9 +1745,9 @@ El derecho al pago de la pensión por causa de muerte se iniciará a partir del 
 
 El orden para gozar de la pensión a que se refiere el Artículo anterior, será el que se establece en el Artículo 89 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Los Familiares Beneficiarios del Servidor Público fallecido, en el orden que establece el Artículo 89 de esta Ley, tienen derecho a una pensión de conformidad con la siguiente tabla y aplicando el porcentaje al último sueldo base de cotización que el Servidor Público haya disfrutado:
 
@@ -1793,9 +1793,9 @@ En caso de que dos o más personas reclamen el derecho a la pensión como cónyu
 
 Cuando un solicitante, ostentándose como cónyuge supérstite del Servidor Público o Pensionado reclame un beneficio que ya se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio que sirvió de base para la concesión de la pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá la pensión, la cual percibirá a partir de la fecha en que se reciba la solicitud en el Instituto, sin que tenga derecho a reclamar al Instituto las cantidades cobradas por el primer beneficiario.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
 
 Si el hijo pensionado llegara a los dieciocho años y no pudiera mantenerse por su propio trabajo debido al padecimiento de alguna discapacidad, el pago de la pensión por orfandad se prorrogará por el tiempo que subsista la inhabilitación.
 
@@ -2007,9 +2007,9 @@ VI. En el caso de préstamos solicitados por pensionados, la cuantía podrá con
 
 VII. No podrán acceder a préstamos a corto plazo los beneficiarios que hayan recibido la totalidad de los recursos del seguro de defunción, a menos que se contrate el seguro previsto en la fracción V.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 139.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Solo podrán ser obligados solidarios ante el Instituto, los servidores públicos que tengan cuando menos seis meses continuos de aportación y que su fondo de ahorro disponible resulte suficiente para cumplir la obligación garantizada, además de las obligaciones de pago propias del aval si las hubiere. Si el aval es pensionado, se verificará la capacidad disponible ante el Instituto para los mismos fines.
 
@@ -2021,9 +2021,9 @@ Cuando el servidor público cause baja del servicio, el importe insoluto del pr�
 
 Asimismo, cuando el acreditado de un préstamo fallezca, el saldo insoluto después de la aplicación del fondo de ahorro se cubrirá con los recursos del seguro de defunción, por lo que, en caso de existir garantía personal, el aval únicamente responderá de la parte insoluta después de la aplicación en ese orden.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los Servidores Públicos sólo podrán otorgar la garantía solidaria de Préstamos a Corto Plazo cuando tengan disponibilidad en su fondo de ahorro el cual servirá como garantía de dicho préstamo. Asimismo, los Pensionados podrán otorgar la garantía solidaria únicamente por el importe disponible a que se refiere la fracción VI del artículo 138, en la inteligencia de que las garantías solidarias que otorguen afectarán el monto de disponibilidad.
 
@@ -2053,9 +2053,9 @@ En los casos en que la dependencia no aplique los descuentos, los trabajadores d
 
 El plazo para el pago de los Préstamos a Corto Plazo no será mayor de treinta y seis meses.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 144.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Los préstamos a los que se refieren los Artículos 138 y 139 de este ordenamiento, causarán un interés ordinario anual sobre saldos insolutos igual a la tasa resultante del promedio mensual de la inflación registrada por el Instituto Nacional de Estadística y Geografía durante los últimos tres años anteriores a la fecha del cálculo; a dicho factor se sumará media desviación estándar de dicho periodo, más los puntos porcentuales adicionales que hayan sido autorizados para tales efectos por la Junta Directiva, en el mes de noviembre para su aplicación durante el año siguiente, que en ningún caso podrán ser menores a tres punto cinco puntos porcentuales. La Junta Directiva determinará anualmente el porcentaje de los puntos adicionales a la tasa, que se destinarán al Fondo Asistencial para Pensionados.
 
@@ -2067,9 +2067,9 @@ El incumplimiento del afiliado o pensionado acreditado en el pago de primas de l
 
 El pago de capital e intereses, y en los casos que proceda la contribución la Reserva de Garantía a que se refiere el Artículo anterior, se hará en abonos quincenales iguales y consecutivos.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 A los adeudos que no sean cubiertos a su vencimiento, se les aplicará una tasa moratoria diaria resultante de multiplicar por dos la tasa ordinaria de conformidad al artículo 144 de esta Ley, dividida entre trescientos sesenta y cinco y multiplicada por el número de días de duración de dicha mora.
 
@@ -2093,9 +2093,9 @@ El Fondo de Préstamos para la adquisición de Bienes de Consumo Duradero, de Se
 
 El Fondo de Préstamos para la adquisición de Bienes de Consumo Duradero, de Servicios Médicos, Educativos y Turísticos, podrá obtener recursos adicionales del Fondo de Ahorro, para que sean invertidos en el otorgamiento de Créditos establecidos en el presente capítulo, siempre y cuando con ello no se ponga en riesgo el pago de prestaciones actuales y futuras, para tal efecto la Junta Directiva determinará anualmente los montos, la época de pago al fondo de origen, el interés a devengarse sobre los montos dispuestos.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 150.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El fondo de los recursos destinados para los Préstamos para la adquisición de Bienes de Consumo Duradero, de Servicios Médicos, Educativos y Turísticos, en tanto no se destinen a su objeto, la Dirección de Inversiones y Riesgos deberá de invertirlos bajo criterios prudenciales en aquellos instrumentos financieros del mercado que garanticen la transparencia para la rendición de cuentas, de conformidad con las disposiciones normativas que para tal efecto se expidan, bajo el entendido de que cualquier rendimiento generado de dichas inversiones deberán de ir al patrimonio del propio Fondo.
 
@@ -2153,9 +2153,9 @@ Al efecto, el Instituto está facultado para ordenar a la Entidad Pública Patro
 
 El cincuenta por ciento a que se refiere este artículo comprenderá todos los tipos de préstamos, por lo que no podrán autorizarse nuevos cuando la suma de los abonos de todos los préstamos contratados exceda de este porcentaje, a excepción de lo dispuesto por el artículo 166.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Los préstamos para la Adquisición de Bienes de Consumo Duradero, causarán un interés anual sobre saldos insolutos igual a la tasa resultante del promedio mensual de la inflación registrada por el Instituto Nacional de Estadística y Geografía durante los últimos cuatro años anteriores a la fecha del cálculo; a dicho factor se sumará la desviación estándar de dicho periodo.
 
@@ -2167,9 +2167,9 @@ A la tasa se sumarán los puntos porcentuales que determine la Junta Directiva, 
 
 Para efectos de recuperación de préstamos otorgados por el Instituto a los servidores públicos que tengan permiso sin goce de sueldo, se otorgará una tolerancia máxima de tres meses para el cargo de interés moratorio. Al término de este plazo, se deberán realizar los pagos oportunamente a fin de no considerarlo en la condición de moroso y facultar al Instituto para actuar en consecuencia.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 159.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 A los adeudos que no sean cubiertos a su vencimiento, se les aplicará una tasa moratoria diaria, igual a la resultante de multiplicar por dos la tasa ordinaria de conformidad al artículo 157 de esta Ley, dividida entre trescientos sesenta y cinco y multiplicada por el número de días que dure la mora.
 
@@ -2183,9 +2183,9 @@ El Fondo de Vivienda podrá obtener recursos adicionales del Fondo de Prestacion
 
 El Instituto podrá adquirir o construir inmuebles para ser vendidos a sus afiliados y pensionados, y en la medida de sus posibilidades, a terceros en el mercado abierto; esto último con el fin de fortalecer la salud financiera del Instituto, de conformidad a los lineamientos que determine la Junta Directiva.
 
-*REFORMADO PRIMER PÁRAFO, P.O. 6 DE JULIO DE 2026*
-
 ###### Artículo 161.
+
+*REFORMADO PRIMER PÁRAFO, P.O. 6 DE JULIO DE 2026*
 
 El Instituto podrá otorgar Préstamos Hipotecarios a las personas servidoras públicas y pensionadas de acuerdo con los recursos aprobados por la Junta Directiva en el presupuesto anual y el fondo se formará con el porcentaje que determine la propia Junta de las aportaciones que se realicen al Fondo de Vivienda de la presente Ley.
 
@@ -2193,9 +2193,9 @@ El Instituto podrá otorgar Préstamos Hipotecarios a las personas servidoras p�
 
 Las personas servidoras públicas y pensionadas podrán asociarse con su cónyuge derechohabiente o persona concubina derechohabiente del mismo Instituto para solicitar un préstamo hipotecario conjunto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 162.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Servidores Públicos que hayan contribuido por un año al Instituto, podrán obtener Préstamos con Garantía Hipotecaria en primer lugar sobre inmuebles urbanos.
 
@@ -2251,17 +2251,17 @@ VII. Acreditar que el inmueble para el cual se destinarán los recursos del pré
 
 En caso de un préstamo hipotecario conjunto, estos requisitos deben ser cubiertos por ambos cónyuges o personas concubinas solicitantes.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El importe del Préstamo Hipotecario no excederá de 1000 veces el valor mensual de la UMA en la fecha en que se solicite, reservándose el Instituto el derecho de otorgarlo de acuerdo con los recursos de que disponga y con la antigüedad de la solicitud.
 
 Asimismo, el Servidor Público deberá demostrar capacidad de pago con los recibos de nómina emitidos por la Entidad Pública Patronal a la que se encuentre adscrito, así como con las constancias correspondientes a los demás ingresos comprobados por alguna actividad económica adicional del solicitante o de su cónyuge. En estos casos, el Instituto podrá solicitar cualquier elemento adicional para cerciorarse de la capacidad de pago del acreditado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 165.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ENERO DE 2023*
 
 El Préstamo Hipotecario no podrá rebasar el noventa por ciento del valor comercial fijado al inmueble según el avalúo practicado por un perito acreditado ante el Instituto, o bien del precio pactado para la compraventa. Cuando exista disparidad entre uno y otro, el porcentaje se calculará en relación con el que resulte menor.
 
@@ -2269,9 +2269,9 @@ El Préstamo Hipotecario no podrá rebasar el noventa por ciento del valor comer
 
 Cuando el préstamo se solicite para la adquisición de casa habitación o departamento y el importe de la operación total; esto es, incluyendo el valor de la cosa, el pago de los impuestos, gastos de escrituración y seguros contratados, conforme al valor del avalúo o el precio de la compraventa, según lo que resulte menor, no exceda de doscientas sesenta veces el valor mensual de la unidad de medida y actualización, el crédito podrá cubrir hasta el noventa y cinco por ciento del importe.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2026*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2026*
 
 Los descuentos que deban hacerse del sueldo neto de la persona servidora pública para cubrir las obligaciones a su cargo y además amortizar el Préstamo Hipotecario, no deben exceder del cincuenta por ciento de dicho sueldo; en el caso de ser un préstamo hipotecario conjunto, se tomará en cuenta el salario de ambos cónyuges o personas concubinas.
 
@@ -2279,9 +2279,9 @@ Los descuentos que deban hacerse del sueldo neto de la persona servidora públic
 
 El acreditado podrá solicitar que se realice un descuento mayor al establecido en el artículo anterior, siempre y cuando acredite conjuntamente con su cónyuge ingresos adicionales, mismos que se deberán comprobar con los recibos de nómina emitidos por la entidad en la que se encuentran suscritos o, en su defecto, los ingresos adicionales que el servidor público y su cónyuge perciban los cuales deberán comprobarse con las últimas dos declaraciones anuales realizadas ante el sistema de administración tributaria.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 168.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Los préstamos a los que se refiere el presente capítulo, causarán un interés ordinario anual sobre saldos insolutos igual a la tasa resultante del promedio mensual de la inflación registrada por el Instituto Nacional de Estadística y Geografía durante los últimos diez años anteriores a la fecha del cálculo; a dicho factor se sumará la media desviación estándar de dicho periodo.
 
@@ -2289,9 +2289,9 @@ Los préstamos a los que se refiere el presente capítulo, causarán un interés
 
 A la tasa se sumarán los puntos porcentuales que determine la Junta Directiva, que nunca podrán ser menores a dos punto cinco, los cuales se destinarán para los gastos de administración del Fondo, del Instituto y al Fondo Asistencial para Pensionados o a los fines que determine la Junta Directiva, en los porcentajes que establezca.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 169.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Durante los primeros quince días hábiles de noviembre de cada año, el Instituto determinará la tasa de interés ordinario de los préstamos hipotecarios, la cual estará vigente durante todo el año siguiente, salvo que por circunstancias extraordinarias deba ser modificada durante el plazo de su vigencia.
 
@@ -2313,15 +2313,15 @@ Si por la separación de la fuente de trabajo del Servidor Público se hace nece
 
 Asimismo, en el plazo de prórroga de pago se deberán condonar los intereses moratorios por dicho crédito.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 173.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 A las cantidades que no sean cubiertas a su vencimiento, se les aplicará una tasa moratoria diaria resultante de multiplicar por dos la tasa ordinaria de conformidad al artículo 168 de esta Ley, dividida entre trescientos sesenta y cinco y, multiplicada por el número de días en que se incurra en mora.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 174.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Servidor Público podrá ser sujeto de un nuevo préstamo hipotecario, una vez que haya liquidado el anterior.
 
@@ -2337,9 +2337,9 @@ El incumplimiento del afiliado o pensionado acreditado en el pago de primas de l
 
 Los contratos que se celebren con los afiliados o pensionados deberán establecer las causales de rescisión anticipada que el Instituto y el acreditado convengan.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 177.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El objetivo primordial del Fondo de Vivienda es otorgar Préstamos Hipotecarios para facilitar la adquisición o pago de pasivos derivados de la compra de bienes inmuebles a los Servidores Públicos y Pensionados afiliados al Instituto.
 
@@ -2361,9 +2361,9 @@ III. Los rendimientos que se obtengan de las Inversiones de los recursos a que s
 
 IV. Los rendimientos derivados de los actos celebrados en términos del último párrafo del artículo 160 de esta Ley.
 
-*ADICIONADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 178 Bis.
+
+*ADICIONADO, P.O. 23 DE ENERO DE 2023*
 
 Con el fin de dar mayores facilidades para la adquisicón de los créditos a que se refiere esta sección, anualmente la Junta Directiva emitirá los lineamientos generales a fin de adoptar las medidas necesarias para garantizar la competitividad y accesibilidad en la adquisición de vivienda. Por tanto, a la vista de razones justificadas, podrá incluso asumir acciones excepcionales para flexibilizar las bases contenidas en los artículos que anteceden, siempre que se trate de medidas generales que contribuyan a garantizar de forma óptima los derechos de los trabajadores al servicio del Estado.
 
@@ -2401,19 +2401,19 @@ IV. La política de inversión será determinada por la Junta Directiva del Inst
 
 V. Las aportaciones a que se refiere este artículo se harán de manera quincenal y las encargadas de la realización de las mismas serán las Entidades Públicas Patronales o en su defecto el acreditado en términos de la presente Ley.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 181 Bis.
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2025*
 
 Para el caso de los intereses ordinarios y moratorios de todos los tipos de préstamos, la tasa aplicable será aquella establecida al momento de la contratación, la cual se mantendrá fija hasta la liquidación del préstamo de que se trate.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE ENERO DE 2025*
-
 ##### SECCIÓN DÉCIMA SEGUNDA · Los Servicios de Guardería y Preescolar
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE ENERO DE 2025*
 
 ###### Artículo 182.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los servicios de guardería y preescolar serán otorgados por las instituciones subrogadas previamente avaladas por el Instituto, y tendrán por objeto brindar una adecuada atención para el bienestar y desarrollo infantil de los hijos o de los menores a cargo de aquellos Servidores Públicos a los que jurídicamente se les haya otorgado la tutela o custodia de los mismos por causa de adopción o por divorcio.
 
@@ -2421,27 +2421,27 @@ El Instituto será responsable de asegurar la adecuada atención de los menores,
 
 El servicio será proporcionado a los infantes desde la edad de cuarenta y tres días, o en su defecto, desde el día siguiente al que concluya el periodo de descanso de maternidad de la mujer servidora pública, previsto en el artículo 58 bis del Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 183.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Se considerarán servicios de Guardería y Preescolar, aquellos que se imparten en las instituciones subrogadas, consistentes en la guarda, custodia, aseo, alimentación y educación de los menores que asistan a ellos, con la finalidad de que sus progenitores o tutores puedan laborar dentro de su turno correspondiente, con sujeción a los horarios establecidos administrativamente por el Instituto para otorgar el servicio.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 184.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los Servidores Públicos para gozar de este servicio deberán cumplir con los requisitos que para tales efectos establece el presente ordenamiento y el reglamento respectivo, considerándose en todo caso que exista disponibilidad de espacio en la institución subrogada y sea cubierta la aportación de recursos y/o cuotas correspondientes.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 185.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El programa de trabajo de las instituciones subrogadas, deberá estar supeditado al que emita el Instituto de Educación de Aguascalientes; y la Junta Directiva del Instituto aprobará anualmente el presupuesto de operación para la prestación de estos servicios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 186.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 El régimen financiero del servicio subrogado, se sujetará a lo siguiente:
 
@@ -2457,9 +2457,9 @@ III. El Instituto creará y llevará una contabilidad de este servicio por separ
 
 Las Aportaciones señaladas en el presente artículo deberán depositarse en cuentas bancarias productivas para los servicios subrogados de las que se tomarán los recursos necesarios para el pago de los beneficios consignados en este Capítulo y para sus gastos de administración.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 187.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Los Servidores Públicos que, teniendo inscritos a los menores en una institución subrogada, y sean dados de baja por cualquier causa de sus respectivas fuentes de trabajo, podrán gozar del espacio dentro de la Institución correspondiente, siempre y cuando éstos absorban de manera total las cuotas y los cobros que se realicen para efecto de que se garantice la estadía del menor hasta el término del ciclo escolar correspondiente.
 
@@ -2555,9 +2555,9 @@ Los servicios señalados en este capítulo deberán ser autofinanciados y de nin
 
 ##### SECCIÓN DÉCIMA SEXTA · El Fondo Asistencial para Pensionados
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 202.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 El Fondo Asistencial para Pensionados, se constituirá por los puntos adicionales a la Tasa de Interés que sean efectivamente cobrados a los Préstamos de Corto Plazo, Bienes de Consumo Duradero e Hipotecarios otorgados por el Instituto, así como por las utilidades de las gerencias, los frutos de los actos traslativos de uso sobre el patrimonio inmobiliario y los recursos derivados de la prescripción de cualquier prestación en dinero a cargo del Instituto decretada en los términos de la presente Ley.
 
@@ -2667,9 +2667,9 @@ Al servidor público que se separe definitivamente del servicio, sin tener derec
 
 En el supuesto previsto en el párrafo anterior, no procederá el reintegro de las aportaciones al Instituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 213.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 Cuando un servidor público que deba ser afiliado al régimen obligatorio no lo sea por parte de la Entidad Pública Patronal de que se trate, previamente al reconocimiento de antigüedad o incorporación con reconocimiento de antigüedad, se deberá realizar el pago del capital constitutivo, más las actualizaciones y recargos que correspondan.
 
@@ -2689,17 +2689,17 @@ La misma regla prevista en los párrafos anteriores se aplicará para la determi
 
 No procederá la incorporación de los Servidores Públicos a que se refiere este Artículo, cuando de manera previsible, ésta pueda comprometer el equilibrio financiero del Instituto o la eficacia de los servicios que se proporcionan a los derechohabientes a que se refiere el Artículo 3° de esta Ley.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 213-Bis.
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2025*
 
 En los casos donde después de haberse determinado el monto del capital constitutivo, las entidades públicas patronales sean omisas en el pago, aquellas serán las obligadas exclusivas al cumplimiento de las prestaciones de seguridad social en la proporción correspondiente al periodo no cotizado, debiendo pagarlo directamente al servidor público. Por lo tanto, en términos de lo dispuesto por el artículo 234 de esta Ley, el Instituto deberá otorgar las prestaciones que correspondan únicamente por el periodo efectivamente cotizado.
 
 La negativa al pago del capital constitutivo, por parte de la entidad pública patronal, por más de seis meses después de la notificación del cálculo, además de las responsabilidades administrativas o penales que pudieran fincarse, dará lugar a la imposición de una multa que irá de las 1000 a las 2000 UMAS diarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 214.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La vigencia de la incorporación al régimen obligatorio respecto de los trabajadores que no se mencionan en el Artículo 3° de la presente Ley, será por tiempo determinado, por lo que el Estado, los Municipios y los Organismos Públicos Descentralizados y Constitucionales Autónomos que pretendan afiliar a sujetos no establecidos en el numeral citado, deberán exhibir el acuerdo de su órgano de Gobierno con las condiciones que establezca la legislación que los rige.
 
@@ -2709,17 +2709,17 @@ Las prestaciones y servicios se otorgarán a los afiliados por medio de los conv
 
 Los Servidores Públicos que hagan sus aportaciones al Instituto, no adquieren derecho alguno, ni individual ni colectivo, sobre el patrimonio del Instituto, sino sólo a disfrutar de las Prestaciones de Seguridad y Servicios Sociales que esta Ley concede.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Cuando no se hayan hecho los descuentos a los Servidores Públicos que el Instituto hubiera requerido conforme a esta Ley, este solicitará a las Entidades Públicas Patronales descontar hasta por un monto que, sumado a los demás descuentos, no exceda del cincuenta por ciento del Sueldo Base de Cotización a menos que el Servidor Público solicite al Instituto un descuento mayor, a excepción de lo dispuesto para los préstamos hipotecarios.
 
 En caso de que la Entidad Pública Patronal sea omisa en realizar los descuentos, será responsable solidaria al pago de los mismos.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 217.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Se prohíbe a las Entidades Públicas Patronales, modificar el Sueldo Base de Cotización, previsto en el Tabulador de Salarios establecido en su propio presupuesto, sin que exista cambio de forma general para todos los supuestos que se ubiquen en la misma categoría. Por lo tanto, en el caso de los porcentajes a que hace referencia el artículo 221 de esta Ley, no podrán existir variaciones respecto a un servidor público en lo individual, sino que estas, si las hubiere, deberán referirse en forma general a la clase de sujetos comprendida dentro de la misma categoría.
 
@@ -2779,9 +2779,9 @@ En caso de que el Instituto sea condenado mediante resolución judicial al pago 
 
 Cuando derivado de una resolución, se condene al pago de cuotas y aportaciones, será directamente la autoridad jurisdiccional que haya dictado el fallo quien, en auxilio del Instituto, requerirá directamente el pago previamente determinado por el Instituto. Para ese fin, la autoridad jurisdiccional podrá emplear todos los medios de apremio a su alcance para lograr el pago de la cantidad determinada por el Instituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 223.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2025*
 
 El Gobierno del Estado de Aguascalientes, por conducto de sus tres Poderes, los Gobiernos de los Municipios y demás Entidades Públicas Patronales incorporadas al Instituto, en su calidad de patrones, son garantes y obligados solidarios de las obligaciones del Instituto con respecto a sus afiliados y pensionados, cuando este no pueda cumplirlas.
 
@@ -2961,9 +2961,9 @@ El derecho del Servidor Público o Pensionado, y en su caso de sus beneficiarios
 
 Los créditos respecto de los cuales el Instituto tenga el carácter de acreedor, cualquiera que sea su especie, prescribirán en diez años a partir de la fecha en que el propio Instituto pueda, conforme a la Ley, ejercitar sus derechos.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2025*
-
 ###### Artículo 242.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2025*
 
 Las obligaciones que en favor del Instituto señala la presente Ley a cargo de las Entidades Públicas Patronales, son imprescriptibles.
 

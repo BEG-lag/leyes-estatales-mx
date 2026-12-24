@@ -279,9 +279,9 @@ XIX. Solicitar a las autoridades municipales o judiciales la suspensión o claus
 
 XX. Las demás atribuciones que le confieran este ordenamiento y disposiciones jurídicas aplicables a la materia.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 14.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 La Secretaría solicitará la intervención de la SEIDUM, a efecto de que promueva las siguientes acciones:
 
@@ -319,9 +319,9 @@ XII. Registrar en el catastro municipal o el que haga sus veces, los inmuebles q
 
 XIII. Las atribuciones que le otorguen este y otros ordenamientos aplicables en la materia.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 16.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 Para los efectos de la presente Ley, la SEIDUM tendrá las siguientes atribuciones:
 
@@ -435,9 +435,9 @@ V. Las demás que les otorguen la presente Ley y demás normatividad aplicable.
 
 Se crea la Comisión Estatal del Patrimonio Cultural, como órgano desconcentrado de la Secretaría, la cual emitirá la opinión técnica correspondiente de qué bienes, tangibles o intangibles, contienen los elementos y características necesarios para que sean declarados patrimonio cultural y dará seguimiento a los planes, programas y presupuestos destinados al reconocimiento, protección, conservación y uso del patrimonio cultural del Estado y los municipios.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 27.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 La Comisión Estatal estará integrada por las y los siguientes titulares:
 
@@ -527,17 +527,17 @@ La Secretaría deberá remitir a los municipios el inventario y sus documentos a
 
 Los bienes inscritos en el Inventario del Patrimonio Cultural del Estado podrán ser objeto de Declaratoria en los términos de la ley.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 33.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 Las declaratorias de bienes Patrimonio Cultural muebles e inmuebles se inscribirán en el Instituto, a solicitud de la Secretaría y ante el Ayuntamiento que corresponda.
 
 La Secretaría deberá registrar en el Comité de Información del Patrimonio Cultural del Estado las declaratorias relativas al Patrimonio Cultural Inmaterial.
 
-*REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 La extinción de las inscripciones en el Instituto, relativas a los bienes que refiere esta ley, sólo procederán por resolución judicial o administrativa que ordene su cancelación.
 
@@ -593,9 +593,9 @@ Toda obra de intervención sobre bienes inmuebles inventariados como Patrimonio 
 
 Si el bien o zona de protección objeto de la intervención cuenta con guía de manejo, se deberán acatar las medidas especificadas en el mismo.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 44.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 Las licencias que expidan los ayuntamientos en contravención a lo anterior serán nulas de pleno derecho, la Secretaría o la SEIDUM, deberán suspender las obras de intervención que hubieren sido autorizadas y, en su caso, se procederá a la demolición de las estructuras no permitidas y la reconstrucción de lo demolido o modificado a su forma original.
 
@@ -663,9 +663,9 @@ Toda sustitución o intervención por una nueva arquitectura deberá integrarse 
 
 Sólo se autorizará la demolición en las zonas de protección, cuando el inmueble represente riesgo inminente para las personas o fincas aledañas y se cuente con un nuevo proyecto autorizado por la autoridad municipal competente, previo dictamen positivo que emita la Secretaría.
 
-*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
-
 ###### Artículo 55.
+
+*PÁRRAFO REFORMADO DECRETO 258, P.O. 14, 25 MARZO 2023*
 
 Cuando se realice la demolición referida en el artículo anterior, en su caso, se dará aviso al Instituto para que haga las anotaciones correspondientes anexando la autorización y opinión técnica de la Secretaría
 

@@ -38,9 +38,9 @@ II.- Trabajadores supernumerarios.
 
 III.- Trabajadores de confianza.
 
-*REFORMADO, P.O. No. 27 ALCANCE I, DE FECHA MARTES 05 DE ABRIL DE 2011*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. No. 27 ALCANCE I, DE FECHA MARTES 05 DE ABRIL DE 2011*
 
 Son trabajadores de confianza:
 
@@ -76,9 +76,9 @@ La clasificación de los puestos de confianza en cada una de las dependencias o 
 
 Quedan excluidos de esta Ley los miembros de las instituciones policiales de los municipios, las que se regirán por sus propios ordenamientos.
 
-*REFORMADO PÁRRAFO PRIMERO (SIC), P.O. No. 27 ALCANCE I, MARTES 05 DE ABRIL DE 2011) N DEL E. REFORMARON TODO EL ARTICULO.*
-
 ###### Artículo 6.
+
+*REFORMADO PÁRRAFO PRIMERO (SIC), P.O. No. 27 ALCANCE I, MARTES 05 DE ABRIL DE 2011) N DEL E. REFORMARON TODO EL ARTICULO.*
 
 Los trabajadores de confianza no están protegidos en cuanto a la estabilidad en el empleo y solo tendrán derecho a disfrutar de las medidas de protección al salario y gozarán de los beneficios de la seguridad social, en términos de la fracción XIV, del Apartado "B", del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. Los trabajadores de confianza no están protegidos en cuanto a la estabilidad en el empleo, por tanto, carecen de acción para demandar la indemnización constitucional por reinstalación o por despido, de conformidad con el mandato de la Carta Magna de la República, ya aludido.
 
@@ -182,9 +182,9 @@ Para los efectos del párrafo anterior, se requerirá autorización por escrito 
 
 Por cada 5 días de trabajo disfrutará el trabajador de dos días de descanso con goce de salario íntegro.
 
-*ADICIONADO, P.O. EDICIÓN No. 79, DE FECHA VIERNES 01 DE OCTUBRE DE 2021*
-
 ###### Artículo 22 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 79, DE FECHA VIERNES 01 DE OCTUBRE DE 2021*
 
 Son días de descanso obligatorio:
 
@@ -222,9 +222,9 @@ XV. El que determinen las leyes federales y locales electorales, en el caso de e
 
 Las mujeres disfrutarán de un mes de descanso antes de la fecha que aproximadamente se fije para el parto, y de otros dos meses después del mismo. Durante la lactancia tendrán dos descansos extraordinarios por día de media hora cada uno, para amamantar a sus hijos.
 
-*ADICIONADO, P.O. EDICIÓN No. 56 ALCANCE II, MARTES 15 DE JULIO DE 2025*
-
 ###### ARTICULO 23 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 56 ALCANCE II, MARTES 15 DE JULIO DE 2025*
 
 Las mujeres trabajadoras a quienes se les haya diagnosticado con dismenorrea primaria o secundaria en grado incapacitante, dispondrán de un permiso con goce de sueldo para ausentarse de su centro de trabajo hasta por dos días cada mes. Para tal efecto, deberán presentar el certificado médico que lo acredite, mismo que será emitido por personal especializado en alguna institución del Sistema de Salud Pública.
 
@@ -238,9 +238,9 @@ Cuando un trabajador no pudiere hace (sic) uso de las vacaciones en los período
 
 Durante las horas de jornada legal, los trabajadores al servicio del Estado, podrán desarrollar las actividades sociales y culturales que fueren compatibles con sus aptitudes, edad y condiciones de salud; pero sin menoscabo de la función específica que tengan asignada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 17 ALCANCE I, DE FECHA MARTES 27 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 25 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 17 ALCANCE I, DE FECHA MARTES 27 DE FEBRERO DE 2024*
 
 Las personas trabajadoras, tendrán derecho a licencia de cinco días hábiles con goce de sueldo, por el fallecimiento de padres, hijos, cónyuge, concubina o concubinario. Asimismo, podrán disfrutar de licencias médicas con goce de sueldo, cuando presenten una constancia expedida por algún Instituto de Seguridad Social para atender algún padecimiento por enfermedad o discapacidad, propio o de algún descendiente.
 
@@ -252,9 +252,9 @@ El órgano gubernamental que funja como patrón estará obligado a otorgar los d
 
 Salario es la retribución que debe pagarse al trabajador a cambio de los servicios prestados.
 
-*REFORMADO P.O. No. 68 ALCANCE I, DE FECHA MARTES 25 DE AGOSTO DE 2015*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. No. 68 ALCANCE I, DE FECHA MARTES 25 DE AGOSTO DE 2015*
 
 El salario será uniforme para cada una de las categorías de los trabajadores a los que se refiere el artículo 4º de esta Ley, los cuales serán aprobados por el Cabildo y fijados en el presupuesto de egresos del ejercicio fiscal que corresponda, cualquier modificación que pretenda hacerse al salario aprobado y fijado se llevará a cabo pudiendo oír los puntos de vista del sindicato para el efecto de que opinen en caso de supresión de partidas presupuestales que afecten a sus representados, qué grupo o grupos de trabajadores deben sufrir el reajuste, haciéndose al efecto los cambios y nombramientos que fueren necesarios.
 
@@ -430,9 +430,9 @@ i).- Por faltar más de tres días consecutivos a sus labores sin causa justific
 
 En los casos a que se refiere esta fracción, el trabajador responsable será separado de su empleo, pudiendo, sin embargo, ocurrir dentro de los tres días siguientes al de su separación, ante el Tribunal de Arbitraje, que resolverá en definitiva.
 
-*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
-
 ###### Artículo 36 bis.
+
+*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
 
 El trabajador podrá solicitar ante el Tribunal, a su elección, que se le reinstale en el trabajo que desempeñaba o que se le indemnice con el importe de tres meses de salario, a razón del que corresponda a la fecha en que se realice el pago.
 
@@ -456,9 +456,9 @@ III. Derogada
 
 IV. Cuando se trate de trabajadores eventuales.
 
-*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
-
 ###### Artículo 36 bis 2.
+
+*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
 
 Las indemnizaciones a que se refiere el artículo anterior consistirán:
 
@@ -478,9 +478,9 @@ CAPITULOI DEL SINDICATO.
 
 El Sindicato de Trabajadores al Servicio del Estado, Municipios y de los Organismos Públicos Coordinados y Descentralizados del Estado es la asociación de trabajadores estatales, municipales y de los Organismos Públicos Coordinados y Descentralizados del Estado, constituida para el estudio, mejoramiento y defensa de sus intereses comunes. Los trabajadores de confianza no podrán formar parte de este organismo.
 
-*ADICIONADO P.O. EDICIÓN No. 28 ALCANCE II, MARTES 07 DE ABRIL DE 2026*
-
 ###### ARTICULO 37 BIS.
+
+*ADICIONADO P.O. EDICIÓN No. 28 ALCANCE II, MARTES 07 DE ABRIL DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
@@ -524,15 +524,15 @@ XVIII. Intervenir indebidamente en la equidad del proceso sindical, alterando la
 
 XIX. Utilizar su cargo para influir en la opinión de las personas trabajadoras, afectando la libertad del voto sindical.
 
-*DEROGADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
-
 ###### ARTICULO 38.
+
+*DEROGADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
 
 derogado
 
-*REFORMADO, P.O. EDICIÓN No. 37 ALCANCE I, VIERNES 09 DE MAYO DE 2025*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. EDICIÓN No. 37 ALCANCE I, VIERNES 09 DE MAYO DE 2025*
 
 Para la constitución del sindicato y para su reconocimiento, será necesario que esté integrado por un mínimo de veinte trabajadores.
 
@@ -778,9 +778,9 @@ Los plazos para deducir las acciones a que se refieren las fracciones anteriores
 
 Desde el momento en que se determine la naturaleza de la incapacidad o de la enfermedad contraída; desde la fecha de la muerte del trabajador o desde que el Tribunal haya dictado la resolución definitiva.
 
-*ADICIONADO P.O. EDICIÓN No. 99 ALCANCE I, DE FECHA MARTES 10 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 74 BIS.
+
+*ADICIONADO P.O. EDICIÓN No. 99 ALCANCE I, DE FECHA MARTES 10 DE DICIEMBRE DE 2019*
 
 La caducidad tendrá por desistida de la acción y de la demanda intentada; operará de pleno derecho cualquiera que sea el estado procesal del juicio, desde el emplazamiento hasta antes de que se dicte el laudo, si transcurrido el término de noventa días naturales, no hubiere promoción de cualquiera de las partes que impulse el procedimiento.
 
@@ -846,15 +846,15 @@ V.- Para efectuar el registro de las condiciones generales de trabajo.
 
 #### CAPITULO III · DEL PROCEDIMIENTO ANTE EL TRIBUNAL DE ARBITRAJE
 
-*REFORMADO P.O. No. 68 ALCANCE I, DE FECHA MARTES 25 DE AGOSTO DE 2015*
-
 ###### ARTICULO 81.
+
+*REFORMADO P.O. No. 68 ALCANCE I, DE FECHA MARTES 25 DE AGOSTO DE 2015*
 
 El procedimiento para resolver todas las controversias que se sometan al Tribunal se reducirá a la presentación de la demanda respectiva que deberá hacerse por escrito o verbalmente por medio de comparecencia. El Tribunal está facultado y obligado a adoptar todas las medidas necesarias para el efecto de resolver los juicios en un término máximo de doce meses a partir de la presentación de la demanda.
 
-*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
-
 ###### Artículo 81 bis.
+
+*ADICIONADO, P.O. No. 68 ALCANCE I, FECHA MARTES 25 DE AGOSTO DE 2015*
 
 Cualquiera de las partes en el procedimiento que promuevan acciones, excepciones, incidentes, diligencias, ofrecimiento de pruebas, recursos y, en general, toda actuación en forma notoriamente improcedente, con la finalidad de prolongar, dilatar u obstaculizar la sustanciación o resolución de un juicio laboral, el Tribunal de Arbitraje le impondrá una multa de 10 a 50 veces el salario mínimo general vigente en la capital del Estado.
 
@@ -938,15 +938,15 @@ TITULO S E X T O.
 
 DE LOS MEDIOS DE APREMIO Y DE LA EJECUCION DE LOS LAUDOS.
 
-*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
-
 ###### ARTICULO 95.
+
+*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
 
 El tribunal, para hacer cumplir sus determinaciones, podrá imponer multas de 15 a 150 veces el valor diario de la Unidad de Medida y Actualización (UMA).
 
-*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
-
 ###### ARTICULO 96.
+
+*REFORMADO, P.O. EDICIÓN No. 17 ALCANCE I, VIERNES 27 DE FEBRERO DE 2024*
 
 Las multas se harán efectivas por la Secretaría de Finanzas y Administración del Estado, para lo cual el Tribunal girará el oficio correspondiente. La Secretaría de Finanzas y Administración del Estado, informará al Tribunal de haber hecho efectiva la multa señalando los datos relativos que acrediten su cobro.
 

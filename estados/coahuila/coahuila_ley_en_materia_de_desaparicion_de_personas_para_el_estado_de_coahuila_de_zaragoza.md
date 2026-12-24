@@ -843,9 +843,9 @@ XXVIII. Brindar asistencia técnica a las Fiscalías o Procuradurías de otras e
 
 XXIX. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 La Fiscalía de Personas Desaparecidas deberá remitir inmediatamente a la Fiscalía Especializada de la Fiscalía General de la República, los expedientes que conozcan cuando se actualicen los supuestos previstos en el artículo 24 de la Ley General, o iniciar inmediatamente la carpeta de investigación, cuando el asunto no esté contemplado expresamente como competencia de la federación.
 
@@ -877,9 +877,9 @@ El Ministerio Público que conozca del hallazgo de algún cadáver, fragmento o 
 
 El Ministerio Público tiene obligación de proporcionar los elementos necesarios para realizar las acciones a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 La Fiscalía en coordinación con la Fiscalía General de la República, celebrará acuerdos con autoridades e instituciones para coordinar las acciones de investigación de mexicanos en el extranjero y migrantes extranjeros en el estado.
 
@@ -939,9 +939,9 @@ Las autoridades encargadas de la búsqueda y la investigación, en los términos
 
 Asimismo, deberán designar el presupuesto suficiente para dar cumplimiento a lo señalado en el párrafo anterior.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 Las autoridades señaladas en el artículo anterior, estarán obligadas a procesar y proporcionar la información solicitada por la Comisión Nacional y la Fiscalía Especializada de la Fiscalía General de la República, para la elaboración de los programas nacionales. Asimismo están obligadas a colaborar con dichas autoridades para realizar las acciones que resulten necesarias en la elaboración de los programas.
 

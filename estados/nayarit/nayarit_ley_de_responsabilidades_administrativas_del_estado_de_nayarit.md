@@ -155,9 +155,9 @@ V. Cuenten, al menos, con los mismos deberes de diligencia y lealtad aplicables 
 
 #### CAPÍTULO II · LOS PRINCIPIOS Y DIRECTRICES QUE RIGEN LA ACTUACIÓN DE LOS SERVIDORES PÚBLICOS
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Condiciones estructurales y normativas. Todos los Entes Públicos están obligados a crear y mantener condiciones estructurales y normativas que permitan el adecuado funcionamiento del Estado en su conjunto, y la actuación ética y responsable de cada Persona Servidora Pública, en el marco del respeto a los derechos humanos, la buena administración pública y la perspectiva de género.
 
@@ -165,9 +165,9 @@ Para tal efecto, los Entes Públicos deberán considerar dentro de su estructura
 
 Los Ayuntamientos y órganos autónomos deberán contar con un Órgano Interno de Control para efectos de lo dispuesto en el párrafo anterior.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Principios rectores del servicio público. Las Personas Servidoras Públicas se sujetarán en el desempeño de su empleo, cargo, comisión o función, a los principios de austeridad, disciplina, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, integridad, rendición de cuentas, eficacia, eficiencia y racionalidad en el uso de los recursos públicos que rigen el servicio público.
 
@@ -373,15 +373,15 @@ En caso de que la Dependencia o Entidad no cuente con la suficiencia presupuesta
 
 Los titulares de los Órganos Internos de Control de los demás Entes Públicos y de los Órganos Constitucionales Autónomos, así como de las unidades especializadas que los conformen, serán nombrados en términos de sus respectivas disposiciones.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Convenios con el sector social o privado para autorregulación. Los Entes Públicos podrán suscribir convenios de colaboración con las personas físicas o morales que participen en contrataciones públicas, así como con las cámaras empresariales u organizaciones industriales o de comercio, con la finalidad de orientarlas en el establecimiento de mecanismos de autorregulación que incluyan la instrumentación de controles internos y un programa de integridad que les permita asegurar el desarrollo de una cultura de la ética, honestidad y buenas prácticas en su organización.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Mejores prácticas. En el diseño y supervisión de los mecanismos a que se refiere el artículo anterior, se considerarán las mejores prácticas internacionales sobre controles, ética, honradez e integridad en los negocios, además de incluir medidas que inhiban la práctica de conductas irregulares, que orienten a los socios, directivos y empleados de las empresas sobre el cumplimiento del programa de integridad y que contengan herramientas de Denuncia y de protección a denunciantes.
 
@@ -695,9 +695,9 @@ Para efectos de la fracción III, los Servidores Públicos que denuncien una Fal
 
 Omisión de enterar cuotas, aportaciones, cuotas sociales o descuentos. Es Falta Administrativa Grave, la omisión de enterar las cuotas, aportaciones, cuotas sociales o descuentos en los términos de las Leyes de la materia.
 
-*ADICIONADO, P.O. 13 DE FEBRERO DE 2026*
-
 ###### Artículo 69 Bis.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2026*
 
 Injerencia sindical. Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado de Nayarit, las cuales se sancionarán conforme a la presente Ley.
 
@@ -1345,9 +1345,9 @@ Presentación de los testigos. La presentación de los testigos será responsabi
 
 Testificación domiciliar. Quienes por motivos de edad o salud no pudieran presentarse a rendir su testimonio ante la Autoridad Resolutora, se les tomará su testificación en su domicilio o en el lugar donde se encuentren, pudiendo asistir las partes a dicha diligencia.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Testimonio de las Personas Servidoras Públicas. Las personas representantes de elección popular, las Magistradas y Magistrados del Tribunal Superior de Justicia, las Juezas y Jueces del Poder Judicial del Estado, las Magistradas y Magistrados del Tribunal de Disciplina Judicial, las y los miembros del Órgano de Administración Judicial, las Personas Servidoras Públicas que sean ratificadas o nombradas con la intervención del Congreso del Estado, el titular y secretarios del Poder Ejecutivo Estatal, municipal, los titulares de los Órganos Constitucionales Autónomos, rendirán su declaración por oficio, para lo cual les serán enviadas por escrito las preguntas y repreguntas correspondientes.
 
@@ -1861,9 +1861,9 @@ Se exceptúan del párrafo anterior, los Agentes del Ministerio Público, perito
 
 ##### SECCIÓN CUARTA · DE LA REVISIÓN
 
-*REFORMADO, P.O. 6 DE MARZO DE 2026*
-
 ###### Artículo 226.
+
+*REFORMADO, P.O. 6 DE MARZO DE 2026*
 
 Promoción de recurso de revisión. Las resoluciones que emita la Sala Colegiada de Recursos, podrán ser impugnadas por la Secretaría, los Órganos Internos de Control de los Entes Públicos y la Auditoría Superior, interponiendo el recurso de revisión, mediante escrito que se presente ante la Sala Colegiada de Recursos, dentro de los diez días hábiles siguientes a aquél en que surta sus efectos la notificación respectiva, en los términos previstos por la Ley Orgánica del Tribunal de Justicia Administrativa de Nayarit.
 
@@ -1991,9 +1991,9 @@ Para determinar la gravedad de la violación, el daño o el trastorno, se deber�
 
 En todos los casos, para establecer los criterios que determinen la gravedad de la responsabilidad del Servidor Público se considerarán los dictámenes o resoluciones precedentes emitidos en casos similares por la Comisión respectiva o el Pleno del Congreso del Estado, en su caso.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 241.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Procedencia de juicio político en contra del Gobernador, Diputados locales, Magistradas y Magistrados del Poder Judicial. El Gobernador del Estado, las Diputadas y los Diputados del Congreso del Estado, las Magistradas y Magistrados del Tribunal Superior de Justicia, las Magistradas y los Magistrados del Tribunal de Justicia Administrativa y las Magistradas y Magistrados del Tribunal de Disciplina Judicial, sólo podrán ser sujetos de juicio político por violaciones graves a la Constitución General, a la particular del Estado, a las Leyes federales y locales que de ellas emanen, así como por el manejo indebido de fondos y recursos.
 
@@ -2231,9 +2231,9 @@ Si se emite declaratoria de improcedencia, el Servidor Público continuará en e
 
 Causa de inicio de procedimiento de declaratoria de procedencia contra el Titular del Poder Ejecutivo del Estado. El Titular del Poder Ejecutivo del Estado sólo será sujeto al procedimiento de declaratoria de procedencia, tratándose de delitos de prisión preventiva oficiosa del orden común así considerados por el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 279.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2025*
 
 Delitos de orden federal. Tratándose de delitos del orden federal cuya comisión se impute al titular del Poder Ejecutivo del Estado, a los Diputados locales, a las Magistradas y Magistrados del Tribunal Superior de Justicia o a las Magistradas y Magistrados del Tribunal de Disciplina Judicial, una vez recibida por el Congreso del Estado la Declaratoria de Procedencia por la Comisión de Delitos dictada por la Cámara de Diputados del Congreso de la Unión, la Legislatura Local procederá en lo pertinente conforme a lo previsto en la presente Ley.
 

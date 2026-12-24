@@ -38,9 +38,9 @@ El Notario es la persona investida de fe pública, autorizada para autentificar 
 
 La función del Notario es vitalicia, y no se podrá destituir a los que la ejerzan legalmente, sino en los casos y con las formalidades que determinan las leyes, especialmente la presente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 24 DE OCTUBRE DE 1980*
 
 El Notario está obligado a ejercer sus funciones cuando para tal efecto sea requerido.
 
@@ -74,9 +74,9 @@ V.- Si su intervención notarial en el acto o el hecho que se le pide autorizar,
 
 VI.- Si tratándose de un asunto claramente contencioso, el Notario considera ser en el mismo un testigo a quien le toquen las tachas de la Ley conforme a la legislación común, por virtud de las personas a quien interesa o afecta el acto que se le pide autorizar.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 El ejercicio de la función del notario es incompatible con el desempeño de:
 
@@ -172,9 +172,9 @@ Recibidas las actas, dentro de los tres días siguientes, la Dirección de Notar
 
 XVIII. Las demás que establezcan las leyes.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2014*
-
 ###### Artículo 9o BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2014*
 
 Son obligaciones de los notarios, en materia de transparencia, las siguientes:
 
@@ -222,9 +222,9 @@ Todas las hojas del protocolo tendrán el número progresivo de su foliatura en 
 
 Las escrituras se asentarán en forma manuscrita o mediante el empleo de cualquier tipo de máquina de escribir o de impresión; también se podrán asentar mediante cualquier sistema de reproducción química, fotográfica, fotostática, electrostática, o hectográfica y en general por cualquier otro sistema análogo a los anteriores, siempre y cuando lo escrito sea perfectamente legible indeleble y claro. No se escribirán más de cuarenta líneas por página, a igual distancia una de las otras.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Notarios abrirán su protocolo, antes del primer instrumento, asentando una acta donde conste su nombre y apellidos, el número de la Notaría asignada, el lugar, domicilio de la Notaría, fecha de apertura, su sello y su firma. El 31 de diciembre de cada año, lo Notarios cerrarán su protocolo salvo permiso, licencias o encontrase ausentes del lugar de su residencia en los términos previstos por esta Ley, asentando bajo protesta, una certificación donde conste cuantos instrumentos contiene el protocolo que se cierra, de cuantas fojas está compuesto, cuantos instrumentos pasaron, cuántos no pasaron, cuantos están pendientes de autorización definitiva, señalando sus números, de cuantos documentos consta el apéndice y por último, la firma y el sello del Notario.
 
@@ -236,9 +236,9 @@ En las hojas que componen el protocolo, no deberán dejarse entre un instrumento
 
 Sin embargo, cuando el Notario utilice algún procedimiento de impresión o reproducción podrá, comenzar sus escrituras al principio de página, debiendo cancelar el espacio en blanco que quede de la anterior, de manera que para todos los efectos legales se le considere inutilizable.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Dentro de los noventa días siguientes a la fecha en que se cierre un protocolo, se procederá a su encuadernación bajo la más estricta vigilancia del Notario, debiendo observarse que los libros no deban exceder de 400 hojas o sea 800 páginas cada uno y si resultaren varios se numerarán progresivamente.
 
@@ -256,17 +256,17 @@ El Apéndice se encuadernará en los tomos que sean necesarios debiendo correspo
 
 Los Notarios intervendrán personalmente en todos los actos que autoricen, sin poder encomendarlos a otra persona. Tendrán obligación de indagar hasta donde sea posible la capacidad de las personas que ante ellos comparecen y a instruirlas del alcance y consecuencias legales del acto que van a otorgar, cerciorándose de que obran por su espontánea voluntad y sin coacción ni violencia.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Unicamente los titulares de la Notarías están facultados para extraer y trasladar de ellas sus protocolos.
 
 Los protocolos pertenecen al Estado, pero el Notario podrá conservarlos hasta por un plazo de 10 años. Transcurriendo este término, los remitirá a la Dirección de Notarías, dentro de los primeros 30 días del año en que deban ser enviados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Fuera de los casos de substitución autorizada a que se refiere esta Ley, son nulos los instrumentos que se autoricen en el protocolo por Notario diverso del que lo tiene a su cargo; el que se hubiere realizado esta autorización, así como el Notario responsable del protocolo sufrirán la pena de suspensión por un año y serán responsables de la indemnización de daños y perjuicios a las parte
 
@@ -280,9 +280,9 @@ Además serán nulos los instrumentos que autorice el Notario, en los casos en q
 
 Los protocolos no se presentarán a ninguna persona. Los instrumentos sólo podrán mostrarse a los interesados o a quienes representen sus derechos o sean sus herederos o legatarios. En caso de que se necesite el reconocimiento de alguna escritura, por orden administrativa o judicial dada por escrito, los Notarios pondrán de manifiesto el documento a que se refiere la orden en la misma Notaría, a los peritos encargados de hacer el reconocimiento o cotejo, o a los funcionarios y jueces que lo practiquen, lo que harán siempre en presencia del mismo Notario, quien pondrá razón de esta diligencia al margen del instrumento que haya motivado la inspección.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Notarios no violan el secreto profesional por el hecho de dar a las autoridades administrativas y judiciales los datos e informes que le soliciten, o los avisos que prevengan la Ley; pero si necesitaren copia de las escrituras o actas notariales, deberá pedirse al Notario por escrito sin que su expedición origine costo alguno para la autoridad solicitante.
 
@@ -300,9 +300,9 @@ En el protocolo no puede haber raspaduras ni enmendaduras de lo escrito; en caso
 
 Los documentos relativos a cada escritura formarán el apéndice, el que, a su vez, se considerará parte integrante del protocolo.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El apéndice de cada escritura se identificará con una carátula que llevará como membrete “apéndice del instrumento… del año … “. Y abajo del membrete se listarán por números, los documentos que lo forman.
 
@@ -318,15 +318,15 @@ Los documentos del apéndice por ningún motivo podrán ser desglosados, pero el
 
 #### CAPITULO CUARTO · DEL INDICE
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Los Notarios llevarán un índice en papel igual al del protocolo, en el que por orden cronológico anotarán un asiento por cada instrumento que otorguen en su protocolo, en el que se asentarán: el número del libro, el número de la escritura correspondiente, el de las hojas en que comienza y acaba, la fecha de su otorgamiento, la naturaleza del acto de que se trate y los nombres de los otorgantes. El índice únicamente será firmado y sellado por el notario, y se practicará por duplicado para que un tanto sea conservado por el Notario y el otro por la Dirección.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Al cerrarse el protocolo en la forma prevista en el artículo 14 de esta Ley, el Notario remitirá un tanto del índice al Archivo de Notarías, dentro del mes de febrero siguiente.
 
@@ -466,15 +466,15 @@ e).- Los hechos que presencie el Notario y que sean integrantes del acto que aut
 
 XXIV.- Se satisfacerán todos los demás requisitos establecidos por el Código Civil del Estado y por la Ley Reglamentaria del Registro Público de la Propiedad del Estado y demás Leyes aplicables.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Para que el Notario dé fe de que los comparecientes tienen capacidad legal, bastará con que no observe en ellas manifestaciones patentes de incapacidad natural y que no tenga noticias de que están sujetos a incapacidad civil.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Los comparecientes acreditaran su identidad ante el notario, con documentos oficiales y se asentará en la escritura los principales datos del documento respectivo.
 
@@ -522,9 +522,9 @@ Se exceptúan de lo dispuesto en el párrafo anterior, los actos que, conforme a
 
 Tratándose de protocolización de documentos o constancias judiciales, el notario hará previamente una relación que los identifique de la manera más clara; en todo caso agregará tales documentos o constancias al apéndice marcados con los números que les correspondan. El requisito de protocolización de documentos, incluyendo la llamada Nota del Timbre y los recibos de Traslación de Dominio, etcétera, será cumplido con el hecho de agregar el documento respectivo al apéndice, insertándolo posteriormente en el testimonio respectivo, mediante transcripción o incorporación de copia en los términos de la presente ley.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 1989*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 1989*
 
 Las transmisiones de bienes inmuebles, cuyo valor sea mayor de trescientas sesenta y cinco veces el salario mínimo general diario vigente en el Estado en el momento de la operación, y la Constitución, transmisión o cancelación de derechos reales sobre inmuebles por tal cantidad, deberán constar para su validez y escritura pública.
 
@@ -616,9 +616,9 @@ Todas las anotaciones marginales deberán llevar la firma o media firma o rúbri
 
 #### CAPITULO OCTAVO · DE LAS ACTAS FUERA DEL PROTOCOLO
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 60.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Acta Notarial es el instrumento original que el Notario levanta fuera de protocolo y autoriza con su firma y sello, para hacer constar un hecho que acontezca en su presencia.
 
@@ -692,9 +692,9 @@ Cuando se trate de cotejo de un documento con su copia fotostática, fotográfic
 
 #### CAPITULO PRIMERO · DISPOSICIONES PRELIMINARES
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Notarios en el Estado de Coahuila, serán de número y sólo podrán tener una oficina que se denominará "Notaría Pública No........." y estará abierta por lo menos ocho horas diarias, los días hábiles que lo sean para el Gobierno del Estado; en el exterior de la oficina y en lugar visible habrá un letrero, con el nombre y apellidos del Notario y el número de la Notaría.
 
@@ -706,9 +706,9 @@ También se inutilizarán por esa dependencia el sello del Notario que fallezca 
 
 Los Notarios sólo podrán ser suspendidos o cesados en los términos de la presente ley y previo el cumplimiento de todas y cada una de las formalidades que señala.
 
-*REFORMADO, P.O. 12 DE ENERO DE 1996*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. 12 DE ENERO DE 1996*
 
 El Ejecutivo del Estado, atendiendo entre otros indicadores, a las condiciones socioeconómicas de las poblaciones; al volumen de los actos que requieran la intervención notarial; a la permanencia, regularidad y continuidad de la misma función, fijará el número de Notarías y su residencia para cada Distrito, procurando que exista un Notario por cada veinte mil habitantes, en las poblaciones que excedan de esa cantidad. En aquellas cuya población sea menor, pero mayor de diez mil, procurará que cuenten con cuando menos un Notario, en atención a los mismos indicadores.
 
@@ -778,27 +778,27 @@ XII.- Pagar en la Tesorería General del Estado los derechos que señala la Ley 
 
 El requisito de que habla la fracción I del artículo anterior, se acreditará en la forma que previene el Código Civil; el requisito a que se refiere la fracción II del propio artículo mediante la presentación de la copia fotostática, certificada por Notario, del título correspondiente; los requisitos de que se ocupan las fracciones III y de la V a la X por una información de 7 testigos de reconocida reputación que residan en el lugar en donde el aspirante tenga su domicilio, información que se rendirá previa autorización del Supremo Tribunal de Justicia del Estado ante un Juez de Primera Instancia del Ramo Civil o Mixto del Distrito Judicial en donde radique el interesado. La información se recibirá con previa citación del Síndico del Ayuntamiento en donde radique el aspirante, quien podrá rendir prueba en contrario, emitiendo en todo caso su juicio razonado en pedimento formal. El Juez declarará comprobados o no los hechos, siendo esta resolución apelable por el interesado, o por el Síndico, en cuyo caso, la apelación se substanciará en la forma que previene el Código de Procedimientos Civiles. Concluida la información con la declaración definitiva se mandará archivar el expediente, expidiéndose previamente al interesado, el testimonio de ella, que será el comprobante de los hechos; el requisito, señalado en la fracción IV mediante certificación que expida el Consejo de Notarios del Estado; el requisito previsto en la fracción XI se justificará con la copia certificada del acta del examen respectivo, y el pago de los derechos de que habla la fracción XII con el recibo correspondiente expedido por la Tesorería General del Estado.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 78.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 El que pretenda examen para obtener patente de aspirante a Notario, lo solicitará por escrito al Ejecutivo del Estado, anexando las constancias necesarias para dar cumplimiento al artículo 76, notificando su domicilio para los efectos a que haya lugar.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 79.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Una vez reciba la solicitud, el Ejecutivo del Estado dictaminará sobre su procedencia, notificando al interesado.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 80.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Declarada la procedencia de la solicitud el Ejecutivo del Estado, señalará local, día y hora para que en la Capital del Estado, se celebre el examen correspondiente, notificándolo al interesado y a los sinodales que integrarán el Jurado, con treinta días hábiles de anticipación.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 81.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El jurado que lleve a cabo el examen se compondrá de 4 sinodales que serán: Un Representante del Ejecutivo, que deberá ser Licenciado en Derecho y de preferencia Notario, el cual fungirá como Presidente del jurado; un Representante del Presidente del Tribunal Superior de Justicia; el Director del Archivo de Notarías y un Representante del Consejo de Notarios. El Secretario del jurado será designado de entre los cuatro sinodales restantes por mayoría de votos. Los sinodales no podrán abstenerse de votar.
 
@@ -864,9 +864,9 @@ Los requisitos a que se refiere el Artículo anterior se comprobarán en la sigu
 
 Las certificaciones a que se refiere este artículo, deberán expedirse dentro de los siguientes 15 días hábiles, al de su solicitud.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Cuando de conformidad con lo dispuesto por el artículo 70, el Ejecutivo del Estado, acuerde la creación de una nueva Notaría, o cuando esté acéfala en alguna ya existente por cualquier causa que sea, el propio Ejecutivo revisará la relación de los aspirantes a Notario, a quienes se le haya otorgado la patente, a efecto de seleccionar al que o a los que deberán presentarse a sustentar el examen.
 
@@ -876,9 +876,9 @@ Una vez cubiertos los requisitos a que se refiere el artículo 90, el Ejecutivo 
 
 En los demás casos se observará lo dispuesto en los artículos siguientes.
 
-*REFORMADO, P.O. 12 DE ENERO DE 1996*
-
 ###### ARTICULO 93.
+
+*REFORMADO, P.O. 12 DE ENERO DE 1996*
 
 A efecto de cubrir las vacantes a que se refiere el artículo anterior, el Ejecutivo del Estado señalará día y hora para la celebración del examen de selección, informando de ello al Consejo de Notarios del Estado y a los aspirantes cuando menos con 15 días hábiles de anticipación a la fecha del examen, por medio de oficio enviado al domicilio que al efecto hubieren designado en su solicitud, mediante pieza postal certificada y con acuse de recibo.
 
@@ -910,9 +910,9 @@ Se declarará seleccionado al candidato que obtenga las más altas notas en los 
 
 Observándose, además, lo dispuesto en el artículo 85 de esta Ley.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 100.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Cumplidos los requisitos a que se refiere el Artículo 90 de esta Ley, el Ejecutivo del Estado, emitiendo opinión, remitirá el expediente al Congreso del Estado, quien expedirá el Decreto correspondiente otorgando el Fiat para ejercer el Notariado, el cual se sancionará por el Ejecutivo y ordenará su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -956,13 +956,13 @@ III.- Otorgar la protesta de ley ante el Ejecutivo del Estado dentro de los 30 d
 
 IV.- Establecer su Notaría e iniciar sus funciones, dentro de los 30 días siguientes a la fecha en que haya otorgado la protesta, informando de ello inmediatamente a las Autoridades y Dependencias mencionadas en la Fracción I y avisando al público mediante publicación a su costa en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2017*
-
 #### CAPITULO SEPTIMO · DE LAS LICENCIAS, SUSPENSIONES TEMPORALES, SUPLENCIAS, ASOCIACION DE NOTARIOS Y NOTARIOS ADJUNTOS
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
+*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2017*
 
 ###### ARTICULO 108.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Notarios tienen derecho a solicitar del Ejecutivo del Estado, licencia para separarse de su función hasta por el término de un año.
 
@@ -976,9 +976,9 @@ El Notario tiene derecho a que el Ejecutivo del Estado le otorgue licencia por t
 
 Una vez otorgada la licencia el Notario queda obligado a entregar personalmente en un plazo no mayor de 10 días hábiles siguientes, su protocolo y sello de autorizar a la Dirección de Notarías.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 109.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Notarios, sin necesidad de obtener licencia, podrán separarse del ejercicio de sus funciones o ausentarse del lugar de su residencia hasta por quince días hábiles consecutivos o alternados en cada trimestre o hasta por un mes en cada semestre, siempre y cuando haya más de un Notario en ejercicio en el Distrito y den previo aviso por escrito a la Dirección de Notarías.
 
@@ -986,9 +986,9 @@ Los Notarios, sin necesidad de obtener licencia, podrán separarse del ejercicio
 
 Las licencias se darán a conocer al Archivo de Notarías, al Consejo de Notarios, al Registro Público de la Propiedad del Distrito Judicial en donde radique y a las oficinas fiscales del mismo domicilio y se publicará por una sola vez en el Periódico Oficial del Gobierno del Estado, a costa del solicitante.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Notario de número tiene derecho de proponer al Ejecutivo del Estado el nombramiento de su suplente en el caso de licencia, suplente que siempre será otro Notario en funciones en el mismo Distrito. El Ejecutivo del Estado al acordar la concesión de la licencia solicitada, determinará que se haga cargo de la Notaría el Notario sustituto propuesto, el cual sólo podrá autorizar las escrituras que se hubieren otorgado en debida forma, hasta antes del otorgamiento de la licencia, en términos del artículo 39 de esta ley. Se exceptúa la hipótesis prevista en el párrafo tercero del artículo 108 de esta Ley, en cuyo caso no habrá sustituto.
 
@@ -996,9 +996,9 @@ El Notario de número tiene derecho de proponer al Ejecutivo del Estado el nombr
 
 El Notario no podrá interrumpir el uso de la licencia concedida reintegrándose al ejercicio del cargo y proseguir después el disfrute de aquélla por el tiempo que restare, con tal que la interrupción no exceda de la mitad del plazo concedido. La interrupción deberá comunicarse a las Autoridades mencionadas en el artículo 110 de esta Ley y publicarse en los términos de la misma disposición legal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 113.
+
+*REFORMADO PRIMER PARRAFO, P.O. 24 DE OCTUBRE DE 1980*
 
 Son causas de suspensión temporal de un Notario en el ejercicio de sus funciones, las originadas por:
 
@@ -1022,9 +1022,9 @@ La resolución determinando la suspensión temporal y el nombramiento del sustit
 
 El Notario suplente, cuando actúe tendrá las mismas facultades, derechos, responsabilidades de su actuación y obligaciones que el titular; actuará en el protocolo de éste y en consecuencia, los instrumentos que autoricen tendrán el mismo valor que los autorizados por el titular.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 115.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 En los casos de sustitución temporal por licencia, no se trasladarán los protocolos a la Notaría del sustituto y los actos e instrumentos que autorice se harán en el domicilio de la Notaría del sustituido.
 
@@ -1040,9 +1040,9 @@ El Notario sustituto tendrá derecho en todo caso a percibir íntegramente los h
 
 No se considerarán como ausencias las salidas que por razones de su cargo tenga que hacer el Notario.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 118 A.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE DICIEMBRE DE 2017*
 
 Los titulares de las Notarías Públicas correspondientes al mismo Distrito notarial y al mismo domicilio dentro del municipio en que actúan, podrán asociarse por el tiempo que estimen conveniente.
 
@@ -1056,9 +1056,9 @@ La falta definitiva de cualquiera de los Notarios Asociados, será causa de term
 
 Los Convenios de Asociación y la disolución de los mismos, por cualquier causa, deberán registrarse en la Dirección de Notarías del Estado y en la Oficina del Registro Público de la Propiedad y de Comercio del Distrito que corresponda al de las Notarías que se pretenden asociar. Tanto los Convenios de Asociación como de disolución serán publicados en el Periódico Oficial del Gobierno del Estado.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 118 B.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Notario de Número podrá designar a un Notario Adjunto, cuando el Ejecutivo por conducto del Secretario de Gobierno le haya concedido la licencia a que se refiere el párrafo tercero del artículo 108 de esta ley.
 
@@ -1066,9 +1066,9 @@ Una vez autorizada la licencia, el Notario de Número deberá dar a conocer por 
 
 El examen de Notario Adjunto, se llevará a cabo dentro de los treinta días siguientes a la solicitud que lleve a cabo el notario de número, bajo la autorización y supervisión del Secretario de Gobierno o de la persona que él autorice, el cual consistirá en un examen teórico práctico, en caso de aprobarse se procederá a la publicación en el Periódico Oficial del Gobierno del Estado, en caso contrario se le requerirá al notario de número para que en un plazo de quince días haga una nueva propuesta de notario adjunto, para proceder a su evaluación.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 118 C.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Ejecutivo por conducto del Secretario de Gobierno sólo podrá oponerse a la designación del Notario Adjunto cuando éste no cumpla con alguno de los requisitos señalados. Si el Notario Adjunto designado cumple con todos los requisitos el Ejecutivo por conducto del Secretario de Gobierno expedirá el acuerdo respectivo dentro de los treinta días siguientes a recibida la solicitud.
 
@@ -1078,9 +1078,9 @@ También deberá proveerse a su costa del sello de autorizar; y registrar su sel
 
 El Notario de Número, una vez obtenida la licencia y designado al Notario Adjunto, deberá entregar a la Dirección de Notarías su sello de autorizar en el plazo establecido en esta ley.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 118 D.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Notario Adjunto ejercerá su función en el índice, protocolo y apéndice del Notario de Número, pero en todas las actas fuera de protocolo y en los instrumentos que autorice de manera preventiva y definitiva asentará lo siguiente:
 
@@ -1090,9 +1090,9 @@ El Notario Adjunto, en el ejercicio de su función, tendrá todas las atribucion
 
 El Notario de Número será obligado solidario en las responsabilidades que adquiera el Notario Adjunto durante el desempeño del cargo.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 118 E.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Notario de Número con licencia, podrá solicitar en cualquier tiempo al Titular del Ejecutivo por conducto del Secretario de Gobierno, revocar el acuerdo de designación de Notario Adjunto y en su caso, realizar una nueva propuesta de acuerdo a los artículos 118-B Y 118-C.
 
@@ -1102,13 +1102,13 @@ El Notario de Número, una vez concluida la actividad incompatible con el ejerci
 
 La reanudación como la revocación deberán comunicarse dando aviso de ello por escrito a la Dirección de Notarías, al Registro Público del Estado de Coahuila de Zaragoza, al Consejo de Notarios y a la Delegación del Colegio de Notarios que le corresponda. Asimismo, lo dará a conocer publicando, a su solicitud y costa, dicho aviso por una sola vez en el Periódico Oficial.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 11 DE JULIO DE 2014*
-
 #### CAPITULO OCTAVO · DE LA TERMINACION DEL CARGO DE NOTARIO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2014*
+*REFORMADA SU DENOMINACIÓN, P.O. 11 DE JULIO DE 2014*
 
 ###### ARTICULO 119.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2014*
 
 El cargo de Notario termina por cualquiera de las siguientes causas:
 
@@ -1130,9 +1130,9 @@ VI.- Sanción impuesta por los tribunales competentes por sentencia firme e irre
 
 En los casos de las fracciones I y II de este artículo, si estuviera en ejercicio de la función notarial un Notario Adjunto, con al menos tres años de antigüedad en su cargo en forma consecutiva o no, este tendrá derecho a solicitar al Ejecutivo por conducto del Secretario de Gobierno, a través de la Dirección de Notarías se le designe como titular de dicha notaría, siempre que cumpla con los requisitos que establece el artículo 90 de la presente ley.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 120.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Se considerará abandonado el cargo y en consecuencia quedará sin efecto el nombramiento de Notario, si dentro del término de 30 días siguientes al de la protesta rendida ante la autoridad respectiva el Notario no procede a iniciar sus funciones y a fijar su residencia en el lugar en que deba desempeñarlas, salvo caso de fuerza mayor que se lo impida a juicio del Secretario de Gobierno. En este caso de excepción, el término empezará a contar cuando la causa haya cesado.
 
@@ -1150,9 +1150,9 @@ En estos casos previo procedimiento señalado en el artículo 159 de esta Ley, e
 
 El Notario puede renunciar a su cargo ante el Ejecutivo del Estado, pero como abogado, quedará impedido por intervenir, con carácter de mandatario judicial, en los litigios que se relacionen con las escrituras que hubiere autorizado.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 122.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 Los Oficiales del Registro Civil, ante quienes se registre el fallecimiento de un Notario, lo comunicarán dentro de los 5 días hábiles siguientes y remitirán copia certificada del acta respectiva a la Dirección de Notarías.
 
@@ -1160,27 +1160,27 @@ Los Oficiales del Registro Civil, ante quienes se registre el fallecimiento de u
 
 Siempre que se promueva judicialmente la interdicción de algún Notario, el Juez respectivo comunicará tal hecho por escrito al Secretario del Ejecutivo del Estado.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 124.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Tan luego como el Secretario de Gobierno tenga conocimiento de que un Notario adolece de impedimentos físicos o intelectuales de conformidad con esta Ley para el ejercicio del Notariado, requerirá al Consejo de Notarios, para que proponga 5 médicos de los cuales se designarán 2 para que determinen acerca de la naturaleza del padecimiento y si éste lo imposibilita para actuar y la duración del mismo.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 125.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Comprobados los hechos que originen la terminación del nombramiento de Notario, el Secretario de Gobierno dictará acuerdo en tal sentido, designando al sustituto, que siempre lo será otro Notario en funciones en el mismo Distrito, el cual sólo podrá autorizar las escrituras que se hubieren otorgado en debida forma, en términos del artículo 39 de esta ley. lo cual se publicará por una sola vez en el Periódico Oficial y se comunicará a las autoridades a que se refiere el artículo 110 de esta Ley.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 126.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Dictado el acuerdo de terminación del cargo de Notario, el Secretario de Gobierno a través de la Dirección de Notarías, con un representante del Consejo de Notarios, procederá a levantar la diligencia correspondiente para la clausura del protocolo, en los términos del artículo 128; remitiéndose el mismo al Archivo de Notarías, para que sea entregado al Notario que lo suceda en sus funciones.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 127.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 El Notario sustituto, que suceda en sus funciones a aquél cuya terminación del nombramiento se acordó, autorizará los actos o contratos que en su caso proceda y expedirá los testimonios respectivos, en términos del artículo 39 de esta ley.
 
@@ -1188,9 +1188,9 @@ Una vez concluidos los trámites, el protocolo se remitirá a la Dirección de N
 
 #### CAPITULO NOVENO · CLAUSURA DE PROTOCOLOS
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 128.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Cuando por cualquier circunstancia haya lugar a clausurar un protocolo, esta diligencia se efectuará siempre con la intervención de un representante del Ejecutivo del Estado, que será designado por el Secretario de Gobierno, y otro del Consejo de Notarios. Los interventores al cerrar los libros de protocolo procederán a poner razón de la causa que motive el acto en el protocolo del año y agregarán todas las circunstancias que estimen convenientes, suscribiendo dicha razón con sus firmas.
 
@@ -1202,9 +1202,9 @@ Los interventores que fueren designados para actuar en la clausura de un protoco
 
 El Notario que por cualquier causa reciba una Notaría ya establecida, deberá hacerlo por riguroso inventario de los libros y documentos a que se refiere el artículo anterior sin que esté facultado para tomar posesión de los demás bienes que se encuentren en la oficina del Notario a quien substituye. La diligencia de recepción se llevará a cabo con asistencia de los interventores a que se refiere el artículo 128. De la misma se levantará acta por cuadruplicado, cuyos ejemplares se distribuirán entre el Ejecutivo del Estado, el Consejo de Notarios, el Notario que reciba la Notaría y el Notario substituto.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 131.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 El Notario substituido tiene derecho a asistir a las diligencias de clausura de protocolo y de entrega de éste al Notario substituto. Si la vacante es por causa de delito, asistirá también a dichas diligencias el Agente del Ministerio Público que designe el Procurador General de Justicia del Estado.
 
@@ -1294,9 +1294,9 @@ Cada año, si la Secretaría del Ejecutivo estima conveniente, se practicará un
 
 Además de las visitas ordinarias, la Dirección de Notarías podrá ordenar que se practiquen visitas especiales, en cualquier tiempo y a cualquier Notaría y sin necesidad de notificación previa.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 144.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Cuando la visita tenga por objeto la investigación de un delito, cuya averiguación se esté practicando por las autoridades competentes, se dará aviso al Notario con 8 días de anticipación.
 
@@ -1316,9 +1316,9 @@ III.- Si la visita tiene por objeto un instrumento determinado, se examinarán l
 
 IV.- En todo caso el visitador cuidará de cerciorarse que, después de tres meses de cerrados los protocolos hayan sido encuadernados con sus correspondientes apéndices.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 De toda visita se levantará un acta circunstanciada donde se harán constar en su caso las irregularidades del Notario en el ejercicio de su función; se consignarán en general los puntos en que la Ley no haya sido fielmente cumplida y los hechos y fundamentos que el Notario exponga en su defensa. El Notario tendrá derecho a duplicado del acta firmada por el visitador y por él mismo.
 
@@ -1326,21 +1326,21 @@ Cuando la visita fuere ordinaria, se concederá al Notario un plazo de conformid
 
 Cuando la visita fuere especial, con excepción de la visita especial que se realiza con el objeto de realizar nuevas investigaciones por la Dirección de Notarías, conforme el artículo 159 fracción 4 de eta ley, se concederá al Notario un plazo de conformidad con el visitador para que demuestre ante la Dirección de Notarías haber subsanado las irregularidades detectadas, en caso contrario se dará inicio al procedimiento previsto en los artículos 157 y siguientes de la presente Ley.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 147.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Las visitas ordinarias se practicarán por orden del Secretario de Gobierno y se llevarán a cabo por la Dirección de Notarías con los visitadores asignados a su cargo.
 
 ### TITULO QUINTO
 
-*REFORMADA SU DENOMINACION, P.O. 24 DE OCTUBRE DE 1980*
-
 #### CAPITULO UNICO · DE LA DIRECCION DE NOTARIAS
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
+*REFORMADA SU DENOMINACION, P.O. 24 DE OCTUBRE DE 1980*
 
 ###### ARTICULO 148.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 La Dirección de Notarías tendrá a su cargo la atención y el despacho de todos los asuntos relacionados con el Notariado, así como la organización, conservación y guarda del archivo de notarías. Para tal efecto, será dotada del presupuesto que le permita contar con las áreas necesarias para el eficiente desempeño de sus funciones, entre ellas la de asuntos jurídicos, quejas, testamentos, informática, administración y archivo.
 
@@ -1358,9 +1358,9 @@ III.- Con los demás documentos propios del Archivo correspondiente; y
 
 IV.- Con los sellos de los Notarios que deben depositarse o inutilizarse conforme a las prescripciones de esta Ley.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 150.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 La Dirección de Notarías dependerá de la Secretaría General de Gobierno y estará a cargo de un Director nombrado y removido libremente por el Ejecutivo del Estado, y del personal que determine el presupuesto de egresos del Estado.
 
@@ -1368,15 +1368,15 @@ La Dirección de Notarías dependerá de la Secretaría General de Gobierno y es
 
 El director de notarías deberá tener título de abogado, licenciado en derecho o en ciencias jurídicas, contar con conocimientos suficientes en derecho notarial y ser persona de reconocida solvencia moral.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 151.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 La Dirección de Notarías usará un sello igual al de los Notarios, pero en su circunferencia dirá: "Dirección de Notarías, Estado de Coahuila de Zaragoza".
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 152.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 A la Dirección de Notarías corresponde el despacho de los siguientes asuntos:
 
@@ -1418,15 +1418,15 @@ XVII.- Establecer los mecanismos y medios de comunicación, físicos, electróni
 
 XVIII.- Las demás que expresamente le confieran las leyes.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
-
 ###### ARTICULO 153.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 1980*
 
 La Dirección de Notarías, será responsable de la custodia, conservación y guarda de los protocolos, sellos, libros, papeles y demás documentos que se hallen en el Archivo de Notarías; el titular tendrá la misma responsabilidad que los Notarios en ejercicio, respecto de los testimonios que expida; y las faltas o irregularidades que cometa en el ejercicio de su cargo, serán sancionadas por el Ejecutivo del Estado, con las penas determinadas en esta Ley.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 154.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Para el eficaz desempeño de su función, la Dirección de Notarías, contará con los visitadores que determine el Secretario de Gobierno, quienes deberán tener título de Licenciado en Derecho y conocimientos sobre la función notarial.
 
@@ -1436,15 +1436,15 @@ Los visitadores ejercerán las funciones que les sean encomendadas por el titula
 
 #### CAPITULO UNICO · DE LAS RESPONSABILIDADES Y SANCIONES
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 155.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Los Notarios serán responsables civil, penal y administrativamente de los daños y perjuicios que por ignorancia, negligencia, dolo o culpa ocasionen a las partes o a terceros en el ejercicio de su función.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 156.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 De la responsabilidad civil en que incurran los Notarios conocerán los tribunales civiles a instancia de parte legítima, en los términos de su respectiva competencia.
 
@@ -1452,9 +1452,9 @@ De la responsabilidad penal los Notarios son responsables por los delitos que co
 
 Las acusaciones, denuncias o querellas por delitos atribuidos a los Notarios en ejercicio de sus funciones se presentarán ante el Procurador General de Justicia del Estado, quien dará vista con ellas a la Secretaría de Gobierno y al Consejo de Notarios para que intervengan previamente y rindan su dictamen en un plazo de quince días hábiles, hecho lo cual se procederá conforme a la ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2017*
 
 La responsabilidad administrativa en que incurran los Notarios por violaciones a la presente ley, derivadas de vistas ordinarias o especiales y de la interposición de quejas, se hará efectiva por el Secretario de Gobierno, aplicando, en su caso, las sanciones siguientes:
 
@@ -1468,9 +1468,9 @@ III.- Suspensión del cargo hasta por un año; y
 
 IV.- Separación definitiva del cargo.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 158.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Cualquier persona usuaria de los servicios notariales, bajo su más estricta responsabilidad y acompañando los elementos de prueba correspondientes, podrá presentar ante la Dirección de Notarías Queja por escrito, fundada y motivada, por los actos u omisiones realizados por el Notario que, a su juicio, constituyan incumplimiento a la presente ley y le causen demora injustificada en el trámite solicitado, o daños y perjuicios en su patrimonio.
 
@@ -1478,9 +1478,9 @@ Las quejas anónimas o que no están suscritas o ratificadas por el interesado s
 
 La Dirección de Notarías tiene la obligación de respetar y hacer respetar el derecho a la presentación de quejas, y de evitar que con motivo de éstas se causen molestias indebidas al quejoso.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 159.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
 Tratándose de actos u omisiones del Notario que pudieran motivar cualquiera de las sanciones a que se refiere el artículo 157, antes de dictar resolución sobre el particular se seguirá el procedimiento en el orden siguiente:
 
@@ -1500,9 +1500,9 @@ El Secretario de Gobierno dentro de los 15 días hábiles siguientes resolverá 
 
 Para la aplicación de las sanciones previstas en el artículo 157 el Secretario de Gobierno, al motivar su resolución, deberá tomar en cuenta las circunstancias y la gravedad del caso, las violaciones a la ley, los daños y perjuicios que directamente se hayan ocasionado, si los hubo, el grado de diligencia del Notario para la solución del problema, su antigüedad en el cargo, sus antecedentes profesionales y los servicios prestados por él al Gobierno, a la Sociedad y al Notariado.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2014*
-
 ###### ARTICULO 160.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2014*
 
 Los Notarios no son responsables por los daños y perjuicios que se ocasionen con motivo de los actos o negocios jurídicos otorgados ante su fe, cuando:
 
@@ -1688,21 +1688,21 @@ b).- El 1% del valor catastral del inmueble, tratándose de vivienda de tipo pop
 
 Se entenderá que el arancel notarial a que se refieren los incisos 1º y 2º incluye la totalidad de las operaciones que se protocolicen en uno o más instrumentos y que se requieran para la titulación de la vivienda de interés social y de tipo popular, tales como enajenación del inmueble, la cancelación de créditos y mutuos con garantía hipotecaria.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 1993*
-
 ###### ARTICULO 186.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 1993*
 
 Para los efectos del Artículo anterior, se considera vivienda de interés social aquella cuyo valor, al término de su edificación, no exceda de la suma que resulte de multiplicar por quince el salario mínimo general elevado al año vigente en el Estado; y vivienda de tipo popular, aquella cuyo valor, al término de su edificación, no exceda de la suma que resulte de multiplicar por veinticinco el salario mínimo general vigente en el Estado elevado al año.
 
-*REFORMADO, P.O. 31 DE AGOSTO DE 1993*
-
 ###### ARTICULO 187.
+
+*REFORMADO, P.O. 31 DE AGOSTO DE 1993*
 
 Con excepción de lo dispuesto en el Artículo 185 de esta ley, los honorarios con cantidades fijas que señala el presente arancel, se incrementarán automáticamente al inicio de cada año, de acuerdo con el porcentaje en que se incrementan los salarios mínimos en el Estado.
 
-*ADICIONADO, P.O. 31 DE AGOSTO DE 1993*
-
 ###### ARTICULO 188.
+
+*ADICIONADO, P.O. 31 DE AGOSTO DE 1993*
 
 Cualquier caso no previsto en este arancel, se cotizará de acuerdo con el que tenga más semejanza con los antes señalados.
 

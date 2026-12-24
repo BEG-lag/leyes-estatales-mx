@@ -93,27 +93,27 @@ IX. El desarrollo integral, sostenible y prioritario de los pueblos y comunidade
 
 Los planes y programas a que se refiere esta Ley especificarán los mecanismos de coordinación y concertación entre el Poder Ejecutivo del Estado, el Poder Ejecutivo federal, los ayuntamientos y la sociedad.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Poder Ejecutivo convocará a los integrantes de los otros Poderes del Estado y a los organismos con autonomía reconocida por la Constitución Política para el Estado de Guanajuato, en el proceso de planeación a efecto de evaluar y, en su caso, incorporar sus propuestas para el desarrollo de la entidad.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 El Poder Ejecutivo del Estado y los ayuntamientos conducirán la planeación del desarrollo con la colaboración del consejo estatal y de los consejos municipales, respectivamente, con la participación de la sociedad y de conformidad con lo dispuesto en la presente Ley, en la Ley para el Gobierno y Administración de los Municipios del Estado de Guanajuato y las demás disposiciones legales aplicables.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Las dependencias y entidades del Poder Ejecutivo del Estado, así como las de la administración pública municipal deberán sujetar sus programas a los objetivos, estrategias, metas, acciones e indicadores de la planeación del desarrollo. Para este efecto, las personas titulares de las dependencias y entidades establecerán mecanismos de administración, coordinación y evaluación en el ejercicio de las atribuciones que les correspondan en alineamiento con los instrumentos de la planeación del desarrollo.
 
-*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Las dependencias y entidades del Poder Ejecutivo del Estado deberán planear y conducir sus actividades con perspectiva intercultural, de género y de respeto a los derechos humanos, con la finalidad de impulsar la igualdad sustantiva y la inclusión de grupos en situación de vulnerabilidad, así como con sujeción a los objetivos y prioridades de la planeación nacional de desarrollo, a fin de cumplir con la obligación del Estado de garantizar que éste sea equitativo, incluyente, integral, sustentable y sostenible.
 
@@ -171,13 +171,13 @@ II. Involucrar a la sociedad organizada en la planeación y evaluación del desa
 
 III. Garantizar la participación informada y respetuosa de los pueblos y comunidades indígenas y afromexicanas en los procesos de planeación, seguimiento y evaluación del desarrollo estatal y municipal, reconociendo su derecho a ser consultados de manera previa, libre e informada sobre las acciones, programas y políticas públicas que les afecten
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE JUNIO DE 2013*
-
 #### Capítulo III · Instituto de Planeación, Estadística y Geografía del Estado de Guanajuato
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE JUNIO DE 2013*
 
 ###### Artículo 14.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 El Instituto coordinará el sistema de planeación, y el sistema de información.
 
@@ -293,9 +293,9 @@ IX. Propiciar vínculos de coordinación con otras estructuras de planeación pa
 
 X. Las demás que señale el reglamento de esta Ley.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Para la integración y funcionamiento de los consejos regionales, sectoriales y especiales deberán observarse los criterios de pluralidad, equidad de género, representatividad y especialidad. En el reglamento de esta Ley se determinarán los procedimientos para su integración y funcionamiento.
 
@@ -367,9 +367,9 @@ D. Planes municipales de desarrollo:
 
 a) Programas derivados del programa de gobierno municipal.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 24 bis.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Los instrumentos del sistema de planeación deberán contener, por lo menos, un diagnóstico general sobre la problemática que buscan atender, los objetivos específicos y su contribución al logro de las metas del Plan Estatal o Municipal de Desarrollo, las estrategias y líneas de acción que permitan alcanzar los objetivos del programa, así como los indicadores de desempeño que permitan su monitoreo, evaluación y actualización.
 
@@ -377,9 +377,9 @@ Los instrumentos del sistema de planeación deberán contener, por lo menos, un 
 
 En todos los casos, los instrumentos del sistema de planeación establecerán los mecanismos para incorporar de forma transversal la perspectiva de género.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 25.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Plan Estatal de Desarrollo contendrá un diagnóstico general de los temas prioritarios para el Estado, los objetivos y estrategias sectoriales y regionales para el desarrollo de la entidad por un periodo de al menos veinticinco años, e indicadores de desempeño que permitan su monitoreo, evaluación y actualización en el quinto año de la administración en turno, garantizando la concordancia con el Plan Nacional de Desarrollo.
 
@@ -393,9 +393,9 @@ El Programa de Gobierno del Estado contendrá los objetivos, estrategias y metas
 
 El Programa de Gobierno del Estado deberá ser elaborado por las dependencias y entidades del Poder Ejecutivo y aprobado por la persona titular del Poder Ejecutivo dentro de los primeros seis meses de su gestión; tendrá una vigencia de seis años y se actualizará cuando menos al tercer año de la administración o cuando el Ejecutivo lo considere necesario.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
 
 El Plan Estatal de Desarrollo, el Programa de Gobierno del Estado y sus respectivas actualizaciones deberán ser remitidos al Congreso del Estado por la persona titular del Poder Ejecutivo, para su conocimiento.
 
@@ -407,9 +407,9 @@ El Programa de Gobierno del Estado indicará qué programas sectoriales, especia
 
 Los programas referidos en el párrafo anterior se aprobarán por la persona titular del Poder Ejecutivo del Estado.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
 
 Los programas sectoriales, especiales, regionales e institucionales tendrán vigencia durante la gestión de la persona titular del Poder Ejecutivo que los apruebe y deberán ser actualizados con la periodicidad que se establezca en el Reglamento de esta Ley.
 
@@ -417,17 +417,17 @@ Los programas sectoriales, especiales, regionales e institucionales tendrán vig
 
 Los programas sectoriales se sujetarán a los objetivos, metas y estrategias del Programa de Gobierno y regirán el desempeño de las dependencias y entidades del Poder Ejecutivo comprendidas en el sector de que se trate.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 31.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
 
 Los programas institucionales se sujetarán a las metas y acciones contenidas en el programa sectorial correspondiente; serán elaborados por las dependencias y entidades del Poder Ejecutivo y sometidos a aprobación de las personas titulares o de sus respectivos órganos de gobierno, según corresponda. Estos programas constituirán la base para la integración del gasto operativo y de inversión de las dependencias y entidades del Ejecutivo.
 
 Los programas institucionales se comunicarán a la Secretaría coordinadora de sector para su conocimiento.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 La Secretaría de Finanzas, con las dependencias correspondientes establecerá el sistema de programación del gasto público.
 
@@ -445,21 +445,21 @@ En la elaboración de los programas regionales deberán participar los municipio
 
 En las regiones donde existan pueblos y comunidades indígenas y afromexicanas, se deberá garantizar su participación informada y representativa en la elaboración, seguimiento y evaluación de dichos programas, respetando su derecho a ser consultados de manera previa, libre e informada sobre las acciones y políticas públicas que les afecten. En estos casos, los programas regionales deberán incorporar de manera específica acciones, estrategias y objetivos que promuevan su desarrollo integral, sostenible y culturalmente pertinente, reconociendo su identidad, derechos colectivos y formas propias de organización social, política y económica.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Los programas especiales serán aprobados por la persona titular del Poder Ejecutivo; deberán referirse a la atención de un tema o área geográfica estratégicos y podrán contener acciones a realizar por una o varias dependencias y entidades de la administración pública estatal.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 Los programas de desarrollo urbano y de ordenamiento ecológico territorial estatal, municipales, de áreas conurbadas o zonas metropolitanas, se regirán por el Código Territorial para el Estado y los Municipios de Guanajuato.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 Una vez aprobados los planes y programas del sistema de planeación por la persona titular del Poder Ejecutivo del Estado y los ayuntamientos, en el ámbito de su respectiva competencia, se publicarán en el Periódico Oficial del Gobierno del Estado.
 
@@ -471,9 +471,9 @@ Las dependencias y entidades del Poder Ejecutivo del Estado elaborarán programa
 
 El Plan Estatal de Desarrollo y los programas derivados de éste serán obligatorios para las dependencias y entidades del Poder Ejecutivo.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 Los instrumentos de planeación del estado serán considerados como información pública de oficio en los términos de la Ley de Transparencia y Acceso a la Información Pública para el Estado y los Municipios de Guanajuato.
 
@@ -491,9 +491,9 @@ Deberá además integrar información relacionada con los planes y programas fed
 
 Asimismo, se incorporarán informes y documentos relevantes derivados de actividades científicas, académicas, trabajos técnicos o de cualquier índole en materia de desarrollo urbano y ordenamiento ecológico territorial, realizados en el Estado por personas físicas o morales, nacionales o extranjeras.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 41 bis.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Sistema Estatal de Información Estadística y Geográfica cuenta con los siguientes Subsistemas:
 
@@ -543,21 +543,21 @@ V. En las regiones donde existan pueblos y comunidades indígenas y afromexicana
 
 VI. Cumplidas las formalidades para su aprobación, el plan o programa respectivo o sus actualizaciones deberán ser publicados en el Periódico Oficial del Gobierno del Estado y en los periódicos de circulación de la entidad, así como en el municipio correspondiente.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado y los ayuntamientos, emitirán los lineamientos que determinen la organización para la participación social, en el consejo estatal y los consejos municipales, respectivamente.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado y los ayuntamientos promoverán las acciones de la sociedad organizada a fin de propiciar la consecución de las estrategias y objetivos de los planes y los programas a que se refiere esta Ley.
 
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado y los ayuntamientos podrán solicitar la opinión, asesoría, análisis y consulta de instituciones y organizaciones académicas, profesionales y de investigación en las diversas materias que inciden en el desarrollo.
 
@@ -569,9 +569,9 @@ El Poder Ejecutivo estatal y los ayuntamientos podrán convenir entre ellos, as�
 
 Asimismo, podrán convenir la realización de acciones previstas en los planes y programas a que se refiere esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 49.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 10 DE NOVIEMBRE DEL 2026*
 
 La persona titular del Poder Ejecutivo del Estado podrá celebrar convenios de coordinación con otras entidades federativas, para la planeación del desarrollo de las regiones interestatales.
 

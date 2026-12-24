@@ -821,9 +821,9 @@ El Presidente deberá hacer públicas, en su totalidad o en extracto, las recome
 
 La Comisión Estatal notificará inmediatamente a los quejosos los resultados de la investigación, la recomendación que haya dirigido a las autoridades o servidores públicos responsables de las violaciones respectivas, la aceptación y la ejecución que se haya dado a la misma, así como, en su caso, el acuerdo de no responsabilidad.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 235 4TA SECCIÓN DE FECHA 04 DE MAYO DE 2016*
-
 ###### Artículo 73.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 235 4TA SECCIÓN DE FECHA 04 DE MAYO DE 2016*
 
 El Presidente presentará anualmente ante los Poderes del Estado, un informe sobre las actividades que haya realizado en el periodo comprendido entre el 1º de enero y 31 de diciembre del año inmediato anterior. Al efecto, comparecerá dentro del primer trimestre del año ante el Congreso del Estado; posteriormente, presentará el informe ante el Gobernador del Estado y después ante el Pleno del Tribunal Superior de Justicia del Estado, dicho informe será difundido en la forma más amplia posible para conocimiento de la sociedad.
 

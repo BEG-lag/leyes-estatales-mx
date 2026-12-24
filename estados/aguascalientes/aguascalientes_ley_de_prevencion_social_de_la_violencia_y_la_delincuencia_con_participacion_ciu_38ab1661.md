@@ -103,9 +103,9 @@ III. Situacional; y
 
 IV. Psicosocial.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 ###### Artículo 7° A.
+
+*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
 
 La prevención social de la violencia y la delincuencia en el ámbito social se llevará a cabo mediante:
 
@@ -133,9 +133,9 @@ VI.- Programas de protección a las familias para evitar su desintegración y cu
 
 VII.- La implementación de acciones para la detección y atención del acoso y violencia contra niñas, niños, adolescentes y mujeres, en las escuelas y comunidades.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 7 B.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 La prevención en el ámbito comunitario pretende atender los factores que generan violencia y delincuencia mediante la participación ciudadana y comunitaria y comprende:
 
@@ -155,9 +155,9 @@ V. El fomento de las actividades de las organizaciones de la sociedad civil; y
 
 VI. El diseño de mecanismos ciudadanos de control social para el monitoreo de programas.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 7 C.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 La prevención en el ámbito situacional consiste en modificar el entorno para propiciar la convivencia y la cohesión social, así como disminuir los factores de riesgo que facilitan fenómenos de violencia y de incidencia delictiva, mediante:
 
@@ -171,9 +171,9 @@ IV. La implementación de medidas administrativas encaminadas a disminuir la dis
 
 V. La aplicación de estrategias para garantizar la no repetición de casos de victimización.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 7 D.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 La prevención en el ámbito psicosocial tiene como objetivo incidir en las motivaciones individuales hacia la violencia o las condiciones criminógenas con referencia a las personas, la familia, la escuela y la comunidad, que incluye como mínimo lo siguiente:
 
@@ -253,9 +253,9 @@ El Secretario Ejecutivo del Sistema, contará con el personal administrativo nec
 
 El Centro Estatal es un organismo desconcentrado de la Secretaria de Seguridad Pública del Estado, cuyo objetivo es coordinar la política pública de Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana.
 
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 14 DE OCTUBRE DE 2019*
 
 Para el logro de los objetivos de esta Ley, se deberá utilizar la metodología y los mecanismos que permitan identificar y comprender las variables sociales en la vida de los ciudadanos y las instituciones públicas y privadas con el fin de identificar, cuestionar y valorar las causas que han provocado la violencia y la delincuencia en el Estado y sus Municipios; a efecto de emprender acciones que generen las condiciones de cambio que permitan a la ciudadanía desarrollarse en un ambiente armónico y seguro.
 
@@ -425,9 +425,9 @@ La Participación Ciudadana y Comunitaria, organizada o no organizada en materia
 
 La Participación Ciudadana y Comunitaria tiene por objeto promover, fomentar, difundir, discutir, analizar y evaluar aspectos vinculados con la prevención social del delito, la cultura de la legalidad, la solución de conflictos a través del diálogo, la protección o autoprotección del delito, la denuncia ciudadana y en general, cualquier actividad que se relacione con la seguridad pública, a fin de sensibilizar a la ciudadanía sobre la importancia de colaborar con las autoridades, de manera individual u organizada, para el cumplimiento del objeto de esta Ley.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2025*
 
 La participación comunitaria en la prevención de las violencias y la delincuencia es un derecho de las personas residentes en el Estado.
 
@@ -437,39 +437,39 @@ Se promoverá la participación de la ciudadanía a través de los comités de p
 
 Asimismo, se promoverán acciones de participación ciudadana por los Consejos Estatal y Municipales de Consulta y Participación Ciudadana, trabajando de manera coordinada, con absoluto apego a lo establecido en la Ley del Sistema Estatal de Seguridad Pública de Aguascalientes, y en las demás leyes aplicables.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 El objeto de los Comités de participación comunitaria es coadyuvar en la función pública, a través de la promoción, fomento, difusión, discusión, análisis y evaluación de aspectos vinculados con la prevención del delito y la violencia, la cultura de la legalidad, la solución de conflictos a través del diálogo, la mediación, la protección o autoprotección del delito, la denuncia ciudadana y cualquier actividad que se relacione con la seguridad pública.
 
 La información, experiencias y demás información generada a partir de los Comités de participación comunitaria, serán recopiladas por el Centro Estatal así como por las Presidencias Municipales, así mismo, las Presidencias Municipales y el Centro Estatal llevarán un tablero de control que permita evaluar los resultados y avances obtenidos de los Comités.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2025*
 
 Les corresponde a las Presidencias Municipales y al Centro Estatal, la promoción y constitución de los comités de participación comunitaria, como agrupaciones de ciudadanos con intereses compartidos en la prevención de la violencia y la delincuencia en una zona o lugar específico.
 
 El Centro Estatal coadyuvara con las Presidencias Municipales en los requerimientos que emanen de los comités, a través de la vinculación con otras dependencias del Estado.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 Cualquier persona del Estado, colectiva o individualmente podrá solicitar la creación y, o incorporación a los Comités de participación comunitaria, de manera honorífica, con las autoridades correspondientes, de manera escrita, verbal o a través de algún medio o sistema electrónico, manifestando nombre, edad y domicilio, acompañado de documentación que lo acredite.
 
 Las Presidencias Municipales deberán informar al Centro Estatal la constitución de los Comités con el fin de coordinar y evitar duplicar actividades.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 23 Ter.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2025*
 
 La organización al interior de los comités será a través de la representación de un presidente, un secretario y tres vocales elegidos por los ciudadanos que sean parte del comité.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2025*
 
 Los Comités tendrán las siguientes funciones dentro de su demarcación:
 

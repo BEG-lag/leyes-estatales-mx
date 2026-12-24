@@ -36,9 +36,9 @@ El lema de la Universidad es: Por lo nuestro a lo universal.
 
 Los fines de la Universidad son los establecidos en el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos. Los fines, así como las estrategias globales de transformación, se incorporarán al Plan de Desarrollo Institucional que apruebe el Consejo General Universitario, de conformidad con la legislación universitaria.
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 5º.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 El desarrollo y permanencia de la educación universitaria son de orden público e interés social. El Estado de Nayarit en correspondencia con la Federación, garantizará la existencia y funcionamiento de la Universidad; al efecto, establecerá en los presupuestos anuales los fondos o aportaciones que le correspondan para el cumplimiento de las funciones universitarias.
 
@@ -82,9 +82,9 @@ VIII. Promover, gestionar, implementar y ejecutar redes empresariales que, al mi
 
 IX. Las demás que se establecen en la presente ley, el Estatuto de Gobierno y la reglamentación respectiva.
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 8º.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 Son funciones sustantivas y prioritarias de la Universidad: la docencia, investigación y extensión de la cultura, así como los servicios que se desarrollarán de manera integrada e interdependiente en los diversos tipos, niveles y modalidades educativas de la institución. Son funciones adjetivas, y complementarias, aquellas relacionadas con las labores manuales, administrativas y de apoyo a la academia.
 
@@ -114,15 +114,15 @@ e) Son autoridades quienes ejercen las facultades y atribuciones relativas al go
 
 Para cumplir con sus fines y funciones, la estructura académica y administrativa de la Universidad se sustenta en unidades académicas organizadas por áreas del conocimiento.
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 La integración y el funcionamiento académico y administrativo de la Universidad se establecerá, a partir de los lineamientos y principios contenidos en la presente Ley, en el Estatuto de Gobierno y en los reglamentos respectivos.
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 La Universidad, por conducto del Colegio de Elección Universitario así como del Consejo General Universitario y del Consejo de Educación Media Superior, en el ámbito de sus respectivas competencias, tiene la facultad de crear o modificar su estructura, atendiendo a las necesidades del interés público y de su propio desarrollo.
 
@@ -232,9 +232,9 @@ Su designación se hará por insaculación, y ejercerán su función, durante el
 
 5\. El Consejo General regulará sus sesiones con apego al reglamento sobre la materia.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 1\. El Consejo de Educación Media Superior es el órgano de gobierno que regula, conoce, analiza y decide las cuestiones administrativas concernientes a la Educación Media Superior de la Universidad, de conformidad con los lineamientos aprobados por el Consejo General Universitario. Sus resoluciones son vinculantes para todas las Instancias, órganos y Unidades Académicas del nivel Medio Superior; funcionará en sesiones plenarias o en comisiones para el estudio y resolución de los asuntos de su competencia, así como para el logro, en lo que a su área corresponde, de los objetivos universitarios a que se refiere esta ley.
 
@@ -346,9 +346,9 @@ XVI. Con la autorización del Congreso del Estado, autorizar la contratación de
 
 XVII. Las demás que esta ley, el Estatuto de Gobierno y los reglamentos o acuerdos específicos le otorguen.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 I. El Colegio de Elección Universitario es el órgano de Dirección Superior, colegiado, no permanente, responsable de conducir, coordinar y dar definitividad, a los actos que integran en su primera etapa, el proceso de Elección del Rector de la Universidad.
 
@@ -442,9 +442,9 @@ d) Un representante de los trabajadores manuales y administrativos de la unidad 
 
 #### Capítulo VI · De las autoridades unitarias
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 1\. El Rector es la autoridad ejecutiva y el representante legal de la Universidad, con las facultades que le otorgue el Estatuto de Gobierno.
 
@@ -590,9 +590,9 @@ g) Ser académico de la unidad de que se trate, con una antigüedad mínima de t
 
 #### Capítulo VII · De la elección y designación de autoridades
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 Para la elección y designación de autoridades universitarias, se estará a lo dispuesto por la presente Ley, el Estatuto de Gobierno y las disposiciones reglamentarias; además, a lo siguiente:
 
@@ -794,15 +794,15 @@ https://www.dgej.cjf.gob.mx/siseinternet/Actuaria/VerAcuerdo.aspx?listaAcOrd=15&
 
 La Universidad no podrá destinar menos del 40% cuarenta por ciento de su presupuesto, al ejercicio, crecimiento, desarrollo, e impulso de actividades, proyectos y programas académicos.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2022*
-
 ###### Artículo 31 Ter.
+
+*ADICIONADO, P.O. 11 DE ABRIL DE 2022*
 
 La Universidad no podrá contratar empréstitos, financiamiento y demás obligaciones con personas físicas o morales dentro del sector público, privado o social, con las instituciones de banca múltiple o de desarrollo, y demás instituciones financieras o equivalentes, sin previa autorización del Congreso del Estado y con el aval del Ejecutivo del Estado, salvo la excepción por endeudamiento a corto plazo, en los términos previstos en las leyes aplicables.
 
-*REFORMADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 7 DE ENERO DE 2020*
 
 1\. Ninguna persona podrá percibir, en la Universidad, retribución que no se derive de partida expresa del presupuesto de gastos y que no se origine en la prestación de un servicio a la propia institución y siempre que la función que realice sea congruente con la naturaleza de su percepción.
 
@@ -822,9 +822,9 @@ Cuando las actividades externas a que se refiere el punto precedente, se deban a
 
 7\. En los supuestos a que se refiere el presente artículo, deberá actuar en el ámbito de sus atribuciones, el correspondiente órgano de control interno de la Universidad.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 32 Bis.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 El ingreso, promoción y permanencia del personal académico y administrativo de la Universidad Autónoma de Nayarit, se regulará por el reglamento y las normas escalafonarias correspondientes.
 
@@ -864,13 +864,13 @@ II. Las demás que establezca la ley de la materia y el Estatuto de Gobierno.
 
 4\. Cuando se cometan delitos dentro de las instalaciones de la Universidad se harán las denuncias respectivas ante las autoridades competentes, conforme a lo prescrito en las leyes de la materia.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 #### Capítulo XI · Del Órgano Interno de Control
 
 *ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 ###### Artículo 37.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 La Universidad Autónoma de Nayarit contará con un Órgano Interno de Control a cargo de promover, evaluar y fortalecer el buen funcionamiento del control interno, así como la investigación, substanciación y calificación de las faltas administrativas de su competencia.
 
@@ -934,9 +934,9 @@ La persona que sea designada Titular del Órgano Interno de Control, no podrá t
 
 El Órgano Interno de Control contará con los recursos presupuestales necesarios para el debido cumplimiento de sus atribuciones. Será un órgano administrativo de la Universidad Autónoma de Nayarit y mantendrá una relación de coordinación técnica para el cumplimiento de sus funciones con el Sistema Local Anticorrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Además de las atribuciones señaladas con anterioridad, el Órgano Interno de Control será competente para:
 
@@ -948,9 +948,9 @@ II. Revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públ
 
 III. Presentar denuncias por hechos que las leyes señalen como delitos de corrupción ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Para prevenir la comisión de faltas administrativas y hechos de corrupción, el Órgano Interno de Control, realizará las siguientes acciones:
 
@@ -972,21 +972,21 @@ VI. Recibir y resguardar las declaraciones patrimoniales que deban presentar los
 
 VII. Las demás que establezcan las leyes de la materia y los lineamientos emitidos por el Sistema Local Anticorrupción.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 29 DE MARZO DE 2017*
 
 El Órgano Interno de Control deberá valorar las recomendaciones que haga el Comité Coordinador del Sistema Local Anticorrupción a las autoridades, con el objeto de adoptar las medidas necesarias para el fortalecimiento institucional en su desempeño y control interno y con ello la prevención de faltas administrativas y hechos de corrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Los servidores públicos adscritos al Órgano Interno de Control y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Los demás organismos internos y servidores públicos de la Universidad estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones legales.
 
@@ -998,33 +998,33 @@ El Órgano Interno de Control, además de imponer la sanción respectiva, requer
 
 Durante el desahogo de los procedimientos administrativos tendientes, en su caso, al fincamiento de responsabilidades, los servidores públicos tendrán asegurado el ejercicio de los derechos fundamentales establecidos en la Constitución Federal y la Local, y podrán interponer los recursos legales que señale la ley de la materia.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 #### Capítulo XII · De las Reformas a la Legislación Universitaria
 
 *ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 ###### Artículo 43.
 
-La Legislación Universitaria se integra por las normas aprobadas por el Consejo General Universitario.
-
 *ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
+La Legislación Universitaria se integra por las normas aprobadas por el Consejo General Universitario.
+
 ###### Artículo 44.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 1\. Las normas Universitarias podrán ser reformadas a iniciativa de cualquiera de los miembros del Consejo Universitario.
 
 2\. Para su discusión las iniciativas deberán contar con el apoyo de por lo menos el diez por ciento de quienes tienen derecho de voto.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 45.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 Las iniciativas de reforma que sean sometidas a consideración del Consejo General Universitario y no sean aprobadas, no deberán analizarse de nueva cuenta sino hasta después de transcurrido por lo menos un año de su desechamiento.
 
-*ADICIONADO, P.O. 7 DE ENERO DE 2020*
-
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 7 DE ENERO DE 2020*
 
 Para que las reformas se consideren parte de la Legislación Universitaria se requiere:
 

@@ -284,9 +284,9 @@ La resolución que se emita no admitirá recurso alguno.
 
 #### CAPÍTULO SEGUNDO · DE LOS MEDIOS DE APREMIO
 
-*PÁRRAFO REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 27.
+
+*PÁRRAFO REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
 
 Las autoridades para hacer cumplir sus determinaciones podrán emplear indistintamente, previo apercibimiento, los siguientes medios de apremio:
 
@@ -448,9 +448,9 @@ VI. En las oficinas de las autoridades, si se presentan los interesados o autori
 
 Las notificaciones que deban hacerse a las autoridades, se harán siempre por oficio. También podrán realizarse mediante el uso de medios electrónicos o cualquier otro medio, cuando así lo hayan autorizado expresamente y siempre que pueda comprobarse fehacientemente su recepción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2012*
 
 Los notificaciones personales se harán en el domicilio señalado en el lugar de ubicación de la autoridad, por correo certificado con acuse de recibo si el domicilio se encuentra fuera del lugar de ubicación de la misma, pero en el Estado de Guanajuato, o por correo electrónico en los términos de la fracción III del artículo 39 de este Código, cuando así lo soliciten las partes.Cuando (sic) exista imposibilidad para hacer la notificación en la forma establecida en este párrafo, previa acta circunstanciada, se acordará la notificación por estrados de todas las actuaciones.
 
@@ -732,9 +732,9 @@ En los casos en que la autoridad requerida no sea parte, se podrá hacer valer u
 
 En el proceso administrativo, cuando alguno de los interesados sostenga la falsedad de un documento y éste pueda ser de influencia notoria en el proceso, no se efectuará la audiencia final, sino hasta que se decida en vía incidental sobre la falsedad del mismo, a no ser que la parte a quien beneficie el documento renuncie a que se tome como prueba.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
 
 Las partes al contestar la demanda podrán objetar las pruebas documentales que se ofrezcan.
 
@@ -2156,9 +2156,9 @@ Para dictar resolución en los casos de sobreseimiento, no será necesario que s
 
 #### CAPÍTULO PRIMERO · DE LA DEMANDA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 263.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
 
 La demanda deberá presentarse por escrito o en la modalidad de juicio en línea ante el Tribunal; y por escrito ante el Juzgado respectivo, dentro de los treinta días siguientes a aquél en que haya surtido efectos la notificación del acto o resolución impugnado o a aquél en que se haya ostentado sabedor de su contenido o de su ejecución, con las excepciones siguientes:
 
@@ -2170,9 +2170,9 @@ III. En caso de negativa ficta, la demanda podrá presentarse en cualquier tiemp
 
 La demanda podrá enviarse por correo certificado con acuse de recibo, si el actor tiene su domicilio fuera de la ciudad donde resida el Tribunal o Juzgado, en cuyo caso, se tendrá por presentada en la fecha que fue depositada en la oficina de correos.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 264.
+
+*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2012*
 
 Las partes señalarán en su primer escrito, domicilio para recibir notificaciones en el lugar de residencia del Tribunal o del Juzgado respectivo, o dirección de correo electrónico. En caso de no hacerlo, las notificaciones, aún las de carácter personal, se harán por estrados.
 
@@ -2220,17 +2220,17 @@ VI. El cuestionario para los peritos, cuando se ofrezca la prueba pericial, así
 
 Cuando la demanda no reúna los requisitos que establece el artículo 265 de este Código, o bien no se adjunten los documentos a que se refiere el artículo anterior, el juzgador requerirá al actor para que en el término de cinco días, la aclare, corrija o complete, con el apercibimiento que, de no hacerlo, se tendrá por no presentada. Respecto de las pruebas documental, pericial y confesional se tendrán por no ofrecidas.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 267 A.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Cuando se presente alguno de los supuestos a que se refiere el artículo 304 B será tramitado por el Tribunal o el Juzgado en la vía sumaria.
 
 #### CAPÍTULO SEGUNDO · DE LA SUSPENSIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 268.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2020*
 
 La suspensión del acto o resolución impugnado podrá solicitarla el actor en su demanda por escrito o en el juicio en línea, o en cualquier momento del proceso y tendrá por efecto mantener las cosas en el estado en que se encuentren, en tanto no haya causado ejecutoria la sentencia.
 
@@ -2292,9 +2292,9 @@ La suspensión podrá ser revocada por el juzgador en cualquier momento del proc
 
 #### CAPÍTULO TERCERO · DE LA CONTESTACIÓN DE LA DEMANDA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 279.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2012*
 
 Admitida la demanda se correrá traslado de ella al demandado, emplazándolo para que la conteste dentro de los diez días siguientes a aquél en que surta efectos el emplazamiento. Si el demandado es autoridad, ésta deberá señalar la dirección de correo electrónico en la que se le realizarán sus notificaciones. La contestación de la demanda se podrá enviar mediante correo certificado con acuse de recibo, cuando el demandado tenga su domicilio fuera de la ciudad donde resida el Tribunal o Juzgado, en cuyo caso se tendrá por presentada en la fecha que fue depositada en la oficina de correos.
 
@@ -2368,9 +2368,9 @@ La contestación de la ampliación de la demanda deberá realizarse dentro de lo
 
 Si no se produce en tiempo la contestación a la ampliación de la demanda o ésta no se refiere a todos los hechos, se tendrán como ciertos los que el actor atribuya de manera precisa al demandado, salvo que por los medios de prueba rendidos o por hechos notorios resulten desvirtuados.
 
-*CAPITULO ADICIONADO CON ARTÍCULOS, P.O. 13 DICIEMBRE 2023*
-
 #### CAPÍTULO QUINTO · DE LA CELEBRACIÓN DE CONVENIOS CONCILIATORIOS
+
+*CAPITULO ADICIONADO CON ARTÍCULOS, P.O. 13 DICIEMBRE 2023*
 
 ###### Artículo 285 A.
 
@@ -2496,9 +2496,9 @@ I. La acumulación de autos; y
 
 II. La nulidad de notificaciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 291.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE MAYO DE 2015*
 
 Procede la acumulación de dos o más procesos administrativos pendientes de resolución, incluyendo los que se tramiten por escrito y a través del juicio en línea, cuando:
 
@@ -2630,15 +2630,15 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO NOVENO · DEL JUICIO EN LA VÍA SUMARIA
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 A.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 El proceso administrativo se tramitará y resolverá en la vía sumaria, de conformidad con las disposiciones del presente capítulo y, en lo no previsto, se aplicarán las demás disposiciones del presente Código.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 B.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Procede la vía sumaria cuando se impugnen resoluciones cuyo importe no exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización, siempre que se trate de alguna de las siguientes resoluciones definitivas:
 
@@ -2650,15 +2650,15 @@ III. Las recaídas a un recurso administrativo, cuando la recurrida sea alguna d
 
 Para determinar la cuantía en los casos de las fracciones I y III sólo se considerará el crédito principal sin accesorios ni actualizaciones. Tratándose de más de una resolución de las señaladas en este artículo no se acumulará el monto de cada una de ellas para efectos de determinar la procedencia de la vía.
 
-*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 304 C.
+
+*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
 
 La demanda se presentará por escrito o en la modalidad de juicio en línea ante el Tribunal; o por escrito ante el Juzgado respectivo, dentro de los treinta días siguientes a aquél en que haya surtido efectos la notificación de la resolución impugnada o a aquel en que se haya ostentado sabedor de su contenido o de su ejecución.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 D.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 La vía sumaria será improcedente cuando:
 
@@ -2666,29 +2666,29 @@ I. Se trate de sanciones económicas en materia de responsabilidades administrat
 
 II. Se trate de resoluciones que además de imponer una multa o sanción pecuniaria o resarcitoria, incluyan alguna otra carga u obligación.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 E.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Admitida la demanda se correrá traslado de ella al demandado, emplazándolo para que la conteste dentro de los cinco días siguientes a aquél en que surta efectos el emplazamiento. En su caso, deberá emplazarse al tercero interesado para que, en igual término, se apersone en el juicio.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 F.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 El actor tendrá derecho a ampliar la demanda, dentro de los tres días siguientes a la fecha en que surta efectos la notificación del acuerdo recaído a la contestación de la demanda, en los casos que al efecto se establecen en el artículo 284 de este Código.
 
 La contestación de la ampliación de la demanda deberá realizarse dentro de los tres días siguientes al en que surta efectos la notificación del acuerdo que la admita.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 G.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Contestada la demanda, su ampliación o, en su caso, transcurrido el plazo para contestarla, el Tribunal o el Juzgado respectivo señalará, si existen pruebas pendientes de desahogo, día y hora para la celebración de una audiencia, dentro de los quince días siguientes, en la que se desahogarán las pruebas, salvo la inspeccional y la pericial que deberán desahogarse antes de la audiencia.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 H.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 El Tribunal o Juzgado proveerá la correcta integración del proceso administrativo, mediante el desahogo oportuno de las pruebas, a más tardar en la fecha prevista para la celebración de la audiencia en los casos que ésta haya sido procedente.
 
@@ -2696,27 +2696,27 @@ En el caso de que hayan sido ofrecidas testimoniales y el testigo no ocurra a la
 
 Las pruebas supervenientes podrán presentarse siempre que no se haya dictado resolución y, en su caso, se dará vista a los interesados para que en el plazo de tres días expresen lo que a su derecho convenga.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 I.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Por lo que toca a la prueba pericial, ésta se desahogará en los términos que prevé el artículo 91 de este Código, con la salvedad de que todos los plazos serán de tres días, incluyendo el que corresponde a la rendición del dictamen, en el entendido de que cada perito deberá hacerlo en un solo acto ante el Tribunal o Juzgado.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 J.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 En caso de no existir pruebas pendientes de desahogo, se podrá citar a audiencia de alegatos dentro de los tres días siguientes a la admisión de la contestación de la demanda, o a la ampliación, en su caso.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 K.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 Abierta la audiencia, asistiendo o no las partes, se procederá a desahogar las pruebas testimonial y confesional, en su caso, y a recibir los alegatos por escrito, debiéndose dictar sentencia dentro del plazo de cinco días.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 L.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 El incidente de acumulación sólo podrá plantearse respecto de expedientes que se encuentren tramitándose en esta misma vía y con las características de los juicios previstas en este capítulo.
 
@@ -2724,9 +2724,9 @@ El incidente de acumulación sólo podrá plantearse respecto de expedientes que
 
 DEROGADO, (P.O. 3 DE NOVIEMBRE DE 2025).
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 304 N.
+
+*ADICIONADO, P.O. 29 DE ABRIL DE 2020*
 
 A falta de disposición expresa que establezca el plazo respectivo en la vía sumaria, se aplicará el de tres días.
 
@@ -2764,23 +2764,23 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO UNDÉCIMO · DEL JUICIO EN LÍNEA
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 A.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 El proceso administrativo se promoverá, substanciará y resolverá en línea, a través del Sistema Informático del Tribunal que deberá establecer los términos dispuestos por el presente capítulo y las demás disposiciones que a tal efecto emita el Pleno del Tribunal; así como aquellas que resulten aplicables a este Código. En todo lo no previsto, se aplicarán las demás disposiciones que resulten de este ordenamiento.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 B.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Cuando el interesado ejerza su derecho a presentar su demanda en línea a través del Sistema Informático del Tribunal, las autoridades demandadas deberán comparecer y tramitar el juicio en el mismo sistema.
 
 Si el interesado no señala expresamente su dirección de correo electrónico, se tramitará el juicio en forma escrita y el acuerdo correspondiente se notificará por lista.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 C.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Cuando la demandante sea una autoridad, el particular demandado, al contestar la demanda, tendrá derecho a ejercer su opción para que el juicio se tramite y resuelva en línea conforme a las disposiciones de este capítulo, señalando para ello su domicilio y dirección de correo electrónico proporcionada previamente por el Tribunal.
 
@@ -2788,55 +2788,55 @@ A fin de emplazar al particular demandado, el secretario de estudio y cuenta, im
 
 Si el particular rechaza tramitar el juicio en línea contestará la demanda en forma escrita.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 D.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 En el Sistema Informático del Tribunal, se integrará el expediente electrónico, mismo que incluirá todas las promociones, pruebas y otros anexos que presenten las partes, oficios, acuerdos, y resoluciones tanto interlocutorias como definitivas, así como las demás actuaciones que deriven de la substanciación del juicio en línea, garantizando su seguridad, inalterabilidad, autenticidad, integridad y durabilidad, conforme a los lineamientos que expida el Pleno del Tribunal en cumplimiento a la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Guanajuato y sus Municipios y el Reglamento del Tribunal.
 
 El desahogo de la prueba testimonial y de la confesional mediante la absolución de posiciones, se llevará a cabo en el despacho de la Sala, conforme a las reglas que para su desahogo prevé éste Código, pero se respaldará en electrónico y se incorporará al expediente del juicio en línea.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 E.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 La Firma Electrónica Avanzada, Clave de Acceso y Contraseña se proporcionarán, a través de la autoridad certificadora y del Sistema Informático del Tribunal, previa obtención del registro y autorización correspondientes.
 
 Para hacer uso del juicio en línea deberán observarse los lineamientos que para tal efecto expida el Pleno del Tribunal.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 F.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 La Firma Electrónica Avanzada producirá los mismos efectos legales que la firma autógrafa y garantizará la integridad del documento, teniendo el mismo valor probatorio.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 G.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Solamente los interesados o sus representantes legales, los licenciados en derecho autorizados por aquéllos y las autoridades, tendrán acceso al Expediente Electrónico, exclusivamente para su consulta, una vez que tengan registrada su Clave de Acceso y Contraseña o ya sea usuario de los servicios electrónicos en la modalidad de la consulta electrónica de expedientes.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 H.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Los titulares de una Firma Electrónica Avanzada, Clave de Acceso y Contraseña serán responsables de su uso, por lo que el acceso o recepción de las notificaciones, la consulta al Expediente Electrónico y el envío de información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas del Sistema Informático del Tribunal.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 I.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Una vez recibida por vía electrónica cualquier promoción de las partes, el Sistema Informático del Tribunal emitirá el acuse de recibo electrónico correspondiente, señalando la fecha y la hora de recibido.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 J.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Cualquier actuación en el juicio en línea se efectuará a través del Sistema Informático del Tribunal en términos del presente capítulo. Dichas actuaciones serán validadas con las firmas electrónicas y firmas digitales de los Magistrados, así como de secretarios de estudio y cuenta y Secretario General de Acuerdos que den fe, según corresponda.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 K.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Los documentos que las partes ofrezcan como prueba, deberán exhibirlos de forma legible a través del Sistema Informático del Tribunal y se deberá manifestar la naturaleza de los mismos, especificando si la reproducción digital corresponde a una copia simple, una copia certificada o al original y tratándose de esta última, si tiene o no firma autógrafa. Los particulares deberán hacer esta manifestación bajo protesta de decir verdad, la omisión de la manifestación presume en perjuicio sólo del promovente, que el documento digitalizado corresponde a una copia simple.
 
@@ -2846,9 +2846,9 @@ Para el caso de pruebas diversas a las documentales, los instrumentos en los que
 
 Para el caso de pruebas diversas a las documentales, éstas deberán ofrecerse en la demanda y ser presentadas a la Sala que esté conociendo del asunto, en la misma fecha en la que se registre en el Sistema Informático del Tribunal la promoción correspondiente a su presentación material, haciendo constar su recepción por vía electrónica.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 L.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Para los juicios que se substancien en términos de este capítulo no será necesario que las partes exhiban copias para correr los traslados que el Código establece, salvo que hubiese tercero interesado, en cuyo caso, a fin de correrle traslado, el demandante deberá presentar la copia de traslado con sus respectivos anexos.
 
@@ -2856,9 +2856,9 @@ En el escrito a través del cual el tercero interesado se apersone en juicio, de
 
 En caso de que manifieste su oposición, la Sala dispondrá lo conducente para que se digitalicen los documentos que dicho tercero presente, a fin de que se prosiga con la instrucción del juicio en línea con relación a las demás partes, y a su vez, se impriman y certifiquen las constancias de las actuaciones y documentación electrónica, a fin de que se integre el expediente del tercero en forma escrita.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 M.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Las notificaciones que se practiquen dentro del juicio en línea, se efectuarán conforme a lo siguiente:
 
@@ -2866,17 +2866,17 @@ I. El emplazamiento se realizará en forma personal conforme a las disposiciones
 
 II. Las demás notificaciones se realizarán a través del Sistema Informático del Tribunal en los términos del artículo 39 fracción III de este Código y se ingresarán al Sistema Informático del Tribunal junto con la actuación o resolución respectiva y los documentos adjuntos en forma digital.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 N.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Para los efectos del juicio en línea son hábiles las veinticuatro horas de los días en que se encuentren abiertas al público las instalaciones del Tribunal de conformidad con lo previsto, en su Reglamento Interior.
 
 Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el acuse de recibo electrónico que emita el Sistema Informático del Tribunal, desde el lugar en donde el promovente tenga su domicilio y, por recibidas, en el lugar de la sede del Tribunal. Tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 O.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Para la presentación y trámite de los juicios de amparo que se promuevan contra las actuaciones y resoluciones derivadas del juicio en línea, no será aplicable lo dispuesto en el presente capítulo.
 
@@ -2884,9 +2884,9 @@ El Secretario de Estudio y Cuenta y el Secretario General de Acuerdos deberán i
 
 Sin perjuicio de lo anterior, en aquellos casos en que así lo solicite la autoridad federal en materia de amparo, se podrá remitir la información a través de medios electrónicos.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 P.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 En caso que el Tribunal advierta que alguna persona modificó, alteró, destruyó o provocó la pérdida de información contenida en el Sistema Informático del Tribunal, se tomarán las medidas de protección necesarias, para evitar dicha conducta hasta que concluya el juicio, el cual se continuará tramitando a través de un juicio en forma escrita. Si el responsable es usuario del Sistema, se cancelará su Firma Electrónica Avanzada, Clave de Acceso y Contraseña para ingresar al Sistema Informático y no tendrá posibilidad de volver a promover juicios en línea.
 
@@ -2894,9 +2894,9 @@ En caso que el Tribunal advierta que alguna persona modificó, alteró, destruy�
 
 Sin perjuicio de lo anterior, y de las responsabilidades penales respectivas, se impondrá al responsable una multa de trescientas a quinientas veces la Unidad de Medida y Actualización diaria, vigente al momento de cometer la infracción.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 Q.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Cuando por caso fortuito, fuerza mayor o por fallas técnicas del Sistema Informático del Tribunal se interrumpa su funcionamiento, haciendo imposible el cumplimiento de los plazos establecidos en este Código, las partes deberán dar aviso a la Sala correspondiente en la misma promoción sujeta a término, quien pedirá un reporte a la Coordinación de Informática del Tribunal responsable de la administración del Sistema sobre la existencia de la interrupción del servicio.
 
@@ -2904,9 +2904,9 @@ El aviso a que se refiere el párrafo que antecede se realizará de oficio cuand
 
 El reporte que determine que existió interrupción en el Sistema deberá señalar la causa y el tiempo de dicha interrupción, indicando la fecha y hora de inicio y término de la misma. Los plazos se suspenderán, únicamente, el tiempo que dure la interrupción del Sistema. Para tal efecto, la Sala hará constar esta situación mediante acuerdo en el expediente electrónico y, considerando el tiempo de la interrupción, realizará el computo correspondiente, para determinar si hubo o no incumplimiento de los plazos legales. No obstante lo anterior, las partes podrán presentar sus promociones como si se tratara de un juicio en forma escrita, mismas que se deberán digitalizar y agregarse al Expediente Electrónico.
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2015*
-
 ###### Artículo 307 R.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
 Cuando en el juicio en línea la autoridad demandada sea omisa en comparecer mediante las formalidades del juicio en línea, las notificaciones posteriores al emplazamiento se practicarán por estrados, hasta que se cumpla con dicha formalidad.
 
@@ -2932,9 +2932,9 @@ e) Admitan o nieguen la intervención del tercero; y
 
 II. Contra sentencias emitidas por las salas del Tribunal.
 
-*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 309.
+
+*REFORMADO, P.O. 3 DE NOVIEMBRE DE 2025*
 
 El recurso de reclamación podrá ser promovido por cualquiera de las partes, con excepción del supuesto previsto en la fracción II del artículo inmediato anterior, que será exclusivo para las autoridades. Respecto de las sentencias emitidas en la vía sumaria no procederá dicho recurso.
 
@@ -2952,9 +2952,9 @@ Transcurridos los cinco días, el Presidente remitirá los autos al Magistrado p
 
 #### CAPÍTULO SEGUNDO · DEL RECURSO DE REVISIÓN
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 312.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2020*
 
 Las resoluciones de los Juzgados que pongan fin al proceso administrativo podrán ser impugnadas por las partes mediante el recurso de revisión, ante las salas del Tribunal, ya sea por violaciones en la propia resolución o dentro del proceso que trasciendan al sentido de la misma. Asimismo, procederá contra los acuerdos de los Juzgados que concedan, nieguen o revoquen la suspensión, así como las que desechen la demanda.
 
@@ -3026,9 +3026,9 @@ Cuando una sentencia ejecutoria sea favorable a un particular, el juzgador la no
 
 Se podrá tener por cumplida la sentencia mediante convenio celebrado por las partes, siempre y cuando la forma de cumplimiento no afecte el orden público, ni derechos de terceros, el cual surtirá todos sus efectos legales una vez que sea ratificado por el Tribunal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2020*
-
 ###### Artículo 322.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2020*
 
 Si dentro de los cinco días siguientes a aquél en que haya causado ejecutoria la sentencia, ésta no se cumpliere, el juzgador de oficio o a petición de parte, hará uso de los medios de apremio previstos por este Código.
 
@@ -3058,9 +3058,9 @@ El recurso deberá interponerse por escrito, ante el juzgador que conozca del as
 
 Admitido el recurso, el juzgador requerirá a la autoridad contra la que se haya interpuesto, para que rinda informe sobre la materia de la queja, dentro del término de tres días y, dentro de los tres días siguientes dictará la resolución que proceda. La falta o deficiencia del informe, establece la presunción de ser ciertos los hechos respectivos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 327.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 Si se resuelve que hubo exceso o defecto en el cumplimiento de la sentencia, dejará sin efectos la resolución que motivó la queja y concederá al servidor público responsable diez días para que dé cumplimiento debido al fallo, señalando la forma y términos precisados en la sentencia, conforme a los cuales deberá cumplir y le impondrá una multa equivalente a la cantidad de treinta a trescientas veces la Unidad de Medida y Actualización diaria.
 

@@ -170,9 +170,9 @@ El Fiscal General ejercerá autoridad jerárquica sobre todo el personal de la I
 
 Será responsable del despacho de los asuntos que a la Fiscalía General o a él mismo le atribuyen la Constitución Política del Estado Libre y Soberano de Nuevo León, la presente Ley y las demás disposiciones normativamente aplicables.
 
-*REFORMADO, P.O. 12 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 12 DE FEBRERO DE 2024*
 
 Para el ejercicio de las facultades, funciones y despacho de los asuntos de su competencia, la Fiscalía General se integrará al menos de los siguientes órganos y unidades administrativas:
 
@@ -676,13 +676,13 @@ I. Aquellas que por disposición legal deban ser ejercidas directamente por el F
 
 II. Las señaladas en el artículo 29 de esta Ley, así como en las fracciones IV, V, VIII, XII, XIII, XIV, XVI, XXVIII, XXIX, XXXI y XXXII del artículo 32 de esta Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE FEBRERO DE 2024*
-
 #### CAPÍTULO VIII BIS · DE LA FISCALÍA ESPECIALIZADA EN INTELIGENCIA FINANCIERA
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO, P.O. 12 DE FEBRERO DE 2024*
 
 La Fiscalía Especializada en Inteligencia Financiera, es el órgano competente para investigar los hechos que presuman o presupongan en las personas un beneficio o incremento económico injustificable, que hayan participado en operaciones con recursos de procedencia ilícita o que incurran en alguno de los delitos comprendidos en el Código Fiscal del Estado.
 
@@ -690,9 +690,9 @@ La Fiscalía Especializada en Inteligencia Financiera será la única autoridad 
 
 Para los efectos anteriores, será la única autoridad estatal facultada para inmovilizar cuentas o valores del sistema financiero, bajo las reglas previstas en la Constitución Federal y el Código Nacional de Procedimientos Penales.
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2024*
-
 ###### ARTÍCULO 33 BIS I.
+
+*ADICIONADO, P.O. 12 DE FEBRERO DE 2024*
 
 La Fiscalía Especializada en Inteligencia Financiera tendrá las siguientes facultades:
 
@@ -1224,9 +1224,9 @@ Contra la resolución de la Visitaduría General de la Fiscalía General, proced
 
 Cuando se resuelva la remoción se procederá a la cancelación del certificado del servidor público, debiéndose hacer la anotación respectiva en el Registro Nacional de Personal de Seguridad Pública.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 Cuando la autoridad jurisdiccional competente resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio de los Agentes del Ministerio Público, Agentes de la Policía Ministerial o peritos fue injustificada, éstos tendrán derecho a recibir el pago de una indemnización, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido; que constará de un importe de tres meses de sueldo base y las partes proporcionales de las prestaciones que le correspondan, las cuales se computarán desde la fecha de separación, baja, cese o remoción, hasta un periodo máximo de doce meses, Tal circunstancia será inscrita en el Registro Nacional de Personal de las Instituciones de Seguridad Pública.
 

@@ -25,9 +25,9 @@ congress_last_reform: '2005-08-31'
 
 Las disposiciones de esta LEY son de orden público, de observancia general en el Estado de Colima y reglamentaria del artículo 86 BIS, fracciones V y VI de la Constitución Política del Estado Libre y Soberano de Colima.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 2o.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El sistema de medios de impugnación tiene por objeto garantizar que todos los actos y resoluciones de naturaleza electoral se sujeten invariablemente a los principios de constitucionalidad y legalidad, además de la definitividad de los distintos actos y etapas de los procesos electorales.
 
@@ -67,9 +67,9 @@ o) CODIGO: el Código Electoral del Estado de Colima; y
 
 p) PLENO: el Pleno del Tribunal Electoral del Estado.
 
-*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
-
 ###### Artículo 4o.
+
+*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
 
 Para la resolución de los medios de impugnación previstos en esta ley, las normas se interpretarán conforme a la Constitución, los tratados o instrumentos internacionales celebrados por el Estado Mexicano, así como a los criterios gramatical, sistemático y funcional. A falta de disposición expresa, se aplicarán los principios generales del derecho.
 
@@ -77,9 +77,9 @@ La interpretación del orden jurídico deberá realizarse conforme a los derecho
 
 En la interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos, se deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus militantes.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 5o.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Los recursos y juicios que establece este ordenamiento, son los medios de impugnación puestos a disposición de quienes estén legitimados por esta LEY, que tienen por objeto la revocación, modificación o confirmación de los actos y resoluciones, emitidos por los órganos electorales o los PARTIDOS POLÍTICOS.
 
@@ -97,15 +97,15 @@ c) El juicio de inconformidad; y
 
 d) El juicio para la defensa ciudadana electoral.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 6o.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Para el caso de la elección extraordinaria, el PLENO deberá ajustar los términos tanto para la interposición de los medios de impugnación como para la sustanciación de los mismos, de acuerdo a los plazos que disponga la convocatoria que para tal efecto el CONGRESO expida.
 
-*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
-
 ###### Artículo 7o.
+
+*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
 
 Las autoridades estatales, municipales, así como los ciudadanos, PARTIDOS POLÍTICOS, candidatos, candidatos independientes, asociaciones políticas y todas aquellas personas físicas o morales que, con motivo del trámite, sustanciación y resolución de los medios de impugnación a que se refiere el artículo 5º de este ordenamiento jurídico, no cumplan con las disposiciones de esta LEY o desacaten las resoluciones que dicte el INSTITUTO o el TRIBUNAL, serán sancionados en los términos del CÓDIGO o de la Ley Estatal de Responsabilidades de los Servidores Públicos, según corresponda.
 
@@ -145,9 +145,9 @@ VI.- Aquellos que estén autorizados para representarlos legalmente mediante man
 
 VII.- Los representantes legales de las personas morales que así lo acrediten, en términos del Código Civil vigente en el ESTADO.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Los candidatos podrán participar en los medios de impugnación que así lo permitan, como coadyuvantes del partido político o coalición que los registró, de conformidad con las reglas siguientes:
 
@@ -171,9 +171,9 @@ Los escritos de los coadyuvantes se resolverán con la resolución definitiva de
 
 #### CAPÍTULO III · De los plazos y de los términos
 
-*REFORMADO DECRETO 320, P.O. 43, 29 DE JUNIO DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO DECRETO 320, P.O. 43, 29 DE JUNIO DE 2017*
 
 Los recursos y juicios a que se refiere el artículo 5º de esta ley, serán interpuestos dentro de los 4 días hábiles siguientes a partir de que el promovente tenga conocimiento o se ostente como sabedor, o bien, se hubiese notificado el acto o la resolución que se impugna.
 
@@ -191,9 +191,9 @@ Cuando la violación reclamada en el medio de impugnación respectivo, no se pro
 
 El cómputo de los plazos se hará a partir del día siguiente de aquél en que el promovente tuvo conocimiento o se ostente como sabedor, o se hubiera notificado el acto o la resolución que se impugna.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 En ningún caso, la interposición de los medios de impugnación suspenderá los efectos de los actos o resoluciones impugnados.
 
@@ -207,9 +207,9 @@ Los estrados son los lugares destinados en las oficinas de los órganos electora
 
 En casos urgentes o extraordinarios y a juicio del Presidente, exclusivamente las notificaciones que se ordenen por el TRIBUNAL podrán hacerse por fax, y surtirán sus efectos a partir de que se tenga constancia de su recepción o se acuse su recibo.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 15.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las notificaciones personales se harán al interesado a más tardar al día siguiente de aquél en que se dictó el acto o la resolución. Se entenderán como personales las siguientes:
 
@@ -235,9 +235,9 @@ Si no se encuentra presente el interesado, se entenderá la notificación con la
 
 Si el domicilio está cerrado o la persona con la que se entiende la diligencia se niega a recibir la cédula, el funcionario responsable de la notificación la fijará junto con la copia del auto, la resolución o sentencia a notificar, en un lugar visible del local, asentará la razón correspondiente en autos y procederá a fijar la notificación en los estrados.
 
-*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
-
 ###### Artículo 16.
+
+*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
 
 El partido político o candidato independiente cuyo representante haya estado presente en la sesión del órgano electoral que actuó o resolvió y haya tenido a su alcance todos los elementos necesarios para quedar enterado de su contenido, se entenderá automáticamente notificado del acto o resolución correspondiente para todos los efectos legales.
 
@@ -257,9 +257,9 @@ II.- Al Consejo Municipal responsable cuyo acto o resolución fue impugnada, se 
 
 III.- A los terceros interesados, personalmente, por correo certificado, o bien por estrados en el caso en que no hayan señalado domicilio para tal efecto.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 18.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones del TRIBUNAL recaídas a los recursos de apelación, a los juicios de inconformidad y para la defensa ciudadana electoral, serán notificadas a los órganos electorales que correspondan, así como a quien los haya interpuesto, los coadyuvantes en su caso y a los terceros interesados, personalmente, por estrados, por correo certificado, telegrama o vía fax, una vez que haya registrado el número correspondiente. En este último caso, la notificación surtirá efectos a partir de que se tenga constancia de su recepción o se acuse su recibo.
 
@@ -295,9 +295,9 @@ De las reglas del procedimiento para la tramitación
 
 de los medios de impugnación
 
-*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 21.
+
+*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 Los medios de impugnación que establece esta Ley, deberán presentarse por escrito y cumplir con los siguientes requisitos:
 
@@ -331,21 +331,21 @@ Cuando el medio de impugnación no se presente por escrito a la autoridad respon
 
 En caso de incumplimiento de los presupuestos procesales señalados en las fracciones II y III de este artículo, se requerirá al promovente para que en un plazo de 24 horas subsane la omisión respectiva; en caso de no hacerlo, se tendrá por no interpuesto el medio de impugnación. El desistimiento de la acción, presentado por el promovente antes de la admisión, traerá como consecuencia la no presentación del medio de impugnación respectivo.
 
-*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 22.
+
+*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 Los Medios de Impugnación se interpondrán ante la autoridad u órgano partidista que realizó el acto o resolución que se impugna.
 
-*ADICIONADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 22 BIS.
+
+*ADICIONADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 Si el Tribunal Electoral recibe un escrito por el que se promueva un medio de impugnación, de inmediato remitirá copia certificada de la demanda y sus anexos a la autoridad u órgano partidista señalado como responsable, requiriéndosele para que dentro del plazo de 24 horas realice el trámite indicado por el artículo 23 y remita la documentación a la que se refieren las fracciones II y V del artículo 24 de la presente LEY.
 
-*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 23.
+
+*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 La autoridad u órgano partidista, según sea el caso, que reciba un medio de impugnación que se promueva en contra de sus propios actos o resoluciones, lo hará del conocimiento público mediante cédula que fijará en los estrados, dentro de las 24 horas siguientes a su recepción.
 
@@ -379,9 +379,9 @@ VI.- En su caso, la dirección de correo electrónico para recibir notificacione
 
 Cuando la autoridad u órgano partidista, según sea el caso, reciba un medio de impugnación que combata un acto o resolución que no le es propio, lo remitirá de inmediato sin trámite adicional alguno al Órgano del INSTITUTO o al TRIBUNAL competente para tramitarlo.
 
-*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 24.
+
+*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 Una vez que se cumpla el plazo a que se refiere el artículo anterior, la autoridad u órgano partidista señalado como responsable que reciba un medio de impugnación, deberá hacer llegar al TRIBUNAL o al CONSEJO GENERAL, en el caso del recurso de revisión, dentro de las 24 horas siguientes:
 
@@ -403,9 +403,9 @@ IV.- Los escritos y pruebas aportados por los terceros interesados, en su caso; 
 
 V.- El informe circunstanciado que debe rendir la autoridad responsable, mencionando si el promovente o el compareciente tiene reconocida su personería, los motivos y fundamentos jurídicos que considere pertinentes para sostener la legalidad del acto o resolución impugnada y la firma autógrafa del Presidente o del Secretario del Consejo Electoral correspondiente.
 
-*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 25.
+
+*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Recibido el recurso de revisión por el CONSEJO GENERAL, el Presidente del mismo lo turnará al Secretario Ejecutivo para que certifique que se interpuso en tiempo y que cumple los requisitos que exige esta LEY.
 
@@ -417,9 +417,9 @@ Si el Consejo Municipal que remitió el recurso omitió algún requisito, el Sec
 
 En todo caso, el recurso deberá resolverse con los elementos con que se cuente, a más tardar 10 días contados a partir de su admisión.
 
-*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 26.
+
+*REFORMADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 Recibido el medio de impugnación por el TRIBUNAL, inmediatamente dictará auto de radicación. Acto seguido, la persona titular de la Secretaría General de Acuerdos, dentro de las 24 horas siguientes a su recepción, certificará si se interpuso en tiempo y supervisará si reúne los requisitos señalados en esta LEY, integrándolo debidamente.
 
@@ -437,15 +437,15 @@ La Magistratura ponente, en coordinación con la Magistratura Titular de la Pres
 
 El TRIBUNAL dispondrá de 15 días, contados a partir del día siguiente al en que se dicte la resolución de admisión, para substanciar y resolver los medios de impugnación que regula esta ley.
 
-*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 27.
+
+*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 DEROGADO
 
-*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 28.
+
+*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 DEROGADO
 
@@ -469,9 +469,9 @@ El Presidente deberá ordenar que se fije en los estrados con una anticipación 
 
 El TRIBUNAL determinará la hora y día de sus sesiones públicas.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 31.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El Magistrado ponente, en coordinación con el Presidente, podrá solicitar a las autoridades federales, estatales o municipales o requerir a los diversos órganos del INSTITUTO, cualquier informe o documento que, obrando en su poder, pueda servir para la substanciación de los expedientes, los que deberán proporcionarlos oportunamente.
 
@@ -501,9 +501,9 @@ V. Que no se hayan agotado las instancias previas establecidas en el presente or
 
 VI. Cuando en un mismo escrito se pretenda impugnar más de una elección.
 
-*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 33.
+
+*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Procede el sobreseimiento de los medios de impugnación:
 
@@ -521,9 +521,9 @@ IV.- Cuando durante el procedimiento de un juicio para la defensa ciudadana elec
 
 #### CAPÍTULO VIII · De la acumulación
 
-*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
 
 De oficio o a petición de parte, podrán acumularse los expedientes de aquellos recursos de revisión o apelación en que se impugne simultáneamente, por dos o más PARTIDOS POLITICOS o candidato independiente en su caso, el mismo acto o resolución.
 
@@ -535,9 +535,9 @@ Cuando los recursos y los juicios a que se refiere el párrafo anterior no guard
 
 #### CAPÍTULO IX · De las pruebas
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 35.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 En la tramitación de los medios de impugnación previstos por esta LEY, se aceptarán las siguientes pruebas:
 
@@ -619,9 +619,9 @@ El TRIBUNAL, según la naturaleza de los hechos y el enlace lógico y natural qu
 
 Para el oportuno desahogo de las pruebas a que se refiere este Capítulo, las autoridades y los órganos electorales deberán expedir las que obren en su poder inmediatamente que se les soliciten. La infracción a esta disposición será notificada por la autoridad electoral al superior jerárquico, cuando así sea procedente, para que imponga la sanción correspondiente.
 
-(REF. DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011)
-
 ###### Artículo 40.
+
+(REF. DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011)
 
 El promovente aportará con su escrito inicial de la interposición del medio de impugnación, las pruebas que obren en su poder. En caso contrario, señalará la autoridad que deba proporcionarlas, previa acreditación de que las solicitó oportunamente.
 
@@ -651,9 +651,9 @@ VI.- Los puntos resolutivos; y
 
 VII.- En su caso, el plazo para su cumplimiento.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 42.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones que recaigan a los medios de impugnación tendrán como efecto la confirmación, modificación o revocación del acto o resolución impugnados.
 
@@ -661,9 +661,9 @@ Al resolver los medios de impugnación establecidos en esta LEY, el CONSEJO GENE
 
 Cuando se omita señalar los preceptos jurídicos presuntamente violados o se citen de manera equivocada, el CONSEJO GENERAL o el TRIBUNAL resolverá tomando en consideración los que debieron ser invocados o los que resulten aplicables al caso concreto.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 43.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Los criterios contenidos en las resoluciones del PLENO constituirán jurisprudencia siempre que se sustenten en un mismo sentido en tres resoluciones, sin ninguna en contrario.
 
@@ -677,9 +677,9 @@ En todo caso, en la ejecutoria respectiva deberá expresarse las razones en que 
 
 #### CAPÍTULO I · De la procedencia
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 44.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El recurso de apelación será procedente para impugnar los actos y resoluciones que emita el CONSEJO GENERAL.
 
@@ -707,9 +707,9 @@ II.- Los ciudadanos o todo aquel que acredite su interés legítimo.
 
 #### CAPÍTULO IV · De las sentencias
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 48.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones definitivas que recaigan al recurso de apelación, tendrán como efecto confirmar, modificar o revocar el acto o resolución impugnada.
 
@@ -719,9 +719,9 @@ Los recursos de apelación serán resueltos por el TRIBUNAL dentro de los 15 dí
 
 #### CAPÍTULO V · De las notificaciones
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 49.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones del TRIBUNAL recaídas a los recursos de apelación, serán notificadas de la siguiente manera:
 
@@ -741,9 +741,9 @@ Estas notificaciones se realizarán a más tardar al día siguiente de que se pr
 
 #### Capítulo I · De la procedencia
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 50.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El recurso de revisión será procedente para impugnar los actos y resoluciones que emitan los CONSEJOS MUNICIPALES.
 
@@ -775,15 +775,15 @@ Las resoluciones que recaigan al recurso de revisión, tendrán como efecto conf
 
 Los recursos de revisión serán resueltos por el CONSEJO GENERAL dentro de los 15 días siguientes a aquel en que se admitan.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ### TÍTULO TERCERO · Del juicio de inconformidad
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 #### CAPÍTULO I · De la procedencia
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 54.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Durante el proceso electoral el juicio de inconformidad será procedente para impugnar la elegibilidad de un candidato, por no reunir los requisitos de ley, y ello surja o se conozca después de la jornada electoral; así como para impugnar por error aritmético:
 
@@ -799,9 +799,9 @@ III.- El cómputo respectivo para asignar Diputados y Regidores por el principio
 
 IV.- La aplicación incorrecta de la fórmula de asignación, en los casos de Diputados y Regidores de representación proporcional.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 55.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El juicio de inconformidad, además será procedente para impugnar por las causales de nulidad establecidas en la LEY:
 
@@ -811,9 +811,9 @@ lI.- Las elecciones de Diputados, Ayuntamientos y Gobernador.
 
 #### CAPÍTULO II · Requisitos especiales del escrito de demanda.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 56.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 En el caso del juicio de inconformidad se deberá señalar, además:
 
@@ -839,17 +839,17 @@ Cuando el promovente omita alguno de los requisitos señalados en las fracciones
 
 #### CAPÍTULO III · De la competencia
 
-*REFORMADO. DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 57.
+
+*REFORMADO. DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El TRIBUNAL será competente para resolver el juicio de inconformidad.
 
 #### CAPÍTULO IV · De la legitimación y la personería.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 58.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Podrán interponer el juicio de inconformidad:
 
@@ -865,9 +865,9 @@ III.- Los ciudadanos o todo aquel que acredite su interés legítimo.
 
 #### CAPÍTULO V · De las sentencias
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 59.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones que recaigan a los juicios de inconformidad podrán tener los siguientes efectos:
 
@@ -917,9 +917,9 @@ El TRIBUNAL sólo podrá declarar la nulidad de la votación recibida en una o v
 
 #### CAPÍTULO VI · De las notificaciones
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 61.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Las resoluciones del TRIBUNAL recaídas a los juicios de inconformidad, serán notificadas de la siguiente manera:
 
@@ -927,15 +927,15 @@ I.- Al actor, coadyuvante y a los terceros interesados, personalmente siempre y 
 
 II.- Al CONSEJO GENERAL y a los CONSEJOS MUNICIPALES, la notificación se les hará mediante oficio, acompañado de una copia certificada de la resolución. Esta notificación se realizará a más tardar dentro de las 48 horas siguientes a la fecha del fallo, en sus respectivos domicilios.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ### TITULO CUARTO · Del juicio para la defensa ciudadana electoral
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 #### CAPÍTULO I · De la procedencia
 
-*REFORMADO PRIMER PÁRRAFO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, DECRETO 283, P.O. 13 DE JULIO DE 2020*
 
 El juicio para la defensa ciudadana electoral tiene por objeto la protección de los derechos políticos-electorales de la ciudadanía en el ESTADO, pudiendo la persona por sí misma y en forma individual, hacer valer presuntas violaciones a sus derechos:
 
@@ -959,25 +959,25 @@ V.- Cuando se considere que se actualiza algún supuesto de violencia política 
 
 #### CAPÍTULO II · De la competencia
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 63.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El TRIBUNAL será competente para resolver el juicio para la defensa ciudadana electoral.
 
 #### CAPÍTULO III · De la legitimación y la personería.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 64.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 En todo tiempo, el ciudadano podrá interponer juicio para la defensa ciudadana electoral, debiendo agotar previamente las instancias que, conforme a sus estatutos, tenga establecido el partido político de que se trate.
 
 #### CAPÍTULO IV · Requisitos del recurso
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 65.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 El juicio para la defensa ciudadana electoral deberá interponerse por escrito ante el TRIBUNAL, cumpliendo para ello con los siguientes requisitos:
 
@@ -1007,17 +1007,17 @@ VII.- En su caso, la dirección de correo electrónico para recibir notificacion
 
 #### CAPÍTULO V · De la substanciación
 
-*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
-
 ###### Artículo 66.
+
+*DEROGADO DECRETO 342, P.O. 64, 06 JULIO 2026*
 
 DEROGADO
 
 #### CAPÍTULO VI · De la sentencia
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 67.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 La resolución que recaiga al juicio para la defensa ciudadana electoral, garantizará la restitución o protección, en su caso, de los derechos políticos electorales del ciudadano.
 
@@ -1117,9 +1117,9 @@ Sólo podrá ser declarada nula la elección en un distrito electoral o MUNICIPI
 
 Tratándose de la nulidad de votación de una o más casillas, se descontará la votación anulada de la votación total del distrito, MUNICIPIO o del ESTADO, con el propósito de obtener los resultados de la votación válida, siempre que no se esté en el supuesto de la fracción I del artículo 70 de esta LEY.
 
-*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
-
 ###### Artículo 72.
+
+*REFORMADO DECRETO 316, P.O. 28, 14 JUNIO 2014*
 
 Ningún partido político o candidato independiente podrá invocar como causa de nulidad, hechos o circunstancias que ellos mismos hayan provocado dolosamente o contribuido a provocar, así sea circunstancial o accidentalmente.
 
@@ -1127,15 +1127,15 @@ Ningún partido político o candidato independiente podrá invocar como causa de
 
 Las elecciones cuyos cómputos, constancias de validez y mayoría o de asignación no sean impugnadas en tiempo y forma, se considerarán válidas, definitivas e inatacables.
 
-*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 74.
+
+*REFORMADA DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Tratándose de inelegibilidad de candidatos a Diputados de representación proporcional, tomará el lugar del declarado no elegible, el que le sigue en la lista del mismo partido político. En el caso de los diputados de mayoría relativa y munícipes ocupará la posición el suplente.
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ### TITULO SEXTO · De las prevenciones generales
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 #### CAPÍTULO I · De la excitativa de justicia
 
@@ -1145,15 +1145,15 @@ La excitativa de justicia tiene por objeto compeler a los magistrados para que a
 
 #### CAPÍTULO II · De la supletoriedad
 
-*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 ###### Artículo 76.
+
+*REFORMADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 Para efectos de lo no previsto en la presente LEY, será aplicable supletoriamente el Código de Procedimientos Civiles para el Estado de Colima.
 
-*ADICIONADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
-
 #### CAPÍTULO III · Del cumplimiento y ejecución de los acuerdos y resoluciones del TRIBUNAL, medios de apremio y correcciones disciplinarias
+
+*ADICIONADO DECRETO 359, P.O. 40, SUPL. 2, 30 DE AGOSTO DE 2011*
 
 ###### Artículo 77.
 

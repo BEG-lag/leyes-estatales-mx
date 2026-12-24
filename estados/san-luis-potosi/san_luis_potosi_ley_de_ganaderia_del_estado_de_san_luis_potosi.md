@@ -506,9 +506,9 @@ LIII. Establecer, en coordinación con la SADER, las regiones zoosanitarias, los
 
 LIV. Las demás que señalen las leyes, reglamentos y normatividad aplicable.
 
-*REFORMADO EN EL P.O. DEL 03 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO EN EL P.O. DEL 03 DE OCTUBRE DE 2025*
 
 Corresponde a la Secretaría de Desarrollo Económico, coordinarse con la SEDARH, además de las atribuciones que le confiere la Ley Orgánica de la Administración Pública del Estado de San Luis Potosí, la Ley para el Desarrollo Económico Sustentable y la Competitividad del Estado de San Luis Potosí, para promover e impulsar el desarrollo económico en el sector pecuario, implementar las nuevas tecnologías e impulsar las actividades industriales y comerciales que resulten más productivas y competitivas para el desarrollo pecuario en el Estado.
 
@@ -532,9 +532,9 @@ I. Coordinarse con la SEDARH, a efecto de que se asegure la conservación y prot
 
 II. Las demás que señalen las leyes, y normatividad aplicable.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
 
 Corresponde a la Secretaría de Seguridad y Protección Ciudadana, además de las atribuciones que le confiere la Ley del Sistema Seguridad Pública del Estado de San Luis Potosí, las siguientes:
 
@@ -544,9 +544,9 @@ I. Coordinarse con la SEDARH en la ejecución de vigilancia en los puntos de ver
 
 II. Las demás que señalen las Leyes, reglamentos y normatividad aplicable.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
 
 Corresponde a la Fiscalía General del Estado, a través de los Ministerios Públicos y la Policía de Investigación, además de las atribuciones que le confiere la Ley Orgánica de la Fiscalía General del Estado de San Luis Potosí, las siguientes:
 
@@ -594,9 +594,9 @@ XIV. Fomentar el apoyo a los productores pecuarios locales por medio de las adqu
 
 XV. Las demás que señalen las Leyes, reglamentos y normatividad aplicable.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 Corresponde a las personas titulares de las presidencias municipales de la Entidad:
 
@@ -688,9 +688,9 @@ II. Proporcionar el servicio de seguridad publica en los puntos de verificación
 
 III. Las demás que señalen las leyes, y normatividad aplicable.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 DE OCTUBRE 2025*
 
 Corresponde a la Fiscalía General del Estado, Secretaria de Seguridad Pública y Protección Ciudadana, y a la Secretaria de Salud, vigilar y aplicar el cumplimiento de esta Ley:
 
@@ -714,21 +714,21 @@ Así como a las personas físicas o morales que tengan conocimiento de las accio
 
 #### Capitulo Único
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 La SEDARH contará con el REA, como una Unidad Administrativa.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 El titular de la SEDARH nombrará a la persona titular de la dirección o encargada del REA.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 La persona titular de la dirección o encargada del REA, tendrá las siguientes atribuciones:
 
@@ -770,9 +770,9 @@ XIV. Emitir los lineamientos que resulten necesarios para regular la correcta op
 
 El establecimiento de la base de datos, así como el control de inscripciones registrales de fierros y otras marcas y formas de propiedad ganadera, se efectuarán de manera coordinada con los municipios del Estado y la Federación, de acuerdo a lo que establece la Ley de Organizaciones Ganaderas, para lo cual el Director del Registro deberá expedir los lineamientos a los que deban sujetarse estas actividades.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 Las inscripciones que efectúe el REA y las constancias registrales que éste expida serán gratuitas, previo el cumplimiento de los requisitos que el propio registro establezca
 
@@ -780,9 +780,9 @@ Las inscripciones que efectúe el REA y las constancias registrales que éste ex
 
 #### Capítulo Único
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 Se establecen como organismos auxiliares de la SEDARH para aplicar y coadyuvar en el cumplimiento de esta Ley, los siguientes:
 
@@ -852,9 +852,9 @@ XI. Coadyuvar para que se cumplan las normas correspondientes que establecen los
 
 XII. Dar seguimiento a la aplicación del presupuesto destinado a los programas de sanidad orientados al sector pecuario.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 El Comité de Origen y Rastreabilidad del Ganado del Estado de San Luis Potosí se integrará de la siguiente manera:
 
@@ -934,9 +934,9 @@ VI. Subsidios en efectivo o en especie destinados al fomento de la ganadería, y
 
 VII. Cualesquier otra prerrogativas o franquicias que de acuerdo con las leyes, el Ejecutivo pueda conceder, para un mejor desarrollo de la ganadería.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 37 BIS.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Poder Ejecutivo deberá incorporar un enfoque de igualdad de género, a fin de asegurar que las mujeres dedicadas a la actividad pecuaria, particularmente en zonas rurales, tengan acceso equitativo a recursos, proyectos productivos y programas de impulso al campo.
 
@@ -954,9 +954,9 @@ IV. Cuando se establezcan atendiendo a las políticas de reordenación territori
 
 V. Cuando favorezcan la capacitación y especialización del personal y fomentar la tecnificación y especialización de la actividad, generando mejores condiciones de productividad, competitividad y mejores condiciones de vida de los productores y sus familias que se dedican a la actividad pecuaria en el Estado.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE JULIO DE 2025*
-
 ###### ARTÍCULO 38 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 03 DE JULIO DE 2025*
 
 El Poder Ejecutivo del estado a través de la SEDARH, realizará campañas de difusión e información sobre los programas que otorguen apoyos a la ganadería, tanto de carácter estatal, municipal y federal, al igual que aquellos ofrecidos por organismos internacionales.
 
@@ -1116,9 +1116,9 @@ La prevención, control y erradicación de enfermedades que afecten a las especi
 
 La SEDARH podrá celebrar convenios de coordinación o colaboración con las autoridades federales, estatales, municipales y organizaciones de productores pecuarios, a efecto de llevar a cabo la operación de programas en materia de sanidad animal.
 
-*REFORMADO P.O. 22 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO P.O. 22 DE JUNIO DE 2018*
 
 Los propietarios o encargados de las diferentes especies animales, tienen la obligación de proporcionar a sus animales los cuidados higiénicos y zootécnicos necesarios, para conservarlos en las mejores condiciones de salud y defensa natural contra cualquiera de las enfermedades trasmisibles por cualquier medio, procurando asimismo un uso adecuado de antimicrobianos.
 
@@ -1234,15 +1234,15 @@ Se declara obligatoria la vacunación del ganado para prevenir enfermedades infe
 
 Es obligatorio para todos los habitantes del Estado presentar denuncia ante las autoridades competentes, de la existencia, aparición o indicio de cualquier enfermedad infectocontagiosa que se detecte.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 OCTUBRE 2025*
 
 La SEDARH en coordinación con la SADER, deberá dictar las medidas de seguridad en materia de sanidad animal para diagnosticar, prevenir, tratar, controlar y erradicar las plagas y enfermedades que afecten al ganado, mismas que deberán aplicarse en el área y durante el tiempo que sea necesario.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 03 OCTUBRE 2025*
 
 Las organizaciones ganaderas deberán denunciar ante la SEDARH y SADER, los hechos, actos u omisiones que atenten contra la sanidad animal.
 
@@ -1886,9 +1886,9 @@ III. Ser profesionista titulado de carrera afín, y
 
 IV. No haber sido condenado en juicio por delito intencional.
 
-*REFORMADO EN EL P.O. DEL EDO. 03 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO EN EL P.O. DEL EDO. 03 DE OCTUBRE 2025*
 
 La persona que administra el rastro reportará mensualmente a la autoridad municipal un informe, durante los cinco primeros días del mes siguiente, enviando copias del mismo a la SEDARH, a la Secretaría de Salud y a la Delegación Estatal de la SADER. Este informe tendrá una finalidad de tipo estadístico con relación al movimiento del ganado, sacrificios efectuados, conteniendo un registro en el que, por orden numérico y fechas, anotará la entrada de los animales al rastro, el nombre y domicilio del introductor, y número de UPP, PSG y PG, nombre de la propiedad pecuaria, lugar de procedencia, así como las marcas y señales del ganado que se sacrificó.
 
@@ -1902,9 +1902,9 @@ La citada credencial tendrá vigencia de tres años, pudiendo ser cancelada cuan
 
 Todo el que presente animales para su sacrificio sin justificar su legal adquisición, será considerado como presunto responsable del delito de abigeato, y se le consignará a la autoridad competente.
 
-*REFORMADO P.O. 20 DE MAYO DE 2021*
-
 ###### ARTÍCULO 160.
+
+*REFORMADO P.O. 20 DE MAYO DE 2021*
 
 Las empresas procesadoras de productos cárnicos podrán obtener la concesión del servicio, para que, anexo a su empacadora o procesadora, funcione un rastro autorizado. De igual forma, los particulares que sean productores locales pecuarios, sea de forma asociada o individual, podrán obtener la concesión del servicio para funcionamiento de rastro.
 
@@ -1956,9 +1956,9 @@ Los diferentes sistemas de vigilancia activa y de certificación que se encuentr
 
 La SEDARH, en coordinación con la Secretaría de Salud, y de acuerdo a su normatividad, podrá participar, cooperar y, en su caso, responsabilizarse de la vigilancia, procesamiento y certificación de todos los productos y subproductos alimenticios de origen animal, que se producen y se comercializan en la Entidad.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 168.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 La SEDARH podrá coordinarse con autoridades Federales, Estatales y Municipales, para que ,en el ámbito de su competencia, lleven a cabo las diferentes acciones que requiere el SICELIC, para dar cumplimiento práctico y efectivo con el contenido del artículo anterior, pudiendo, en caso de considerarlo necesario, ceder mediante la celebración de convenios de coordinación o de colaboración con organismos auxiliares, como el Comité Estatal de Fomento y Protección Pecuaria de San Luis Potosí, A. C., las diversas actividades operativas de certificación, especialmente en referencia a la certificación preventiva y correctiva vinculada a la cadena de producción primaria, y que tiene como punto de destino final el rastro, sitio donde se llevará a cabo las acciones relacionadas con la certificación del ganado que ingresa al rastro, ya sea procedente de la Entidad o de otros Estados.
 
@@ -1974,9 +1974,9 @@ La SEDARH dictaminará las características y especificaciones de los productos 
 
 La SEDARH establecerá en el reglamento de esta Ley, el listado de las sustancias o productos cuyo uso o consumo en animales, están autorizados para ser utilizados o incluidos en los alimentos destinados para su alimentación o aplicación, así como las sustancias o productos que estén prohibidos por causar efectos nocivos en los animales y, sobre todo, en la salud del humano, al ser ingeridos principalmente, a través de sus productos y subproductos alimenticios; dentro de las sustancias prohibidas para su uso en la alimentación animal se encuentra el clembuterol, cimaterol, fenoterol, ractopamina, dietilestilbestrol, dienestrolritodrine, terbutaline y salbutamol.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 Para realizar una vigilancia activa e impedir el uso del clembuterol, el Ejecutivo del Estado, por sí mismo, a través de la SEDARH, o mediante la institución auxiliar operativa en conjunto con el SICELlC, deberá verificar y garantizar de manera continua la ausencia de clembuterol, tanto en la fase de procesamiento de alimentos, como en su suministro al ganado bovino y, finalmente, la presencia de esta sustancia en el animal que afecta la inocuidad de los productos y subproductos cárnicos resultantes.
 
@@ -2216,9 +2216,9 @@ En todos los casos el procedimiento de levantamiento de actas de inspección y d
 
 #### Capítulo Único
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 En contra de los actos y las resoluciones dictadas en los procedimientos administrativos, con motivo de la aplicación de esta Ley o su reglamento, procederán los medios de defensa establecidos en el Código Procesal Administrativo para el Estado de San Luis Potosí, en la forma y términos que al efecto establezca el Ordenamiento mencionado.
 

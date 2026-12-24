@@ -383,9 +383,9 @@ VI. La o el Presidente de la Mesa Directiva Provisional citará a sesión solemn
 
 Una vez instalada la legislatura, se podrán integrar nuevos Grupos Parlamentarios, bajo el procedimiento previsto por el artículo 48 de esta Ley.
 
-*REFORMADO DECRETO 27, APROBADO 21 NOVIEMBRE 2024*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 27, APROBADO 21 NOVIEMBRE 2024*
 
 Las y los Diputados electos se reunirán en el Recinto Legislativo del Congreso del Estado el día 1º de octubre del año de la elección a la hora que haya sido convocada por la o el Presidente de la Mesa Directiva Provisional durante la Junta Previa, con el objeto de celebrar la sesión solemne de instalación de la nueva Legislatura. Este acto será conducido por la Mesa Directiva Provisional.
 
@@ -427,9 +427,9 @@ En este supuesto, la Mesa Directiva expedirá de inmediato el decreto que convoq
 
 El Secretario General será el responsable de notificar a los Diputados propietarios y suplentes faltantes los escritos a que se refiere el presente artículo. Será aplicable, en lo conducente, el Código de Procedimientos Civiles del Estado.
 
-*REFORMADO DECRETO 167, APROBADA 29 SEPTIEMBRE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO DECRETO 167, APROBADA 29 SEPTIEMBRE 2022*
 
 La Gobernadora o el Gobernador del Estado, en el mes de noviembre de cada año, presentará ante el Congreso del Estado un informe por escrito, en el que manifieste el estado general que guarda la administración pública de la entidad y el cumplimiento del Plan Estatal de Desarrollo. El informe tendrá lugar en sesión solemne a la que asistirán la Presidenta o Presidente del Supremo Tribunal de Justicia y las y los integrantes de la Legislatura, en la sede del Poder Legislativo. En el último año de la Administración Pública Estatal, la presentación del informe tendrá lugar en el mes de octubre.
 
@@ -473,9 +473,9 @@ El Presidente de la Mesa Directiva es el Presidente del Congreso del Estado, exp
 
 El Presidente responderá solo ante el Pleno cuando en el ejercicio de sus atribuciones se aparte de las disposiciones que las rigen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE MAYO DE 2022*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE MAYO DE 2022*
 
 La Presidencia y Vicepresidencia se elegirán y ejercerán por un mes, pudiendo reelegirse por única ocasión para ese cargo en el mismo Periodo Ordinario de Sesiones.
 
@@ -539,9 +539,9 @@ XXV. Proponer la modificación del orden del día, cuando se trate de casos de o
 
 XXVI. Las demás que se deriven de esta Ley, el Reglamento o de las disposiciones o acuerdos que emita el Congreso.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2022*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2022*
 
 En términos del segundo párrafo del artículo 40 de esta Ley, el Presidente de la Mesa Directiva podrá ser removido por el Pleno cuando de manera reiterada infrinja las disposiciones de esta Ley o su Reglamento. Para que la remoción proceda, se requiere mayoría absoluta, y se observará el procedimiento previsto por el artículo 31 del Reglamento. El Vicepresidente cubrirá la Presidencia por el resto del mes.
 
@@ -863,9 +863,9 @@ La integración de las Comisiones permanentes será realizada por la Junta de Go
 
 Para la integración de las Comisiones permanentes, el Grupo Parlamentario que tenga mayor número de miembros será el primero en seleccionar. En el caso de que varios Grupos Parlamentarios tengan igual número de miembros, la preeminencia la tendrá el del partido político que tenga mayor número de Diputados de mayoría relativa y, si varios coinciden en este, la tendrá el que hubiere obtenido el mayor número de votos en la elección de Diputados.
 
-*REFORMADO DECRETO 69, APROBADO 26 FEBRERO 2025*
-
 ###### Artículo 73.
+
+*REFORMADO DECRETO 69, APROBADO 26 FEBRERO 2025*
 
 Las Comisiones permanentes estarán integradas por tres diputadas y diputados, actuando el primero de los nombrados como Presidente y los dos siguientes como Secretarios. El encargo de sus integrantes será por el término de la Legislatura.
 
@@ -883,9 +883,9 @@ Los integrantes de las Comisiones podrán ser removidos por incumplimiento de su
 
 Cuando se trate de reintegración o reconformación de las Comisiones, se estará a lo dispuesto en el artículo 72 de esta Ley.
 
-*REFORMA DECRETO 219, P.O. 86, SUPL.7, 31 DICIEMBRE 2022).*
-
 ###### Artículo 74.
+
+*REFORMA DECRETO 219, P.O. 86, SUPL.7, 31 DICIEMBRE 2022).*
 
 Las Comisiones en reuniones de trabajo de públicas o privadas procederán a estudiar, analizar y dictaminar las iniciativas de ley, decreto y de acuerdo, así como los demás asuntos que les sean turnados por la Mesa Directiva, y presentarán por escrito su dictamen en los plazos previstos por el artículo 125 de esta Ley, que iniciarán a partir del día siguiente de recibir los expedientes respectivos.
 
@@ -1279,9 +1279,9 @@ VI. Los ciudadanos colimenses debidamente identificados, mediante iniciativa pop
 
 Las iniciativas presentadas conforme a esta fracción deberán ser dictaminadas en el siguiente periodo ordinario de sesiones a aquel en que se reciba.
 
-*PRIMER PÁRRAFO REFORMADO DECRETO 151, 29 AGOSTO 2022*
-
 ###### Artículo 119.
+
+*PRIMER PÁRRAFO REFORMADO DECRETO 151, 29 AGOSTO 2022*
 
 El orden que se seguirá para la presentación de iniciativas, será conforme se turnen para su publicación en la Gaceta Parlamentaria, atendiendo a la clasificación siguiente:
 
@@ -1331,9 +1331,9 @@ Desechada una iniciativa en su discusión en lo general, no podrá volver a pres
 
 Los dictámenes son actos legislativos colegiados a través de los cuales, una o más Comisiones facultadas presentan una opinión técnica calificada, por escrito para aprobar, desechar o modificar las iniciativas o asuntos que les son turnados, y que presentan a la Mesa Directiva para que sean sometidos a la consideración del Pleno del Congreso.
 
-*REFORMADO PRIMER PÁRRAFO DECRETO 151, APROBADO 29 AGOSTO 2022*
-
 ###### Artículo 124.
+
+*REFORMADO PRIMER PÁRRAFO DECRETO 151, APROBADO 29 AGOSTO 2022*
 
 Los dictámenes deberán contener una exposición clara, precisa y fundada del asunto a que se refieran y concluir sometiendo a consideración del Congreso la aprobación del proyecto de ley, decreto o acuerdo según corresponda, o su desechamiento o modificación, y deberán estar conformados por los siguientes apartados:
 

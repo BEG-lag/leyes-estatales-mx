@@ -111,9 +111,9 @@ Al proponer la integración de las comisiones legislativas, la Junta de Coordina
 
 En caso de que la dimensión de algún Grupo Parlamentario no permita la participación de sus integrantes como miembros en la totalidad de las comisiones legislativas, se dará preferencia a su inclusión en las que solicite el Coordinador del Grupo correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JUNIO DE 2024*
 
 Para la constitución de las Comisiones Especiales, el Pleno emitirá un acuerdo que señalará su objeto, el número de integrantes que las conformarán y el plazo para efectuar las tareas que se les hayan encomendado, así como la periodicidad para la presentación de informes sobre el asunto correspondiente.
 
@@ -415,9 +415,9 @@ Las sesiones de las comisiones se celebrarán dentro de los salones que se ubiqu
 
 De presentarse una situación de calamidad pública, caso fortuito o de fuerza mayor que constituya un impedimento para la reunión física de los integrantes de la Comisión, previo acuerdo de la mayoría calificada, y durante el tiempo que esta condición permanezca, podrá convocarse a sesiones, para llevar a cabo su desarrollo mediante medios de comunicación digital, que permitan en tiempo real dar cuenta de la deliberación, el debate y la votación vía sistema electrónico. Las sesiones con este carácter serán revestidas con todas las formalidades del proceso legislativo, desahogarán exclusivamente asuntos previamente acordados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 Las sesiones de comisiones por regla general serán públicas; salvo cuando sus integrantes acuerden lo contrario.
 
@@ -823,9 +823,9 @@ Los gastos originados para la realización de los foros de consulta pública cor
 
 #### CAPÍTULO XII · LOS RECURSOS ECONÓMICOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE DICIEMBRE DE 2023*
 
 Las comisiones y comités podrán disponer de recursos económicos para el cumplimiento de sus funciones, de acuerdo a los principios de disciplina presupuestal, austeridad, eficacia, transparencia, racionalidad económica, certeza y legalidad, dando prioridad a la cultura del reciclaje; mismos que deberán estar contenidos en la partida respectiva del Presupuesto Anual de las comisiones y comités, que para tal efecto apruebe el Pleno en el Presupuesto de Egresos del Poder Legislativo del ejercicio fiscal que corresponda.
 
@@ -979,9 +979,9 @@ El Congreso del Estado tendrá cada año dos períodos ordinarios de sesiones. E
 
 El Congreso del Estado podrá ser convocado a períodos extraordinarios de sesiones, en los términos del Artículo 25 de la Constitución y de este Reglamento.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2020*
 
 Para efectos de este Reglamento, se entenderá por sesión a la reunión plenaria de los Diputados, legalmente convocados, con la asistencia del quorum legal, celebrada en cualquiera de los Recintos del Congreso del Estado, o de manera virtual para analizar, discutir y en su caso aprobar, los asuntos del orden del día. Las sesiones se realizarán en la forma y términos que se señalan en este Reglamento.
 
@@ -1047,9 +1047,9 @@ III. Se trate de exaltar el ánimo del auditorio para presionar la opinión de l
 
 IV. En el auditorio se observe falta de respeto para los miembros del Congreso del Estado, para los servidores públicos o para cualquier ciudadano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 Son sesiones privadas las que se celebren sin acceso al público, no obstante, la información que se genere en las mismas deberá tratarse conforme a lo previsto en la Ley General de Transparencia y Acceso a la Información Pública y la Ley local de la materia.
 
@@ -1079,15 +1079,15 @@ Lo acontecido en las sesiones del Congreso del Estado será consignado, además,
 
 No se publicarán las discusiones y documentos relacionados con las sesiones privadas, mismas que se asentarán en un libro distinto que no estará a disposición del público en general.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2020*
 
 A las sesiones de instalación, apertura y clausura de los períodos ordinarios de sesiones, se invitarán a que concurran a las mismas, a los titulares de los Poderes Ejecutivo y Judicial del Estado, debiendo hacerse de manera presencial en el recinto del Congreso del Estado.
 
-*FE DE ERRATAS, P.O. 15 DE ABRIL DE 2024*
-
 ###### Artículo 118 Bis.
+
+*FE DE ERRATAS, P.O. 15 DE ABRIL DE 2024*
 
 Las sesiones ordinarias, extraordinarias y solemnes que se celebren, contarán con una persona intérprete de Lengua de Señas Mexicana, quien estará de forma presencial en el salón del Pleno y además aparecerá en un recuadro de la transmisión en vivo, con el fin de dar a conocer al público en general, los asuntos que se desahogan en las mismas.
 
@@ -1593,9 +1593,9 @@ Queda prohibido que la papelería del Congreso del Estado y en toda impresión, 
 
 ### TÍTULO SEXTO · LA TRANSPARENCIA Y EL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS ACTOS DEL CONGRESO DEL ESTADO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 161.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 El Congreso del Estado en respeto de los principios del modelo de parlamento abierto, deberá implementar mecanismos que garanticen la transparencia, la máxima publicidad, el derecho de acceso a la información, la apertura gubernamental, la participación ciudadana y la rendición de cuentas; a través de mecanismos que garanticen la publicidad de Información oportuna, verificable, comprensible, actualizada y completa, atendiendo en todo momento las condiciones sociales, económicas y culturales del Estado de Aguascalientes.
 
@@ -1623,9 +1623,9 @@ El Poder Legislativo producirá por conducto de la Unidad de Informática y Sist
 
 No podrá contener dicha página propaganda, publicidad o información comercial ni de proselitismo político.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2020*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2020*
 
 Las sesiones comprendidas dentro de los períodos ordinarios y las sesiones virtuales, salvo aquéllas que tengan el carácter de privadas, serán transmitidas en vivo por red informática, por la página de internet y demás medios electrónicos que se estimen adecuados por la Coordinación de Comunicación Social.
 
@@ -1713,37 +1713,37 @@ Para llevar a cabo las sesiones del Congreso del Estado deberán los asistentes 
 
 En las sesiones del Congreso del Estado, el Presidente ocupará el lugar central del estrado; a su izquierda tomará asiento el Vicepresidente, en sus respectivos lugares especiales se sentarán los Secretarios. Los demás Diputados ocuparán las curules que les correspondan de conformidad con lo dispuesto por el Artículo 4° del presente Reglamento.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Cuando asista a alguna sesión solemne el ciudadano Presidente de los Estados Unidos Mexicanos, la persona Titular del Poder Ejecutivo, el Presidente del Supremo Tribunal de Justicia o sus representantes, el Diputado Presidente nombrará una Comisión de Cortesía para que los acompañe del lugar donde se encuentre al Recinto Oficial y otra Comisión de Cortesía para que lo acompañe cuando se retire.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 181.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Cuando asista a alguna sesión solemne el ciudadano Presidente de los Estados Unidos Mexicanos, o su representante, ocupará el lugar situado a la izquierda del Presidente del Congreso del Estado y la persona Titular del Poder Ejecutivo, el lugar de la derecha.
 
 En el caso de que sólo asista la persona Titular del Poder Ejecutivo o su representante, éste ocupará el asiento de la izquierda del Presidente del Congreso del Estado y el Presidente del Supremo Tribunal de Justicia o su representante, el lugar de la derecha.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Al entrar o salir del recinto oficial, el Presidente de la República, la persona Titular del Poder Ejecutivo, el Presidente del Supremo Tribunal de Justicia, o sus representantes, los presentes se pondrán de pie a excepción del Presidente del Congreso del Estado, quien solamente lo hará al momento en que aquellos lleguen al estrado.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 183.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Si se tratare de la sesión solemne en que la persona Titular del Poder Ejecutivo deba rendir la protesta constitucional para asumir el cargo, se situará quien hubiese desempeñado la titularidad del Poder Ejecutivo hasta antes de la fecha de la protesta, a la izquierda del Presidente del Congreso del Estado y la nueva persona Titular del Poder Ejecutivo se ubicará a la derecha del Presidente del Congreso del Estado.
 
 En el momento de rendir su protesta la persona Titular del Poder Ejecutivo, los Diputados, incluyendo al Presidente del Congreso del Estado y demás asistentes deberán estar de pie.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 184.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Cuando se trate de la sesión en que la persona Titular del Poder Ejecutivo presente el informe anual de su gestión administrativa, de conformidad con lo dispuesto por el Artículo 46, Fracción IV, de la Constitución, el Presidente del Congreso del Estado o en su caso el Diputado que designe la Junta de Coordinación Política, contestará el informe en términos concisos y generales, con las formalidades que correspondan al acto. Durante la sesión no procederán intervenciones o interrupciones por parte de los Diputados. El informe será analizado en sesiones posteriores.
 
@@ -2251,9 +2251,9 @@ X. La Comisión de Cortesía previamente designada, acompañará a abandonar el 
 
 La Mesa Directiva llevará el registro de las inscripciones y difundirá por los medios de comunicación a su alcance, el contenido y significado de éstas.
 
-*ADICIONADO, N. DE E. CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE NOVIEMBRE DE 2020*
-
 ### TÍTULO DÉCIMO SEGUNDO · PROCEDIMIENTOS ESPECIALES
+
+*ADICIONADO, N. DE E. CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE NOVIEMBRE DE 2020*
 
 #### CAPITULO ÚNICO · DE LAS SESIONES VIRTUALES
 

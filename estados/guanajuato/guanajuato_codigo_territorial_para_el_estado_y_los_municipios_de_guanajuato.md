@@ -21,9 +21,9 @@ congress_last_reform: '2026-05-27'
 
 Naturaleza y objeto
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Las disposiciones del Código son de orden público e interés social, y tienen por objeto establecer las normas, principios y bases para:
 
@@ -61,9 +61,9 @@ XI. La participación social y ciudadana en los procesos de planeación y gesti�
 
 XII. La realización de acciones de inspección y vigilancia, la determinación de las infracciones y la imposición de sanciones y medidas de seguridad.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 1 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Derechos de las personas
 
@@ -559,17 +559,17 @@ Para proveer al cumplimiento del Código en la esfera administrativa, el Ejecuti
 
 Concurrencia y coordinación
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La aplicación del Código corresponde al Ejecutivo del Estado y a los municipios, los que ejercerán sus atribuciones de manera concurrente y coordinada en las materias de ordenamiento territorial, asentamientos humanos, desarrollo urbano y desarrollo metropolitano, en el ámbito de la competencia que les otorga la Constitución Política de los Estados Unidos Mexicanos, la Ley General y el Código, así como a través de los mecanismos de coordinación y concertación que se celebren con la Federación.
 
 Objeto de la coordinación
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La coordinación entre las dependencias y entidades de la administración pública federal, estatal y municipal, tendrá por objeto:
 
@@ -597,23 +597,23 @@ En ese alcance, se promoverán soluciones coordinadas con el fin de optimizar re
 
 Acuerdos de coordinación en materia federal
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 En asuntos del orden federal, el Ejecutivo del Estado con la intervención de los ayuntamientos, podrá celebrar acuerdos de coordinación con la Federación para participar como auxiliares de la misma, en la aplicación de la Ley General.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ##### Sección Primera · Persona Titular del Poder Ejecutivo
+
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 *REFORMADO SU ACÁPITE, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Facultades de la persona titular del Ejecutivo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo del Estado tendrá las facultades siguientes:
 
@@ -675,9 +675,9 @@ XVIII. Las demás que establezca el Código y las demás disposiciones jurídica
 
 Atribuciones de la Secretaría en las materias de ordenamiento y administración sustentable del territorio
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría tendrá en las materias de ordenamiento y administración sustentable del territorio, además de las atribuciones que le confiere la Ley Orgánica del Poder Ejecutivo para el Estado de Guanajuato, las siguientes:
 
@@ -759,9 +759,9 @@ XI. Las demás que establezca el Código y las demás disposiciones jurídicas a
 
 Para el ejercicio de sus atribuciones, la Secretaría se coordinará con otras dependencias y entidades de la administración pública estatal, y con los gobiernos federal y municipal, y promoverá la participación de los sectores social y privado, en el ámbito de sus competencias.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 17 bis.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Atribuciones de la Secretaría en materia de medio ambiente
 
@@ -795,9 +795,9 @@ IX bis 1. Apoyar técnicamente a las autoridades municipales en la planeación, 
 
 X. Las demás que establezca el Código y las demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 17 bis 1.
+
+*ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Atribuciones de la Secretaría en materia de agua
 
@@ -855,9 +855,9 @@ XXV. Coadyuvar con las autoridades y entidades de la administración pública fe
 
 XXVI. Las demás que establezca el Código y las demás disposiciones jurídicas.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 17 bis 2.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Atribuciones de la Secretaría del Nuevo Comienzo en materia de vivienda
 
@@ -911,9 +911,9 @@ XXII. Las demás que establezca el Código y las demás disposiciones jurídicas
 
 Atribuciones de la Secretaría del Nuevo Comienzo en materia de tenencia de la tierra
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 17 bis 3.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo tendrá en materia de tenencia de la tierra, además de las atribuciones que le confiere la Ley Orgánica del Poder Ejecutivo para el Estado de Guanajuato, las siguientes:
 
@@ -971,9 +971,9 @@ XII. Las demás que establezca el Código y las demás disposiciones jurídicas.
 
 (DEROGADO, P.O. 21 DE SEPTIEMBRE DE 2018)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ##### Sección Cuarta · Comisión Estatal del Agua de Guanajuato
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 ###### Artículo 19.
 
@@ -1023,9 +1023,9 @@ XII. Las demás que establezca el Código y las demás disposiciones jurídicas.
 
 ##### Sección Sexta · Instituto de Planeación
 
-*REFORMADO SU ACÁPITE, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO SU ACÁPITE, P.O. 5 DE DICIEMBRE DE 2017*
 
 Atribuciones del Instituto de Planeación
 
@@ -1533,9 +1533,9 @@ XI. Las demás que establezca el Código y las demás disposiciones jurídicas a
 
 Planeación territorial
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La planeación territorial se efectuará a través de los instrumentos programáticos y de política pública de que disponen las autoridades competentes, para el ordenamiento sustentable del territorio, así como para la regulación del uso de suelo en el Estado y del desarrollo de los centros de población con sustento en la movilidad, propiciando un entorno más equilibrado, eficiente y competitivo, orientado a mejorar el nivel de vida de sus habitantes, protegiendo al ambiente y a los recursos naturales.
 
@@ -1543,9 +1543,9 @@ La planeación territorial forma parte del Sistema Estatal de Planeación y tend
 
 Instrumentos de planeación territorial
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La planeación territorial se contendrá en los instrumentos siguientes:
 
@@ -1563,9 +1563,9 @@ Los instrumentos de planeación a que se refiere este artículo deberán guardar
 
 Capítulos que contendrán los programas
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 41.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Los programas estatal, regional, metropolitano y municipal, se integrarán con, al menos, los capítulos siguientes:
 
@@ -1887,9 +1887,9 @@ XII. La definición de los indicadores de gestión y de los mecanismos de evalua
 
 Planeación hidráulica
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 51.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La planeación hidráulica comprenderá:
 
@@ -1931,9 +1931,9 @@ i) El fomento de la investigación y capacitación en materia hídrica; y
 
 j) La orientación social sobre la problemática del agua y sus soluciones, así como la creación de una nueva Cultura del Agua acorde con la realidad social del Estado.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 51 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Instrumentos de la planeación hidráulica
 
@@ -1951,17 +1951,17 @@ La revisión, modificación y actualización del programa estatal se realizará 
 
 Revisión y actualización del programa estatal
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 53.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El programa estatal deberá ser revisado y actualizado dentro de los seis meses siguientes a la publicación o actualización del Plan Estatal de Desarrollo.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 5 DE DICIEMBRE DE 2017*
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Autoridad encargada del control y evaluación de la planeación territorial
 
@@ -2101,9 +2101,9 @@ c) Enviará a la Secretaría y al Instituto de Planeación una copia de la versi
 
 El Director del Periódico Oficial del Gobierno del Estado de Guanajuato una vez que reciba el programa municipal dictaminado de congruencia, previo a su publicación, cotejará con el Instituto de Planeación que el instrumento recibido corresponda a la versión dictaminada por este último. De no coincidir con dicha versión, requerirá a la autoridad municipal para que le remita el instrumento correcto. Asimismo, el Registrador Público de la Propiedad correspondiente, contará con la facultad establecida en el presente párrafo, previo a la inscripción del programa municipal en el Registro Público de la Propiedad.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 58 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Coordinación para la formulación y aprobación de los programas parciales
 
@@ -2115,9 +2115,9 @@ Para tales efectos, se estará en lo conducente a lo dispuesto en los artículos
 
 Publicación de los programas parciales
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 58 bis 1.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los programas parciales una vez aprobados por la persona titular del Poder Ejecutivo o el Ayuntamiento, según corresponda, y dictaminados de su congruencia, se publicarán en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
@@ -2405,21 +2405,21 @@ Revisión y modificación de los programas municipales
 
 Una vez publicado el programa metropolitano, cada Ayuntamiento revisará y, en su caso, modificará los programas municipales, dentro de los tres meses siguientes.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Cuarta Bis · Programas parciales
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 73 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Programas parciales
 
 Los programas parciales son los instrumentos de planeación territorial que tienen por objeto regular y establecer las acciones de desarrollo urbano en áreas específicas con condiciones particulares, a fin de ejecutar las políticas y objetivos previstos en éstos.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73 bis 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Origen de los programas parciales
 
@@ -2435,9 +2435,9 @@ IV. Municipales.
 
 Los programas parciales deben ser congruentes con las políticas, estrategias y objetivos previstos en los programas de los cuales se derivan.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73 bis 2.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Formulación de los programas parciales
 
@@ -2457,9 +2457,9 @@ V. Determinar la zonificación y el diseño urbano del área, regular los usos y
 
 Cuando los municipios cuenten con barrios, comunidades o localidades rurales que, por su valor histórico, artístico o por el desarrollo de actividades económicas, sean de importancia para la identidad del Municipio, estos promoverán la elaboración de programas parciales y polígonos de actuación para el crecimiento, mejoramiento y conservación de dichos centros de población.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73 bis 3.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Ámbito de aplicación
 
@@ -2469,9 +2469,9 @@ I. Intraurbanos, para regular a detalle las áreas urbanas de los centros de pob
 
 II. De cobertura subregional, en porciones determinadas del territorio estatal, incluso si se ubican en el territorio de dos o más municipios.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 73 bis 4.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Capítulos que contendrán los programas parciales
 
@@ -2697,9 +2697,9 @@ Una vez que el programa municipal en que se establezca la zonificación haya sid
 
 ##### Sección Primera · Zonificación forestal
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Zonificación forestal
 
@@ -2825,9 +2825,9 @@ En todo caso, las declaratorias deberán publicarse en el Periódico Oficial del
 
 Opinión durante el proceso para declarar un área natural protegida
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Compete a la Secretaría realizar o coordinar los estudios previos que sustenten técnicamente la declaratoria, así como proponer al Ejecutivo del Estado su expedición, los que deberán estar a disposición del público. Asimismo deberá solicitar la opinión de:
 
@@ -2943,9 +2943,9 @@ VIII. Las bases para la formulación de los programas operativos anuales; y
 
 IX. Los indicadores con que se evaluará el cumplimiento del programa de manejo.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Publicación de la versión abreviada del programa de manejo
 
@@ -2971,9 +2971,9 @@ Las personas que en virtud de lo dispuesto en este artículo adquieran la respon
 
 Acciones para la preservación y aprovechamiento sustentable de la vida silvestre
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 104.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Para la preservación y aprovechamiento sustentable de la vida silvestre dentro de áreas naturales protegidas, la Secretaría y los ayuntamientos, previa elaboración de los estudios técnicos correspondientes, podrán promover ante las autoridades federales competentes:
 
@@ -3005,9 +3005,9 @@ Los pueblos y comunidades indígenas y demás propietarios, poseedores o usufruc
 
 El solicitante deberá presentar el programa de aprovechamiento, el que se sujetará a la declaratoria y al programa de manejo respectivo.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Propuestas para el establecimiento de áreas naturales protegidas
 
@@ -3095,17 +3095,17 @@ El Comité Técnico podrá requerir a las autoridades competentes que instauren 
 
 Acciones para prevenir la contaminación del agua
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría y los organismos operadores implementarán, de manera prioritaria y en el ámbito de sus respectivas competencias, las medidas, proyectos y acciones para prevenir la contaminación del agua, así como para preservar y restaurar el equilibrio hidrológico en los humedales de importancia internacional.
 
 ##### Sección Cuarta · Zonas de restauración
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Promoción de la declaratoria para el establecimiento de zonas de restauración
 
@@ -3115,9 +3115,9 @@ En caso de desastres por impactos adversos del cambio climático o de procesos a
 
 Identificación de las zonas susceptibles de restauración
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría, en coordinación con la Secretaría del Campo y con la información del Inventario Estatal Forestal y de Suelos, así como con los resultados de los estudios e investigaciones de que disponga, identificará las zonas susceptibles de restauración, en el marco de las cuencas hidrológicas.
 
@@ -3139,9 +3139,9 @@ V. Los plazos para la ejecución del programa de restauración y los indicadores
 
 Programas y acciones relacionadas con el establecimiento de zonas de restauración
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 118.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría deberá elaborar y expedir el programa respectivo, dentro de los veinte días hábiles siguientes a la publicación de la declaratoria para el establecimiento de zonas de restauración.
 
@@ -3157,9 +3157,9 @@ Todos los actos y convenios relativos a la propiedad, posesión o cualquier otro
 
 Zonas de recarga de mantos acuíferos
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 120.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Se consideran como zonas de recarga de mantos acuíferos, aquéllas ubicadas en espacios naturales o en predios no construidos, que por su ubicación o por sus características de suelo y subsuelo, permiten la infiltración de agua de lluvia a los mantos acuíferos.
 
@@ -3197,15 +3197,15 @@ III. Las modalidades y restricciones a que se sujetarán, dentro de la zona, los
 
 Medidas para la protección de zonas de recarga de mantos acuíferos
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá, ante los ayuntamientos, que los reglamentos y programas establezcan las medidas necesarias para proteger las zonas de recarga de mantos acuíferos y que, en su caso, se expidan las declaratorias relativas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo III · Ordenamiento territorial del desarrollo regional y metropolitano
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ##### Sección Primera · Disposiciones comunes
 
@@ -3213,9 +3213,9 @@ La Secretaría promoverá, ante los ayuntamientos, que los reglamentos y program
 
 Materias de interés regional y metropolitano
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 125.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Se definen como materias de interés regional y metropolitano:
 
@@ -3325,13 +3325,13 @@ III. Los proyectos, acciones e inversiones consideradas para atender los requeri
 
 IV. Los demás proyectos y acciones que para tal efecto se convengan.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Segunda Bis · Gobernanza metropolitana
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 129 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Acciones para una gobernanza metropolitana eficaz
 
@@ -3339,9 +3339,9 @@ Para lograr una eficaz gobernanza metropolitana en la planeación y ejecución d
 
 La Comisión Metropolitana coordinará las distintas instancias municipales entre sí, y de éstas con la Federación y el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 129 bis 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Instancias para la gestión de las zonas metropolitanas o conurbaciones
 
@@ -3443,9 +3443,9 @@ El Consejo Consultivo se integrará con perspectiva de género, por representant
 
 ##### Sección Cuarta · Zonas metropolitanas
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 136.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Metropolización
 
@@ -3453,25 +3453,25 @@ El fenómeno de la metropolización se presenta cuando dos o más centros de pob
 
 Constitución de zonas metropolitanas
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 137.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Para que el Ejecutivo del Estado y los ayuntamientos, en el ámbito de su competencia, planeen y regulen de manera conjunta y coordinada el fenómeno de la metropolización, se requiere que exista previamente una declaratoria del Ejecutivo del Estado de constitución de la zona metropolitana de que se trate.
 
 Comisión Metropolitana
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La Comisión Metropolitana contará con un Consejo Consultivo que realizará la evaluación y seguimiento del cumplimiento de los programas metropolitanos y promoverá los procesos de consulta pública e interinstitucional en las diversas fases de la formulación, aprobación, ejecución y seguimiento de los programas.
 
 El Consejo Consultivo se integrará con perspectiva de género, por representantes de los tres órdenes de gobierno y representantes de agrupaciones sociales legalmente constituidas, colegios de profesionistas, instituciones académicas y expertos en la materia; este último sector deberá conformar mayoría en el Consejo. Sus integrantes elegirán a quien los presida.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Carácter honorífico de los cargos en las comisiones y en los consejos
 
@@ -3537,9 +3537,9 @@ Cuando la persona titular del Poder Ejecutivo asista a las sesiones de la Comisi
 
 Sesiones de la Comisión Metropolitana
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 141.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La Comisión Metropolitana sesionará válidamente, con la asistencia de la mitad más uno de la totalidad de sus integrantes, en las que deberá estar la totalidad de los presidentes municipales involucrados o sus suplentes previamente designados.
 
@@ -3649,9 +3649,9 @@ Para cumplir con los fines señalados en el párrafo tercero del artículo 27 de
 
 Acciones de desarrollo urbano
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 147.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Los programas, de acuerdo a la vocación natural del suelo, las alternativas para su aprovechamiento sustentable, las tendencias de crecimiento de la población conforme a la movilidad sustentable y la infraestructura pública instalada, establecerán las áreas del Municipio en que se efectuarán las acciones siguientes:
 
@@ -3771,9 +3771,9 @@ Cuando la fundación del centro de población involucre el territorio de dos o m
 
 Requisitos para la fundación
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La fundación de centros de población deberá realizarse en tierras susceptibles de aprovechamiento urbano, evaluando el impacto ambiental, económico y social en la región, en los centros de población existentes en la zona y en los nuevos pobladores, respetando primordialmente las áreas naturales protegidas y las comunidades indígenas.
 
@@ -3797,9 +3797,9 @@ Los ayuntamientos al definir la zonificación de los nuevos centros de població
 
 Fundación o constitución de zonas de urbanización en ejidos y comunidades
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La fundación de centros de población ejidal o la constitución de zonas de urbanización en ejidos y comunidades, se ajustará a lo dispuesto en la Ley Agraria, en la Ley General y a lo previsto en el Código.
 
@@ -3807,17 +3807,17 @@ La fundación de centros de población ejidal o la constitución de zonas de urb
 
 Consolidación
 
-*REFORMADO, P.O. 18 DE MARZO DE 2026*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2026*
 
 La consolidación de los centros de población se promoverá y ejecutará mediante las medidas, proyectos y acciones tendientes a incrementar tanto la densidad poblacional como los coeficientes de ocupación y de utilización del suelo en los inmuebles ubicados dentro de los mismos, fomentando el aprovechamiento de espacios vacantes, lotes baldíos y predios subutilizados, la eficientización de la infraestructura pública, movilidad sustentable y del equipamiento urbano dentro de las zonas urbanizadas de los centros de población, así como la compacidad urbana que incluirá el fomento para el desarrollo de vivienda vertical que permita optimizar el uso del suelo, como el eje de sostenibilidad urbana que incide en la forma física de la ciudad, su funcionalidad y, en general, en el modelo de ocupación del territorio y la organización de las redes de movilidad y de espacios libres.
 
 Reglamentación en materia de consolidación y redensificación poblacional
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Los reglamentos y programas que expidan los ayuntamientos deberán incorporar, de manera prioritaria, las medidas, proyectos y acciones necesarias para la consolidación de los centros de población y la compacidad urbana, así como para la redensificación poblacional de los mismos.
 
@@ -3921,9 +3921,9 @@ La urbanización de las áreas perimetrales o dentro del contexto de zonas sujet
 
 Crecimiento
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 El crecimiento de los centros de población se conducirá a través de las medidas, proyectos y acciones tendientes a ordenar y regular la expansión física de los centros de población y de las áreas urbanizables, conforme a las disposiciones de los programas municipales.
 
@@ -3957,9 +3957,9 @@ En la determinación y aprovechamiento de las áreas de crecimiento se deberán 
 
 Crecimiento en zonas ejidales
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 169.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El crecimiento de centros de población en zonas ejidales, se ajustará a lo dispuesto en la Ley Agraria, en la Ley General y a lo previsto en el Código.
 
@@ -4427,17 +4427,17 @@ Notificación del resultado de los trabajos catastrales
 
 El resultado de los trabajos catastrales y en su caso las observaciones de los interesados, se notificará a los propietarios, poseedores o usufructuarios de los inmuebles, de acuerdo a lo establecido en esta Sección, dejando a salvo los derechos de los interesados para que los ejerciten conforme a las disposiciones jurídicas relativas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Segunda · Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 *REFORMADO ACÁPITE, P.O. 5 DE DICIEMBRE DE 2017*
 
 Objeto del Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 215.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano, forma parte del Sistema Estatal de Información Estadística y Geográfica, y estará a cargo del Instituto de Planeación. El manejo e información contenida en el Subsistema formará parte del Plan Estatal de Desarrollo.
 
@@ -4455,17 +4455,17 @@ El Instituto de Planeación celebrará acuerdos y convenios con las asociaciones
 
 Integración del Inventario Estatal Forestal y de Suelos
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 El Inventario Estatal Forestal y de Suelos formará parte del Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano y se integrará de conformidad con la metodología establecida en la Ley General de Desarrollo Forestal Sustentable, el Código, la Ley de Desarrollo Forestal Sustentable para el Estado y los Municipios de Guanajuato y los reglamentos respectivos, en el que se deberán relacionar, de manera organizada y sistemática, los datos estadísticos y contables de los ecosistemas, bienes y servicios forestales, así como la zonificación forestal emitida por las autoridades federales.
 
 Integración e información del Inventario de Áreas Naturales Protegidas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 217.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría integrará el Inventario de Áreas Naturales Protegidas al Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano y mantendrá actualizada la información siguiente:
 
@@ -4483,9 +4483,9 @@ VI. Los planos de localización de las áreas; y
 
 VII. Los demás actos y documentos que dispongan el Código, la Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato y las demás disposiciones jurídicas relativas.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Inventario de Áreas Naturales Protegidas
 
@@ -4495,17 +4495,17 @@ La Secretaría incluirá en el Inventario de Áreas Naturales Protegidas y mante
 
 Integración y administración del Inventario Habitacional y de Suelo para Vivienda
 
-*REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 219.
+
+*REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo administrará el Inventario Habitacional y de Suelo para Vivienda, así como los indicadores en la materia, que formarán parte del Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano y en el que integrará la información de ese sector, en los términos de la ley federal de vivienda, e incluirá aquélla que permita identificar la evolución y crecimiento del mercado de vivienda, con el objeto de contar con información suficiente para evaluar los efectos de la política habitacional.
 
 Objeto de la actualización del Inventario Habitacional y de Suelo para Vivienda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 220.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo mantendrá actualizado el Inventario Habitacional y de Suelo para Vivienda, a fin de determinar los cálculos sobre el rezago y las necesidades de vivienda, su calidad y espacios, su acceso a los servicios básicos, así como la adecuada planeación de la oferta de vivienda, los requerimientos de suelo para vivienda, las necesidades de infraestructura pública, equipamiento urbano y servicios públicos, y la focalización de medidas, proyectos y acciones en la materia. Entre otros indicadores de evaluación, deberán considerarse los siguientes:
 
@@ -4521,9 +4521,9 @@ IV. Evaluación de los precios de suelo, de las medidas de control para evitar s
 
 Acceso a la información en materia de vivienda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 221.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo diseñará y promoverá mecanismos e instrumentos de acceso a la información que generen las instituciones públicas y privadas en materia de programas, acciones y financiamiento para la vivienda, con el fin de que la población conozca las opciones que existen en materia habitacional.
 
@@ -4587,17 +4587,17 @@ Incentivos para la conservación y restauración de los espacios naturales
 
 El Ejecutivo del Estado y los ayuntamientos establecerán incentivos para promover la realización de los proyectos y acciones de conservación y restauración a que se refiere este Capítulo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo II · Patrimonio natural, cultural urbano y arquitectónico, y áreas y centros de población declarados Patrimonio Cultural
 
 *REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ##### Sección Primera · Conservación del patrimonio natural, cultural urbano y arquitectónico
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 229.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Conservación del patrimonio natural, cultural urbano y arquitectónico
 
@@ -4605,9 +4605,9 @@ En los programas se definirán las políticas de conservación del patrimonio na
 
 La instrumentación de las políticas de conservación del patrimonio natural, cultural urbano y arquitectónico se sujetará a lo establecido en el Código, en la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, y en la Ley del Patrimonio Cultural del Estado de Guanajuato.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 230.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Zonas de entorno del patrimonio natural, cultural urbano y arquitectónico
 
@@ -4689,9 +4689,9 @@ En el área materia de la Declaratoria de Patrimonio Cultural, así como en la z
 
 Infraestructura
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 237.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La infraestructura telefónica de voz y datos, y de conducción de energía eléctrica, así como cualquier otra instalación o equipo eléctrico ubicado en la vialidad urbana, deberá estar oculta o subterránea.
 
@@ -4951,9 +4951,9 @@ c) Exista falsedad en la información proporcionada por el solicitante.
 
 En los casos en que el acuerdo del Ayuntamiento implique el cambio del uso del suelo, se seguirá el procedimiento previsto en las fracciones III a X del artículo 58 del Código.
 
-*ADICIONADO, P.O. 27 DE MAYO DE 2026*
-
 ###### Artículo 262 bis.
+
+*ADICIONADO, P.O. 27 DE MAYO DE 2026*
 
 Restricción para autorizar el cambio de uso de suelo o la expedición del permiso
 
@@ -5201,13 +5201,13 @@ Anuncios de carácter político
 
 Los anuncios de carácter político se sujetarán a los periodos y condiciones que establezca la normatividad electoral, federal y estatal.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Cuarta Bis · Espacio público
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 277 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Espacios públicos
 
@@ -5215,9 +5215,9 @@ Se deberá privilegiar el diseño, adecuación, mantenimiento y protección de l
 
 Los programas municipales incluirán los aspectos relacionados con el uso, aprovechamiento y custodia del espacio público, contemplando entre otras acciones la identificación de los espacios públicos y los equipamientos colectivos de interés público y social con relación a la función y las características que tendrán y a la ubicación de los beneficiarios, atendiendo la normatividad en la materia.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 277 bis 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Prevenciones para el uso, aprovechamiento y custodia del espacio público
 
@@ -5253,9 +5253,9 @@ Corresponde a los municipios el establecimiento, protección, equipamiento, vigi
 
 Los ayuntamientos tomarán las medidas y acciones para evitar la erosión y deterioro de los espacios a que se refiere el párrafo anterior, con objeto de mejorar el ambiente y la calidad de vida de la población.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 278 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Paleta vegetal
 
@@ -5265,9 +5265,9 @@ Las paletas vegetales que aprueben los ayuntamientos deberán priorizar la utili
 
 En la paleta vegetal, los ayuntamientos deberán determinar los espacios, condiciones y especificaciones de la vegetación, considerando las características y los servicios ambientales que las especies prestan.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 278 bis 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Disposiciones de la paleta vegetal
 
@@ -5333,21 +5333,21 @@ Convenios para la protección y ornato de zonas federales de causes y cuerpos de
 
 Los ayuntamientos podrán celebrar, con la participación que corresponda al Ejecutivo del Estado, los convenios y acuerdos necesarios para la protección y ornato de las zonas federales de cauces y cuerpos de aguas nacionales que se ubiquen dentro de los centros de población.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 7 DE DICIEMBRE DE 2020*
-
 ##### Sección Quinta Bis · Arbolado urbano
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 7 DE DICIEMBRE DE 2020*
 
 ###### Artículo 282 bis.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Manejo sustentable del arbolado urbano
 
 Corresponde a los municipios planificar, coordinar y fomentar el manejo sustentable del arbolado urbano, mediante la conservación, mantenimiento, protección, restitución, saneamiento y reproducción.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 1.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Atribuciones de la unidad administrativa en materia de arbolado urbano
 
@@ -5373,9 +5373,9 @@ IX. Expedir las resoluciones en materia de manejo sustentable del arbolado urban
 
 X. Las demás que establezca el Código y las demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 2.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Programa municipal de arbolado urbano
 
@@ -5383,25 +5383,25 @@ Los ayuntamientos planearán, elaborarán, operarán, ejecutarán y evaluarán s
 
 El Ayuntamiento deberá regular que las obras que se desarrollen en su territorio prioricen la incorporación de arbolado urbano en sus proyectos.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 3.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Registro municipal de arbolado urbano
 
 El registro municipal de arbolado urbano permitirá recopilar, sistematizar, analizar y monitorear la información relacionada con el arbolado urbano del Municipio.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 4.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Incentivos fiscales
 
 Los ayuntamientos establecerán incentivos fiscales para las personas físicas o morales que cumplan con las disposiciones de esta Sección.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 5.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Contenido mínimo del registro municipal de arbolado urbano
 
@@ -5417,17 +5417,17 @@ IV. El cálculo de los servicios ambientales y al paisaje e imagen urbana presta
 
 V. Cualquier otra información que el Ayuntamiento considere para la protección, conservación o su mantenimiento.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 6.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Resolución para la poda, tala o trasplante
 
 La poda, tala o trasplante de cualquier espécimen del arbolado urbano solo puede realizarse cuando se haya autorizado por la unidad administrativa municipal en materia de arbolado urbano y realizado el pago de los derechos correspondientes para su debida compensación.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 7.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Supuestos para la poda, tala o trasplante del arbolado urbano
 
@@ -5449,9 +5449,9 @@ VII. Para prevenir riesgos, daños, contingencias ambientales o urbanas.
 
 En los supuestos referidos en las fracciones anteriores deberán considerarse las medidas de sustitución o compensación que se deberán llevar a cabo.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 8.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Árboles patrimoniales o protegidos
 
@@ -5459,9 +5459,9 @@ La unidad administrativa municipal que corresponda emitirá estudio técnico par
 
 En la declaratoria que emita el Ayuntamiento, deben determinarse, al menos, las medidas y acciones para la conservación de los especímenes materia de la misma.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 9.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Prohibición de realizar acciones que dañen o afecten el arbolado urbano
 
@@ -5487,23 +5487,23 @@ Cualquier persona que plante un árbol dentro de los centros de población del M
 
 Además, deberán tomar las medidas y acciones pertinentes para prevenir y controlar las plagas y enfermedades que afecten o puedan afectar a los especímenes vegetales, así como de colaborar con las autoridades municipales competentes en la atención a las condiciones fitosanitarias del mismo.
 
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
-
 ###### Artículo 282 bis 10.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2020*
 
 Obligaciones en materia de arbolado urbano
 
 Quien incumpla con las obligaciones en materia de arbolado urbano establecidas en la presente Sección está obligado a contribuir en la conservación y mantenimiento del arbolado urbano.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Sexta · Resiliencia urbana, prevención y reducción de riesgos, contingencias y desastres urbanos
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 Acciones para la prevención de riesgos y contingencias
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 283.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Las normas de la presente Sección tienen por objeto establecer las especificaciones a que estarán sujetos los procesos de ocupación del territorio, a fin de prevenir riesgos a la población y evitar daños irreversibles en su persona o sus bienes, así como para mitigar los impactos adversos del cambio climático y costos económicos y sociales en los centros de población.
 
@@ -5521,9 +5521,9 @@ V. Establecerán las zonas intermedias de salvaguarda en torno a inmuebles o ins
 
 VI. Determinarán y promoverán la ejecución de las obras de infraestructura pública para la prevención y atención a contingencias en áreas urbanizadas ubicadas en zonas de alto riesgo y, en su caso, establecerán las medidas y acciones para la reubicación de los mismos, definiendo los mecanismos para su financiamiento, así como para la participación de los afectados y de las organizaciones de los sectores social y privado en la ejecución de las mismas.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 283 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tratándose de acciones, proyectos u obras que se encuentren ubicadas en zonas de alto riesgo conforme al atlas de riesgo, la unidad administrativa municipal antes de otorgar el permiso de uso de suelo deberá contar con un estudio de prevención de riesgo, que elabore la unidad municipal de protección civil.
 
@@ -5541,9 +5541,9 @@ El Ejecutivo del Estado en coordinación con las autoridades federales, estatale
 
 Medidas para la construcción y operación de obras
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 286.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 El Ejecutivo del Estado en coordinación con las autoridades federales, estatales y municipales, así como con la participación de la sociedad, intervendrá en las actividades de seguridad hidráulica en el ámbito estatal y establecerá programas de prevención, control de avenidas y de contingencias para mitigar los efectos de inundaciones, sequías y otros fenómenos extremos.
 
@@ -5611,9 +5611,9 @@ Los convenios celebrados y que se celebren en los términos de este artículo se
 
 Reglamentación municipal de la accesibilidad para las personas con discapacidad
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 294.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Los reglamentos municipales establecerán las normas y lineamientos obligatorios que garanticen a las personas con discapacidad o movilidad reducida la accesibilidad a la infraestructura pública, el equipamiento urbano y los espacios públicos, en condiciones que les permitan el libre desplazamiento de forma digna y segura. Para tal efecto, se considerará que:
 
@@ -5625,9 +5625,9 @@ III. La adecuación de las instalaciones públicas sea progresiva.
 
 Elementos de accesibilidad
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 295.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Todo proyecto de urbanización, edificación, restauración o construcción de uso público, deberá incorporar los elementos de accesibilidad para las personas con alguna discapacidad o movilidad reducida, que se establezcan en los reglamentos municipales, mismos que podrán referirse a:
 
@@ -5979,9 +5979,9 @@ Las derivaciones de toma de agua o de descarga de alcantarillado requerirán de 
 
 Restricciones por la escasez de agua
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2022*
-
 ###### Artículo 325.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2022*
 
 En épocas de escasez de agua, comprobada o previsible, el organismo operador podrá acordar condiciones de restricción en las zonas y durante el lapso que sea necesario, previo aviso oportuno a los usuarios, a través de los medios de comunicación disponibles. En todos los casos tendrá prioridad el uso doméstico.
 
@@ -6165,9 +6165,9 @@ Tratándose de uso doméstico, sólo se otorgará la dotación de agua suficient
 
 Acciones para prevenir y controlar la contaminación
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 342.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá, ejecutará y evaluará las medidas y acciones necesarias para prevenir y controlar la contaminación de las aguas de jurisdicción estatal.
 
@@ -6175,9 +6175,9 @@ La Secretaría promoverá, ejecutará y evaluará las medidas y acciones necesar
 
 Satisfacción de las normas de calidad
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 343.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá que el agua utilizada para los diferentes usos a que se refiere el Código satisfaga plena e invariablemente las normas de calidad; asimismo, gestionará e instrumentará las medidas que se requieran para impedir que desechos, residuos, basura, materiales y sustancias tóxicas o peligrosas, o lodos resultantes del tratamiento de efluentes, contaminen las aguas y bienes públicos de jurisdicción estatal.
 
@@ -6185,9 +6185,9 @@ La Secretaría promoverá que el agua utilizada para los diferentes usos a que s
 
 Cuerpos receptores y cargas de contaminantes
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 344.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría determinará la capacidad de asimilación y dilución de los cuerpos receptores y las cargas de contaminantes que éstos pueden recibir.
 
@@ -6195,15 +6195,15 @@ La Secretaría determinará la capacidad de asimilación y dilución de los cuer
 
 Declaratorias de los cuerpos de aguas de jurisdicción estatal
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 345.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría emitirá las metas de calidad del agua y los plazos para alcanzarlas, por tramos de corriente o subcuenca que contengan aguas de jurisdicción estatal; con base en lo anterior, la persona titular del Poder Ejecutivo expedirá las declaratorias de los cuerpos de aguas de jurisdicción estatal.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 346.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Permiso para descargar aguas residuales
 
@@ -6261,9 +6261,9 @@ La Cultura del Agua es el conjunto de comportamientos y valores de la sociedad e
 
 Promoción de una cultura para el uso eficiente y cuidado del agua
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 351.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Ejecutivo, los ayuntamientos, la Secretaría y los organismos operadores, promoverán una cultura para el uso eficiente y cuidado del recurso hídrico, a través de la realización de acciones y campañas tendientes a:
 
@@ -6297,17 +6297,17 @@ La Secretaría de Educación participará en la elaboración de las estrategias 
 
 Lineamientos para la implementación de políticas para reducir el consumo de agua potable
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 353.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría establecerá los lineamientos para la implementación de políticas para reducir el consumo de agua potable, así como para fomentar su uso racional con la finalidad de hacer eficiente y eficaz su consumo en los organismos públicos.
 
 Acciones de promoción del cuidado y uso eficiente del agua
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 354.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Con la finalidad de promover el cuidado y uso eficiente del agua, la persona titular del Poder Ejecutivo a través de la Secretaría, los ayuntamientos, y los organismos operadores, en el ámbito de sus atribuciones, llevarán a cabo las siguientes acciones:
 
@@ -6325,9 +6325,9 @@ VI. Implementar programas permanentes para detectar fugas y promover la sustituc
 
 VII. Elaborar los proyectos ejecutivos que permitan cumplir los propósitos del Código en materia hídrica.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 355.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Estímulos fiscales
 
@@ -6343,9 +6343,9 @@ Las personas y los organismos públicos o privados que se destaquen en su labor 
 
 Proyectos y acciones en materia de la Cultura del Agua
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 357.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá, coordinará, implementará y desarrollará, de manera permanente, proyectos y acciones en materia de la Cultura del Agua en los que se refleje un uso racional y cuidado del agua, en coordinación con los organismos operadores y el Comité Consultivo de la Cultura del Agua.
 
@@ -6461,9 +6461,9 @@ Los municipios podrán integrar comisiones para la elaboración y actualización
 
 Preservación de los materiales y sistemas de construcción
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 367.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 En los centros de población declarados Patrimonio Cultural, en los centros históricos delimitados en los programas municipales, en las zonas de entorno del patrimonio natural, cultural urbano y arquitectónico y en las zonas con valor escénico, deberán respetarse los materiales y sistemas tradicionales y regionales de construcción, de acuerdo a las disposiciones del Código.
 
@@ -6885,9 +6885,9 @@ En los reglamentos municipales se establecerán las superficies mínimas de los 
 
 Dictamen de congruencia del proyecto de diseño urbano
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE OCTUBRE DE 2013*
-
 ###### Artículo 406.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE OCTUBRE DE 2013*
 
 Previamente a la aprobación de traza, la unidad administrativa municipal en materia de planeación, dictaminará la congruencia del proyecto de diseño urbano del fraccionamiento o desarrollo en condominio, con las disposiciones del programa municipal, así como con la estructura urbana de los centros de población, priorizando la consolidación urbana, la redensificación poblacional de las zonas urbanizadas, la ocupación de espacios vacantes, lotes baldíos y predios subutilizados dentro del centro de población, así como la continuidad urbana del mismo, de manera proporcional a las características del proyecto.
 
@@ -7037,9 +7037,9 @@ IV. En los fraccionamientos y desarrollos en condominio mixtos de usos compatibl
 
 V. En los desarrollos en condominio y fraccionamientos para uso turístico, recreativo-deportivo, las áreas en que se realicen estas actividades serán consideradas como equipamiento urbano.
 
-*REFORMADO, P.O. 22 DE OCTUBRE DE 2013*
-
 ###### Artículo 417.
+
+*REFORMADO, P.O. 22 DE OCTUBRE DE 2013*
 
 Destino de las áreas de donación
 
@@ -7063,9 +7063,9 @@ Para el caso de las fracciones II y III deberá emitirse de manera previa, un di
 
 Entrega de las áreas verdes y equipamiento urbano
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 418.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Las áreas verdes que el desarrollador entregue al Municipio deberán estar forestadas, conforme a la paleta vegetal.
 
@@ -7077,9 +7077,9 @@ Las áreas destinadas para la dotación de equipamiento urbano serán urbanizada
 
 Ubicación y condiciones de las áreas de donación
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 419.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 Las áreas de donación del fraccionamiento o desarrollo en condominio no podrán ser residuales ni estar ubicadas en zonas inundables o de riesgo, o presentar condiciones topográficas que dificulten su aprovechamiento.
 
@@ -7253,9 +7253,9 @@ La unidad administrativa municipal, el organismo operador y las dependencias o e
 
 Procedimiento para la recepción de las obras y servicios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 436.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 A la terminación de las obras de urbanización del fraccionamiento o de la etapa correspondiente, así como de aquéllas destinadas a la prestación de servicios públicos y a la dotación de equipamiento urbano del desarrollo en condominio, el desarrollador deberá solicitar a la unidad administrativa municipal, al organismo operador y a las dependencias o entidades competentes, la recepción de obras y servicios públicos, respectivamente, debiendo presentar para tal efecto, la bitácora de obra concluida, firmada por el perito supervisor, dentro de los veinte días hábiles siguientes al cierre de la misma, así como las actas de recepción del organismo operador, la entidad paraestatal y la unidad administrativa municipal.
 
@@ -7309,9 +7309,9 @@ Liberación de las garantías otorgadas
 
 La Tesorería Municipal y las áreas administrativas del organismo operador y de las unidades administrativas municipales sólo podrán dar trámite a la liberación de las garantías otorgadas para la realización de las obras de urbanización del fraccionamiento y de aquéllas destinadas a la prestación de servicios públicos y a la dotación de equipamiento urbano de los desarrollos en condominio, una vez que se verifique su conclusión.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 443.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Reporte semestral
 
@@ -7447,9 +7447,9 @@ La unidad administrativa municipal procederá a cuantificar el avance de obra y 
 
 Terminación de las obras de urbanización o de edificación
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 454.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 La Tesorería Municipal solicitará, en un plazo de diez días hábiles, la ejecución de la garantía respectiva y, una vez obtenido su importe, la autoridad en los términos de las leyes aplicables procederá a la terminación de las obras de urbanización o de edificación.
 
@@ -7553,9 +7553,9 @@ Además, se propiciará que la oferta de vivienda digna refleje los costos de su
 
 Vivienda de interés social y popular o económica
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 462.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Para los efectos de este Título, se entiende por vivienda de interés social, aquélla que sea adquirida o susceptible de ser adquirida por trabajadores de bajo ingreso sujetos a subsidio federal, estatal o municipal para adquisición de vivienda; en caso de no existir un programa de subsidios, se considerará aquélla cuyo monto al término de su edificación, no exceda del valor que resulte de multiplicar por veinticinco la Unidad de Medida y Actualización diaria, elevada esta cantidad al año.
 
@@ -7579,9 +7579,9 @@ II. Los lotes en los fraccionamientos habitacionales populares o de interés soc
 
 Aplicación de coeficientes
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 465.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 En caso de que en el proyecto de diseño urbano de algún fraccionamiento o desarrollo en condominio se prevea la construcción tanto de vivienda vertical como horizontal, aplicará proporcionalmente para cada tipo de vivienda, el coeficiente de ocupación y de utilización del suelo, así como la densidad de población y de vivienda que establezcan los programas municipales.
 
@@ -7599,9 +7599,9 @@ Las acciones de vivienda que se realicen en el Estado y los municipios, deberán
 
 Impulso a la vivienda que cumpla con las normas ambientales y de ordenamiento sustentable del territorio
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 467.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo promoverá ante los organismos financieros de vivienda que sólo sean elegibles en sus programas y líneas de acción, viviendas que se ubiquen en desarrollos, conjuntos o fraccionamientos que cumplan puntualmente con los programas y las disposiciones jurídicas en materia ambiental.
 
@@ -7647,17 +7647,17 @@ XIII. Ubicados en las laderas de un volcán.
 
 Lineamientos que deberán observar las acciones de suelo y vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 470.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las acciones de suelo y vivienda financiadas con recursos públicos del Estado de Guanajuato deberán observar los lineamientos que en materia de vivienda popular o económica y de interés social, equipamiento, infraestructura y vinculación con el entorno y sustentabilidad establezca la Secretaría del Nuevo Comienzo en coordinación con el Instituto de Planeación, a fin de considerar los impactos de las mismas, de conformidad con lo establecido en el Código y las demás disposiciones jurídicas.
 
 Promoción de la calidad de la vivienda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 471.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Secretaría del Nuevo Comienzo promoverá, en coordinación con las autoridades competentes, que en el desarrollo de las acciones habitacionales, en sus distintos tipos y modalidades, y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y de higiene suficientes en función al número de usuarios, provean de los servicios de suministro de energía eléctrica, de agua potable y de drenaje de aguas residuales que contribuyan a disminuir los factores de enfermedad, y garanticen la seguridad estructural y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
 
@@ -7701,9 +7701,9 @@ El Ejecutivo del Estado y los ayuntamientos promoverán el uso de materiales y p
 
 Acuerdos y convenios con productores de materiales básicos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 476.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría promoverá la celebración de acuerdos y convenios con productores de materiales básicos para la construcción de vivienda a precios preferenciales para:
 
@@ -7745,9 +7745,9 @@ Cuando en los convenios y acuerdos a que se refiere el artículo anterior, se ut
 
 Inversión en acciones de vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 479.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo y las unidades administrativas responsables de las políticas de vivienda en los municipios, promoverán programas tendientes a buscar la inversión de organismos federales, instituciones de crédito, organismos que apoyen acciones de vivienda, así como de la iniciativa privada, para la construcción de viviendas.
 
@@ -7755,9 +7755,9 @@ La Secretaría del Nuevo Comienzo y las unidades administrativas responsables de
 
 Ofertas de suelo para vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 480.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo instrumentará y promoverá acciones y estímulos que induzcan la colaboración y coordinación con los gobiernos federal y estatal y municipales, así como la participación de propietarios, promotores, desarrolladores y usuarios, para generar ofertas de suelo para vivienda con oportunidad, calidad y servicios, preferentemente para beneficio de la población de menores ingresos y de los productores sociales de vivienda.
 
@@ -7771,9 +7771,9 @@ Cuando el Estado o los municipios realicen acciones de vivienda, en la selecció
 
 Participación de los promotores privados de vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 482.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La participación de los promotores privados en la implementación de las políticas de vivienda del Estado, estará sujeta a la coordinación y supervisión de la Secretaría del Nuevo Comienzo, que dictará las normas para la ejecución de obras e inversiones, los requisitos y trámites, el registro de los promotores y la entrega de fianzas y garantías, dependiendo del alcance de la obra, en observancia de las disposiciones vigentes.
 
@@ -7781,9 +7781,9 @@ La participación de los promotores privados en la implementación de las polít
 
 Supervisión a la participación de los promotores sociales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 483.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La participación de los promotores sociales en la implementación de las políticas de vivienda del Estado, estará sujeta a la supervisión de la Secretaría del Nuevo Comienzo, ante la que deberán estar acreditados y registrados, conforme a las disposiciones que emita, mismas que permitirán el desarrollo autónomo de los promotores sociales y básicamente estarán orientadas a garantizar la transparencia en el manejo y aplicación de los recursos, vigilando en todo momento el que estén a salvo sus derechos como beneficiarios y productores.
 
@@ -7799,9 +7799,9 @@ La aplicación de recursos públicos para la vivienda tiene por objeto la promoc
 
 Mecanismos y acciones para la implementación de las políticas de vivienda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 485.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo diseñará y operará los mecanismos y acciones para captar y destinar recursos presupuestales, ahorros, subsidios y financiamientos, internos o externos, así como otras aportaciones, para la implementación de las políticas de vivienda que respondan a las necesidades de vivienda de los distintos sectores de la población, preferentemente de la población de menores ingresos.
 
@@ -7825,9 +7825,9 @@ V. Mayor participación y diversidad de intermediarios financieros, a efecto de 
 
 Modalidades de financiamiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 487.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las acciones en materia de vivienda se ejecutarán de acuerdo a las siguientes modalidades de financiamiento:
 
@@ -7905,9 +7905,9 @@ Los ayuntamientos concederán, a través de sus dependencias y entidades, los be
 
 #### Capítulo IV · Adquisición de suelo para vivienda
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 500.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Adquisición de predios para la implementación de las políticas de vivienda
 
@@ -7915,9 +7915,9 @@ El Ejecutivo del Estado podrá adquirir predios para destinarse a la implementac
 
 Enajenación de áreas y predios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 501.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Ejecutivo del Estado podrá enajenar áreas o predios del dominio público observando en todo caso que:
 
@@ -7927,9 +7927,9 @@ II. Se cuente con un programa técnico y financiero en el que se definan las nec
 
 Mecanismos de información
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 502.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo establecerá las disposiciones administrativas por medio de las cuales se fijarán los mecanismos de información, calificación y clasificación de los bienes, con el objeto de normar técnica, financiera y socialmente su aprovechamiento, para ello deberá realizar:
 
@@ -7951,9 +7951,9 @@ IV. Las previsiones de suelo para la dotación de infraestructura pública, equi
 
 Desarrollo y consolidación de la producción social de vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 504.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo facilitará y promoverá el desarrollo y consolidación de la producción social de vivienda y propiciará la concertación de acciones y programas entre los sectores público, social y privado, particularmente los que apoyen esta forma de producción habitacional.
 
@@ -7973,9 +7973,9 @@ Las organizaciones de la sociedad civil que tengan por objeto la adquisición, m
 
 Asistencia técnica a productores sociales de vivienda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 507.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo promoverá la asistencia técnica a los productores sociales de vivienda, la cual se podrá proporcionar a través de:
 
@@ -8005,9 +8005,9 @@ II. Otros productores que operen sin fines de lucro tales como los organismos no
 
 Actividades productivas y generadoras de ingreso
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 509.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo fomentará en las acciones y proyectos de producción social de vivienda la inclusión de actividades productivas y el desarrollo de actividades generadoras de ingreso orientadas al fortalecimiento económico de la población participante en ellos, de conformidad con lo establecido en las disposiciones aplicables.
 
@@ -8021,9 +8021,9 @@ El Ejecutivo del Estado y los ayuntamientos, con el fin de impulsar la constituc
 
 Estudios en materia de vivienda
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 511.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo y las unidades administrativas responsables de las políticas de vivienda en los municipios, realizarán estudios para lotificaciones de vivienda popular o económica por autoconstrucción.
 
@@ -8059,9 +8059,9 @@ Tratándose de las comunidades rurales y pueblos y comunidades indígenas, deber
 
 Acciones colectivas de autoconstrucción
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 514.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo, en coordinación con los ayuntamientos, deberá establecer y apoyar proyectos y acciones colectivas de autoconstrucción cuando se trate de vivienda rural e indígena, en que los integrantes de la propia comunidad participen en los trabajos respectivos de manera conjunta, de tal suerte que, además de abatir los costos, se fomente y respete la solidaridad, la sustentabilidad y el espíritu comunitario, y se aprovechen los materiales naturales disponibles.
 
@@ -8073,13 +8073,13 @@ Las acciones en materia de vivienda rural e indígena, podrán realizarse en pre
 
 ### TÍTULO OCTAVO · PARTICIPACIÓN Y CONCERTACIÓN
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo I · Participación social y ciudadana
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 516.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Participación social y ciudadana
 
@@ -8089,9 +8089,9 @@ El Ejecutivo del Estado y los ayuntamientos promoverán la participación social
 
 Objetivos de la participación social y ciudadana
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 517.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 La participación social y ciudadana tendrá los objetivos siguientes:
 
@@ -8135,9 +8135,9 @@ IV. Solicitar la adopción de las medidas de seguridad previstas por el Código.
 
 Competencia en materia de participación social y ciudadana
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 518.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El Instituto de Planeación será el órgano de promoción de la participación social y ciudadana, y receptor de las opiniones y propuestas de los habitantes, en materia de ordenamiento sustentable del territorio a nivel estatal.
 
@@ -8149,25 +8149,25 @@ Participación de las asociaciones de habitantes
 
 Los habitantes que deseen participar en los procesos de planeación relativos al ordenamiento sustentable del territorio, lo podrán hacer a través de las asociaciones de habitantes, sin perjuicio de los derechos que tengan y puedan ejercer individualmente.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 520.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Consulta sobre el ordenamiento y administración sustentable del territorio
 
 La Secretaría, y las dependencias y entidades de la administración pública estatal y municipal, podrán solicitar la opinión, asesoría, análisis y consulta de instituciones y organizaciones académicas, profesionales y de investigación, en las diversas materias que inciden en el ordenamiento y administración sustentable del territorio.
 
-*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo I Bis · Consejos consultivos
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ##### Sección Primera · Mecanismos de participación
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 520 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Consejos estatal y municipales
 
@@ -8179,13 +8179,13 @@ II. Consejos Municipales de Desarrollo Urbano y Vivienda.
 
 Corresponde al Ejecutivo del Estado y a los ayuntamientos, la creación y apoyo en la organización y funcionamiento de los consejos referidos en el presente artículo.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Segunda · Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 520 ter.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Objeto y atribuciones del Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano
 
@@ -8219,59 +8219,59 @@ XIII. Proponer al Titular del Ejecutivo su reglamento interno y las reformas al 
 
 XIV. Las demás que sean necesarias para el cumplimiento de su objeto.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Tercera · Consejos municipales de desarrollo urbano y vivienda
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 520 quater.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Constitución de consejos municipales de desarrollo urbano y vivienda
 
 Los ayuntamientos podrán constituir consejos municipales de desarrollo urbano y vivienda los cuales contarán, en lo conducente, con las mismas atribuciones que las previstas para el Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Cuarta · Disposiciones comunes
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 520 quinquies.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Integración de los consejos
 
 Para garantizar que los consejos estatal y municipales sean representativos conforme al sistema de planeación democrática, en su reglamento interno se establecerá el número de miembros, con perspectiva de género, y su integración con representantes del sector social y gubernamental de los órdenes de gobierno correspondientes, colegios de profesionistas, instituciones académicas, órganos empresariales del sector y expertos, entre otros; quienes participarán e interactuarán en la formulación, aplicación, evaluación y vigilancia de las políticas de ordenamiento ecológico territorial, desarrollo urbano y desarrollo metropolitano.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 520 quinquies 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Deber de información
 
 En todo momento será responsabilidad del Instituto de Planeación y de los ayuntamientos, proveer de información oportuna y veraz a los consejos estatal y municipales para el ejercicio de sus funciones. Todas las opiniones y recomendaciones de los consejos serán públicas y deberán estar disponibles en medios electrónicos de comunicación.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 520 quinquies 2.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Participación honorífica
 
 Los miembros de los consejos estatal y municipales actuarán a título honorífico, por lo que no podrán cobrar o recibir retribución o emolumento alguno por su función, y contarán con el apoyo técnico necesario para realizar su labor.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo II · Órganos auxiliares
 
-*ADICIONADA, P.O. 5 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ##### Sección Primera · Consejo Estatal Hidráulico
 
+*ADICIONADA, P.O. 5 DE DICIEMBRE DE 2017*
+
 Consejo Estatal Hidráulico
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 521.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE DICIEMBRE DE 2017*
 
 El Ejecutivo del Estado promoverá la constitución del Consejo Estatal Hidráulico, como un organismo de concertación y coordinación entre las instituciones de asesoría y consulta técnica que existan en el Estado, para contribuir al mejoramiento de la gestión del agua.
 
@@ -8285,9 +8285,9 @@ Los Consejos Técnicos del Agua se conforman por los usuarios del agua, en los q
 
 Estructura y funcionamiento del Consejo Estatal Hidráulico
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 522.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 La estructura y funcionamiento del Consejo Estatal Hidráulico y de los Consejos Técnicos del Agua, se regularán por lo dispuesto en el Código y los reglamentos respectivos.
 
@@ -8341,15 +8341,15 @@ Para los efectos del artículo anterior, el Ejecutivo del Estado y los ayuntamie
 
 Las instituciones de asesoría y consulta técnica podrán establecerse a nivel municipal, regional o estatal.
 
-*ADICIONADA, P.O. 5 DE DICIEMBRE DE 2017*
-
 ##### Sección Segunda · Consejo Estatal de Vivienda
+
+*ADICIONADA, P.O. 5 DE DICIEMBRE DE 2017*
 
 Consejo Estatal de Vivienda
 
-*REFORMADO PRIMER PÁRRAFO , P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 525.
+
+*REFORMADO PRIMER PÁRRAFO , P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El Consejo Estatal de Vivienda es la instancia de consulta y asesoría de la Secretaría del Nuevo Comienzo y sesionará cuando menos dos veces al año.
 
@@ -8451,21 +8451,21 @@ Recursos para la ejecución de los acuerdos y convenios
 
 Para la ejecución de los acuerdos y convenios a que alude el artículo anterior, el Ejecutivo del Estado y los ayuntamientos, aportarán en los instrumentos jurídicos respectivos, reservas territoriales, recursos técnicos, financieros y humanos, para llevar a cabo acciones de ordenamiento y administración sustentable del territorio, así como los demás recursos que resulten necesarios para la ejecución del acuerdo o convenio, atendiendo a la naturaleza del mismo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
-
 #### Capítulo IV · Observatorios ciudadanos
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE DICIEMBRE DE 2017*
 
 ###### Artículo 529 bis.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Creación de observatorios ciudadanos
 
 El Estado y los municipios promoverán la creación y funcionamiento de observatorios ciudadanos, con la asociación o participación plural de la sociedad, de las instituciones de investigación académica, de los colegios de profesionistas, de los organismos empresariales, de las organizaciones de la sociedad civil y del gobierno, para el estudio, investigación, organización y difusión de información y conocimientos sobre los problemas socio-espaciales y los nuevos modelos de políticas urbanas, ambientales, regionales y de gestión pública.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 529 bis 1.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Tarea de los observatorios ciudadanos
 
@@ -8473,9 +8473,9 @@ Los observatorios ciudadanos tendrán a su cargo las tareas de analizar la evolu
 
 Los habitantes que deseen participar en los procesos de planeación relativos al ordenamiento sustentable del territorio, lo podrán hacer a través de la figura de observatorio ciudadano, sin perjuicio de los derechos que tengan y puedan ejercer individualmente, en los términos de la Ley de Planeación para el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 529 bis 2.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Funcionamiento de los observatorios ciudadanos
 
@@ -8499,9 +8499,9 @@ VIII. Difundir indicadores de gestión territorial.
 
 En los convenios que se celebren con los observatorios ciudadanos, se preverán las disposiciones relativas al acceso a la información y la reserva o confidencialidad de la información que se les proporcione, para proteger derechos de propiedad intelectual o industrial.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 529 bis 3.
+
+*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Políticas o programas para brindar información
 
@@ -8953,9 +8953,9 @@ II. Suspensión temporal de la inscripción como perito, de tres meses a dos añ
 
 Sanción de las infracciones
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
-
 ###### Artículo 560.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2017*
 
 Las faltas administrativas graves y no graves en que incurran los servidores públicos y las que correspondan a los particulares vinculados a faltas administrativas graves, serán sancionadas de conformidad con la Ley de Responsabilidades Administrativas para el Estado de Guanajuato.
 

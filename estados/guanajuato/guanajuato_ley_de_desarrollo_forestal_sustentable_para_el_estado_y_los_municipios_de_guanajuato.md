@@ -459,9 +459,9 @@ La forestación y reforestación que se realice con propósitos de conservación
 
 El Estado y los ayuntamientos se coordinarán para que, en el ámbito de sus respectivas competencias, instrumenten programas de restauración integral, así como para el monitoreo y seguimiento de estos. Se impulsará la reforestación con especies forestales preferentemente nativas de conformidad con el inventario de especies vegetales nativas y la paleta vegetal.
 
-*ADICIONADO, P.O. 21 DE Abril del 2026*
-
 ###### Artículo 29 Bis.
+
+*ADICIONADO, P.O. 21 DE Abril del 2026*
 
 Prohibición de uso
 

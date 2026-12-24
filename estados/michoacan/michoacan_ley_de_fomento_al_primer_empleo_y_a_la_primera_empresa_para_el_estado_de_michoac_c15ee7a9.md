@@ -131,9 +131,9 @@ IV. Esquemas que faciliten a las primeras empresas el abastecimiento de bienes y
 
 V. Apoyos técnicos y económicos con tasa preferencial, para la creación y consolidación de las primeras empresas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE AGOSTO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE AGOSTO DE 2019*
 
 Para el cumplimiento del objetivo de esta Ley y el Programa de Primera Empresa, la Secretaría de Desarrollo Económico y el Instituto de la Juventud implementarán acciones que faciliten su conocimiento, así como brindar información y orientación, a los jóvenes interesados en participar en dicho Programa, así como la publicación y difusión permanente de los manuales informativos establecidos, con la finalidad de coadyuvar en la generación y fortalecimiento de empresas juveniles.
 

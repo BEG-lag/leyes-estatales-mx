@@ -17,9 +17,9 @@ congress_last_reform: '2026-12-12'
 
 #### CAPITULO PRIMERO · GENERALIDADES
 
-*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
 ###### Artículo 1.
+
+*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 La presente Ley tiene por objeto establecer el Sistema de Coordinación Fiscal y Financiera del Estado de Tabasco, con la finalidad de:
 
@@ -41,11 +41,11 @@ VII.- Establecer las normas que habrán de cumplirse en materia de Coordinación
 
 VIII. Constituir y organizar el sistema de coordinación en materia fiscal entre el estado y los municipios.
 
+###### Artículo 2.
+
 *Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 *Reformado P.O. 6915 Suplemento D, 13-Dic-2008*
-
-###### Artículo 2.
 
 Los ingresos de los municipios, de conformidad con la Ley de Hacienda Municipal del Estado de Tabasco y sus respectivas leyes de ingresos, estarán constituidos de la siguiente forma:
 
@@ -203,17 +203,19 @@ g. Convenio de coordinación para la transferencia de la prestación del servici
 
 h. Convenio con la Secretaría de Bienestar Federal.
 
+###### Artículo 3.
+
 *Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 *Reformado P.O. 6915 Suplemento D, 13-Dic-2008*
-
-###### Artículo 3.
 
 La relación contenida en el artículo anterior no limita a los municipios para que puedan integrar nuevos desgloses de los conceptos de ingresos, siempre y cuando atiendan la definición de éstos, acorde a lo que señala la Ley de Hacienda Municipal del Estado de Tabasco.
 
 #### CAPITULO SEGUNDO · DE LAS PARTICIPACIONES
 
 ##### SECCIÓN PRIMERA · PERIODICIDAD DEL CÁLCULO Y LIQUIDACIÓN DE PARTICIPACIONES
+
+###### Artículo 4.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
@@ -231,33 +233,31 @@ La relación contenida en el artículo anterior no limita a los municipios para 
 
 *Reformado P.O. 6915 Suplemento D, 13-Dic-2008*
 
-###### Artículo 4.
-
 El Ejecutivo del Estado, por conducto de la Secretaría de Administración y Finanzas, calculará y entregará con periodicidad mensual y definitivo las participaciones federales que les correspondan a los municipios, incluyendo en dicho cálculo, aquellas que se deriven de los ajustes que refiere el tercer párrafo del artículo 7 de la Ley de Coordinación Fiscal, 5 días posteriores de que estas fueran recibidas por el Estado de acuerdo a los fondos que establece esta Ley.
 
 ##### SECCIÓN SEGUNDA · COMPENSACIÓN Y RETENCIÓN DE PARTICIPACIONES
 
-*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
 ###### Artículo 5.
+
+*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 Las participaciones que correspondan a los municipios del estado conforme a la presente Ley, son inembargables; no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones contraídas por los municipios, con autorización del Congreso del Estado.
 
-*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
 ###### Artículo 6.
+
+*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 La compensación entre el derecho del municipio a recibir participaciones y las obligaciones que tenga con la Federación y el Estado, sólo podrá llevarse a cabo si existe acuerdo entre las partes interesadas, o cuando esta Ley así lo autorice.
 
-*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
 ##### SECCIÓN TERCERA · CONSTITUCIÓN DE LOS FONDOS MUNICIPAL DE PARTICIPACIONES Y DE COMPENSACIÓN Y DE COMBUSTIBLES
-
-*Reformado en su totalidad P.O. 8482 Suplemento J, 20-Dic-2023*
 
 *Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 ###### Artículo 7.
+
+*Reformado en su totalidad P.O. 8482 Suplemento J, 20-Dic-2023*
+
+*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 Se establece el Fondo Municipal de Participaciones, el cual se constituye con:
 
@@ -287,9 +287,9 @@ IX.- Los que se deriven del Convenio de Colaboración Administrativa en Materia 
 
 X.- Los demás rubros que señale la Ley de Coordinación Fiscal.
 
-*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
 ###### Artículo 8.
+
+*Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
 
 Se establece el Fondo de Compensación y de Combustibles Municipal de acuerdo a lo establecido en el artículo 4º A fracciones I y II de la Ley de Coordinación Fiscal, el cual se constituirá de la siguiente manera.
 
@@ -301,11 +301,11 @@ a) El 25 % de los recursos que reciba el Estado por concepto de la recaudación 
 
 b) El 25 % del monto que reciba el Estado proveniente del Fondo de Compensación.
 
+###### Artículo 9.
+
 *Reformado P.O. 8482 Suplemento J, 20-Dic-2023*
 
 *Reformado P.O. 7000 Suplemento F, 7-Oct-2009*
-
-###### Artículo 9.
 
 El 100% del Fondo de Compensación y de Combustibles deberá aplicarse en relación directa al número de habitantes por municipio, de acuerdo con la información estadística más reciente que al efecto emita el Instituto Nacional de Estadística y Geografía.
 
@@ -319,13 +319,15 @@ Los municipios percibirán por concepto de participación el 100% del monto del 
 
 ##### SECCIÓN QUINTA · CONSTITUCIÓN DE LIQUIDACIÓN DE LOS FONDOS PREDIAL, RECAUDATORIO, BÁSICO, EQUITATIVO Y DE DESARROLLO SOCIAL
 
+###### Artículo 11.
+
 *Reformado P.O. Extraordinario 232, 21-Dic-2021*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
-###### Artículo 11.
-
 Cada municipio percibirá participaciones del fondo predial equivalente a dos veces la recaudación del impuesto predial, rezago y accesorios, registrada en el municipio en el mes inmediato anterior a la fecha del cálculo de las participaciones, salvo aquellos cuyas participaciones totales excedan el 25 % del fondo municipal de participaciones.
+
+###### Artículo 12.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
@@ -333,9 +335,9 @@ Cada municipio percibirá participaciones del fondo predial equivalente a dos ve
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
-###### Artículo 12.
-
 En cada ejercicio fiscal, el fondo recaudatorio se constituirá de un monto equivalente a la recaudación municipal de impuestos y sus accesorios (excepto el predial y sus accesorios), derechos y sus accesorios y los aprovechamientos derivados de multas generadas por las Direcciones de Seguridad Pública y de Tránsito municipales y multas federales no fiscales, que se registre en el mes inmediato anterior a la fecha del cálculo de las participaciones. Cada municipio percibirá una participación del fondo recaudatorio equivalente al monto de su recaudación de los rubros señalados en este artículo, en el mismo ejercicio fiscal.
+
+###### Artículo 12-A.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
@@ -344,8 +346,6 @@ En cada ejercicio fiscal, el fondo recaudatorio se constituirá de un monto equi
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
 
 *Adicionado P.O. 7023 Suplemento X, 26-Dic-2009*
-
-###### Artículo 12-A.
 
 La Secretaría de Administración y Finanzas podrá solicitar en cualquier tiempo al Municipio la información que estime necesaria para verificar las cifras o cantidades recaudadas y, en su caso, podrá proceder conforme lo dispone el Capítulo Quinto de esta Ley.
 
@@ -379,21 +379,21 @@ En cada ejercicio fiscal, se liquidará el monto correspondiente al fondo equita
 
 En cada ejercicio fiscal el fondo de desarrollo social se distribuirá en función de los porcentajes que hayan representado las participaciones del mismo recibidas por cada uno de los municipios en los últimos tres años.
 
-*Adicionado P.O. 7325 Suplemento P, 17-Nov-2012*
-
 #### CAPÍTULO TERCERO · DE LAS PARTICIPACIONES
-
-*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
 
 *Adicionado P.O. 7325 Suplemento P, 17-Nov-2012*
 
 ##### SECCIÓN SEXTA · DEL FONDO MUNICIPAL DE RESARCIMIENTO DE CONTRIBUCIONES ESTATALES
 
-*Reformado en su totalidad P.O. 8793, 12-Dic-2026*
+*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
 
 *Adicionado P.O. 7325 Suplemento P, 17-Nov-2012*
 
 ###### Artículo 16-Bis.
+
+*Reformado en su totalidad P.O. 8793, 12-Dic-2026*
+
+*Adicionado P.O. 7325 Suplemento P, 17-Nov-2012*
 
 Se establece el Fondo Municipal de Resarcimiento de Contribuciones Estatales, el cual se constituirá con el 100% del Impuesto Sobre Nómina enterado por los municipios al erario estatal en su carácter de contribuyentes de dicho Impuesto.
 
@@ -417,13 +417,13 @@ Para acceder a los recursos del fondo que establece el presente artículo, los m
 
 Si así lo acuerdan los municipios y la Secretaría de Administración y Finanzas, podrán celebrar convenios para la compensación de fondos.
 
-*Adicionado P.O. 7853 Suplemento E, 9-Dic-2017*
-
 ##### SECCIÓN SÉPTIMA · DE LA PARTICIPACIÓN DE LOS MUNICIPIOS DEL IMPUESTO SOBRE LA RENTA DE SERVICIOS PERSONALES SUBORDINADOS
 
-*Adicionado en su totalidad P.O. 7853 Suplemento E, 9-Dic-2017*
+*Adicionado P.O. 7853 Suplemento E, 9-Dic-2017*
 
 ###### Artículo 16-Ter.
+
+*Adicionado en su totalidad P.O. 7853 Suplemento E, 9-Dic-2017*
 
 Los Municipios participarán del 100% de la recaudación del Impuesto Sobre la Renta correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en el municipio, así como en sus respectivas entidades paramunicipales, que efectivamente enteren sus dependencias y entidades paramunicipales a la Federación, siempre y cuando se cumpla con los supuestos y requisitos especificados en el artículo 3-B de la Ley de Coordinación Fiscal y demás disposiciones que para tales efectos emita la Secretaría de Hacienda y Crédito Público.
 
@@ -433,13 +433,13 @@ Los Municipios participarán del 100% de la recaudación del Impuesto Sobre la R
 
 La distribución de dicha participación se realizará de conformidad con los montos, que por Municipio informe la Secretaría de Hacienda y Crédito Público a la Secretaría de Administración y Finanzas. En caso de que dicha dependencia Federal informe devoluciones efectuadas con posterioridad a la transferencia de la participación que le corresponda a los municipios y exista una diferencia, la Secretaría de Administración y Finanzas realizará los ajustes necesarios hasta que dicha diferencia sea cubierta.
 
-*Adicionado P.O. 7853 Suplemento E, 9-Dic-2017*
-
 ##### SECCIÓN OCTAVA · DEL FONDO POR COORDINACIÓN EN PREDIAL
 
-*Adicionado en su totalidad P.O. 7853 Suplemento E, 9-Dic-2017*
+*Adicionado P.O. 7853 Suplemento E, 9-Dic-2017*
 
 ###### Artículo 16 Quáter.
+
+*Adicionado en su totalidad P.O. 7853 Suplemento E, 9-Dic-2017*
 
 Se establece el Fondo por Coordinación en Predial, el cual se constituye con el porcentaje a que se refiere el inciso c) de la fracción II del artículo 7 de la presente Ley, y será distribuido en los municipios que se encuentren en los supuestos siguientes:
 
@@ -549,11 +549,13 @@ Para dar cumplimiento a lo que establece la legislación federal, los municipios
 
 El informe a que se refiere el párrafo anterior deberá ser publicado, por cada municipio según corresponda, en el Periódico Oficial del Estado, en sus portales oficiales y de transparencia de Internet, en términos de la ley aplicable en la materia, y en cualquier diario de circulación estatal, a más tardar a los 5 días hábiles posteriores a la fecha de terminación de cada trimestre del ejercicio fiscal.
 
-*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
-
 ##### SECCIÓN SEGUNDA · DEL FONDO DE APORTACIONES PARA LA
 
+*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
+
 INFRAESTRUCTURA SOCIAL MUNICIPAL Y DE LAS DEMARCACIONES TERRITORIALES DEL DISTRITO FEDERAL
+
+###### Artículo 20.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
@@ -565,19 +567,17 @@ INFRAESTRUCTURA SOCIAL MUNICIPAL Y DE LAS DEMARCACIONES TERRITORIALES DEL DISTRI
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
 
-###### Artículo 20.
-
 Los recursos del Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del D.F., provenientes del Fondo de Infraestructura Social que es determinado en el Presupuesto de Egresos de la Federación, serán enterados a los municipios por conducto del Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas.
 
 ###### Artículo 21.
 
 Los recursos serán administrados y ejercidos por los ayuntamientos, los cuales deberán ajustarse a las leyes aplicables.
 
+###### Artículo 22.
+
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
-
-###### Artículo 22.
 
 Las aportaciones federales, con cargo al Fondo para la Infraestructura Social que reciban los Municipios, deberán destinarse exclusivamente al financiamiento de obras, a acciones sociales básicas y a inversiones que beneficien directamente a la población en pobreza extrema, localidades con alto o muy alto nivel de rezago social conforme a lo previsto en Ley General de Desarrollo Social, así como a los habitantes de las Zonas de Atención Prioritaria, en cada uno de los rubros siguientes: agua potable, alcantarillado, drenaje y letrinas, urbanización municipal, electrificación rural y de colonias pobres, infraestructura básica de salud, infraestructura básica educativa, mejoramiento de vivienda, así como mantenimiento de infraestructura, conforme a lo señalado en el catálogo de acciones establecido en los Lineamientos del Fondo que emita la Secretaría de Bienestar.
 
@@ -601,9 +601,9 @@ V. Procurar que las obras que se realicen con los recursos de este Fondo sean co
 
 La planeación, programación, presupuestación y ejecución de las obras que se señalan en el artículo anterior, deberán realizarse en los comités de planeación para el desarrollo municipal, de conformidad con las disposiciones legales aplicables y estarán integrados por el Presidente Municipal o del consejo correspondiente, los representantes de las localidades, ejidos y comunidades, así como de los barrios, colonias populares y organizaciones sociales debidamente acreditadas, y por los representantes del órgano estatal de planeación.
 
-*Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
-
 ###### Artículo 25.
+
+*Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 Los municipios podrán disponer de hasta un 2% del total de recursos del Fondo para la Infraestructura Social Municipal que les corresponda, para la realización de un Programa de Desarrollo Institucional el cual deberá ser convenido con el Ejecutivo Federal, a través de la Secretaría de Bienestar, el Ejecutivo Estatal y el municipio de conformidad con la legislación federal aplicable.
 
@@ -623,13 +623,13 @@ Los municipios deberán llevar cuenta y orden del gasto y sus modificaciones por
 
 ##### SECCIÓN TERCERA · DEL FONDO DE APORTACIONES PARA EL FORTALECIMIENTO DE LOS MUNICIPIOS
 
+###### Artículo 29.
+
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
-
-###### Artículo 29.
 
 Son recursos del Fondo de Aportaciones para el Fortalecimiento de los municipios los que se determinen anualmente en el Presupuesto de Egresos de la Federación, y serán enterados a los municipios por conducto del Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas.
 
@@ -703,13 +703,13 @@ Las inversiones o gastos que realicen los municipios con cargo al fondo a que se
 
 Los Municipios deberán formular un reporte del avance físico-financiero correspondiente a los proyectos, obras, servicios y acciones que se desarrollen con recursos de este fondo, dentro del documento de autoevaluación trimestral correspondiente para el seguimiento, control y evaluación de acciones.
 
-*Adicionado P.O. 7673 Suplemento E, 19-Marzo-2016*
-
 #### CAPÍTULO CUARTO BIS · DE LA TRANSFERENCIA DE RECURSOS FEDERALES QUE CORRESPONDEN A LOS MUNICIPIOS, DERIVADOS DE LA LEY DE INGRESOS SOBRE HIDROCARBUROS
 
-*Adicionado en su totalidad P.O. 7673 Suplemento E, 19-Marzo-2016*
+*Adicionado P.O. 7673 Suplemento E, 19-Marzo-2016*
 
 ###### Artículo 38 Bis.
+
+*Adicionado en su totalidad P.O. 7673 Suplemento E, 19-Marzo-2016*
 
 Se transferirán a los municipios que se ubiquen en las hipótesis de distribución determinadas en la Ley de Ingresos Sobre Hidrocarburos, al menos 20% de los recursos que correspondan al Estado provenientes del Fondo para Entidades Federativas y Municipios Productores de Hidrocarburos, de conformidad con las disposiciones de la citada Ley y a las Reglas de Operación que para tales efectos emita la Secretaría de Hacienda y Crédito Público, observando además lo siguiente:
 
@@ -791,9 +791,9 @@ III.- Los recursos transferidos deberán aplicarse, invertirse y ejercerse en in
 
 IV.- Sin detrimento de lo dispuesto en la fracción anterior, podrán destinarse hasta el 3% de los recursos transferidos para la realización de estudios y evaluación de proyectos que cumplan con los fines específicos del Fondo para Entidades Federativas y Municipios Productores de Hidrocarburos.
 
-*Adicionado en su totalidad P.O. 7673 Suplemento E, 19-Marzo-2016*
-
 ###### Artículo 38 Ter.
+
+*Adicionado en su totalidad P.O. 7673 Suplemento E, 19-Marzo-2016*
 
 Para efectos de la fracción II del artículo que antecede se entenderá por:
 
@@ -803,11 +803,13 @@ II.- Daño al entorno ecológico derivado de las actividades de exploración y e
 
 III.- Coeficiente Poblacional.- La proporción directa al número de habitantes que tenga el municipio según los indicadores de medición establecidos para tales efectos por el Instituto Nacional de Estadística y Geografía (INEGI).
 
-*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
-
 #### CAPÍTULO QUINTO · DE LA INFORMACIÓN Y DE LA OBLIGACIÓN
 
+*Reformado P.O. 7544 Suplemento C, 24-Dic-2014*
+
 ##### SECCION PRIMERA · DE LA INFORMACION
+
+###### Artículo 39.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
@@ -818,8 +820,6 @@ III.- Coeficiente Poblacional.- La proporción directa al número de habitantes 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
 
 *Reformado P.O. 7023 Suplemento X, 26-Dic-2009*
-
-###### Artículo 39.
 
 Los ayuntamientos o concejos municipales deberán proporcionar de manera impresa y hoja de cálculo electrónica a la Secretaría de Administración y Finanzas el informe de la recaudación obtenida en sus municipios del mes inmediato anterior, a más tardar el día 10 de cada mes o día hábil siguiente, para estar en condiciones de pagar la participación de los incentivos correspondientes. En el caso que no se rinda dicho informe, la Secretaría de Administración y Finanzas podrá calcular las participaciones municipales, con el 70% de la última cifra informada por el municipio de que se trate.
 
@@ -849,27 +849,27 @@ En el supuesto de que el municipio no acredite la veracidad de su información o
 
 De igual forma la Secretaría de Administración y Finanzas podrá solicitar a los ayuntamientos o concejos municipales el otorgamiento de información cuando se presenten condiciones que así lo justifiquen durante el ejercicio fiscal.
 
+###### Artículo 40.
+
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
 
-###### Artículo 40.
-
 El Ejecutivo del Estado, por conducto de la Secretaría de Administración y Finanzas y los ayuntamientos o concejos municipales, a través de sus direcciones de finanzas o tesorerías municipales, publicarán en al menos dos periódicos de circulación estatal, a más tardar en el mes de septiembre, el estado financiero de la hacienda pública de su competencia, correspondiente al primer semestre de ese año, incluyendo un desglose de sus ingresos, egresos y existencias. Asimismo, efectuarán otra publicación respecto al estado financiero de sus haciendas públicas durante el segundo semestre, a más tardar durante el mes de abril del año siguiente.
+
+##### SECCIÓN SEGUNDA · DE LA OBLIGACIÓN
 
 *Adicionado P.O. 7544 Suplemento C, 24-Dic-2014*
 
-##### SECCIÓN SEGUNDA · DE LA OBLIGACIÓN
+###### Artículo 40-Bis.
 
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7853 Suplemento E, 9-Dic-2017*
-
-###### Artículo 40-Bis.
 
 Los ayuntamientos o concejos municipales entregarán a la Secretaría de Administración y Finanzas los comprobantes fiscales digitales por internet (CFDI) en medio digital e impreso correspondientes a las transferencias de cada uno de los recursos entregados por dicha dependencia, en un lapso de 5 días naturales posteriores a la recepción de los recursos en las cuentas bancarias registradas para ese fin.
 
@@ -883,13 +883,13 @@ En el caso de incumplimiento, la Secretaría de Administración y Finanzas hará
 
 #### CAPÍTULO SEXTO · DE LOS ACUERDOS FISCALES Y FINANCIEROS
 
+###### Artículo 41.
+
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
-
-###### Artículo 41.
 
 El Ejecutivo del Estado, por conducto de la Secretaría de Administración y Finanzas, podrá celebrar acuerdos de colaboración administrativa para coordinarse en el ejercicio de las funciones en materia fiscal y financiera con los ayuntamientos o concejos municipales.
 
@@ -911,13 +911,13 @@ VI.- Informática; y
 
 VII.- Capacitación.
 
+###### Artículo 43.
+
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
-
-###### Artículo 43.
 
 La Secretaría de Administración y Finanzas y los ayuntamientos podrán igualmente convenir el intercambio de información relacionada con las materias convenidas y que tienda al buen desarrollo de las funciones fiscales y financieras.
 
@@ -937,19 +937,19 @@ IV. Atender las peticiones y opiniones del gobierno del estado y los ayuntamient
 
 V. Implementar, homogenizar y complementar el catálogo de los conceptos de la recaudación municipales.
 
+###### Artículo 45.
+
 *Reformado P.O. 8586 “L” 18 de diciembre de 2024*
 
 *Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 *Reformado P.O. 7439 I fecha 21 de diciembre de 2013*
 
-###### Artículo 45.
-
 La Comisión Estatal de Coordinación Hacendaria se integrará por un Presidente, que será el Secretario de Administración y Finanzas y sus ausencias serán suplidas por el Subsecretario de Ingresos; un Secretario Técnico, que será el Director de Coordinación Hacendaria de la Secretaría de Administración y Finanzas; y participarán como vocales los 17 Presidentes Municipales, cuyas ausencias serán cubiertas por los Tesoreros o Directores de Finanzas de la administración municipal a la que pertenezcan.
 
-*Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
-
 ###### Artículo 46.
+
+*Reformado P.O. 8065 Suplemento C, 21-Dic-2019*
 
 La Comisión Estatal de Coordinación Hacendaria sesionará cada dos meses, dentro de los primeros 10 días del mes que corresponda conforme al calendario que presente su Presidente en la primera sesión del año, pudiéndose celebrar las sesiones extraordinarias que se consideren necesarias.
 

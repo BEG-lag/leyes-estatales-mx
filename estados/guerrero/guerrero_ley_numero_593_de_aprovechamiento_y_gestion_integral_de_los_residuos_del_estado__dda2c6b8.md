@@ -66,9 +66,9 @@ V.- El generador es responsable de minimizar sus residuos y de costear el manejo
 
 En todo lo no previsto en la presente Ley, se aplicarán en lo conducente y de manera supletoria las disposiciones contenidas en la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Guerrero y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P. O. No. 67, DE FECHA VIERNES 20 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P. O. No. 67, DE FECHA VIERNES 20 DE AGOSTO DE 2010*
 
 Para los efectos de la presente Ley, son aplicables las definiciones contenidas en la Ley General para la Prevención y Gestión Integral de los Residuos y demás ordenamientos jurídicos aplicables, así como las siguientes:
 
@@ -478,9 +478,9 @@ XXIV.- La participación pública en la formulación de programas de prevención
 
 XXV.- Los demás que establezca el Reglamento de esta Ley y el Programa Nacional para la Prevención y Gestión Integral de los Residuos.
 
-*ADICIONADO, P. O. No. 67, DE FECHA VIERNES 20 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 14 Bis.
+
+*ADICIONADO, P. O. No. 67, DE FECHA VIERNES 20 DE AGOSTO DE 2010*
 
 Se prohíbe la quema a cielo abierto y la incineración de residuos sólidos urbanos y de manejo especial, así como cualquier otro tratamiento térmico, co- procesamiento de este tipo de residuos que genere dioxinas y/o furanos como subproductos.
 
@@ -768,9 +768,9 @@ Quedan exentos de ésta disposición, los usuarios del servicio público de reco
 
 En el supuesto de que no existieran sitios para la disposición final de los residuos dentro de la jurisdicción de los municipios, que cumplan con los lineamientos de la Norma Oficial Mexicana respectiva, la responsabilidad directa para efectos de la remediación de suelos contaminados será para éstos, conjuntamente con la fuente generadora responsable de la contaminación, recayendo la obligación del municipio en establecer dentro de su jurisdicción los sitios respectivos.
 
-*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
 
 Los Ayuntamientos deberán contar con un sistema de rutas de recolección de residuos reciclables, la propiedad y la responsabilidad de su manejo la adquieren los Municipios en el momento en que los usuarios del servicio público de recolección sitúan los residuos para su traslado.
 
@@ -840,9 +840,9 @@ III.- Sustituir las bolsas, envases y embalajes de plástico y de otros material
 
 Se deroga
 
-*ADICIONADO, P.O. No. 27 ALCANCE 1, DE FECHA, MARTES 02 DE ABRIL DE 2019*
-
 ###### ARTICULO 49 BIS.
+
+*ADICIONADO, P.O. No. 27 ALCANCE 1, DE FECHA, MARTES 02 DE ABRIL DE 2019*
 
 Se prohíbe a las entidades gubernamentales del ámbito estatal y municipal; establecimientos industriales, comerciales y de servicios en el Estado de Guerrero:
 
@@ -1160,9 +1160,9 @@ II.- Pequeño generador: el que realice una actividad que genere una cantidad ig
 
 Para efectos de este apartado, los residuos peligrosos que generen los microgenadores en el Estado y sus municipios, se sujetará a los criterios normativos establecidos por la Ley General y demás disposiciones aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
 
 La SEMAREN y los Ayuntamientos; en el ámbito de sus respectivas competencias, establecerán sistemas de separación primaria de los residuos sólidos urbanos y de manejo especial; y establecerán de ser necesarios sistemas de separación secundaria.
 
@@ -1246,9 +1246,9 @@ Los interesados que realicen actividades en un centro de acopio o almacenamiento
 
 El manejo integral de los residuos de manejo especial es obligación de los generadores, por lo que deben contar con sus propios medios para la recolección de sus residuos o contratar para ello a empresas privadas o públicas prestadoras de este servicio que estén autorizadas.
 
-*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. EDICIÓN No. 82 ALCANCE I, MARTES 14 DE OCTUBRE DE 2025*
 
 Los vehículos destinados a la recolección y traslado de residuos deberán contar con contenedores distintos que hagan factible su acopio por separado o ser utilizados en días diferentes para distintos tipos de residuos, conforme se estipule en el Reglamento de esta Ley.
 

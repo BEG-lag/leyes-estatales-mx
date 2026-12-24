@@ -129,9 +129,9 @@ XII. Interés superior de la niñez: conjunto de acciones y procesos tendientes 
 
 El Titular del Ejecutivo del Estado, dentro de su respectiva competencia, será la autoridad rectora del desarrollo social del Estado en la planeación y ejecución de las políticas y programas de la materia.
 
-*REFORMADO, P.O. 17 DE ENERO DE 2024*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2024*
 
 Para el cumplimiento de esta Ley, el Titular del Ejecutivo, a través de la Secretaría, deberá:
 
@@ -215,9 +215,9 @@ XII. Las demás que señalen las disposiciones legales aplicables.
 
 #### CAPÍTULO I · POLÍTICA DE DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
 
 El objetivo de la Política de Desarrollo Social del Estado y de los Municipios es generar las condiciones para que las personas y la sociedad, en su conjunto, puedan satisfacer sus necesidades humanas y sociales para fortalecer el pleno goce de sus derechos y garantías políticas, económicas, sociales, culturales y ambientales.
 
@@ -225,9 +225,9 @@ El objetivo de la Política de Desarrollo Social del Estado y de los Municipios 
 
 La Política de Desarrollo Social debe encaminarse a concentrar y orientar los recursos físicos, humanos y financieros de las instituciones públicas y sociales para evitar la transmisión generacional de las condiciones de pobreza entre las personas, grupos sociales y comunidades mediante líneas de acción y programas particularmente orientados a desarrollar y aprovechar sus capacidades, a ampliar el acceso a un patrimonio físico, a la atención y seguridad de las instituciones del Estado, al acceso a redes sociales y comunitarias, y particularmente a la creación de mayores oportunidades de empleo y financiamiento para actividades productivas.
 
-*REFORMADO, P.O. 04 DE DICIEMBRE DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 04 DE DICIEMBRE DE 2020*
 
 La Política de Desarrollo Social tendrá como prioridad proporcionar de manera oportuna y subsidiaria ayuda económica o en bienes y servicios básicos a:
 
@@ -279,13 +279,13 @@ Los resultados de la evaluación deberán reflejar los objetivos sociales de los
 
 Dichos resultados deberán ser presentados en un informe anual ante el Congreso del Estado, por parte del Titular del Ejecutivo del Estado, en el cual también deberá contemplar el listado de las zonas de atención prioritaria dentro de las comunidades indígenas y afromexicanas, rancherías y municipios que se encuentren en situación de pobreza y pobreza extrema, marginación y exclusión, así como aquellos que han modificado el índice e indicadores en esta materia, con la finalidad de identificar sus necesidades específicas y así instrumentar los programas y acciones necesarias para su combate.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 10 DEJUNIO DE 2022*
-
 ### TÍTULO IV · DE LA PLANEACIÓN, DIFUSIÓN, PARTICIPACIÓN CIUDADANA Y BENEFICIARIOS
 
 *REFORMADA SU DENOMINACIÓN, P.O. 10 DEJUNIO DE 2022*
 
 #### CAPITULO I · DE LA PLANEACIÓN Y DIFUSIÓN DEL DESARROLLO SOCIAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 10 DEJUNIO DE 2022*
 
 ###### Artículo 18.
 
@@ -303,9 +303,9 @@ III. La inclusión de unidades administrativas responsables de la operación de 
 
 IV. Las reglas de operación y términos de referencia para la implementación, seguimiento y evaluación de los programas para el desarrollo social.
 
-*REFORMADO P.O. 04 DE MAYO DE 2026*
-
 ###### Artículo 19 Bis.
+
+*REFORMADO P.O. 04 DE MAYO DE 2026*
 
 El Estado y los Municipios podrán implementar campañas de difusión con el objeto de informar a la población del contenido, reglas de operación y beneficios de los programas de desarrollo social que se apliquen en el Estado, asimismo, dicho contenido, deberá ser publicado en el Periódico Oficial del Estado de Nuevo León o Gaceta Municipal correspondiente.
 
@@ -315,9 +315,9 @@ Cuando se trate de comunidades indígenas y afromexicanas se procurará que la i
 
 #### CAPÍTULO II · DE LA PARTICIPACIÓN CIUDADANA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Ejecutivo del Estado, a través de la Secretaría y los Municipios en el ámbito de su competencia, fomentarán la participación de la sociedad de manera activa y corresponsable en la planeación, diseño, evaluación y supervisión de la Política de Desarrollo Social.
 
@@ -325,9 +325,9 @@ El Ejecutivo del Estado, a través de la Secretaría y los Municipios en el ámb
 
 Asimismo, el Ejecutivo en sus programas de desarrollo social priorizará que se incorporen acciones de civismo práctico, orientadas a la construcción de ciudadanía activa y solidaria en las colonias y comunidades.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Cualquier persona podrá denunciar ante la Secretaría o ante la Autoridad Municipal, aquellas zonas, familias o individuos en estado de pobreza y vulnerabilidad en cualquiera de sus formas.
 
@@ -335,15 +335,15 @@ Cualquier persona podrá denunciar ante la Secretaría o ante la Autoridad Munic
 
 Los ciudadanos de Nuevo León podrán participar corresponsablemente en las políticas de desarrollo social, así como generar iniciativas de proyectos y programas.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Sociedad Civil podrá recibir recursos o fondos públicos para operar programas para el desarrollo social, quedando sujetas a la supervisión, control y vigilancia de la Secretaría y de los Municipios según sea el caso, sin perjuicio de lo que establezcan las leyes respectivas.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Ejecutivo del Estado, a través de la Secretaría, y los Municipios en el ámbito de su competencia, fomentarán el apoyo a la organización, promoción y participación social mediante:
 
@@ -373,9 +373,9 @@ Los programas de desarrollo social, deberán garantizar la progresividad y el ej
 
 Toda persona o grupo social en situación de vulnerabilidad podrá solicitar acciones y apoyos tendientes a disminuir su desventaja.
 
-*REFORMADO, P.O. 04 DE MAYO DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 04 DE MAYO DE 2026*
 
 Los beneficiarios de los Programas Sociales tendrán los siguientes derechos:
 
@@ -431,9 +431,9 @@ DE DESARROLLO SOCIAL
 
 Con el propósito de asegurar la transparencia, la equidad y la eficacia de los programas sociales, el Estado integrará el Padrón de Beneficiarios de los Programas Sociales el cual estará a disposición de la ciudadanía en los términos de la Ley de Acceso a la Información Pública.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría será responsable de la integración y actualización de los datos relativos al Padrón de Beneficiarios de los Programas Sociales.
 
@@ -459,9 +459,9 @@ El Gobierno Estatal y los Municipios destinarán recursos públicos para propici
 
 Los programas, fondos y recursos destinados al desarrollo social son prioritarios y de interés público, por lo cual serán objeto de seguimiento y valuación de acuerdo con esta Ley, independientemente de la fiscalización de que sean objeto por las instancias correspondientes, en los términos de las disposiciones legales en la materia.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El presupuesto asignado a la Secretaría y a los programas de apoyo a grupos vulnerables y combate a la pobreza que corresponda administrar, destinado al gasto social no podrá ser inferior, en términos reales, al del año fiscal anterior una vez que sea autorizado por el Congreso del Estado, ni destinarse a fines distintos a los aprobados; salvo cuando el Estado enfrente alguna situación grave y extrema que lo justifique.
 
@@ -521,15 +521,15 @@ Las zonas de atención prioritaria tendrán como referente las evaluaciones de l
 
 Los Programas de Desarrollo Social destinarán acciones y medidas específicas para atender a las zonas de atención prioritaria. Para su ejecución, el Estado asignará los recursos humanos, técnicos y financieros necesarios para lograr el desarrollo de las personas y las familias que forman parte de estas áreas.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Estado, por medio de la Secretaría y en coordinación con otras instituciones competentes, será responsable de elaborar y mantener actualizados los sistemas de información geo-referenciados, que se relacionen con las condiciones sociales y económicas de los hogares nuevoleoneses, y permitan formular estrategias orientadas a la lucha contra la pobreza con el fin de lograr las metas propuestas en materia de Desarrollo Social.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las acciones de la Secretaría, y en su caso las de los Municipios, en las zonas de atención prioritaria tendrán como objeto:
 
@@ -543,21 +543,21 @@ IV. Prever los recursos financieros necesarios para dar atención especial a los
 
 #### CAPÍTULO II · De la definición y medición de la pobreza
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría y los Municipios deberán prestar particular atención a la colaboración interinstitucional para el intercambio de información y la asesoría y transferencia de técnicas, así como a la recopilación de datos y presentación de informes para mejorar el conocimiento y la ordenación del Desarrollo Social en el Estado, atendiendo a la naturaleza multisectorial y multifactorial de la pobreza, que se encuentra relacionada con numerosos aspectos del desarrollo.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Estado, a través de la Secretaría y en función a lo que establece la ley, utilizará la información que genere el Instituto Nacional de Estadística Geografía e Informática, el Consejo Nacional de Población y otras instituciones competentes en la materia, para definir y medir la pobreza.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría invitará a investigadores y académicos de reconocida trayectoria y amplio prestigio profesional en la materia, quienes apoyarán en el establecimiento de definiciones, normas y directrices unificadas tanto de la terminología como de las técnicas y metodologías utilizadas en la definición y medición de la pobreza, así como de supervisar estudios e investigaciones que coadyuven al cumplimiento de esta Ley.
 
@@ -569,9 +569,9 @@ Los académicos e investigadores que integren este grupo lo harán con carácter
 
 #### CAPÍTULO I · DE LA DENUNCIA POPULAR
 
-*REFORMADA, P.O. 04 DE MAYO DE 2026*
-
 ###### Artículo 51.
+
+*REFORMADA, P.O. 04 DE MAYO DE 2026*
 
 Cualquier persona podrá denunciar por escrito o, a través de los medios digitales habilitados por el Estado, o en su caso ante la autoridad municipal del ramo, los hechos u omisiones que produzcan o puedan producir daños en los derechos establecidos en esta Ley y que a su juicio impliquen incumplimiento de obligaciones de las personas o de las y los servidores públicos sujetos al cumplimiento de esta Ley. Las autoridades competentes determinarán si existe o no responsabilidad administrativa e impondrán las sanciones correspondientes, en su caso, previo el derecho de audiencia.
 

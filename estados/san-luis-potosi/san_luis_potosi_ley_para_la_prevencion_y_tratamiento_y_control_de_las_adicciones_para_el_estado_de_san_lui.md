@@ -559,17 +559,17 @@ III. Planes y programas de estudio para la formación de profesionales e investi
 
 #### Capítulo VI · De los Centros de Tratamiento y Rehabilitación
 
+###### ARTÍCULO 34.
+
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2015*
 
 *REFORMADO, P.O. 31 DE JULIO DE 2023*
 
-###### ARTÍCULO 34.
-
 Los establecimientos especializados en adicciones del sector público y privado deberán obtener de manera previa al inicio de sus operaciones la autorización expresa en los términos del presente ordenamiento.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 La solicitud de autorización para iniciar operación de un centro de tratamiento y rehabilitación, será presentada a la Secretaría, en los formatos que para tal efecto expida, debiendo acreditar y cumplir de manera satisfactoria con los requisitos que esta determine y que cuando menos será lo siguiente:
 
@@ -585,9 +585,9 @@ V. Contar con el estudio de factibilidad de uso de suelo, expedido por el munici
 
 VI. Las demás que determine la Secretaría.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 La autorización expedida en favor de particulares para la operación de un centro de tratamiento y rehabilitación, tendrá establecida su vigencia y condiciones que en su caso se requieran para su renovación.
 
@@ -611,21 +611,21 @@ IV. Coadyuvar en todo momento con el personal acreditado para la realización de
 
 V. Presentar las denuncias o avisos a que haya lugar ante la autoridad competente, en virtud de conocer de actos que pudieran ser constitutivos de faltas administrativas o delitos.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 Las visitas de verificación o inspección que lleve a cabo la Secretaría deberán ajustarse a lo previsto en la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 Los establecimientos especializados en adicciones deberán concentrar, integrar y entregar de manera mensual el informe del Sistema de Vigilancia Epidemiológica en Adicciones a la Secretaría y al Consejo.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 Previo al ingreso de las personas usuarias a los establecimientos especializados en adicciones de modalidad residencial, el médico responsable deberá:
 
@@ -637,9 +637,9 @@ III. Indagar si el usuario tiene algún padecimiento grave, complicaciones físi
 
 IV. Negar la admisión a personas distintas a las que requieran el servicio para el cual fue creado o no contar con capacidad resolutiva.
 
-*REFORMADO, P.O. 31 DE JULIO DE 2023*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 31 DE JULIO DE 2023*
 
 El Consejo, podrá acreditar al personal para que practique visitas de verificación a los establecimientos especializados en adicciones.
 
@@ -699,9 +699,9 @@ III. Por violaciones a los derechos humanos por parte de las personas que labore
 
 IV. Por resolución que emane del procedimiento administrativo que esta Ley establece.
 
-*REFORMADO, P.O. 05 DE ABRIL DE 2022*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 05 DE ABRIL DE 2022*
 
 Las personas afectadas por las resoluciones dictadas con fundamento en esta Ley, su Reglamento y demás disposiciones legales que de ellos deriven, podrán recurrirlas en los términos del Código Procesal Administrativo para el Estado de San Luis Potosí.
 

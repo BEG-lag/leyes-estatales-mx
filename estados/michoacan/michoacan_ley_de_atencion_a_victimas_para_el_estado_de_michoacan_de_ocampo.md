@@ -44,9 +44,9 @@ IV. Establecer los deberes y obligaciones específicos a cargo de las autoridade
 
 V.- Establecer las sanciones respecto al incumplimiento por acción u omisión de cualquiera de sus disposiciones.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 3.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Las víctimas recibirán ayuda provisional, oportuna e inmediata de los Recursos de Ayuda de la Comisión cuando requieran medidas de asistencia y atención de emergencia médica y psicológica, protección, gastos funerarios, transportación, alojamiento y alimentación, preferentemente.
 
@@ -62,9 +62,9 @@ Las medidas de ayuda inmediata, asistencia, atención y demás establecidas en e
 
 Para brindar medidas de ayuda inmediata, se contará con mecanismos de atención a las posibles víctimas las 24 horas del día, los 365 días del año, en módulos previamente establecidos e identificados para ese efecto, siendo atendidos por personal capacitado, que desempeñará su servicio en las instituciones destinadas a brindar atención de emergencias.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Esta Ley se interpretará de conformidad con la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales de los que el Estado Mexicano es parte, la Ley General de Víctimas y la Constitución del Estado Libre y Soberano de Michoacán de Ocampo, favoreciendo en todo tiempo la protección más amplia de los derechos de las personas y el interés superior de los menores.
 
@@ -120,9 +120,9 @@ La Comisión Ejecutiva será responsable de establecer pautas y esquemas de coor
 
 Todas las instituciones públicas del Estado deberán participar en el desarrollo de este programa en el ámbito de sus respectivas atribuciones y mediante los recursos financieros, humanos y materiales a su disposición que para ese efecto señale el Presupuesto de Egresos.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 El Comisionado Ejecutivo, así como el Titular de la Secretaría de Salud del Estado, en el marco de sus respectivas competencias, serán responsables de establecer mecanismos de coordinación para la operación de un Modelo Integral de Salud, que deberá contemplar el servicio a aquellas víctimas que no sean beneficiarias de un sistema de prestación social o será complementario cuando los servicios especializados necesarios no puedan ser brindados por el sistema al cual se hallen afiliados, de manera proporcional al daño causado a la víctima.
 
@@ -148,9 +148,9 @@ Se crea el Programa de Protección de Víctimas, mismo que tendrá como objetivo
 
 El Programa de Protección de Víctimas será coordinado, regulado y operado por la Comisión Ejecutiva. Las instituciones integrantes del Sistema Estatal, según corresponda, proveerán lo necesario para la ejecución de las medidas de protección en el ámbito de su competencia.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión solicitará a las autoridades competentes, la adopción de medidas de protección para las víctimas que estén en situación de vulnerabilidad o riesgo inminente de daño a la vida, la integridad física y mental, la libertad o que existan razones fundadas para pensar que están amenazadas en razón del delito o de la violación de los derechos humanos. Las autoridades deberán atender de manera ágil esta solicitud conforme lo establece la Ley General de Víctimas.
 
@@ -164,23 +164,23 @@ Las medidas adoptadas deberán ser acordes con la amenaza que tratan de evitar y
 
 En cualquier momento, la Comisión podrá solicitar a las autoridades competentes que el número y la modalidad de ejecución de las medidas cautelares o de protección se modifiquen, a fin de adoptar medidas alternativas o complementarias, cuando las circunstancias del caso lo ameriten o cuando las medidas adoptadas no proveyeran el nivel necesario de protección a las víctimas.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión podrá solicitar a las autoridades públicas, jurisdiccionales y al Ministerio Público información respecto a las medidas de protección y cautelares otorgadas en favor de las víctimas o sus familiares, siempre y cuando se encuentre debidamente acreditada la personalidad jurídica del asesor jurídico y su designación en la carpeta de investigación de que se trate.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Las víctimas tienen derecho a que se les explique el alcance y trascendencia de los exámenes periciales a los que podrán someterse dependiendo de la naturaleza del caso, y en caso de aceptar su realización a ser acompañadas en todo momento por su Asesor Jurídico o la persona que consideren y los gastos que esto genere podrán ser cubiertos con cargo al Fondo.
 
 Sólo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión, las autoridades estatales o municipales cubrirán los gastos relacionados con los apoyos de traslados de las víctimas, que comprenden los conceptos, de transportación, hospedaje y alimentación, cuando la víctima tenga que trasladarse por las siguientes causas:
 
@@ -196,9 +196,9 @@ IV. Recibir atención especializada o de tratamiento por alguna institución nac
 
 Toda comparecencia ante el órgano investigador, el juez o tribunal, organismo público de protección de los derechos humanos, o ante cualquiera otra autoridad o perito que requiera la presencia de la víctima, se considerará justificada para los efectos laborales y escolares, teniendo ella derecho a gozar del total de los emolumentos a que se refiere la Ley Federal del Trabajo.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión deberá contar con una línea telefónica gratuita y una dirección de correo electrónico de emergencia, disponible en todo momento en caso de riesgo inminente para la víctima.
 
@@ -384,9 +384,9 @@ IX. Las demás que le otorga esta Ley y otras disposiciones aplicables.
 
 #### CAPÍTULO II · COMISIÓN EJECUTIVA DE ATENCIÓN A VÍCTIMAS
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión Ejecutiva, es un Organismo Público Descentralizado, no sectorizado, con personalidad jurídica, patrimonio propio y autonomía técnica y de gestión, encargado de fungir como órgano operativo del Sistema Estatal.
 
@@ -414,15 +414,15 @@ La Junta contará con un secretario técnico que verificará la asistencia de la
 
 En cuanto a los temas sustantivos relacionados con víctimas, el Comisionado Ejecutivo operará con autonomía y conforme al Reglamento de esta Ley.
 
-*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 32 Bis.
+
+*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al año y de manera extraordinaria cuando convoque su Presidente, el Comisionado Ejecutivo o al menos tres de sus integrantes.
 
-*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 32 Ter.
+
+*ADICIONADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 A la Junta de Gobierno le corresponde de forma exclusiva las siguientes atribuciones:
 
@@ -444,25 +444,25 @@ VIII. Las demás que el Comisionado Ejecutivo proponga por considerar necesarias
 
 En ningún caso la Junta de Gobierno tendrá competencia para conocer de los recursos de ayuda y la reparación integral que la Comisión Ejecutiva otorgue a las víctimas.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión estará a cargo del Registro y el Fondo y de Asesoría Jurídica; de conformidad con lo que dispone la Ley General de Víctimas, así como de la coordinación y asesoría técnica y operativa, para los mismos fines, con el Sistema Estatal.
 
 Asimismo, coordinará las políticas, instrumentos, servicios y acciones, para garantizar la ejecución en el ámbito local de la política nacional en materia de ayuda, asistencia, atención y reparación integral a las víctimas, adoptadas por el Sistema Nacional. Para ello, se coordinará con las entidades estatales y municipales, en el ámbito de sus respectivas competencias, para establecer mecanismos que permitan cumplir el objetivo de esta Ley.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión estará a cargo de un Comisionado Ejecutivo que será electo por las dos terceras partes de los Diputados presentes en el Pleno del Congreso del Estado de una terna presentada por el Titular del Ejecutivo Estatal, previa convocatoria abierta a la sociedad civil, academia y personas especializadas en la materia.
 
 El Comisionado Ejecutivo se desempeñará en su cargo por cuatro años sin posibilidad de reelección. Durante el mismo no podrá tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes, científicas o de beneficencia.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Para la elección del Comisionado Ejecutivo, previo a la votación en el Pleno, la Comisión de Justicia del Congreso del Estado, emitirá dictamen.
 
@@ -482,9 +482,9 @@ IV. Haberse desempeñado destacadamente en actividades profesionales, de servici
 
 V. No haber desempeñado cargo de dirección en algún partido político, dentro de los dos años previos a su designación.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La Comisión tendrá las siguientes atribuciones:
 
@@ -564,9 +564,9 @@ XXXI. Las demás que se deriven de la normatividad aplicable.
 
 XXXII. (DEROGADA, P.O. 28 DE SEPTIEMBRE DE 2017)
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 El Comisionado Ejecutivo tendrá las siguientes facultades:
 
@@ -602,9 +602,9 @@ XV: Conocer y validar los proyectos de dictamen de reparación integral de las v
 
 XVI. Las demás que se requiera para cumplimiento de las funciones de la Comisión Ejecutiva.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Con el propósito de desarrollar estrategias locales para el cumplimiento del Plan, el Programa deberá especificar por lo menos lo siguiente:
 
@@ -686,9 +686,9 @@ II. Las solicitudes de ingreso que presente cualquier autoridad estatal o munici
 
 Las entidades generadoras y usuarias de la información sobre las víctimas que posean registros de víctimas, pondrán a disposición del Registro la información que producen y administran, de conformidad con lo establecido en las leyes que regulan el manejo de datos personales, para lo cual se suscribirán los respectivos acuerdos de confidencialidad para el uso de la información.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 La solicitud de inscripción de la víctima no implica su ingreso al Registro.
 
@@ -738,9 +738,9 @@ Una vez recibida la denuncia, queja o el conocimiento de los hechos, la autorida
 
 En el caso de las personas que se encuentren bajo custodia del Estado, estarán obligadas a recibir su declaración las autoridades que estén a cargo de los centros de reinserción social, con la presencia de los representantes jurídicos de las personas declarantes, de representantes de la Comisión Estatal de los Derechos Humanos o de la Comisión Ejecutiva.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 52.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
 El otorgamiento de la calidad de víctima puede determinarse por cualquiera de las siguientes autoridades:
 
@@ -844,9 +844,9 @@ El Fondo estará exento de toda imposición de carácter fiscal, así como de lo
 
 #### CAPÍTULO II · ADMINISTRACIÓN
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Los recursos del Fondo serán administrados y operados por la Comisión a través de un fideicomiso público, de acuerdo a la reglamentación que para tal efecto se expida.
 
@@ -864,9 +864,9 @@ El Fondo será vigilado y supervisado por la Coordinación de Contraloría en el
 
 #### CAPÍTULO III · PROCEDIMIENTO
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2017*
 
 Para acceder a los recursos del Fondo, la víctima presentará su solicitud a la Comisión a través de la Dirección del Registro, de acuerdo a los términos que se establezcan en el Reglamento de esta Ley.
 
@@ -916,9 +916,9 @@ Todas las actuaciones que realicen los asesores jurídicos adscritos a la Asesor
 
 Deberá contar con archivo e instalaciones adecuadas para la atención directa con víctimas, en los términos que señale el reglamento.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 La victima tendrá derecho a un asesor jurídico que comparezca a todos los actos en los que sea requerido.
 

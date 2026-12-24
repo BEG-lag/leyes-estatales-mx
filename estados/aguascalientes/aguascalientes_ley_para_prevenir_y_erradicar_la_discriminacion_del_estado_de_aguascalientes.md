@@ -21,9 +21,9 @@ congress_last_reform: '2025-04-29'
 
 La presente Ley es de orden público, interés social y observancia obligatoria en el Estado de Aguascalientes, sin perjuicio, en su caso, de las leyes generales expedidas por el Congreso de la Unión en la materia.
 
-*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2024*
 
 Corresponde al Estado promover las condiciones para que la libertad y la igualdad de las personas sea real y efectiva. Es obligación de los Poderes Ejecutivo, Legislativo y Judicial, Ayuntamientos y Organismos Constitucionales Autónomos, impulsar, promover y garantizar la eliminación de obstáculos que limiten a las personas en el ejercicio del derecho humano a la igualdad y a la no discriminación e impidan su pleno desarrollo, así como su efectiva participación en la vida civil, política, económica, cultural y social.
 
@@ -33,9 +33,9 @@ Asimismo, impulsarán, fortalecerán y garantizarán la participación de las au
 
 Esta Ley tiene por objetivo crear mecanismos para prevenir y erradicar cualquier tipo de discriminación en el Estado, en términos de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Aguascalientes, los Tratados Internacionales de los que el Estado Mexicano es parte y de las leyes aplicables a la materia.
 
-*REFORMADO, P.O. 9 DE MAYO DE 2022*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, P.O. 9 DE MAYO DE 2022*
 
 En términos de esta Ley queda prohibida en el Estado de Aguascalientes, toda forma de discriminación, entendida como toda distinción, exclusión, restricción o preferencia, que por acción u omisión, con intención o sin ella, no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, el idioma, los antecedentes penales o cualquier otro motivo.
 
@@ -155,9 +155,9 @@ Cuando se presenten diferentes interpretaciones, se deberá preferir aquella que
 
 #### CAPÍTULO II · Medidas para Prevenir la Discriminación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE OCTUBRE DE 2019*
 
 Los órganos públicos estatales, municipales y órganos autónomos, en el ámbito de sus competencias, llevarán a cabo, como mínimo, las siguientes medidas para prevenir la discriminación:
 
@@ -283,17 +283,17 @@ La Comisión Estatal de Derechos Humanos, independientemente de sus funciones, e
 
 Cuando los hechos denunciados mediante queja no sean competencia de la Comisión Estatal de Derechos Humanos, se proporcionará al interesado la orientación para que acuda a la autoridad y ante el servidor público que deba conocer del asunto.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 La Comisión Estatal de Derechos Humanos, para el caso de autoridades y servidores públicos del Estado y municipios donde se haya demostrado la existencia de la conducta discriminatoria denunciada, formulará la recomendación que corresponda y procederá a presentar las quejas o denuncias ante las autoridades que resulten competentes, de acuerdo a lo establecido por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, para los efectos de instauración de los procedimientos de responsabilidad e imposición de las sanciones respectivas. Las recomendaciones formuladas por la Comisión Estatal de Derechos Humanos constituirán la base de su acción.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 20 DE MAYO DE 2013*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2013*
 
 La Comisión deberá asistir al quejoso a fin de que presente la denuncia penal cuando aparezcan hechos que puedan ser adecuados en el Artículo 192 del Código Penal para el Estado de Aguascalientes.
 

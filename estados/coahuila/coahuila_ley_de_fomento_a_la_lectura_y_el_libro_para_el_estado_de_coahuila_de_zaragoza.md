@@ -54,17 +54,17 @@ VII. Impulsar acciones tendientes a hacer accesible la lectura de libros, por me
 
 VIII. Promover la lectura infantil y juvenil, fuera del ámbito escolar, con énfasis en contenidos que promuevan la inclusión y el fortalecimiento de la identidad en base a valores.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 El fomento a la lectura y el libro se establece en el marco de las garantías constitucionales de educación, acceso a la cultura, libre manifestación de ideas, la inviolable libertad de escribir, editar y publicar libros sobre cualquier materia, propiciando el acceso a la lectura y al libro a toda la población.
 
 Ninguna autoridad en el Estado podrá prohibir, restringir ni obstaculizar la creación, edición, producción, distribución, promoción o difusión de libros y de las publicaciones periódicas.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Para el cumplimiento del objeto de esta ley, el Estado y los municipios, en el ámbito de sus respectivas competencias, promoverán:
 
@@ -112,9 +112,9 @@ IX. Secretaría de Educación: Secretaría de Educación del Estado de Coahuila 
 
 #### CAPITULO II · DE LA COORDINACIÓN SOCIAL E INTERINSTITUCIONAL PARA EL FOMENTO DE LA LECTURA Y EL LIBRO COAHUILENSE
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 La Secretaría de Educación, a través de la Coordinación Estatal de Bibliotecas, Publicaciones y Librerías o la unidad administrativa correspondiente, y en su caso, en coordinación con de la Secretaría de Cultura, llevará a cabo acciones de coordinación con las organizaciones de padres de familia, las instituciones públicas, privadas y sociales, los organismos culturales, los clubes de lectura privados, los círculos literarios, los gremios de intelectuales y con cualquier otra organización de la sociedad civil que contribuya a elevar el nivel cultural de los coahuilenses, oyendo las recomendaciones que al efecto emita al Consejo Estatal.
 
@@ -122,21 +122,21 @@ La Secretaría de Educación, a través de la Coordinación Estatal de Bibliotec
 
 Así mismo, realizarán campañas de difusión acerca de las bibliotecas que hay en el Estado y sus actividades, para sensibilizar e incrementar los hábitos de lectura y fomentar las visitas a las mismas.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 En el ámbito de sus respectivas competencias y facultades, la Secretaría de Educación deberá coordinar sus acciones con las instituciones del Gobierno Federal y gobiernos municipales responsables de la aplicación de las políticas, programas y acciones de fomento a la lectura y el libro en el Estado.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Será responsabilidad de la Secretaría de Educación, a través de la unidad administrativa correspondiente, oyendo al Consejo Estatal y de los Consejos Regionales, garantizar a la población el ejercicio real del derecho de acceso al libro y la lectura, así como el fomento de la producción, edición, distribución y difusión de cualquier obra literaria; y realizar las acciones necesarias para que se establezcan programas de fomento a la lectura en los planes de estudio del nivel básico hasta el nivel medio superior en la entidad.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 La Secretaría de Cultura, en coordinación con la Secretaría de Educación, promoverá en las instituciones educativas el fomento del hábito de la escritura y la lectura creativa en los alumnos, como factor de atención prioritaria para el ejercicio del derecho a la educación y a la cultura.
 
@@ -168,9 +168,9 @@ V. Las administraciones municipales.
 
 #### CAPITULO IV · DEL CONSEJO ESTATAL DE FOMENTO A LA LECTURA Y EL LIBRO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021) (REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021) (REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Se crea el Consejo Estatal de Fomento a la Lectura y el Libro como órgano de carácter consultivo de la Secretaria de Educación del Estado de Coahuila, con el objeto de opinar y emitir recomendaciones y propuestas respecto de las políticas, programas y acciones realizadas en el Estado, dirigidas a lograr una cultura de fomento a la lectura y al libro, así como facilitar el acceso al libro para todos los lectores, de manera especial a las personas con alguna discapacidad.
 
@@ -206,9 +206,9 @@ Los cargos de Consejero Estatal serán honoríficos.
 
 El Consejo contará con un Secretario Técnico que será el titular de la Coordinación Estatal de Bibliotecas, Publicaciones y Librerías y asistirá con voz pero sin voto a las sesiones.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 El Consejo Estatal deberá sesionar de forma ordinaria cada tres meses y cuantas veces se requiera, en sesiones de carácter extraordinario a convocatoria del Presidente; para ello, el Consejo contará con un portal digital, en la que hará constar las convocatorias, los órdenes del día, y las minutas correspondientes; así como los acuerdos, convenios y en general todos los actos y decisiones tomadas por el Consejo.
 
@@ -230,17 +230,17 @@ Las propuestas del Consejo Estatal se harán al tomarse el acuerdo de la mayorí
 
 Las sesiones serán válidas con la presencia de la mitad más uno de los integrantes con derecho a voto del Consejo Estatal y en caso de no cumplirse, se emitirá nueva convocatoria.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 La Secretaría de Educación facilitará las instalaciones y material necesario para la realización de las sesiones del Consejo Estatal.
 
 Las sesiones del Consejo Estatal serán públicas.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 El Consejo Estatal propondrá estrategias, emitirá recomendaciones, expresará opiniones en la materia y contribuirá a la definición de objetivos, y sus integrantes podrán participar en actividades cuando así lo requieran autoridades de la Secretaría de Educación.
 
@@ -322,9 +322,9 @@ d) Consejo Regional Carbonífera: Juárez, Múzquiz, Progreso, Sabinas y San Jua
 
 e) Consejo Regional Norte: Allende, Guerrero, Hidalgo, Acuña, Jiménez, Morelos, Nava, Piedras Negras, Villa Unión, y Zaragoza.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Los Consejos Regionales estarán conformados por un representante de cada Municipio de la Región respectiva, nombrado por el Presidente Municipal y 4 integrantes, que serán designados por el Secretario de Educación de entre los escritores, editores, productores, periodistas, impresores, libreros, historiadores, cronistas, promotores culturales o bibliotecarios de la región, de entre quienes se registren a la convocatoria pública que al efecto se emita, debiendo recaer en personas con probada experiencia en la materia.
 
@@ -350,9 +350,9 @@ Cada Consejo Regional deberá publicar sus convocatorias, órdenes del día, min
 
 #### CAPITULO VI · DEL PROGRAMA ESTATAL PARA EL FOMENTO A LA LECTURA Y EL LIBRO
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Existirá un Programa Estatal para el Fomento a la Lectura y el Libro, que se emitirá en términos de la Ley de Planeación del Estado y en su elaboración se atenderán las propuestas del Consejo Estatal y de los consejos regionales.
 
@@ -390,9 +390,9 @@ La Biblioteca Pública Central Estatal Prof. Ildefonso Villarello Vélez, ubicad
 
 La entrega de material en depósito legal podrá hacerse físicamente en las instalaciones de la Biblioteca Depositaria, y para quienes radiquen fuera de la Región Sureste, pueden hacerlo llegar mediante correo certificado.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 En la recepción de los materiales objeto del depósito legal, el Director de la Biblioteca Central Estatal o la persona que para esos efectos designe el Secretario de Educación deberá:
 
@@ -412,9 +412,9 @@ V. Actualizar mensualmente la lista de los materiales recibidos en depósito leg
 
 Respecto de libros entregados en depósito legal, quienes cumplan con la obligación consignada en el artículo 28 de la presente ley, tendrán derecho a que su obra sea promovida y difundida en forma gratuita en las Ferias y Festivales del Libro organizados en el Estado en términos del Reglamento respectivo.
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 27 DE OCTUBRE DE 2015*
 
 Ante el incumplimiento por primera vez del depósito legal en el plazo establecido en ésta Ley, el Director de la Biblioteca Depositaria o la persona que para esos efectos designe el Secretario de Educación, procederá a apercibir al infractor otorgando un plazo de 15 días hábiles para su cumplimiento.
 

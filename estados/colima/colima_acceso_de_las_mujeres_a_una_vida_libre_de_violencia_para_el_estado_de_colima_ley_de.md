@@ -42,9 +42,9 @@ La aplicación de la presente Ley corresponde a la Administración Pública Esta
 
 Toda acción que se desprenda de la aplicación e interpretación de esta Ley tenderá a la prevención, atención y erradicación de usos y prácticas de ejercicio de la Violencia contra la Mujeres, así como a su correspondiente sanción, en su caso, sea con base en sus disposiciones o en cualesquiera otras de carácter administrativo, civil o penal tendentes a dichos objetivos.
 
-*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 6.
+
+*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Se aplicará supletoriamente a esta Ley, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley para la Prevención y Atención a la Violencia Familiar, la Ley que Previene, Combate y Elimina la Discriminación en el Estado de Colima, la Ley Orgánica de la Comisión de los Derechos Humanos del Estado de Colima, el Código Civil para el Estado de Colima, el Código Penal para el Estado de Colima y el Código Nacional de Procedimientos Penales.
 
@@ -226,15 +226,15 @@ La integración de la Comisión de Monitoreo y Evaluación, así como sus funcio
 
 ##### SECCIÓN PRIMERA · VIOLENCIA INTRAFAMILIAR
 
-*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
 
 La violencia familiar es el acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar o agredir de manera verbal, física, psicológica, sexual, económica o patrimonial a cualquier miembro de la familia, dentro o fuera del domicilio familiar y que tiene el propósito de causar daño y cuya persona generadora de violencia tenga o haya tenido relación de parentesco, por consanguinidad, afinidad, de matrimonio, concubinato o mantengan o hayan mantenido una relación de hecho.
 
-*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
 
 La violencia familiar también incluye:
 
@@ -254,17 +254,17 @@ El Estado y los Municipios adoptarán, a través de las dependencias y entidades
 
 ##### SECCIÓN SEGUNDA · VIOLENCIA LABORAL Y DOCENTE
 
-(REF. PRIMER PÁRRAFO DEC. 311, P.O. 23, 24 MARZO 2018)
-
 ###### ARTÍCULO 15.
+
+(REF. PRIMER PÁRRAFO DEC. 311, P.O. 23, 24 MARZO 2018)
 
 La Violencia Laboral y Docente, se ejerce por las personas que tienen un vínculo laboral, docente o análogo con la receptora, independientemente de la relación jerárquica, consistente en un acto o una omisión en abuso de poder encaminado a limitar, desacreditar, descalificar o nulificar el trabajo realizado por las mujeres, que dañando su autoestima, salud, integridad, libertad, economía y seguridad que impide sus desarrollo y atenta contra la igualdad.
 
 La violencia laboral y la docente, puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño.
 
-(REF. PRIMER PÁRRAFO DEC. 311, P.O. 23, 24 MARZO 2018)
-
 ###### ARTÍCULO 16.
+
+(REF. PRIMER PÁRRAFO DEC. 311, P.O. 23, 24 MARZO 2018)
 
 También constituye violencia laboral, la negativa ilegal a contratar a la receptora o a respetar su permanencia o las condiciones generales de trabajo, la descalificación del trabajo realizado, las amenazas, la intimidación, las humillaciones, la explotación, la percepción de un salario menor en el desempeño de un trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia también iguales dentro de un mismo centro de trabajo, así como el impedimento a las mujeres de llevar a cabo el período de lactancia previsto en la ley y todo tipo de discriminación por condición de género.
 
@@ -298,9 +298,9 @@ V.- Impulsen programas que promuevan la igualdad salarial entre mujeres y hombre
 
 La violencia laboral o docente, también incluye el hostigamiento sexual, en los términos definidos por el Código Penal para el Estado de Colima.
 
-*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 Para los efectos del hostigamiento sexual, el Estado y los Municipios deberán:
 
@@ -428,19 +428,19 @@ c).- El diseño e instrumentación de políticas públicas que eviten la comisi�
 
 d).- La verificación de los hechos y la publicidad de la verdad.
 
-*ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
-
 ##### SECCIÓN SEXTA · VIOLENCIA OBSTÉTRICA
 
 *ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
 
 ###### Artículo 30 Bis.
 
-La violencia obstétrica es toda acción u omisión por parte del personal de salud, que atenta contra el derecho a la no discriminación, a la salud, la integridad física, la igualdad y la privacidad, especialmente en lo que ve a la salud sexual, los derechos reproductivos de las mujeres durante el embarazo, el parto y el puerperio y su autonomía para ejercerlos de manera informada; así como el abuso de medicalización y patologización de los procesos naturales; trayendo consigo la pérdida de autonomía y capacidad de decidir libremente sobre sus cuerpos y su sexualidad, un daño físico o psicológico, o la muerte de la madre o del producto.
-
 *ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
 
+La violencia obstétrica es toda acción u omisión por parte del personal de salud, que atenta contra el derecho a la no discriminación, a la salud, la integridad física, la igualdad y la privacidad, especialmente en lo que ve a la salud sexual, los derechos reproductivos de las mujeres durante el embarazo, el parto y el puerperio y su autonomía para ejercerlos de manera informada; así como el abuso de medicalización y patologización de los procesos naturales; trayendo consigo la pérdida de autonomía y capacidad de decidir libremente sobre sus cuerpos y su sexualidad, un daño físico o psicológico, o la muerte de la madre o del producto.
+
 ###### Artículo 30 Bis 1.
+
+*ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
 
 Se consideran actos de violencia obstétrica, los siguientes:
 
@@ -474,9 +474,9 @@ XIV. Cualquier otro análogo que, atente contra la autonomía de las mujeres a e
 
 No se considerará que existan actos de violencia obstétrica cuando, en los casos de las fracciones III, IV, V, VI, y XII se obtenga el consentimiento previo voluntario, expreso e informado de la mujer.
 
-*ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
-
 ###### Artículo 30 Bis 2.
+
+*ADICIONADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
 
 Son obligaciones de los profesionales de la salud en relación a la prevención y erradicación de la violencia obstétrica:
 
@@ -490,19 +490,19 @@ IV. Informar a la mujer de cualquier procedimiento médico o quirúrgico que deb
 
 V. Denunciar los actos de violencia obstétrica de los que tenga conocimiento por motivo de su actividad profesional.
 
-*SECCIÓN ADICIONADA INCLUYENDO ARTÍCULOS, DECRETO 235, P.O. 10, 04 FEBRERO 2017*
-
 ##### SECCIÓN SÉPTIMA · VIOLENCIA POLÍTICA
 
-*REFORMADO DECRETO 270, P.O. 02 MAYO 2020*
+*SECCIÓN ADICIONADA INCLUYENDO ARTÍCULOS, DECRETO 235, P.O. 10, 04 FEBRERO 2017*
 
 ###### ARTÍCULO 30 Ter.
 
-Violencia Política de Género son los actos u omisiones y/o agresiones cometidos en contra de las mujeres aspirantes, precandidatas, candidatas, funcionarias electas o designadas o en el ejercicio de sus funciones político-públicas o de sus familias, por una persona o grupo de personas, directamente o a través de terceros, que le causen un daño físico, psicológico, sexual, económico o de otra índole, resultado de prejuicios de género, que tengan como objeto impedir su participación en campañas políticas o restringir el ejercicio de un derecho electoral, cargo público o partidista o que inciten a la toma de decisiones en contra de su voluntad o de la ley, con el fin o no de restringir el ejercicio de un derecho político o electoral.
-
 *REFORMADO DECRETO 270, P.O. 02 MAYO 2020*
 
+Violencia Política de Género son los actos u omisiones y/o agresiones cometidos en contra de las mujeres aspirantes, precandidatas, candidatas, funcionarias electas o designadas o en el ejercicio de sus funciones político-públicas o de sus familias, por una persona o grupo de personas, directamente o a través de terceros, que le causen un daño físico, psicológico, sexual, económico o de otra índole, resultado de prejuicios de género, que tengan como objeto impedir su participación en campañas políticas o restringir el ejercicio de un derecho electoral, cargo público o partidista o que inciten a la toma de decisiones en contra de su voluntad o de la ley, con el fin o no de restringir el ejercicio de un derecho político o electoral.
+
 ###### ARTÍCULO 30 Quáter.
+
+*REFORMADO DECRETO 270, P.O. 02 MAYO 2020*
 
 Constituye violencia política de género:
 
@@ -572,15 +572,15 @@ DECRETO 270, P.O. 02 MAYO 2020)
 
 ##### SECCIÓN OCTAVA · VIOLENCIA DIGITAL
 
-*REFORMADO DECRETO 150, P.O. 79, 09 AGOSTO 2025*
-
 ###### ARTÍCULO 30 Sexies.
+
+*REFORMADO DECRETO 150, P.O. 79, 09 AGOSTO 2025*
 
 Violencia Digital, es cualquier acto realizado mediante el uso de materiales impresos, correo electrónico, mensajes telefónicos, redes sociales, plataformas de internet, inteligencia artificial o cualquier medio tecnológico, por el que se obtenga, exponga, distribuya, difunda, exhiba, reproduzca, transmita, comercialice, oferte, intercambie, comparta o genere imágenes, audios o videos reales o simulados de contenido sexual íntimo de una persona, sin su consentimiento; que atente contra la integridad, la dignidad, la intimidad, la libertad, la vida privada de las mujeres o cause daño psicológico, económico o sexual tanto en el ámbito privado como en el público, además de daño moral, tanto a ellas como a sus familias.
 
-*ADICIONADO DECRETO 112, P.O. 50, 09 JULIO 2022*
-
 ###### ARTÍCULO 30 Decies.
+
+*ADICIONADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 El Acoso Sexual Callejero, es una forma de violencia unidireccional de connotación sexual ejercidas por una persona desconocida en el transporte público, espacios públicos y/o semipúblicos, generado un malestar en la víctima, manifestándose de manera enunciativa más no limitativa a través de las siguientes conductas:
 
@@ -592,21 +592,21 @@ c) Toma de fotografías y/o videograbaciones del cuerpo o alguna parte del cuerp
 
 Dicha conducta, será sancionada conforme al artículo 16 fracción IV y su correlativo 17 de la Ley para Regular la Convivencia Civil en el Estado de Colima y sus Municipios.
 
-*SECCIÓN ADICIONADA INCLUYENDO ARTÍCULOS, P.O. 50, 09 DE JULIO DE 2022*
-
 ##### SECCIÓN NOVENA · HOSTIGAMIENTO Y ACOSO SEXUAL
 
-*ADICIONADO DECRETO 113, P.O. 09 JULIO 2022*
+*SECCIÓN ADICIONADA INCLUYENDO ARTÍCULOS, P.O. 50, 09 DE JULIO DE 2022*
 
 ###### ARTÍCULO 30 Septies.
+
+*ADICIONADO DECRETO 113, P.O. 09 JULIO 2022*
 
 El hostigamiento sexual es el ejercicio del poder, de quien asedie mediante conductas verbales, físicas o ambas, relacionadas con la sexualidad de connotación lasciva o solicite favores de naturaleza sexual, para sí o para un tercero, valiéndose o aprovechándose de una situación de superioridad o posición jerárquica, derivada de relaciones laborales, docentes, domésticas con motivo del ejercicio de culto religioso o dentro de las instalaciones de alguna asociación religiosa u organismo de la sociedad civil, cuyo objeto social consista en prestar auxilio, refugio o tratamiento psicológico o físico a otras personas o de cualquier otra índole que implique subordinación, con amenaza de causar a la víctima cualquier mal, daño o perjuicio relacionado con las legítimas expectativas que pueda tener en el ámbito de dichas relaciones.
 
 Dicha conducta será sancionada conforme al artículo 152 del Código Penal para el Estado de Colima.
 
-*ADICIONADO DECRETO 113, P.O. 09 JULIO 2022*
-
 ###### ARTÍCULO 30 Octies.
+
+*ADICIONADO DECRETO 113, P.O. 09 JULIO 2022*
 
 Para los efectos del hostigamiento sexual, el Estado y los Municipios deberán:
 
@@ -630,13 +630,13 @@ El acoso sexual es una forma de violencia en la que, con fines lascivos se asedi
 
 Dicha conducta será sancionada conforme al artículo 152 TER del Código Penal para el Estado de Colima.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 10 DE SEPTIEMBRE DE 2022*
-
 ##### SECCIÓN DÉCIMA · VIOLENCIA VICARIA
 
-*ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 10 DE SEPTIEMBRE DE 2022*
 
 ###### ARTÍCULO 30 Decies.
+
+*ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2022*
 
 La Violencia Vicaria es el acto u omisión que genera afectación o daño físico, psicológico, emocional, patrimonial o de cualquier otra índole a un descendiente, ascendiente o dependiente económico de la víctima, cometido por parte de quien mantenga o mantuvo una relación afectiva o sentimental con la misma, y cuyo objeto sea el causar un menoscabo emocional, psicológico, patrimonial o de otra índole hacia la victima; y que se expresa de manera enunciativa, mas no limitativa, a través de conductas tales como las amenazas verbales, el aleccionamiento, la sustracción de sus hijas e hijos, la imputación de hechos delictuosos falsos en donde se demuestre la dilación procesal injustificada, o cualquier otra que sea utilizada para dañar a la mujer.
 
@@ -646,9 +646,9 @@ MEDIANTE DECRETO 156, P.O. NÚM. 87, 13 SEPTIEMBRE 2025)
 
 ##### SECCIÓN DÉCIMA PRIMERA · ACECHO
 
-*ADICIONADO DECRETO 156, P.O. NÚM. 87, 13 SEPTIEMBRE 2025*
-
 ###### ARTÍCULO 30 Undecies.
+
+*ADICIONADO DECRETO 156, P.O. NÚM. 87, 13 SEPTIEMBRE 2025*
 
 El acecho constituye una modalidad de violencia que comprende cualquier conducta reiterada de vigilancia, seguimiento, persecución, comunicación o contacto persistentemente con alguien en contra de su voluntad, atentando contra su seguridad, libertad e intimidad.
 
@@ -728,29 +728,29 @@ III.- Los organismos de derechos humanos a nivel nacional o estatal, los organis
 
 #### CAPÍTULO II · DEL AGRAVIO COMPARADO
 
-*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
 
 El Agravio Comparado implica un trato desigual a las mujeres dentro del marco jurídico del Estado en relación con otra entidad federativa, incluso de procedimientos y trámites de índole administrativo, que impide el reconocimiento o el ejercicio pleno de los Derechos Humanos de las Mujeres protegidos en todos aquellos instrumentos internacionales reconocidos y ratificados por el Estado Mexicano, leyes generales, leyes federales y leyes estatales.
 
-*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
-
 ###### ARTICULO 36.
+
+*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
 
 Para prever cualquier Agravio Comparado, el Sistema Estatal, por conducto de la Comisión de Igualdad y Equidad de Género del H. Congreso del Estado, conformará y coordinará la mesa de Armonización Legislativa con el objeto de revisar semestralmente los avances legislativos en la materia.
 
 #### CAPÍTULO III · LAS ÓRDENES DE PROTECCIÓN
 
-*REFORMADO DECRETO 141, P.O. 10 SEPTIEMBRE 2022*
-
 ###### Artículo 37.
+
+*REFORMADO DECRETO 141, P.O. 10 SEPTIEMBRE 2022*
 
 Las Órdenes de Protección son personalísimas e intransferibles, de urgente aplicación para proteger a las mujeres de la violencia de género. Deberán otorgarse por la autoridad judicial o administrativa competente inmediatamente que conozcan de hechos probablemente constitutivos de infracciones o delitos que impliquen violencia contra las mujeres, consecuentemente no dictan ni causan estado sobre los bienes o derechos de los probables responsables o infractores, y durarán por el tiempo que determine la legislación aplicable.
 
-*ADICIONADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 37 BIS.
+
+*ADICIONADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones de las órdenes de protección, las siguientes:
 
@@ -794,9 +794,9 @@ Es aplicable lo anterior a las armas punzocortantes y punzo contundentes que ind
 
 Las órdenes de protección señaladas en este artículo podrán ser ampliadas o modificadas por la Autoridad Administrativa, la Fiscalía General del Estado o el Órgano Jurisdiccional competente, siempre procurando la mayor protección de la víctima.
 
-*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 38.
+
+*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Las órdenes de protección deberán otorgarse en los términos de la presente Ley, la Ley para la Prevención y Atención a la Violencia Familiar del Estado y el Protocolo para la Tramitación y Aplicación de las Ordenes de Protección para Mujeres en Situación de Violencia en el Estado de Colima, y podrán ser:
 
@@ -806,17 +806,17 @@ II. De naturaleza jurisdiccional: que son las emitidas por los órganos encargad
 
 Las órdenes de protección durarán, el tiempo que dure la investigación o en tanto dure el estado de riesgo para la víctima, para lo cual se tomará en consideración el impacto de la conducta violenta en la receptora y sus menores hijas o hijos, en función del nivel de peligrosidad del generador, del nivel de indefensión o mínima defensión de la receptora y el nivel de incidencia de la violencia vivida.
 
-*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 Las personas menores de edad podrán solicitar a las autoridades competentes que los representen en sus solicitudes y acciones, a efecto de que las autoridades correspondientes puedan de manera oficiosa dar el otorgamiento de las órdenes.
 
 Por lo que respecta a las mujeres menores de doce años, el Ministerio Público y las autoridades judiciales tendrán competencia para conocer de hechos de violencia contra ellas, y solicitar las órdenes de protección correspondientes.
 
-*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### Artículo 39 BlS.
+
+*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Serán consideradas de extremada urgencia las ordenes que se tramiten por motivos de violencia sexual, así como a las mujeres en situación de riesgo dé ser víctimas de violencia en atención a su raza, origen étnico, edad, discapacidad, condición social, económica, de salud, embarazo, lengua, idioma, religión, opiniones, orientación sexual, estado civil; cuando tengan la calidad de migrante, refugiada, desplazada, sea víctima de trata de personas, turismo sexual, prostitución, pornografía, privación de la libertad o cualquier otra condición que anule o menoscabe sus derechos humanos o cualquier otro factor especial de vulnerabilidad
 
@@ -832,9 +832,9 @@ V.- Mujeres que pertenezcan a un grupo indígena; y
 
 VI.- Mujeres con cualquier factor especial de vulnerabilidad.
 
-*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### ARTÍCULO 39 BIS 1.
+
+*REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Los jueces competentes para otorgar una orden de protección, dentro del término establecido por esta ley, deberán valorar la situación de riesgo y los elementos de prueba que presente la parte afectada, a fin de resolver sobre la procedencia de esta medida. En la orden de protección se incluirán la justificación y los fundamentos bajo los cuales ésta fue expedida.
 
@@ -842,33 +842,33 @@ Son excepciones al párrafo anterior los casos de violencia que se deban conside
 
 Una vez otorgadas y ejecutadas las órdenes de protección, la Autoridad Administrativa, la Fiscalía General del Estado o el Órgano Jurisdiccional competente que las dicten deberán dar seguimiento a la situación de violencia que haya ameritado su expedición, con la finalidad de ratificar, modificar o revocar la orden.
 
-*ADICIONADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
-
 ###### ARTICULO 39 BIS 2.
+
+*ADICIONADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
 Las órdenes de protección deberán resolverse dentro del término máximo de 72 horas de presentada la solicitud, debiendo ejecutarse ésta, dentro de las veinticuatro horas siguientes y durarán mientras dure el estado de riesgo y la situación de vulnerabilidad de las niñas y mujeres víctimas de violencia.
 
-*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
-
 #### CAPITULO IV · PROTOCOLO ALBA
 
-*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
+*CAPITULO ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
 
 ###### ARTÍCULO 39 TER.
 
-El Protocolo Alba es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de mujeres y niñas con reporte de extravío.
-
 *ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
 
+El Protocolo Alba es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de mujeres y niñas con reporte de extravío.
+
 ###### ARTÍCULO 39 QUÁTER.
+
+*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
 
 El Protocolo Alba tendrá como objetivo llevar a cabo la búsqueda inmediata, para la localización de mujeres y niñas desaparecidas, con el fin de proteger su vida, libertad personal e integridad, mediante un plan de atención y coordinación entre las autoridades de los tres niveles de gobierno, que involucren a medios de comunicación, sociedad civil, organismos públicos y privados, en todo el territorio mexicano.
 
 El Protocolo Alba se activa al instante que se reporta la desaparición de la mujer y la niña, desde ese momento se inician las labores pertinentes para su localización, El Protocolo Alba no se desactiva sino hasta encontrar a la mujer y a la niña.
 
-*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
-
 ###### ARTÍCULO 39 QUINQUIES.
+
+*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
 
 Se integrará el Grupo Técnico de Colaboración del Protocolo Alba, el cual tiene el objetivo de brindar mayor cobertura en la implementación de los mecanismos de búsqueda y localización de niñas y mujeres desaparecidas. Será presidido por el Titular de la Fiscalía General del Estado de Colima.
 
@@ -904,9 +904,9 @@ XIV.- Comisión Ejecutiva Estatal de Atención a Víctimas.
 
 Se podrá solicitar además la colaboración de organismos no gubernamentales, dependencias federales y municipales que coadyuven a la pronta localización de la víctima.
 
-*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
-
 ###### ARTICULO 39 SEXIES.
+
+*ADICIONADO DECRETO 520, P.O. 61, 01 SEPTIEMBRE 2018*
 
 Al encontrar a la mujer o niña desaparecida y/o ausente, por parte de las autoridades correspondientes se les brindará atención médica, psicológica y legal, protegiendo en todo momento su integridad.
 
@@ -1198,9 +1198,9 @@ XVII.- Celebrar convenios de cooperación, coordinación y concertación con los
 
 XVIII.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*ADICIONADO INCLUYENDO ARTICULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ##### SECCIÓN PRIMERA BIS · DEL SUPREMO TRIBUNAL DE JUSTICIA.
+
+*ADICIONADO INCLUYENDO ARTICULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 ###### ARTÍCULO 56 BlS.
 
@@ -1448,15 +1448,15 @@ XXIII. Las autoridades y/o el personal de los servicios de salud correspondiente
 
 XXIV. Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
-*CAPITULO ADICIONADO INCLUYENDO ARTICULO DEC. 36, P.O. 8, SUPL. 2, 26 ENERO 2013*
-
 ##### SECCIÓN QUINTA BIS · DE LA SECRETARÍA DEL TRABAJO
+
+*CAPITULO ADICIONADO INCLUYENDO ARTICULO DEC. 36, P.O. 8, SUPL. 2, 26 ENERO 2013*
 
 Y PREVISIÓN SOCIAL
 
-*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ###### ARTÍCULO 60 BlS.
+
+*REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 Corresponde a la Secretaría del Trabajo y Previsión Social:
 
@@ -1488,9 +1488,9 @@ X.- Orientar a las receptoras de violencia laboral sobre las instituciones que p
 
 XI.- Las demás que le señalen las disposiciones legales.
 
-*ADICIONADO INCLUYENDO ARTÍCULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ##### SECCIÓN QUINTA BIS 1 · DE LA SECRETARIA DE CULTURA
+
+*ADICIONADO INCLUYENDO ARTÍCULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 ###### ARTÍCULO 60 BIS 1.
 
@@ -1524,9 +1524,9 @@ Vlll.- Generar mecanismos de prevención, detección y canalización de las muje
 
 lX.- Las demás que les señalen las disposiciones legales aplicables.
 
-*ADICIONADO INCLUYENDO ARTÍCULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
-
 ##### SECCIÓN QUINTA BIS 2 · DE LA SECRETARÍA DE SEGURIDAD PÚBLICA.
+
+*ADICIONADO INCLUYENDO ARTÍCULO, DECRETO 68, P.O. 17, 19 MARZO 2016*
 
 ###### ARTÍCULO 60 BIS 2.
 
@@ -1562,13 +1562,13 @@ IX.- Informar de inmediato a la víctima cuando la persona generadora de violenc
 
 X.- Las demás que les señalen las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 128, P.O. 20 AGOSTO 2022*
-
 ##### SECCIÓN SEXTA · DE LA FISCALÍA GENERAL DEL ESTADO
 
-*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
+*REFORMADA SU DENOMINACIÓN DECRETO 128, P.O. 20 AGOSTO 2022*
 
 ###### ARTÍCULO 61.
+
+*REFORMADO DECRETO 128, P.O. 20 AGOSTO 2022*
 
 Corresponde a la Fiscalía General del Estado, en materia de violencia en contra de las mujeres:
 
@@ -1818,9 +1818,9 @@ También integrarán una base de datos que contenga todos los aspectos relaciona
 
 ##### SECCIÓN DÉCIMA TERCERA · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
 
-*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO DECRETO 45, P.O. 29, 13 ABRIL 2019*
 
 Corresponde a la Administración Pública Municipal, en materia de prevención, atención, sanción y erradicación de la Violencia contra las Mujeres:
 
@@ -1918,9 +1918,9 @@ VIII.- Los demás señalados en esta Ley y otras disposiciones legales.
 
 Las mujeres de pueblos originarios serán asistidas gratuitamente en todo tiempo por intérpretes y deberán recibir asesoría jurídica por personal que tenga conocimiento de su lengua y cultura.
 
-*REFORMADO DECRETO 51, P.O. 29, 13 ABRIL 2019*
-
 ###### ARTÍCULO 72 BIS.
+
+*REFORMADO DECRETO 51, P.O. 29, 13 ABRIL 2019*
 
 La persona generadora de violencia deberá participar obligatoriamente en los programas de reeducación integral, cuando se le determine por mandato de autoridad competente.
 
@@ -2014,9 +2014,9 @@ III.- Intervención temprana y mediata a los determinados tipos y modalidades de
 
 IV.- Capacitación psicojurídica transversal de los servidores públicos del Estado y sus Municipios sobre esquemas de detección de factores de riesgo, por lo menos una vez al año.
 
-*ADICIONADO DECRETO 522, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 78 Bis.
+
+*ADICIONADO DECRETO 522, P.O. 71, 29 SEPTIEMBRE 2018*
 
 Las acciones que lleven a cabo el Estado y los Municipios, estarán encaminadas a la prevención, atención, sanción y erradicación de la violencia contra las mujeres y tendrán como función:
 
@@ -2050,9 +2050,9 @@ Se integrará a los modelos de prevención, la identificación de riesgo y de fa
 
 ##### SECCIÓN SEGUNDA · DE LOS MODELOS DE ATENCIÓN
 
-*REFORMADO DECRETO 125, P.O. 20 AGOSTO 2022*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO DECRETO 125, P.O. 20 AGOSTO 2022*
 
 En la modalidad de violencia familiar, se estará a lo dispuesto en la Ley para la Prevención y Atención a la Violencia Familiar.
 
@@ -2104,9 +2104,9 @@ III.- Consolidación de los objetivos alcanzados; y
 
 IV.- Conservación del estado obtenido.
 
-*ADICIONADO DECRETO 522, P.O. 71, 29 SEPTIEMBRE 2018*
-
 ###### Artículo 87 Bis.
+
+*ADICIONADO DECRETO 522, P.O. 71, 29 SEPTIEMBRE 2018*
 
 Las entidades públicas deberán sancionar la violencia contra la mujer y no invocar ninguna costumbre, tradición o consideración religiosa para eludir su obligación de procurar eliminarla. Del mismo modo aplicarán por todos los medios apropiados y sin demora las políticas públicas encaminadas a eliminar la violencia contra la mujer. Con este fin, deberán:
 
@@ -2160,9 +2160,9 @@ La Secretaría Ejecutiva del Sistema Estatal, buscará establecer las bases de c
 
 #### CAPÍTULO ÚNICO · DE LAS SANCIONES
 
-*REFORMADO DECRETO 125, P.O. 20 AGOSTO 2022*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO DECRETO 125, P.O. 20 AGOSTO 2022*
 
 La infracción de las disposiciones contenidas en la presente Ley, serán sancionadas administrativamente. Se considerarán infracciones o faltas, la realización de cualquier tipo de violencia establecidos en el artículo 31 de éste ordenamiento, así como cualquiera de las Modalidades de Violencia contra la Mujeres establecidas en esta Ley, exceptuando la violencia familiar, casos en los cuales se aplicará por principio de especialidad la Ley de Prevención y Atención a la Violencia Familiar.
 
@@ -2188,9 +2188,9 @@ IV.- Arresto hasta por 36 horas; y
 
 V.- Trabajo a favor de la comunidad;
 
-*REFORMADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
-
 ###### Artículo 92.
+
+*REFORMADO DECRETO 498, P.O. 26, SUP. 1, 16 MAYO 2015*
 
 El procedimiento administrativo deberá iniciarse a petición de la persona interesada y no procederá la gestión oficiosa, de conformidad con el Reglamento de la Ley y las demás disposiciones aplicables de la Ley de Procedimiento Administrativo del Estado de Colima y sus Municipios.
 

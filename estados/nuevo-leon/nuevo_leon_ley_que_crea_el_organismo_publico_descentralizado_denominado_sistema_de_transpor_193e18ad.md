@@ -143,9 +143,9 @@ IV.- Proponer en cada caso el orden del día que se deberá desahogar en la sesi
 
 V.- Las demás facultades que le sean expresamente señaladas por el Presidente del Consejo de Administración y por el Reglamento Interior del Organismo.
 
-*REFORMADO, P.O. 31 DE ENERO DE 1997*
-
 ###### Artículo 9o.
+
+*REFORMADO, P.O. 31 DE ENERO DE 1997*
 
 Las sesiones del Consejo de Administración podrán ser ordinarias y extraordinarias; las ordinarias deberán celebrarse, cuando menos, una vez cada tres meses; las sesiones extraordinarias se efectuarán cuantas veces sea necesario, a moción del Presidente. El Consejo de Administración funcionará legalmente con la asistencia de la mitad más uno de sus miembros y sus resoluciones serán validas cuando fueren adoptadas por el voto de la mayoría de los presentes.
 
@@ -181,9 +181,9 @@ VI.- Velar por la buena marcha del organismo y tomar las medidas administrativas
 
 VII.- Las demás que establezcan las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para llevar a cabo las labores de vigilancia de la operación del Organismo, habrá un Comisario designado por el Ejecutivo Estatal a propuesta de la Contraloría y Transparencia Gubernamental del Estado, en los términos de la Ley Orgánica de la Administración Pública para el Estado y demás disposiciones jurídicas aplicables.
 
@@ -211,9 +211,9 @@ Los.bienes y derechos que integren el patrimonio del organismo estarán afectos 
 
 Las relaciones laborales entre el organismo y su personal se regirán por las disposiciones de la Ley del Servicio Civil y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 31 DE ENERO DE 1997*
-
 ###### Artículo 17o.
+
+*REFORMADO, P.O. 31 DE ENERO DE 1997*
 
 Las relaciones del Organismo con la administración centralizada se regularán por lo dispuesto en el Artículo 87 de la Constitución Política del Estado y relativos de la Ley Orgánica de la Administración Pública.
 

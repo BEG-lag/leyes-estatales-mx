@@ -21,9 +21,9 @@ congress_last_reform: '2024-12-23'
 
 #### Capítulo I · Ámbito de Aplicación y Criterios de Interpretación
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
 
 Esta ley es reglamentaria del artículo 95 de la Constitución Política del Estado Libre y Soberano de Tlaxcala, en materia de medios de impugnación político electoral.
 
@@ -53,9 +53,9 @@ VI. Consejo General: El Consejo General del Instituto Electoral de Tlaxcala.
 
 VII. Tribunal Federal: El Tribunal Electoral del Poder Judicial de la Federación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 La aplicación e interpretación de las disposiciones de esta ley corresponden al Instituto y al Tribunal Electoral, en sus respectivos ámbitos de competencia.
 
@@ -65,9 +65,9 @@ Para el trámite, sustanciación y resolución de los medios de impugnación pre
 
 Todos los actos del Instituto y del Tribunal Electoral, serán fundados y motivados, buscando siempre que prevalezca la voluntad ciudadana.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 La omisión o ambigüedad de la ley, no exime al Consejo General y al Tribunal Electoral, de la obligación de tramitar y resolver una controversia en materia político electoral, conforme a los criterios referidos en el artículo anterior.
 
@@ -101,9 +101,9 @@ III. El juicio para la protección de los derechos político electorales de los 
 
 IV. El juicio de conflictos o diferencias laborales entre el Tribunal Electoral Local y el Instituto Tlaxcalteca de Elecciones, con sus respectivos servidores públicos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Corresponde al Consejo General, conocer y resolver el recurso de revisión y al Tribunal Electoral, los demás medios de impugnación previstos en el artículo anterior, en la forma y términos establecidos por esta ley.
 
@@ -119,21 +119,21 @@ Las disposiciones de este título rigen para el trámite, sustanciación y resol
 
 En ningún caso la interposición de los medios de impugnación previstos en esta ley producirá efectos suspensivos sobre el acto o la resolución impugnado.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral, conforme a las disposiciones de este ordenamiento, resolverá los asuntos de su competencia con plena jurisdicción.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Todas las autoridades del Estado, los partidos políticos, los candidatos y los ciudadanos deberán cooperar y prestar auxilio al Tribunal Electoral y al Instituto en el trámite de los medios de impugnación previstos en esta Ley.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Presentado un medio de impugnación, el Tribunal Electoral tomará de oficio las medidas que estime conducentes para su debida sustanciación y adelantará su trámite con la mayor celeridad posible. Para tal efecto, los actos procesales deberán realizarse sin demora, tratando de abreviar los plazos y de concentrar en un mismo acto todas las diligencias que sea necesario realizar.
 
@@ -143,9 +143,9 @@ No podrá suspenderse el procedimiento, salvo cuando para su continuación, sea 
 
 Los medios de impugnación que regula esta ley podrán ser sustanciados y resueltos en forma electrónica, mediante el uso de las tecnologías de la información y de la comunicación. El Instituto y el Tribunal Electoral, en el ámbito de sus competencias, emitirán los lineamientos que reglamenten la forma de tramitación del procedimiento y del juicio en línea.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Todos los trámites, audiencias y sesiones derivados de la interposición de los medios de impugnación serán del conocimiento público, salvo que expresamente la ley disponga lo contrario, o el Tribunal Electoral así lo decida por razones de seguridad u orden público.
 
@@ -213,17 +213,17 @@ Durante los procesos electorales ordinarios o extraordinarios, todos los días y
 
 Los plazos se computarán de momento a momento y, si están señalados por días, éstos se considerarán de veinticuatro horas.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Cuando la violación reclamada no se produzca durante el desarrollo de un proceso electoral, los plazos se computarán por días y horas hábiles, de conformidad con la Ley Orgánica del Tribunal Electoral de Tlaxcala.
 
 El cómputo de los plazos se hará a partir del día siguiente de aquél en que se hubiera notificado el acto o resolución correspondiente o se hubiese tenido conocimiento del mismo.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los medios de impugnación previstos en esta ley deberán presentarse dentro de los cuatro días contados a partir del día siguiente a aquél en que se tenga conocimiento del acto o resolución impugnada o se hubiese notificado.
 
@@ -371,9 +371,9 @@ VI. Presunciones legales y humanas, y
 
 VII. La confesional y la testimonial sólo podrán ser ofrecidas y admitidas cuando versen sobre declaraciones que consten en acta levantada ante notario público que las haya recibido directamente de los declarantes, y siempre que estos últimos queden debidamente identificados y asienten la razón de su dicho.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral podrá ordenar el desahogo de las pruebas que estime pertinentes para conocer la verdad de los hechos, siempre que no sea obstáculo para resolver los medios de impugnación dentro de los plazos establecidos en esta Ley.
 
@@ -399,9 +399,9 @@ Son documentales privadas los demás documentos o actas no previstos en el artí
 
 Se considerarán pruebas técnicas las fotografías, otros medios de reproducción de imágenes y, en general, todos aquellos elementos aportados por los descubrimientos de la ciencia que puedan ser desahogados sin necesidad de peritos o instrumentos, accesorios, aparatos o maquinaria que no estén al alcance del órgano competente para resolver. En estos casos, el oferente deberá señalar concretamente lo que pretende acreditar, identificando a las personas, los lugares y las circunstancias de modo y tiempo que reproduce la prueba.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2008*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2008*
 
 La pericial sólo podrá ser ofrecida y admitida en aquellos medios de impugnación no vinculados al proceso electoral y a sus resultados; excepcionalmente, se podrá ofrecer y admitir cuando a juicio de la sala lo considere necesario, siempre y cuando su desahogo sea posible en los plazos legalmente establecidos. Para su ofrecimiento deberán cumplirse los requisitos siguientes:
 
@@ -427,9 +427,9 @@ II. Las documentales privadas, las técnicas, las presuncionales, la instrumenta
 
 III. En ningún caso se tomarán en cuenta para resolver las pruebas constituidas ilegalmente, ni tampoco las ofrecidas o aportadas fuera de los plazos legales. La única excepción, será la de pruebas supervenientes, entendiéndose por tales, los medios de convicción surgidos después del plazo legal en que deban aportarse los elementos probatorios, o aquellos existentes desde entonces, pero que no se pudieron ofrecer o aportar por desconocerlos o por existir obstáculos que no estaban al alcance superar, siempre y cuando se aporten antes del cierre de la instrucción.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
 
 Para el oportuno desahogo de las pruebas a que se refiere este capítulo, las autoridades, los órganos electorales y los partidos políticos, deberán expedir las que obren en su poder inmediatamente que se les soliciten.
 
@@ -437,9 +437,9 @@ Para el oportuno desahogo de las pruebas a que se refiere este capítulo, las au
 
 ##### Sección Primera · Trámite ante la autoridad responsable
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
 
 La autoridad electoral o partido político que reciba un medio de impugnación, deberá hacer constar la hora y fecha de su recepción y detallar los anexos que se acompañen.
 
@@ -457,9 +457,9 @@ II. Cuando se reciba un medio de impugnación por el cual se pretenda combatir u
 
 Por ningún motivo la autoridad electoral podrá abstenerse de recibir un escrito de medio de impugnación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Los terceros interesados podrán comparecer ante el Tribunal Electoral durante el plazo de setenta y dos horas posteriores a la fijación de la cédula a que se refiere la fracción I del artículo 39 de esta Ley, mediante escrito que deberá cumplir los requisitos siguientes:
 
@@ -481,9 +481,9 @@ VI. Hacer constar el nombre y la firma autógrafa del compareciente.
 
 El incumplimiento de cualquiera de los requisitos previstos por las fracciones I, III, V y VI del artículo anterior, será causa para tener por no presentado el escrito correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Dentro de las veinticuatro horas siguientes, el organismo electoral que reciba un medio de impugnación, turnará directamente al Secretario Ejecutivo del Consejo General o al Tribunal Electoral, según el caso:
 
@@ -511,13 +511,13 @@ f) La firma del funcionario que lo rinde.
 
 VI. Cualquier otro documento que estime necesario para la resolución del asunto.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2015*
-
 ##### Sección Segunda · Trámite ante el Tribunal Electoral
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2015*
 
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Recibida la documentación a que se refiere el artículo anterior, el Tribunal Electoral, realizará los actos y ordenará las diligencias que sean necesarias para la sustanciación del medio de impugnación de que se trate, de acuerdo con lo siguiente:
 
@@ -553,45 +553,45 @@ En todo caso, el Tribunal Electoral resolverá con los elementos que obren en au
 
 El Magistrado ponente, podrá ordenar en todo momento y basta antes del cierre de la instrucción, la complementación de documentación, información o la realización de diligencias para mejor proveer.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Presidente del Tribunal Electoral, podrá solicitar a las autoridades federales o requerir a las autoridades estatales, municipales y a la autoridad o partido político responsable, así como a las partes, cualquier informe, elemento o documentación que obrando en su poder, pueda servir para la sustanciación o resolución de los medios de impugnación. En casos extraordinarios, podrá ordenar que se realice alguna diligencia o que una prueba se perfeccione o desahogue, siempre que ello no signifique una dilación que haga jurídica o materialmente irreparable la violación reclamada, y que asimismo permita resolver dentro de los plazos establecidos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Presidente del Tribunal Electoral tomará las medidas necesarias para que se dé cumplimiento a los requerimientos a que se refieren los artículos anteriores, aplicando en su caso el medio de apremio que juzgue conveniente, en los términos de este ordenamiento.
 
 #### Capítulo IX · Resoluciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral resolverá el fondo de los asuntos de su competencia en sesión pública y en forma colegiada.
 
 Cuando las circunstancias imposibiliten la realización de la sesión en forma pública, el pleno sesionará de manera privada.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Presidente del Tribunal Electoral ordenará que se publique en los estrados respectivos y en su página de internet, por lo menos con veinticuatro horas de antelación, la lista de los asuntos que serán resueltos en cada sesión o en un plazo menor cuando se trate de asuntos de urgente resolución.
 
 La publicación en la página de internet del Tribunal Electoral no surtirá efectos de notificación o formalidad alguna del procedimiento.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Las sesiones del Tribunal Electoral se desarrollarán conforme a esta Ley, a la Ley Orgánica del Tribunal Electoral de Tlaxcala y demás disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Las sentencias que pronuncie el Tribunal Electoral deberán constar por escrito y contendrán:
 
@@ -651,9 +651,9 @@ VII. En las sesiones públicas sólo podrán participar y hacer uso de la palabr
 
 VIII. A efecto de garantizar el acceso a la información pública, todas y cada una de las resoluciones en materia electoral, serán publicadas en la página de Internet del Tribunal Electoral.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Al resolver los medios de impugnación establecidos en esta Ley, el Tribunal Electoral deberá suplir las deficiencias u omisiones en los agravios, cuando los mismos puedan ser deducidos claramente de los hechos expuestos.
 
@@ -661,9 +661,9 @@ Al resolver los medios de impugnación establecidos en esta Ley, el Tribunal Ele
 
 En todo caso, si se omite señalar los preceptos jurídicos presuntamente violados o se citan de manera equivocada, se resolverá tomando en consideración los que debieron ser invocados o los que resulten aplicables al caso concreto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Las resoluciones del Tribunal Electoral serán definitivas e inatacables en el Estado y podrán tener los efectos siguientes:
 
@@ -685,15 +685,15 @@ El incumplimiento podrá dar lugar a la inmediata separación del cargo, sin per
 
 Se considerará incumplimiento el retraso por medio de conductas evasivas o procedimientos ilegales de la autoridad responsable o de cualquiera otra que intervenga en el trámite relativo.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Todas las autoridades y los órganos partidarios que tengan o deban tener intervención en el cumplimiento de una resolución del Tribunal Electoral, están obligadas a realizar, dentro del ámbito de su competencia, los actos necesarios para su eficaz cumplimiento y estarán sujetas a las mismas responsabilidades y procedimiento a que aluden los artículos anteriores.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral establecerá criterios derivados de las resoluciones que emita como precedentes obligatorios, cuando existan cinco resoluciones continuas en el mismo sentido y aprobadas por unanimidad de votos. Tales criterios dejarán de ser vinculatorios cuando se dicte una sentencia en contrario.
 
@@ -701,9 +701,9 @@ Los criterios deberán publicarse en el órgano oficial de difusión del Tribuna
 
 #### Capítulo X · Notificaciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2008*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2008*
 
 Las notificaciones se podrán hacer personalmente, por lista o cédula publicada en los estrados, por oficio, por correo certificado, por telegrama o por vía fax, según se requiera para la eficacia del acto, resolución o sentencia a notificar, salvo disposición expresa de esta ley.
 
@@ -711,9 +711,9 @@ Se entenderán personales, sólo aquellas notificaciones que con este carácter 
 
 Las disposiciones contenidas en este capítulo también serán apelables para las notificaciones que deban realizar los órganos del Instituto.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Durante los procesos electorales, el Tribunal Electoral podrá notificar sus actos o resoluciones en cualquier día y hora, sin necesidad de habilitación previa.
 
@@ -721,9 +721,9 @@ Durante los procesos electorales, el Tribunal Electoral podrá notificar sus act
 
 Las notificaciones se realizarán a quien corresponda, a más tardar el día siguiente de aquel en que se dictó el acuerdo o resolución, y se deberá asentar la razón en el expediente respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Las notificaciones personales podrán hacerse en las oficinas del Tribunal Electoral si el interesado, su representante o la persona que haya autorizado para oír y recibir notificaciones están presentes, o en el domicilio que el interesado haya señalado para tal efecto, en cuyo caso se observarán las reglas siguientes:
 
@@ -775,15 +775,15 @@ III. A todos los demás que los acuerdos y resoluciones así lo ordenen.
 
 Las autoridades siempre serán notificadas mediante oficio, en el que deberá exigirse firma de recibido. En caso de que el destinatario o la persona que reciba el oficio se niegue a firmar, el notificador asentará constancia de dicha circunstancia en la copia del oficio.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Los estrados son los lugares públicos y de fácil visibilidad, destinados en las oficinas del Instituto o del Tribunal Electoral, para que sean colocadas las copias de los escritos de los medios de impugnación, terceros interesados y coadyuvantes, así como de los autos, acuerdos y resoluciones que les recaigan, para su notificación y publicidad.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Exclusivamente en casos urgentes o extraordinarios y a juicio del Tribunal Electoral o del Magistrado instructor, las notificaciones que se ordenen podrán hacerse a través de telegrama o fax y surtirán sus efectos a partir de que se tenga constancia de su recepción o se acuse de recibido.
 
@@ -819,17 +819,17 @@ La acumulación se efectuará siguiendo el orden de recepción de los expediente
 
 Cuando se tramiten en un mismo expediente asuntos que por su propia naturaleza deban estudiarse y resolverse por separado, se acordará la separación correspondiente.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 La acumulación y separación de autos será decretada por el Pleno del Tribunal Electoral o por el Consejo General en su caso, de oficio o a petición de parte.
 
 #### Capítulo XII · Medidas de Apremio y Correcciones Disciplinarias
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 Para hacer cumplir las disposiciones de esta Ley, así como los acuerdos y resoluciones que se dicten, y para mantener el orden, respeto y consideración debidos a las autoridades electorales, el Magistrado instructor o el Magistrado Presidente del Tribunal Electoral podrán aplicar cualquiera de las medidas de apremio y correcciones disciplinarias siguientes:
 
@@ -849,9 +849,9 @@ IV. Auxilio de la fuerza pública.
 
 V. Arresto hasta por treinta y seis horas.
 
-*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE AGOSTO DE 2015*
-
 #### Capítulo XIII
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE AGOSTO DE 2015*
 
 ###### Artículo 75.
 
@@ -861,9 +861,9 @@ V. Arresto hasta por treinta y seis horas.
 
 ### TÍTULO PRIMERO · Recurso de Revisión
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El recurso de revisión procede contra los actos u omisiones de los consejos distritales y municipales, excepto en contra de los resultados de los cómputos y entrega de constancias de mayoría, así como contra actos del Presidente del Consejo General y Secretario Ejecutivo del Instituto.
 
@@ -875,9 +875,9 @@ El recurso de revisión deberá interponerse en un plazo de cuatro días contado
 
 El recurso de revisión será resuelto por el Consejo General, dentro de los quince días siguientes a su recepción.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 El recurso de revisión interpuesto dentro de los cinco días anteriores a la elección de que se trate, será turnado por los órganos electorales respectivos al Tribunal Electoral, para que sea resuelto junto con los juicios electorales con los que guarde relación.
 
@@ -889,9 +889,9 @@ El juicio electoral tiene por objeto garantizar la legalidad de los actos, acuer
 
 El juicio electoral será aplicable y procederá fuera y durante los procesos electorales locales ordinarios y extraordinarios, en los términos y formas que establece esta ley.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 80 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Juicio Electoral será procedente para impugnar los actos y resoluciones que restrinjan el derecho a ser votadas de las personas candidatas a juezas, jueces o magistradas, magistrados del Poder Judicial del Estado, del Tribunal de Justicia Administrativa o del Tribunal de Conciliación y Arbitraje, en el proceso electoral respectivo.
 
@@ -921,27 +921,27 @@ Cuando el juicio electoral se relacione con los resultados de los cómputos, el 
 
 Cuando el juicio electoral se circunscriba a las causas de nulidad, la finalidad de la resolución será la de declarar o no la nulidad de la elección en una o varias casillas para cada una de las elecciones y, en consecuencia, variar el acta de cómputo respectiva o revocar el otorgamiento de constancia de mayoría. En su caso, se efectuará la corrección de los cómputos cuando se alegue error aritmético.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 En los casos del artículo anterior, el Tribunal Electoral podrá modificar el acta de escrutinio y cómputo de la elección de que se trate.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Cuando por efecto de la acumulación de las resoluciones de distintos juicios electorales, se actualicen los supuestos de nulidad de elección de Gobernador, Diputados, Ayuntamientos o Presidencia de Comunidad, así como aquellos derivados de las personas juzgadoras del Poder Judicial del Estado, del Tribunal de Justicia Administrativa, del Tribunal de Conciliación y Arbitraje, previstos en esta Ley; el Tribunal Electoral de oficio o a petición de parte declarará lo conducente, aun cuando no se haya solicitado en ninguno de los juicios resueltos individualmente.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 En los casos de extrema urgencia, el Tribunal Electoral resolverá inmediatamente el juicio electoral, sin que se afecten las garantías de las partes.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Los juicios electorales relativos a los cómputos, entrega de constancia de mayoría, asignación de diputaciones y regidurías de representación proporcional y nulidades, así como los juicios que impacten en la integración y toma de posesión de las autoridades electas, deberán ser resueltos en su totalidad a más tardar el día 15 de julio del año de la elección.
 
@@ -949,17 +949,17 @@ Los juicios electorales relativos a los cómputos, entrega de constancia de mayo
 
 El Tribunal Electoral resolverá las impugnaciones relativas a personas juzgadoras del Poder Judicial del Estado, y de los Tribunales de Justicia Administrativa y de Conciliación y Arbitraje a más tardar el 15 de agosto del año de la elección.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 89 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para la tramitación, sustanciación y resolución del Juicio Electoral, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta Ley.
 
 (REVIVISCENCIA, 15 DE DICIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: )
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2020*
 
 El juicio de protección de los derechos político electorales (sic) la ciudadanía sólo procederá cuando la ciudadana o el ciudadano por sí mismo y en forma individual, o a través de sus representantes legales, haga valer presuntas violaciones a sus derechos de votar y de ser votado en las elecciones populares, de asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos y de afiliarse libre e individualmente a los partidos políticos; siempre y cuando se hubieren reunido los requisitos constitucionales y legales para el ejercicio de esos derechos.
 
@@ -971,9 +971,9 @@ Este juicio puede ser promovido por la asociación de ciudadanas y ciudadanos, a
 
 Asimismo, resultará procedente para impugnar los actos y resoluciones por quien, teniendo interés jurídico, considere que indebidamente se afecta su derecho para integrar las autoridades jurisdiccionales del Estado, así como la titularidad de los diversos cargos del Poder Judicial del Estado y de los Tribunales de Justicia Administrativa y de Conciliación y Arbitraje, electos por votación libre, directa y secreta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 91.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
 
 El juicio será promovido por la ciudadana o el ciudadano con interés legítimo, conforme a lo referido en los artículos 14 fracción I y 16 fracción II de esta Ley, en los casos siguientes:
 
@@ -1133,9 +1133,9 @@ c) Determinantes cuando la diferencia de la votación obtenida entre el primero 
 
 Para efectos de lo dispuesto en el inciso b) de la Base VI de la Constitución Política de los Estados Unidos Mexicanos, se presumirá que la cobertura informativa es indebida cuando, fuera de los supuestos establecidos en dicha Constitución y en las leyes electorales, tratándose de programación y de espacios informativos o noticiosos, sea evidente que, por su carácter reiterado y sistemático, se trata de una actividad publicitaria dirigida a influir en las preferencias electorales de los ciudadanos y no de un ejercicio periodístico.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### Artículo 99 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son causales de nulidad de la elección de personas juzgadoras del Poder Judicial del Estado, del Tribunal de Justicia Administrativa y del Tribunal de Conciliación y Arbitraje, adicionalmente a las aplicables previstas en la Constitución Local:
 
@@ -1155,9 +1155,9 @@ g) Se adquiera cobertura informativa o tiempos en radio y televisión, fuera de 
 
 Las causales de nulidad enunciadas deberán estar plenamente acreditadas y haber sido determinantes para el resultado de la elección.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Sólo podrá ser declarada nula la elección cuando las causas que se invoquen hayan sido plenamente acreditadas de manera objetiva y material. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
@@ -1165,19 +1165,19 @@ Sólo podrá ser declarada nula la elección cuando las causas que se invoquen h
 
 Bajo pena de nulidad de la elección a su favor, ningún Ministro de Culto Religioso podrá figurar como candidato a un puesto de elección popular.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2015*
 
 Es nula la elección cuando se hayan empleado elementos religiosos o cuando la candidatura hubiese sido objeto de propaganda a través de ministros de culto religioso o de agrupaciones o instituciones religiosas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2015*
-
 #### Capítulo IV · Del incidente de nuevo escrutinio y cómputo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE AGOSTO DE 2015*
 
 ###### Artículo 103.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
 El incidente de nuevo escrutinio y cómputo parcial o total en las elecciones realizadas en la Entidad, de que conozca el Tribunal Electoral, se realizará conforme a las siguientes reglas:
 
@@ -1231,17 +1231,17 @@ Para los efectos de las tres fracciones anteriores, el hecho de que algún repre
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 28 DE AGOSTO DE 2015*
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 104.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Cuando el magistrado ponente advierta sobre la petición de algún incidente de nuevo escrutinio y cómputo, dará aviso a los integrantes del Tribunal para sesionar y acordar sobre la procedencia del mismo. Dicho acuerdo deberá incluir las reglas y plazos del incidente.
 
 Cuando se apruebe el acuerdo que determina proceder al incidente de nuevo escrutinio y cómputo, se suspenderán los plazos para la substanciación del medio de impugnación que corresponda, hasta en tanto queden debidamente concluidos los recuentos.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 105.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El incidente de nuevo escrutinio y cómputo, se sujetará a las siguientes reglas:
 
@@ -1267,31 +1267,31 @@ X. Los funcionarios judiciales electorales entregarán, de manera inmediata a la
 
 Cumplidas las reglas de las fracciones anteriores, el Tribunal Electoral procederá a declarar el resultado en términos de ley.
 
-*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2015*
-
 ### TÍTULO QUINTO · DEL JUICIO DE CONFLICTOS O DIFERENCIAS LABORALES ENTRE EL TRIBUNAL ELECTORAL LOCAL Y EL INSTITUTO TLAXCALTECA DE ELECCIONES, CON SUS RESPECTIVOS SERVIDORES PÚBLICOS
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2015*
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2015*
 
 #### Capítulo Único · De las reglas especiales
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE AGOSTO DE 2015*
 
 ###### Artículo 106.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Los conflictos o diferencias laborales entre el Tribunal Electoral Local y del Instituto Tlaxcalteca de Elecciones y sus respectivos servidores públicos, serán resueltos por el propio Tribunal Electoral, de conformidad con las disposiciones del presente Título.
 
 Para la promoción, sustanciación y resolución de los juicios previstos en este Título, se considerarán hábiles, en cualquier tiempo, todos los días del año, con exclusión de los sábados, domingos y días de descanso obligatorio.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 107.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El servidor público del Instituto que hubiese sido sancionado o destituido de su cargo o que considere haber sido afectado en sus derechos y prestaciones laborales, podrá impugnar mediante demanda que presente directamente ante el Tribunal Electoral, dentro de los quince días hábiles siguientes al en que se le notifique o tenga conocimiento de la determinación del Instituto.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 108.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El escrito de demanda por el que se inconforme el servidor, deberá reunir los requisitos siguientes:
 
@@ -1307,15 +1307,15 @@ e) Ofrecer las pruebas en el escrito por el que se inconforme y acompañar las d
 
 f) Asentar la firma autógrafa del promovente.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 109.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Es requisito de procedibilidad del juicio, que el servidor involucrado haya agotado, en tiempo y forma, las instancias previas que en su caso, establezca la Ley Orgánica del Tribunal Electoral de Tlaxcala, la Ley General de Instituciones y Procedimientos Electorales, así como el respectivo Reglamento del Servicio Profesional de Carrera Jurisdiccional Electoral.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 110.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Las controversias laborales que surjan entre el Tribunal o el Instituto y sus correspondientes trabajadores serán resueltas de conformidad con las normas sustantivas y procesales previstas en la Ley Orgánica del Tribunal Electoral de Tlaxcala, la Ley de Instituciones y Procedimientos Electorales para el Estado de Tlaxcala, así como sus respectivos estatutos o reglamentos del servicio profesional.
 
@@ -1335,9 +1335,9 @@ f) Los Principios Generales de Derecho; y
 
 g) La Equidad.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 111.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Son partes en el procedimiento del juicio de relaciones laborales:
 
@@ -1345,33 +1345,33 @@ I. El actor, que será el servidor público electoral afectado por el acto o res
 
 II. El demandado que será el Tribunal o el Instituto, que actuará por conducto de su representante legal, según corresponda.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 112.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Presentado el escrito a que se refiere el artículo 107 de esta Ley, dentro de los tres días hábiles siguientes al de su admisión se correrá traslado con copia certificada de la demanda y sus anexos al Instituto o al Representante del Tribunal.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 113.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Instituto o el Representante (sic) Tribunal, deberán contestar dentro de los diez días hábiles siguientes al en que se le notifique la presentación del escrito del promovente.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 114.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Se celebrará una audiencia de mediación y conciliación, demanda y excepciones, admisión y desahogo de pruebas, alegatos, dentro de los quince días hábiles siguientes al en que se reciba la contestación del Instituto o del representante del Tribunal.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 115.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral en la audiencia a que se refiere el artículo anterior, determinará la admisión de las pruebas que estime pertinentes, ordenando el desahogo de las que lo requieran, desechando aquellas que sean contrarias al derecho o a la moral o que no tengan relación con la litis.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 116.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 De ofrecerse la prueba confesional, sólo será admitida si se trata de hechos propios controvertidos que no hayan sido reconocidos por el Instituto o el Tribunal y relacionados con la litis.
 
@@ -1379,35 +1379,35 @@ Su desahogo se hará vía oficio y para ello el oferente de la prueba deberá pr
 
 (REVIVISCENCIA, 15 DE DICIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: )
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 117.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El magistrado electoral podrá ordenar el desahogo de pruebas por exhorto, que dirigirá a la autoridad del lugar correspondiente para que en auxilio de las labores del Tribunal Electoral se sirva diligenciarlo.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 118.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 El Tribunal Electoral resolverá en forma definitiva e inatacable, dentro de los diez días hábiles siguientes a la celebración de la audiencia a que se refiere el artículo 114 de esta ley. En su caso, el Pleno del Tribunal podrá sesionar en privado si la índole del conflicto planteado así lo amerita.
 
 La sentencia se notificará a las partes personalmente o por correo certificado si señalaron domicilio, en caso contrario se hará por estrados.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 119.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Una vez notificada la sentencia, las partes dentro del término de tres días podrán solicitar al Tribunal Electoral la aclaración de la misma, para precisar o corregir algún punto. El Tribunal Electoral dentro de un plazo igual resolverá, pero por ningún motivo podrá modificar el sentido de la misma.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 120.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 En el caso de los juicios de relaciones laborales que se promuevan durante un proceso electoral, el Presidente del Tribunal adoptará las medidas que estime pertinentes, a fin de que se atienda prioritariamente la sustanciación y resolución de los medios de impugnación electoral previstos en las fracciones I, II y III del artículo 6 de esta Ley.
 
-*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
-
 ###### Artículo 121.
+
+*ADICIONADO, P.O. 28 DE AGOSTO DE 2015*
 
 Los efectos de la sentencia podrán ser en el sentido de confirmar, modificar o revocar el acto o resolución impugnados, decretando en su caso, el resarcimiento en los derechos laborales afectados. En el supuesto de que la sentencia ordene dejar sin efectos la destitución del servidor del Tribunal o del Instituto, éstos últimos podrán negarse a reinstalarlo pagando una indemnización equivalente a tres meses de salario, más doce días por cada año trabajado, por concepto de prima de antigüedad.
 

@@ -391,9 +391,9 @@ IV. Suspensión de la Licencia respectiva e inscripción en el Padrón, en su ca
 
 V. Cancelación de la licencia respectiva y de la inscripción en el Padrón.
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### Artículo 28.
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se impondrá multa de 150 a 15,000 veces el valor diario de la Unidad de Medida y Actualización a toda persona física o moral que se ostente como Asesor Inmobiliario y que realice operaciones inmobiliarias sin contar con Licencia expedida por la Secretaría, previo análisis particular y teniendo en cuenta las circunstancias contenidas en el artículo 30 de esta Ley.
 

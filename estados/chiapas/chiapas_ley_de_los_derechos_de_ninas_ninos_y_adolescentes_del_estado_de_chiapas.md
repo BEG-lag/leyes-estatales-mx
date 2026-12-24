@@ -303,13 +303,13 @@ XXII. Derecho a la Integridad Emocional.
 
 (SE ADICIONA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025) El Estado y sus municipios, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias para garantizar estos derechos a todas las niñas, niños y adolescentes sin discriminación de ningún tipo o condición, a través de la ejecución de las acciones coordinadas que para tal efecto se establezcan en los Programas Estatal y Municipales, respectivamente.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 #### CAPÍTULO SEGUNDO · DEL DERECHO A LA VIDA, A LA PAZ, A LA SUPERVIVENCIA Y AL DESARROLLO
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 ###### Artículo 16.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Las niñas, niños y adolescentes tienen derecho a que se les preserve la vida, a la paz, la supervivencia y al desarrollo.
 
@@ -319,9 +319,9 @@ Las autoridades e instituciones estatales y municipales, en el ámbito de sus re
 
 Las niñas, niños y adolescentes deberán disfrutar de una vida plena y digna en igualdad de condiciones a fin de garantizar su seguridad y desarrollo integral.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 18.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Las niñas, niños y adolescentes tienen el derecho a la paz, a no ser privados de la vida bajo ninguna circunstancia, ni ser utilizados en conflictos armados o violentos, ni ser instrumento para la comisión de un delito u objeto del mismo.
 
@@ -383,15 +383,15 @@ En los casos en que niñas, niños o adolescentes cumplan con los requisitos par
 
 Para efectos del reconocimiento de maternidad y paternidad de niñas, niños y adolescentes, y los derechos y obligaciones derivados de la filiación y parentesco, se estará a la legislación civil aplicable. Ante la negativa injustificada de practicarse la prueba pericial de paternidad o maternidad, la autoridad competente presumirá que es el padre o la madre respectivamente.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 #### CAPÍTULO QUINTO · DEL DERECHO A VIVIR EN FAMILIA Y A LA PROTECCIÓN DE VÍNCULO MATERNO FILIAL
-
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 279 2ª. SECCIÓN DE FECHA 01 DE FEBRERO DE 2017*
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 ###### Artículo 24.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 279 2ª. SECCIÓN DE FECHA 01 DE FEBRERO DE 2017*
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Las niñas, niños y adolescentes tienen derecho a vivir en familia y a la protección de vínculo materno filial. La falta de recursos no podrá considerarse motivo suficiente para separarlos de su Familia de origen o de los familiares con los que conviva, ni causa para la pérdida de la patria potestad. Estas condiciones imputables directas exclusivamente a la pobreza económica y material no constituirán la única justificación para separar a niñas, niños o adolescentes del cuidado de sus progenitores, sino que deberán considerarse como un indicio de la necesidad de proporcionar a la familia el apoyo apropiado.
 
@@ -405,15 +405,15 @@ Para ello, el Código de Procedimientos Civiles para el Estado de Chiapas establ
 
 Los casos en que las personas que ejerzan la patria potestad, por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia, tengan dificultades para atender a niñas, niños y adolescentes de manera permanente, no serán considerados como supuestos de exposición o estado de abandono, siempre que los mantengan al cuidado de otras personas, libres de violencia y provean su subsistencia.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 27.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 En los casos de ausencia de aquellas personas que se encargan de la tutela, guarda y custodia de niñas, niños y adolescentes que se encuentren separados de sus progenitores en los supuestos señalados en el párrafo anterior, será la Procuraduría de Protección Municipal correspondiente, en coordinación con la Procuraduría de Protección Estatal, las que realizarán las acciones necesarias para evitar que los mismos se encuentren en una situación de abandono, asimismo velará por que se preserve su integridad y se garanticen sus derechos.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 28.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Las autoridades estatales y municipales en el ámbito de sus respectivas competencias, están obligadas a establecer políticas de fortalecimiento familiar para evitar la separación de niñas, niños y adolescentes de quienes ejerzan la patria potestad, tutela o guarda y custodia, y en su caso, sean atendidas a través de las medidas necesarias para garantizar sus derechos que dispone la presente Ley y demás normativa aplicable.
 
@@ -425,9 +425,9 @@ Es un derecho de las niñas, niños y adolescentes cuyas familias estén separad
 
 Las niñas, niños y adolescentes tienen derecho a convivir con sus familiares cuando éstos se encuentren privados de su libertad. Las autoridades competentes en materia jurisdiccional y penitenciaria deberán garantizar este derecho y establecer las condiciones necesarias para que esta convivencia se realice en un espacio y forma adecuada, conforme a las disposiciones aplicables. Este derecho sólo podrá ser restringido por resolución del órgano jurisdiccional competente, siempre y cuando no sea contrario a su interés superior.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 31.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, establecerán las normas y los mecanismos necesarios para facilitar la localización y reunificación de la familia de niñas, niños y adolescentes, cuando hayan sido privados de ella, así como el restablecimiento del vínculo materno filial, siempre y cuando no sea contrario a su interés superior.
 
@@ -453,9 +453,9 @@ Cuando las autoridades estatales y municipales tengan conocimiento de casos de n
 
 Las autoridades estatales y municipales, coadyuvarán de manera coordinada de acuerdo a sus respectivas competencias en la localización de una niña, niño o adolescente que haya sido trasladado o retenido ilícitamente en territorio chiapaneco, o trasladado legalmente pero retenido ilícitamente, a través de programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños y en la sustanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata, cuando la misma resulte procedente conforme a los tratados internacionales en materia de sustracción de niñas, niños y adolescentes, garantizando en todo momento su integridad física y psicológica, y preservando cada uno de sus derechos.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 37.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Cuando una niña, niño o adolescente se encuentre privado de su familia o hayan sido separado de su familia de origen por resolución judicial, tendrá derecho a recibir la protección del Estado y los municipios, por conducto de las instancias competentes, quienes de manera coordinada deberán otorgar medidas especiales de protección a niñas, niños y adolescentes, a fin de garantizar en todo momento el goce pleno de sus derechos.
 
@@ -565,17 +565,17 @@ Las autoridades estatales y municipales en el ámbito de sus respectivas compete
 
 Las Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 49.
 
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
+
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, así como a quienes los tengan bajo su atención y cuidado, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas, las cuales, serán definidas en los Programas Estatal y municipales, respectivamente.
+
+###### Artículo 50.
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
-###### Artículo 50.
 
 De conformidad con lo establecido por la Ley general, la edad mínima para contraer matrimonio en el Estado de Chiapas, será de 18 años:
 
@@ -1179,9 +1179,9 @@ El Estado implementará de manera paulatina la infraestructura necesaria en aque
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias están obligadas a proporcionar asistencia médica, psicológica y atención preventiva integrada a la salud, así como un traductor o intérprete en caso de ser necesario, asesoría jurídica y orientación social a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes o personas que los tengan bajo su responsabilidad, en cuanto a las obligaciones que establecen esta Ley y demás disposiciones aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 111.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 Quienes ejercen la patria potestad, tutela o guarda y custodia, así como de las demás personas que por razón de sus funciones o actividades tengan bajo su cuidado niñas, niños o adolescentes, en proporción a su responsabilidad y, cuando sean instituciones públicas, conforme a su ámbito de competencia, tendrán las obligaciones siguientes:
 
@@ -1765,9 +1765,9 @@ III. Se tomará en consideración el grado de parentesco; la relación de afinid
 
 IV. Se procurará no separar a hermanas y hermanos, pero si hubiere necesidad de ello, considerando el interés superior del niño, niña o adolescente, y una vez descartadas todas las posibilidades de permanecer juntos en otra modalidad de cuidado alternativo a largo plazo, se establecerán medidas para que mantengan vínculos de convivencia, contacto y comunicación permanente. Para lo anterior, se podrá escuchar la opinión de todas las hermanas y hermanos, de acuerdo con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 073 DE FECHA 26 DE NOVIEMBRE DEL 2025*
-
 ###### Artículo 140.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 073 DE FECHA 26 DE NOVIEMBRE DEL 2025*
 
 La Procuraduría de Protección Estatal deberá dar seguimiento a la convivencia entre niñas, niños o adolescentes y una familia de acogida pre- adoptiva autorizada por el Consejo Técnico de Adopciones, con el fin de prevenir o superar las dificultades que se puedan presentar.
 
@@ -1843,15 +1843,15 @@ Para la revocación de las autorizaciones e inhabilitación a que se refiere est
 
 Cualquier persona podrá presentar una queja ante el Sistema DIF -Estatal si considera que se actualizan los supuestos previstos en el primer párrafo de este artículo.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
-
 ### Título Sexto · DE LA EVALUACIÓN DE LA POLÍTICA DE DESARROLLO SOCIAL EN EL ESTADO.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
 
 #### CAPÍTULO ÚNICO · GENERALIDADES
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
-
 ###### Artículo 146.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
 
 Corresponderá a la instancia normativa competente, la evaluación de las políticas de desarrollo social vinculadas con la protección de los derechos de niñas, niños y adolescentes, en términos de lo establecido en la presente Ley y demás disposiciones legales aplicables.
 
@@ -1859,9 +1859,9 @@ Corresponderá a la instancia normativa competente, la evaluación de las polít
 
 La evaluación consistirá en revisar periódicamente el cumplimiento de esta Ley y del Programa Estatal y metas y acciones en materia de derechos de niñas, niños y adolescentes.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
-
 ###### Artículo 148.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017*
 
 De acuerdo con los resultados de las evaluaciones, la instancia normativa competente, emitirá las sugerencias, opiniones y recomendaciones que en su caso considere pertinentes al Sistema Estatal y Sistema Nacional de Protección Integral.
 
@@ -1869,9 +1869,9 @@ De acuerdo con los resultados de las evaluaciones, la instancia normativa compet
 
 Los resultados de las evaluaciones serán entregados al Titular del Poder Ejecutivo del Estado de forma anual, preferentemente en el mes de enero.
 
-(SE DEROGA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017)
-
 ###### Artículo 150.
+
+(SE DEROGA MEDIANTE P. O. NÚM 292 2ª. SECCIÓN DE FECHA 26 DE ABRIL DE 2017)
 
 Se Deroga.
 
@@ -1883,9 +1883,9 @@ Se Deroga.
 
 Para asegurar una adecuada protección de los derechos de niñas, niños y adolescentes en el Estado de Chiapas, se crea el Sistema Estatal de Protección Integral de los Derechos de Niñas, Niños y Adolescentes como instancia encargada de establecer instrumentos, políticas, procedimientos, servicios y acciones de protección de los derechos de niñas, niños y adolescentes.
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 152.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 El Sistema Estatal de Protección Integral, estará conformado por las personas titulares de los Entes Públicos siguientes:
 
@@ -2017,9 +2017,9 @@ El Sistema Estatal de Protección Integral se coordinará con el Sistema Naciona
 
 #### CAPÍTULO SEGUNDO · DE LA SECRETARÍA EJECUTIVA
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
-
 ###### Artículo 159.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
 La coordinación operativa del Sistema Estatal de Protección Integral, estará a cargo de la Secretaría Ejecutiva, que será un órgano administrativo de la Secretaría General de Gobierno y Mediación, la cual se implementará y constituirá como el máximo órgano de autoridad del propio Sistema.
 
@@ -2113,15 +2113,15 @@ El Programa Estatal y los Programas Municipales, deberán incluir mecanismos tra
 
 Los Sistemas Estatal y Municipales de Protección Integral, contarán con órganos consultivos de apoyo, en los que participarán las autoridades competentes y representantes de los sectores social y privado, para la implementación y aplicación de los Programas correspondiente.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ### TÍTULO DÉCIMO · DE LAS MEDIDAS DE PROTECCIÓN A FAVOR DE NIÑAS, NIÑOS Y ADOLESCENTES
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 #### CAPÍTULO I · GENERALIDADES
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 168.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas de protección, son disposiciones dictadas por autoridad competente, con el objeto de suspender los efectos de acciones u omisiones de autoridades o particulares que vulneren los derechos de niñas, niños o adolescentes, a fin de proteger y garantizar los derechos de éstos.
 
@@ -2135,29 +2135,29 @@ III. Medidas Urgentes de Protección Especial.
 
 Dichas medidas están enfocadas a colocar a niñas, niños y adolescentes en una situación en la que todos sus derechos estén garantizados para que accedan a tantos servicios del Estado, como sea necesario para lograr la restitución de sus derechos.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 169.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Son autoridades competentes para ordenar las medidas de protección enunciadas en este título, el Ministerio Público, la autoridad jurisdiccional, la Procuraduría de Protección Estatal y los titulares de las Procuradurías de Protección Municipales.
 
 La Procuraduría de Protección Estatal, podrá ordenar o solicitar las medidas de protección de restitución, medidas de protección especial y medidas urgentes de protección especial, en todo el Estado. Las personas que funjan como titulares de las Procuradurías Municipales están obligadas a ordenar o solicitar cualquier tipo de medidas de protección dentro de la demarcación territorial donde ejerzan sus funciones.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 170.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las autoridades competentes, deberán llevar el registro de las órdenes de medidas de protección solicitadas, decretadas, en trámite y concluidas, e informar a la Procuraduría de Protección Estatal para integrar el Registro Estatal de Órdenes de Protección, en términos del respectivo reglamento.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 171.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las niñas, niños y adolescentes tienen derecho a ser informados sobre el estado y probable curso de su situación legal y social cuando se dicte alguna de las medidas de protección previstas en el presente Título, mediante un lenguaje claro y acorde a su edad y nivel de desarrollo evolutivo, cognoscitivo y madurez.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 172.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas de protección concluirán:
 
@@ -2173,19 +2173,19 @@ La autoridad que emitió la medida de protección, en términos del presente art
 
 Lo anterior sin perjuicio que de existir la necesidad de una nueva medida de protección, podrá solicitarse o dictarse, bajo el interés superior de la infancia.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 #### CAPÍTULO II · DE LAS MEDIDAS DE PROTECCIÓN DE RESTITUCIÓN
 
 (SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 ###### Artículo 173.
 
-Las medidas de protección de restitución son las disposiciones dictadas por las Procuradurías de Protección Estatal o Procuradurías de Protección Municipales, de carácter administrativo, dirigidas a organismos federales, estatales y municipales, públicos, privados y sociales, y particulares, según corresponda, para intervenir en el ámbito de su competencia, al cumplimiento de los planes de restitución de derechos de niñas, niños y adolescentes. Estas medidas no deben afectar a las medidas de protección especial o urgentes de protección especial que se soliciten o emitan, con la finalidad de prevenir o sustraer a la niña, niño o adolescente del riesgo, amenaza o afectación de cualquiera de sus derechos.
-
 (SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
+Las medidas de protección de restitución son las disposiciones dictadas por las Procuradurías de Protección Estatal o Procuradurías de Protección Municipales, de carácter administrativo, dirigidas a organismos federales, estatales y municipales, públicos, privados y sociales, y particulares, según corresponda, para intervenir en el ámbito de su competencia, al cumplimiento de los planes de restitución de derechos de niñas, niños y adolescentes. Estas medidas no deben afectar a las medidas de protección especial o urgentes de protección especial que se soliciten o emitan, con la finalidad de prevenir o sustraer a la niña, niño o adolescente del riesgo, amenaza o afectación de cualquiera de sus derechos.
+
 ###### Artículo 174.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas de protección de restitución pueden consistir en:
 
@@ -2201,13 +2201,13 @@ V. La reintegración de la niña, niño o adolescente a su núcleo familiar, cua
 
 VI. Las demás que resulten necesarias para salvaguardar los derechos de las niñas, niños y adolescentes.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 #### CAPÍTULO III · DE LAS MEDIDAS DE PROTECCIÓN ESPECIALES
 
 (SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 ###### Artículo 175.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas de protección especiales son disposiciones ordenadas para proteger y garantizar los derechos de niñas, niños y adolescentes cuando se detecten actos u omisiones que vulneran sus derechos y que no actualicen hechos considerados como delitos, y es necesario para su eficacia, transgredir derechos de terceros. Estas medidas no deben afectar a las medidas urgentes de protección especial, y pueden consistir en:
 
@@ -2221,9 +2221,9 @@ IV. La inclusión de quienes ejerzan la patria potestad, tutela o guarda y custo
 
 V. Las demás que resulten necesarias para salvaguardar los derechos de las niñas, niños y adolescentes, que no actualicen hechos considerados como delitos, y sea necesario para su eficacia, transgredir derechos de terceros.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 176.
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 La Procuraduría de Protección Estatal o en su caso, las Procuradurías de Protección Municipales, ordenarán las medidas de protección especial, previstas en el artículo anterior, cuando tengan la sospecha fundada de la violación de los derechos de niñas, niños y adolescentes, debiendo hacer del conocimiento del órgano jurisdiccional competente sobre las mismas, en el término de tres días hábiles a partir de haber ejecutado la medida de protección especial correspondiente, para su ratificación, modificación o cancelación.
 
@@ -2241,9 +2241,9 @@ Dentro de los tres días hábiles siguientes a partir de la recepción de la sol
 
 En caso de que la autoridad jurisdiccional determine cancelar la medida de protección especial, la Procuraduría de Protección Estatal o las Procuradurías de Protección Municipales, dejarán sin efecto la medida una vez que le sea notificada la determinación, y realizarán las acciones que correspondan para que las cosas vuelvan al estado en que se encontraban antes de la aplicación de la medida de protección especial.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 177.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas de protección especial pueden ser solicitadas por escrito, en forma verbal o por cualquier otro medio de comunicación que sea eficaz, a la Procuraduría de Protección Estatal o las Procuradurías de Protección Municipales, según sea el caso, por:
 
@@ -2251,9 +2251,9 @@ I. La niña, niño o adolescente que sufra de alguna afectación a sus derechos.
 
 II. Cualquier persona, institución pública o privada que tenga conocimiento de una situación de riesgo, amenaza o afectación de derechos de niñas, niños o adolescentes.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 178.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 La solicitud de medidas de protección especial, deberán cumplir con los requisitos siguientes:
 
@@ -2265,21 +2265,21 @@ III. Lugar donde ocurren los hechos de vulneración.
 
 La Procuraduría de Protección Estatal o las Procuradurías de Protección Municipales, según sea el caso, una vez recibida la solicitud de la medida especial de protección, en términos del artículo anterior, deberán realizar la acciones tendentes para detectar la posible vulneración de los derechos de la niña, niño o adolescente, y cuando corresponda, emitirá o solicitará la medida de protección especial, en un plazo no mayor a quince días hábiles a partir de recibida la solicitud.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 #### CAPÍTULO IV · DE LAS MEDIDAS URGENTES DE PROTECCIÓN ESPECIAL
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 ###### Artículo 179.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas urgentes de protección especial son disposiciones que el Ministerio Público, ordenará de oficio o a petición de parte, para proteger, garantizar y resguardar los derechos de niñas, niños y adolescentes cuando exista riesgo inminente contra la vida, la libertad, integridad de éstos o circunstancias de hecho que puedan constituir delitos de conformidad con las leyes penales.
 
 Las medidas urgentes de protección especial que la autoridad determine, serán vinculantes para todas las autoridades estatales y municipales, y deberán darle cumplimiento inmediatamente después de recibir la orden respectiva, en el ámbito de su competencia.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 180.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las medidas urgentes de protección especial pueden ser solicitadas por escrito, en forma verbal o por cualquier otro medio de comunicación que sea eficaz por:
 
@@ -2289,9 +2289,9 @@ II. La Procuraduría de Protección Estatal, o las Procuradurías de Protección
 
 III. Cualquier persona, institución pública o privada que tenga conocimiento de una situación de riesgo, amenaza o afectación de la vida, la libertad, integridad de niñas, niños o adolescentes.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 181.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Cuando se solicite la imposición de medidas urgentes de protección especial, se deberá manifestar los hechos y argumentos que justifiquen las mismas. Son medidas urgentes de protección especial, en relación con niñas, niños y adolescentes, además de las establecidas en el Código Nacional de Procedimientos Penales, las siguientes:
 
@@ -2305,9 +2305,9 @@ IV. La orden de tratamiento médico, psicológico o psiquiátrico de la niña, n
 
 V. Las demás que resulten necesarias para salvaguardar los derechos de las niñas, niños y adolescentes cuando exista riesgo inminente contra la vida, la libertad, integridad de éstos o circunstancias de hecho que puedan constituir delitos de conformidad con las leyes penales.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 182.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 La Procuraduría de Protección Estatal y los titulares de las Procuradurías de Protección Municipales, podrán ordenar mediante determinación administrativa, fundando y motivando, las medidas urgentes de protección especial que deberán cumplirse de inmediato con auxilio de las instituciones de seguridad pública competente, cuando no exista Ministerio Público o cuando se encuentre ausente del territorio de su adscripción, dando aviso de inmediato al ministerio público más cercano.
 
@@ -2315,31 +2315,31 @@ El Ministerio Público, y en su caso la Procuraduría de Protección Estatal o l
 
 En caso de incumplimiento de las medidas urgentes de protección especial, la Procuraduría de Protección Estatal o las Procuradurías de Protección Municipales podrán solicitar la imposición de las medidas de apremio correspondientes a la autoridad competente.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 183.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 En caso de que la autoridad jurisdiccional determine cancelar la medida urgente de protección especial decretada por el Ministerio Público, y en su caso por la Procuraduría de Protección Estatal o las Procuradurías de Protección Municipales, éste la dejará sin efecto una vez que le sea notificada la determinación y ordenará a la autoridad encargada de ejecutarla que las cosas vuelvan al estado en que se encontraban antes de la aplicación de la medida.
 
 En los demás casos, se estará a lo que determine la autoridad jurisdiccional en la resolución respectiva.
 
-(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ### TÍTULO DÉCIMO PRIMERO · DE LAS INFRACCIONES ADMINISTRATIVAS
+
+(SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 #### CAPÍTULO ÚNICO · DE LAS INFRACCIONES Y SANCIONES ADMINISTRATIVAS
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 184.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Los servidores públicos, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas que, en el ejercicio de sus funciones o actividades o con motivo de ellas, indebidamente impidan el ejercicio de algún derecho o nieguen la prestación del servicio al que están obligados, a las niñas, niños o adolescentes, serán sujetos a las sanciones administrativas y demás que resulten aplicables, en términos de las disposiciones correspondientes.
 
 No se considerarán como negación al ejercicio de un derecho, las molestias que sean consecuencia de sanciones legales, que sean inherentes o incidentales a éstas o derivadas de un acto legítimo de autoridad.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 185.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Se consideran infracciones a la presente Ley:
 
@@ -2351,9 +2351,9 @@ III. Respecto de profesionales en trabajo social o psicología que intervengan e
 
 IV. Las demás contravenciones a lo dispuesto en la presente Ley.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 186.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 A quienes incurran en las infracciones previstas en las fracciones I, II y III del artículo anterior, se sancionará con:
 
@@ -2379,9 +2379,9 @@ b) Al inicio del segundo o ulterior procedimiento exista resolución previa que 
 
 c) Que entre el inicio del procedimiento y la resolución que haya causado estado no hayan transcurrido más de diez años.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 187.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Para la determinación de la sanción, las autoridades competentes deberán considerar:
 
@@ -2395,9 +2395,9 @@ IV. La condición económica del infractor.
 
 V. La reincidencia del infractor.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 188.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Las sanciones previstas en esta Ley se aplicarán por las siguientes autoridades:
 
@@ -2407,15 +2407,15 @@ II. Tratándose de servidores públicos, así como empleados o trabajadores de e
 
 III. El Sistema DIF- Chiapas, en los casos de la fracción III del artículo 185 de esta Ley.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 189.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Contra las sanciones que las autoridades estatales o municipales impongan en cumplimiento de esta Ley, se podrá interponer el recurso de revisión previsto en la Ley de Procedimientos Administrativos para el Estado de Chiapas.
 
-(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
-
 ###### Artículo 190.
+
+(SE ADICIONA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
 Para los efectos de este Título, a falta de disposición expresa y en lo que no contravenga a esta Ley, se aplicará supletoriamente la Ley de Procedimientos Administrativos para el Estado de Chiapas.
 

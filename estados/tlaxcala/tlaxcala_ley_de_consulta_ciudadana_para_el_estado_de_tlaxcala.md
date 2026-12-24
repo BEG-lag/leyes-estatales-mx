@@ -19,21 +19,21 @@ congress_last_reform: '2023-10-03'
 
 #### Capítulo I · Generalidades
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Las disposiciones de esta ley son de orden público e interés social, y tienen por objeto reglamentar los procesos de participación y consulta ciudadana en el Estado de Tlaxcala y sus municipios.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Para los efectos de esta Ley se entiende por participación y consulta ciudadana el proceso por el cual los órganos de gobierno requieren la opinión y participación de los ciudadanos, por medio de los mecanismos que esta ley establece, con la finalidad de sustentar socialmente la toma de decisiones en materia de formación de leyes y de políticas públicas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 Los procesos de participación y consulta ciudadana se realizarán conforme a los mecanismos específicos siguientes:
 
@@ -51,9 +51,9 @@ V. Voz Ciudadana en el Cabildo.
 
 En todas sus modalidades, los procesos de participación y consulta ciudadana podrán celebrarse por medios electrónicos, presenciales o bajo ambas modalidades, garantizando el derecho de las y los ciudadanos.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 La interpretación de esta ley se hará conforme a los criterios gramatical, sistemático y funcional, atendiendo a la interpretación jurídica de la norma, y en todo lo no previsto por ésta, se aplicarán supletoriamente las disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Tlaxcala, la Ley de Medios de Impugnación en Materia Electoral para el Estado de Tlaxcala, la Ley Orgánica del Poder Legislativo del Estado de Tlaxcala, el Reglamento Interior de éste, la Ley Municipal del Estado de Tlaxcala, y los principios generales del derecho.
 
@@ -83,9 +83,9 @@ En la realización de los procesos de consulta ciudadana, los actos de la Comisi
 
 El Instituto deberá emitir los lineamientos específicos para la realización de los procesos de consulta ciudadana por medios electrónicos, estableciendo en ellos los mecanismos específicos por medio de los que se garanticen los derechos establecidos en la presente Ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 El ejercicio del derecho de consulta ciudadana, corresponde exclusivamente a los ciudadanos que reúnan los requisitos siguientes:
 
@@ -109,9 +109,9 @@ Los órganos de gobierno, deberán prestar al Instituto, el apoyo y auxilio nece
 
 #### Capítulo II · Órganos Competentes en Materia de Consulta Ciudadana
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 El Instituto tendrá a su cargo la responsabilidad de declarar la procedencia o improcedencia de someter determinado asunto a la opinión de la ciudadanía en los términos precisados por este ordenamiento.
 
@@ -153,9 +153,9 @@ III. Garantizar que la participación del ciudadano sea libre e informada.
 
 #### Capítulo III · Comisión de Consulta Ciudadana
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 En los procesos de referéndum y plebiscito, el órgano superior de decisión es la Comisión en los términos previstos en esta ley.
 
@@ -209,9 +209,9 @@ VI. Enviar los paquetes y el resultado del cómputo municipal a la Comisión, y
 
 VII. Las demás que le confieran esta ley y las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 Las mesas receptoras se integrarán por un presidente, un secretario y un escrutador y sus respectivos suplentes, y su designación se sujetará a las siguientes normas:
 
@@ -249,9 +249,9 @@ III. Toda iniciativa deberá contener el proyecto de decreto de la ley o del ord
 
 Una vez presentada la iniciativa, sus suscriptores no podrán retirarla de su estudio.
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 En el caso de iniciativas presentadas al Congreso, a éstas se les dará el trámite que la Ley Orgánica del Poder Legislativo del Estado determine o las normas que de ella se deriven.
 
@@ -263,9 +263,9 @@ En caso de que el dictamen sea desfavorable y no sea aprobada o declare improced
 
 Si los promoventes de la iniciativa no aprobada o declarada como improcedente, actuasen mediante presión o violencia, no se admitirá una nueva iniciativa que sea respaldada por cualquiera de los mismos promoventes.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 La Secretaría Parlamentaria o la Secretaría del Ayuntamiento que corresponda, verificará que la firma de los promoventes corresponda con la de su credencial para votar.
 
@@ -559,9 +559,9 @@ La resolución a la que llegue el Cabildo, será comunicada por escrito al inter
 
 #### Capítulo I · Inicio del Procedimiento
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 El referéndum legislativo, municipal y constitucional, deberá solicitarse dentro de los plazos que establece el artículo 29 apartado A inciso b) de la Constitución Local.
 
@@ -761,9 +761,9 @@ Los centros municipales realizarán el acopio de los paquetes y expedientes de l
 
 En el supuesto de que algún paquete no sea entregado al Centro Municipal, se levantará un acta administrativa en la que se harán constar las razones por las que no se entregó.
 
-*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PARRAFO, P.O. 12 DE MAYO DE 2009*
 
 Los centros municipales, el miércoles siguiente al día de la jornada de votación, realizarán el cómputo municipal, el que una vez concluido, remitirán con los expedientes y paquetes de consulta a la Comisión.
 
@@ -819,15 +819,15 @@ Dicho recurso será interpuesto ante el Secretario General del Instituto, mismo 
 
 Una vez fenecido el término a que hace referencia el párrafo anterior, el Secretario General del Instituto, dará parte del proyecto de dictamen a la Comisión para que en un término de tres días hábiles lo conozca y resuelva lo correspondiente.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 El recurso de revisión se interpondrá en contra de las resoluciones recaídas a los recursos de revocación y en contra de violaciones ocurridas durante la jornada de votación y contra el acuerdo de validación de resultados que emita la Comisión. Este recurso de revisión se interpondrá ante la Sala Electoral.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2009*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2009*
 
 El recurso de revisión se presentará ante la Comisión, dentro de los cuatro días hábiles siguientes de la emisión del acto reclamado, y será resuelto por la Sala Electoral sujetándose a las reglas generales, a las de nulidad y del procedimiento de juicio electoral, previstas en la Ley de Medios de Impugnación en Materia Electoral para el Estado de Tlaxcala, en lo que sea aplicable y no se oponga a lo establecido por esta ley.
 

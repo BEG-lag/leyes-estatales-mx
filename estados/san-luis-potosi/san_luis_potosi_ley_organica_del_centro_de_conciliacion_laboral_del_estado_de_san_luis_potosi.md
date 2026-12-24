@@ -355,15 +355,15 @@ II. Realizará sus actividades de acuerdo a reglas y bases que les permitan cump
 
 III. Examinará y evaluará los sistemas, mecanismos y procedimientos de control; efectuará revisiones y auditorías; vigilará que el manejo y aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentará a la persona titular de la Dirección General, a la Junta de Gobierno y a las demás instancias internas de decisión, los informes resultantes de las auditorías, exámenes y evaluaciones realizados.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 21 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
 
 El Órgano Interno de Control contará con las autoridades, investigadora, y substanciadora, correspondiendo a la primera, la investigación de faltas administrativas; y a la segunda, dirigir y conducir el procedimiento de responsabilidades administrativas desde la admisión del Informe de presunta responsabilidad administrativa, y hasta la conclusión de la audiencia inicial, en los términos que establece la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 21 TER.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 05 DE JUNIO DE 2025*
 
 Para la designación de las autoridades, investigadora, y substanciadora, se estará a lo dispuesto en el artículo 18 fracción VIII de la presente Ley.
 

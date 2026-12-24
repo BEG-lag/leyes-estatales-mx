@@ -141,9 +141,9 @@ XXVII. Uso industrial: la utilización de agua en fábricas o empresas que reali
 
 XXVIII. Usuario: la persona, física o moral que utilice los servicios públicos.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTICULO 3o-A.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2022*
 
 En la determinación y aplicación de la política hídrica estatal se atenderá, enunciativamente, a las siguientes directrices y principios fundamentales:
 
@@ -177,9 +177,9 @@ Asimismo, se fomentará la instalación de sistemas para la captación y reutili
 
 IX. La política hídrica estatal deberá garantizar la seguridad hídrica, entendida esta como la capacidad institucional y de la ciudadanía para salvaguardar el acceso sostenible a cantidades adecuadas y de calidad aceptable del agua para sostener los medios de vida y garantizar el desarrollo económico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JULIO DE 2024*
-
 ###### ARTICULO 3o B.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JULIO DE 2024*
 
 Es facultad de la persona Titular del Poder Ejecutivo del estado, expedir el Plan Hídrico para el estado de Aguascalientes, como instrumento rector en el tratamiento y atención de la problemática del suministro de agua en nuestra Entidad Federativa.
 
@@ -191,9 +191,9 @@ Para lo cual, será competencia del Instituto, elaborar, modificar y actualizar 
 
 En las dependencias y organismos de los tres Poderes así como en los órganos constitucionales autónomos del Estado, se llevará a cabo una campaña permanente de uso racional del agua, los cuales permitirán a la población en general de acuerdo a su rango de edad conocer medidas específicas para el ahorro y evitar el desperdicio del recurso hídrico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JULIO DE 2024*
-
 ###### ARTICULO 3o C.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JULIO DE 2024*
 
 El Plan Hídrico para el Estado de Aguascalientes tendrá por objeto establecer los criterios para la aplicación de las políticas públicas que permitan la detección de problemas en materia de agua, así como su atención eficaz; el cual se integrará por lo menos con los siguientes apartados:
 
@@ -213,25 +213,25 @@ III. Diagnóstico vigente de las condiciones del agua en el Estado, detectando l
 
 IV. Análisis y prospección de los esfuerzos para atender este tema.
 
-*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ### TITULO SEGUNDO · DEL INSTITUTO DEL AGUA DEL ESTADO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE NOVIEMBRE DE 2019*
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE NOVIEMBRE DE 2019*
 
 #### CAPITULO UNICO
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE NOVIEMBRE DE 2019*
 
 ###### ARTICULO 4o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Instituto del Agua del Estado es un organismo público descentralizado del Gobierno del Estado, con personalidad jurídica y patrimonio propios, con domicilio en el Estado de Aguascalientes. Gozará de autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objetivos, fines y metas, relacionadas con la política pública en materia de agua.
 
 El Instituto será el encargado del cumplimiento de los objetivos y fines de la política pública para la explotación, uso, aprovechamiento, preservación, recarga, distribución, tratamiento, saneamiento, ultrafiltración, reúso y disposición intermedia y final del agua de competencia del Estado de Aguascalientes, de los servicios públicos que éste haya asumido mediante acuerdos o convenios de colaboración con el Gobierno Federal y con los gobiernos municipales y, de las demás acciones que contribuyan a logro de los mismos.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 5o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Instituto del Agua del Estado dirigirá sus políticas, programas, servicios y acciones, observando los principios rectores, planes y programas sobre los que se desarrolla la Administración Pública Estatal, garantizando en todo momento la protección de los derechos humanos, de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
@@ -307,9 +307,9 @@ XXXI. Fomentar la implementación de mecanismos de captación de agua pluvial, t
 
 XXXII. Las demás que le atribuyan las normas jurídicas aplicables.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 6o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El patrimonio del Instituto estará constituido por:
 
@@ -327,9 +327,9 @@ VI. Los bienes adquiridos por compra, permuta, expropiación, donación, herenci
 
 VII. Los demás bienes y derechos reales o personales cuantificables en dinero obtenidos por cualquier título legal.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 7o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 Para el cumplimiento de su objeto y funcionamiento, el Instituto contará, al menos, con los siguientes órganos y unidades:
 
@@ -359,9 +359,9 @@ IV. Órgano Auxiliar:
 
 a) Consejo Estatal para la Atención de la Problemática del Agua.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 8o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Consejo Directivo será el Órgano de Gobierno del Instituto y se integrará por los siguientes miembros:
 
@@ -429,9 +429,9 @@ El Consejo Directivo contará con un Secretario Técnico, quien deberá ser el D
 
 Se podrá invitar a formar parte del Consejo Directivo, con voz, pero sin voto, a representantes de los sectores público, privado y social, especialmente a representantes de los usuarios de la sociedad civil organizada en los rubros de uso de agua agrícola e industrial, como apoyo para exposición de temas que requieran de una especialidad técnica o por cualquier otra causa justificada.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 9o.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 Son facultades del Consejo Directivo:
 
@@ -503,17 +503,17 @@ XVII. Las demás que le atribuyen esta Ley y otras normas e instrumentos jurídi
 
 El Consejo Directivo tendrá como facultades indelegables las previstas para los órganos de gobierno en la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 9o A.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Consejo Directivo deberá sesionar de manera ordinaria en términos de lo establecido por la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes y de manera extraordinaria cuando así lo crea conveniente a sus intereses.
 
 El Reglamento Interior establecerá lo relativo al procedimiento y desarrollo de sus Sesiones y tomará sus resoluciones por la mayoría de sus integrantes, y en caso de empate el voto de calidad la tendrá su Presidente.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 10.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Instituto contará con una Dirección General, cuyo Titular será un Director General nombrado y removido por el Titular del Ejecutivo, durará en su encargo tres años y podrá ser ratificado por una sola vez.
 
@@ -563,9 +563,9 @@ XXI. Delegar facultades de su competencia que así procedan, y
 
 XXII. Las demás que le señale el Consejo Directivo, la Ley, el Reglamento Interior y otras disposiciones legales aplicables.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 11.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El órgano de Vigilancia tiene a su cargo el estudio del ejercicio eficiente de los recursos, la evaluación de gestión y, en general, del desempeño de las actividades del Instituto; estará integrado por un Comisario Público Propietario y un Suplente, designados por el Gobernador del Estado, quien escuchará las propuestas que le formulen los Titulares de la Secretaría General de Gobierno y de la Contraloría del Estado, para tal efecto.
 
@@ -573,9 +573,9 @@ El Comisario Público evaluará el desempeño general y por funciones del Instit
 
 Para el cumplimiento de las funciones citadas el Consejo Directivo y el Director General deberán proporcionar la información que solicite tanto el Comisario Público del Instituto, como el Órgano Superior de Fiscalización del Estado, este último será solo respecto de las cuentas públicas que le sean presentadas.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 11 A.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Órgano Interno de Control tiene a su cargo fiscalizar el ejercicio del gasto público, promover, evaluar y fortalecer el buen funcionamiento del control interno del Instituto, además de conocer de todos aquellos actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño de la función pública.
 
@@ -697,9 +697,9 @@ XII. Certificar documentos, actuaciones y resoluciones, que deriven de la tramit
 
 XIII. Las demás atribuciones otorgadas por otras disposiciones legales y reglamentarias aplicables en la materia.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 12.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE NOVIEMBRE DE 2019*
 
 El Instituto contará con un órgano auxiliar, que será el Consejo Estatal para la Atención de la Problemática del Agua, como un órgano técnico, auxiliar y de consulta, cuyo objeto será elaborar propuestas y análisis respecto de los problemas relacionados con el uso del agua en la entidad, el cual estará conformado por:
 
@@ -733,9 +733,9 @@ El Consejo deberá constituirse como órgano auxiliar técnico con facultades pa
 
 Cuando existan situaciones sociales que comprometan el buen desarrollo de los proyectos cuya sustentabilidad haya sido establecida, el Consejo apoyará y contribuirá en los procesos de concertación que garanticen las condiciones de gobernabilidad y la implementación del proyecto.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### ARTICULO 12 A.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 La relación laboral entre el Instituto y su personal se regirá por las disposiciones del Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados.
 
@@ -743,9 +743,9 @@ El personal del Instituto estará incorporado en los términos de la Ley de Segu
 
 Los servidores públicos que presten sus servicios en el Instituto responderán administrativamente por el incumplimiento a las obligaciones contenidas en esta Ley teniéndose a lo establecido por la Ley de Responsabilidades Administrativas para el Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 12 B.
+
+*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
 Las ausencias y suplencias de los servidores públicos del Instituto deberán quedar establecidas en el Reglamento Interior.
 
@@ -753,9 +753,9 @@ Las ausencias y suplencias de los servidores públicos del Instituto deberán qu
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Los Municipios, con el concurso del Estado cuando así fuere necesario, o el Estado en el caso señalado en el Artículo 21, tendrán a su cargo los servicios públicos dentro de su jurisdicción territorial, los cuales podrán ser prestados directamente por la dependencia o entidad municipal o estatal que corresponda o bien, por los prestadores de los servicios, en los términos de lo dispuesto en esta Ley.
 
@@ -767,9 +767,9 @@ Los servicios públicos serán prestados en condiciones que aseguren su continui
 
 Los Municipios con el concurso del Estado cuando así fuere necesario, el Estado en el supuesto señalado en el Artículo 21 o los prestadores de los servicios, según sea el caso, serán responsables del tratamiento de las aguas residuales generadas por los sistemas a su cargo, previa su descarga a cuerpos receptores de propiedad nacional, conforme a las normas oficiales mexicanas o las condiciones particulares de descarga determinadas por la Comisión Nacional del Agua, de acuerdo con lo establecido en la Ley de Aguas Nacionales y su Reglamento.
 
-*ADICIONADO, P.O. 15 DE ABRIL DE 2019*
-
 ###### ARTICULO 14 A.
+
+*ADICIONADO, P.O. 15 DE ABRIL DE 2019*
 
 Los prestadores de los servicios otorgarán el servicio de agua potable en su ámbito de competencia, considerando la siguiente prioridad en los usos:
 
@@ -787,9 +787,9 @@ IV. Industrial; y
 
 V. Los demás que determinen las autoridades del agua.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Los Municipios por sí mismos, o con el concurso del Estado, el Estado en el supuesto señalado en el Artículo 21, los prestadores de los servicios o contratistas deberán adoptar las medidas necesarias para que se alcance la autonomía financiera en la prestación de los servicios públicos y establecerán los mecanismos de control para que se realicen con eficacia técnica y administrativa.
 
@@ -859,15 +859,15 @@ Asimismo, los municipios generarán los mecanismos que aseguren que los ingresos
 
 Los Municipios podrán prestar los servicios públicos en forma descentralizada, a través de organismos operadores municipales, o convenir con otros municipios la creación de organismos operadores intermunicipales, en los términos de la presente Ley.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Los Municipios podrán concesionar, total o parcialmente, la prestación de los servicios públicos, o contratar la realización de las actividades a que se refiere el Artículo 46, de conformidad con lo establecido en esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Conforme al Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y Artículo 69 de la Constitución Política del Estado de Aguascalientes, cuando a juicio del ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste, de manera directa o a través del Instituto, se haga cargo en forma temporal de algunos de ellos, o bien se presten o ejerzan coordinadamente por el Estado y el propio Municipio. En estos supuestos, el Estado no podrá concesionar o contratar el servicio con particulares salvo que se cuente con el consentimiento del Municipio de que se trate, caso en el cual el Municipio estará obligado a respetar el plazo, términos y condiciones del contrato o concesión que sea otorgada por el Estado.
 
@@ -1017,9 +1017,9 @@ Los acuerdos y resoluciones se tomarán por mayoría de votos de los asistentes 
 
 El Consejo Directivo se reunirá, por lo menos, una vez cada tres meses y cuantas veces fuere convocado por su Presidente, por el Director General o por el Comisario del organismo, por propia iniciativa o a petición del cincuenta por ciento más uno de los miembros de la misma.
 
-*REFORMADO, P.O. 30 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 30 DE NOVIEMBRE DE 2026*
 
 El Director General del Organismo Operador Municipal, rendirá semestralmente al municipio respectivo un informe general, aprobado previamente por el Consejo Directivo, de las labores realizadas durante el ejercicio, así como de los niveles de calidad del agua suministrada, le dará publicidad conforme a lo establecido en la fracción X del Artículo 29.
 
@@ -1055,9 +1055,9 @@ VI. Asesorar, valorar, analizar y emitir recomendaciones sobre los programas y a
 
 VII. Las demás que le señale el reglamento del organismo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2022*
-
 ###### ARTICULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2022*
 
 El Director General del Organismo Operador Municipal deberá ser: ciudadano mexicano, mayor de edad, con experiencia técnica, administrativa y profesional, comprobada en materia de aguas, y tendrá las siguientes atribuciones:
 
@@ -1105,9 +1105,9 @@ XX. Remitir al Consejo Consultivo, para su opinión, un informe sobre los result
 
 XXI. Las demás que le señale el Consejo Directivo, esta Ley y el Reglamento Interno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTICULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE JULIO DE 2022*
 
 El Ayuntamiento designará a la persona titular del órgano interno de control del organismo operador, el cual tendrá, además de las facultades que le deriven de las leyes en materia de responsabilidades administrativas, las atribuciones siguientes:
 
@@ -1215,9 +1215,9 @@ III. La administración, operación y mantenimiento total o parcial de los siste
 
 IV. Las demás actividades que suscriben con los municipios, los organismos operadores municipales o intermunicipales o el Instituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Para la prestación de los servicios públicos a que se refiere la Fracción I del Artículo anterior se requerirá de concesión y, en su caso, contrato de prestación de servicios, de conformidad con lo dispuesto en esta Sección, que sólo podrá otorgarse a personas morales legalmente constituidas.
 
@@ -1229,9 +1229,9 @@ Para el otorgamiento de las concesiones, y en su caso, contratos de prestación 
 
 Las concesiones y contratos de prestación de servicios podrán incluir la elaboración de proyectos y ejecución de obras de infraestructura, así como equipamiento, administración, operación, mantenimiento y demás actividades relacionadas con los sistemas destinados a la prestación del servicio público de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Las concesiones y en su caso, contratos de prestación de servicios, mencionados en el Artículo anterior se otorgarán por el Municipio, por dos o más municipios, o por el Estado en el supuesto señalado en el Artículo 21, previa licitación pública que realice el concedente, con la participación del Instituto, cuando así lo solicite el concedente, a quien resulte ganador de la misma, conforme a lo siguiente:
 
@@ -1433,17 +1433,17 @@ En caso de que la prestación de los servicios públicos se concesionen, se form
 
 El concesionario deberá invitar por escrito, al Concedente a las sesiones del consejo de administración mencionadas en el párrafo anterior.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 59.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 En materia de concesiones, en lo no establecido por esta Ley, se aplicará supletoriamente, la Ley Municipal para el Estado de Aguascalientes, el Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes y demás normatividad aplicable.
 
 *N. DE E. DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DE P.O. 20 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR DE ESTE PÁRRAFO CONSTABA DE CUATRO FRACCIONES.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 Las actividades a que se refiere el Artículo 46 se podrán realizar mediante contratos celebrados con particulares por parte del municipio, el organismo operador o por el Estado, y este último podrá celebrar los contratos directamente o por conducto del Instituto.
 
@@ -1455,9 +1455,9 @@ En todo caso, para celebrar contratos con plazo mayor de cinco años, será nece
 
 Los contratos a que se refiere este Artículo se consideran de derecho público. El incumplimiento grave o reiterado de sus cláusulas motivará su rescisión, previa audiencia de la parte afectada, independientemente de las penas convencionales y la forma de recuperación de la inversión realizada. La rescisión por el municipio, los organismos operadores municipales o intermunicipales, o por el Estado, de los contratos a que se refiere el presente Artículo, y aquellos casos en los que la calidad y continuidad de los servicios públicos dependa del contratante, requerirá de la previa opinión del Instituto, en caso de que se haya solicitado su participación.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
-
 ###### ARTICULO 61.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
 A los contratos señalados en señalados en (sic) el Artículo 60 de la presente Ley distintos a los referidos en el párrafo segundo de dicho Artículo, se aplicará lo que corresponda de las disposiciones establecidas en los Artículos 48, 49, 50, 51, 52, 53 segundo párrafo, 54, 55, Fracciones I, II, III, IV y VI, 56 y 57 de esta Ley.
 
@@ -1551,9 +1551,9 @@ Podrán operar sistemas de abastecimiento de agua potable, alcantarillado, trata
 
 Al establecerse los servicios públicos en los lugares que carecen de ellos, se hará del conocimiento de los interesados por medio de publicaciones en el Periódico Oficial del Gobierno del Estado, y en uno de los diarios de mayor circulación de la Entidad, pudiendo también utilizarse cualquier otra forma de notificación, a fin de que los interesados tengan conocimiento de la existencia de los servicios públicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 
 A cada predio o establecimiento corresponderá una toma de agua independiente, con diámetro nominal conforme a las normas que resulten aplicables y dos descargas, una de aguas residuales y otra pluvial, cuando estos sistemas deban estar separados, y una descarga, cuando sean combinadas, conforme a los lineamientos que resulten aplicables. El proceso para determinar la factibilidad de la instalación y especificaciones técnicas a las que se sujetarán, deberán definirse por el prestador del servicio.
 
@@ -1571,9 +1571,9 @@ III. Estimar el presupuesto que comprenderá el importe del material necesario y
 
 IV. Las conexiones e instalaciones de tomas solicitadas se autorizarán con base en el resultado de la visita practicada de acuerdo a esta Ley, en un término de cinco días hábiles computables a partir de la recepción del informe. La elaboración del informe no podrá extenderse por más de quince días hábiles a partir de la visita.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Firmado el contrato correspondiente, y previo pago del importe del costo de la instalación y conexión con estricto apego a los lineamientos y montos máximos autorizados por el prestador del servicio y del importe de las cuotas que correspondan, conforme a las tarifas y costos autorizadas, el prestador de los servicios ordenará la instalación de la toma y la conexión de las descargas de aguas residuales y en su caso, pluviales, lo cual deberá llevarse a cabo dentro de los treinta días hábiles siguientes a la fecha de pago.
 
@@ -1595,9 +1595,9 @@ Además el aparato medidor volumétrico deberá estar accesible para que se pued
 
 En caso de propiedades en condominio, cualquiera de sus modalidades, si existe una toma que abastece a todas las viviendas o departamentos, el prestador del servicio estará obligado a efectuar las modificaciones necesarias para la instalación de aparatos medidores volumétricos, para cada una de las viviendas o departamentos que la componen, lo cual se efectuará en términos del párrafo anterior, previo acuerdo de las respectivas asambleas de condóminos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE OCTUBRE DE 2003*
-
 ###### ARTICULO 78.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE OCTUBRE DE 2003*
 
 Instalada la toma y hechas las conexiones respectivas, el prestador de los servicios comunicará al propietario o poseedor del predio condominio o establecimiento de que se trate, la fecha de la conexión y la apertura de su cuenta para efectos de cobro del servicio.
 
@@ -1615,9 +1615,9 @@ En ningún caso el propietario o poseedor del predio o establecimiento podrá op
 
 Independientemente de los casos en que conforme a la Ley proceda la suspensión o supresión de una toma de agua o de una descarga, el usuario podrá solicitar por escrito la suspensión o supresión respectiva, expresando las causas en que funde su solicitud.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 81.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 La solicitud a que se refiere el artículo anterior procederá para el ciclo de cobro inmediato posterior a la fecha de presentación de la solicitud. Los gastos inherentes a la suspensión o supresión deberán ser cubiertos por el usuario y no podrán exceder el monto equivalente a cinco veces el valor diario de la UMA. La suspensión de servicio no eximirá al usuario del pago de cualquier adeudo que presente su cuenta o contrato.
 
@@ -1625,9 +1625,9 @@ La solicitud a que se refiere el artículo anterior procederá para el ciclo de 
 
 Las derivaciones de toma de agua o de descarga de alcantarillado requerirán de previa autorización del proyecto o control en su ejecución por el prestador de los servicios, debiendo en todo caso contarse con las condiciones necesarias para que éste pueda cobrar las cuotas y tarifas que le correspondan por el suministro de dichos servicios.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### ARTICULO 83.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2018*
 
 Las fraccionadoras, urbanizadoras y desarrolladoras deberán construir por su cuenta las instalaciones y conexiones de agua potable y alcantarillado necesarias de conformidad con el proyecto autorizado por la autoridad municipal competente, atendiendo a las especificaciones del prestador de los servicios. Dichas obras, una vez que estén en operación, pasarán al patrimonio del organismo operador municipal, intermunicipal, o del Municipio, cuando en este último caso el prestador de los servicios sea un concesionario, o de la Secretaría de Sustentabilidad, Medio Ambiente y Agua.
 
@@ -1655,9 +1655,9 @@ Todo lo relacionado con los predios o establecimientos, la forma en que otras au
 
 Todo usuario, está obligado al pago de los servicios públicos que se presten, con base en las cuotas y tarifas autorizadas en los términos de esta Ley.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Los usuarios deberán pagar el importe de la tarifa o cuota dentro del plazo establecido en el recibo correspondiente y en las oficinas que determine el prestador de los servicios. El prestador de servicios deberá ofrecer permanentemente sistemas electrónicos de cobro por Internet, favoreciendo la agilidad de los servicios.
 
@@ -1681,9 +1681,9 @@ Los usuarios que se surtan de agua potable por medio de derivaciones autorizadas
 
 Por cada derivación, el usuario pagará al prestador de los servicios el importe de las cuotas de conexión que correspondan a una toma de agua directa, así como el servicio respectivo.
 
-*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 92.
+
+*REFORMADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 Con el objeto de hacer más racional el consumo de agua, los usuarios deberán utilizar aparatos ahorradores, e instalarlos en las nuevas edificaciones que así los requieran, en los términos y características que se señalen en el Reglamento de esta Ley, el prestador de los servicios procurará estimular permanentemente a los usuarios cumplidos, así como fomentar la cultura del uso sustentable del agua.
 
@@ -1697,21 +1697,21 @@ Asimismo, las autoridades competentes para la aplicación de la presente ley, in
 
 Las autoridades de los municipios serán responsables de vigilar el cumplimiento de las disposiciones de esta Ley y su Reglamento, al autorizar la construcción, rehabilitación, ampliación, remodelación y demolición de obras.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 92 A.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 Con el fin de evitar el desperdicio de agua, los usuarios deberán mantener en buen estado sus instalaciones hidráulicas interiores y exteriores de sus inmuebles, así como la toma de la red de agua potable.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
 ###### ARTICULO 92 B.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
 
 Los usuarios del agua domésticos, deben abstenerse de hacer un uso inadecuado del agua, evitando para tal efecto, lavar o limpiar con mangueras banquetas, automóviles u otros objetos, riego irracional de áreas verdes, fugas negligentes y/o realizar acciones con las que se desperdicie el agua de manera ostensible.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 
 En épocas de escasez de agua, comprobada o previsible, el prestador de los servicios podrá acordar las condiciones de restricción de servicio, procurando que en ningún caso se excedan veinticuatro horas de restricción, sin contar al menos con ocho horas de disponibilidad de servicios. El prestador del servicio deberá dar aviso oportunamente a los usuarios previo al inicio de la restricción, a través de los medios de comunicación disponibles, a fin de que se procure el conocimiento general de dichas medidas. Además, dentro de las condiciones fácticas y jurídicas que se presenten, se procurará que el flujo de servicio doméstico durante el lapso de restricción sea prestado con prioridad a los demás usos autorizados, y con la menor afectación posible a inmuebles con actividades consideradas como esenciales.
 
@@ -1793,9 +1793,9 @@ IV. Una menor dependencia de los municipios hacia el Estado y la Federación, pa
 
 V. La orientación del desarrollo urbano e industrial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE FEBRERO DE 2007*
-
 ###### ARTICULO 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE FEBRERO DE 2007*
 
 Las cuotas y tarifas se determinarán y actualizarán por el prestador de los servicios con base en la aplicación de las fórmulas que autorice el Municipio respectivo, con la opinión del Instituto, así como de la previa aprobación del Cabildo de cada Ayuntamiento. Estas fórmulas establecerán los parámetros y su interrelación para el cálculo de las tarifas medias de equilibrio.
 
@@ -1827,9 +1827,9 @@ IV. La cuota por conexión a la red de drenaje; y
 
 V. Las demás que se requieran conforme al criterio del Municipio respectivo o del Instituto.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 98.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Las revisiones a las fórmulas, en lo que se refiere a los componentes del costo y la relación entre ellos, se harán anualmente, dichas revisiones podrán hacerlas a petición de uno o varios prestadores de servicios, quienes deberán anexar una propuesta y un estudio técnico que la justifique. Los Ayuntamientos serán responsables de su estudio y en su caso aprobación. De aprobarse, deberá notificarse a todos los usuarios dicha resolución en el recibo correspondiente al próximo ciclo de cobro posterior a la aprobación.
 
@@ -1843,9 +1843,9 @@ El prestador de los servicios podrá determinar una estructura tarifaria que tom
 
 El Municipio respectivo o el Instituto vigilará la correcta aplicación de las fórmulas y aprobará las tarifas medias calculadas conforme al procedimiento establecido en el artículo anterior, así como la congruencia entre las tarifas medias y la estructura tarifaria correspondiente.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 101.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Las fórmulas para la determinación de las tarifas medias de equilibrio y sus modificaciones, así como las cuotas o tarifas que los prestadores de los servicios establezcan con base en ellas en conjunto con la aprobación del Cabildo del Ayuntamiento respectivo, se publicarán en el Periódico Oficial del Estado, y en uno de los diarios de mayor circulación de la Entidad. Adicionalmente deberán comunicarse a todos los usuarios a través de los recibos correspondientes.
 
@@ -1905,9 +1905,9 @@ Las cuotas y tarifas que se cobren al usuario serán independientes de los pagos
 
 [En cuanto a los efectos de esta declaración de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249) y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2015*
-
 ###### ARTICULO 104.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2015*
 
 La falta de pago en dos ocasiones consecutivas, por parte de usuarios no domésticos faculta al Municipio o al prestador de los servicios para suspender el suministro de agua potable hasta que se regularice su pago. EN EL CASO DE USO DOMÉSTICO, LA FALTA DE PAGO EN TRES OCASIONES CONSECUTIVAS, OCASIONARÁ QUE EL MUNICIPIO O PRESTADOR DEL SERVICIO CUANDO EL MISMO ESTÉ OTORGADO A UN TERCERO, REDUZCA EL SUMINISTRO A 200 LITROS DE AGUA POTABLE POR DÍA, POR DOMICILIO, HASTA EN TANTO SE REGULARICE EL PAGO, POR CONSIDERARSE QUE QUIEN SE VEA AFECTADO POR LA PRESENTE MEDIDA, SE ENCUENTRA EN EL SUPUESTO DE GRUPO VULNERABLE CONFORME A LOS CRITERIOS CONTEMPLADOS EN EL ÍNDICE DE TENDENCIA LABORAL DE LA POBREZA QUE EMITE EL CONSEJO NACIONAL DE EVALUACIÓN DE LA POLÍTICA DE DESARROLLO SOCIAL (CONEVAL).
 
@@ -2017,9 +2017,9 @@ Quien realice la lectura de los medidores llenará un formato, verificando que e
 
 Cuando los municipios presten directamente los servicios públicos, corresponde en forma exclusiva a éstos, o a quienes contraten para tal efecto, instalar y operar los aparatos medidores, así como verificar su funcionamiento y su retiro cuando hayan sufrido daños.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Los propietarios o poseedores de predios que cuenten con instalaciones de aparatos medidores, están obligados a informar a la autoridad municipal competente, en un plazo máximo de diez días hábiles, todo daño o perjuicio, robo o extravío causado a los medidores. En los casos en que sea necesario, los municipios ordenarán la revisión, reposición y el retiro del medidor, instalando provisional o definitivamente un medidor sustituto. Los municipios o concesionarios podrán aplicar un cargo por sustitución al usuario, única y exclusivamente en el caso de que acrediten fehacientemente que el daño al medidor fue resultado de una acción, mal uso, o negligencia por parte del usuario.
 
@@ -2033,9 +2033,9 @@ El propietario o poseedor del predio pagará los gastos que origine la reparaci�
 
 Si la descarga domiciliaria al albañal se destruye por causas imputables a los usuarios, propietarios o poseedores de los predios, éstos deberán cubrir el monto de la obra necesaria para suplirla, de acuerdo a los costos vigentes en el momento de la sustitución.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 119.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 Cuando no se pueda determinar el volumen de agua, como consecuencia de la descompostura del medidor por causas no imputables al usuario, o bien debido a la destrucción total o parcial del medidor, la tarifa de agua que se pagará será la mínima aplicable conforme a lo que determine el prestador del servicio.
 
@@ -2053,9 +2053,9 @@ IV. El usuario se oponga u obstaculice la iniciación o desarrollo de las facult
 
 La determinación a que se refiere este artículo procederá independientemente de las sanciones a que haya lugar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
-
 ###### ARTICULO 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 
 Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, se calculará el pago, considerando el consumo promedio de esa zona para los servicios de similares categorías o características. En ningún caso excederá el monto que para tal fin establezca el prestador del servicio, considerando indistintamente:
 
@@ -2275,17 +2275,17 @@ La resolución deberá dictarse en un término que no excederá de quince días 
 
 La decisión tendrá carácter vinculatorio en términos del Derecho Administrativo.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
-
 ### TITULO CUARTO · DE LA CAPTACION DE AGUAS PLUVIALES
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
 
 #### CAPITULO I · Disposiciones Generales
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
 
 ###### ARTICULO 137.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 Las autoridades en materia de captación de aguas pluviales cuenten con las siguientes atribuciones comunes:
 
@@ -2297,19 +2297,19 @@ III. Coadyuvar con la recarga de los mantos acuíferos del Estado, mediante la c
 
 IV. Establecer programas en los sectores público, privado y social, que permitan la instalación de la infraestructura necesaria a efecto de captar aguas pluviales, en los techos y/o azoteas de sus edificaciones.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 138.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 En el caso de las edificaciones públicas del Estado, la Secretaría de Obras Públicas incentivará en aquellas que resulten adecuadas, la instalación de la infraestructura necesaria a efecto de captar aguas pluviales, con la finalidad de que las aguas pluviales sean aprovechadas en servicios sanitarios, riego de áreas verdes, o cualquier otro de reuso.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
-
 #### CAPITULO II · De las Autoridades y su Competencia
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE NOVIEMBRE DE 2017*
 
 ###### ARTICULO 139.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 Son autoridades en materia de captación de aguas pluviales, las siguientes:
 
@@ -2335,9 +2335,9 @@ V. La Secretaría de Desarrollo Social; y
 
 VI. Los municipios del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ENERO DE 2026*
-
 ###### ARTICULO 140.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE ENERO DE 2026*
 
 Son atribuciones de la Persona Titular del Ejecutivo del Estado, en materia de captación de aguas pluviales, las siguientes:
 
@@ -2353,45 +2353,45 @@ II. Promover la participación de los sectores privado y social, en la elaboraci
 
 III. Incentivar la participación de las autoridades en la materia, para el cumplimiento de sus respectivas atribuciones.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
-
 ###### ARTICULO 141.
+
+*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2017*
 
 A la Secretaría de Sustentabilidad, Medio Ambiente y Agua le corresponde el diseñar y establecer los programas y líneas de acción relativos a la captación de aguas pluviales, y coordinar su ejecución.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2022*
-
 ###### ARTICULO 142.
+
+*REFORMADO, P.O. 4 DE JULIO DE 2022*
 
 Además de las atribuciones comunes, las autoridades señaladas en las fracciones III a VI del Artículo 139, deberán cumplir en sus respectivos ámbitos de competencia, con los programas y líneas de acción relativos a la captación de aguas pluviales.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 #### CAPÍTULO III · De la Captación y Aprovechamiento de Aguas Pluviales en Centros Escolares.
 
-*ADICIONADO, P.O. 12 DE ENERO DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### ARTICULO 143.
 
-El Instituto del Agua del Estado, será responsable de diseñar, promover y supervisar la instalación de sistemas de captación y aprovechamiento de aguas pluviales en todos los centros escolares públicos de nivel básico, medio superior y superior en el Estado.
-
 *ADICIONADO, P.O. 12 DE ENERO DE 2026*
+
+El Instituto del Agua del Estado, será responsable de diseñar, promover y supervisar la instalación de sistemas de captación y aprovechamiento de aguas pluviales en todos los centros escolares públicos de nivel básico, medio superior y superior en el Estado.
 
 ###### ARTICULO 144.
 
-Se fomentará la instalación de estos sistemas en toda nueva construcción o remodelación mayor de un centro educativo. En los centros ya existentes, la instalación se realizará de manera progresiva, selectiva y conforme a la disponibilidad presupuestal. El diseño de los sistemas deberá garantizar la calidad del agua recolectada para usos no potables.
-
 *ADICIONADO, P.O. 12 DE ENERO DE 2026*
 
+Se fomentará la instalación de estos sistemas en toda nueva construcción o remodelación mayor de un centro educativo. En los centros ya existentes, la instalación se realizará de manera progresiva, selectiva y conforme a la disponibilidad presupuestal. El diseño de los sistemas deberá garantizar la calidad del agua recolectada para usos no potables.
+
 ###### ARTICULO 145.
+
+*ADICIONADO, P.O. 12 DE ENERO DE 2026*
 
 Los sistemas de captación de agua pluvial deberán incorporarse en los programas de estudio de educación ambiental de las instituciones educativas. Para tal efecto, el Instituto de Educación de Aguascalientes emitirá a la Secretaría de Educación las opiniones y recomendaciones necesarias, a fin de que esta valore la inclusión de contenidos relacionados con la captación de agua pluvial en los planes y programas de estudio que correspondan.
 
 El objetivo será concientizar a los estudiantes sobre la importancia del uso responsable del agua, el ciclo hidrológico y la sustentabilidad.
 
-*ADICIONADO, P.O. 12 DE ENERO DE 2026*
-
 ###### ARTICULO 146.
+
+*ADICIONADO, P.O. 12 DE ENERO DE 2026*
 
 El Instituto del Agua del Estado celebrara convenios de coordinación con la Secretaría de Obras Públicas, para que en el ámbito de sus respectivas atribuciones y facultades realicen acciones para la ejecución y supervisión de la instalación de los sistemas de captación pluvial en escuelas, de acuerdo a las especificaciones técnicas que se establezcan en el reglamento de esta ley.
 

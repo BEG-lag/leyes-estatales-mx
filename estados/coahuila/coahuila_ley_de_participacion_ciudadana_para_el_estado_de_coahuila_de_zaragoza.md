@@ -460,9 +460,9 @@ Toda omisión, acto o resolución del Congreso del Estado o de la Diputación Pe
 
 #### CAPÍTULO TERCERO · LA INICIATIVA POPULAR
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2008*
 
 EL CONCEPTO DE INICIATIVA POPULAR. La iniciativa popular es el derecho de los ciudadanos coahuilenses y de los que sin serlo acrediten haber residido en el Estado por más de tres años para iniciar leyes, decretos, reglamentos o normas administrativas de carácter general.
 
@@ -632,9 +632,9 @@ III. Toda omisión, acto o resolución de los Ayuntamientos que viole el trámit
 
 IV. (DEROGADA, P.O. 27 DE JUNIO DE 2008)
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2008*
 
 NUEVA PRESENTACIÓN DE INICIATIVA POPULAR QUE SE DECLARE IMPROCEDENTE. Toda iniciativa popular que haya sido declarada improcedente, podrá presentarse nuevamente al año siguiente, contado a partir de la fecha de la notificación correspondiente, con las modificaciones, adiciones y/o correcciones necesarias para que proceda en los términos que establece esta ley.
 
@@ -834,9 +834,9 @@ IV. Los resultados serán definitivos para valorar si la autoridad decide o no s
 
 LAS CAUSAS DE IMPROCEDENCIA DEL PLEBISCITO O DEL REFERENDO SE DECRETAN DE OFICIO O A PETICIÓN DE PARTE. El Instituto decretará de oficio o a petición de parte, la improcedencia del procedimiento del plebiscito o referendo.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2008*
 
 LA IMPROCEDENCIA DE LA INICIATIVA POPULAR SE DECRETA DE OFICIO O A PETICIÓN DE PARTE. La autoridad competente que conozca de la iniciativa popular decretará de oficio o a petición de parte, su improcedencia.
 
@@ -986,9 +986,9 @@ EL ORDENAMIENTO LEGAL SUPLETORIO DEL PROCEDIMIENTO DEL PLEBISCITO, REFERENDO E I
 
 No se aplicarán en el plebiscito o referendo las disposiciones de la ley electoral relativas al establecimiento de la figura jurídica de representantes de los partidos políticos o coaliciones, así como sus facultades, derechos y atribuciones.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2008*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2008*
 
 LA LISTA NOMINAL PARA REALIZAR EL COTEJO DEL PORCENTAJE CIUDADANO. Para fijar el porcentaje ciudadano del plebiscito y del referendo se tomará en cuenta la lista nominal utilizada en el último proceso electoral.
 

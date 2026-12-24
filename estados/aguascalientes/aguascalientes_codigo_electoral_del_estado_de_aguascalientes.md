@@ -193,9 +193,9 @@ El Sistema Estatal Electoral se regirá por los principios rectores de certeza, 
 
 La interpretación de este Código se hará conforme a los criterios gramatical, sistemático y funcional; a falta de disposición expresa se aplicarán los principios generales del derecho, y en todo caso se respetarán y garantizarán de la manera más amplia, los derechos humanos, de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La promoción de la participación ciudadana para el ejercicio del derecho al sufragio en el Estado corresponde al Instituto, a los partidos políticos y a los candidatos.
 
@@ -207,9 +207,9 @@ El Instituto, el Tribunal, los partidos políticos y las asociaciones políticas
 
 #### CAPÍTULO I · De los Derechos y Prerrogativas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son derechos y prerrogativas de la ciudadanía:
 
@@ -237,9 +237,9 @@ VIII. Las demás que señale la LGIPE y este Código.
 
 El ejercicio de los derechos y atribuciones de los ciudadanos en el ámbito político electoral deberá realizarse de forma pacífica, es decir, libre de violencia política contra las mujeres en razón de género; sin discriminación por origen étnico, sexo, edad, discapacidades, condición social, condiciones de salud, religión, ideas y opiniones, estado civil, preferencias sexuales o cualquier otra que atente contra la dignidad humana o tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2026*
-
 ###### ARTÍCULO 6º A.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2026*
 
 En ningún caso procederá el registro de candidaturas a diputaciones locales, presidencias municipales, sindicaturas o regidurías, cuando la persona aspirante se ubique en los supuestos de prohibición de reelección inmediata previstos en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Política del Estado de Aguascalientes.
 
@@ -247,9 +247,9 @@ Las personas propietarias que hayan ejercido el cargo no podrán ser registradas
 
 Las personas suplentes podrán ser registradas para el periodo inmediato con el carácter de propietarias, siempre que no hubieren estado en ejercicio.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2026*
-
 ###### ARTÍCULO 6º B.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2026*
 
 En ningún caso procederá el registro de candidaturas a diputaciones locales, presidencias municipales, sindicaturas o regidurías, cuando la persona aspirante tenga o haya tenido, dentro de los tres años anteriores al día de la elección, alguno de los vínculos siguientes:
 
@@ -265,17 +265,17 @@ V. Parentesco por afinidad hasta el segundo grado;
 
 con la persona que, al momento de la elección, se encuentre ejerciendo la titularidad del cargo de elección popular para el cual se postula, en términos de la Constitución Política de los Estados Unidos Mexicanos y de la Constitución Política del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2026*
-
 ###### ARTÍCULO 6º C.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2026*
 
 Los partidos políticos, coaliciones, candidaturas comunes y, en su caso, las personas aspirantes a candidaturas independientes, deberán presentar al momento de solicitar el registro de candidaturas, manifestación bajo protesta de decir verdad de que las personas postuladas no se encuentran en los supuestos previstos en los artículos 6º A y 6º B del presente Código.
 
 El Instituto Estatal Electoral, en ejercicio de sus atribuciones y con base en la documentación exhibida por las personas solicitantes, así como en la información que obre en poder de autoridades competentes, podrá requerir información o documentación complementaria estrictamente necesaria para verificar el cumplimiento de los requisitos de elegibilidad previstos en el presente Código, observando en todo momento los principios de legalidad, objetividad, certeza e imparcialidad.
 
-*ADICIONADO, P.O. 03 DE JULIO DE 2026*
-
 ###### ARTÍCULO 6º D.
+
+*ADICIONADO, P.O. 03 DE JULIO DE 2026*
 
 El Consejo General del Instituto Estatal Electoral negará el registro de la candidatura cuando, conforme a los elementos objetivos que obren en el expediente respectivo, se acredite el incumplimiento de los requisitos previstos en los artículos 6º A y 6º B del presente Código.
 
@@ -285,9 +285,9 @@ Lo anterior se entenderá sin perjuicio de los medios de impugnación que corres
 
 #### CAPÍTULO II · Del Voto
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El voto es la expresión de la voluntad popular para la elección de los integrantes de los órganos del poder público. Sus características fundamentales son las siguientes:
 
@@ -325,9 +325,9 @@ El sufragio pasivo es el derecho que tiene la ciudadanía de participar en la di
 
 El voto se ejercerá dentro de la sección electoral, que corresponda al domicilio del ciudadano en donde se encuentra registrado dentro del Padrón Electoral, considerándose como casos de excepción los expresamente señalados tanto en la LGIPE, como en este Código, en cuyo caso, el Consejo establecerá los lineamientos para la instalación de centros de votación en el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La ciudadanía del Estado, para ejercer el derecho al voto, deberán (sic) satisfacer, además de los requisitos que señala el Artículo 34 de la CPEUM, los siguientes:
 
@@ -337,9 +337,9 @@ II. Contar con credencial para votar con fotografía, vigente.
 
 #### CAPÍTULO III · De los Requisitos de Elegibilidad
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son requisitos para las Diputaciones, Gubernatura o integrantes de un Ayuntamiento, además de los que señalan los Artículos 19, 20, 37, 38, 39 y 66 de la Constitución, los siguientes:
 
@@ -371,9 +371,9 @@ II. Por resolución o sentencia ejecutoria que imponga como pena la suspensión 
 
 #### CAPÍTULO IV · De los Observadores Electorales
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Instituto desarrollará, en términos de lo dispuesto por la LGIPE y por los lineamientos y criterios que emita el INE, las actividades que se requieran para garantizar el derecho de la ciudadanía a participar como observadores en procesos electorales locales y en procesos de participación ciudadana.
 
@@ -421,9 +421,9 @@ En ningún caso podrá participar en elecciones ordinarias o extraordinarias el 
 
 #### CAPÍTULO III · De la Pérdida de Registro de los Partidos Políticos Nacionales y de su Acreditación en el Estado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Los partidos políticos nacionales que pierdan su registro por no haber alcanzado el porcentaje mínimo de votación en el último proceso ordinario federal, en términos del párrafo 5 del artículo 95 de la LGPP, podrán optar por registrarse como partido político local en el Estado, siempre y cuando en la elección inmediata anterior de Gobernador, de diputados, o de ayuntamientos indistintamente, hubieren obtenido por lo menos el 3% de la Votación Válida Emitida y hubieren postulado candidatos propios en al menos la mitad de los municipios y distritos, condición con la cual se le tendrá por cumplido y acreditado el requisito del número mínimo de militantes con que debe contar, establecido en el artículo10, párrafo 2, inciso c), de la LGPP, y en lo conducente por este Código.
 
@@ -507,9 +507,9 @@ VI. Agente del Ministerio Público federal o local, y
 
 VII. Servidores públicos de cualquier organismo federal o local en materia electoral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos, podrán solicitar al Consejo, se apliquen sanciones respecto a hechos o actividades de otros partidos políticos, candidatos, coaliciones, candidaturas comunes, asociaciones políticas o candidatos independientes.
 
@@ -559,9 +559,9 @@ XI. Presentar ante el Instituto Estatal Electoral las versiones públicas y firm
 
 XII. Las demás que establezca este Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los partidos políticos, precandidatos y candidatos, dentro del periodo de las precampañas y campañas políticas y hasta inclusive la jornada electoral, no podrán utilizar o publicitar la obra pública de gobierno, la imagen personal de quienes son titulares de los poderes ejecutivos Federal y Estatal y presidentes municipales, recursos, servicios e influencias de personas servidoras públicas que sean emanadas de las filas del partido político o que se demuestre que tenga relación con el mismo; para tal efecto, el Consejo, previa comprobación de los hechos, ordenará el retiro o suspensión de las acciones que contravengan esta disposición y dará vista a la autoridad competente.
 
@@ -703,9 +703,9 @@ En el caso de que el partido político interponga los recursos que previenen las
 
 #### CAPÍTULO III · Del Financiamiento Privado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Además de lo establecido en el Capítulo que antecede, los partidos políticos podrán recibir financiamiento que no provenga del erario público, con las modalidades siguientes:
 
@@ -767,17 +767,17 @@ La verificación de las operaciones financieras se hará en la forma y términos
 
 #### CAPÍTULO IV · Del Régimen Financiero
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El régimen financiero de los partidos políticos con registro y partidos políticos acreditados en el Estado se sujetará a lo establecido por el Título Sexto de la LGPP y en lo conducente por este Código.
 
 #### CAPÍTULO V · De la Fiscalización de los Recursos de los Partidos Políticos y de los Candidatos Independientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Instituto podrá fiscalizar los ingresos y egresos de los partidos políticos, sus coaliciones, candidaturas comunes y de los candidatos a cargos de elección popular, cuando tal atribución le sea delegada por el INE, a través de su Órgano Interno de Control.
 
@@ -817,15 +817,15 @@ II. Remitir, una vez cumplido el plazo para la interposición del recurso, o pre
 
 III. Publicar en la página de internet del Instituto el dictamen y, en su caso, las resoluciones emitidas por los órganos jurisdiccionales.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El personal del Órgano Interno de Control está obligado a guardar reserva sobre el curso de las revisiones y auditorías en las que tenga participación o sobre las que disponga de información. El titular de este conocerá de las violaciones a esta norma y en su caso impondrá las sanciones que correspondan conforme a este Código y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Cuando sea delegada al Instituto la facultad de fiscalización de los ingresos y egresos de los partidos políticos, sus coaliciones, candidaturas comunes y de los candidatos a cargos de elección popular, el Consejo recibirá del titular del Órgano Interno de Control informes periódicos respecto del avance en las revisiones y auditorías que se realicen.
 
@@ -833,9 +833,9 @@ Cuando sea delegada al Instituto la facultad de fiscalización de los ingresos y
 
 Para los efectos de este Capítulo se entienden como gastos de campaña los establecidos en el artículo 76 de la LGPP.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Consejo, a propuesta del Órgano Interno de Control y previo al inicio de las precampañas, determinará el tipo de gastos que serán estimados como de precampaña de acuerdo con la naturaleza de las convocatorias emitidas por los partidos políticos y de la etapa de promoción de aspirantes a candidaturas independientes.
 
@@ -857,9 +857,9 @@ a) El tope máximo de gastos de campaña para la elección de diputados por el p
 
 b) El tope máximo de gastos de campaña para la elección de ayuntamientos será la cantidad que resulte de multiplicar el 0.20 del valor diario de la Unidad de Medida y Actualización por el número total de ciudadanos empadronados en el Registro Federal de Electores en el Ayuntamiento de que se trate; en aquellos ayuntamientos en que el tope máximo de gastos de campaña en aplicación a la presente fórmula sea menor a cuatro mil veces el valor diario de la Unidad de Medida y Actualización en la fecha en que se haga el cálculo, se tomará como tope ésta cantidad.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Órgano Interno de Control fiscalizará los recursos y programas del Instituto en términos del presente Código, contará con la estructura administrativa que determine su Reglamento Interior y con el presupuesto que apruebe el Consejo, a propuesta del propio Órgano.
 
@@ -903,9 +903,9 @@ Los partidos políticos deberán retener y enterar a las autoridades fiscales, c
 
 #### CAPÍTULO VII · De las Franquicias Postales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Los partidos políticos con registro y partidos políticos acreditados en el Estado disfrutarán de las franquicias postales y telegráficas dentro del territorio nacional, que sean necesarias para el desarrollo de sus actividades, en términos de lo señalado por el Capítulo II del Título Segundo del Libro Cuarto de la LGIPE y lo establecido en este Código.
 
@@ -931,15 +931,15 @@ IX. Los partidos informarán oportunamente a la Secretaría Ejecutiva de la sust
 
 Tendrán derecho a franquicias postales los candidatos independientes en los términos que para ello establezca el Consejo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2017*
-
 ### TÍTULO QUINTO · DE LOS FRENTES, LAS COALICIONES, LAS CANDIDATURAS COMUNES Y LAS FUSIONES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE MAYO DE 2017*
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Los frentes, las coaliciones y las fusiones de los partidos políticos, se regirán por lo establecido en el Título Noveno de la LGPP; así como por los reglamentos y acuerdos que expida el INE.
 
@@ -949,21 +949,21 @@ Los votos en los que se hubiesen marcado más de una opción de los partidos coa
 
 Los frentes, las coaliciones y las fusiones de los partidos políticos, se regirán por lo establecido en el Título Noveno de la LGPP.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 A.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 En los procesos electorales, los partidos tendrán derecho a postular candidatos, fórmulas o planillas por sí mismos, en coalición o en candidatura común con otros partidos en los términos establecidos en la Ley General de Partidos Políticos, los Reglamentos aplicables que expida el INE, y este Código.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 B.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 La candidatura común es la unión de dos o más partidos políticos, sin mediar coalición, para postular al mismo candidato, fórmulas o planillas, cumpliendo los requisitos de este Código; por lo tanto, en el caso de que exista coalición, los partidos políticos que participen en la misma no podrán postular candidaturas comunes.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 C.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos tendrán derecho a postular candidaturas comunes para la elección de gobernador, Diputados y miembros de los Ayuntamientos, de acuerdo con lo siguiente:
 
@@ -975,9 +975,9 @@ III.- Independientemente del tipo de elección, convenio y términos que en el m
 
 IV. Los votos en los que se hubiesen marcado más de una opción de los partidos que integren la candidatura común, serán considerados válidos para el candidato postulado, contarán como un solo voto, y los mismos serán distribuidos equitativamente entre los partidos políticos que la integran.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 D.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 El convenio de candidatura común deberá contener:
 
@@ -995,9 +995,9 @@ V. Indicar las aportaciones en porcentajes de cada uno de los partidos para gast
 
 VI. Para las elecciones de Diputados y miembros de los Ayuntamientos, determinar el partido político al que pertenecerán los candidatos en caso de resultar electos.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 E.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 Al convenio de candidatura común se acompañará lo siguiente:
 
@@ -1005,21 +1005,21 @@ I. El compromiso por escrito de que los partidos políticos postulantes del cand
 
 II. Las actas que acrediten que los partidos aprobaron de conformidad con sus estatutos, la firma del convenio de candidatura común para la elección que corresponda.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 F.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 El Consejo dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá resolver lo conducente sobre la procedencia del mismo y publicará su acuerdo en el Periódico Oficial del Estado.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 G.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos que postulen candidatos comunes no podrán postular candidatos propios, ni de otros partidos políticos para la elección que convinieron (sic) la candidatura común.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 57 H.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 Para los efectos de la integración de los órganos electorales, del financiamiento, asignación de tiempos de radio y televisión y de la responsabilidad en materia electoral, civil y penal, los partidos políticos que postulen candidatos comunes mantendrán su autonomía y serán responsables de sus actos.
 
@@ -1029,9 +1029,9 @@ Los partidos políticos que participen en la postulación de candidaturas comune
 
 #### CAPÍTULO ÚNICO · De su Integración y Funcionamiento
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las asociaciones políticas estatales son formas de agrupación ciudadana que coadyuvan al desarrollo de la vida democrática y de la cultura política, así como a la creación de una opinión pública mejor informada. Las asociaciones políticas estatales no podrán utilizar en ninguna circunstancia las denominaciones de "partido" o "partido político"; asimismo establecerán en el ámbito de sus atribuciones, mecanismos para prevenir, atender, sancionar y en su caso erradicar la violencia política contra las mujeres en razón de género.
 
@@ -1097,9 +1097,9 @@ Las asociaciones políticas serán fiscalizadas por el Órgano Interno de Contro
 
 *DEROGADO SEXTO PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Las asociaciones políticas estatales solo podrán participar en procesos electorales locales mediante acuerdos de participación con un partido político. No podrán hacerlo con coaliciones, ni con candidaturas comunes, ni con candidatos independientes. Las candidaturas surgidas de los acuerdos de participación serán registradas por el partido político y serán votadas con la denominación, emblema, color o colores de éste.
 
@@ -1107,9 +1107,9 @@ El acuerdo de participación a que se refiere el párrafo anterior, deberá pres
 
 En la propaganda y campaña electoral, se podrá mencionar a la asociación participante.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las asociaciones políticas deberán presentar cuatrimestralmente un informe de sus actividades a la Secretaría Ejecutiva con copia para el Órgano Interno de Control, anexando para tal efecto la documentación necesaria para acreditar la realización del objeto para el cual fueron constituidas.
 
@@ -1143,9 +1143,9 @@ El Consejo garantizará el derecho de audiencia en los trámites de cancelación
 
 #### CAPÍTULO I · Disposiciones Preliminares
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La organización de las elecciones estatales es una función que se realiza a través del INE y del Instituto en la forma y términos establecidos en la CPEUM, la LGIPE, la Constitución, el Código y demás normatividad aplicable.
 
@@ -1157,9 +1157,9 @@ El Instituto, en el ámbito de su competencia, contará con lo necesario para as
 
 #### CAPÍTULO II · De la Integración del Instituto
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Instituto es un organismo público dotado de personalidad jurídica y patrimonio propio, así como profesional en su desempeño; gozará de autonomía en su funcionamiento e independencia en sus decisiones y es el depositario del ejercicio de la función estatal de organizar las elecciones, así como los procesos de participación ciudadana y la educación cívica en el Estado, en los términos de las leyes de la materia. Sus principios rectores serán la certeza, la legalidad, la imparcialidad, la independencia, máxima publicidad, definitividad y objetividad, paridad y se realizarán con perspectiva de género.
 
@@ -1231,9 +1231,9 @@ VIII. Llevar a cabo la promoción del voto, la educación cívico-electoral, y c
 
 IX. Garantizar la paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral, así como prevenir, atender, sancionar y en su caso erradicar la violencia política contra las mujeres en razón de género, así como cumplir con las atribuciones que en esa materia le confieran la LGIPE, la LGPP, la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Consejo es el órgano superior de dirección y decisión electoral en el Estado, residirá en la ciudad de Aguascalientes y funcionará de manera permanente; estará integrado por un consejero Presidente y seis consejeros electorales, con derecho a voz y voto; el Secretario Ejecutivo y un representante de cada partido político, así como en tiempo electoral de un representante de cada candidatura independiente por el cargo de Gobernador, concurrirán a las sesiones sólo con derecho a voz. La conformación del Consejo deberá garantizar el principio de paridad de género.
 
@@ -1257,17 +1257,17 @@ El Instituto contará, además, con el personal administrativo y profesional nec
 
 Cuando se trate de la elección de Personas Magistradas y Personas Juzgadoras, el Consejo se integrará únicamente por las Consejerías Electorales, sin participación de las representaciones de los partidos políticos. Se invitará con voz a las sesiones a la persona titular de la Vocalía Ejecutiva del INE en el Estado.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las Consejerías Electorales locales deberán cumplir los requisitos establecidos en el Artículo 100 de la LGIPE así como el Reglamento de Elecciones del INE.
 
 Es obligación de las Consejerías Electorales, realizar actividades tendientes a mejorar la cultura democrática y la educación cívica en el Estado a través de estudios, investigaciones, foros, convenios, talleres y demás actividades e instrumentos que le permitan alcanzar dichos objetivos, debiendo informarse de ello en forma mensual al Consejo.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Presidencia del Consejo y las Consejerías Electorales serán electas y removidas de sus cargos en la forma y términos previstos en los capítulos III y IV del Título Segundo del Libro Tercero de la LGIPE.
 
@@ -1275,9 +1275,9 @@ Las personas representantes de cada uno de los partidos políticos serán design
 
 La representación de la candidatura independiente a la Gubernatura que en su caso participe, será designada por ella y podrá ser sustituida libremente en cualquier momento, previo aviso a la Presidencia del Consejo.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 El Consejo elegirá al Secretario Ejecutivo, al Director Administrativo, al Director de Capacitación y Organización Electoral y al Director Jurídico, en términos del Reglamento aplicable que expida el INE y conforme al procedimiento siguiente:
 
@@ -1313,9 +1313,9 @@ El procedimiento para la remoción será determinado en el reglamento que al efe
 
 Todos los integrantes del Instituto y sus funcionarios, deberán desempeñar sus actividades con eficiencia, probidad y profesionalismo. No deberán utilizar en beneficio propio o de terceros la información confidencial de que dispongan en razón de su cargo, ni la divulgarán sin autorización del Consejo.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Consejo, dentro y fuera del proceso electoral, se reunirá ordinariamente cuando menos una vez al mes y extraordinariamente cuando sea convocado por su Presidente o a solicitud de la mayoría de los consejeros electorales o de la mayoría de los representantes de los partidos políticos.
 
@@ -1439,9 +1439,9 @@ XXX. Las demás que le confiere la CPEUM, la LGIPE, la LGPP, aquéllas no reserv
 
 #### CAPÍTULO III · De la Presidencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la Presidencia del Consejo las atribuciones siguientes:
 
@@ -1505,9 +1505,9 @@ XIX. Las demás que le confiere la CPEUM, la Constitución, la LGIPE y este Cód
 
 #### CAPÍTULO IV · De la Secretaría Ejecutiva
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 El Secretario Ejecutivo deberá cumplir con los requisitos establecidos en el Reglamento aplicable que expida el INE, así como de los siguientes:
 
@@ -1617,9 +1617,9 @@ III. Dirección Jurídica.
 
 Las direcciones dependerán de la Presidencia del Consejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La persona titular de cualquier dirección ejecutiva, coordinación y unidad técnica, deberá cumplir con los requisitos establecidos en el Reglamento aplicable que expida el INE, además de los siguientes:
 
@@ -1715,9 +1715,9 @@ IX. Capacitar al personal del Instituto, a los Consejos Distritales, Municipales
 
 X. Las demás que le sean encomendadas por el Consejo, el Consejero Presidente y otras disposiciones.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para efectos de la capacitación de las Consejerías Distritales, Municipales y de Partidos Judiciales Electorales, el personal administrativo que no pertenezca al servicio profesional electoral nacional de los diversos órganos electorales, la Dirección de Capacitación y Organización Electoral, deberá presentar al Consejo, el programa de capacitación para la elección correspondiente, el cual deberá incluir los contenidos y el calendario de capacitación con lugares y horas de la misma, a efecto de que sea aprobada por el Consejo. A dicha capacitación podrán asistir las personas representantes de los partidos políticos acreditados ante el Consejo, o bien las personas que éstos acrediten para tal efecto.
 
@@ -1773,9 +1773,9 @@ III. Las titularidades de la Dirección de Capacitación y Organización Elector
 
 La persona titular de la Presidencia podrá convocar a la persona titular del Órgano Interno de Control a las sesiones de la Junta Estatal Ejecutiva, el cual podrá participar sólo con voz.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La Junta Estatal Ejecutiva se reunirá por lo menos una vez al mes con los siguientes propósitos:
 
@@ -1811,9 +1811,9 @@ Durante el tiempo que transcurra entre los procesos electorales, la Junta Estata
 
 Los consejos distritales electorales son los responsables de organizar las elecciones dentro de sus respectivos distritos, conforme a lo dispuesto por la LGIPE y este Código. Gozarán de autonomía en su funcionamiento e independencia en sus decisiones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Con residencia en cada uno de los distritos electorales en que se divide el Estado, funcionará un Consejo Distrital que, a más tardar en la primera semana del mes de febrero del año de la elección, iniciará sus sesiones. A partir de esa fecha y hasta la terminación del proceso electoral, sesionará por lo menos una vez al mes.
 
@@ -1821,9 +1821,9 @@ Dichos Consejos podrán ser clausurados antes de la conclusión del proceso elec
 
 El Consejo velará por el cumplimiento al principio de definitividad en los términos del presente Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos Distritales Electorales se integrarán por cinco Consejerías Electorales propietarias, con derecho a voz y voto, de entre las cuales una de ellas ocupará la Presidencia; por un Secretario Técnico y por un representante de cada uno de los partidos políticos y el que corresponda a cada candidato independiente en la elección del Congreso del Estado, con derecho a voz.
 
@@ -1859,9 +1859,9 @@ El Consejo nombrará a las personas que ocuparán las suplencias generales para 
 
 Ante la falta de la persona titular de la Presidencia de un Consejo Distrital a una sesión, las consejerías distritales designarán de entre ellas a quien presidirá exclusivamente esa sesión, debiéndose asentar esa situación en el acta correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para ser persona titular de la Consejería Electoral o de la Secretaría Técnica de un Consejo Distrital, Municipal o de Partido Judicial Electoral se deben cumplir con los requisitos establecidos en el Reglamento aplicable que expida el INE, además de los siguientes:
 
@@ -1935,9 +1935,9 @@ XIII. Las demás que les confiere este Código.
 
 #### CAPÍTULO II · De la Presidencia del Consejo Distrital
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la Presidencia del Consejo Distrital las atribuciones siguientes:
 
@@ -1979,13 +1979,13 @@ XIII. Coadyuvar con el Consejo General en la organización de los debates de can
 
 XIV. Las demás establecidas por la LGIPE, el presente Código y las que le sean conferidas por el Consejo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO III · De la Secretaría Técnica del Consejo Distrital
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la persona titular de la Secretaría Técnica del Consejo Distrital Electoral las siguientes atribuciones:
 
@@ -2023,9 +2023,9 @@ X. Las demás que le confiera el Presidente o el Consejo Distrital.
 
 Los consejos municipales electorales son los responsables de celebrar el cómputo de la elección de Ayuntamiento de los once Municipios del Estado, conforme a lo dispuesto en este Código, gozarán de autonomía en su funcionamiento e independencia en sus decisiones.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 Con residencia en cada una de las cabeceras municipales de cada uno de los once municipios del Estado, funcionará un Consejo Municipal que a más tardar la primera semana del mes de febrero del año de la elección, iniciará sus sesiones. A partir de esa fecha y hasta la terminación del proceso electoral, sesionará por lo menos una vez al mes.
 
@@ -2033,9 +2033,9 @@ Dichos Consejos podrán ser clausurados antes de la conclusión del proceso elec
 
 El Consejo, velará por el cumplimiento al principio de definitividad en los términos del presente Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los consejos municipales electorales se integrarán por cinco Consejerías Electorales propietarias, con derecho a voz y voto, de entre las cuales una de ellas será la Presidencia; una Secretaría Técnica y por una persona representante de cada uno de los partidos políticos y la persona representante que corresponda a las planillas que obtengan la candidatura independiente en la elección de Ayuntamientos, con derecho a voz.
 
@@ -2055,9 +2055,9 @@ El Consejo nombrará suplencias generales para las consejerías municipales.
 
 Ante la falta del Presidente del Consejo Municipal a una sesión, los consejeros municipales designarán de entre ellos a quien presidirá exclusivamente esa sesión, debiéndose asentar esa situación en el acta correspondiente.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Son requisitos para una Consejería Electoral o ser titular de la Secretaría Técnica de un Consejo Municipal, los mismos establecidos para las Consejerías Distritales.
 
@@ -2103,9 +2103,9 @@ XII. Las demás que le confiere este Código.
 
 #### CAPÍTULO II · De la Presidencia del Consejo Municipal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la Presidencia del Consejo Municipal las atribuciones siguientes:
 
@@ -2143,13 +2143,13 @@ XI. Coadyuvar con el Consejo General en la organización de los debates de candi
 
 XII. Las demás establecidas en el presente Código y las que le sean conferidas por el Consejo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO III · De la Secretaría Técnica del Consejo Municipal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 100.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la persona titular de la Secretaría Técnica del Consejo Municipal las siguientes atribuciones:
 
@@ -2181,25 +2181,25 @@ IX. Expedir y proporcionar las copias de la documentación que le sea solicitada
 
 X. Las demás que le confiera la Presidencia o el propio Consejo Municipal.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ### TÍTULO TERCERO · (SIC)
+
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 DE LOS CONSEJOS DE PARTIDOS JUDICIALES ELECTORALES
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO I · De la Integración, Instalación y Funcionamiento de los Consejos de Partidos Judiciales Electorales.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 100 Bis.
 
-Los Consejos de los Partidos Judiciales Electorales son los responsables de celebrar el cómputo de la elección de Personas Magistradas y Personas Juzgadoras, y conforme a lo dispuesto en este Código, gozarán de autonomía en su funcionamiento e independencia en sus decisiones.
-
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
+Los Consejos de los Partidos Judiciales Electorales son los responsables de celebrar el cómputo de la elección de Personas Magistradas y Personas Juzgadoras, y conforme a lo dispuesto en este Código, gozarán de autonomía en su funcionamiento e independencia en sus decisiones.
+
 ###### ARTÍCULO 100 Ter.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos de Partidos Judiciales Electorales tendrán residencia en cada una de las sedes de los Partidos Judiciales en el Estado.
 
@@ -2219,9 +2219,9 @@ Ante la falta de la persona titular de la Presidencia del Consejo de Partido Jud
 
 Son requisitos para una Consejería Electoral o ser la persona titular de la Secretaría técnica de un Consejo de Partido Judicial Electoral, los mismos señalados para las Consejerías Distritales.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 100 Quater.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos de Partidos Judiciales Electorales y, en su caso, sus Órganos Auxiliares, tendrán las atribuciones siguientes:
 
@@ -2243,13 +2243,13 @@ VIII. Desempeñar funciones de educación cívica y promoción del voto; y
 
 IX. Las demás que le confiera este Código o el Consejo.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO II · De las Presidencias de los Consejos de los Partidos Judiciales Electorales.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 100 Quinquies.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponde a la Presidencia de los Consejos de los Partidos Judiciales Electorales, las atribuciones siguientes:
 
@@ -2275,13 +2275,13 @@ X. Coadyuvar con el Consejo, en su caso, en la organización de los foros de deb
 
 XI. Las demás establecidas en el presente Código y las que le sean conferidas por el Consejo.
 
-*ADICIONADO EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO III · De las Secretarías Técnicas de los Consejos de Partidos Judiciales Electorales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 100 Sexies.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponden a la Secretaría Técnica del Consejo de Partido Judicial Electoral las siguientes atribuciones:
 
@@ -2309,9 +2309,9 @@ X. Las demás que le confiera la Presidencia o el propio Consejo de Partido Judi
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La función de la Oficialía Electoral es atribución de la persona titular de la Secretaría Ejecutiva, así como de las personas titulares de las secretarías técnicas de los Consejos Distritales, Municipales y de Partido Judicial Electoral, los cuales tendrán fe pública en el ejercicio de sus atribuciones.
 
@@ -2349,9 +2349,9 @@ La función de la Oficialía Electoral no limita el derecho de los partidos pol�
 
 La Oficialía Electoral podrá realizar las funciones referidas en este Artículo de oficio o previa petición presentada por un partido político, candidatura independiente o candidatura para el cargo de Personas Magistradas o Personas Juzgadoras ante la Secretaría Ejecutiva, o Secretarías Técnicas, la que deberá cumplir con los requisitos y formas que señalen las disposiciones reglamentarias de la función de Oficialía Electoral.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La fe pública para actos o hechos de naturaleza electoral, sólo podrá ser delegada por la Secretaría Ejecutiva a las personas servidoras públicas adscritas al Instituto que cumplan con los siguientes requisitos:
 
@@ -2373,9 +2373,9 @@ V. Publicarse en el Periódico Oficial del Estado, sin lo cual, el Acuerdo no po
 
 El acuerdo a que se refiere este artículo, deberá ser emitido por el Secretario Ejecutivo un mes antes de que se inicie el proceso Electoral respectivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 104.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Dirección de Capacitación y Organización Electoral, previa aprobación de la Secretaría Ejecutiva, establecerá los programas de capacitación y evaluaciones para garantizar que las personas servidoras públicas que ejerzan la función de Oficialía Electoral cuenten con los conocimientos y probidad necesarios para el debido ejercicio de la función.
 
@@ -2393,27 +2393,27 @@ Las mesas directivas de casillas son los organismos electorales que tienen a su 
 
 #### CAPÍTULO I · De los Consejos y Otras Autoridades
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas servidoras públicas de los órganos electorales desempeñarán su función con probidad, no deberán utilizar ni divulgar la información reservada o confidencial de que dispongan en razón de su cargo, salvo para el estricto ejercicio de sus funciones
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las presidencias de los consejos electorales convocarán por escrito a la sesión de instalación del organismo electoral que presidan; éstos se instalarán válidamente con la mayoría de los consejeros electorales; y con los representantes que para esa fecha hubieren acreditado los partidos políticos o candidatos independientes que en su caso estén presentes.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 108.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos Distritales, Municipales y de Partido Judicial Electoral, dentro de las cuarenta y ocho horas siguientes a su instalación, remitirán copia del acta respectiva al Consejo. En idéntica forma procederán respecto de las subsecuentes sesiones.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los partidos políticos podrán acreditar a sus representantes ante los Consejos Electorales Distritales y Municipales desde el momento de su instalación.
 
@@ -2427,15 +2427,15 @@ Los partidos políticos y candidatos independientes podrán sustituir en todo ti
 
 Los Consejos de Partidos Judiciales Electorales, no tendrán representación de los partidos políticos.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Cuando la persona representante propietaria de un partido político o candidatura independiente o su respectivo suplente, no asista a la sesión a la que se le convocó, la Presidencia del Consejo respectivo requerirá a la persona representante para que asista a la siguiente sesión y dará aviso al partido político o candidatura independiente, así como al Consejo de cada inasistencia.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos Distritales y municipales, expedirán a solicitud de las personas representantes de los partidos políticos o de las candidaturas independientes acreditados, copias certificadas de las actas de las sesiones que celebren, las cuales deberán ser previamente pagadas por los solicitantes. La Secretaría Técnica del órgano correspondiente recabará el recibo de las copias certificadas que se expidan conforme a este Artículo.
 
@@ -2451,15 +2451,15 @@ II. Conminar a abandonar el local, y
 
 III. Solicitar el auxilio de la fuerza pública para restablecer el orden y expulsar a quienes lo hayan alterado.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En las sesiones de los Consejos Distritales y Municipales, sólo ocuparán lugar y tomarán parte en las deliberaciones, las Consejerías Electorales y las representaciones de los partidos políticos y de las candidaturas independientes acreditadas, a través de sus representantes.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 115.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para que los consejos electorales puedan sesionar válidamente es necesario que estén presentes más de la mitad de las consejerías.
 
@@ -2473,9 +2473,9 @@ El Instituto celebrará los convenios necesarios con las dependencias correspond
 
 Las autoridades federales, estatales y municipales están obligadas a proporcionar a los organismos electorales, a petición de los presidentes respectivos, los informes, certificaciones y el auxilio de la fuerza pública necesarios para el cumplimiento de sus funciones y resoluciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los consejos electorales determinarán su horario de labores y lo comunicarán oportunamente al Consejo. Los Consejos Distritales, Municipales y de Partido Judicial Electoral notificarán por estrados el domicilio de la persona titular de la Secretaría Técnica o persona autorizada para la recepción de los escritos de término fuera del horario de labores. En el caso de los Consejos Distritales y Municipales dicha notificación será practicada de forma personal a los partidos políticos.
 
@@ -2497,9 +2497,9 @@ II. Certificación de los hechos o documentos que existan en los archivos a su c
 
 III. Apoyo necesario para practicar las diligencias que les sean demandadas para fines electorales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las notarías públicas en ejercicio y las Personas Juzgadoras mantendrán abiertas sus oficinas el día de la elección y deberán atender las solicitudes que les hagan las y los miembros de las mesas directivas de casilla u otras modalidades de votación, las personas ciudadanas, las personas representantes de los partidos políticos y las candidaturas independientes, así como las candidaturas de Personas Magistradas y Personas Juzgadoras, para dar fe de hechos o certificar documentos concernientes a la elección.
 
@@ -2513,9 +2513,9 @@ Para el caso de las elecciones a cargos del Poder Judicial del Estado, las Perso
 
 #### CAPÍTULO II · Del Servicio Profesional Electoral
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas integrantes del servicio profesional electoral nacional del Instituto se regirán por lo dispuesto en el Título Tercero del Libro Cuarto de la LGIPE, el estatuto y demás disposiciones y acuerdos que apruebe el Consejo General.
 
@@ -2525,9 +2525,9 @@ Las personas integrantes del servicio profesional electoral nacional del Institu
 
 #### CAPÍTULO I · De los Sistemas Electorales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 123.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Poder Legislativo se deposita en el Congreso del Estado, el cual estará integrado por dieciocho diputaciones electas, según el principio de votación de mayoría relativa, mediante el sistema de distritos electorales uninominales y nueve diputaciones asignadas según el principio de representación proporcional, mediante el sistema de listas en una circunscripción plurinominal cuya demarcación es el Estado. El Congreso del Estado se renovará cada tres años.
 
@@ -2587,9 +2587,9 @@ V. (DEROGADA, P.O. 29 DE MAYO DE 2017)
 
 VI. (DEROGADA, P.O. 29 DE MAYO DE 2017)
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 127.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 A más tardar tres meses antes del inicio del proceso electoral, el Instituto podrá convenir con el INE que se haga cargo de la organización de los procesos electorales locales. La celebración del convenio correspondiente deberá ser aprobada por cuando menos cinco de los miembros del Consejo.
 
@@ -2753,9 +2753,9 @@ En el caso de los candidatos independientes, quienes aspiren a obtener una candi
 
 Asimismo, los partidos políticos deberán acreditar que realizaron los procesos internos establecidos en sus estatutos, reglamentos y demás ordenamientos que hayan emitido, en caso de no acreditarlo, se les negará el registro a los que no hayan cumplido con este requisito.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 142.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las plataformas electorales pueden ser de dos tipos: Política o Legislativa.
 
@@ -2767,13 +2767,13 @@ Las mencionadas plataformas deberán presentarse para su registro ante el Consej
 
 Para el caso de que un partido político y aspirantes a candidatura independiente no cumplan con esta obligación, el Consejo lo tendrá por no presentado y acreditado, y por lo tanto no podrá participar en el proceso electoral correspondiente.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE MAYO DE 2017*
-
 ##### SECCIÓN PRIMERA · Disposiciones Comunes
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
+*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE MAYO DE 2017*
 
 ###### ARTÍCULO 143.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 Corresponde a los partidos políticos, candidaturas comunes y coaliciones el derecho de solicitar el registro de candidatos a cargos de elección popular, por conducto del presidente del Comité Directivo Estatal o su equivalente de conformidad con sus estatutos, o del representante propietario o suplente acreditado ante el Consejo respectivo; en el caso de las candidaturas comunes en los términos que establezca este Código; y en el caso de las coaliciones en los términos del convenio de coalición; Los ciudadanos que aspiren a ser registrados como candidatos independientes deberán solicitarlo por su propio derecho.
 
@@ -2833,9 +2833,9 @@ Transcurrido el plazo establecido en el párrafo anterior, el partido político,
 
 Las personas aspirantes a candidaturas independientes deberán cumplir con los requisitos de elegibilidad previstos en los artículos 6º A y 6º B del presente Código.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 143 A.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 De no subsanarse las omisiones respecto de la observancia de las reglas de paridad de género por parte de los partidos políticos, coaliciones o candidatos independientes, se aplicará el siguiente procedimiento para garantizarla:
 
@@ -2851,9 +2851,9 @@ Tanto en el caso de mayoría relativa como de representación proporcional, la n
 
 Las listas de candidatos a diputados y ayuntamientos por ambos principios, deberán especificar cuáles integrantes de las listas están optando por reelegirse en sus cargos y el número de veces que han ocupado el mismo cargo de manera consecutiva, con independencia de los principios por los que hayan sido electos.
 
-*REFORMADO, P.O. 03 DE JULIO DE 2026*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO, P.O. 03 DE JULIO DE 2026*
 
 La solicitud del registro de candidaturas se hará del día primero al día quince de marzo del año de la elección.
 
@@ -2877,9 +2877,9 @@ III. El Consejo Municipal respectivo: La planilla de ayuntamiento por el princip
 
 El instituto podrá habilitar un sistema electrónico para generar documentos del registro de candidatos, que para tal efecto diseñe la coordinación de informática.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 146.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2018*
 
 Los consejos distritales y municipales comunicarán al Consejo, la solicitud del registro de candidatos dentro de las cuarenta y ocho horas siguientes a la fecha en que se lleve a cabo.
 
@@ -2959,9 +2959,9 @@ Los partidos políticos podrán registrar simultáneamente en el mismo proceso e
 
 Para el registro de candidatos de coalición según corresponda, deberá acreditarse que se cumplió con lo dispuesto en la LGPP y en la LGIPE.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 154.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2018*
 
 Recibida una solicitud de registro de candidaturas de los partidos políticos o candidatos independientes por el presidente o el secretario del consejo que corresponda, se verificará en el plazo establecido en el artículo 144 del Código que se cumplió con los requisitos constitucionales y legales.
 
@@ -2977,9 +2977,9 @@ Los consejos distritales y municipales según sea el caso, comunicarán dentro d
 
 De igual manera, el Consejo comunicará a los consejos distritales y municipales según sea el caso, las determinaciones que haya tomado sobre el registro de las listas de candidatos de los partidos políticos y candidaturas independientes por el principio de representación proporcional que les corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 155.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos, coaliciones y candidaturas comunes podrán sustituir a los candidatos registrados de acuerdo con las disposiciones siguientes:
 
@@ -2993,21 +2993,21 @@ III. Vencido el plazo a que se refiere el artículo 144 sólo podrán sustituirl
 
 IV. En los casos que la renuncia o negativa del candidato fuere notificada por el mismo Consejo, éste lo hará del conocimiento del partido político o coalición de que se trate a efecto de que proceda a sustituirlo.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 156.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 El Consejo enviará para su publicación en el Periódico Oficial del Estado la relación completa de candidatos registrados dentro de los tres días siguientes al de la celebración de las sesiones en que fueron aprobados los registros.
 
 Las cancelaciones de registro o sustitución de candidatos, se mandarán publicar en el Periódico Oficial del Estado dentro de los tres días siguientes en que se produzcan.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2017*
-
 ##### SECCIÓN SEGUNDA · De la Reelección Consecutiva
 
-*REFORMADO, P.O. 03 DE JULIO DE 2026*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 29 DE MAYO DE 2017*
 
 ###### ARTÍCULO 156 A.
+
+*REFORMADO, P.O. 03 DE JULIO DE 2026*
 
 Las disposiciones relativas a la reelección consecutiva de diputaciones locales y de integrantes de los Ayuntamientos previstas en este Código serán aplicables únicamente hasta el proceso electoral local ordinario inmediato anterior al año 2030.
 
@@ -3019,17 +3019,17 @@ Las personas suplentes podrán ser electas para el periodo inmediato con el car�
 
 (DEROGADO, P.O. 29 DE JUNIO DE 2020)
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTICULO 156 C.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2017*
 
 Los servidores públicos que participen en los procesos de reelección consecutiva no podrán hacer uso de los recursos institucionales de los que dispongan por el ejercicio de sus funciones, para promoverse con fines electorales.
 
 #### CAPÍTULO IV · De las Campañas Electorales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 La campaña electoral, para los efectos de este Código, es el conjunto de actividades llevadas a cabo por los partidos políticos, las coaliciones, candidaturas comunes y los candidatos registrados para la obtención del voto.
 
@@ -3055,9 +3055,9 @@ Para los efectos de lo dispuesto por el párrafo octavo del artículo 134 de la 
 
 Asimismo, durante el tiempo que comprendan las campañas electorales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes federales y estatales, como de los municipios y cualquier otro ente público. Se exceptúan las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 159.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Los gastos que realicen los partidos políticos, las coaliciones, las candidaturas comunes y los candidatos registrados, en la propaganda electoral y las actividades de campaña, no podrán rebasar los topes que para cada elección acuerde el Consejo.
 
@@ -3073,9 +3073,9 @@ IV. Gastos de producción de los mensajes para radio y televisión: Los realizad
 
 No se considerarán dentro de los topes de campaña los gastos que realicen los partidos para su operación ordinaria y para el sostenimiento de sus órganos directivos y de sus organizaciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 160.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 La propaganda y mensajes que en el curso de las precampañas y campañas electorales difundan los partidos políticos y los candidatos independientes se ajustarán a lo dispuesto por el primer párrafo del artículo 6º de la CPEUM.
 
@@ -3125,9 +3125,9 @@ El Consejero Presidente podrá solicitar a las autoridades competentes los medio
 
 Los partidos políticos, coaliciones, candidaturas comunes o candidatos que decidan dentro de la campaña electoral realizar marchas o reuniones que impliquen una interrupción temporal de la vialidad, deberán hacer del conocimiento de la autoridad competente su itinerario a fin de que ésta provea lo necesario para modificar la circulación vehicular y garantizar el libre desarrollo de la marcha o reunión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020) (F. DE E., P.O. 9 DE JULIO DE 2020*
-
 ###### ARTÍCULO 162.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020) (F. DE E., P.O. 9 DE JULIO DE 2020*
 
 La propaganda que los candidatos utilicen durante la campaña electoral deberá contener, en todo caso, una identificación precisa del partido político o coalición que ha registrado al candidato.
 
@@ -3185,27 +3185,27 @@ Los candidatos independientes que incurran en la falta señalada en el párrafo 
 
 Las quejas motivadas por la propaganda impresa de los partidos políticos y candidatos serán presentadas al Secretario Ejecutivo o al Secretario Técnico respectivo, a fin de que se verifiquen los hechos, se integre el expediente y se remita al Tribunal para su resolución.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 164.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 Los organismos electorales, dentro del ámbito de su competencia, velarán por la observancia de estas disposiciones y adoptarán las medidas a que hubiere lugar, con el fin de asegurar a partidos políticos, coaliciones, candidaturas comunes y candidatos el pleno ejercicio de sus derechos en la materia.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 165.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos, coaliciones, candidaturas comunes y candidatos que rebasen los topes de gastos de campaña se harán acreedores a las sanciones establecidas por este Código.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 166.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 Para la publicación de cualquier encuesta o sondeo de opinión sobre asuntos electorales, en el período comprendido desde el inicio del proceso electoral y hasta dos horas después del cierre oficial de las casillas el día de la elección, se estará a lo dispuesto por el Reglamento aplicable que expida el INE en términos de lo establecido por el inciso a) del Apartado B de la Base V del artículo 41 de la CPEUM y en el Capítulo III del Título Primero del Libro Quinto de la LGIPE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 167.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 El Instituto organizará dos debates obligatorios entre todos los candidatos a Gobernador, los cuales serán transmitidos por las estaciones de radio y televisión en términos de lo dispuesto por el artículo 41 de la CPEUM y la LGIPE y el Reglamento aplicable que expida el INE.
 
@@ -3243,9 +3243,9 @@ La integración y ubicación de Mesas Directivas de Casilla se hará de conformi
 
 #### CAPÍTULO VI · De los Representantes de los Partidos Políticos y de los Candidatos Independientes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 172.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 En términos de lo dispuesto por el artículo 259 de la LGIPE y el Reglamento aplicable que expida el INE, los candidatos independientes, así como los partidos políticos una vez registrados sus candidatos, fórmulas y listas, hasta trece días antes del día de la elección, tendrán derecho a nombrar:
 
@@ -3303,9 +3303,9 @@ V. Los que expresamente les confieran el Consejo, Consejo Distrital o Consejo Mu
 
 #### CAPÍTULO VIII · De la Documentación y Material Electoral
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 176.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 La documentación y materiales electorales que se utilicen en las elecciones locales, se sujetarán a lo establecido en el Reglamento aplicable que expida el INE, y además tendrán las siguientes características:
 
@@ -3325,9 +3325,9 @@ La destrucción de la documentación y materiales electorales deberá llevarse a
 
 En la salvaguarda y cuidado de las boletas electorales, así como la destrucción de la documentación y materiales se estará a lo dispuesto en el Reglamento aplicable que expida el INE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 177.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Las boletas para la elección de Gobernador, diputados y de ayuntamientos, siempre que no se contravenga los lineamientos establecidos en el Reglamento aplicable que expida el INE, deberán contener lo siguiente:
 
@@ -3363,9 +3363,9 @@ En todo caso, el número de boletas que se impriman, no debe exceder del cinco p
 
 Las boletas electorales serán elaboradas en los Talleres Gráficos del Estado, bajo las mejores condiciones de seguridad en cuanto a su inviolabilidad, no falsificación, protección y cuidado. Cuando el Consejo determine que los Talleres Gráficos del Estado no garanticen las mejores condiciones de seguridad, objetividad e imparcialidad, siempre que cuente con razones suficientemente comprobables, o que en éstos no sea posible su elaboración utilizando los mecanismos de seguridad que apruebe el INE, se podrán elaborar en la iniciativa privada de conformidad con lo que señale la Ley Patrimonial del Estado.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 178.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2018*
 
 No habrá modificación a las boletas en caso de cancelación del registro, o sustitución de uno o más candidatos, si éstas ya estuvieran impresas. En todo caso, los votos contarán para los partidos políticos y los candidatos que estuviesen legalmente registrados ante el Consejo, consejos distritales o consejos municipales correspondientes.
 
@@ -3407,9 +3407,9 @@ Las actas que deban ser levantadas por la mesa directiva de casilla, deberán se
 
 Las boletas deberán obrar en poder de los consejos distritales electorales, diez días antes de la elección y serán selladas al reverso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Para el control de las boletas electorales además de lo establecido en el Reglamento aplicable que expida el INE, se tomarán las medidas siguientes:
 
@@ -3511,9 +3511,9 @@ Los consejos distritales sesionarán a partir de las ocho horas del día siguien
 
 #### CAPÍTULO III · De la Recepción de los Paquetes Electorales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 192.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Para la recepción de los paquetes electorales por los consejos distritales se estará a lo establecido en el Reglamento aplicable que expida el INE y conforme a las reglas siguientes:
 
@@ -3845,9 +3845,9 @@ Los consejos distritales y municipales deberán contar con los elementos humanos
 
 Los consejos distritales y municipales, en sesión previa a la jornada electoral, podrán acordar que el personal del Instituto pueda sustituirse o alternarse entre sí en las sesiones de computo, de manera que se pueda sesionar permanentemente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 228.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El cómputo distrital y municipal de la elección se sujetará al procedimiento establecido en el Reglamento aplicable del INE, los lineamientos que al efecto apruebe el Consejo General y en las reglas siguientes:
 
@@ -3999,9 +3999,9 @@ Todo partido político que obtenga el triunfo en la totalidad de los distritos u
 
 En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la legislatura que exceda en ocho puntos su porcentaje de Votación Emitida. Esta base no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su Votación Emitida más el ocho por ciento. Asimismo, en la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 235.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2017*
 
 Con base en los resultados finales de los cómputos de la elección de Ayuntamiento, el Consejo procederá a la asignación de regidurías de representación proporcional a los partidos políticos y planillas de candidatos independientes que tenga derecho a participar en la misma, para lo que es preciso observar lo siguiente:
 
@@ -4077,9 +4077,9 @@ Los ciudadanos que residan en el extranjero, podrán ejercer su derecho al voto 
 
 #### CAPÍTULO I · De los Sujetos, Responsabilidades y Sanciones
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 240.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2018*
 
 En la sustanciación de los procedimientos sancionadores además de las reglas establecidas en este Código, serán aplicables las disposiciones contenidas por el Reglamento de Quejas y Denuncias del Instituto Estatal Electoral de Aguascalientes.
 
@@ -4329,9 +4329,9 @@ V. Las señaladas en las fracciones VI, VII y VIII del párrafo anterior, con la
 
 Cuando las infracciones cometidas por precandidatos a cargos de elección popular, sean imputables exclusivamente a aquéllos, no procederá sanción alguna en contra del partido político de que se trate, sin embargo cuando el precandidato resulte electo en el proceso interno, el partido político no podrá registrarlo como su candidato.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 244 Bis.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Constituyen infracciones de candidatos y candidatas a cargos de Personas Magistradas y Personas Juzgadoras:
 
@@ -4499,9 +4499,9 @@ III. El incumplimiento, en lo conducente, de cualquiera de las disposiciones con
 
 Cuando el Instituto tenga conocimiento de la comisión de una infracción por parte de los ministros de culto, asociaciones, iglesias o agrupaciones de cualquier religión, informará a la Secretaría de Gobernación del Gobierno Federal para los efectos legales conducentes.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 250 A.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 La violencia política contra las mujeres en razón de género, dentro del proceso electoral o fuera de éste, constituye una infracción al presente Código, por parte de los sujetos de responsabilidad señalados en el artículo 241 de este Código, y se manifiesta, entre otras, a través de las siguientes conductas:
 
@@ -4555,9 +4555,9 @@ e) Tratamiento médico y/o psicoterapéutico especializado para víctima, a cost
 
 En la resolución correspondiente, el Tribunal deberá pronunciarse sobre todas y cada una de las medidas de reparación previstas en este artículo, argumentando de manera suficiente, las razones concretas que lo llevaron a determinar su aplicación o no.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 251.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Para la individualización de las sanciones a que se refiere este Libro, una vez acreditada plenamente la existencia de una infracción y su imputación, la autoridad electoral deberá tomar en cuenta las circunstancias que rodean la contravención de la norma administrativa, entre otras, las siguientes:
 
@@ -4619,9 +4619,9 @@ IV. Las Secretarías Técnicas Distritales y de Partidos Judiciales Electorales.
 
 Los Consejos Distritales, Municipales y de Partido Judicial Electoral en sus respectivos ámbitos de competencia, fungirán como órganos auxiliares, para la tramitación de los procedimientos sancionadores, salvo lo establecido en el Artículo 268 de este Código.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 253.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las notificaciones se harán a más tardar dentro de los tres días hábiles siguientes al que se dicten las resoluciones que las motiven y surtirán sus efectos el mismo día de su realización.
 
@@ -4697,9 +4697,9 @@ Asimismo, se podrán admitir aquellos elementos probatorios que, habiendo sido s
 
 Los órganos que sustancien el procedimiento podrán hacer uso de los medios de apremio para hacer cumplir sus resoluciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 256.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Las pruebas admitidas y desahogadas serán valoradas en su conjunto, atendiendo a las reglas de la lógica, la experiencia y de la sana crítica, los principios rectores de la función electoral, y los principios que rigen el derecho sancionador electoral, con el objeto de que produzcan convicción sobre los hechos denunciados. No tendrán valor alguno las pruebas rendidas con infracción de lo dispuesto en este Código.
 
@@ -4873,9 +4873,9 @@ IV. Constituyan casos de violencia política contra las mujeres en razón de gé
 
 Cuando la queja o denuncia verse sobre propaganda política o electoral en radio y televisión, podrá ser presentada ante el Secretario Ejecutivo quién, sin más trámite, la remitirá al INE para los efectos legales conducentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 269.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los procedimientos relacionados con la difusión de propaganda política o electoral que realicen los partidos políticos, las coaliciones, precandidaturas y las candidaturas, que calumnien, discriminen o denigren a las personas, sólo podrán iniciar a instancia de parte afectada. Tratándose de actos que constituyan violencia política contra las mujeres en razón de género en términos de este Código; la Secretaría Ejecutiva recibirá las denuncias de la parte afectada, y, además, deberá actuar de oficio cuando advierta la posible comisión de estas conductas.
 
@@ -4923,9 +4923,9 @@ V. La denuncia sea evidentemente frívola.
 
 En los casos anteriores la Secretaría Ejecutiva notificará al denunciante su resolución, por el medio más expedito a su alcance, dentro del plazo de veinticuatro horas; tal resolución deberá ser informada al Tribunal para su conocimiento.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 271.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La Secretaría Ejecutiva contará con un plazo de 24 horas contadas a partir de la presentación del escrito de denuncia o queja, para emitir acuerdo de admisión o desechamiento de la denuncia, o en su caso prevenir al denunciante para subsanar las omisiones de su escrito.
 
@@ -4957,9 +4957,9 @@ III. La Secretaría Ejecutiva resolverá sobre la admisión de pruebas y acto se
 
 IV. Concluido el desahogo de las pruebas, la Secretaría Ejecutiva concederá en forma sucesiva el uso de la voz al denunciante y al denunciado, o a sus representantes, quienes podrán alegar en forma escrita o verbal, por una sola vez y en tiempo no mayor a quince minutos cada uno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 273.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Celebrada la audiencia, la Secretaría Ejecutiva deberá turnar dentro de las veinticuatro horas posteriores al Tribunal, el expediente completo, exponiendo en su caso, las medidas cautelares y demás diligencias que se hayan llevado a cabo, así como un informe circunstanciado que deberá contener, por lo menos, lo siguiente:
 
@@ -5027,17 +5027,17 @@ La Secretaría Ejecutiva conocerá de las quejas o denuncias presentadas antes d
 
 #### CAPÍTULO I · De las Responsabilidades Administrativas
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 277.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 Para los efectos del presente Capítulo, las causas de responsabilidad en las que incurran los servidores públicos del Instituto se sustanciarán de acuerdo al procedimiento establecido en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y en lo que no contravenga, el Reglamento Interior de la Contraloría Interna del Instituto Estatal Electoral.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE JUNIO DE 2018*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 278.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 Serán causas de responsabilidad para los servidores públicos del Instituto, y faltas administrativas no graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, las siguientes:
 
@@ -5103,9 +5103,9 @@ X. Las demás que determine esté Código o las leyes que resulten aplicables.
 
 #### CAPÍTULO ÚNICO · Del Contralor y sus Facultades
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 288.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Órgano Interno de Control es aquel previsto en el artículo 17, Apartado B, párrafo noveno de la Constitución, el cual se encarga de la fiscalización de los recursos y programas del citado Instituto.
 
@@ -5139,9 +5139,9 @@ III. Sustraer, destruir, ocultar o utilizar indebidamente la documentación e in
 
 IV. Conducirse con parcialidad en los procedimientos de supervisión e imposición de sanciones a que se refiere este Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 290.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Órgano Interno de Control del Instituto tendrá las facultades siguientes:
 
@@ -5207,21 +5207,21 @@ XXVII. En caso de que el INE delegue al Instituto la función de los ingresos y 
 
 XXVIII. Las demás que le otorgue este Código o las leyes aplicables en la materia.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 291.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los servidores públicos adscritos al Órgano Interno de Control del Instituto y, en su caso, los profesionales contratados para la práctica de auditorías deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo de desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 292.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los órganos, áreas ejecutivas y servidores públicos del Instituto estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que este Código o las leyes aplicables les confiere.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 293.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Si transcurrido el plazo establecido por el Órgano Interno de Control, el órgano o área fiscalizada, sin causa justificada, no presenta el informe o documentos que se le soliciten, éste procederá a fincar las responsabilidades que correspondan conforme a derecho.
 
@@ -5233,15 +5233,15 @@ El Órgano Interno de Control, además de imponer la sanción respectiva, requer
 
 Durante el desahogo de los procedimientos administrativos tendientes, en su caso, al fincamiento de responsabilidades, los servidores públicos tendrán asegurado el ejercicio de los derechos fundamentales establecidos en la CPEUM, y podrán interponer el juicio respectivo para dirimir los conflictos o diferencias laborales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE JUNIO DE 2020*
-
 ### TÍTULO CUARTO · DE LA FISCALÍA ESPECIALIZADA EN DELITOS ELECTORALES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE JUNIO DE 2020*
 
 #### CAPÍTULO ÚNICO · De su Titular y Facultades
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 294.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La Fiscalía Especializada en Delitos Electorales será competente para investigar, perseguir y proceder de oficio con el inicio de las investigaciones de los delitos electorales tratándose de los Procesos Electorales para la renovación de los cargos de los Poderes Ejecutivo, Legislativo y Judicial del Estado de Aguascalientes, cuando no sea competente la Federación conforme a lo dispuesto en los artículos 21 y 22 de la Ley General en Materia de Delitos Electorales, y tendrá, además de las que le otorga la ley de la materia, las siguientes facultades:
 
@@ -5337,17 +5337,17 @@ El recurso de Revisión del Procedimiento Especial Sancionador para impugnar una
 
 #### CAPÍTULO I · Disposiciones Preliminares
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 298.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Las disposiciones del presente Título rigen para el trámite, sustanciación y resolución de los medios de impugnación que regula el presente ordenamiento. A falta de disposición expresa se estará a lo dispuesto por la Ley General del Sistema de Medios de Impugnación en Materia Electoral.
 
 En ningún caso la interposición de los medios de impugnación señalados en el artículo anterior, producirá efectos suspensivos sobre el acto o la resolución impugnada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 299.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Para la resolución de los medios de impugnación previstos en esta ley, las normas se interpretarán conforme a la CPEUM, los tratados o instrumentos internacionales celebrados por el Estado Mexicano, así como a los criterios gramatical, sistemático y funcional. A falta de disposición expresa, se aplicarán los principios generales del derecho.
 
@@ -5813,15 +5813,15 @@ Los recursos obtenidos de las medidas de apremio y correcciones disciplinarias s
 
 #### CAPÍTULO I · De la Procedencia
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 330.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Es competente para conocer del recurso de inconformidad el Consejo. El recurso de inconformidad procede contra actos o resoluciones de los Consejos Distritales, Municipales o de Partido Judicial Electoral, según corresponda.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 331.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El recurso de inconformidad deberá presentarse, según corresponda ante el Consejo Distrital, Municipal o de Partido Judicial Electoral, que emita el acto o resolución impugnada. Este recurso procederá exclusivamente durante la etapa de preparación de la elección.
 
@@ -5963,9 +5963,9 @@ b) La declaración de validez de la elección;
 
 c) El otorgamiento de la constancia de mayoría.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 340.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El escrito de protesta por los resultados contenidos en el acta de escrutinio y cómputo de la casilla, es un medio que pueden hacer valer únicamente los representantes de los partidos políticos o en su caso de las candidaturas independientes en el que manifiestan presuntas violaciones durante el día de la jornada electoral, siendo un medio para establecer la existencia de presuntas violaciones.
 
@@ -6007,9 +6007,9 @@ VI. La conexidad en su caso, que guarde con otras impugnaciones.
 
 #### CAPÍTULO III · De la Legitimación y Personería
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 342.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El recurso de nulidad sólo podrá ser promovido por los partidos políticos, coaliciones, candidaturas comunes o candidaturas.
 
@@ -6045,9 +6045,9 @@ VIII. Declarar la nulidad de la elección de Personas Magistradas o Personas Juz
 
 #### CAPÍTULO I · De las Reglas Generales
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 344.
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los efectos de las nulidades decretadas por el Tribunal respecto de la Votación Emitida en una o varias casillas, en uno o varios centros de votación o de una elección de Gobernador, de diputados de mayoría relativa, representación proporcional o en un municipio para un Ayuntamiento o asignación de regidores de representación proporcional, o de cargos de Personas Magistradas o Personas Juzgadoras, se contraen exclusivamente a la votación o elección para la que expresamente se haya hecho valer el recurso de nulidad.
 
@@ -6061,15 +6061,15 @@ Cuando el candidato que haya obtenido la constancia de mayoría no reúna los re
 
 Tratándose de la inasignabilidad de candidatos a diputados y regidores por el principio de representación proporcional, se asignará el lugar al candidato propietario de la fórmula que sea asignable en el orden de prelación de la lista correspondiente al mismo partido.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 347.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 Los partidos políticos, coaliciones, candidaturas comunes o candidatos no podrán invocar a su favor, a través de algún medio de impugnación, causales de nulidad, hechos o circunstancias que ellos mismos hayan provocado, y solamente podrán invocar aquellas causales que expresamente prevé este Código.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 348.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 En caso de que en el Recurso de Nulidad se invoquen errores, fallas, inconsistencias o ilegalidades referentes a las actas de escrutinio y cómputo, el Tribunal procederá de la siguiente manera:
 
@@ -6179,9 +6179,9 @@ Para la tramitación, sustanciación y resolución de este recurso, serán aplic
 
 #### CAPÍTULO ÚNICO · De sus Funcionarios y Atribuciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 354.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Tribunal es el máximo órgano jurisdiccional especializado en el Estado en materia electoral; gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones; se regirá por los principios de certeza, imparcialidad, objetividad, legalidad, probidad, definitividad, máxima publicidad y perspectiva de género; funcionará de manera permanente y tendrá a su cargo la substanciación y resolución, en única instancia, de los medios de impugnación establecidos en este Código.
 
@@ -6299,9 +6299,9 @@ e) Turnar a los magistrados los asuntos de su competencia.
 
 IX. Las demás que le confiera el Pleno del Tribunal, las disposiciones reglamentarias aplicables y este Código.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTÍCULO 358.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Tribunal contará con un Secretario General de Acuerdos y tres secretarios de estudio, los cuales serán designados por el Pleno y deberán cumplir los siguientes requisitos:
 
@@ -6403,9 +6403,9 @@ Las disposiciones establecidas en el presente Código para los candidatos de par
 
 #### CAPÍTULO II · De los Derechos y Obligaciones de los Candidatos Independientes
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 365.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 Los ciudadanos podrán solicitar al Consejo su registro como candidatos independientes a cargos de elección popular que correspondan.
 
@@ -6517,9 +6517,9 @@ La propaganda política o electoral que difundan los candidatos independientes d
 
 Los candidatos independientes, en ningún momento podrán contratar o adquirir, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 374.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 En ningún caso, los candidatos independientes participarán en los procedimientos de asignación de diputados por el principio de representación proporcional.
 
@@ -6577,9 +6577,9 @@ Los ciudadanos solo podrán expresar su apoyo a un aspirante a una candidatura i
 
 #### CAPÍTULO II · Del Procedimiento de Pre Registro de Aspirantes y de Registro de Candidatos Independientes
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 380.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 Corresponde al Consejo llevar a cabo los procedimientos y emitir la resolución de pre registro de aspirantes a candidaturas independientes, para ello, el Consejo emitirá, a más tardar el día quince de enero del año de la elección, una convocatoria abierta a los ciudadanos que deseen aspirar por una candidatura independiente, la cual deberá contener por lo menos:
 
@@ -6635,9 +6635,9 @@ Las cédulas de apoyo ciudadano una vez concluido el proceso electoral local res
 
 En el caso de que dos o más aspirantes soliciten registro como candidato independiente a un mismo cargo de elección popular y cumplan con los requisitos que establece el presente Código, la autoridad electoral registrará a todos ellos.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2017*
-
 ###### ARTÍCULO 387.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2017*
 
 La manifestación de la intención de ser candidato independiente será presentada en el tiempo de pre registro, la cual contendrá los siguientes datos y deberá acompañarse de los documentos que se enlistan a continuación:
 
@@ -6667,9 +6667,9 @@ XII. Copia de la credencial para votar del ciudadano que aspire a ser candidato 
 
 XIII. La plataforma electoral.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 387 A.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JUNIO DE 2018*
 
 La solicitud de registro de candidatos independientes de aquellos que primero obtuvieron la calidad de aspirantes, será presentada ante el Consejo, Consejo Distrital o Municipal dependiendo el cargo para el que se postula, debiendo contener:
 
@@ -6865,27 +6865,27 @@ Las decisiones de los órganos electorales pueden ser impugnadas jurisdiccionalm
 
 Las campañas electorales de los candidatos independientes se sujetarán a las reglas establecidas en el Capítulo IV del Título Segundo, Libro Tercero de este Código, por lo tanto, en caso de incumplir con las mismas se harán merecedores a las sanciones que correspondan.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 402.
+
+*REFORMADO, P.O. 27 DE JUNIO DE 2018*
 
 El candidato independiente deberá presentar ante el Consejo correspondiente, la relación de integrantes de su comité de campaña electoral, señalando las funciones de cada uno y el respectivo domicilio oficial en la Capital del estado, cabecera municipal sede de distrito o cabecera municipal, según corresponda.
 
-*ADICIONADO CON LOS TÍTULOS, CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ## LIBRO SÉPTIMO · PROCESO ELECTORAL DE CARGOS DE PERSONAS MAGISTRADAS Y PERSONAS JUZGADORAS DEL PODER JUDICIAL DEL ESTADO
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS TÍTULOS, CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ### TÍTULO PRIMERO · De la Elección del Poder Judicial
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 403.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las Magistraturas del Supremo Tribunal de Justicia y del Tribunal de Disciplina, así como Juezas y Jueces del Poder Judicial del Estado, serán electas por mayoría relativa y voto directo de la ciudadanía conforme a las bases, procedimientos, requisitos y periodos que establece la Constitución, la LGIPE, el presente Código y demás normativa que el Instituto emita.
 
@@ -6893,39 +6893,39 @@ La elección ordinaria de las Personas Magistradas y Personas Juzgadoras, se lle
 
 El Instituto, será la autoridad responsable de la organización del proceso electivo de cargos de Personas Magistradas y Personas Juzgadoras, su jornada electoral, los cómputos de los resultados electorales y la declaratoria de validez de las elecciones.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 404.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La elección de las Magistraturas del Supremo Tribunal de Justicia y las Magistraturas del Tribunal de Disciplina Judicial se llevará a cabo a nivel estatal.
 
 Las Personas Juzgadoras serán electas por partido o partidos judiciales, a excepción de aquellas con competencia por territorio en todo el Estado.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 405.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 A falta de disposición expresa dentro de este Libro, se aplicará lo dispuesto en el Artículo 4° de este Código.
 
 En ningún caso los medios de impugnación producirán efectos suspensivos sobre la resolución o el acto impugnado.
 
-*ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ### TÍTULO SEGUNDO · Del Proceso Electoral de los cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 #### CAPÍTULO PRIMERO · Reglas Generales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 406.
 
-El proceso electoral de los cargos de Personas Magistradas y Personas Juzgadoras es el conjunto de actos, ordenados por la Constitución y el Código, realizados por las autoridades electorales, los Poderes del Estado, así como por la ciudadanía, que tiene por objeto la renovación periódica de los cargos de Personas Magistradas y Personas Juzgadoras.
-
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
+El proceso electoral de los cargos de Personas Magistradas y Personas Juzgadoras es el conjunto de actos, ordenados por la Constitución y el Código, realizados por las autoridades electorales, los Poderes del Estado, así como por la ciudadanía, que tiene por objeto la renovación periódica de los cargos de Personas Magistradas y Personas Juzgadoras.
+
 ###### ARTÍCULO 407.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para los efectos de este Código, el proceso de elección de los cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado comprende las siguientes etapas:
 
@@ -6959,13 +6959,13 @@ De conformidad a la viabilidad presupuestal, el Instituto habilitará a las pers
 
 Una vez llevada a cabo la declaratoria de validez de la elección y previo a la toma de protesta, el Órgano de Administración determinará la adscripción de los cargos a ocupar en los respectivos órganos del Poder Judicial del Estado.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO SEGUNDO · De la Convocatoria y Postulación de Candidaturas
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 408.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La elección se desarrollará conforme el siguiente procedimiento:
 
@@ -7015,33 +7015,33 @@ Los Poderes podrán postular a la misma persona para el cargo a elegir. Los Pode
 
 Las Personas Magistradas y Personas Juzgadoras que ocupen un cargo de los que hayan de someterse a elección popular, deberán manifestar su deseo de participar en la elección, antes del cierre de registros previsto en la convocatoria.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 409.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Es derecho de la ciudadanía participar en igualdad de condiciones en los procesos de evaluación de cumplimiento de los requisitos y selección de candidaturas, para todos los cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado. Estos procesos serán públicos, abiertos, transparentes, inclusivos, accesibles y deberán garantizar la participación de todas las personas interesadas que cumplan con los requisitos, condiciones y términos que determine la Constitución y este Código.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 410.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, el Poder postulante podrá solicitar al Consejo su sustitución, antes del inicio de la impresión de las boletas electorales, para lo cual observará el procedimiento de insaculación sobre el listado de aquellos finalistas que no fueren seleccionados para el cargo que se trate.
 
-*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO TERCERO · De la Organización de la Elección
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 411.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Instituto es la autoridad responsable de la organización, desarrollo y cómputo de la elección de Personas Magistradas y Personas Juzgadoras, así como de declarar la validez de la elección. En el cumplimiento de sus atribuciones, garantizará la observancia de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad, así como la paridad de género.
 
 La etapa de preparación de la elección correspondiente iniciará con la primera sesión que el Consejo celebre en el mes de octubre anterior a la elección.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 412.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Corresponde al Consejo:
 
@@ -7067,53 +7067,53 @@ Por cada Partido Judicial deberá designarse un Consejo de Partido Judicial Elec
 
 El Consejo no podrá suspender o interrumpir los procesos o actividades relacionadas con la organización, desarrollo y cómputo de la elección de Personas Magistradas y Personas Juzgadoras.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Primera · De la Propaganda
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 413.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Durante el tiempo que comprendan las campañas electorales, las candidaturas a cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado, podrán difundir su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada bajo el derecho al ejercicio de la libertad de expresión, siempre que no excedan o contravengan los parámetros constitucionales y legales aplicables.
 
 Se entiende por propaganda de candidaturas a cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado, al conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que difundan las candidaturas durante el periodo de campaña con el objeto de dar a conocer a la ciudadanía su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada por la libertad de expresión, en cuyo caso, deberá evitar la emisión de pronunciamientos respecto del sentido de sus resoluciones o criterios jurisdiccionales que afecten o atenten contra la función jurisdiccional y sus principios rectores o contravenga lo dispuesto en la Constitución Federal.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 414.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los partidos políticos y las personas servidoras públicas no podrán realizar ningún acto de proselitismo o manifestarse públicamente a favor o en contra de candidatura alguna. Queda prohibido el uso de recursos públicos para fines de promoción y propaganda relacionados con los procesos de elección de Personas Magistradas y Personas Juzgadoras, de conformidad con lo dispuesto por el Artículo 134 de la Constitución Federal.
 
 Las Personas Magistradas y Personas Juzgadoras en funciones que sean candidatas a un cargo de elección deberán actuar con equidad, imparcialidad, neutralidad, objetividad y profesionalismo en los asuntos que conozcan, por lo que deberán abstenerse de utilizar los recursos materiales, humanos y financieros a su cargo con fines electorales.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 415.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Queda estrictamente prohibida la entrega de cualquier tipo de material en el que se oferte o entregue algún beneficio directo, indirecto, mediato o inmediato, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o interpósita persona. Dichas conductas serán sancionadas de conformidad con este Código y se presumirá como indicio de presión al electorado para obtener su voto.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 416.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Sólo se permitirá la difusión de candidaturas a cargos de Personas Magistradas y Personas Juzgadoras mediante uso de redes sociales o medios digitales para su promoción, siempre y cuando dichas candidaturas no realicen erogaciones para potenciar o amplificar sus contenidos.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 417.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Queda prohibida la contratación por sí o por interpósita persona de tiempos de radio y televisión para fines de promoción de las candidaturas, así como de espacios publicitarios y de promoción personal en medios de comunicación impresos o digitales.
 
 El Instituto generará un sistema de difusión en su página oficial para que la ciudadanía pueda conocer la información de cada una de las candidaturas.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Segunda · Encuestas y Sondeos de Opinión
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 418.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas físicas o morales que realicen encuestas o sondeos de opinión en el marco del proceso de elección de los cargos de Personas Magistradas y Personas Juzgadoras deberán observar las reglas, lineamientos y criterios que para el efecto emita el INE.
 
@@ -7125,13 +7125,13 @@ Queda prohibida la contratación y difusión de encuestas, por parte de personas
 
 La metodología, costos, personas responsables y resultados de las encuestas o sondeos serán difundidas por el Instituto en su página de Internet.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Tercera · De la Elección por Partidos Judiciales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 419.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 En el mes de junio del año previo al de la elección, el Órgano de Administración remitirá al Instituto la división del territorio estatal por partido judicial, indicando los municipios que abarcan, así como el número y materia de los juzgados que estén adscritos a cada uno de ellos.
 
@@ -7139,19 +7139,19 @@ La Junta Estatal Ejecutiva, con base en la información remitida por el Órgano 
 
 El Consejo General llevará a cabo la designación de las personas que integrarán los Consejos de Partido Judicial Electoral estrictamente indispensables para la realización de la elección que corresponda.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 420.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Instituto instalará los Consejos de Partido Judicial Electoral a que hace referencia el Artículo 100 bis de este Código, que coadyuvarán en la elección de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado, teniendo las mismas atribuciones a que se refiere este Código.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Cuarta · De las Mesas Directivas de Casilla o Centros de Votación.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 421.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La integración, ubicación y designación de las personas integrantes de las mesas directivas de casillas o centros de votación para la recepción de la votación, así como la capacitación de las personas funcionarias de casilla, se realizará en los términos dispuestos en la LGIPE, y en los acuerdos que emitan el Consejo General del INE y el Instituto.
 
@@ -7159,13 +7159,13 @@ El Consejo atenderá el diseño que establezca el INE de la estrategia diferenci
 
 La capacitación y los simulacros de las personas funcionarias adicionales de mesas directivas de casilla para la elección de Personas Magistradas y Personas Juzgadoras podrá realizarse a través de medios electrónicos.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Quinta · De las Boletas, Documentación y Materiales Electorales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 422.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para la emisión del voto, el Consejo tomando en cuenta las medidas de certeza que estime pertinentes, determinará el modelo de las boletas electorales, la documentación del proceso de elección de Personas Magistradas y Personas Juzgadoras y los materiales que serán utilizados en ésta.
 
@@ -7173,9 +7173,9 @@ El Instituto será responsable de la producción y distribución de la documenta
 
 No habrá modificación a las boletas en caso de sustitución de una o más candidaturas una vez que dé inicio el proceso de impresión.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 423.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Por cada tipo de elección se empleará una sola boleta que contendrá la siguiente información general:
 
@@ -7191,53 +7191,53 @@ Las boletas estarán adheridas a un talón con folio, del cual serán desprendib
 
 Las boletas serán elaboradas preferentemente por Talleres Gráficos del Estado, y en caso de no ser posible su elaboración en ellos, se podrán imprimir en la iniciativa privada de conformidad con lo que señale la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Aguascalientes y sus Municipios.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Sexta · De la Observación Electoral
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 424.
 
-El Instituto desarrollará, en términos de lo dispuesto por la LGIPE y por los lineamientos y criterios que emita el INE, las actividades que se requieran para garantizar el derecho de los ciudadanos a participar como observadores en la elección de los cargos de las Personas Magistradas y Personas Juzgadoras del Poder Judicial.
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
+El Instituto desarrollará, en términos de lo dispuesto por la LGIPE y por los lineamientos y criterios que emita el INE, las actividades que se requieran para garantizar el derecho de los ciudadanos a participar como observadores en la elección de los cargos de las Personas Magistradas y Personas Juzgadoras del Poder Judicial.
 
 ##### Sección Séptima · Del Acceso a los Tiempos en Radio y Televisión
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 425.
 
-Las candidaturas de cargos de Personas Magistradas y Personas Juzgadoras podrán tener acceso a la radio y televisión en los términos de la CPEUM y la LGIPE.
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+Las candidaturas de cargos de Personas Magistradas y Personas Juzgadoras podrán tener acceso a la radio y televisión en los términos de la CPEUM y la LGIPE.
 
 ##### Sección Octava · De las Campañas Electorales
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 426.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 La campaña electoral, para los efectos de este Libro, es el conjunto de actividades llevadas a cabo por las candidaturas a cargos de Personas Magistradas y Personas Juzgadoras del Poder Judicial del Estado para la obtención del voto por parte de la ciudadanía.
 
 Se entiende por actos de campaña las actividades que realicen las personas candidatas dirigidas al electorado para promover sus candidaturas, sujetas a las reglas de propaganda y a los límites dispuestos por la Constitución y en este Código.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 427.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas candidatas podrán participar durante el periodo de campañas en entrevistas de carácter noticioso y foros de debate organizados y brindados gratuitamente por el sector público, privado o social en condiciones de equidad, observando al efecto las directrices y acuerdos que al efecto emita el Consejo en observancia a lo dispuesto en este Código.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 428.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las campañas electorales para la promoción de las candidaturas establecidas en este Libro tendrán una duración de cuarenta y cinco días para las Personas Magistradas y treinta para las Personas Juzgadoras del Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 429.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las personas candidatas podrán erogar recursos con la finalidad de cubrir gastos personales, viáticos y traslados dentro del ámbito territorial que corresponda a su candidatura dentro de los periodos de campaña respectivos.
 
@@ -7247,29 +7247,29 @@ Queda prohibido que las personas candidatas, por sí o interpósita persona, hag
 
 La realización de actos anticipados de campaña implicará la cancelación de su postulación como persona candidata.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Novena · De las Actividades en Materia Registral y del Listado Nominal
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 430.
 
-Durante la Jornada Electoral se utilizará el Listado Nominal de Electores de forma física o digital, conforme lo determine el Consejo General del INE.
-
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+
+Durante la Jornada Electoral se utilizará el Listado Nominal de Electores de forma física o digital, conforme lo determine el Consejo General del INE.
 
 ###### ARTÍCULO 431.
 
-El Instituto solicitará el corte definitivo del estadístico del Listado Nominal aprobado por el INE, el cual será el insumo para el procedimiento de integración y determinación del número de boletas a emplearse en la elección.
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
+El Instituto solicitará el corte definitivo del estadístico del Listado Nominal aprobado por el INE, el cual será el insumo para el procedimiento de integración y determinación del número de boletas a emplearse en la elección.
 
 ##### Sección Décima · De las Actividades del Instituto para la Promoción de la Participación Ciudadana
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 432.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Consejo aprobará la metodología para la difusión y promoción de la participación ciudadana en el proceso de elección, privilegiando el uso de las tecnologías de la información y observando al efecto los principios de austeridad, eficacia y eficiencia del gasto público y viabilidad presupuestal.
 
@@ -7291,35 +7291,35 @@ Para efectos de las actividades que realice el Instituto para la promoción de l
 
 Para el cumplimiento del párrafo anterior, los Comités de Evaluación, remitirán la información que contendrá dicho micrositio.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 ##### Sección Décima Primera · De la Fiscalización
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 433.
 
-Para la fiscalización de las candidaturas a cargos del Poder Judicial del Estado, se estará a lo establecido en el artículo 526 de la LGIPE.
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
+Para la fiscalización de las candidaturas a cargos del Poder Judicial del Estado, se estará a lo establecido en el artículo 526 de la LGIPE.
 
 #### CAPÍTULO CUARTO · De la Jornada Electoral
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 434.
 
-La Jornada Electoral se desarrollará en los términos establecidos dentro de la LGIPE y el presente Código, debiéndose llenar al efecto la documentación que apruebe el Consejo por parte de las personas funcionarias de las mesas directivas de casilla y/o centros de votación, conforme a la estrategia de integración determinada por el INE.
-
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+
+La Jornada Electoral se desarrollará en los términos establecidos dentro de la LGIPE y el presente Código, debiéndose llenar al efecto la documentación que apruebe el Consejo por parte de las personas funcionarias de las mesas directivas de casilla y/o centros de votación, conforme a la estrategia de integración determinada por el INE.
 
 ###### ARTÍCULO 435.
 
-El Instituto, de conformidad con los lineamientos que emita el INE, podrá regular esta etapa.
-
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
+El Instituto, de conformidad con los lineamientos que emita el INE, podrá regular esta etapa.
+
 ###### ARTÍCULO 436.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Para determinar la validez o nulidad de los votos, se observarán las reglas siguientes:
 
@@ -7329,9 +7329,9 @@ b) El Instituto determinará la cantidad de votos válidos que pueda emitir cada
 
 c) Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado al menos una opción, o se realice de tal forma que no permita identificar el sentido de un voto o exceda el número total de personas a elegir.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 437.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El escrutinio y cómputo de las votaciones en casilla para los cargos de elección del Poder Judicial del Estado, se realizará conforme al número de funcionarios de casilla y preferentemente de forma simultánea a los cómputos a que se refiere el Artículo 214 de este Código, en el orden siguiente:
 
@@ -7341,45 +7341,45 @@ b) Personas Magistradas integrantes del Tribunal de Disciplina Judicial;
 
 c) Personas Juezas integrantes de los Juzgados de Primera Instancia.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO QUINTO · De los Cómputos y Sumatoria
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 438.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Los Consejos de los Partidos Judiciales Electorales y, en su caso, sus órganos auxiliares, realizarán el cómputo de las boletas o las actas que contengan las votaciones de las elecciones de Personas Magistradas y Personas Juzgadoras, a partir de la llegada del primer paquete y concluirá hasta que se reciba y compute el último paquete.
 
 El Consejo emitirá los lineamientos que regulen esta etapa.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 439.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Concluidos los cómputos de cada elección, los Consejos de los Partidos Judiciales Electorales, emitirán una constancia de resultados que contendrá los votos obtenidos dentro del consejo respectivo.
 
 Una vez que se hayan computado la totalidad de las elecciones por parte de los Consejos de Partido Judicial Electoral, se remitirán al Consejo para que proceda a realizar la sumatoria por tipo de elección.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO SEXTO · De la Asignación de Cargos
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 440.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Una vez que el Consejo realice la sumatoria final, procederá a asignar los cargos por materia de especialización entre las candidaturas que hayan obtenido el mayor número de votos, observando la paridad de género, y publicará los resultados de la elección.
 
 El resguardo de los paquetes electorales se realizará conforme a lo dispuesto en este Código.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
-
 #### CAPÍTULO SÉPTIMO · Entrega de Constancias de Mayoría y Declaración de Validez de la Elección
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE DICIEMBRE DE 2024*
 
 ###### ARTÍCULO 441.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 El Consejo entregará las constancias de mayoría a las candidaturas que resulten ganadoras y emitirá la declaración de validez de la elección respectiva.
 
@@ -7387,9 +7387,9 @@ Emitida la declaración de validez de la elección, el Instituto comunicará los
 
 El Tribunal Electoral, resolverá las impugnaciones que se hayan presentado contra las constancias de mayoría y declaración de validez, con la anticipación suficiente que garantice toda la cadena impugnativa.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
-
 ###### ARTÍCULO 442.
+
+*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
 Las Personas Magistradas y Personas Juzgadoras electas deberán tomar protesta ante el Congreso del Estado el día en que se instale el primer periodo ordinario de sesiones del año de la elección que corresponda.
 

@@ -30,9 +30,9 @@ Para los efectos de esta Ley, la relación jurídica de trabajo se entiende esta
 
 Se considera trabajador al servicio del Estado, para la aplicación de esta Ley, a toda persona que preste sus servicios intelectuales, físicos, o de ambos géneros, a las dependencias mencionadas mediante designación legal, en virtud de nombramiento o por figurar en las listas de raya o nóminas de pago de los trabajadores temporales.
 
-*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
-
 ###### ARTICULO 4.
+
+*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
 
 Los trabajadores al servicio del Estado, se clasifican en:
 
@@ -60,9 +60,9 @@ El reconocimiento de basificación para los trabajadores supernumerarios, con no
 
 Cuando los servidores públicos se jubilen o pensionen en los términos de esta Ley, se podrán cancelar las plazas correspondientes siempre y cuando, conforme al Presupuesto que aprobó la Cámara de Diputados, se transfieran las plazas de supernumerarios en trabajadores de base.
 
-*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
-
 ###### ARTICULO 7.
+
+*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
 
 Son trabajadores de confianza:
 
@@ -210,9 +210,9 @@ VI.- El salario y demás prestaciones que habrá de percibir el trabajador.
 
 Los trabajadores de los Poderes del Estado, se clasificarán conforme a lo señalado en el catálogo general de puestos del Gobierno del Estado, los trabajadores de las Entidades paraestatales sometidos al régimen de esta Ley, se clasifican conforme a sus propios catálogos que establezcan dentro de su régimen interno siguiendo los lineamientos que al respecto emita el Ejecutivo Estatal. En la formación, aplicación y actualización de los catálogos de puestos, se escuchará la opinión de la representación sindical respectiva.
 
-*REFORMADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
-
 ###### ARTICULO 16.
+
+*REFORMADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
 
 Para el otorgamiento de las licencias y permisos que deban concederse a los trabajadores para el desempeño de comisiones de carácter accidental o permanente o para ocuparse de asuntos personales o por responsabilidades familiares deberá estarse en todo tiempo a lo previsto por el artículo 41 de la presente Ley.
 
@@ -254,9 +254,9 @@ Cuando por circunstancias especiales deban aumentarse las horas de jornada máxi
 
 Para efecto de lo anterior, se requerirá autorización por escrito del titular de las dependencias o entidades de la administración pública estatal, de la que dependa el trabajador, con el visto bueno del Director General de Administración y Desarrollo de Personal de la Secretaría de Finanzas y Administración en el que se especifiquen los días de la semana y horas máximas a laborar.
 
-*REFORMADO, P.O. EDICIÓN No. 79, DE FECHA VIERNES 01 DE OCTUBRE DE 2021*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. EDICIÓN No. 79, DE FECHA VIERNES 01 DE OCTUBRE DE 2021*
 
 Por cada cinco días de trabajo, disfrutará de dos días de descanso con goce de sueldo íntegro.
 
@@ -332,9 +332,9 @@ VIII. - Las mujeres trabajadoras a quienes se les haya diagnosticado con dismeno
 
 Para la opción a que hace referencia la fracción III del presente artículo, es requisito indispensable que la relación laboral de su esposo o concubino con su centro de trabajo, esté regulada por la presente Ley.
 
-*ADICIONADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
-
 ###### ARTICULO 24 BIS.
+
+*ADICIONADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
 
 Los padres trabajadores tendrán los siguientes derechos:
 
@@ -658,9 +658,9 @@ Si al término del plazo señalado en el párrafo anterior no ha concluido el pr
 
 #### CAPITULO PRIMERO · DERECHOS DE PREFERENCIA, ANTIGUEDAD Y ASCENSO
 
-*REFORMADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
-
 ###### ARTICULO 48.
+
+*REFORMADO P.O No. 90, DE FECHA MARTES 7 DE NOVIEMBRE DEL 2000*
 
 En la ocupación de puestos no habrá distinciones de género, edad, sexo, credo religioso, raza, etnia, doctrina política o condición social, y en el caso de las mujeres, bajo ninguna circunstancia se le solicitará como requisito de ingreso o permanencia en el trabajo, el certificado médico de no gravidez.
 
@@ -798,15 +798,15 @@ La asociación deberá organizarse en las secciones que correspondan a cada una 
 
 Cuando en alguna dependencia o entidad paraestatal no haya el número de trabajadores que la Ley exige para constituir una sección sindical, los trabajadores de dos o más dependencias del mismo municipio podrán formarla, siempre que desempeñen trabajos afines.
 
-*ADICIONADO, P.O. No. 48, DE FECHA MARTES 9 DE JUNIO DE 1992*
-
 ###### ARTICULO 68 A.
+
+*ADICIONADO, P.O. No. 48, DE FECHA MARTES 9 DE JUNIO DE 1992*
 
 Cuando con motivo de un Convenio o Acuerdo de Coordinación se transfiera el uso de facultades, programas y recursos del Gobierno Federal al Gobierno del Estado y éste deba asumir la titularidad patronal respecto de trabajadores transferidos, éstos seguirán formando parte de la organización sindical que corresponda, distinta a la establecida en el Artículo 68 de esta Ley, la cual quedará sometida a este ordenamiento en lo conducente.
 
-*ADICIONADO, P.O. EDICIÓN No. 28 ALCANCE II, MARTES 07 DE ABRIL DE 2026*
-
 ###### ARTICULO 68 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 28 ALCANCE II, MARTES 07 DE ABRIL DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección y/o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 
@@ -850,15 +850,15 @@ XVIII. Intervenir indebidamente en la equidad del proceso sindical, alterando la
 
 XIX. Utilizar su cargo para influir en la opinión de las personas trabajadoras, afectando la libertad del voto sindical.
 
-*DEROGADO, P.O. No. 17 ALCANCE I, MARTES 27 DE FEBRERO DE 2024*
-
 ###### ARTICULO 69.
+
+*DEROGADO, P.O. No. 17 ALCANCE I, MARTES 27 DE FEBRERO DE 2024*
 
 Se deroga
 
-*REFORMADO, P.O. No. EDICIÓN No. 37 ALCANCE I, VIERNES 09 DE MAYO DE 2025*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. No. EDICIÓN No. 37 ALCANCE I, VIERNES 09 DE MAYO DE 2025*
 
 En todo lo demás, los requisitos de constitución del sindicato y para su reconocimiento, será necesario que esté integrado por un mínimo de veinte trabajadores, y deberá registrarse en el Tribunal de Conciliación y Arbitraje, a cuyo efecto remitirá a éste, por duplicado, los siguientes documentos:
 
@@ -1134,9 +1134,9 @@ El Tribunal de Conciliación y Arbitraje será colegiado y se integrará por un 
 
 *REFORMADO POR ARTICULO QUINTO DEL DECRETO DE REFORMAS Y*
 
-*ADICIONES A LA LEY ORGANICA DE LA ADMINISTRACION PUBLICA, P.O. 28 DE NOVIEMBRE DE 1989*
-
 ###### ARTICULO 107.
+
+*ADICIONES A LA LEY ORGANICA DE LA ADMINISTRACION PUBLICA, P.O. 28 DE NOVIEMBRE DE 1989*
 
 En los primeros diez días del mes de abril del año en que se renueve el Poder Ejecutivo, la Secretaría General de Gobierno lanzará una convocatoria dirigida a los trabajadores, para que a más tardar el día último de ese mismo mes elijan a su representante.
 
@@ -1262,9 +1262,9 @@ Recibidas las pruebas y formulados los alegatos de las partes, el Presidente del
 
 Todas las notificaciones que se lleven a cabo en el procedimiento previsto en esta Ley, se ajustará a las prescripciones que sobre esa materia señala la Ley Federal del Trabajo.
 
-*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
-
 ###### ARTICULO 123.
+
+*REFORMADO P.O No. 27 ALCANCE I, DE FECHA 05 DE ABRIL DE 2011*
 
 El Tribunal valorará en conciencia las pruebas que se presenten sin sujetarse a las reglas fijas y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en su laudo las consideraciones en que funde su resolución.
 

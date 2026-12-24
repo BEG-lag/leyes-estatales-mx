@@ -88,21 +88,21 @@ Para efectos de esta Ley, son participaciones federales las asignaciones que cor
 
 Los Municipios independientemente de las participaciones establecidas en la presente Ley, recibirán de la Federación por conducto del Estado, los Fondos de Aportaciones a que se refiere el Capitulo Quinto de la Ley de Coordinación Fiscal Federal, los cuales únicamente podrán destinarse a los fines que se señalan en la misma.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 El Estado percibirá las participaciones correspondientes a los ingresos en base a lo dispuesto en la Ley de Coordinación Fiscal Federal, mientras que los Municipios percibirán sus participaciones conforme a lo establecido en el inciso b) de la fracción IV del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y en el inciso b) artículo 115 de la Constitución Política del Estado Libre y Soberano de Nayarit.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 El Órgano de Fiscalización Superior, revisará y dictaminará los cálculos de participaciones, vigilando el estricto cumplimiento de lo dispuesto en la Ley de Coordinación Fiscal Federal, así como en la presente.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 Las bases para la distribución de participaciones federales que en ingresos federales corresponden a los municipios, son las siguientes:
 
@@ -126,9 +126,9 @@ VIII.- 20.0% de la recaudación total que perciba el Estado respecto de los cont
 
 La Legislatura Estatal establecerá su distribución entre los Municipios mediante disposiciones de carácter general.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 Los porcentajes de participaciones a los municipios y entre los municipios a que se refiere el artículo anterior, deberán ser publicados anualmente en el Periódico Oficial, Órgano del Gobierno del Estado.
 
@@ -142,9 +142,9 @@ Las participaciones a los Municipios serán cubiertas sin restricción alguna y 
 
 El retraso en la entrega ocasionará el pago de intereses, a la tasa de recargos que establece el Congreso de la Unión para la liquidación a plazos de la (sic) contribuciones federales.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016, PARA EFECTOS DE SU APLICACIÓN, VER ARTÍCULO TERCERO TRANSITORIO*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016, PARA EFECTOS DE SU APLICACIÓN, VER ARTÍCULO TERCERO TRANSITORIO*
 
 Las participaciones que correspondan a los Municipios son inembargables; no pueden afectarse a fines específicos, ni estar sujetas a retención, salvo aquellas señaladas por la Ley de Coordinación Fiscal, que podrán ser afectadas en garantía, como fuente de pago de obligaciones contraídas por los Municipios, o afectadas en ambas modalidades, con autorización de la H. Legislatura del Estado e inscritas en el Registro Público Único, de conformidad con la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, a favor de la Federación, de las instituciones de Crédito que operen en territorio nacional, así como de las personas físicas o morales de nacionalidad mexicana.
 
@@ -194,9 +194,9 @@ El Ejecutivo del Estado tendrá la facultad de establecer los criterios generale
 
 #### Capitulo Cuarto · DE LA COORDINACION EN MATERIA DE GASTO
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016, PARA EFECTOS DE SU APLICACIÓN, VER ARTÍCULO SEGUNDO TRANSITORIO*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016, PARA EFECTOS DE SU APLICACIÓN, VER ARTÍCULO SEGUNDO TRANSITORIO*
 
 El Gobierno del Estado, por conducto de la Secretaría, y de conformidad con las leyes de la materia, propondrá a través de la Asamblea, los criterios para eficientar la aplicación y ejercicio del gasto que contribuya a un balance presupuestario sostenible, lograr la homologación de la presentación de la información de las finanzas públicas, establecer mejores prácticas presupuestarias, lograr el saneamiento financiero, y orientar la contratación y pago de Deuda Pública conforme a la Ley de Deuda Pública del Estado de Nayarit.
 
@@ -214,9 +214,9 @@ Los convenios referidos en el artículo anterior, establecerán los montos y las
 
 COORDINACION FISCAL Y DE GASTO PUBLICO
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 El Gobierno del Estado por conducto de la Secretaría de Finanzas o su equivalente en el Estado, de la Secretaría de la Contraloría General y la Coordinación General de Fortalecimiento Municipal; los Ayuntamientos a través de sus tesorerías municipales; y el Poder Legislativo por medio del Órgano de Fiscalización Superior, participaran en el desarrollo, vigilancia y perfeccionamiento del Sistema de Coordinación Fiscal y de Gasto Público del Estado y en forma conjunta integrarán:
 
@@ -228,9 +228,9 @@ II.- El Instituto Coordinador de Capacitación Fiscal y de Gasto Publico.
 
 La Asamblea Estatal de Coordinación Fiscal y de Gasto Público se establece como instancia de coordinación entre el Gobierno del Estado y sus Municipios, para la definición de la política tributaria y de gasto, de jurisdicción municipal, así como para la implementación de los sistemas de su administración y mecanismos de retroalimentación.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 La Asamblea se formará con el Secretario de Finanzas o su equivalente en el Estado, el Secretario de la Contraloría General del Estado, el Coordinador General de Fortalecimiento Municipal, el Órgano de Fiscalización Superior, y los tesoreros municipales de los 20 Ayuntamientos del Estado.
 
@@ -274,9 +274,9 @@ VII.- Formular los proyectos de distribución de las aportaciones ordinarias y e
 
 VIII.- Las demás que determine la propia Asamblea Estatal.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 La Dirección General del Instituto Coordinador de Capacitación Fiscal y de Gasto Público, estará a cargo del Órgano de Fiscalización Superior y tendrá las siguientes funciones y actividades:
 
@@ -316,9 +316,9 @@ El Instituto desarrollará el programa que anualmente apruebe la Asamblea Estata
 
 COORDINACION FISCAL DEL ESTADO DE NAYARIT.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 El Congreso del Estado a través del Órgano de Fiscalización Superior, vigilará el estricto cumplimiento de las disposiciones contenidas en esta Ley.
 

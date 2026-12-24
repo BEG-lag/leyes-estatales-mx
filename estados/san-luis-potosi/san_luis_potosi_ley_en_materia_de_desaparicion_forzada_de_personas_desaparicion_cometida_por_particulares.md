@@ -121,9 +121,9 @@ XXXII. Víctimas: aquellas a las que hace referencia la Ley General de Víctimas
 
 Las acciones, medidas y procedimientos establecidos en esta Ley, serán implementados y evaluados aplicando los principios de efectividad y exhaustividad; debida diligencia; enfoque diferencial y especializado; enfoque humanitario; gratuidad; igualdad y no discriminación; interés superior de la niñez; máxima protección; no revictimización; participación conjunta; perspectiva de género; presunción de vida y verdad, conforme a lo señalado en el artículo 5 de la Ley General.
 
-*REFORMADO P.O. 15 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO P.O. 15 DE DICIEMBRE DE 2023*
 
 En todo lo no previsto en la presente Ley, son aplicables supletoriamente las disposiciones establecidas en el Código Penal del Estado de San Luis Potosí; el Código Civil para el Estado de San Luis Potosí; la Ley de Atención a Víctimas para el Estado de San Luis Potosí, y demás ordenamientos legales aplicables.
 
@@ -607,9 +607,9 @@ El personal al que se refiere el párrafo anterior, además de cumplir con la ce
 
 Fiscalía Especializada
 
-*REFORMADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía General deberá contar con la Fiscalía Especializada para la investigación y persecución de los delitos de desaparición forzada de personas y desaparición cometida por particulares, la que se coordinará y dará impulso permanente a la búsqueda de Personas Desaparecidas.
 
@@ -621,9 +621,9 @@ La Fiscalía Especializada a que se refiere el primer párrafo de este artículo
 
 Todas las autoridades, en el ámbito de sus competencias, están obligadas a colaborar de forma eficaz con la Fiscalía especializada para el cumplimiento de esta Ley.
 
-*REFORMADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 Los servidores públicos que integren la Fiscalía Especializada, en términos de la Ley General deberán cumplir, como mínimo, los siguientes requisitos:
 
@@ -639,9 +639,9 @@ La Fiscalía General deberá capacitar, conforme a los más altos estándares in
 
 De igual forma, podrán participar con las autoridades competentes, en la capacitación de los servidores públicos conforme a los lineamientos que sobre la materia emita el Sistema Nacional, en términos de la Ley General.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada tiene, en el ámbito de su competencia, las atribuciones siguientes:
 
@@ -695,9 +695,9 @@ XXIV. Solicitar asistencia técnica a las Fiscalía General de la República cua
 
 XXV. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada deberá remitir inmediatamente a la Fiscalía General de la República los expedientes de los que conozcan cuando el asunto esté contemplado expresamente como competencia de la Federación en términos del artículo 24 de la Ley General.
 
@@ -707,9 +707,9 @@ La persona servidora pública que sea señalada como imputada por el delito de d
 
 Adicionalmente a lo previsto en el párrafo anterior, la o el superior jerárquico puede adoptar las medidas administrativas y adicionales necesarias para impedir que la persona servidora pública interfiera con las investigaciones.
 
-*REFORMADO EN EL P.O. DEL EDO. DEL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO EN EL P.O. DEL EDO. DEL 23 DE FEBRERO DE 2026*
 
 . La Fiscalía Especializada deberá generar criterios y metodología específica para la investigación y persecución de los delitos de desaparición forzada de personas. En el caso de las desapariciones forzadas por motivos políticos de décadas pasadas, de conformidad con el Protocolo Homologado de Investigación, y la Ley General, la Fiscalía Especializada deberá emitir criterios y metodología específicos que deberán permitir realizar, al menos, lo siguiente:
 
@@ -717,15 +717,15 @@ I. Los procedimientos de búsqueda permanente que se lleven a cabo para buscar p
 
 II. Cuando se sospeche que la víctima ha sido privada de la vida, realizar las diligencias pertinentes para la exhumación de los restos en los lugares que se presume pudieran estar, de acuerdo a los estándares internacionales, siendo derecho de los familiares solicitar la participación de peritos especializados independientes, en términos de las disposiciones legales aplicables. En la generación de los criterios y metodología específicos, se tomarán en cuenta las sentencias y resoluciones nacionales e internacionales en materia de búsqueda e investigación de los casos de desaparición forzada.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 En los supuestos del artículo 38 de esta Ley, la Fiscalía Especializada debe continuar sin interrupción la investigación de los delitos previstos en la Ley General, en términos de lo que establezca el Protocolo Homologado de Investigación y el Código Nacional de Procedimientos Penales.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 Las autoridades estatales y municipales están obligadas a proporcionar, en el ámbito de su competencia, el auxilio e información que la Fiscalía Especializada le solicite para la investigación y persecución de los delitos previstos en la Ley General
 
@@ -733,15 +733,15 @@ Las autoridades estatales y municipales están obligadas a proporcionar, en el �
 
 La Fiscalía General celebrará acuerdos interinstitucionales con autoridades e instituciones para coordinar las acciones de investigación de mexicanos en el extranjero y migrantes extranjeros en el país.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 Las personas físicas o jurídicas que cuenten con información que pueda contribuir a la investigación y persecución de los delitos previstos en esta Ley y la Ley General, están obligadas a proporcionarla a la Fiscalía Especializada directamente, a través del número telefónico previsto en esta Ley o cualquier otro medio, en términos de la normativa aplicable.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada no puede condicionar la recepción de la información a que se refiere el párrafo anterior al cumplimiento de formalidad alguna. La investigación y persecución de los delitos previstos por la Ley General, se hará conforme a ésta y a los protocolos a los que hace referencia el artículo 99 de la misma
 
@@ -811,15 +811,15 @@ El incumplimiento por parte de la autoridad obligada a la transmisión inmediata
 
 Una vez que la Comisión Estatal reciba, en términos del artículo anterior, un reporte o noticia de una persona desaparecida o no localizada, deberá actuar en apego a lo dispuesto en los artículos, 87, 89, 90, 91, 92, 93, 94, 95, 96, 99, y 101, de la Ley General
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 Cuando alguna autoridad identifique a una persona que por circunstancias ajenas a su voluntad, desconoce o no recuerda sus datos de parentesco, identidad y domicilio, debe dar aviso a la Comisión Estatal, a efecto de que se verifique si su desaparición o no localización fue reportada en el Registro Estatal. En caso de no existir reporte o denuncia, la Comisión Estatal deberá informarlo a la Fiscalía Especializada para incorporar los datos respectivos al Registro Nacional en términos del artículo 106 de la Ley General.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 Las autoridades involucradas en la búsqueda y localización de personas desaparecidas o no localizadas, en el ámbito de sus competencias, deben asegurar la cadena de custodia de la información e indicios, dando vista inmediata a la Fiscalía Especializada para su procesamiento, traslado, análisis y almacenamiento, conforme a lo previsto en el Código Nacional de Procedimientos Penales
 
@@ -841,9 +841,9 @@ Las autoridades correspondientes, conforme a las atribuciones señaladas por la 
 
 La Fiscalía General deberá coordinar la operación del Registro Estatal de Personas Fallecidas, el cual funcionará conforme a lo señalado en la Ley General, y los protocolos y lineamientos emitidos al respecto.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 El personal de la Comisión Estatal, la Fiscalía Especializada, y la Coordinación General de Servicios Periciales, deberán recibir capacitación en las diferentes materias que se requieran para el adecuado funcionamiento de las herramientas del Sistema Nacional de Búsqueda en el Estado.
 
@@ -1029,9 +1029,9 @@ El Estado compensará de forma subsidiaria el daño causado a las víctimas de d
 
 #### Capítulo V · Protección de Personas
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada, en el ámbito de su respectiva competencia, debe establecer programas para la protección de las víctimas, los familiares y toda persona involucrada en el proceso de búsqueda de personas desaparecidas o no localizadas, investigación o proceso penal de los delitos previstos en la Ley General, cuando su vida o integridad corporal pueda estar en peligro, o puedan ser sometidas a actos de maltrato o intimidación por su intervención en dichos procesos.
 
@@ -1043,17 +1043,17 @@ También deberán otorgar el apoyo ministerial, pericial, policial y de otras fu
 
 La Fiscalía Especializada puede otorgar, con apoyo de la Comisión Ejecutiva, como medida urgente de protección la reubicación temporal, la protección de inmuebles, la escolta de cuerpos especializados y las demás que se requieran para salvaguardar la vida, integridad y libertad de las personas protegidas a que se refiere el artículo anterior, conforme a los procedimientos y con las autorizaciones aplicables
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada puede otorgar, con apoyo de la Comisión Ejecutiva, como medida de protección para enfrentar el riesgo, la entrega de equipo celular, radio o telefonía satelital, instalación de sistemas de seguridad en inmuebles, vigilancia a través de patrullajes, entrega de chalecos antibalas, detector de metales, autos blindados, y demás medios de protección que se requieran para salvaguardar la vida, integridad y libertad de las personas protegidas por esta Ley.
 
 Cuando se trate de personas defensoras de los derechos humanos o periodistas se estará también a lo dispuesto en la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas, y la Ley para la Protección al Ejercicio de Personas Defensoras de Derechos Humanos y Periodistas del Estado de San Luis Potosí.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 24 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 24 DE FEBRERO DE 2026*
 
 La incorporación a los programas de protección de personas a que se refiere el artículo 83 de esta Ley debe ser autorizada por el agente del Ministerio Público encargado de la investigación o por el titular de la Fiscalía Especializada.
 
@@ -1109,15 +1109,15 @@ XI. Realizar diagnósticos, investigaciones, estudios e informes sobre la proble
 
 XII. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía General, a través de la Fiscalía Especializada, debe intercambiar la información que favorezca la investigación de los delitos previstos en la Ley General y que permita la identificación y sanción de los responsables.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía General, a través de la Fiscalía Especializada, debe diseñar los mecanismos de colaboración que correspondan con la finalidad de dar cumplimiento a lo previsto en esta Ley y en la Ley General.
 
@@ -1127,9 +1127,9 @@ El Sistema Estatal, a través de la Secretaría General de Gobierno y con la par
 
 #### Capítulo II · Capacitación
 
-*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 96.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Comisión Estatal, la Fiscalía Especializada y la autoridad municipal que el titular del ayuntamiento determine, deben establecer programas obligatorios de capacitación en materia de derechos humanos, enfocados a los principios referidos en el artículo 5º de esta Ley, para servidores públicos de las instituciones de seguridad pública involucrados en la búsqueda y acciones previstas en este ordenamiento, con la finalidad de prevenir la comisión de los delitos.
 

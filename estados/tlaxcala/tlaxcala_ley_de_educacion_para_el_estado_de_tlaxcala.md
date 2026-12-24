@@ -797,15 +797,15 @@ El fomento de la investigación, la ciencia, las humanidades, la tecnología y l
 
 #### Capítulo VI · De la Educación Indígena
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 El Estado de Tlaxcala de conformidad con su Constitución Local reconoce a sus pueblos y comunidades indígenas, garantizándoles el derecho a preservar su forma de vida y elevar el bienestar social de sus integrantes, para lo cual en materia educativa, las autoridades estatales y municipales, deberán proteger y promover el desarrollo de sus lenguas, cultura, religión, educación bilingüe, usos, costumbres, tradiciones, prácticas democráticas, patrimonio étnico, artesanal y formas específicas de organización social.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62 Bis.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 El Estado y los municipios garantizarán el ejercicio de los derechos educativos, culturales y lingüísticos a todas las personas, pueblos y comunidades indígenas o afromexicanas, migrantes y jornaleros agrícolas.
 
@@ -813,9 +813,9 @@ Asimismo, contribuirán al conocimiento, aprendizaje, reconocimiento, valoració
 
 La educación indígena debe atender las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62 Ter.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Las personas indígenas o de descendencia afromexicana, en materia de educación tienen los derechos siguientes:
 
@@ -833,9 +833,9 @@ VI. Participar en la práctica de juegos, deportes y expresiones artísticas que
 
 VII. Las demás que señale esta Ley y los ordenamientos legales aplicables.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62 Quáter.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La educación indígena en el Estado tendrá un enfoque intercultural bilingüe y contribuirá a la conservación y desarrollo de nuestras características locales, responder a las necesidades básicas de los educandos de las comunidades indígenas atendiendo a sus características sociales, culturales y lingüísticas; así como facilitar al educando su integración y la posibilidad de desarrollar plenamente sus capacidades y habilidades para aprender y construir.
 
@@ -843,9 +843,9 @@ En este sentido, deberá considerar la formación de personas conocedoras de su 
 
 La Autoridad Educativa promoverá la participación de educandos, docentes, directivos y de las autoridades, organizaciones y personas de las comunidades indígenas, tanto en la definición de los propósitos y contenidos educativos, como en el desarrollo de los procesos que se realicen para su implementación.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62 Quinquies.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La educación indígena tendrá las finalidades siguientes:
 
@@ -861,23 +861,23 @@ V. Integrar en los planes y programas de estudio los conocimientos y saberes com
 
 VI. Incorporar el uso de los medios electrónicos de comunicación y de las tecnologías disponibles para enriquecer los procesos de enseñanza y aprendizaje en las comunidades indígenas o afrodescendientes.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 62 Sexies.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Autoridad Educativa proporcionará los recursos e implementará programas para la producción, traducción y difusión de materiales y contenidos necesarios para la impartición de la educación indígena apegados a las características sociolingüísticas de los educandos indígenas, que garanticen el acceso, permanencia y egreso de los mismos.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 Las Autoridades Educativas consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales internacionales, nacionales y locales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos.
 
 La Autoridad Educativa deberá establecer los mecanismos de coordinación y colaboración con la Secretaría, el Instituto Nacional de los Pueblos Indígenas y el Instituto Nacional de Lenguas Indígenas, que permitan el reconocimiento e implementación en el Estado de Tlaxcala de la educación indígena en todos sus tipos y niveles, así como para la elaboración de planes y programas de estudio y materiales educativos dirigidos a pueblos y comunidades indígenas.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 63 Bis.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Las Autoridades Educativas para dar cumplimiento a lo dispuesto en este Capítulo, realizarán lo siguiente:
 
@@ -913,9 +913,9 @@ Se adoptarán medidas para que, dentro de la orientación integral del educando,
 
 #### Capítulo VIII · De la Educación Inclusiva
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
 
@@ -923,9 +923,9 @@ La educación inclusiva se basa en la valoración de la diversidad, adaptando el
 
 La educación en el Estado será inclusiva, fomentando en todo momento la capacitación docente y la realización de planes, así como programas de estudio inclusivos y acorde con la diversidad humana de los educandos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2023*
 
 El Estado y los municipios, en el ámbito de su competencia, asegurarán la educación inclusiva en todos los tipos y niveles, con el fin de favorecer el aprendizaje de todos los educandos, con énfasis en los que están excluidos, marginados o en riesgo de estarlo, para lo cual buscará:
 
@@ -969,15 +969,15 @@ X. Satisfacer las necesidades de todas las personas que por sus condiciones enfr
 
 Las universidades e instituciones de educación superior a las que la ley otorgue autonomía, podrán establecer convenios con la Autoridad Educativa a fin de homologar criterios para la atención, evaluación, acreditación y certificación de educandos con capacidad y aptitudes sobresalientes.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 El Estado y los municipios proporcionarán a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en la educación y en la sociedad, así como la continuidad de sus estudios, incluyendo los niveles de educación media superior y superior.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 El Estado a través de la Autoridad Educativa, garantizará en todo momento el derecho a la educación de los educandos con discapacidad, con condiciones especiales o que enfrenten barreras para el aprendizaje y la participación plena, en igualdad de condiciones en educación y en la sociedad.
 
@@ -1009,9 +1009,9 @@ VII. Impulsar actitudes, prácticas y políticas incluyentes para eliminar las b
 
 La educación especial en todo caso deberá ser a elección del educando o, en su defecto, de los padres de familia o tutores legales del menor y bajo ninguna circunstancia se negará el acceso a la educación convencional a ninguna persona con discapacidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2023*
 
 Las autoridades educativas para garantizar la educación inclusiva, en el ámbito de su competencia, implementarán las medidas pertinentes, las que de manera enunciativa y no limitativa consistirán en lo siguiente:
 
@@ -1027,23 +1027,23 @@ IV. Asegurar que se realicen ajustes razonables para las personas con discapacid
 
 V. Proporcionar a los educandos con aptitudes sobresalientes la atención que requieran de acuerdo con sus capacidades, intereses y necesidades.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Autoridad Educativa, implementará las acciones necesarias para llevar a cabo la acreditación, promoción y certificación del personal que participe en la impartición de educación especial, con base en los lineamientos que para tal efecto emita la Secretaría.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 70 Ter.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Autoridad Educativa para la identificación y atención educativa de los educandos con aptitudes sobresalientes, con base en la disponibilidad presupuestal, observará los lineamientos para la evaluación diagnóstica, los modelos pedagógicos y los mecanismos de acreditación y certificación emita la Secretaría, aplicables a los tipos de educación básica, educación media superior y superior.
 
 Las universidades e instituciones de educación superior a las que la ley otorgue autonomía, podrán celebrar los convenios e instrumentos pertinentes con la autoridad educativa federal y local, a fin de homologar criterios para la atención, evaluación, acreditación y certificación, dirigidos a educandos con aptitudes sobresalientes.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 Las instituciones educativas del sector público y privado que esta Ley considera como integrantes del Sistema Educativo Estatal, atenderán las diversas disposiciones que en materia de accesibilidad establece la Ley General para la Inclusión de las Personas con Discapacidad, la Ley Federal para Prevenir y Eliminar la Discriminación, sus leyes correlativas en el Estado de Tlaxcala, la Ley de Protección, Fomento y Desarrollo a la Cultura Indígena para el Estado de Tlaxcala y las demás disposiciones aplicables.
 
@@ -1123,9 +1123,9 @@ La Autoridad Educativa, en el ámbito de su competencia, aplicará y vigilará e
 
 Las Autoridades Educativas realizarán acciones de vigilancia para que en los alimentos y bebidas que se preparen y procesen al interior de las escuelas cumplan con el valor nutritivo para la salud de los educandos.
 
-*REFORMADO, P.O. 15 DE ABRIL DE 2025*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 15 DE ABRIL DE 2025*
 
 Dentro de las escuelas queda prohibida la publicidad, preparación, distribución, expendio, venta o donación, de productos preenvasados, alimentos y bebidas no alcohólicas, procesados, ultra procesados y a granel, que no favorezcan la salud de las personas estudiantes o la pongan en riesgo por su bajo valor nutricional, que excedan los límites máximos de calorías, azúcares, grasas saturadas, grasas trans y sodio añadidos, en términos de la Ley General de Salud, la Modificación a la Norma Oficial Mexicana NOM-051-SCFI/SSA1-2010 y los Lineamientos Generales emitidos por las Secretarías de Salud y de Educación Pública Federal, a los que deberán sujetarse a la preparación, distribución y expendio de los alimentos y bebidas, con el objeto de fomentar los estilos de vida saludables en alimentación dentro de los centros educativos.
 
@@ -1139,9 +1139,9 @@ La Autoridad Educativa establecerá las bases para fomentar estilos de vida salu
 
 La autoridad responsable de la aplicación y vigilancia de lo establecido en el presente artículo al interior de los planteles escolares, serán los directivos y demás autoridades escolares.
 
-*REFORMADA, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 81.
+
+*REFORMADA, P.O. 29 DE JUNIO DE 2026*
 
 Las cooperativas, establecimientos de consumo escolar, comedores, tiendas escolares, personas físicas o morales proveedoras de máquinas expendedoras de bebidas y alimentos o su equivalente, tendrán un compromiso para fomentar estilos de vida saludables en la alimentación de los educandos y su operación será con apego a los lineamientos que establezca la Secretaría y las demás disposiciones aplicables.
 
@@ -1255,43 +1255,43 @@ De presentarse interrupciones por caso extraordinario o fuerza mayor, la Autorid
 
 Las autorizaciones de ajustes al calendario escolar que realice la Autoridad Educativa serán publicadas en el Periódico Oficial del Gobierno del Estado.
 
-*ADICIONADO, P.O. 21 DE MARZO DE 2024*
-
 #### Capítulo XIII · Del Deporte en las Instituciones Educativas Públicas y Privadas
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
+*ADICIONADO, P.O. 21 DE MARZO DE 2024*
 
 ###### Artículo 95 Bis.
 
-La actividad física, el deporte, el juego activo y la educación física serán parte de la instrucción que se imparta en las instituciones educativas públicas y privadas de los niveles básico y medio superior en el Estado, lo cual se garantizará por la Autoridad Educativa, en colaboración con el Instituto del Deporte del Estado.
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
-*ADICIONADO, P.O. 21 DE MARZO DE 2024*
+La actividad física, el deporte, el juego activo y la educación física serán parte de la instrucción que se imparta en las instituciones educativas públicas y privadas de los niveles básico y medio superior en el Estado, lo cual se garantizará por la Autoridad Educativa, en colaboración con el Instituto del Deporte del Estado.
 
 ###### Artículo 95 Ter.
 
-La activación física, el deporte y la educación que se imparta en las instituciones educativas señaladas en el artículo anterior, se realizarán en los términos que determine la Autoridad Educativa, debiendo considerar, en su caso, el estado de salud, discapacidad y circunstancias específicas de las personas estudiantes.
-
 *ADICIONADO, P.O. 21 DE MARZO DE 2024*
+
+La activación física, el deporte y la educación que se imparta en las instituciones educativas señaladas en el artículo anterior, se realizarán en los términos que determine la Autoridad Educativa, debiendo considerar, en su caso, el estado de salud, discapacidad y circunstancias específicas de las personas estudiantes.
 
 ###### Artículo 95 Quáter.
 
-Las instituciones educativas públicas y privadas de los niveles básico y media superior en el Estado, ofrecerán a los estudiantes un mínimo de tres disciplinas deportivas, a efecto de que elijan la que sea de su interés y adecuada a sus circunstancias o necesidades individuales.
-
 *ADICIONADO, P.O. 21 DE MARZO DE 2024*
+
+Las instituciones educativas públicas y privadas de los niveles básico y media superior en el Estado, ofrecerán a los estudiantes un mínimo de tres disciplinas deportivas, a efecto de que elijan la que sea de su interés y adecuada a sus circunstancias o necesidades individuales.
 
 ###### Artículo 95 Quinquies.
 
-La Autoridad Educativa promoverá y facilitará la capacitación, actualización y certificación del personal docente de educación física, en colaboración con el Instituto del Deporte del Estado, con el objeto de que impartan alguna de las disciplinas deportivas ofrecidas a los estudiantes en las instituciones educativas públicas y privadas en la entidad.
-
 *ADICIONADO, P.O. 21 DE MARZO DE 2024*
+
+La Autoridad Educativa promoverá y facilitará la capacitación, actualización y certificación del personal docente de educación física, en colaboración con el Instituto del Deporte del Estado, con el objeto de que impartan alguna de las disciplinas deportivas ofrecidas a los estudiantes en las instituciones educativas públicas y privadas en la entidad.
 
 ###### Artículo 95 Sexies.
 
-La Autoridad Educativa podrá suscribir convenios con las autoridades de los demás órdenes de gobierno u otras autoridades afines, para el desarrollo e implementación de políticas públicas sobre la práctica del deporte en las instituciones educativas públicas y privadas en el Estado, dentro del marco de coordinación.
-
 *ADICIONADO, P.O. 21 DE MARZO DE 2024*
 
+La Autoridad Educativa podrá suscribir convenios con las autoridades de los demás órdenes de gobierno u otras autoridades afines, para el desarrollo e implementación de políticas públicas sobre la práctica del deporte en las instituciones educativas públicas y privadas en el Estado, dentro del marco de coordinación.
+
 ###### Artículo 95 Septies.
+
+*ADICIONADO, P.O. 21 DE MARZO DE 2024*
 
 El personal directivo de las instituciones educativas de los niveles básico y medio superior facilitará, de manera extraordinaria, el acceso a los estudiantes que lo requieran, a los espacios deportivos que se ubiquen dentro de los centros escolares a contra turno escolar, para la práctica de la activación física, el deporte y la educación física.
 
@@ -1323,9 +1323,9 @@ VIII. Otorgar, en términos de las disposiciones aplicables, un salario profesio
 
 IX. Respetar sus derechos reconocidos en las disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 96 Bis.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
 
 La Autoridad Educativa garantizará el respeto, la protección y la salvaguarda de la dignidad, integridad física, emocional y profesional de la comunidad educativa, impulsando acciones específicas para prevenir, atender y, en ejercicio de su facultad disciplinaria, instaurar procedimientos administrativos para sancionar cualquier forma de violencia ejercida en contra de las y los educandos, maestras y maestros, madres y padres de familia, tutores o cualquier otra persona que participe en la prestación del servicio público de educación.
 
@@ -1337,9 +1337,9 @@ II. Diseñar, aprobar e implementar el programa de certificación de escuelas li
 
 III. Coordinarse con las autoridades competentes para que cualquier agresión o violencia contra las y los educandos, maestras y maestros, madres y padres de familia, tutores o cualquier otra persona dentro del entorno escolar, sea investigada y sancionada conforme a la legislación aplicable.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 96 Ter.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
 
 Con el objeto de preservar la paz, la sana convivencia y entornos escolares libres de violencia, toda persona que participe en la prestación del servicio público de educación, deberá conducirse con probidad, apegándose a las normas escolares, respetando en todo momento la dignidad de las personas y los derechos humanos.
 
@@ -1547,25 +1547,25 @@ Las facultades de este Comité en materia de infraestructura y equipamiento de l
 
 La integración de los Consejos Técnicos Escolares, se sujetarán a los lineamientos que para tal efecto emita la Secretaría, los cuales determinarán lo relativo a la operación y funcionamiento del Comité al que se refiere el presente artículo.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2022*
-
 #### CAPÍTULO III · DE LA EDUCACIÓN A DISTANCIA EN CASO DE DECLARATORIA DE EMERGENCIA
 
 *ADICIONADO, P.O. 31 DE MARZO DE 2022*
 
 ###### Artículo 120 Bis.
 
-En los casos en que, por causa de una declaratoria de emergencia sanitaria o desastre natural se determine la suspensión de clases presenciales, de manera inmediata la Autoridad Educativa deberá establecer mecanismos para garantizar que se continúe con el plan de estudios establecido para cada nivel.
-
 *ADICIONADO, P.O. 31 DE MARZO DE 2022*
+
+En los casos en que, por causa de una declaratoria de emergencia sanitaria o desastre natural se determine la suspensión de clases presenciales, de manera inmediata la Autoridad Educativa deberá establecer mecanismos para garantizar que se continúe con el plan de estudios establecido para cada nivel.
 
 ###### Artículo 120 Ter.
 
-Cuando una declaratoria de emergencia impida a los educandos acudir a los planteles educativos por más de 15 días, la autoridad educativa deberá establecer mecanismos y garantizar que se continúe con el plan de estudios establecidos para cada nivel.
-
 *ADICIONADO, P.O. 31 DE MARZO DE 2022*
 
+Cuando una declaratoria de emergencia impida a los educandos acudir a los planteles educativos por más de 15 días, la autoridad educativa deberá establecer mecanismos y garantizar que se continúe con el plan de estudios establecidos para cada nivel.
+
 ###### Artículo 120 Quater.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2022*
 
 Durante el tiempo de suspensión de las clases presenciales, las autoridades educativas garantizarán el acceso a la educación, sujetándose a lo siguiente:
 
@@ -1577,9 +1577,9 @@ III. Las autoridades escolares preverán mecanismos para combatir el rezago educ
 
 IV. La autoridad educativa se encargará de llevar un control para allegarse de datos respecto a la deserción escolar.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2022*
-
 ###### Artículo 120 Quinquies.
+
+*ADICIONADO, P.O. 31 DE MARZO DE 2022*
 
 En el caso de declaratoria de emergencia, será la Secretaría de Educación Pública en colaboración con la Secretaría de Salud y la Coordinación Estatal de Protección Civil, en su caso, y de manera coordinada, los encargados de realizar un estudio de viabilidad en el que se establecerá si existen las condiciones necesarias para un retorno a las aulas seguro, priorizando la seguridad, la salud e integridad física de los educandos, personal docente y administrativo.
 

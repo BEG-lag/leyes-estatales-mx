@@ -17,9 +17,9 @@ congress_last_reform: '2020-07-22'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 La presente ley es reglamentaria del artículo 3 de la Constitución Política para el Estado de Guanajuato, sus disposiciones son de orden público e interés social y regulan el ejercicio profesional en el estado de Guanajuato.
 
@@ -247,49 +247,49 @@ Las autoridades judiciales deberán comunicar oportunamente a la Secretaría, la
 
 #### Capítulo II · Del Título Profesional
 
-*ADICIONADA, P.O. 15 DE MAYO DE 2019*
-
 ##### SECCIÓN PRIMERA · DE LOS REQUISTOS (SIC)
 
-*REFORMADO, P.O. 15 DE MAYO DE 2019*
+*ADICIONADA, P.O. 15 DE MAYO DE 2019*
 
 ###### Artículo 9.
 
-Para obtener título profesional es indispensable acreditar que se han cumplido los requisitos académicos previstos en la Ley General de Educación, la Ley de Educación para el Estado de Guanajuato, y las demás disposiciones legales, así como haber cubierto el servicio social profesional en los términos de las leyes. El servicio social estudiantil será considerado como experiencia profesional.
+*REFORMADO, P.O. 15 DE MAYO DE 2019*
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 15 DE MAYO DE 2019*
+Para obtener título profesional es indispensable acreditar que se han cumplido los requisitos académicos previstos en la Ley General de Educación, la Ley de Educación para el Estado de Guanajuato, y las demás disposiciones legales, así como haber cubierto el servicio social profesional en los términos de las leyes. El servicio social estudiantil será considerado como experiencia profesional.
 
 ##### SECCIÓN SEGUNDA · DEL SERVICIO SOCIAL
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2019*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 15 DE MAYO DE 2019*
 
 ###### Artículo 9 Bis.
 
-Todos los estudiantes de las profesiones a que se refiere esta Ley, deberán prestar el servicio social en los términos de la Ley de Educación para el Estado de Guanajuato y esta Ley y en su caso dicho servicio deberá relacionarse con el perfil académico del estudiante.
-
 *ADICIONADO, P.O. 15 DE MAYO DE 2019*
 
+Todos los estudiantes de las profesiones a que se refiere esta Ley, deberán prestar el servicio social en los términos de la Ley de Educación para el Estado de Guanajuato y esta Ley y en su caso dicho servicio deberá relacionarse con el perfil académico del estudiante.
+
 ###### Artículo 9 Ter.
+
+*ADICIONADO, P.O. 15 DE MAYO DE 2019*
 
 Los planes de preparación o práctica profesional, según la naturaleza de la profesión y de las necesidades sociales que se trate de satisfacer, exigirán a los estudiantes, como requisito previo para otorgarles el título, que presten servicio social estudiantil durante el tiempo no menor de seis meses ni mayor de dos años, que no será menor de cuatrocientas ochenta horas.
 
 Cuando el servicio social estudiantil ocupe completamente las actividades del estudiante se le deberá otorgar una beca suficiente para satisfacer sus necesidades de comida y transporte.
 
-*ADICIONADA, P.O. 15 DE MAYO DE 2019*
-
 ##### SECCIÓN TERCERA · DE LAS DENOMINACIONES
+
+*ADICIONADA, P.O. 15 DE MAYO DE 2019*
 
 ###### Artículo 10.
 
 Los documentos que se expidan a favor de los egresados que hayan cumplido con esta ley y demás disposiciones que rijan en materia de educación, tendrán las denominaciones que determine la autorización respectiva de la autoridad correspondiente.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE MAYO DE 2017*
-
 #### Capítulo III · De la cédula profesional estatal
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE MAYO DE 2017*
 
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2017*
 
 La Secretaría podrá expedir cédulas una vez efectuado el registro del título y cubiertos los requisitos, por conducto de la unidad que señale el Reglamento de la presente Ley.
 
@@ -301,9 +301,9 @@ El registro de títulos profesionales se realizará ante la Secretaría, la que 
 
 Para este efecto podrá celebrar convenios de coordinación con el Ejecutivo Federal y con otras entidades federativas.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2017*
-
 ###### Artículo 10 Ter.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2017*
 
 Los profesionistas con título profesional expedido por alguna entidad federativa de la República Mexicana distinta al estado de Guanajuato, para poder obtener el registro de su título profesional, deberán cumplir con las disposiciones establecidas en el Reglamento para la obtención de la Cédula Profesional Estatal.
 
@@ -367,9 +367,9 @@ XXIII. Las demás que se deriven de esta Ley, de su reglamento y de otras dispos
 
 El Titular del Poder Ejecutivo podrá convocar a los colegios municipales de profesionistas para implementar programas de asistencia social en beneficio de la colectividad.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2020*
 
 Las autoridades estatales y municipales y los particulares están obligados a proporcionar a la Secretaría, los datos, informes y documentos que se les soliciten, en relación a la materia regulada por esta ley.
 
@@ -383,9 +383,9 @@ Para ejercer en el Estado las profesiones o ramas profesionales a que se refiere
 
 *DEROGADO TERCER PÁRRAFO, P.O. 19 DE MAYO DE 2017*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2017*
 
 La autorización provisional para el ejercicio profesional se otorgará al solicitante una vez que la Secretaría reciba el trámite de registro correspondiente, después de:
 
@@ -393,9 +393,9 @@ I. Haber cumplido con los requisitos para obtener el título profesional y éste
 
 II. Haber obtenido el título profesional y éste se encuentre en trámite de registro para obtener la cédula profesional respectiva.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 La autorización provisional para el ejercicio profesional se otorgará de forma gratuita y tendrá una vigencia de hasta por dos años.
 
@@ -979,9 +979,9 @@ IX. Incumplir con las demás obligaciones establecidas en esta Ley, su reglament
 
 #### Capítulo XIV · De las sanciones
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Las sanciones con motivo de las infracciones mencionadas en el capítulo anterior consistirán en multa de 5 a 500 veces la Unidad de Medida y Actualización diaria, en el caso de profesionistas; y multa por el equivalente de 50 a 3000 veces la Unidad de Medida y Actualización diaria, en la fecha en que se cometa la infracción, respecto de colegios de profesionistas. Multas que se duplicarán en caso de reincidencia.
 

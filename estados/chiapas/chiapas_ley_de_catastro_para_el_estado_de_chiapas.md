@@ -17,9 +17,9 @@ congress_last_reform: '2020-12-09'
 
 #### Capítulo Primero · Disposiciones Generales
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 1.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Las disposiciones de la presente Ley son de orden público, interés general, de observancia obligatoria en el territorio del Estado Libre y Soberano de Chiapas, y tienen por objeto:
 
@@ -43,9 +43,9 @@ La interpretación y aplicación de la presente Ley y su Reglamento corresponden
 
 Para efectos de esta Ley, el catastro es un sistema de información territorial encargado de recabar, integrar, generar, actualizar, resguardar y administrar información relativa a los bienes inmuebles que conforman el territorio del Estado.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de Diciembre de 2020*
-
 ###### Artículo 3.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de Diciembre de 2020*
 
 El Catastro, tiene los siguientes objetivos generales:
 
@@ -115,9 +115,9 @@ II. Rústicos.
 
 #### Capítulo Segundo · De la Terminología
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 6.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Para los efectos de esta Ley y su Reglamento se entiende por:
 
@@ -263,9 +263,9 @@ LXX. Zona Urbana: Al área o superficie comprendida dentro del perímetro urbano
 
 #### Capítulo Tercero · De las Autoridades Catastrales y sus Atribuciones
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 7.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Son autoridades catastrales:
 
@@ -279,9 +279,9 @@ IV. El Director de Catastro del Estado.
 
 V. Los Jefes de Sección u Oficina de Catastro foráneas.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 8.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Son atribuciones del Gobernador del Estado en materia catastral:
 
@@ -291,9 +291,9 @@ II. Suscribir convenios y acuerdos de coordinación y colaboración con las Depe
 
 III. Las demás que le determine esta Ley y los demás ordenamientos jurídicos aplicables.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 9.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Son atribuciones del Secretario General de Gobierno en materia catastral:
 
@@ -311,9 +311,9 @@ VI. Validar el otorgamiento del registro a los peritos valuadores de bienes inmu
 
 VII. Las demás que le determine esta Ley y otros ordenamientos jurídicos aplicables.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 10.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Son atribuciones del Subsecretario de Servicios y Gobernanza Política, en materia catastral:
 
@@ -333,9 +333,9 @@ VII. Establecer los programas en materia catastral; así como vigilar y comproba
 
 VIII. Las demás que le determine esta Ley, su Reglamento y otros ordenamientos jurídicos aplicables.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 11.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Son atribuciones del Director de Catastro del Estado:
 
@@ -407,9 +407,9 @@ Los particulares, podrán solicitar aclaraciones a las autoridades catastrales, 
 
 Lo previsto en el párrafo anterior no constituye instancia, por lo que no interrumpe o suspende los plazos para que los particulares puedan interponer los medios legales de defensa.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 11-A.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Los Jefes de Sección u Oficina Foránea de Catastro en el Estado dentro de su circunscripción territorial, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables ejercerán las atribuciones siguientes:
 
@@ -441,19 +441,19 @@ XIII. Recibir los recursos administrativos de revisión que se interpongan en co
 
 XIV. Las demás que les señalen esta Ley, su Reglamento y los ordenamientos jurídicos aplicables.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 #### Capítulo Cuarto · De la Dirección de Catastro del Estado y sus funciones
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 12.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 La Dirección, es el órgano administrativo de la Secretaría, encargado del cumplimiento de esta Ley, su Reglamento y disposiciones relativas y tendrá bajo su dirección y control, la ejecución general de actividades catastrales en el Estado, regulando el funcionamiento técnico y administrativo.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 13.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Corresponde a la Dirección el ejercicio de las siguientes atribuciones:
 
@@ -503,19 +503,19 @@ XXII. Las demás que le confiere la presente Ley, su Reglamento y los ordenamien
 
 Capítulo Quinto de las Operaciones Catastrales
 
+###### Artículo 14.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 14.
 
 Las operaciones catastrales son los actos o procedimientos para la identificación, descripción, mensura, valuación, inscripción, registro y asignación de clave catastral y conformación de la base de datos utilizada por el Sistema de Gestión Catastral, de acuerdo a lo establecido en los manuales correspondientes.
 
+###### Artículo 15.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 15.
 
 La Dirección y sus Secciones u Oficinas de Catastro foráneas, dentro del marco de su circunscripción territorial realizarán las actividades catastrales siguientes:
 
@@ -543,9 +543,9 @@ VIII. Georreferenciación y monumentación de coordenadas para fines geodésicos
 
 IX. Las demás que sean necesarias para la integración, actualización y mejoramiento de la información del Catastro del Estado.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 16.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La localización y levantamiento y asignación de clave catastral de bienes inmuebles, comprende los trabajos necesarios para determinar las características cuantitativas y cualitativas de los mismos, tales como: ubicación, medidas, colindancias, topografía, perímetros, niveles de construcciones y elementos referenciales.
 
@@ -553,9 +553,9 @@ El levantamiento topográfico de bienes inmuebles, comprende los trabajos de cam
 
 El levantamiento geodésico de bienes inmuebles, comprende los trabajos de campo y gabinete destinado a determinar las coordenadas geodésicas de puntos físicos sobre el terreno, mediante observaciones diferenciales GPS y con relación al sistema de referencia establecido.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 17.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 El deslinde catastral tiene por objeto ratificar, rectificar o aclarar los linderos entre predios colindantes y sus áreas correspondientes, mediante el siguiente procedimiento.
 
@@ -563,9 +563,9 @@ I. La Dirección practicará el deslinde catastral, en atención a la solicitud 
 
 II. En caso de controversia de sobreposición o superposición de planos, que se suscite entre predios colindantes circundantes, con evidencia escrita, sobre un bien inmueble, la Dirección, Sección u Oficina de Catastro foránea, podrá inhabilitar el registro o, expedición de la clave catastral de los predios involucrados, suspendiendo el otorgamiento de los servicios solicitados, sin provocar modificación alguna en sus registros catastrales, hasta en tanto no se establezca un acuerdo de voluntades conforme a las disposiciones legales correspondientes y ante autoridad competente.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 17-A.
+
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
 
 El Titular de la Dirección y los titulares de las Secciones u Oficinas de Catastro foráneas, dentro de su circunscripción territorial podrán inhabilitar el registro o clave catastral de un bien inmueble, en los siguientes casos:
 
@@ -599,11 +599,11 @@ Esta acción será aplicada de forma preventiva y temporal hasta en tanto se res
 
 Con base en los datos obtenidos en la localización, levantamiento, deslinde o inspección catastral, se elaborará la cartografía que se requiera, mediante los procedimientos técnicos que garanticen mayor exactitud, para el conocimiento objetivo de las áreas y características de los bienes inmuebles.
 
+###### Artículo 19.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 19.
 
 La Dirección y las Secciones u Oficinas de Catastro foráneas, de acuerdo a su circunscripción territorial, están facultadas para efectuar las investigaciones que juzguen pertinentes sobre las características de las regiones, municipios y localidades del Estado; así como del mercado inmobiliario con la finalidad de conocer el uso, potencialidad y el valor del suelo, coadyuvando en la implementación de planes, programas, proyectos y acciones para el desarrollo socioeconómico y apoyo en la administración de las contribuciones inmobiliarias.
 
@@ -611,25 +611,25 @@ La Dirección y las Secciones u Oficinas de Catastro foráneas, de acuerdo a su 
 
 La inspección catastral tiene por objeto verificar las características y condiciones de los bienes inmuebles, tales como medidas, colindancias, uso, tipo, edad y estado de conservación de construcciones, instalaciones especiales, elementos accesorios, edificaciones complementarias y los datos jurídicos, sociales, económicos y estadísticos que requiera el Catastro.
 
+###### Artículo 21.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 21.
 
 La Dirección normará y regulará los estudios de valores unitarios de suelo y construcción en el territorio del Estado, garantizando la homogeneidad, proporcionalidad y equidad en su determinación.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 22.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 La valuación y actualización de valores catastrales tienen por objeto la determinación técnica del valor de los bienes inmuebles, ubicados dentro del territorio del Estado, de conformidad con la presente Ley, su Reglamento y el manual que para tal efecto expida la Dirección.
+
+###### Artículo 23.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 23.
 
 La Dirección y las Secciones u Oficinas de Catastro foráneas, sólo podrán previo pago de derechos que determine la Ley de Derechos del Estado de Chiapas, y por escrito, expedir servicios catastrales, documentos, planos y copias simples o certificadas según obren en los archivos catastrales relacionados con los bienes inmuebles a:
 
@@ -647,11 +647,11 @@ IV. Las autoridades administrativas o judiciales y organismos públicos, mediant
 
 V. Los Notarios Públicos que con ese carácter intervengan en actos o contratos relacionados con dichos predios, mediante solicitud por escrito o a través de medios electrónicos.
 
+###### Artículo 24.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 24.
 
 La Dirección y las Secciones u Oficinas de Catastro foráneas, entregarán las resoluciones de su competencia, en la Sección u Oficina de Catastro en que hubieren sido solicitadas, a los propietarios, poseedores legales de predios o su representante o apoderado legal, Notarios Públicos, Peritos Valuadores y Corredores Públicos, previamente acreditados, firmando de recibido conforme a las disposiciones contenidas para tales efectos en el Código de la Hacienda Pública para el Estado de Chiapas y en su caso las del derecho común.
 
@@ -667,9 +667,9 @@ Solo podrán considerarse como elementos jurídicos a juicio de las autoridades 
 
 Todos los bienes inmuebles ubicados en el territorio del Estado deberán ser valuados en los términos de esta Ley y su Reglamento.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 27.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 En la valuación se deberán considerar los elementos, características y condiciones de los bienes inmuebles, aplicando los valores unitarios y los coeficientes de incremento y demérito procedentes, que hayan sido previamente aprobados por el Congreso del Estado y publicados en el Periódico Oficial.
 
@@ -679,9 +679,9 @@ Para la determinación de los valores unitarios de terrenos y construcciones, se
 
 Se deberá fijar un valor en moneda nacional por unidad de medida; para terrenos por cada zona, sector, manzana o vialidad y para construcciones por cada clasificación para las diferentes clases de predios.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 29.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Para la determinación o actualización de los valores unitarios de terrenos para bienes inmuebles urbanos, se tomará en cuenta la ubicación, la topografía, los servicios públicos, el equipamiento urbano, las vías de comunicación, la zonificación por uso de los bienes inmuebles, la densidad de construcción, las tendencias del crecimiento urbano y otros factores que puedan influir en los valores unitarios; además, deben considerarse los valores del mercado inmobiliario y los de indemnizaciones pagadas por dependencias de gobierno federales y estatales.
 
@@ -725,9 +725,9 @@ Para los fines distintos de los fiscales, se podrán aplicar valores unitarios c
 
 Para el cumplimiento de lo anterior, la autoridad catastral por escrito, podrá delegar facultades a los peritos valuadores registrados y revalidados ante la Secretaría a fin de que coadyuven con la actualización de los valores unitarios comerciales de terrenos y construcciones, con independencia de que realicen o no avalúos periciales en el ejercicio fiscal de que se trate.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 36.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Las construcciones se clasificarán de acuerdo con su tipo y calidad.
 
@@ -759,17 +759,17 @@ La Dirección, determinará los coeficientes de incremento y demérito que se ut
 
 El Ejecutivo del Estado, publicará los coeficientes de incremento y demérito en el Periódico Oficial, para los efectos correspondientes.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 38.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Los ayuntamientos podrán presentar para su opinión a la Dirección, las propuestas de valores unitarios durante los meses de julio y agosto para que esta haga las observaciones y estos en su caso procedan a realizar las adecuaciones correspondientes, a más tardar en el mes de septiembre.
 
 La Dirección, podrá opinar en todo tiempo sobre la elaboración de las propuestas de valores unitarios.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 39.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Los valores unitarios de terrenos y construcciones equiparables a valores de mercado deberán ser propuestos y remitidos por los Ayuntamientos al Congreso del Estado para su aprobación, pudiendo en su caso acompañarlo de la opinión de la Dirección, del cumplimiento de la normatividad sobre la materia.
 
@@ -787,9 +787,9 @@ III. El valor de las instalaciones;
 
 IV. El valor de los bienes distintos a la tierra.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 41.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 El valor catastral de un predio tendrá vigencia durante el ejercicio fiscal en que se determine, en tanto no se encuentre contemplado en los supuestos establecidos en el artículo 44 de esta Ley.
 
@@ -801,11 +801,11 @@ La cédula-avalúo tendrá una vigencia de seis meses, contados a partir de la f
 
 Para efectos de las operaciones traslativas de dominio de bienes inmuebles, se deberá considerar invariablemente el valor emitido por la autoridad catastral o por los peritos valuadores registrados y revalidados a través de la Dirección.
 
+###### Artículo 43.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 43.
 
 El avalúo emitido por perito valuador registrado y revalidado a través de la Dirección, tendrá una vigencia de seis meses, contados a partir de la fecha que se emita el avalúo, siempre y cuando no transcurran seis meses entre la fecha de elaboración y su expedición, debiendo cumplir con las exigencias que para tales efectos establece esta Ley y su Reglamento.
 
@@ -853,15 +853,15 @@ Para las edificaciones constituidas bajo régimen de propiedad en condominio, de
 
 Para el cumplimiento de lo anterior, deberá asentarse en las escrituras de constitución del régimen de propiedad en condominio, la tabla de indivisos correspondiente.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 47.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 En los casos de bienes inmuebles que no estén registrados en la Dirección, por causa imputable al propietario, poseedor, usufructuario o representante legal de estos; deberán valuarse de acuerdo con la situación que guarden en la fecha de su registro.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 48.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La Dirección, podrá determinar valores provisionales, en los siguientes casos:
 
@@ -871,23 +871,23 @@ II. Cuando no se cuente con todos los elementos necesarios, debido a la falta de
 
 En ambos casos, con base en los elementos disponibles, se estimará el valor provisional del bien inmueble de manera razonable con el valor que a la fecha se observe en el mercado inmobiliario, mientras se recaban los datos, informes y documentos necesarios o se efectúa el estudio técnico respectivo.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 49.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La Dirección, está facultada para la elaboración de avalúos de los bienes inmuebles ubicados en el territorio del Estado, los cuales se utilizarán como base gravable para el cobro de las contribuciones inmobiliarias; para la adquisición, desincorporación o arrendamiento de inmuebles por parte de las dependencias y entidades de la administración pública estatal y municipal, según proceda; la indemnización a expropiaciones por causa de utilidad pública y la liberación del derecho de vía para la construcción de vialidades terrestres, entre otros.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 49-A.
 
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
+
 Para que la Dirección pueda emitir avalúos con el propósito de indemnizar o pagar afectaciones por desastres a través de fondos federales, la Dependencia solicitante o líderes de proyecto, deberán cumplir y presentar los requisitos señalados por el Instituto de Administración y Avalúos de Bienes Nacionales (INDAABIN), así como los establecidos en el Reglamento de esta Ley, obteniéndose el Avalúo Maestro del referido Instituto, previo pago de los derechos correspondientes, que deberán ser cubiertos por la Dependencia solicitante.
+
+###### Artículo 50.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 50.
 
 La autoridad catastral podrá delegar la facultad para la elaboración de avalúos con fines de operaciones traslativas de dominio de bienes inmuebles, a los peritos valuadores registrados, autorizados y revalidados a través de la Dirección, quienes garantizarán un eficaz y honesto desempeño, debiendo cumplir la normatividad indicada por la Dirección, la cual, verificará el debido cumplimiento.
 
@@ -919,9 +919,9 @@ X. Dirigir, supervisar y llevar a cabo los peritajes encomendados, asegurándose
 
 XI. Las demás que les confieran la presente Ley, su Reglamento y los ordenamientos jurídicos aplicables.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 50-A.
+
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
 
 La Dirección podrá delegar la facultad para la realización de levantamientos topográficos (planimétricos y altimétricos), y geodésicos catastrales, a los peritos topógrafos y/o geomáticos catastrales, registrados y revalidados a través de la Dirección, quienes garantizarán un eficaz y honesto desempeño.
 
@@ -945,35 +945,35 @@ VIII. Dirigir, supervisar y llevar a cabo los peritajes encomendados, aseguránd
 
 IX. Las demás que señale esta Ley y su Reglamento.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 51.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La Secretaría, a través de la Dirección, deberá expedir y revalidar cuando proceda, el registro de los peritos valuadores de bienes inmuebles con especialidad en urbanos y rústicos, controlar y verificar la veracidad de los datos asentados en los avalúos elaborados, evaluar el desempeño de los peritos y en su caso, aplicar las sanciones procedentes, suspender o cancelar el registro, de acuerdo con esta Ley y su Reglamento.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 51-A.
+
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
 
 La Secretaría, a través de la Dirección, deberá expedir y revalidar cuando sea procedente, el registro de perito topógrafo y/o geomático catastral; así como controlar y verificar la veracidad de los datos asentados en los levantamientos topográficos y/o geodésicos; evaluar el desempeño de los peritos, independientemente de la fecha de elaboración del levantamiento; y en su caso aplicar las sanciones procedentes, suspender o cancelar el registro, conforme a lo dispuesto en esta Ley y su Reglamento.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 52.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La Dirección, tendrá en cualquier tiempo la atribución para verificar las características de los bienes inmuebles, revisar y en su caso ratificar o rectificar el valor de los mismos.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 #### Capítulo Séptimo · Del Registro y Asignación de Clave Catastral de Fraccionamientos, de Condominios
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 y de Predios Resultantes de la Regularización de la Tenencia de la Tierra
+
+###### Artículo 53.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 53.
 
 Las personas físicas o morales que pretendan llevar a cabo el fraccionamiento, lotificación o relotificación de bienes inmuebles, así como la constitución del Régimen de Propiedad en Condominio, deberán solicitar a la Dirección los trámites siguientes:
 
@@ -987,49 +987,49 @@ IV. Dictamen correspondiente a la elaboración del plano topográfico georrefere
 
 En todos los casos, el área de terreno sujeto a fraccionamiento o régimen de propiedad en condominio deberá quedar plenamente definida, recabando constancia por escrito del cumplimiento de dichos requisitos.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 54.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Las autoridades competentes deberán comunicar por escrito a la Dirección, la aprobación de los proyectos de fraccionamientos o condominios que, en los términos de la Ley respectiva, le hayan sido presentados. Esta comunicación deberá hacerse dentro del término de los quince días siguientes a la fecha en que se hubiese dado la aprobación de los proyectos y deberá acompañarse del permiso y de los planos aprobados; así como cualquier modificación que se autorice a los proyectos aprobados con anterioridad.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 55.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Concluidas las obras de urbanización del fraccionamiento o condominio, las autoridades competentes, comunicarán por escrito a la Dirección, dentro del término de quince días.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 56.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Para el registro y asignación de clave catastral de los predios resultantes, las personas físicas o morales que hayan constituido fraccionamientos o condominios, deberán comprobar como mínimo, la configuración física de las vialidades, además de los requisitos establecidos en el Reglamento de esta Ley.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 57.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 La Dirección determinará el valor del área lotificada y comercial del fraccionamiento o la unidad en condominio, expidiendo al interesado la cédula- avalúo respectiva, dando aviso al H. Ayuntamiento para efectos del cobro del impuesto correspondiente.
+
+###### Artículo 58.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
-###### Artículo 58.
-
 Una vez realizado lo dispuesto en el artículo anterior y previo pago de los derechos contemplados en la Ley de Derechos del Estado de Chiapas, en un plazo de treinta días hábiles se entregarán al propietario del fraccionamiento o condominio, los documentos en que se indiquen la clave catastral, los valores asignados y cédula catastral por cada lote del fraccionamiento o cada unidad en régimen de propiedad en condominio; siempre que el solicitante cumpla oportunamente con los requisitos establecidos en el reglamento de esta Ley.
 
 Para efectos del registro catastral de los lotes y áreas resultantes de un fraccionamiento, la Dirección podrá considerar dichos predios como baldíos o sin construcciones, advirtiéndolo en la cédula catastral correspondiente, lo cual deberá ser actualizado al realizar el primer traslado de dominio o comercialización de los lotes por parte del fraccionador.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 59.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 En los casos de los fraccionamientos o condominios, que se desarrollen total o parcialmente sin la autorización de lotificación respectiva, y que la Dirección tenga conocimiento, comunicará de inmediato a las autoridades competentes para que se apliquen a los infractores las sanciones que sean procedentes y se tomen las medidas que la propia autoridad determine.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 59 A.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 En relación con los predios incluidos en los programas de Regularización de la Tenencia de la Tierra que lleve a cabo la Federación, el Estado y Municipios, la Dirección inscribirá en sus registros gráficos y alfanuméricos las fracciones o lotes originados en las lotificaciones regularizadas, a solicitud de las mencionadas instituciones, que se acompañe con los requisitos señalados en el Reglamento de esta Ley.
 
@@ -1041,9 +1041,9 @@ Los Fedatarios Públicos no autorizarán las escrituras de los actos señalados 
 
 #### Capítulo Octavo · De los Servicios Catastrales
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 61.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Los servicios en materia catastral que presta la Dirección son los siguientes:
 
@@ -1105,9 +1105,9 @@ La Dirección, podrá inhabilitar en sus padrones, el registro o clave catastral
 
 #### Capítulo Noveno · De las Obligaciones
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 62.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Todos los propietarios o poseedores de bienes inmuebles ubicados en el Estado o sus representantes legales, tienen la obligación de manifestarlos a la Dirección, en los formatos autorizados para tal efecto, en el término de treinta días naturales a partir de la fecha de adquisición o posesión.
 
@@ -1135,21 +1135,21 @@ V. Copia de la autorización de fraccionamiento, fusiones y subdivisiones de bie
 
 VI. Los establecidos en el artículo 45 del Reglamento de esta Ley.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 65.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Cuando en las manifestaciones o solicitudes de servicios catastrales de un bien inmueble se expresen datos incorrectos, incompletos o no se anexen los documentos o planos requeridos, la Dirección dará un plazo de quince días hábiles para que se corrija la omisión, notificándolo por escrito al interesado de conformidad a lo establecido por el artículo 24, de esta Ley. En caso de no subsanarse la omisión en dicho plazo, la solicitud se tendrá por no presentada.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 66.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Cuando se detecte un bien inmueble no manifestado, la Dirección, procederá en los términos y procedimientos que fija esta Ley y su Reglamento, la cual será a costa del propietario o poseedor del inmueble, sin perjuicio de imponer las sanciones que procedan.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 67.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Los Notarios, Corredores Públicos y en general todos aquellos funcionarios dotados de fe pública, en los casos de operaciones de traslación de dominio, modificaciones o correcciones sobre bienes inmuebles ubicados en la Entidad, deberán requerir a los interesados la cédula catastral o cédula avalúo actualizada y vigente, así como copia del plano topográfico Georreferenciado, en el caso de bienes inmuebles, que tengan polígonos irregulares o mayores a los dos mil metros cuadrados.
 
@@ -1163,9 +1163,9 @@ Debiendo asentar invariablemente los datos contemplados por la Ley del Notariado
 
 La omisión de lo establecido en el artículo anterior, será suficiente para que no se efectúe la traslación de dominio, inscripción, modificación o corrección de los registros.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 69.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Los Notarios Públicos, Corredores Públicos o cualquier otro funcionario que tenga fe pública, que intervengan en el otorgamiento de contratos que transmitan o modifiquen el dominio directo de un bien inmueble tienen la obligación de manifestar por escrito a la Dirección, en los formatos oficiales respectivos, el tipo de operaciones que con su intervención se hubieren realizado, dentro de los 30 días naturales siguientes a la fecha de los contratos.
 
@@ -1173,35 +1173,35 @@ Dicha manifestación deben realizarla por los medios electrónicos que para tal 
 
 (Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020) Para los efectos anteriores, los Notarios Públicos deberán inscribirse en el Sistema de Catastro Web correspondiente, en el que registrarán sus datos y su huella digital.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 70.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Las autoridades municipales deberán enviar a la Dirección, en los formatos que la misma determine, avisos de terminación de obras de las licencias otorgadas para nuevas construcciones, ampliaciones, remodelaciones, y la constitución del régimen de propiedad en condominio y en los casos de fraccionamiento anexar el plano de lotificación debidamente autorizado, dentro de los treinta días naturales siguientes.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 71.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 Las dependencias y entidades oficiales que conozcan o autoricen actos que modifiquen la situación de los bienes inmuebles de la Entidad, están obligados a manifestarlos a la Dirección, en la forma y términos que establece esta Ley, dentro de los treinta días naturales siguientes.
+
+###### Artículo 72.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
-###### Artículo 72.
-
 Las autoridades judiciales están obligadas a dar aviso a la Dirección, de todas las resoluciones que causen ejecutoria en las que se traslade el dominio de un bien inmueble en el Estado, o cambie de situación jurídica del titular del bien a favor de alguna persona física o moral, es decir, que de posesionario se convierta en propietario, dentro de los treinta días naturales siguientes a la fecha en que causen estado.
-
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 ###### Artículo 73.
 
-La Dirección, deberá efectuar invariablemente la verificación de los datos manifestados, mediante inspección a los bienes inmuebles que se inscriben al catastro por vez primera y de aquellos que difieran a los contenidos en los registros catastrales con anterioridad.
-
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
+La Dirección, deberá efectuar invariablemente la verificación de los datos manifestados, mediante inspección a los bienes inmuebles que se inscriben al catastro por vez primera y de aquellos que difieran a los contenidos en los registros catastrales con anterioridad.
+
 ###### Artículo 74.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 Derivado de las manifestaciones recibidas, la Dirección, formulará la nueva cédula catastral del predio correspondiente.
 
@@ -1217,17 +1217,17 @@ Para efectos de trámites, ante dependencias y entidades de la administración p
 
 La expedición de una nueva cédula catastral, dejará sin efecto a las expedidas anteriormente.
 
+###### Artículo 77.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
-###### Artículo 77.
-
 Para cualquier trámite ante oficinas públicas estatales y municipales, relacionado con un bien inmueble que figure en los registros del catastro estatal, será indispensable la presentación de la cédula - avalúo o cédula catastral vigente.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 78.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Para los efectos de inscripción ante el Registro Público de la Propiedad y de Comercio, cualquier acto jurídico que extinga, modifique o actualice la situación jurídica de un predio, deberá acompañarse de la cédula catastral, así como del avalúo elaborado por perito registrado y revalidado por la Dirección, vigentes a la fecha del contrato y conforme a los formatos establecidos para tal fin, mismos que serán emitidos por la Dirección, Sección u Oficina de Catastro foránea correspondiente.
 
@@ -1239,19 +1239,19 @@ Cuando no se presente cédula catastral o avalúo, la Dirección del Registro P�
 
 El Registro Público de la Propiedad y del Comercio deberá remitir a la Dirección, en los primeros diez días del mes correspondiente, una relación de los documentos registrados durante el mes inmediato anterior, relativos a los actos relacionados con el dominio de bienes inmuebles, a través de los medios magnéticos o electrónicos que se establezcan en coordinación con la Dirección.
 
+###### Artículo 80.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 80.
 
 Los propietarios, poseedores o inquilinos o cualquier otra persona encargada de un bien inmueble, están obligados a proporcionar a los empleados de la Dirección debidamente autorizados para el efecto, los datos o informes, así como copias de los documentos que les soliciten, permitiéndoles el acceso al interior de los mismos y otorgar las facilidades para la práctica de las operaciones catastrales.
 
 #### Capítulo Décimo · De las Infracciones y Sanciones
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 81.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Para efectos de la presente Ley, se consideran infracciones las siguientes:
 
@@ -1297,15 +1297,15 @@ XX. No salvaguardar la información catastral bajo su custodia.
 
 XXI. Las demás que señale el Reglamento de la Ley y las disposiciones aplicables.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 81-A.
+
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
 
 Se consideran infracciones los actos que por dolo o ineficiencia sean cometidos por autoridades catastrales, servidores públicos municipales, así como las personas físicas y morales, que deriven en la alteración o falsificación de datos que caracterizan a un inmueble por su identificación, avalúo o demás actividades catastrales que imposibiliten el cumplimiento de la presente Ley y de su Reglamento.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 82.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 A quien incurra en las infracciones enumeradas en el artículo 81 de esta Ley, se aplicarán las sanciones siguientes:
 
@@ -1325,9 +1325,9 @@ Las multas previstas en el presente artículo serán aplicables con independenci
 
 En los casos de residencia se aplicarán las sanciones máximas que en este artículo se establecen.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 82-A.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Con independencia de lo dispuesto en el artículo anterior, se aplicarán las siguientes sanciones administrativas a los peritos valuadores registrados y revalidados:
 
@@ -1365,9 +1365,9 @@ El profesionista a quien le sea cancelado definitivamente el registro de perito 
 
 En caso que el perito no pueda ser localizado o notificado respecto a las sanciones anteriores, o en caso de incumplimiento a lo requerido por la Dirección, podrá restringirse su acceso al Sistema de Valuación, hasta en tanto se presente a las oficinas de la Dirección, para las aclaraciones y notificaciones pertinentes.
 
-(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
-
 ###### Artículo 82-B.
+
+(Adición publicada en el P.O. No 141 de fecha 09 de diciembre de 2020)
 
 Con independencia a lo dispuesto en el artículo 82 de la presente Ley, a los peritos topógrafos y geomáticos catastrales que incurran en faltas administrativas en el ejercicio de sus funciones, se les aplicarán las siguientes sanciones administrativas:
 
@@ -1413,17 +1413,17 @@ En este caso se presentará la denuncia correspondiente ante las autoridades com
 
 #### Capítulo Décimo Primero · Del Recurso Administrativo de Revocación
 
+###### Artículo 84.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
-###### Artículo 84.
-
 Los propietarios o poseedores legalmente reconocidos, de bienes inmuebles ubicados en el territorio del Estado, así como los peritos valuadores de bienes inmuebles, peritos topógrafos y/o geomáticos catastrales registrados a través de la Dirección, podrán interponer por sí o por conducto de sus representantes legales, el recurso de revocación conforme a lo establecido en el Código de la Hacienda Pública para el Estado de Chiapas y la Ley de Procedimientos Administrativos para el Estado de Chiapas, en contra de actos emitidos por las autoridades catastrales.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 85.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 El recurso de revocación será procedente en los siguientes casos:
 
@@ -1441,29 +1441,29 @@ VI. Cualquier otro error u omisión que afecte la valuación o datos del registr
 
 #### Capítulo Décimo Segundo · De los Convenios en Materia Catastral
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 86.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 El Poder Ejecutivo del Estado, por conducto de la Secretaría, a través de la Dirección, previa solicitud de los Ayuntamientos y mediante convenio, podrá formular el proyecto de valores unitarios de terrenos y construcciones inmobiliarias, las cuales entregará al Ayuntamiento correspondiente, a efecto de que si lo considera pertinente las presente al Congreso del Estado, para su aprobación.
 
+###### Artículo 86-A.
+
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
-###### Artículo 86-A.
 
 La Secretaría a través de la Dirección, previa solicitud de los ayuntamientos, dependencias, organismos e instituciones, podrá celebrar convenios de Coordinación o Colaboración Administrativa, para realizar acciones conjuntas que propicien el desarrollo de las actividades catastrales y uso compartido de la información.
 
-*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
-
 ###### Artículo 87.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 La Secretaría, a través de la Dirección, previa solicitud de los Ayuntamientos y mediante convenio, podrá formular el proyecto de valores unitarios de terrenos y construcciones, y coadyuvar a la adecuación de las cuotas, tarifas y tasas de las contribuciones inmobiliarias, las cuales entregará al Ayuntamiento correspondiente, a efecto de que si lo considera pertinente las presente al H. Congreso del Estado, para su aprobación.
 
-*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
-
 ###### Artículo 88.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 Los convenios a que se refiere esta Ley, deberán contemplar entre otros aspectos, el importe que por productos y servicios se establezcan conforme a lo dispuesto por la Ley de Derechos del Estado de Chiapas, así como su legal vigencia, sin menoscabo de las atribuciones y obligaciones de las partes que intervienen.
 

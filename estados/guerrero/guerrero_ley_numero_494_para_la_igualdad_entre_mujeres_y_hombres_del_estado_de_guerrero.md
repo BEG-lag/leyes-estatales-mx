@@ -76,9 +76,9 @@ En lo no previsto por esta Ley, se aplicarán en forma supletoria y en lo conduc
 
 En caso de incompatibilidad o de duda entre las disposiciones de esta Ley y de cualquier otra que tengan por objeto la protección de los derechos en ésta contenidos, deberá de aplicarse la más favorable a su protección y desarrollo integral.
 
-*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -146,9 +146,9 @@ XXII. Igualdad sustantiva: Es el acceso al mismo trato y oportunidades para el r
 
 XXIII. Perspectiva de género: Concepto que se refiere a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género.
 
-*ADICIONADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
 
 El Gobierno del Estado a través de la la (sic.) Secretaría Ejecutiva promoverá la incorporación de la perspectiva intercultural de manera transversal y progresiva en el quehacer público, y de manera particular en el diseño, implementación y evaluación de las políticas públicas por parte de los Poderes estatales y los municipios.
 
@@ -280,9 +280,9 @@ V. Los Órganos Públicos Desconcentrados y Paraestatales por medio de la/el tit
 
 VI. La Sociedad Civil Organizada.
 
-*ADICIONADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 17 Bis.
+
+*ADICIONADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
 
 En la aplicación de esta Ley, las dependencias y entidades los Poderes Ejecutivo, Legislativo y Judicial, los Municipios, los Órganos Autónomos Constitucionales y con Autonomía Técnica establecerán las Unidad para la Igualdad de Género y no Discriminación, como áreas administrativas dependientes de la persona titular que corresponda, con el objeto de promover la incorporación de la perspectiva de género en las políticas públicas, programas, proyectos y normas; así como el fortalecimiento de las capacidades institucionales que aseguren la igualdad de oportunidades entre los géneros y el respeto de los derechos humanos de todas las personas.
 
@@ -290,9 +290,9 @@ Para cumplir con sus atribuciones, las Unidades para la Igualdad de Género y no
 
 Su titular será nombrado y removido por la persona titular de la dependencia o entidad de que se trate.
 
-*ADICIONADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 17 Ter.
+
+*ADICIONADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
 
 Las Unidad para la Igualdad de Género y no Discriminación tendrán las atribuciones siguientes:
 
@@ -422,9 +422,9 @@ La sociedad civil organizada para el cumplimiento de lo establecido en el artíc
 
 #### CAPÍTULO I · Disposiciones generales
 
-*REFORMADO, P.O. EDICIÓN No. 38 ALCANCE I, MARTES 12 DE MAYO DE 2026*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. EDICIÓN No. 38 ALCANCE I, MARTES 12 DE MAYO DE 2026*
 
 La política de igualdad entre mujeres y hombres que desarrollen las autoridades y entes públicos y privados en el Estado, deberá establecer las acciones conducentes para lograr la igualdad sustantiva en todos los ámbitos de la vida, principalmente familiar, de salud, laboral, económico, político, social, y cultural.
 
@@ -588,9 +588,9 @@ II. Determinación de las acciones de orientación, estímulo y apoyo que dichos
 
 #### CAPÍTULO IV · Del Programa Estatal y de los Programas Municipales para la Igualdad entre Mujeres y Hombres
 
-*REFORMADO P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 40.
+
+*REFORMADO P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 El Programa Estatal es el documento rector de la política para la igualdad sustantiva entre las mujeres y hombres de Guerrero. Será elaborado por la Secretaría y aprobado por el Sistema Estatal, tomando en cuenta los principios establecidos en la presente Ley.
 
@@ -598,15 +598,15 @@ Con el objetivo de lograr la transversalidad, y congruente con los principios y 
 
 Para el cumplimiento de lo establecido en el párrafo anterior, la Secretaría, al interior del Sistema Estatal, analizará y emitirá opinión sobre la congruencia que guarden los planes y programas estatales y municipales con el Programa Estatal, haciendo llegar al Comité de Planeación para el Desarrollo del Estado de Guerrero las observaciones que fueran pertinentes para que, de considerarse conveniente, se proceda a su modificación.
 
-*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 41.
+
+*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 Los Programas Municipales para la Igualdad entre Mujeres y Hombres, serán propuestos por las Instancias de la Mujer a los Ayuntamientos, tomando en cuenta los objetivos, estrategias y líneas de acción del Programa Estatal, y conforme a los lineamientos que establece la Ley número 994 de Planeación del Estado Libre y Soberano de Guerrero.
 
-*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 En la integración del Programa Estatal, se considerarán mínimamente los siguientes apartados:
 
@@ -620,23 +620,23 @@ IV. Las líneas de acción generales que permitan la vinculación e integralidad
 
 V. Las bases de coordinación del estado con la federación y los municipios.
 
-*DEROGADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 42.
+
+*DEROGADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 SE DEROGA
 
-*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 43.
+
+*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 El informe anual que, en términos de la Constitución Política del Estado Libre y Soberano de Guerrero, tiene que rendir la/el Titular del Ejecutivo Estatal al Congreso del Estado, deberá contener el estado que guarda la ejecución del Programa Estatal en cuanto al cumplimiento de sus objetivos y metas, y en relación al avance de los indicadores establecidos por el Sistema de Evaluación, control y Seguimiento de la Aplicación de la Política de Igualdad entre Mujeres y Hombres.
 
 De la misma manera, en los informes anuales que rindan las Presidencias Municipales, éstas tendrán que informar sobre el estado que guarda la ejecución de sus respectivos Programas Municipales para la Igualdad entre Mujeres y Hombres, haciendo referencia al cumplimiento de los objetivos y metas propuestos y el avance de los indicadores establecidos por el Sistema de Evaluación, Control y Seguimiento de la Aplicación de la Política de Igualdad entre Mujeres y Hombres.
 
-*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 Sin menoscabo de las disposiciones vigentes en la Ley de Presupuesto y Disciplina Fiscal del Estado de Guerrero, el Sistema a través de la Secretaría y con el apoyo del Sistema de Evaluación, Control y Seguimiento de la Aplicación de la Política de Igualdad entre Mujeres y Hombres, propondrá a las entidades de la administración pública estatal y municipal, los criterios y lineamientos para la integración de los presupuestos de egresos con perspectiva de género, a fin de garantizar la disposición de recursos para el desarrollo de acciones a favor de la igualdad sustantiva entre mujeres y hombres, de no discriminación y exclusión social y de acceso a una vida libre de violencia de las mujeres.
 
@@ -708,9 +708,9 @@ VII. Promover acciones de educación y sensibilización para promover la igualda
 
 #### CAPÍTULO III · De la igualdad entre mujeres y hombres en la vida económica y laboral
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 38 ALCANCE I, MARTES 12 DE MAYO DE 2026*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 38 ALCANCE I, MARTES 12 DE MAYO DE 2026*
 
 Será objetivo de la presente Ley en la vida económica y laboral, garantizar la igualdad sustantiva entre mujeres y hombres.
 
@@ -768,9 +768,9 @@ XVII. Fomentar la igualdad sustantiva y la erradicación de la brecha salarial d
 
 #### CAPÍTULO IV · De la participación y representación política equilibrada de las mujeres y los hombres
 
-*REFORMADO, P.O. EDICIÓN No. 86, DE FECHA VIERNES 28 DE OCTUBRE DE 2022*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. EDICIÓN No. 86, DE FECHA VIERNES 28 DE OCTUBRE DE 2022*
 
 La política estatal generará los mecanismos que garanticen la participación paritaria entre mujeres y hombres en la toma de decisiones políticas y socioeconómicas.
 
@@ -908,17 +908,17 @@ Toda persona tendrá derecho a que las autoridades y entes públicos del Estado,
 
 Las autoridades y entes públicos del Estado promoverán la participación de la ciudadanía en la planeación, diseño, formulación, ejecución y evaluación de los programas e instrumentos de las políticas públicas de igualdad estatales.
 
-*REFORMADA SU DENOMINACIÓN, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ### TÍTULO QUINTO · Del Sistema de Evaluación, Control y Seguimiento de la Aplicación de la Política de Igualdad entre Mujeres y Hombres
 
-*REFORMADO P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
+*REFORMADA SU DENOMINACIÓN, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 #### CAPÍTULO I · Disposiciones generales
 
-*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
+*REFORMADO P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 ###### Artículo 64.
+
+*REFORMADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 La Secretaría, de conformidad con lo dispuesto en la presente Ley, coordinará el proceso de evaluación, control y seguimiento del impacto de las políticas públicas y los resultados de la ejecución de los Planes y Programas, para la igualdad sustantiva entre mujeres y hombres en el Estado.
 
@@ -926,27 +926,27 @@ La Secretaría, de conformidad con lo dispuesto en la presente Ley, coordinará 
 
 Para el logro de lo dispuesto en el párrafo anterior, la Secretaría se apoyará en el Sistema de Evaluación, Control y Seguimiento de la Aplicación de la Política de Igualdad entre Mujeres y Hombres.
 
-*DEROGADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 65.
 
-SE DEROGA
-
 *DEROGADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
+
+SE DEROGA
 
 ###### Artículo 66.
 
-SE DEROGA
+*DEROGADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
-*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
+SE DEROGA
 
 ###### Artículo 66 Bis.
 
+*ADICIONADO, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
+
 La Secretaría, en el marco de sus atribuciones y en representación del Ejecutivo Estatal, establecerá con las dependencias del gobierno federal y municipal, los convenios que fueren necesarios para acordar los mecanismos que permitan la vigilancia, control y evaluación en la aplicación de los planes y programas en materia de igualdad entre mujeres y hombres.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DEL 66 BIS 1 AL 66 BIS 6, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
-
 #### CAPÍTULO II · Del Sistema de Evaluación
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, DEL 66 BIS 1 AL 66 BIS 6, P. O. No. 94, DE FECHA VIERNES 25 DE NOVIEMBRE DE 2011*
 
 ###### Artículo 66 Bis 1.
 
@@ -1004,9 +1004,9 @@ La Secretaría emitirá el Reglamento Interno del Sistema de Evaluación, a fin 
 
 #### CAPÍTULO I · Disposiciones generales
 
-*REFORMADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
-
 ###### Artículo 67.
+
+*REFORMADO P.O. EDICIÓN No. 52 ALCANCE III, VIERNES 28 DE JUNIO DE 2024*
 
 La trasgresión a los principios y programas que la presente Ley prevé, será sancionada de acuerdo a lo dispuesto por la Ley Número 760 de Responsabilidades Política, Penal y Civil de los Servidores Públicos del Estado de Guerrero y, en su caso, por las leyes aplicables en el Estado, lo anterior sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto por el Código Penal del Estado de Guerrero.
 

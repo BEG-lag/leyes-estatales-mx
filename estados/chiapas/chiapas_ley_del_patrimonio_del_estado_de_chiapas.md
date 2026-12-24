@@ -451,9 +451,9 @@ IV. Asignar a los solicitantes, en caso de considerarlo procedente, los Bienes I
 
 Los particulares, la Administración Pública Estatal y Entes Públicos, podrán adquirir el uso, aprovechamiento y explotación de los bienes sujetos al régimen de dominio público a cargo del Poder Ejecutivo del Estado, en apego a las disposiciones establecidas en esta Ley y demás disposiciones jurídicas o administrativas aplicables.
 
-*Reforma publicada en el P.O. número 366 de fecha 11 de septiembre de 2024*
-
 ###### Artículo 43.
+
+*Reforma publicada en el P.O. número 366 de fecha 11 de septiembre de 2024*
 
 Cuando una Dependencia o Entidad de la Administración Pública Estatal, ejerza la posesión, control o administración a título de dueño sobre un bien inmueble del que no exista inscripción en el Registro Público de la Propiedad y del Comercio, deberá iniciar un procedimiento de adjudicación que consistirá en lo siguiente:
 
@@ -729,9 +729,9 @@ XXI. Las demás que sean establecidas en leyes, reglamentos y la normatividad ap
 
 Los servidores públicos que tengan asignados Bienes Muebles, deberán cumplir las obligaciones establecidas en la presente Ley, su Reglamento y demás normatividad aplicable.
 
-*Reforma publicada en el P.O. número 366 de fecha 11 de septiembre de 2024*
-
 ###### Artículo 62.
+
+*Reforma publicada en el P.O. número 366 de fecha 11 de septiembre de 2024*
 
 Cuando una Dependencia o Entidad de la Administración Pública Estatal, ejerza la posesión, control o administración a título de dueño sobre un bien mueble del que no exista la certeza de la propiedad, deberá iniciar un procedimiento de adjudicación para que dicho bien forme parte del Patrimonio del Ejecutivo, que consistirá en lo siguiente:
 

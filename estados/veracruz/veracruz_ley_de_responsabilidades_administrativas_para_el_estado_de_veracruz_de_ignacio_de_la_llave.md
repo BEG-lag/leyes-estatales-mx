@@ -125,9 +125,9 @@ III. Los particulares vinculados con faltas administrativas graves.
 
 Los entes públicos crearán y mantendrán condiciones estructurales y normativas que permitan el adecuado funcionamiento del Estado en su conjunto, así como la actuación ética y responsable de cada servidor público.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE SEPTIEMBRE DE 2020*
 
 Las servidoras o servidores públicos observarán en el desempeño de su empleo, cargo o comisión, los principios de disciplina, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, integridad, rendición de cuentas, eficacia, perspectiva de género y eficiencia que rigen el servicio público.
 

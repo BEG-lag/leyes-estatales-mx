@@ -42,9 +42,9 @@ Los titulares de las dependencias y los órganos de gobierno de las entidades em
 
 Las dependencias y entidades se abstendrán de crear fideicomisos, otorgar mandatos o celebrar actos o cualquier tipo de contratos, que evadan lo previsto en este ordenamiento.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -136,37 +136,37 @@ IX. Los estudios de apoyo tecnológico, incluyendo los de desarrollo y transfere
 
 X. Todos aquéllos de naturaleza análoga.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 4-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 El Órgano de Control, queda facultado para interpretar esta Ley para efectos administrativos y dictará las disposiciones administrativas que sean estrictamente necesarias para su adecuado cumplimiento. Las disposiciones de carácter general, se publicarán en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 La ejecución de las obras públicas que realicen las dependencias y entidades con cargo total o parcial a fondos aportados por la federación, conforme a los convenios que celebren los ejecutivos federal y estatal, estará sujeta a la normatividad federal en materia de contratación de obras públicas y en lo conducente, a lo ordenado por esta Ley, así como a lo pactado en los correspondientes convenios.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El gasto para las obras públicas y servicios relacionados con las mismas se sujetará, en su caso, a las disposiciones específicas del Presupuesto de Egresos del Estado.
 
 Asimismo, las obras públicas podrán ser financiadas de manera directa o mediante mezcla de recursos; las primeras son aquellas cuyo financiamiento total es aportado por el Gobierno del Estado, mientras que las realizadas mediante mezcla de recursos, son aquellas cuyo financiamiento se integra con aportaciones conjuntas del Gobierno del Estado con los municipios, o de cualquiera de ellos con la federación, o con los particulares sin importar el porcentaje de la participación en la mezcla.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 El Poder Ejecutivo del Estado, a través de la Secretaría y el Órgano de Control en el ámbito de sus respectivas competencias, dictará las disposiciones administrativas que sean necesarias para el adecuado cumplimiento de esta Ley.
 
 Tales disposiciones se publicarán en el Periódico Oficial del Gobierno del Estado de Coahuila y en los medios de comunicación electrónica que establezca el Órgano de Control.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Economía y Turismo, en el ámbito de su competencia y con la opinión de la Secretaría y del Órgano de Control, promoverá entre los órganos ejecutores, la participación de las empresas con domicilio fiscal en Coahuila de Zaragoza, especialmente de las micro, pequeñas y medianas.
 
@@ -178,9 +178,9 @@ En materia de obras públicas y servicios relacionados con las mismas, los titul
 
 Corresponde a los Órganos Ejecutores llevar a cabo los procedimientos para contratar y ejecutar las obras públicas y servicios relacionados con las mismas, por lo que en ningún caso se podrán contratar servicios para que por su cuenta y orden se contraten las obras o servicios de que se trate.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 En lo no previsto por esta Ley y demás disposiciones que de ella se deriven, será aplicable supletoriamente el Código Civil para el Estado de Coahuila de Zaragoza, el Código Procesal Civil para el Estado de Coahuila de Zaragoza, la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza y demás disposiciones que resulten aplicables.
 
@@ -248,9 +248,9 @@ Los Órganos Ejecutores que realicen obras públicas y servicios relacionados co
 
 Los Órganos Ejecutores, cuando sea el caso, previamente a la realización de los trabajos, deberán tramitar y obtener de las autoridades competentes los dictámenes, permisos, licencias, derechos de bancos de materiales, así como la propiedad o los derechos de propiedad incluyendo derechos de vía y expropiación de inmuebles sobre los cuales se ejecutarán las obras públicas. En las convocatorias a la licitación se precisarán, en su caso, aquellos trámites que corresponderá realizar al contratista.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los Órganos Ejecutores estarán obligados a considerar los efectos que se puedan causar sobre el medio ambiente con la ejecución de las obras públicas, con apoyo en la evaluación de impacto ambiental prevista por la Ley del Equilibrio Ecológico y la Protección al Ambiente para el Estado de Coahuila de Zaragoza y demás disposiciones aplicables. Los proyectos deberán incluir las obras necesarias para que se preserven o restituyan en forma equivalente las condiciones ambientales cuando éstas pudieran deteriorarse y se dará la intervención que corresponda a la Secretaría de Medio Ambiente y Desarrollo Urbano y a las dependencias y entidades que tengan atribuciones en la materia.
 
@@ -388,9 +388,9 @@ La Secretaría, mediante reglas de carácter general y tomando en cuenta la opin
 
 Los Órganos Ejecutores pondrán a disposición pública, a través del medio de difusión electrónica que establezca el Órgano de Control, la información que obre en su base de datos relacionada con las convocatorias a las licitaciones y el manifiesto de no conflicto de intereses, así como sus modificaciones en su caso; las actas de las juntas de aclaraciones y de visita a instalaciones; los fallos de dichas licitaciones o las cancelaciones de éstas, y los datos relevantes de los contratos adjudicados; así como otra información relativa a las materias que regula esta Ley, con excepción de aquella que sea de naturaleza reservada, en los términos establecidos en la Ley de Acceso a la Información Pública y Protección de Datos Personales del Estado de Coahuila de Zaragoza.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 25-A.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Los contratistas o proveedores, con independencia de otros requisitos que establezcan las disposiciones aplicables, deberán de presentar por duplicado el manifiesto de no conflicto de intereses, que deberá de contener por lo menos las siguientes declaraciones:
 
@@ -426,9 +426,9 @@ XV. Si se conduce conforme a los principios de legalidad, honradez, imparcialida
 
 XVI. El nombre y firma de los contratistas o proveedores que lo suscriban.
 
-*ADICIONADO, P.O. 4 DE MARZO DE 2016*
-
 ###### Artículo 25-B.
+
+*ADICIONADO, P.O. 4 DE MARZO DE 2016*
 
 Además de lo establecido en el artículo anterior, los contratistas o proveedores deberán de observar el Código de Conducta que para tal efecto expida el Órgano de Control o su equivalente en los municipios, el cual deberá de contener por lo menos:
 
@@ -464,9 +464,9 @@ El Órgano de Control operará y se encargará del sistema de certificación de 
 
 El Órgano de Control deberá aceptar la certificación de medios de identificación electrónica que realicen las dependencias y entidades, así como terceros facultados por autoridad competente en la materia, cuando los sistemas de certificación empleados se ajusten a las disposiciones que emita el Órgano de Control.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 En los procedimientos de contratación de obras públicas y de servicios relacionados con las mismas, los órganos ejecutores optarán, en igualdad de condiciones, por el empleo de los recursos humanos del Estado, por Contratistas Salarialmente Responsables y por la utilización de bienes o servicios de procedencia nacional y los propios de la región, sin perjuicio de lo dispuesto en los convenios o tratados.
 
@@ -506,9 +506,9 @@ c) Cuando habiéndose realizado una de carácter nacional, no se presenten propu
 
 Podrá negarse la participación a extranjeros en licitaciones internacionales, cuando con el país del cual sean nacionales no se tenga celebrado un tratado y ese país no conceda un trato recíproco a los licitantes, contratistas, bienes o servicios mexicanos.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 29-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 En las licitaciones públicas, e invitaciones a cuando menos tres personas podrán participar testigos sociales, en la forma y términos señalados en los lineamientos para regular la participación de testigos sociales, que para el efecto emita el Órgano de Control, atendiendo al impacto que la contratación tenga en los programas sustantivos de la dependencia o entidad, conforme a lo siguiente:
 
@@ -556,9 +556,9 @@ En caso de que el testigo social detecte irregularidades en los procedimientos d
 
 Se podrá exceptuar la participación de los testigos sociales en aquéllos casos en que los procedimientos de contrataciones contengan información clasificada como reservada que pongan en riesgo la seguridad en los términos de las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 Las convocatorias a la licitación pública, que emitan los Órganos Ejecutores se difundirán mediante la publicación de un resumen, a través del medio de difusión electrónica que establezca el Órgano de Control, en el Periódico Oficial del Gobierno del Estado y en un diario de circulación en el lugar o lugares donde se vaya a realizar la obra.
 
@@ -708,9 +708,9 @@ XLIII. Los demás requisitos generales que, por las características, complejida
 
 (DEROGADO, P.O. 10 DE MAYO DE 2013)
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El plazo para la presentación y apertura de propuestas de las licitaciones internacionales no podrá ser inferior a veinte días naturales, contados a partir de la fecha de publicación de la convocatoria.
 
@@ -746,9 +746,9 @@ Cuando no puedan observarse los plazos para la presentación y apertura de propo
 
 Las garantías que deban otorgar los contratistas de obra pública y de servicios relacionados con las mismas, serán constituidas a favor de la Secretaría o de las Tesorerías Municipales según sea el caso, salvo que se trate de empresas de participación Estatal o Municipal Mayoritarias, en cuyo caso las garantías se constituirán a su favor.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 Los Órganos Ejecutores, siempre que ello no tenga por objeto limitar el número de licitantes, podrán modificar los plazos u otros aspectos establecidos en la convocatoria a la licitación, a partir de la fecha de la publicación del resumen y hasta, inclusive, el sexto día natural previo al acto de presentación y apertura de propuestas a través de los mismos medios utilizados para su publicación, a fin de que los interesados concurran ante la propia dependencia o entidad para conocer, de manera específica, las modificaciones respectivas.
 
@@ -758,9 +758,9 @@ En las juntas de aclaraciones, las convocantes resolverán en forma clara precis
 
 Cualquier modificación derivada del resultado de la o las juntas de aclaraciones, será considerada como parte integrante de las propias convocatorias a la licitación.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 35.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 La entrega de las propuestas presenciales se hará en sobre cerrado, en los términos solicitados en las convocatorias a la licitación y acompañadas, cuando así se disponga en las mismas, de un dispositivo magnético, preferentemente disco compacto, introducido en el sobre que contenga fielmente reproducida la información de la propuesta y de los anexos indicados, y en su caso, la anotación correspondiente que acredite a las personas físicas o morales participantes ser Contratistas Salarialmente Responsables, de conformidad a lo señalado en el presente ordenamiento. La documentación distinta a la propuesta técnica y económica que específicamente señale la convocante en las convocatorias a la licitación, podrá entregarse, a elección del licitante, dentro o fuera de dicho sobre.
 
@@ -768,9 +768,9 @@ Dos o más personas podrán presentar conjuntamente propuestas sin necesidad de 
 
 En todos los casos, se deberá preferir la especialidad, experiencia en obras similares o servicios similares y capacidad técnica de los interesados, así como a aquellos contratistas que, en su caso, hayan ejecutado obras con contratos terminados en costo y tiempo.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 El acto de presentación y apertura de proposiciones se llevará conforme a lo siguiente:
 
@@ -786,9 +786,9 @@ El acta será firmada por los asistentes, la falta de firma de algún licitante 
 
 IV. En el acta a que se refiere la fracción anterior se señalará lugar, fecha y hora en que se dará a conocer el fallo de la licitación.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 37.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades, para hacer la evaluación de las propuestas, deberán verificar que las mismas cumplan con los requisitos solicitados en las convocatorias a la licitación, para tal efecto, la convocante deberá establecer previamente los procedimientos y los criterios claros y detallados para determinar la solvencia de las propuestas, dependiendo de las características, complejidad y magnitud de los trabajos por realizar.
 
@@ -810,9 +810,9 @@ La convocante emitirá un dictamen que servirá como base para el fallo, en el q
 
 Si resultare que dos o más proposiciones son solventes porque satisfacen la totalidad de los requerimientos solicitados por la convocante, el contrato se adjudicará a quien presente la proposición que resulte económicamente más conveniente para el Estado, o en su caso, de conformidad con el párrafo tercero del artículo 25 de la presente ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MAYO DE 2013*
-
 ###### Artículo 38.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MAYO DE 2013*
 
 En junta pública, a la que libremente podrán asistir los licitantes que hubieren participado en el acto de presentación y apertura de proposiciones, se dará a conocer el fallo de la licitación; levantándose el acta respectiva, que firmarán los asistentes, a quienes se les enviará a la dirección del correo electrónico que al efecto hayan señalado en su propuesta, poniéndose además a disposición de los que no hayan asistido a través del medio de difusión electrónica que establezca el Órgano de Control, para efecto de su notificación. La falta de firma de algún licitante no invalidará el contenido y efectos del acta.
 
@@ -820,9 +820,9 @@ En el mismo acto de fallo o adjunta a la comunicación referida, las dependencia
 
 Contra la resolución que contenga el fallo, únicamente procederá la inconformidad que se interponga por los licitantes en los términos del artículo 84 de esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 39.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades procederán a declarar desierta una licitación pública y deberán expedir una segunda convocatoria, cuando ninguna de las propuestas presentadas reúna los requisitos de la primer convocatoria a la licitación o sus precios de insumos no fueren aceptables; o bien, cuando los recursos autorizados no sean suficientes para cubrir el monto de las propuestas económicas presentadas por los licitantes; en caso de que la segunda convocatoria se declarare desierta se procederá a la asignación directa.
 
@@ -830,9 +830,9 @@ Las dependencias y entidades podrán cancelar una licitación por caso fortuito 
 
 #### CAPÍTULO TERCERO · DE LAS EXCEPCIONES A LA LICITACIÓN PÚBLICA
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades, bajo su responsabilidad, podrán optar por no llevar a cabo el procedimiento de licitación pública y celebrar contratos a través de los procedimientos de invitación a cuando menos tres personas o de adjudicación directa.
 
@@ -894,9 +894,9 @@ XIII. Se hayan declarado desiertos dos procedimientos de invitación a cuando me
 
 Cuando los concursantes satisfagan la totalidad de los requerimientos de la convocante y reúnan las condiciones legales, técnicas, económicas, financieras y administrativas y por lo tanto se presente en igualdad de condiciones, se preferirá, con base en la revisión de los documentos aportados, a la persona física o moral que haya acreditado ser un Contratista Salarialmente Responsable en términos de lo establecido en la presente ley.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 Sin perjuicio de lo señalado en el artículo anterior, las dependencias y entidades, bajo su responsabilidad, podrán contratar obras públicas sin sujetarse al procedimiento de licitación pública siempre que los contratos no se fraccionen para quedar comprendidas en los supuestos de excepción a la licitación pública a que se refiere este artículo, en los siguientes casos:
 
@@ -904,9 +904,9 @@ I. A través de invitación a cuando menos tres personas, cuando el importe de c
 
 II. A través de adjudicación directa con por lo menos tres cotizaciones, cuando el monto del contrato no exceda de 13,300 días de salario mínimo general vigente en la capital del estado al momento de iniciar el procedimiento de contratación, sin considerar el Impuesto al Valor Agregado.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 42-A.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 Tratándose de servicios relacionados con las obras públicas, las dependencias y entidades, podrán contratar sin sujetarse al procedimiento de licitación pública, siempre que los contratos no se fraccionen para quedar comprendidas en los supuestos de excepción a la licitación pública a que se refiere este artículo, en los casos siguientes:
 
@@ -914,9 +914,9 @@ I. A través de invitación a cuando menos tres personas cuando el importe de ca
 
 II. Por medio de adjudicación directa con cuando menos tres cotizaciones si el monto del contrato no exceda de 4,463 días de salario mínimo general vigente en la capital del estado al momento de iniciar el procedimiento de contratación, sin considerar el Impuesto al Valor Agregado.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 42-B.
+
+*ADICIONADO, P.O. 7 DE ABRIL DE 2017*
 
 La suma de los montos de los contratos que se realicen al amparo de los artículos 42 y 42-A, no podrá exceder del veinte por ciento del presupuesto autorizado a las dependencias y entidades para realizar obras públicas y servicios relacionados con las mismas en cada ejercicio presupuestario.
 
@@ -950,9 +950,9 @@ VII. El carácter nacional o internacional en los términos del artículo 29 de 
 
 VIII. A las demás disposiciones de esta Ley que resulten aplicables.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 43-A.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2012*
 
 El procedimiento de adjudicación directa, se sujetará a lo siguiente:
 
@@ -1008,9 +1008,9 @@ Las dependencias y entidades podrán incorporar en las convocatorias a la licita
 
 Los trabajos cuya ejecución comprendan más de un ejercicio presupuestal deberán formularse en un solo contrato, por la vigencia que resulte necesaria para la ejecución de los trabajos, quedando únicamente sujetos a la autorización presupuestal para cada ejercicio.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Los contratos de obras públicas y servicios relacionados con las mismas contendrán, como mínimo, lo siguiente:
 
@@ -1068,9 +1068,9 @@ En la formalización de los contratos, podrán utilizarse los medios de comunica
 
 En la elaboración, control y seguimiento de la bitácora, se podrán utilizar medios remotos de comunicación electrónica, que al efecto autorice el Órgano de Control.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 46.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017) (REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 La adjudicación del contrato obligará al Órgano Ejecutor y a la persona en quien hubiere recaído dicha adjudicación, a formalizar el documento relativo en la fecha que se haya establecido en las convocatorias a la licitación, que no será posterior a los quince días naturales siguientes al de la notificación del fallo. No podrá formalizarse contrato alguno que no se encuentre garantizado de acuerdo con lo dispuesto en el artículo 47 de esta Ley.
 
@@ -1090,9 +1090,9 @@ El contratista a quien se adjudique el contrato, no podrá hacerlo ejecutar por 
 
 Los derechos y obligaciones que se deriven de los contratos no podrán cederse en forma parcial o total en favor de cualesquiera otra persona, con excepción de los derechos de cobro sobre las estimaciones por trabajos ejecutados, en cuyo caso se deberá contar con el consentimiento de la dependencia o entidad de que se trate.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017*
 
 Los contratistas que celebren los contratos a que se refiere esta Ley deberán garantizar mediante póliza de fianza expedida por institución afianzadora mexicana autorizada conforme a derecho:
 
@@ -1220,9 +1220,9 @@ La ejecución de los trabajos deberá iniciarse en la fecha señalada en el cont
 
 El programa de ejecución convenido en el contrato y sus modificaciones, será la base conforme al cual se medirá el avance en la ejecución de los trabajos.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades establecerán la residencia de obra con anterioridad a la iniciación de las mismas, la cual deberá recaer en un servidor público designado por la dependencia o entidad, quien fungirá como su representante ante el contratista y será el responsable directo de la supervisión, vigilancia, control y revisión de los trabajos, incluyendo la aprobación de las estimaciones presentadas por los contratistas, quien podrá auxiliarse por el personal técnico para tal efecto. La dependencia o entidad dependiendo de las características, complejidad y magnitud de los trabajos, podrá establecer la residencia de obra en el sitio de ejecución de los trabajos.
 
@@ -1232,9 +1232,9 @@ Por su parte, de manera previa al inicio de los trabajos, los contratistas desig
 
 La apertura, control, seguimiento y custodia de la bitácora es responsabilidad de la residencia de obra, durante todo el desarrollo de la misma.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las estimaciones de los trabajos ejecutados se deberán formular con una periodicidad no mayor de un mes. El contratista deberá presentarlas a la residencia de obra dentro de los dos días naturales siguientes a la fecha de corte para el pago de las estimaciones que hubiere fijado la dependencia o entidad en el contrato, acompañadas de la documentación que acredite la procedencia de su pago; la residencia de obra para realizar la revisión y autorización de las estimaciones contará con un plazo no mayor de diez días naturales siguientes a su presentación. En el supuesto de que surjan diferencias técnicas o numéricas que no puedan ser autorizadas dentro de dicho plazo, éstas se resolverán e incorporarán en la siguiente estimación.
 
@@ -1280,9 +1280,9 @@ Cuando a partir de la presentación de propuestas ocurran circunstancias de orde
 
 No darán lugar a ajuste de costos, las cuotas compensatorias a que, conforme a la ley de la materia, pudiera estar sujeta la importación de bienes contemplados en la realización de los trabajos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 El ajuste de costos directos podrá llevarse a cabo mediante cualquiera de los siguientes procedimientos:
 
@@ -1340,9 +1340,9 @@ No será aplicable el porcentaje que se establece en el primer párrafo de este 
 
 Las dependencias y entidades deberán solicitar al contratista, el endoso de la fianza de garantía de cumplimiento del contrato, cuando se lleven a cabo convenios modificatorios o adicionales que impliquen cambios en el plazo o el monto originalmente contratados.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades podrán suspender temporalmente, en todo o en parte los trabajos contratados, ya sea por deficiente calidad de los conceptos ejecutados o por cualquier otra causa justificada. Los titulares de las dependencias y los órganos de gobierno de las entidades designarán a los servidores públicos que podrán ordenar la suspensión y determinar, en su caso, la temporalidad de ésta, la que no podrá ser indefinida. Cuando la reanudación de los trabajos esté ligada a un hecho o acto de realización cierta pero de fecha indeterminada, el período de la suspensión estará sujeto a la actualización de ese evento, sin perjuicio de que se pueda optar por la terminación anticipada.
 
@@ -1390,9 +1390,9 @@ Una vez comunicada por la dependencia o entidad la terminación anticipada de lo
 
 El contratista estará obligado a devolver a la dependencia o entidad, en un plazo de diez días naturales, contados a partir del inicio del procedimiento respectivo, toda la documentación que ésta le hubiere entregado para la realización de los trabajos.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 De ocurrir los supuestos establecidos en el artículo anterior, las dependencias y entidades comunicarán la suspensión, rescisión o terminación anticipada del contrato al contratista; posteriormente, lo harán del conocimiento del Órgano de Control, a más tardar el último día hábil de cada mes, mediante un informe en el que se referirá los supuestos ocurridos en el mes calendario inmediato anterior.
 
@@ -1408,15 +1408,15 @@ De existir desacuerdo entre las partes respecto al finiquito, o bien, el contrat
 
 Determinado el saldo total, la dependencia o entidad pondrá a disposición del contratista el pago correspondiente, mediante su ofrecimiento o la consignación respectiva, o bien, solicitará el reintegro de los importes resultantes; debiendo, en forma simultánea, levantar el acta administrativa que dé por extinguidos los derechos y obligaciones asumidos por ambas partes en el contrato.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 A la conclusión de las obras públicas, los órganos ejecutores, deberán informar a la Secretaría, solicitando se proceda a registrar en las oficinas del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, los títulos de propiedad correspondientes de aquellos inmuebles que se hayan adquirido con motivo de la construcción de las obras públicas y su inclusión en el catálogo e inventario de los bienes y recursos del estado y municipios.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 7 DE ABRIL DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Concluidos los trabajos, el contratista quedará obligado a responder de los defectos que resultaren en los mismos, de los vicios ocultos y de cualquier otra responsabilidad en que hubiere incurrido, en los términos señalados en el contrato respectivo y en la legislación aplicable.
 
@@ -1434,9 +1434,9 @@ El contratista será el único responsable de la ejecución de los trabajos y de
 
 Una vez concluida la obra o parte utilizable de la misma, las dependencias o entidades vigilarán que la unidad que debe operarla reciba oportunamente de la responsable de su realización, el inmueble en condiciones de operación, los planos correspondientes a la construcción final, las normas y especificaciones que fueron aplicadas durante su ejecución, así como los manuales e instructivos de operación y mantenimiento correspondientes y los certificados de garantía de calidad y funcionamiento de los bienes instalados.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Las dependencias y entidades bajo cuya responsabilidad quede una obra pública concluida, estarán obligadas, por conducto del área responsable de su operación, a mantenerla en niveles apropiados de funcionamiento. Así mismo vigilarán que su uso, operación y mantenimiento se realice conforme a los objetivos y acciones para las que fueron originalmente diseñadas.
 
@@ -1474,9 +1474,9 @@ El Órgano de Control verificará previamente a la ejecución de los trabajos po
 
 De dicho acuerdo deberá informarse al Órgano de Control, antes de iniciar los trabajos por administración directa.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 La ejecución de los trabajos estará a cargo de la dependencia y los Órganos Ejecutores a través de la residencia de obra; una vez concluidos los trabajos por administración directa, deberá entregarse al área responsable de su operación o mantenimiento e informar al Órgano de Control. La entrega deberá constar por escrito.
 
@@ -1494,9 +1494,9 @@ En la ejecución de los trabajos por administración directa serán aplicables, 
 
 La Secretaría, así como las dependencias y entidades ejecutoras deberán mantener actualizada permanentemente en el módulo correspondiente del Sistema Integral de Inversión Pública (SIIP), la información relativa a la planeación, programación, presupuestación y ejecución de todas las obras o acciones a su cargo hasta su conclusión.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 La forma y términos en que las dependencias y entidades deberán remitir al Órgano de Control y a la Secretaría y conservar la información relativa a los actos y contratos materia de esta Ley, en el ámbito de sus respectivas atribuciones, será la siguiente:
 
@@ -1506,9 +1506,9 @@ II. Los Órganos Ejecutores conservarán en forma ordenada y sistemática toda l
 
 III. Las propuestas desechadas durante la licitación pública o invitación a cuando menos tres personas, en el momento de la presentación y apertura de ofertas, deberán ser devueltas a los licitantes, una vez transcurridos treinta días naturales contados a partir de la fecha en que se dé a conocer el fallo respectivo, salvo que exista alguna inconformidad en trámite, en cuyo caso las propuestas deberán conservarse hasta la total conclusión de la inconformidad e instancias subsecuentes; agotados dichos términos la convocante deberá proceder a su devolución o destrucción.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
 
 El Órgano de Control, en el ejercicio de sus facultades, podrá verificar, en cualquier tiempo, que las obras públicas y servicios relacionados con las mismas se realicen conforme a lo establecido en esta Ley o en otras disposiciones aplicables; convocatorias a la licitación, anexos, actas, contratos, fianzas y todos los documentos relacionados con el proceso de contratación. Si el Órgano de Control determina la nulidad total del procedimiento de contratación por causas imputables a la convocante, la dependencia o entidad reembolsará a los licitantes los gastos no recuperables en que hayan incurrido, siempre que éstos sean razonables, estén debidamente comprobados y se relacionen directamente con la operación correspondiente.
 
@@ -1658,9 +1658,9 @@ En las inconformidades que se presenten a través de medios remotos de comunicac
 
 Dichas inconformidades, la documentación que las acompañe y la manera de acreditar la personalidad del promovente, se sujetará a las disposiciones técnicas que para efectos de la transmisión expida el Órgano de Control, en cuyo caso producirán los mismos efectos que las leyes otorgan a los medios de identificación y documentos correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 87.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control podrá realizar las investigaciones que resulten pertinentes de oficio o en atención a las inconformidades a que se refiere el artículo 84 del presente ordenamiento, a fin de verificar que los actos del procedimiento de licitación pública o invitación a cuando menos tres personas se ajustan a las disposiciones de esta Ley, dentro de un plazo que no excederá de veinte días hábiles contados a partir de la fecha en que tenga conocimiento del acto irregular. Transcurrido dicho plazo, deberá emitir la resolución correspondiente dentro de los veinte días hábiles siguientes.
 
@@ -1722,9 +1722,9 @@ En el supuesto de que las partes lleguen a una conciliación, el convenio respec
 
 #### CAPITULO ÚNICO · DEL PADRÓN DE CONTRATISTAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 93.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2012*
 
 El Órgano de Control, establecerá y mantendrá actualizado el Padrón de Contratistas de la Administración Pública Estatal, clasificando a las personas físicas y morales que soliciten su inscripción en dicho padrón, de acuerdo con su actividad preponderante registrada en el Registro Federal de Contribuyentes, clase de riesgo registrado ante el Instituto Mexicano del Seguro Social, especialidad, experiencia, capacidad técnica, capacidad económica y su ubicación en el estado.
 
@@ -1794,9 +1794,9 @@ Además de la revisión documental, la autoridad podrá realizar las consultas q
 
 Las personas interesadas en inscribirse vía electrónica en el padrón, deberán atender los lineamientos que al efecto emita el Órgano de Control.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
-
 ###### Artículo 95.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 7 DE ABRIL DE 2017*
 
 Los interesados presentarán su solicitud con los documentos señalados en el artículo 94 de esta ley ante el Órgano de Control el cual, dentro de un término de veinte días hábiles siguientes a su presentación, resolverá sobre la inscripción en el padrón, este término podrá prorrogarse por diez días más, debiendo expedir el Órgano de Control, el Certificado de Aptitud.
 
@@ -1808,9 +1808,9 @@ En el caso de que el interesado hubiere acompañado esta solicitud de los docume
 
 El Certificado de Aptitud deberá estar vigente y será requisito indispensable para que comparezca el interesado en cualquier procedimiento de los previstos por este ordenamiento.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 El Registro en el Padrón de Contratistas de la Administración Pública Estatal, y en su caso, la calidad de Contratistas Salarialmente Responsables, tendrá una vigencia anual y podrá revalidarse anualmente siempre y cuando no se incurra en alguna de las causales de suspensión o cancelación.
 
@@ -1832,9 +1832,9 @@ Cuando el Contratista dejase de revalidar su Certificado de Aptitud y en su caso
 
 La omisión de la revalidación traerá como consecuencia la cancelación del Certificado de Aptitud a su vencimiento, sin perjuicio del derecho del interesado para formular nueva solicitud.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 96 –A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2015*
 
 Será responsabilidad única y exclusiva de los proveedores registrados, mantener la calidad de Salarialmente Responsable, por lo que en caso de ya no cumplir con esta condición, deberá dar aviso por escrito al Órgano de Control a efecto de que este actualice la anotación en el registro, dicho aviso deberá hacerlo en un plazo de 30 días posteriores a que haya dejado de tener la calidad de Contratista Salarialmente Responsable.
 
@@ -1932,9 +1932,9 @@ VII. Cualquier otra circunstancia que evidencie hechos de falta de probidad éti
 
 Se cancelará la calidad de Salarialmente Responsable, a todos aquellos contratistas que incumplan con los requisitos contemplados en la presente ley.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 99-A.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2012*
 
 En el procedimiento para la aplicación de sanciones a que se refiere este capítulo, se observarán las siguientes reglas:
 
@@ -1966,9 +1966,9 @@ Solamente en los casos en que por la magnitud y complejidad de la obra, la convo
 
 Los contratos celebrados con las personas físicas o morales no registradas en el Padrón de Contratistas de la Administración Pública Estatal, o cuyo Certificado de Aptitud no se encuentre vigente, serán nulos de pleno derecho, de conformidad con lo establecido en las disposiciones reglamentarias de esta Ley.
 
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
-
 ###### Artículo 102.
+
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2017) (REFORMADO, P.O. 6 DE JULIO DE 2012*
 
 Contra las resoluciones que nieguen las solicitudes de inscripción o determinen la suspensión o la cancelación del registro del padrón, el interesado podrá interponer recurso de revisión en los términos de la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza.
 

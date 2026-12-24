@@ -23,9 +23,9 @@ congress_last_reform: '2025-08-19'
 
 Las disposiciones contenidas en la presente Ley son de orden público, interés general y observancia obligatoria en el Estado y tienen como objeto establecer la organización y funcionamiento del Centro de Conciliación Laboral del Estado de Tabasco, en los términos de lo dispuesto por los artículos 123 apartado A fracción XX segundo párrafo de la Constitución Política de los Estados Unidos Mexicanos, 590-E de la Ley Federal del Trabajo y demás disposiciones legales aplicables.
 
-*Reformada P.O. 8628, “K” de fecha 14-Mayo-2025*
-
 ###### Artículo 2.
+
+*Reformada P.O. 8628, “K” de fecha 14-Mayo-2025*
 
 El Centro de Conciliación Laboral del Estado de Tabasco es un organismo descentralizado de la administración pública estatal, especializado e imparcial, con personalidad jurídica y patrimonio propio, dotado de autonomía técnica, operativa, presupuestaria, de decisión y de gestión, en los términos de lo dispuesto en el artículo 52 primer párrafo de la Constitución Política del Estado Libre y Soberano de Tabasco, sectorizado a la Consejería Jurídica del Poder Ejecutivo del Estado.
 
@@ -459,9 +459,9 @@ XVII. Las que le confieran el Estatuto Orgánico y demás disposiciones legales 
 
 ### TÍTULO TERCERO · DEL ÓRGANO INTERNO DE CONTROL
 
-*Reformada P.O. 8628, “K” de fecha 14-Mayo-2025*
-
 ###### Artículo 47.
+
+*Reformada P.O. 8628, “K” de fecha 14-Mayo-2025*
 
 El Centro de Conciliación contará con un Órgano Interno de Control, cuyo titular será designado y removido por la Secretaría Anticorrupción y Buen Gobierno y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción XLI del artículo 30 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
 

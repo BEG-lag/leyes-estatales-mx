@@ -23,15 +23,15 @@ congress_last_reform: '2010-08-28'
 
 El Registro Público de la Propiedad y del Comercio, es la Institución mediante la cual el Estado proporciona el servicio de publicitación de los actos jurídicos que, conforme a las leyes o en razón de la voluntad de las partes, requieren de dicho requisito para surtir efectos ante terceros.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 La Institución a que se refiere el artículo anterior, se encuentra a cargo de la "Dirección General del Registro Público de la Propiedad y del Comercio", con adscripción a la Secretaría General de Gobierno y dependencia directa del titular de la misma.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Para los efectos del presente Reglamento, se entenderá por:
 
@@ -73,9 +73,9 @@ El Registro Público desempeñará las funciones registrales con estricto apego 
 
 El Registro Público tendrá su domicilio en la ciudad de Colima, pero podrán establecerse delegaciones del mismo en las cabeceras municipales que por su actividad inmobiliaria y económica en general lo justifiquen, a juicio del Ejecutivo.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 6.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para su funcionamiento eficiente, el Registro Público contará con la siguiente estructura organizacional:
 
@@ -125,13 +125,13 @@ c).- Sección de Digitalización, Archivo e Índices.
 
 2.- Departamento de Recursos Humanos y Materiales.
 
-*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO II · DE LA DIRECCION GENERAL
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE DICIEMBRE DE 2004*
+*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
 
 ###### ARTICULO 7.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Director General se requiere:
 
@@ -143,9 +143,9 @@ II.- Tener título de Licenciado en Derecho, con cédula profesional y con la ex
 
 III. Contar con reconocida solvencia moral.
 
-*ADICIONADO P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 7 bis.
+
+*ADICIONADO P.O. 4 DE DICIEMBRE DE 2004*
 
 Son atribuciones del Director General:
 
@@ -209,9 +209,9 @@ XVII. Realizar las demás actividades que le encomiende el Secretario General de
 
 XVIII. Las demás que el Código y el Reglamento Interno de la Secretaría le confiera.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 8.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Oficial Registrador se requiere:
 
@@ -223,9 +223,9 @@ III. Ser de reconocida solvencia moral, y
 
 IV. Reunir el perfil que la ley de la materia establezca.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 8 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Compete a los Oficiales Registradores:
 
@@ -251,13 +251,13 @@ VI. Realizar las demás actividades que le encomiende el Director General;
 
 VII. Suplir en todas sus funciones jurídicas al Director General en sus ausencias temporales. En el caso de autorizaciones y/o rúbrica de documentos físicos o electrónicos que contengan resoluciones, determinaciones o certificaciones que puedan afectar intereses de terceros, lo hará en forma autógrafa o electrónica y deberá anotarse la leyenda: "En ausencia del Director General, firma el Oficial Registrador".
 
-*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO III · DE LA DIRECCION JURIDICA
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE DICIEMBRE DE 2004*
+*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
 
 ###### ARTICULO 9.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Director Jurídico, se requiere:
 
@@ -269,9 +269,9 @@ II. Tener título de Licenciado en Derecho y una experiencia mínima de cinco a�
 
 III. Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 9 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Compete al Director Jurídico:
 
@@ -293,9 +293,9 @@ VII.- Formular los informes previos y justificados, así como la contestación d
 
 VIII.- Realizar las demás actividades que le encomiende el Director General.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Subdirector Jurídico de Procedimiento Registral se requiere:
 
@@ -305,9 +305,9 @@ II.- Tener título de Licenciado en Derecho y una experiencia mínima de tres a�
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 10 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Compete al Subdirector Jurídico de Procedimiento Registral:
 
@@ -335,9 +335,9 @@ X.- Apoyar al Director Jurídico en la formulación de los informes previos y ju
 
 XI.- Realizar las demás actividades que le encomiende el Director Jurídico, o en su caso el Director General.
 
-*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 11.
+
+*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Coordinador Jurídico de las secciones registrales se requiere:
 
@@ -347,9 +347,9 @@ II.- Tener título de Licenciado en Derecho y una experiencia mínima de dos añ
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 11 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Compete a los Coordinadores Jurídicos de las secciones:
 
@@ -435,13 +435,13 @@ VII) Revisar las certificaciones, copias y constancias que sobre inscripciones, 
 
 VIII) Las demás que le asigne el Director Jurídico o Subdirector Jurídico de Procedimiento Registral.
 
-*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO IV · DE LA DIRECCIÓN DE ORGANIZACIÓN Y SISTEMAS
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
+*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
 
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Director de Organización y Sistemas se requiere:
 
@@ -451,9 +451,9 @@ II.- Ser profesionista titulado y tener experiencia administrativa de cinco año
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 12 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Corresponde al Director de Organización y Sistemas:
 
@@ -489,9 +489,9 @@ XII.- Elaborar y actualizar permanentemente el Manual de Organización y Procedi
 
 XIII.- Realizar las demás actividades que le encomiende el Director General.
 
-*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 13.
+
+*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Subdirector de Información y Sistemas se requiere:
 
@@ -501,9 +501,9 @@ II.- Ser profesionista en informática, telemática o sistemas con experiencia m
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 13 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El Subdirector de Información y Sistemas tendrá las atribuciones siguientes:
 
@@ -521,9 +521,9 @@ VI.- Prestar la asesoría y asistencia necesaria al personal operativo, en el á
 
 VII.- Las demás que le confiera el Director de Organización y Sistemas, o el Director General en su caso.
 
-*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 14.
+
+*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Coordinador de Validación de la Información y Teleconsulta se requiere:
 
@@ -533,9 +533,9 @@ II.- Ser profesionista en derecho con conocimientos en informática con experien
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 14 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El Coordinador de Validación de la Información y Teleconsulta tendrá las siguientes atribuciones:
 
@@ -557,9 +557,9 @@ VIII.- Organizar, dirigir, coordinar y evaluar las actividades del personal a su
 
 IX.- Realizar las demás actividades que le encomiende el Subdirector de Información y Sistemas.
 
-*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 15.
+
+*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Para ser Jefe del Departamento de Recursos Humanos y Materiales se requiere:
 
@@ -569,9 +569,9 @@ II.- Ser profesionista o técnico con reconocida experiencia en administración 
 
 III.- Ser de reconocida solvencia moral.
 
-*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 15 bis.
+
+*ADICIONADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El Jefe del Departamento Recursos Humanos y Materiales tendrá las siguientes atribuciones:
 
@@ -599,13 +599,13 @@ X.- Cuidar que las áreas físicas del Registro Público se mantengan invariable
 
 XI.- Las demás que le confiera el Director de Organización y Sistemas, o el Director General en su caso.
 
-*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO V · DE LAS DELEGACIONES
 
-*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
+*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
 
 ###### ARTICULO 16.
+
+*REFORMADO Y REUBICADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El Ejecutivo determinará las poblaciones donde deban establecerse delegaciones del Registro Público y señalará la circunscripción territorial de cada una de ellas. Dichas Delegaciones estarán a cargo de un Delegado, que dependerá directamente del Director General y que tendrá a su cargo el personal y equipo necesarios que garanticen la prestación eficaz de los servicios.
 
@@ -661,9 +661,9 @@ X. Formular y suscribir los informes previos y justificados, así como contestar
 
 XI. Las demás que le asigne el Director General.
 
-*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO VI · DE LAS SECCIONES Y DEL PERSONAL EN GENERAL
+
+*REFORMADA SU DENOMINACION, P.O. 4 DE DICIEMBRE DE 2004*
 
 ###### ARTICULO 19.
 
@@ -695,17 +695,17 @@ VI. Las demás que señalen el Código, reglamentos y demás disposiciones aplic
 
 El personal operativo adscrito a las diferentes secciones del Registro Público, así como de las Delegaciones, tendrá las funciones que se establezcan en los manuales administrativos aprobados, debiendo realizarlas conforme a los procedimientos plasmados en los mismos.
 
-*DEROGADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 #### CAPÍTULO VII · DE LAS SECCIONES Y DEL PERSONAL EN GENERAL
+
+*DEROGADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 ### TITULO SEGUNDO · DEL TRÁMITE REGISTRAL
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PARRAFO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 22.
+
+*REFORMADO PRIMER PARRAFO, P.O. 28 DE AGOSTO DE 2010*
 
 Atendiendo a la distinta naturaleza de los bienes, actos y contratos, el Registro Público podrá inscribir documentos, hacer anotaciones y extender constancias, copias y certificaciones en documento físico o electrónico de los ramos siguientes:
 
@@ -719,9 +719,9 @@ IV. Actos de comercio.
 
 #### CAPÍTULO II · DE LA RECEPCION DE SOLICITUDES Y LA PRELACION
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 los interesados, solicitarán los servicios al Registro Público mediante solicitud elaborada, misma que presentarán en formatos físicos o electrónicos establecidos para tal efecto por la Secretaría, ante la Sección de "Recepción y Entrega", anexando también los documentos que exijan las disposiciones legales y reglamentarias;
 
@@ -737,9 +737,9 @@ Se dará entrada a las solicitudes de servicios cuando se cumpla con los requisi
 
 A las solicitudes ingresadas se les asentará la fecha, hora de su ingreso y el número de prelación. Las solicitudes de servicio serán atendidas estrictamente de acuerdo a la prelación que se les asigne en forma automática.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Las solicitudes que se reciban durante la jornada diaria de labores, conjuntamente con la copia del recibo de pago de derechos y los documentos entregados por los solicitantes, serán canalizadas a la Sección de "Resguardo y Seguimiento", que será la responsable de su distribución al personal encargado de su atención.
 
@@ -787,9 +787,9 @@ Todo documento inscribible o anotable hará referencia expresa a los antecedente
 
 A toda inscripción principal corresponderá un número de folio que será asignado automáticamente por el sistema computacional.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 El folio físico o electrónico, es el espacio designado en los medios de almacenamiento físico o electrónico, destinado a la realización material de la publicidad registral, que comprende todos aquellos actos que se refieren a un mismo bien o persona moral.
 
@@ -797,23 +797,23 @@ El folio físico o electrónico, es el espacio designado en los medios de almace
 
 Podrán solicitar la inscripción de un acto jurídico las personas que tengan interés en asegurar el derecho en él consignado, los funcionarios autorizantes y las autoridades judiciales y administrativas en la esfera de su competencia.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Los documentos físicos o electrónicos que contengan los actos jurídicos presentados ante el Registro Público para su inscripción, deberán constar en original y copia autorizada del mismo, para el efecto de que uno de ellos se destine a formar los libros de soporte documental; debiendo acompañar el título anterior respectivo, o en su defecto copia certificada expedida por el Registro Público.
 
 No será necesario agregar documentos físicos cuando se realice a través de medios electrónicos, siempre y cuando se entreguen todos éstos en archivo electrónico, inclusive con todos sus anexos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Inmediatamente después de haberse realizado la inscripción en forma física o electrónica, al calce del título inscrito se anotará la fecha de la misma y el número del folio; asimismo, se hará constar el monto de los derechos pagados y el número de recibo de pago, procediendo el registrador a la autorización de la inscripción con su firma autógrafa y sello cuando se trate de documento físico y bastara la firma electrónica certificada, cuando sea a través de medios electrónicos.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El personal responsable capturará la información requisitando los diversos datos exigidos por el sistema computacional, los que se tomarán del documento presentado para su inscripción sin abreviaturas ni alteraciones. Terminado el proceso de captura en el sistema computacional, se ordenará la impresión en original y copia de los productos en los que conste la inscripción, mismos que se turnarán con los documentos base al Director Jurídico para su revisión final, previa firma del empleado que hubiera operado el trámite. El Director Jurídico revisará y validará la inscripción con su antefirma y la canalizará al Director General para su firma y sello.
 
@@ -821,37 +821,37 @@ El personal responsable capturará la información requisitando los diversos dat
 
 Cuando se trate de documentos electrónicos autorizados con la firma electrónica certificada, se realizará en los términos señalados en el párrafo anterior, haciendo las anotaciones respectivas en el archivo electrónico de la base de datos.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Concluidos los trámites señalados en los artículos que anteceden, se remitirán los originales de los productos y de los documentos anexos a la solicitud, a la ventanilla de entrega; las copias de los productos serán inmediatamente digitalizadas para su incorporación a los medios electrónicos de almacenamiento y posteriormente, se turnarán al archivo físico, conjuntamente con las copias de los documentos agregados por el solicitante, en donde finalmente, se encuadernarán en forma ordenada asignándoles un número para su localización.
 
 Cuando se trate de documentos electrónicos autorizados con la firma electrónica certificada, así como los anexos debidamente digitalizados, se seguirá el mismo trámite señalado en el párrafo anterior, haciendo las anotaciones respectivas almacenándolos en la base de datos; enviando por internet a los solicitantes lo correspondiente.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Los asientos no surtirán efectos mientras no estén firmados por el registrador ya sea de manera autógrafa o mediante firma electrónica certificada, respectivamente. Podrá exigirse por quien presente el título con la nota de haber sido registrado. Con esta misma condición, y si la firma autógrafa o electrónica certificada omitida fue la del registrador que hubiese cesado en el ejercicio de su cargo, podrá firmar el asiento respectivo el registrador en funciones, siempre y cuando se consideren las circunstancias específicas teniendo a la vista el título inscrito y si fuere preciso, de los demás que estén relacionados y además, estime que dicho asiento se practicó correctamente. En caso contrario se estará a lo dispuesto por los artículos 87 y 88 de este Reglamento.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Cuando algún acto o contrato inscribibles se haya celebrado por medio de representantes, deberá consignarse este hecho en el documento físico o en el medio electrónico respectivo, según sea el caso, y. se hará constar en la inscripción la forma en que se acreditó la personalidad de aquellos, de tal manera que pueda apreciarse si la representación fue suficiente para la validez del acto o contrato inscrito.
 
 #### CAPÍTULO V · DE LAS ANOTACIONES Y CANCELACIONES
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Las anotaciones y cancelaciones se harán invariablemente en el folio físico o electrónico que contenga la inscripción del acto jurídico al que corresponda la anotación o cancelación.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 41.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Calificada la solicitud de anotación o cancelación, el personal de la Sección de "Inscripciones y Anotaciones" procederá a capturar la información en el módulo correspondiente del sistema electrónico, con base en los documentos anexos a la solicitud, sin abreviaturas de ninguna especie ni alteraciones.
 
@@ -895,9 +895,9 @@ Las anotaciones que, conforme a la Ley deban practicarse y sean relativas a fian
 
 En el caso previsto por la fracción VII del artículo 2932 del Código, la anotación preventiva se practicará por mandato de autoridad competente y sólo servirá para que conste en el registro la afectación del bien sobre el que hubiere recaído la declaración.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Las anotaciones que se practiquen por suspensión provisional o definitiva de actos reclamados al Director General, señalado como autoridad responsable en juicio de amparo, se harán por orden de la autoridad competente y expresarán:
 
@@ -917,35 +917,35 @@ VII.- Las garantías otorgadas para que surta efectos la suspensión, y
 
 VIII.-Las demás circunstancias relativas al incidente respectivo, cuando así lo disponga el Tribunal o el Juez del conocimiento.
 
-*REFORMADA SU DENOMINACION, P.O. 28 DE AGOSTO DE 2010*
-
 #### CAPÍTULO VI · DE LA CONSULTA EN LOS MEDIOS ELECTRÓNICOS.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
+*REFORMADA SU DENOMINACION, P.O. 28 DE AGOSTO DE 2010*
 
 ###### ARTICULO 52.
 
-Las entidades Públicas y Privadas, los Notarios, las Instituciones Financieras y de Crédito y los particulares que los soliciten, podrán consultar permanentemente la información del Registro Público en su página de internet, de conformidad a los requisitos establecidos para tal efecto y efectuar el pago de los derechos respectivos cuando así corresponda.
-
 *REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
+Las entidades Públicas y Privadas, los Notarios, las Instituciones Financieras y de Crédito y los particulares que los soliciten, podrán consultar permanentemente la información del Registro Público en su página de internet, de conformidad a los requisitos establecidos para tal efecto y efectuar el pago de los derechos respectivos cuando así corresponda.
+
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 La información registral electrónica para su consulta, estará disponible vía internet las veinticuatro horas del día, salvo que por razones justificadas y atribuibles al Registro Público de la Propiedad, no se pueda realizar, debiéndose pagar los derechos de consulta en la forma y monto que se señale en la Ley de Hacienda del Estado.
 
 La consulta, se hará en los términos del presente Reglamento y demás disposiciones legales.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 54.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 El Registro Público suspenderá la consulta de la información electrónica a los usuarios a quienes se les compruebe un mal uso de la misma o de los medios electrónicos, sin perjuicio de las responsabilidades de carácter legal en que incurran.
 
 #### CAPÍTULO VII · DE LOS INDICES
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 55.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 La localización de las inscripciones contenidas en los medios de almacenamiento físico o electrónico, se hará a través de los índices formulados para el efecto, los cuales se mantendrán en un estado permanente de actualización, con base en los movimientos registrales cotidianos.
 
@@ -1247,9 +1247,9 @@ Corresponden al ramo de comercio todos aquellos actos jurídicos a que se refier
 
 #### CAPÍTULO V · DE LA RECTIFICACION DE LOS ASIENTOS
 
-*REFORMADO PRIMER PARRAFO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 86.
+
+*REFORMADO PRIMER PARRAFO, P.O. 28 DE AGOSTO DE 2010*
 
 Los errores materiales que se adviertan en los asientos de los diversos folios del registro, o en los índices, serán rectificados con vista en los documentos físicos o electrónicos respectivos; en los protocolos, expediente o archivos de donde procedan tales documentos.
 
@@ -1309,9 +1309,9 @@ Los asientos y notas de presentación se cancelarán mediante nota que exprese l
 
 #### CAPÍTULO VII · DE LA PUBLICIDAD, DE LAS NOTIFICACIONES Y DE LOS TERMINOS
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 98.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Los contenidos de los folios y documentos del Registro son públicos. Los datos y constancias que obren en los mismos serán proporcionados a quien lo solicite por el personal y a través de los sistemas y procedimientos que determine la Dirección General.
 
@@ -1335,9 +1335,9 @@ En las certificaciones que se soliciten para hacer constar la existencia o inexi
 
 No serán recibidas las solicitudes de los interesados que no expresen con claridad y precisión la especie de certificación que se trate de obtener, los bienes, personas o períodos a que debe referirse y, en su caso, los datos del folio sobre cuyos contenidos debe versar el certificado. En el caso de mandamientos de autoridad que incurran en estas mismas omisiones o imprecisiones, se suspenderá el trámite de los requerimientos y se comunicará de oficio tal situación a fin de que produzcan las aclaraciones que el caso requiera.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 104.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Los certificados que se soliciten del registro, se expedirán y entregarán en un término máximo de tres días hábiles posteriores a su presentación, o en los términos que se establezcan en la base de datos, cuando se trate de trámites efectuados por los medios electrónicos.
 
@@ -1353,29 +1353,29 @@ Cuando las certificaciones no concuerden con los asientos a que se refieran, se 
 
 La reposición de documentos extraviados o destruidos se realizará de oficio por el Registro Público o a petición de parte interesada.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 107.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Tratándose de folios reales o de cualquier otro documento que ampare derechos, el Director General certificará la preexistencia y falta posterior del documento y ordenará la búsqueda en los archivos de la dependencia, para la localización de antecedentes de documentos que demuestren la existencia de gravámenes, limitaciones de dominio o cualquiera otro acto jurídico o cautelar que haya sido materia de anotación en el folio respectivo.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 108.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Para que proceda la reposición de folios a petición de parte interesada, bastará que la persona que tenga interés jurídico debidamente acreditado, solicite en documento físico o electrónico dicha reposición, declarando bajo protesta de decir verdad y conocimiento de las penas en que incurren los que declararan con falsedad, conforme a lo dispuesto por el artículo 115 del Código Penal del Estado, que el inmueble de su propiedad, relativo a su solicitud, tiene o no tiene gravámenes o limitaciones de dominio, aportando todos los elementos relativos a ellos en el primer caso. Asimismo deberá acompañar constancia certificada por las autoridades catastrales, en forma física o electrónica, relativa a la declaración de transmisión patrimonial a su favor respecto del inmueble de que se trata, así como aquellos otros documentos que acrediten sus derechos.
 
 Recibida la solicitud, el Director General ordenará dentro de los tres días hábiles siguientes y por tres días consecutivos, a costa del Gobierno del Estado, la publicación de la misma en un periódico de los de mayor circulación en la entidad, así como en la página de internet del Registro Público.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 109.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Cuando se detecte la pérdida o destrucción de algún documento físico o electrónico en el Registro Público, el Director General dispondrá las medidas necesarias para lograr su reposición, notificando a quienes acrediten interés jurídico para que en un término de 15 días manifiesten lo que a su derecho convenga y en su caso aporten elementos que faciliten la reposición, aplicándose al efecto lo dispuesto en el artículo que antecede.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 En la misma forma, el Director General solicitará a las autoridades catastrales del Estado y del municipio correspondiente, a los Juzgados del fuero común y federal, al ISSSTE, al IMSS, a las autoridades fiscales federales, estatales y municipales, a las Juntas Local y Federal de Conciliación y Arbitraje, a la Procuraduría General de la República, a la Procuraduría General de Justicia del Estado, a la CORETT, al FOVISSSTE, al INFONAVIT, al IVECOL, a la Dirección de Pensiones Civiles del Estado, a la Comisión Federal de Electricidad, a los Notarios Públicos del Estado, a las Afianzadoras y a las Instituciones de Crédito que operen en la entidad, le proporcionen en un plazo de quince días hábiles información y la documentación que pudieran tener acerca de algún mandato judicial, administrativo o contrato que constituya algún gravamen, limitación de dominio y en general cualquier aspecto registral que tenga relación con los bienes o derechos materia del folio extraviado o destruido, proporcionando al efecto los datos respectivos.
 
@@ -1383,21 +1383,21 @@ En la misma forma, el Director General solicitará a las autoridades catastrales
 
 Una vez vencido el plazo señalado en el artículo anterior, se procederá a elaborar el nuevo folio o documento con el mismo número que tenía el extraviado o destruido, haciendo la anotación de que se trata de un duplicado por reposición, el cual quedará elaborado con los datos que hayan sido recabados y sustentados documentalmente.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 112.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El nuevo folio será inmediatamente digitalizado para su incorporación a los medios electrónicos de almacenamiento y del mismo se enviará copia certificada a quienes hayan acreditado interés jurídico para que se enteren de su contenido, y a efecto de que manifiesten lo que a su derecho convenga en un término de tres días hábiles. De existir alguna inconformidad será resuelta por el Director General dentro de los tres días siguientes.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 113.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Cuando se reciba una orden de autoridad judicial o administrativa para que se lleve a cabo un movimiento registral en un folio que se encuentre en los supuestos del artículo 106 y no se haya realizado su reposición, el Director General informará a la instancia correspondiente acerca de esa situación, enterándole que se efectuará anotación provisional de dicho movimiento en un registro especial.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 114.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Una vez que se haya efectuado la reposición del folio o del documento registral reportado como extraviado o destruido, en caso de ser procedente se efectuará la transcripción del registro provisional a que se refiere el artículo anterior y se procederá a la cancelación de éste.
 
@@ -1411,27 +1411,27 @@ En el caso de no ser procedente la anotación registral por existir impedimentos
 
 El recurso de inconformidad procederá contra los actos o determinaciones del Registro Público, que nieguen o suspendan la inscripción o asiento de algún documento, aviso o cancelación.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 116.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 El recurso deberá presentarse por medio de documento físico o electrónico ante el Director General, dentro de los cinco días siguientes a aquel en que el particular afectado reciba el comunicado de denegación o suspensión.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 117.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 El Director General, con vista en los argumentos que haga valer el interesado y en las pruebas que ofrezca y exhiba, en su caso, resolverá en un plazo improrrogable de cinco días hábiles.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
-
 ###### ARTICULO 118.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2010*
 
 Si la resolución fuese favorable al recurrente, el Director General ordenará la reincorporación del trámite sin pérdida del derecho de prelación adquirido. En caso contrario el documento será remitido a la ventanilla de entrega de productos o por medio electrónico, según sea el caso, para su entrega al interesado.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
-
 ###### ARTICULO 119.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2004*
 
 Si el interesado se allana con la resolución del Director General, podrá ocurrir ante la Dirección de Ingresos de la Secretaría de Finanzas a solicitar la devolución de los derechos pagados por el servicio solicitado, previo pago del que corresponda por la revisión del documento rechazado.
 

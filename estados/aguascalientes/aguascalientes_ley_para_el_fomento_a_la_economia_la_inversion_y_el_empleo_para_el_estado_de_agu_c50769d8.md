@@ -21,9 +21,9 @@ congress_last_reform: '2026-10-26'
 
 La presente ley es de orden público, interés social y observancia general en el territorio del Estado de Aguascalientes. Tiene por objeto establecer las bases para promover, fomentar e incentivar la actividad económica del Estado, generándole un entorno favorable para su desarrollo local, regional, nacional e internacional.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### ARTICULO 2°.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 La aplicación de esta Ley corresponde a la persona titular del Ejecutivo Estatal por conducto de la Secretaría de Desarrollo Económico, Ciencia y Tecnología, así como a las demás autoridades estatales y municipales, de conformidad con sus atribuciones y dentro del ámbito de sus respectivas competencias.
 
@@ -115,15 +115,15 @@ XX.- Fomentar e impulsar la inclusión a la dinámica económica formal del esta
 
 XXI.- Promover la igualdad de oportunidades laborales, procurando que no se limite el acceso, la permanencia o el desarrollo en el empleo por razones de edad.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2025*
-
 ###### ARTICULO 5º.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2025*
 
 La Secretaría será la responsable del cumplimiento de los objetivos de la presente Ley, conforme a las atribuciones previstas en la Ley Orgánica de la Administración Pública Estatal.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2025*
-
 ###### ARTICULO 6º.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2025*
 
 Para el efecto de cumplir con los objetivos a que se refiere el Artículo Cuarto, la Secretaría coordinará en el Estado las funciones relacionadas con el desarrollo económico que realicen los organismos públicos y privados establecidos en la Entidad.
 
@@ -271,9 +271,9 @@ VII.- Las demás que se deriven de la presente Ley.
 
 El titular del Ejecutivo Estatal expedirá los ordenamientos jurídicos que considere pertinentes para otorgar los incentivos que puedan atraer las inversiones que requiere el Estado para su desarrollo económico, tomando como base las propuestas hechas por el Consejo Consultivo de acuerdo a las facultades que le han sido conferidas en esta materia en el Artículo 10 en su fracción III de la presente Ley y cuidando en todo momento aquellas que sean consideradas como estratégicas.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE JUNIO DE 2018*
-
 ###### ARTICULO 15.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE JUNIO DE 2018*
 
 Para efectos de la presente Ley, se consideran como empresas estratégicas aquellas que signifiquen un detonante económico regional, ya sea porque se ubiquen en alguna zona prioritaria para el desarrollo, generen empleos, contraten a hombres y mujeres en condiciones de igualdad y equidad, y con inclusión de las personas con discapacidad en toda la estructura orgánica de la empresa, o bien porque impliquen mejores ingresos a la población circundante.
 
@@ -443,9 +443,9 @@ La Secretaría, de manera conjunta con la Secretaría de Desarrollo Social del E
 
 La Secretaría desarrollará programas dirigidos a consolidar el modelo exportador del Estado, para generar empleos y divisas necesarias, fomentando las transacciones comerciales con el extranjero a través de la detección, evaluación y difusión de negocios internacionales para las empresas potencialmente exportadoras de la Entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MARZO DE 2025*
-
 ###### ARTICULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE MARZO DE 2025*
 
 La Secretaría coadyuvará al desarrollo de las organizaciones empresariales y las entidades públicas involucradas en la actividad de exportación, tales como la Secretaría de Hacienda y Crédito Público, el Banco Nacional de Comercio Exterior y la Secretaría de Economía, según los siguientes lineamientos:
 
@@ -481,9 +481,9 @@ V.- Impulso a la especialización de los procesos productivos y productos con ve
 
 VI.- Impulso para el otorgamiento de subsidios, apoyos y capacitación en materia de uso de tecnologías de aprovechamiento eficiente de la energía, así como de energías renovables.
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2025*
-
 ###### ARTICULO 36 BIS.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2025*
 
 La Secretaría deberá implementar el programa específico “Hecho en Aguascalientes”, con la finalidad de promover el desarrollo de proveedores de productos locales y prestadores de servicios, ambos generados por personas emprendedoras, micro, pequeñas y medianas empresas del Estado, en las grandes cadenas comerciales, así como en las empresas de mayor tamaño que ofrezcan oportunidad para comercializarlos y/o requieran de sus servicios.
 
@@ -491,13 +491,13 @@ La Secretaría deberá implementar el programa específico “Hecho en Aguascali
 
 La Secretaría de Desarrollo Económico, Ciencia y Tecnología del Estado de Aguascalientes emitirá, sin costo, el distintivo oficial “Hecho en Aguascalientes”, el cual incluirá un código de respuesta rápida “QR” que enlazará al perfil público de la persona productora en la plataforma electrónica Expediente Digital del Gobierno del Estado.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO XI · Del Apoyo al Autoempleo
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 19 DE MAYO DE 2025*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 ###### ARTICULO 37.
+
+*ADICIONADO [N. DE E. REFORMADO], P.O. 19 DE MAYO DE 2025*
 
 La Secretaría en coordinación con los sectores educativo, social y privado, apoyará el autoempleo de manera permanente, para lo cual deberá:
 
@@ -515,27 +515,27 @@ Estas acciones deberán dirigirse a personas que se encuentran en situación de 
 
 La Secretaría deberá dar máxima publicidad a las acciones y programas en su portal de internet y contar con reglas de operación claras y sencillas, buscando la simplificación administrativa.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### ARTICULO 38.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 La Secretaría en coordinación con los Municipios, procurará que el autoempleo se vincule con las necesidades del mercado y sus vocaciones económicas, y se incrementen las oportunidades de empleo y la mejora en el ingreso de su población.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JULIO DE 2025*
-
 #### CAPITULO XII · Del Sistema Estatal de Información de Desarrollo Económico
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE JULIO DE 2025*
 
 ###### ARTICULO 39.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2025*
 
 La Secretaría organizará y coordinará el Sistema Estatal de Información de Desarrollo Económico, con el objeto de obtener, generar y procesar la información necesaria para el fomento y evaluación de las actividades económicas en el Estado, así como para proveer de información oportuna a los agentes económicos que participan en dichas actividades.
 
 Las dependencias y organismos de la administración pública estatal y municipal, así como las empresas deberán proporcionar a la Secretaría los informes que les solicite.
 
-*ADICIONADO, P.O. 14 DE JULIO DE 2025*
-
 ###### ARTICULO 40.
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2025*
 
 La Secretaría establecerá el Registro Estatal de Desarrollo Económico, en el que inscribirá, de manera sistematizada, la información que obtenga a través del sistema a que se refiere el artículo anterior.
 
@@ -619,25 +619,25 @@ V.- Información y orientación sobre el mercado laboral y las oportunidades de 
 
 El Estado establecerá mecanismos de coordinación entre las diferentes dependencias y entidades de la administración pública estatal y municipal, así como con las organizaciones de la sociedad civil y el sector privado, para la implementación efectiva de las acciones previstas en este Capítulo.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 #### CAPÍTULO XIV
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 Del Fomento a la Relocalización Cercana de Empresas
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 48.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 El Estado promoverá, facilitará y regulará la atracción de inversiones derivadas del fenómeno económico global conocido como relocalización cercana de empresas, entendido éste para los efectos del presente Capítulo, como la reubicación de operaciones productivas y logísticas hacia regiones geográficamente cercanas a sus mercados de consumo.
 
 De igual forma el Estado impulsará la formación de polos económicos estratégicos, integrados por empresas tractoras, proveedores locales y centros de investigación, con el fin de fortalecer cadenas de valor relacionadas con la relocalización cercana de empresas.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 49.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 Para los efectos del presente Capítulo, se considerarán inversiones de relocalización cercana de empresas, aquellas:
 
@@ -647,9 +647,9 @@ II.- Que impliquen transferencia tecnológica, generación de empleos formales y
 
 III.- Que acrediten prácticas de sostenibilidad ambiental y responsabilidad social empresarial.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 50.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 La Secretaría previa opinión del Consejo, deberá establecer un Programa Estatal de Atracción de Inversiones de Relocalización Cercana de Empresas, el cual deberá incluir por lo menos, lo siguiente:
 
@@ -663,21 +663,21 @@ IV.- Esquemas de promoción internacional y vinculación empresarial; y
 
 V.- Fomento a la inversión sustentable y socialmente responsable.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 51.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 La Secretaría deberá dar a los posibles representantes de inversiones de relocalización cercana de empresas, acceso a asesoría integral y gestión interinstitucional.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 52.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 La Secretaría presentará anualmente un informe público a la Comisión de Desarrollo Económico, Fomento Cooperativo y Turismo del H. Congreso del Estado, sobre los resultados del Programa Estatal de Atracción de Inversiones de Relocalización Cercana de Empresas, incluyendo inversiones captadas, empleos generados y sectores beneficiados.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 53.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 La persona titular del Poder Ejecutivo Estatal, de acuerdo a la disponibilidad presupuestal, podrá crear, mediante decreto que establezca sus reglas de operación, un Fondo Estatal de Incentivos para Programa Estatal de Atracción de Inversiones de Relocalización Cercana de Empresas, con el objeto de:
 

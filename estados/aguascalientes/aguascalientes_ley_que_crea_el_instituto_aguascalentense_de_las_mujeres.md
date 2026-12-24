@@ -17,9 +17,9 @@ congress_last_reform: '2023-01-23'
 
 #### CAPITULO PRIMERO · Del Instituto Aguascalentense de las Mujeres
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
-
 ###### ARTICULO 1º.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 Las disposiciones de esta Ley son de orden público y de observancia general en todo el Estado de Aguascalientes, en materia de equidad de género e igualdad de derechos y oportunidades entre hombres y mujeres, en los términos del Artículo 4°, segundo párrafo de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -27,15 +27,15 @@ Las disposiciones de esta Ley son de orden público y de observancia general en 
 
 Se crea el Instituto Aguascalentense de las Mujeres, como un organismo público descentralizado del Gobierno del Estado de Aguascalientes, con personalidad jurídica y patrimonio propios, y autonomía técnica y de gestión, para el cumplimiento de sus atribuciones, objetivos y fines, con domicilio en la Ciudad de Aguascalientes, Aguascalientes y que en lo sucesivo se le denominará el Instituto.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
-
 ###### ARTICULO 3º.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 Para el logro de los objetivos de esta Ley, se deberá utilizar la metodología y los mecanismos que permitan identificar y comprender las diferencias sociales en las vidas de las mujeres y de los hombres con el fin de entender, cuestionar y valorar las causas que han provocado la discriminación, desigualdad y exclusión de las mujeres de la vida política, cultural, económica y social del Estado y la exclusión de los hombres de la vida familiar, a efecto de emprender acciones que creen las condiciones de cambio que permitan que hombres y mujeres tengan un acceso igualitario a los recursos de la sociedad y a sus beneficios, oportunidades y recompensas en todos los aspectos de su vida, incluyendo el ámbito familiar, en el cual se promoverá la complementariedad de ambos y la igualdad sustantiva entre los integrantes de la familia.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 El objeto general del Instituto es promover y fomentar las condiciones que posibiliten la no discriminación de las mujeres y la igualdad de oportunidades y de trato entre los hombres y las mujeres; así como el ejercicio pleno de todos los derechos reconocidos por la legislación mexicana, y la participación igualitaria de las mujeres en la vida política, cultural, económica y social del Estado, así como la de los hombres en la vida familiar; bajo criterios en donde se mantenga este enfoque en todas las políticas públicas establecidas con base en la metodología y los mecanismos señalados en el Artículo 3° de esta Ley, por cada una de las dependencias y entidades estatales y municipales.
 
@@ -135,9 +135,9 @@ XXVII.- Emitir los lineamientos normativos que orienten su quehacer; y
 
 XXVIII.- Las demás que le señale éste y otros ordenamientos legales.
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 7º.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 El Instituto constituirá un sistema de planeación y debida ejecución acorde con el Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes, con las dependencias públicas federales, estatales y municipales, así como con instituciones del sector privado y con los diferentes grupos sociales del Estado de Aguascalientes.
 
@@ -153,9 +153,9 @@ II.- La Directora General.
 
 ##### SECCION I · De la Junta de Gobierno
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 9º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 La Junta de Gobierno es el órgano de administración de mayor jerarquía del Instituto y se integrará con trece miembros propietarios que serán los siguientes:
 
@@ -263,9 +263,9 @@ XIV.- Las demás que le señale ésta y otros ordenamientos legales.
 
 ##### SECCION II · De la Directora General
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 La Directora General del Instituto será nombrada por la persona Titular del Poder Ejecutivo; y será ratificada por mayoría calificada del Pleno de la Junta de Gobierno, durará en su encargo tres años y podrá ser reelecta por una sola vez.
 
@@ -633,21 +633,21 @@ VII.- Las demás que le señalen esta Ley y demás disposiciones aplicables.
 
 El Consejo Consultivo funcionará en los términos del reglamento que para tal efecto él mismo expida y sus decisiones serán tomadas por la mayoría de sus integrantes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE OCTUBRE DE 2022*
-
 #### CAPITULO CUARTO · Del Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE OCTUBRE DE 2022*
 
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 El Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes es el conjunto de políticas y acciones tendientes a conocer la situación de las mujeres en relación con los hombres, a través de información y estadísticas desagregadas, que permitan establecer soluciones para que las mujeres participen en todos los ámbitos de la vida pública, social, cultural y política sin discriminación y en igualdad de oportunidades, así como para apoyar para que los hombres puedan participar más igualitariamente en la vida familiar, las cuales deberán ser incorporada y ejecutadas por las dependencias y entidades de las Administraciones Publicas Estatal y Municipales, los órganos de impartición de justicia, así como el H. Congreso del Estado, en el ejercicio de sus atribuciones y funciones.
 
 Como resultado de la evaluación del Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes, el Instituto podrá emitir opiniones y propuestas dirigidas a los legisladores, autoridades y servidores públicos a que se refiere el párrafo anterior, relacionadas con la ejecución del citado Programa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 El Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes deberá establecer por lo menos:
 
@@ -657,9 +657,9 @@ II.- La participación que corresponderá a las dependencias y entidades del Est
 
 El Programa deberá ser congruente con las directrices fundamentales del Plan Estatal de Desarrollo. El avance en sus metas, líneas estratégicas, acciones, su incidencia y resultados de ejecución, se evaluarán de manera permanente y periódica por la Junta de Gobierno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2022*
 
 Para la elaboración del Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes se observará lo siguiente:
 
@@ -679,9 +679,9 @@ IV.- La Junta de Gobierno podrá realizar foros, consultas o cualquier otro inst
 
 V.- El Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes una vez aprobado tendrá una vigencia anual, sin perjuicio de ser modificado, actualizado, corregido y reformado por la Junta de Gobierno. El texto del mismo, así como sus reformas, deberán ser publicados en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 29.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2022*
 
 El Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes propiciara la colaboración y participación activa de las autoridades federales, estatales y municipales y de la sociedad en su conjunto.
 
@@ -691,13 +691,13 @@ El Programa Estatal para la Igualdad entre Mujeres y Hombres de Aguascalientes p
 
 Los acuerdos tomados por el Instituto, en los términos previstos en la presente Ley y sus respectivos Reglamentos, tendrán el carácter de obligatorios en los términos de los convenios de coordinación suscritos con las dependencias y entidades de los gobiernos local y municipales, y deberán ser respetados y ejecutados en todos sus términos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2018*
-
 #### CAPITULO SEXTO · De los Comités Municipales de la Igualdad Sustantiva
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE ABRIL DE 2018*
 
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 16 DE ABRIL DE 2018*
 
 Los Municipios del Estado, de acuerdo con la normatividad que emita su órgano de gobierno, procurarán contar con Comités Municipales especializados en materia de igualdad sustantiva, de conformidad con lo establecido por la Ley Municipal para el Estado de Aguascalientes y se encargarán de la aplicación de la presente Ley en el ámbito de sus competencias.
 
@@ -771,19 +771,19 @@ El personal del Instituto se regirá por las disposiciones del Estatuto de los T
 
 El personal del Instituto estará incorporado en los términos de la Ley de Seguridad y Servicios Sociales para los Trabajadores Públicos del Estado de Aguascalientes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE FEBRERO DE 2003*
-
 #### CAPITULO DECIMO · De las Responsabilidades
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE FEBRERO DE 2003*
 
 ###### ARTICULO 40.
 
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
+
 Los servidores públicos que presten sus servicios en el Instituto responderán administrativamente por el incumplimiento a las obligaciones contenidas en esta Ley, ateniéndose a lo establecido por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 10 DE FEBRERO DE 2003*
-
 ###### ARTICULO 41.
+
+*ADICIONADO, P.O. 10 DE FEBRERO DE 2003*
 
 Las responsabilidades administrativas que se generen y a que se refiere el artículo anterior serán independientes de las demás responsabilidades legales que resulten procedentes.
 

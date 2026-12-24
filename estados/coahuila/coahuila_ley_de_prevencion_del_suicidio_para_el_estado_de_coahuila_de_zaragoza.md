@@ -24,15 +24,15 @@ pending_reforms:
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 1º.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 La presente Ley es de orden público e interés social y tiene como propósito fundamental la protección de la salud mental y la disminución de la incidencia y prevalencia del suicidio en el Estado de Coahuila, a través de la prevención, asistencia y posvención de las víctimas y sus familiares.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
-
 ###### Artículo 2º.
+
+*REFORMADO, P.O. 30 DE ENERO DE 2024*
 
 Los objetivos específicos de la presente Ley consisten en disminuir la incidencia del suicidio y, por ende, proporcionar atención preventiva, los primeros auxilios psicológicos y el tratamiento adecuado a las víctimas potenciales de esta práctica, a sus familias y a los deudos de quienes perecieron por suicidio.
 
@@ -162,9 +162,9 @@ Mostrar la debida consideración hacia la familia del suicida, por lo que deben 
 
 Brindar apoyo terapéutico a los comunicadores, en virtud de que estos también pueden verse afectados por las noticias sobre el suicidio.
 
-*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
-
 ###### Artículo 8º bis.
+
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 Como acciones concretas para prevenir el suicidio, la Secretaría de Educación deberá:
 
@@ -216,9 +216,9 @@ Todo personal involucrado en el tratamiento a pacientes con conducta suicida, es
 
 Para el diseño de los programas de capacitación que, de manera sistemática y permanente emprenda la Secretaría de Salud, en coordinación con sus jurisdicciones en la entidad, se contemplará el contexto económico y sociocultural de cada entidad donde se imparta dicho adiestramiento.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 La capacitación incluirá un programa de formación a los trabajadores de la salud, educación, seguridad, justicia y centros de reinserción social, esto, en las distintas áreas de atención preventiva, y posvención diseñando un espacio de capacitación continua.
 

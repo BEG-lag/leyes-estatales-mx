@@ -176,15 +176,15 @@ o) Aspirantes a candidatas judiciales.
 
 p) Candidatas judiciales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 ### TÍTULO SEGUNDO · DE LA PARTICIPACIÓN DE LA CIUDADANÍA EN LAS ELECCIONES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 #### CAPÍTULO PRIMERO · DE LOS DERECHOS Y OBLIGACIONES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -300,9 +300,9 @@ j) Las observadoras y los observadores podrán presentar, ante el Instituto, inf
 
 2\. Las organizaciones a las que pertenezcan las observadoras y los observadores electorales, a más tardar treinta días después de la jornada electoral, deberán declarar el origen, monto y aplicación del financiamiento que obtengan para el desarrollo de sus actividades relacionadas directamente con la observación electoral que realicen, mediante informe que presenten al Instituto.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -332,9 +332,9 @@ f) Los demás que señale este Código.
 
 #### CAPÍTULO SEGUNDO · DE LOS REQUISITOS DE ELEGIBILIDAD
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -372,25 +372,25 @@ j) Gozar de buena reputación y no haber sido condenada o condenado mediante sen
 
 k) No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Ninguna persona podrá ser registrada como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral; salvo las excepciones previstas por este Código, tampoco podrá ser candidata o candidato para un cargo estatal de elección popular y simultáneamente para otro federal; en este supuesto, si el registro para el cargo de la elección local ya estuviere hecho, se procederá a la cancelación automática del registro respectivo.
 
 2\. Los partidos políticos podrán registrar simultáneamente, en un mismo proceso electoral, a las candidaturas a diputaciones por mayoría relativa en la lista de representación proporcional.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE AGOSTO DE 2025) (ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2023*
-
 #### CAPÍTULO TERCERO · AFECTACIÓN A LOS DERECHOS POLÍTICO-ELECTORALES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE AGOSTO DE 2025) (ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 POR VIOLENCIA CONTRA LAS MUJERES EN RAZÓN DE GÉNERO
 
 O POR INCUMPLIMIENTO DE OBLIGACIONES ALIMENTARIAS
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 11 BIS.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 La vigencia de la inelegibilidad durará en materia penal el tiempo que dure la extinción de la sanción correspondiente.
 
@@ -398,25 +398,25 @@ La solicitud para declarar la inelegibilidad podrá ser presentada por cualquier
 
 Para tal efecto, el Tribunal deberá realizar las notificaciones personales correspondientes y podrá allegarse de todos los documentos necesarios para sustanciar y resolver el medio de impugnación.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 11 TER.
 
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2025*
+
 El derecho a ser votado podrá suspenderse temporalmente por ser declarada, por juez o jueza competente, como persona deudora alimentaria morosa.
+
+### TÍTULO TERCERO · DE LA ELECCIÓN DE DIPUTACIONES, GUBERNATURA E INTEGRANTES
 
 *REFORMADA SU DENOMINACIÓN, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
-### TÍTULO TERCERO · DE LA ELECCIÓN DE DIPUTACIONES, GUBERNATURA E INTEGRANTES
-
 DE LOS AYUNTAMIENTOS
 
 #### CAPÍTULO PRIMERO · DE LOS SISTEMAS ELECTORALES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Poder Legislativo se deposita para su ejercicio en una asamblea popular y representativa que se denominará Congreso del Estado Independiente, Libre y Soberano de Coahuila de Zaragoza.
 
@@ -430,15 +430,15 @@ Las personas diputadas suplentes podrán ser electas para el periodo inmediato c
 
 4\. (DEROGADO, P.O. 01 DE SEPTIEMBRE DE 2026)
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El ejercicio del Poder Ejecutivo del Estado se deposita en una sola persona que se denomina Gobernadora o Gobernador Constitucional del Estado de Coahuila de Zaragoza, electa cada seis años por el principio de mayoría relativa y voto directo de la ciudadanía coahuilense, en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -458,9 +458,9 @@ Las personas a que se refiere el párrafo anterior, cuando tengan el carácter d
 
 1\. La demarcación territorial de los distritos uninominales se establecerá mediante acuerdo tomado por el Consejo General del Instituto Nacional antes del inicio del proceso electoral en que vaya a aplicarse, conforme a lo establecido a las leyes generales y normas que lo regulen.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -480,9 +480,9 @@ Si aún fuera necesario realizar ajustes para garantizar la paridad de género, 
 
 Por último, si las mujeres continúan subrepresentadas, los siguientes ajustes se harán en la fase de porcentaje específico, comenzando con el partido que hubiere obtenido el menor porcentaje de la votación válida emitida.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 2025*
-
 ###### Artículo 16 BIS.
+
+*ADICIONADO, P.O. 29 DE AGOSTO DE 2025*
 
 Por lo que respecta a las personas en condición de vulnerabilidad previstas en el artículo 81 de la Carta de Derechos Políticos del Estado de Coahuila de Zaragoza, los partidos políticos deberán garantizar su participación con la postulación de una fórmula en al menos un distrito de mayoría relativa y una fórmula dentro de los tres primeros lugares en cualquiera de las listas de representación proporcional.
 
@@ -498,9 +498,9 @@ Cuando se tenga la presunción de fraude a la autoadscripción, al Instituto le 
 
 Los lineamientos, acuerdos o criterios que en su caso emita el Instituto, deberán apegarse a lo previsto en la presente disposición. No podrán solicitar requisitos adicionales que distorsionen las postulaciones referidas en los párrafos anteriores.
 
-*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 16 TER.
+
+*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 Los partidos políticos, en la elección de Ayuntamientos, deberán postular por el principio de mayoría relativa, una fórmula en por lo menos ocho municipios conformada por cualquiera de las categorías de vulnerabilidad señaladas en el artículo 81 de la Carta de Derechos Políticos de Coahuila de Zaragoza.
 
@@ -590,17 +590,17 @@ c) Municipios de 50,001 habitantes en adelante.
 
 4\. El Instituto revisará que los partidos políticos o coaliciones cumplan con lo previsto en los numerales 1, 2 y 3 de este artículo. En caso de incumplimiento, el Instituto otorgará un plazo improrrogable de cuarenta y ocho horas siguientes para subsanar los requisitos de lo contrario, se rechazará el registro.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las comunidades indígenas o afromexicanas, tienen derecho a elegir en aquellos municipios con población indígena o afromexicana representantes ente los ayuntamientos, a los cuales se les denominará regidora o regidor étnico o afromexicana.
 
 2\. La designación de la regiduría étnica o afromexicana en esos municipios se realizará de acuerdo con sus sistemas normativos conformados por los principios, normas, procedimientos y prácticas tradicionales, pero debiendo observar el principio de paridad de género.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 17 Ter.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -610,9 +610,9 @@ c) Municipios de 50,001 habitantes en adelante.
 
 3\. Será facultad del Consejo General reglamentar lo relativo a la falta, ausencia y sustituciones de las personas integrantes de las regidurías étnicas o afromexicanas.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 17 Quater.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las regidurías étnicas contarán con las mismas facultades y obligaciones que el resto de las regidurías y se sujetarán a las siguientes bases:
 
@@ -624,9 +624,9 @@ c) Acceder a los mismos recursos económicos y materiales que el resto de las re
 
 d) Contar con la asistencia correspondiente para cualquier traducción que requiera en el ejercicio de su encargo.
 
-*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 17 Quinquies.
+
+*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 1\. Los partidos políticos, coaliciones y candidaturas independientes garantizarán la paridad entre hombres y mujeres para tener acceso a las candidaturas relativas a la integración del Ayuntamiento y estarán obligados a respetar el principio constitucional de Paridad de Género en sus distintas vertientes.
 
@@ -664,9 +664,9 @@ IV. En los casos en que los partidos políticos en lo individual o en coalición
 
 Los lineamientos, acuerdos o criterios que en su caso emita el Instituto, deberán apegarse a lo previsto en el presente artículo y a este Código, y no podrán solicitar requisitos ni establecer medidas o acciones adicionales que distorsionen las postulaciones referidas en las disposiciones anteriores.
 
-*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 17 sexies.
+
+*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 1\. Para efectos de dar cumplimiento al principio de paridad de género, el Instituto debe garantizar la integración paritaria de cada Ayuntamiento, para lo cual deberá hacer los ajustes necesarios para alcanzarla, realizando la modificación en la asignación de regidurías por el principio de representación proporcional.
 
@@ -674,9 +674,9 @@ Los lineamientos, acuerdos o criterios que en su caso emita el Instituto, deber�
 
 #### CAPÍTULO SEGUNDO · DE LA REPRESENTACIÓN PROPORCIONAL EN EL CONGRESO Y LOS MUNICIPIOS
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La distribución de las diputaciones de representación proporcional, se hará de conformidad con las fórmulas de porcentaje específico, cociente natural y resto mayor, que se aplicarán conforme a las bases siguientes:
 
@@ -704,9 +704,9 @@ El artículo 18, numeral 1, inciso f), del Código Electoral para el Estado de C
 
 f) Ningún partido político podrá contar con más de dieciséis diputaciones por ambos principios. El número máximo de diputaciones por ambos principios que puede alcanzar cualquier partido político deberá corresponder a su porcentaje de votación respecto de la votación total emitida, más el ocho por ciento. Esta base no se aplicará al partido político que, por sus triunfos en distritos, obtenga un porcentaje de diputaciones superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento. Asimismo, en la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. Esta fórmula se aplicará después de las asignaciones de diputaciones de representación proporcional a los partidos políticos que lo hayan obtenido en la ronda de cociente natural de conformidad con este Código. Por lo tanto, en ningún caso se podrá reducir la diputación obtenida por porcentaje específico como mecanismo de compensación en casos de subrepresentación.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -790,9 +790,9 @@ En el caso de que un partido político no haya registrado una lista de candidatu
 
 #### CAPÍTULO TERCERO · DISPOSICIONES COMPLEMENTARIAS
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las elecciones ordinarias deberán celebrarse el primer domingo de junio del año que corresponda, para elegir:
 
@@ -834,9 +834,9 @@ c) Ayuntamientos, cada tres años.
 
 4\. Las vacantes de presidencias, regidurías y sindicaturas se cubrirán en la forma en que establece la Constitución y el Código Municipal del Estado de Coahuila de Zaragoza. Las de las regidurías de representación proporcional se cubrirán por aquellas candidaturas del mismo partido político que le sigan en el orden de la lista respectiva, después de habérsele asignado los que le hubieren correspondido.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las convocatorias para la celebración de elecciones extraordinarias no podrán restringir los derechos que este Código reconoce a la ciudadanía y a los partidos políticos, ni alterar los procedimientos y formalidades que establece.
 
@@ -926,9 +926,9 @@ a) Partidos Políticos Nacionales: Aquellos que cuenten con registro ante el Ins
 
 b) Partidos Políticos Locales: Aquellos que cuenten con registro otorgado por el Instituto.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -970,9 +970,9 @@ e) Los demás que establezca este Código.
 
 2\. Para la constitución, registro y liquidación de los partidos políticos locales, el Consejo General del Instituto emitirá un Reglamento, que establecerá cuando menos, definiciones, términos y procedimientos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Toda organización que pretenda constituirse como partido político local deberá cumplir los requisitos que al efecto señala la Ley General de Partidos Políticos.
 
@@ -1050,9 +1050,9 @@ g) Padrón de la ciudadanía afiliada.
 
 1\. Una vez obtenido el registro y publicado en el Periódico Oficial, los partidos políticos locales gozarán de personalidad jurídica para todos los efectos legales correspondientes.
 
-(SE MODIFICA LA DENOMINACÓN, P.O. 20 DE DICIEMBRE DE 2024)
-
 #### CAPÍTULO TERCERO · DERECHOS, OBLIGACIONES Y PROHIBICIONES DE LOS PARTIDOS POLÍTICOS
+
+(SE MODIFICA LA DENOMINACÓN, P.O. 20 DE DICIEMBRE DE 2024)
 
 ###### Artículo 39.
 
@@ -1062,9 +1062,9 @@ g) Padrón de la ciudadanía afiliada.
 
 1\. La actuación de los partidos políticos locales, en materia de transparencia, se sujetará a las bases establecidas en la Ley de Partidos, en este Código y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. No podrán actuar como representantes de los partidos políticos locales ante el Instituto, quienes se encuentren en los siguientes supuestos:
 
@@ -1092,9 +1092,9 @@ e) Ser agente del ministerio público federal o estatal.
 
 3\. Un partido político, aportando elementos de prueba, podrá pedir al Consejo General del Instituto se investigue las actividades de otros partidos políticos, cuando incumplan sus obligaciones de manera grave o sistemática.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
 1\. Los partidos políticos no podrán participar en ningún caso y en ninguna etapa del proceso electoral de las elecciones judiciales.
 
@@ -1104,13 +1104,13 @@ e) Ser agente del ministerio público federal o estatal.
 
 4\. El Instituto se encargará de vigilar y sancionar de manera estricta este régimen legal de prohibiciones para asegurar el principio constitucional de no intervención partidista, así como de vigilar la no intervención gubernamental en las elecciones judiciales, a fin de garantizar la independencia judicial.
 
-(SE MODIFICA LA DENOMINACÓN, P.O. 20 DE DICIEMBRE DE 2024) (REFORMADO SU DENOMIANCIÓN, P.O. 01 DE OCTUBRE DE 2020)
-
 #### CAPÍTULO CUARTO · DE LAS OBLIGACIONES EN MATERIA DE TRANSPARENCIA
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
+(SE MODIFICA LA DENOMINACÓN, P.O. 20 DE DICIEMBRE DE 2024) (REFORMADO SU DENOMIANCIÓN, P.O. 01 DE OCTUBRE DE 2020)
 
 ###### Artículo 44.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos, las agrupaciones políticas y las candidaturas independientes son sujetos obligados y deberán apegarse a lo dispuesto por el artículo 6o de la Constitución General y demás ordenamientos aplicables en la materia.
 
@@ -1118,9 +1118,9 @@ e) Ser agente del ministerio público federal o estatal.
 
 2\. Las personas aspirantes y candidatas a los cargos judiciales populares son sujetos obligados en materia de transparencia, en los términos y modalidades que establezca la Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -1134,17 +1134,17 @@ e) Ser agente del ministerio público federal o estatal.
 
 1\. Las obligaciones de transparencia no constituyen propaganda de ningún tipo, por lo que deberá mantenerse accesible de forma permanente, incluyendo el día de la elección, en los sitios de internet y la plataforma nacional de transparencia.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Instituto Coahuilense de Acceso a la Información Pública es el órgano garante en el estado competente para conocer y resolver los recursos de revisión de derechos de acceso a la información y derechos de Acceso, Rectificación, Cancelación y Oposición, emitir recomendaciones, y en caso de incumplimiento a este capítulo y a las leyes de la materia podrá imponer las medidas cautelares y sanciones correspondientes, a los miembros de los partidos políticos, agrupaciones y candidaturas independientes dando vista al Instituto para que imponga y ejecute la sanción determinada, en términos de las disposiciones aplicables.
 
 #### CAPÍTULO QUINTO · DE LOS ASUNTOS INTERNOS
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos gozan de autonomía para resolver sus asuntos internos.
 
@@ -1170,9 +1170,9 @@ f) La emisión de los reglamentos internos y acuerdos de carácter general que s
 
 6\. La interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanas y ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus afiliados o militantes.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las direcciones y representaciones de los partidos políticos locales son responsables por los actos que ejecuten en ejercicio de sus funciones.
 
@@ -1192,9 +1192,9 @@ f) La emisión de los reglamentos internos y acuerdos de carácter general que s
 
 3\. Los estatutos de los partidos políticos establecerán medios alternativos de solución de controversias sobre asuntos internos, para lo cual deberán prever los supuestos en los que serán procedentes, la sujeción voluntaria, los plazos y las formalidades del procedimiento.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El órgano de decisión colegiada a que se refiere el artículo anterior aprobará sus resoluciones por mayoría de votos.
 
@@ -1252,9 +1252,9 @@ d) Usar las franquicias postales y telegráficas que sean necesarias para el cum
 
 4\. La violación a las disposiciones establecidas en el presente artículo será sancionada en términos de este Código y de la normativa aplicable.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Consejo General del Instituto organizará dos debates obligatorios entre todas las candidaturas a la Gubernatura y procurará la realización de debates entre las candidatas y candidatos a diputaciones y presidencias municipales, al menos uno en cada distrito o municipio.
 
@@ -1476,9 +1476,9 @@ d) Los rendimientos financieros obtenidos a través de esta modalidad deberán d
 
 #### CAPÍTULO CUARTO · DE LAS COALICIONES Y FUSIONES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos, para fines electorales, podrán formar coaliciones para postular las mismas candidatas y candidatos en las elecciones siempre que cumplan con los requisitos establecidos en este Código.
 
@@ -1550,9 +1550,9 @@ d) Los rendimientos financieros obtenidos a través de esta modalidad deberán d
 
 6\. Se entiende como coalición flexible, aquélla en la que los partidos políticos coaligados postulan en un mismo proceso electoral local, al menos a un veinticinco por ciento de candidatos a puestos de elección popular bajo una misma plataforma electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En todo caso, para el registro de la coalición los partidos políticos que pretendan coaligarse deberán:
 
@@ -1682,15 +1682,15 @@ g) Haberse fusionado con otro partido político.
 
 2\. Concluido el proceso de liquidación, de conformidad con lo dispuesto en numeral 3, inciso e) del artículo 27 de la Constitución Local, el Instituto dispondrá lo necesario para que sea adjudicado al patrimonio del Estado de Coahuila por conducto del Consejo General del Instituto, el dinero remanente de los partidos políticos locales que pierdan su registro legal. El Gobierno del Estado de Coahuila adjudicará los mismos, íntegramente, al patrimonio del Consejo Estatal de Ciencia y Tecnología y el Fomento a la Investigación Científica y el Desarrollo Tecnológico del Estado de Coahuila.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 ## LIBRO TERCERO · DE LAS CANDIDATURAS INDEPENDIENTES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las disposiciones de este libro regularán las candidaturas independientes para la Gubernatura, Diputaciones Locales por el principio de mayoría e integrantes de los Ayuntamientos, de conformidad con lo dispuesto por el artículo 35, fracción II de la Constitución General y 19 de la Constitución.
 
@@ -1708,9 +1708,9 @@ De manera previa al inicio de los procesos electorales, el Instituto establecer�
 
 5\. En todo lo no previsto en este Libro para las candidaturas independientes se aplicarán, en forma supletoria, las disposiciones establecidas en este Código para las candidaturas de partidos políticos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La ciudadanía que cumpla con los requisitos establecidos en la Constitución y en este Código, podrán participar como candidaturas independientes a los cargos de elección popular para la Gubernatura, diputaciones por el principio de mayoría relativa, así como integrar planillas de mayoría relativa y listas de regidurías de representación proporcional para la conformación de los ayuntamientos.
 
@@ -1722,15 +1722,15 @@ De manera previa al inicio de los procesos electorales, el Instituto establecer�
 
 2\. El Consejo General del Instituto emitirá las reglas de operación respectivas, utilizando racionalmente las unidades administrativas del mismo, conforme a la definición de sus atribuciones, observando para ello las disposiciones de este Código y demás normativa aplicable.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las ciudadanas y los ciudadanos que aspiren a ser registrados como candidatas o candidatos independientes además de cumplir los requisitos establecidos en este Código, deberán atender las disposiciones constitucionales, legales y reglamentarias establecidas al efecto, así como los criterios o acuerdos que emitan las autoridades electorales competentes.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. No podrán ser candidatas o candidatos independientes:
 
@@ -1760,9 +1760,9 @@ En el supuesto previsto en este inciso, la persona no podrá ser registrada como
 
 Los supuestos de imposibilidad previstos en este artículo, en lo conducente, deberán aplicarse los mismos criterios de temporalidad previstos en el artículo 11 Bis.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 1\. Para los efectos de la integración de la legislatura del Congreso del Estado en los términos de los artículos 27 y 33 de la Constitución, las candidatas y los candidatos independientes para el cargo a una diputación deberán registrar la fórmula correspondiente de propietario y suplente del mismo género.
 
@@ -1770,25 +1770,25 @@ Los supuestos de imposibilidad previstos en este artículo, en lo conducente, de
 
 3\. En ambos casos, deberán garantizarse los principios de paridad de género e igualdad sustantiva.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes que hayan participado en una elección ordinaria que haya sido anulada, tendrán derecho a participar en las elecciones extraordinarias correspondientes.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El financiamiento público o privado autorizado que ejerzan las candidatas y candidatos independientes será obtenido y erogado dentro de los plazos previstos en este capítulo, según la elección de que se trate.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 ### TÍTULO SEGUNDO · DEL PROCESO DE SELECCIÓN DE LAS CANDIDATURAS INDEPENDIENTES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 91.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para los efectos de este Código, el proceso de selección de las candidaturas independientes comprende las etapas siguientes:
 
@@ -1802,21 +1802,21 @@ d) El registro de candidaturas independientes.
 
 #### CAPÍTULO PRIMERO · DE LA CONVOCATORIA
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Consejo General del Instituto emitirá, treinta días antes del inicio de las precampañas, la convocatoria dirigida a las ciudadanas y los ciudadanos interesados en postularse a una candidatura independiente, señalando los cargos de elección popular a los que pueden aspirar, los requisitos que deben cumplir, la documentación comprobatoria requerida, los plazos para recabar el apoyo de la ciudadanía, los topes de gastos que pueden erogar y los formatos para ello.
 
 2\. El Instituto dará amplia difusión a la convocatoria.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 #### CAPÍTULO SEGUNDO · DE LOS ACTOS PREVIOS AL REGISTRO DE CANDIDATAS Y CANDIDATOS INDEPENDIENTES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 ###### Artículo 93.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las ciudadanas y los ciudadanos que pretendan postular su candidatura independiente a un cargo de elección popular deberán hacerlo del conocimiento del Instituto por escrito en el formato que este determine, el cual se deberá difundir a partir de la emisión de la convocatoria. La manifestación de intención deberá presentarse de manera individual en el caso de la elección de la Gubernatura, por fórmula en el caso de diputaciones y por planilla en el de Ayuntamientos, en los formatos aprobados por el Instituto y deberá acompañarse de la documentación comprobatoria que establezca el reglamento.
 
@@ -1854,19 +1854,19 @@ c) Las y los aspirantes al cargo de integrantes de los ayuntamientos, ante el se
 
 4\. Dichos acuerdos se notificarán personalmente a todos los interesados o en su defecto, a sus representantes, así como en la página de internet del Instituto.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO TERCERO · DE LA OBTENCIÓN DEL APOYO DE LA CIUDADANÍA
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 95.
 
-1\. A partir del día siguiente de la fecha en que obtengan la calidad de aspirantes, estos podrán realizar actos tendentes a recabar el porcentaje de apoyo de la ciudadanía requerido por medios diversos a la radio y la televisión, siempre que los mismos no constituyan actos anticipados de campaña.
-
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
+1\. A partir del día siguiente de la fecha en que obtengan la calidad de aspirantes, estos podrán realizar actos tendentes a recabar el porcentaje de apoyo de la ciudadanía requerido por medios diversos a la radio y la televisión, siempre que los mismos no constituyan actos anticipados de campaña.
+
 ###### Artículo 96.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
@@ -1880,57 +1880,57 @@ c) Las y los aspirantes al cargo de integrantes de los ayuntamientos, ante el se
 
 El Instituto establecerá la utilización de la cédula de respaldo o, en su caso, la aplicación móvil, en el reglamento o lineamientos respectivos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Se entiende por actos tendentes a recabar el apoyo de la ciudadanía, el conjunto de reuniones públicas, asambleas, marchas y todas aquellas actividades dirigidas a la ciudadanía en general, que realizan los aspirantes con el objeto de obtener el apoyo de la ciudadanía para satisfacer este requisito, en los términos de este Código.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para la candidatura correspondiente a la Gubernatura, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanas y ciudadanos equivalente al 1.5 por ciento de la lista nominal de electores, correspondiente al Estado con corte al 31 de octubre del año previo al de la elección.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para la fórmula de diputaciones de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanas y ciudadanos equivalente al 1.5 por ciento de la lista nominal de electores, correspondiente al distrito electoral en cuestión, con corte al 31 de octubre del año previo al de la elección.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para la planilla de integrantes de los ayuntamientos de mayoría relativa, la cédula de respaldo deberá contener cuando menos la firma de una cantidad de ciudadanas y ciudadanos equivalente al 1.5 por ciento de la lista nominal de electores correspondiente al municipio en cuestión, con corte al 31 de octubre del año previo al de la elección.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las y los aspirantes no podrán realizar actos anticipados de campaña por ningún medio. La violación a esta disposición se sancionará con la negativa de registro a la candidatura independiente.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Queda prohibido a las y los aspirantes, en todo tiempo, la contratación de propaganda o cualquier otra forma de promoción personal en radio y televisión. La violación a esta norma se sancionará con la negativa de registro a la candidatura independiente o, en su caso, con la cancelación de dicho registro.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La cuenta aperturada servirá para el manejo de los recursos para obtener el apoyo de la ciudadanía y para, en su caso, la campaña electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La cuenta bancaria se utilizará a partir del inicio de los actos tendentes a obtener el apoyo de la ciudadanía y hasta la conclusión de las campañas electorales y con posterioridad, exclusivamente para cubrir los pasivos contraídos y demás erogaciones. Su cancelación deberá realizarse una vez que se concluyan los procedimientos que correspondan a la Unidad de Fiscalización del Instituto Nacional.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los actos tendentes a recabar el apoyo de la ciudadanía se financiarán con recursos privados de origen lícito efectuados en forma libre y voluntaria a favor de los aspirantes a candidaturas independientes y estarán sujetos al tope de gastos que determine el Consejo General del Instituto por el tipo de elección para la que pretenda ser postulado.
 
@@ -1938,21 +1938,21 @@ El Instituto establecerá la utilización de la cédula de respaldo o, en su cas
 
 1\. El Consejo General del Instituto determinará el tope de gastos equivalente al diez por ciento del establecido para las campañas inmediatas anteriores, según la elección de que se trate.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los aspirantes que rebasen el tope de gastos señalado en el artículo anterior perderán el derecho a ser registrados como candidatas y candidatos independientes o, en su caso, si ya está hecho el registro, se cancelará el mismo.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Todo egreso deberá cubrirse con cheque nominativo o transferencia electrónica, y los comprobantes que los amparen deberán ser expedidos a nombre del aspirante y de la persona encargada del manejo de recursos financieros en cuentas mancomunadas, debiendo constar en original como soporte a los informes financieros de los actos tendentes a obtener el apoyo de la ciudadanía.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Le serán aplicables a las y los aspirantes las disposiciones relacionadas con el financiamiento privado de las candidaturas independientes de este Código.
 
@@ -1960,9 +1960,9 @@ El Instituto establecerá la utilización de la cédula de respaldo o, en su cas
 
 1\. Los aspirantes deberán nombrar una persona encargada del manejo de los recursos financieros y administración de los recursos relacionados con el apoyo ciudadano, así como de la presentación de los informes, en los términos de este Código.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Consejo General del Instituto Nacional determinará los requisitos que las y los aspirantes deben cubrir al presentar su informe de ingresos y egresos de actos tendentes a recabar el apoyo de la ciudadanía.
 
@@ -1976,21 +1976,21 @@ El Instituto establecerá la utilización de la cédula de respaldo o, en su cas
 
 3\. Cuando se compruebe la violación grave a las normas de ingreso y gasto establecidas en este Código y en los acuerdos del Consejo General del Instituto, los aspirantes infractores perderán el derecho a ser registrados como candidatos independientes, sin perjuicio de las demás responsabilidades que resulten aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La o el aspirante que no entregue el informe de ingresos y egresos, dentro de los treinta días siguientes a la conclusión del periodo para recabar el apoyo de la ciudadanía, le será negado el registro como candidata o candidato independiente.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los aspirantes que sin haber obtenido el registro a la candidatura independiente no entreguen los informes antes señalados, serán sancionados en los términos de este Código.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 #### CAPÍTULO CUARTO · DE LOS DERECHOS Y OBLIGACIONES DE LAS Y LOS ASPIRANTES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 ###### Artículo 115.
 
@@ -2072,15 +2072,15 @@ k) Abstenerse de recabar firmas apócrifas o no auténticas; y
 
 l) Las demás establecidas por este Código.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO QUINTO · DEL REGISTRO DE CANDIDATURAS INDEPENDIENTES
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 ##### SECCIÓN PRIMERA · DE LOS REQUISITOS DE ELEGIBILIDAD
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las ciudadanas y los ciudadanos que aspiren a participar como candidatas y candidatos independientes en las elecciones locales de que se trate, deberán satisfacer, además de lo dispuesto por la Constitución General, la Constitución y, el Código Municipal para el Estado de Coahuila de Zaragoza, los requisitos señalados en este Código.
 
@@ -2196,9 +2196,9 @@ b) Cuando las ciudadanas y ciudadanos que las suscriban hayan sido dados de baja
 
 c) Cuando la ciudadanía que las suscriba no corresponda al ámbito estatal, distrital o municipal por el que el aspirante pretenda competir.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 120.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Recibida una solicitud de registro de candidatura independiente por el Secretario del Consejo General del Instituto o por el presidente o secretario del comité que corresponda, se verificará dentro de los tres días siguientes que se cumplió con todos los requisitos señalados en el artículo anterior, con excepción de lo relativo al apoyo de la ciudadanía.
 
@@ -2208,9 +2208,9 @@ c) Cuando la ciudadanía que las suscriba no corresponda al ámbito estatal, dis
 
 2\. Si no se subsanan los requisitos omitidos o se advierte que la solicitud se realizó en forma extemporánea, se tendrá por no presentada.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 122.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Una vez que se cumplan los demás requisitos establecidos en este Código, el Instituto procederá a verificar que se haya reunido el porcentaje de apoyo de la ciudadanía que corresponda, según la elección de que se trate, constatando que las ciudadanas y los ciudadanos aparecen en la lista nominal de electores.
 
@@ -2232,9 +2232,9 @@ A fin de salvaguardar la garantía de audiencia de las personas aspirantes a una
 
 ##### SECCIÓN TERCERA · DEL REGISTRO
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los plazos y órganos competentes para el registro de las candidaturas en el año de la elección, serán los mismos que se señalan este Código para la Gubernatura, diputaciones locales e integrantes de los ayuntamientos.
 
@@ -2246,21 +2246,21 @@ A fin de salvaguardar la garantía de audiencia de las personas aspirantes a una
 
 2\. Los acuerdos del Consejo General del Instituto por los que se otorgue o niegue el registro de candidatos independientes serán publicados en el Periódico Oficial y en la página electrónica del Instituto.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Cuando en el acuerdo aprobado se otorgue registro como candidatura o planilla independiente, sus efectos se surtirán a partir del día en que dé inicio la respectiva campaña electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las y los aspirantes o quien tenga interés jurídico directo en el asunto, podrán impugnar el acuerdo que emita el Consejo General del Instituto ante el Tribunal Electoral, pero si la impugnación se refiere al resultado de la verificación del respaldo de la ciudadanía deberá presentarse ante el Tribunal Federal.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Ninguna persona podrá registrarse como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral, tampoco podrá ser candidata o candidato de otro estado o municipio. En este supuesto, si el registro para el cargo de la elección estatal ya estuviere hecho, se procederá a su cancelación.
 
@@ -2268,21 +2268,21 @@ A fin de salvaguardar la garantía de audiencia de las personas aspirantes a una
 
 ##### SECCIÓN CUARTA · DE LA SUSTITUCIÓN Y CANCELACIÓN DEL REGISTRO
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 129.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidaturas independientes que obtengan su registro no podrán ser sustituidas en ninguna de las etapas del proceso electoral. En caso de falta de la candidata o del candidato por cualquier causa, se cancelará el registro.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 130.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Tratándose de la fórmula de diputaciones por mayoría relativa, procederá la sustitución únicamente de la candidatura suplente. La solicitud de sustitución deberá ser presentada por el representante de la candidatura propietaria acreditada ante el organismo electoral. A falta de la candidatura propietaria, se cancelará el registro de la fórmula.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 131.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -2294,9 +2294,9 @@ a) Respecto de la candidatura independiente al cargo de presidencia municipal, n
 
 b) Respecto de las fórmulas de candidaturas a regidurías y sindicatura independientes que integren la planilla, procederá su sustitución por fallecimiento, inhabilitación, incapacidad o renuncia ratificada por la candidata o el candidato ante la autoridad electoral. Será la o el representante de la candidatura a la Presidencia Municipal acreditada o acreditado ante el Instituto, quien solicite la sustitución respectiva. Si las sustituciones afectan a más de la mitad de las candidaturas propietarias de la planilla, se cancelará el registro.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 1\. Las cancelaciones de registro de candidatas o de candidatos independientes no los eximen de presentar informes de campaña sobre el origen y monto de todos sus ingresos y egresos en campaña.
 
@@ -2386,17 +2386,17 @@ p) Abstenerse de calumniar a otras personas; y
 
 q) Las demás que establezcan este Código y los demás ordenamientos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidaturas independientes que incumplan con la normativa electoral que les resulte aplicable, serán sancionados en términos de este Código.
 
 ##### SECCIÓN PRIMERA · DE LOS REPRESENTANTES ANTE LOS ÓRGANOS DEL INSTITUTO Y ANTE LA MESA DIRECTIVA DE CASILLA
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 136.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidaturas independientes, de conformidad con lo previsto por los reglamentos de sesiones del Consejo General del Instituto y de los comités municipales y distritales aprobados, podrán designar representantes ante los órganos del Instituto, en los términos siguientes:
 
@@ -2428,15 +2428,15 @@ a) Financiamiento privado
 
 b) Financiamiento público
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El financiamiento privado se constituye por las aportaciones que realicen las candidatas y candidatos independientes y sus simpatizantes, el cual no podrá rebasar, en ningún caso, el cincuenta por ciento del tope de gasto para la elección de que se trate.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes tienen prohibido recibir aportaciones y donaciones en efectivo, así como de metales y piedras preciosas, por cualquier persona física o moral.
 
@@ -2466,9 +2466,9 @@ h) Las personas que vivan o trabajen en el extranjero.
 
 i) Las empresas mexicanas de carácter mercantil.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes no podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades. Tampoco podrán recibir aportaciones de personas no identificadas.
 
@@ -2488,21 +2488,21 @@ i) Las empresas mexicanas de carácter mercantil.
 
 1\. Las aportaciones de bienes muebles, servicios o de cualquier otra en especie deberán destinarse exclusivamente a las actividades de la candidatura independiente.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En ningún caso, las candidatas y candidatos independientes podrán recibir en propiedad bienes inmuebles para las actividades de su candidatura, así como adquirir bienes inmuebles con el financiamiento público o privado que reciban.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes tendrán derecho a recibir financiamiento público para sus gastos de campaña. Para los efectos de la distribución del financiamiento público y prerrogativas a que tienen derecho las candidaturas independientes, en su conjunto, serán considerados como un partido político de nuevo registro.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El monto que le correspondería a un partido de nuevo registro se distribuirá entre todas las candidaturas independientes de la siguiente manera:
 
@@ -2514,43 +2514,43 @@ c) Un 33.3 por ciento que se distribuirá de manera igualitaria entre todas las 
 
 2\. En el supuesto de que una sola candidatura obtenga su registro para cualquiera de los cargos antes mencionados, no podrá recibir financiamiento que exceda del cincuenta por ciento de los montos referidos en los incisos anteriores.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos deberán nombrar una persona encargada del manejo de los recursos financieros y administración de los recursos generales y de campaña, así como de la presentación de los informes a que se refiere este Código.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 150.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes deberán reembolsar al Instituto, el monto del financiamiento público no erogado.
 
 ##### SECCIÓN SEGUNDA · DEL ACCESO A RADIO Y TELEVISIÓN
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 151.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Instituto, en coordinación con el Instituto Nacional, garantizará a las candidatas y candidatos independientes el uso de sus prerrogativas en radio y televisión, así como la asignación de pautas para los mensajes y programas a que tengan derecho a difundir durante las campañas electorales, atenderá las quejas y denuncias por la violación a las normas aplicables y determinará, en su caso, las sanciones.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El conjunto de candidatas y candidatos independientes, según el tipo de elección, accederán a la radio y la televisión, como si se tratara de un partido de nuevo registro, únicamente en el porcentaje que se distribuye en forma igualitaria a los partidos políticos, en términos de lo dispuesto en la Constitución General.
 
 2\. Las candidatas y candidatos independientes sólo tendrán acceso a radio y televisión en campaña electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las candidatas y candidatos independientes deberán entregar sus materiales al Instituto Nacional para su calificación técnica, a fin de emitir el dictamen correspondiente en los plazos y términos que el propio Instituto determine.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Ninguna persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión para promover una candidatura independiente o dirigida a influir en las preferencias electorales de la ciudadanía, a favor o en contra de los mismos o de los partidos políticos. Queda prohibida la transmisión en territorio estatal de este tipo de propaganda contratada en el extranjero.
 
@@ -2562,21 +2562,21 @@ c) Un 33.3 por ciento que se distribuirá de manera igualitaria entre todas las 
 
 2\. Cuando se acredite violencia política contra las mujeres en razón de género, en uso de las prerrogativas señaladas en el presente capítulo, la autoridad competente ordenará suspender, de manera inmediata, la difusión de propaganda. Asimismo, asignará tiempos en radio y televisión con cargo a las prerrogativas de la candidatura independiente infractora, quien deberá ofrecer disculpa pública, con la finalidad de reparar el daño.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para la transmisión de mensajes de las candidatas y candidatos independientes en cada estación de radio y canal de televisión, se estará a lo establecido en este Código y demás ordenamientos aplicables, así como los acuerdos del Comité de Radio y Televisión del Instituto Nacional.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El tiempo que corresponda a cada candidatura independiente será utilizado exclusivamente para la difusión de sus mensajes.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 158.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Comité de Radio y Televisión del Instituto Nacional será el responsable de asegurar a las candidaturas independientes la debida participación en la materia.
 
@@ -2584,19 +2584,19 @@ c) Un 33.3 por ciento que se distribuirá de manera igualitaria entre todas las 
 
 1\. Las infracciones a lo establecido en esta Sección serán sancionadas en los términos establecidos por la normativa aplicable.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ### TÍTULO CUARTO · DE LA PROPAGANDA ELECTORAL DE LAS CANDIDATURAS INDEPENDIENTES
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 160.
 
-1\. Son aplicables a las candidaturas independientes, las normas sobre propaganda electoral contenidas en este Código.
-
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
+1\. Son aplicables a las candidaturas independientes, las normas sobre propaganda electoral contenidas en este Código.
+
 ###### Artículo 161.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La propaganda electoral de las candidaturas independientes deberá tener el emblema y color o colores que los caractericen y diferencien de otros partidos políticos y de otras candidaturas independientes, así como tener visible la leyenda: “Candidatura Independiente”.
 
@@ -2628,9 +2628,9 @@ c) Un 33.3 por ciento que se distribuirá de manera igualitaria entre todas las 
 
 ### TÍTULO SEGUNDO · DISPOSICIONES PRELIMINARES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 166.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El proceso electoral es el conjunto de actos ordenados por la Constitución General, la Constitución, y este Código, realizados por las autoridades electorales, los partidos políticos, las candidatas y candidatos independientes, así como la ciudadanía, que tiene por objeto la renovación periódica de los integrantes de los Poderes Legislativo y Ejecutivo del Estado y de los Ayuntamientos.
 
@@ -2744,9 +2744,9 @@ f) Cuando dentro de los procesos a que se refiere este artículo exista una sola
 
 1\. En materia de precampañas se aplicarán, en lo conducente, las disposiciones establecidas en este Código para las campañas políticas y la difusión de propaganda.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 172.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos, conforme a sus Estatutos, deberán establecer el órgano interno responsable de la organización de los procesos de selección de sus candidaturas y, en su caso, de las precampañas.
 
@@ -2760,9 +2760,9 @@ f) Cuando dentro de los procesos a que se refiere este artículo exista una sola
 
 6\. Es competencia directa de cada partido político, a través del órgano establecido por sus Estatutos, o por el reglamento o convocatoria correspondiente, negar o cancelar el registro a las precandidaturas que incurran en conductas contrarias a este Código o a las normas que rijan el proceso interno, así como confirmar o modificar sus resultados, o declarar la nulidad de todo el proceso interno de selección, aplicando en todo caso los principios legales y las normas establecidas en sus Estatutos o en los reglamentos y convocatorias respectivas. Las decisiones que adopten los órganos competentes de cada partido podrán ser recurridas por los aspirantes o precandidaturas ante el Tribunal Electoral, una vez agotados los procedimientos internos de justicia partidaria.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 173.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. A más tardar, quince días antes del inicio de las precampañas, el Consejo General del Instituto determinará los topes de gasto de precampaña por precandidatura, tomando en consideración el tipo de elección para la que pretenda ser postulada o postulado. El tope será el equivalente al quince por ciento del resultado que se obtenga en el procedimiento establecido en la ley, para fijar los topes de gastos de campaña, según la elección de que se trate. El Instituto podrá realizar ambos cálculos, de precampaña y campaña, en un mismo acuerdo, sin que rebase el plazo fijado en este artículo.
 
@@ -2790,13 +2790,13 @@ En el supuesto de una precandidatura única o designación directa, la sustituci
 
 3\. La violación a lo dispuesto por el presente artículo será sancionado en los términos del presente Código.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO SEGUNDO · DISPOSICIONES GENERALES DEL PROCEDIMIENTO DE REGISTRO DE CANDIDATURAS
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 176.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos tienen el derecho de solicitar el registro de candidaturas a cargos de elección popular, sin perjuicio de las candidaturas independientes en los términos de este Código.
 
@@ -2812,9 +2812,9 @@ En el supuesto de una precandidatura única o designación directa, la sustituci
 
 2\. Transcurrido el plazo a que se refiere el párrafo anterior, el partido político o coalición que no realice la sustitución de candidaturas, será acreedor a una amonestación pública y el Consejo General del Instituto le requerirá, de nueva cuenta, para que, en un plazo de veinticuatro horas, contadas a partir de la notificación, haga la corrección. En caso de no hacerlo, el mismo Consejo General realizará los ajustes necesarios hasta alcanzar el cumplimiento de las normas aplicables en esta materia.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 178.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En el caso de que para un mismo cargo de elección popular sean registrados diferentes candidatas y/o candidatos por un mismo partido político, el Secretario del Consejo General del Instituto, una vez detectada esta situación, requerirá al partido político a efecto de que informe al Consejo General del Instituto, en un término de cuarenta y ocho horas, qué candidatura o fórmula prevalece. En caso de no hacerlo se entenderá que el partido político opta por el último de los registros presentados, quedando sin efecto los demás.
 
@@ -2828,9 +2828,9 @@ En el supuesto de una precandidatura única o designación directa, la sustituci
 
 2\. La plataforma electoral deberá presentarse para su registro ante el Consejo General del Instituto, a más tardar el quince de enero del año de la elección. Del registro se expedirá constancia.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 180.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los órganos competentes para el registro de las candidaturas en el año de la elección son los siguientes:
 
@@ -2912,17 +2912,17 @@ g) Certificado de no inscripción en el Registro Nacional de Obligaciones Alimen
 
 5\. Al concluir la sesión a la que se refiere el párrafo anterior de este artículo, el Secretario Ejecutivo del Instituto, tomará las medidas necesarias para hacer pública la conclusión del registro de candidaturas, dando a conocer los nombres de los candidatos o fórmulas registradas y de aquellos que no cumplieron con los requisitos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 183.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Consejo General del Instituto solicitará oportunamente la publicación en el Periódico Oficial de la relación de nombres de las candidatas y candidatos y, en su caso, los partidos o coaliciones que los postulan.
 
 2\. En la misma forma se publicarán y difundirán las cancelaciones de registros o sustituciones de candidaturas.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 184.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos podrán solicitar por escrito al Instituto la sustitución de las candidaturas observando las siguientes disposiciones:
 
@@ -2946,9 +2946,9 @@ El Instituto notificará al partido político la renuncia de la candidatura.
 
 #### CAPÍTULO TERCERO · DE LAS CAMPAÑAS ELECTORALES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 185.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para los efectos de este Código, las campañas electorales son el conjunto de actividades que los partidos políticos, coaliciones, candidaturas registradas, dirigencias políticas, militantes, afiliadas, afiliados o simpatizantes llevan a cabo, con la finalidad de solicitar el voto de la ciudadanía a favor de una candidatura, fórmula o planilla, para su acceso a un cargo de elección popular y difundir sus plataformas electorales o programas de gobierno.
 
@@ -3006,17 +3006,17 @@ d) En el caso de elecciones extraordinarias, el respectivo tope de campaña se d
 
 e) El Consejo General del Instituto determinará los montos a que se refiere este artículo a más tardar dentro de los quince días anteriores al inicio de las respectivas campañas.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 187.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las reuniones públicas realizadas por los partidos políticos y las candidatas y candidatos registrados se regirán por lo dispuesto en el artículo 9o. de la Constitución General, no tendrán más límite que el respeto a los derechos de terceros, así como las disposiciones que para el ejercicio de la garantía de reunión y la preservación del orden público dicte la autoridad administrativa competente.
 
 2\. Los partidos políticos o candidatas y candidatos que decidan dentro de la campaña electoral realizar marchas o reuniones que impliquen una interrupción temporal de la vialidad, deberán dar a conocer a la autoridad competente su itinerario, a más tardar cuarenta y ocho horas antes del día en que vayan a llevarse a cabo, a fin de que ésta provea lo necesario para modificar la circulación vehicular y garantizar el libre desarrollo de la marcha o reunión.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 188.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La propaganda que las candidatas y candidatos utilicen durante la campaña electoral deberá contener, en su caso, una identificación precisa del partido político o coalición que ha registrado la candidatura.
 
@@ -3130,9 +3130,9 @@ Y UBICACIÓN DE LAS MESAS DIRECTIVAS DE CASILLA
 
 #### CAPÍTULO QUINTO · DEL REGISTRO DE REPRESENTANTES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos y las candidatas y candidatos independientes una vez registradas sus candidaturas, fórmulas y listas, y hasta trece días antes del día de la elección de que se trate, tendrán derecho a nombrar dos representantes propietarios y un suplente, ante cada mesa directiva de casilla, y representantes generales propietarios.
 
@@ -3142,9 +3142,9 @@ Y UBICACIÓN DE LAS MESAS DIRECTIVAS DE CASILLA
 
 4\. Los representantes de los partidos políticos y de candidaturas independientes recibirán una copia legible de las actas de la jornada electoral y de escrutinio y cómputo elaboradas en la casilla. En caso de no haber representante en las mesas directivas de casilla, las copias serán entregadas al representante general que así lo solicite.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 198.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La actuación de los representantes generales de los partidos políticos y de las candidaturas independientes estará sujeta a las normas siguientes:
 
@@ -3164,9 +3164,9 @@ g) Podrán comprobar la presencia de los representantes de su partido político 
 
 h) Deberán actuar individualmente, y en ningún caso podrá hacerse presente al mismo tiempo en las casillas más de un representante general, de un mismo partido político.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 199.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los representantes de los partidos políticos y de las candidaturas independientes tendrán los siguientes derechos:
 
@@ -3184,9 +3184,9 @@ f) Acompañar al presidente de la mesa directiva de casilla, al comité correspo
 
 g) Vigilar el cumplimiento de las disposiciones de este Código, así como firmar las actas que se levanten, pudiéndolo hacer bajo protesta con mención de la causa que lo motiva.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 200.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El registro de los nombramientos de las y los representantes ante las mesas directivas de casilla y de las y los representantes generales se hará, por el representante del partido político o candidata o candidato independiente, ante la autoridad correspondiente y se sujetará a las reglas que éste emita para tal efecto.
 
@@ -3510,9 +3510,9 @@ e) La autoridad electoral correspondiente así lo disponga por causa de fuerza m
 
 1\. Tratándose de la votación se estará, en lo conducente, a lo dispuesto en los artículos 277 a 286 de la Ley General, salvo por lo dispuesto en el párrafo 2 del artículo 284.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 216.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En las elecciones estatales, con independencia de ser o no concurrentes con elecciones federales, para el ejercicio del derecho al voto la ciudadanía deberá hacerlo en la casilla que corresponda a la sección electoral de su domicilio.
 
@@ -3526,9 +3526,9 @@ e) La autoridad electoral correspondiente así lo disponga por causa de fuerza m
 
 4\. Recibida la comunicación que antecede, la autoridad correspondiente decidirá si se reanuda la votación, para lo cual tomará las medidas que estime necesarias.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las y los electores votarán en el orden en que se presenten ante la mesa directiva de casilla, debiendo mostrar su credencial para votar o en su caso, la resolución de la autoridad jurisdiccional correspondiente que les otorga el derecho de votar sin aparecer en la lista nominal o sin contar con credencial para votar o en ambos casos.
 
@@ -3598,9 +3598,9 @@ d) Los funcionarios electorales que fueren enviados por las autoridades electora
 
 2\. El secretario recibirá tales escritos y los incorporará al expediente electoral de la casilla sin que pueda mediar discusión sobre su admisión.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 223.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Ninguna autoridad podrá detener a las y los integrantes de las mesas directivas de casilla o a las y los representantes de los partidos y candidaturas independientes durante la jornada electoral, salvo en el caso de delito flagrante.
 
@@ -3668,9 +3668,9 @@ b) Cuando el elector marque dos o más cuadros sin existir coalición entre los 
 
 5\. Se entiende por boletas sobrantes aquellas que habiendo sido entregadas a la mesa directiva de casilla no fueron utilizadas por los electores. En ningún caso las boletas sobrantes, se sumarán a los votos nulos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 229.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El escrutinio y cómputo de las votaciones se llevará a cabo, en su caso, en el orden siguiente:
 
@@ -3902,9 +3902,9 @@ c) El secretario o el funcionario autorizado para ello, anotará esos resultados
 
 d) Los representantes de los partidos políticos y de candidatos independientes acreditados ante el comité, contarán con los formatos adecuados para anotar en ellos los resultados de la votación en las casillas.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 247.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Para el mejor conocimiento de la ciudadanía, concluido el procedimiento anterior, la persona que ocupe la presidencia del comité que corresponda, deberá fijar en el exterior del local respectivo, los resultados preliminares de las elecciones en el distrito o municipio según corresponda.
 
@@ -3932,9 +3932,9 @@ b) Los comités municipales para la elección de Gubernatura y ayuntamientos.
 
 3\. Cuando a juicio del Consejo General del Instituto exista causa justificada, los cómputos municipales o distritales podrán realizarse en los locales que apruebe el propio Consejo General.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 250.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los cómputos distritales o municipales se realizarán conforme al siguiente procedimiento:
 
@@ -3990,9 +3990,9 @@ k) El comité respectivo verificará el cumplimiento de los requisitos formales 
 
 2\. El recuento de votos Jurisdiccional estará a cargo del Tribunal Electoral en el ámbito de su competencia y tiene como objetivo, proporcionar certeza y exactitud a la voluntad ciudadana expresada en las urnas.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 252.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Tribunal Electoral realizará a petición de la parte interesada y legítima, el recuento total o parcial de votos, de acuerdo a los siguientes supuestos y reglas:
 
@@ -4016,9 +4016,9 @@ iii. Que sea determinante para el resultado de la elección. Se entenderá que e
 
 g) Cumplidos todos los requisitos, el Tribunal Electoral, llevará a cabo el recuento parcial o total de la elección de que se trate, dentro de los autos del juicio interpuesto, para lo cual deberá emitir los acuerdos e implementar los medios idóneos para efectuar dicho recuento.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 253.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Concluido el cómputo para la elección de diputaciones e integrantes de los Ayuntamientos, la persona que ocupe la presidencia del comité respectivo expedirá la constancia de mayoría y validez a la candidatura, fórmula o planilla que hubiese obtenido el triunfo, y remitirá a la o el Secretario Ejecutivo copia certificada de tales documentos.
 
@@ -4034,9 +4034,9 @@ g) Cumplidos todos los requisitos, el Tribunal Electoral, llevará a cabo el rec
 
 #### CAPÍTULO CUARTO · DEL CÓMPUTO ESTATAL DE LAS ELECCIONES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 256.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El domingo siguiente al día de la elección de la Gubernatura o de las diputaciones, el Instituto se reunirá a partir de las 9:00 horas para realizar el cómputo estatal, atendiendo a lo siguiente:
 
@@ -4050,13 +4050,13 @@ d) Realizado lo anterior, la persona que ocupe la Presidencia del Consejo Genera
 
 e) La persona que ocupe la presidencia del Consejo General del Instituto remitirá al Tribunal Electoral, cuando se hubiese interpuesto el medio de impugnación correspondiente, el informe respectivo sobre el cómputo estatal de la elección de la Gubernatura y en su caso, el acuerdo de asignación de las diputaciones de representación proporcional, así como copia certificada del expediente del cómputo de la elección de que se trate.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO QUINTO · DEL VOTO DE LAS Y LOS COAHUILENSES RESIDENTES EN EL EXTRANJERO
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 ###### Artículo 257.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La ciudadanía que resida en el extranjero podrá ejercer su derecho al voto para la elección de la Gubernatura del Estado, de conformidad con lo previsto en el artículo 19, numeral 1, párrafo cuarto, de la Constitución, en el libro sexto de la Ley General, así como en los lineamientos y acuerdos que emita el Instituto Nacional y el Instituto
 
@@ -4070,9 +4070,9 @@ e) La persona que ocupe la presidencia del Consejo General del Instituto remitir
 
 1\. En la sustanciación de los procedimientos sancionadores, se aplicará supletoriamente, en lo no previsto en este Código, la Ley de Medios de Impugnación en Materia Político Electoral y de Participación Ciudadana para el Estado de Coahuila o la Ley General del Sistema de Medios de Impugnación en Materia Electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 259.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Son sujetos de responsabilidad por infracciones cometidas a las disposiciones contenidas en este Código:
 
@@ -4102,9 +4102,9 @@ k) Las y los ministros de culto, asociaciones, iglesias o agrupaciones de cualqu
 
 l) Los demás sujetos obligados en los términos del presente Código o de la Ley General.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 259 Bis.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La violencia política contra las mujeres en razón de género, dentro del proceso electoral o fuera de éste, constituye una infracción a éste Código por parte de los sujetos de responsabilidad señalados en el artículo 259 de este ordenamiento, y se manifiesta, entre otras, a través de las siguientes conductas:
 
@@ -4246,9 +4246,9 @@ n) La omisión o el incumplimiento de la obligación de proporcionar en tiempo y
 
 o) El incumplimiento de cualquiera de las disposiciones contenidas en la Ley General, este Código; y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
-
 ###### Artículo 263 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
 1\. Constituyen infracciones de las personas aspirantes o candidatas judiciales:
 
@@ -4330,9 +4330,9 @@ e) La utilización de programas sociales y de sus recursos, del ámbito federal,
 
 f) El incumplimiento de cualquiera de las disposiciones contenidas en la Ley General y este Código.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 267.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Constituyen infracciones al presente Código de las y los titulares de las notarías públicas, el incumplimiento de las obligaciones de mantener abiertas sus oficinas el día de la elección y atender las solicitudes que les hagan las y los funcionarios de casilla, la ciudadanía y las y los representantes de partidos políticos, para dar fe de hechos o certificar documentos concernientes a la elección.
 
@@ -4354,9 +4354,9 @@ b) Permitir que en la creación del partido político intervengan organizaciones
 
 c) Realizar o promover la afiliación colectiva de ciudadanas y ciudadanos a la organización o al partido para el que se pretenda registro.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 270.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Constituyen infracciones al presente Código de las y los ministros de culto, asociaciones, iglesias o agrupaciones de cualquier religión:
 
@@ -4496,9 +4496,9 @@ III. Destitución del servidor público y en su caso, inhabilitación para desem
 
 1\. En el caso de incumplimiento por parte de los notarios públicos a las obligaciones que este Código les impone, recibida la queja el Secretario Ejecutivo integrará el expediente y lo remitirá a la autoridad competente para que proceda en términos de la ley aplicable; dicha autoridad deberá informar al Instituto, dentro del plazo de sesenta días, el resultado de la investigación y en su caso de las sanciones impuestas al infractor.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 276.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Tratándose de quejas o denuncias frívolas, la persona infractora será sancionada conforme lo siguiente:
 
@@ -4632,9 +4632,9 @@ vi. Instrumental de actuaciones.
 
 1\. Para la resolución expedita de las quejas o denuncias y con el objeto de determinar en una sola resolución sobre dos o más de ellas, procederá decretar la acumulación por litispendencia, conexidad, o cuando exista vinculación de dos o más expedientes de procedimientos porque existan varias quejas o denuncias contra un mismo denunciado, respecto de una misma conducta y provengan de una misma causa.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 283 Bis.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres en razón de género, son las siguientes:
 
@@ -4650,9 +4650,9 @@ d) Ordenar la suspensión del cargo partidista, de la persona agresora, y
 
 e) Cualquier otra requerida para la protección de la mujer víctima, o quien ella solicita.
 
-*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 283 Ter.
+
+*ADICIONADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En la resolución de los procedimientos sancionadores, por violencia política en contra de las mujeres por razón de género, la autoridad resolutora deberá ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
@@ -5032,9 +5032,9 @@ h) Llevar a cabo la promoción del voto y coadyuvar a la difusión de la cultura
 
 i) Garantizar la paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 311.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Instituto gozará de autonomía en los términos previstos en la Constitución General, la Ley General, la Constitución y las leyes locales. Será profesional en su desempeño y se regirá por los principios de certeza, imparcialidad, independencia, legalidad, máxima publicidad, objetividad, paridad. El desempeño de sus labores se realizará con perspectiva de género.
 
@@ -5426,9 +5426,9 @@ r) Cualquier otra análoga a las anteriores.
 
 ##### SECCIÓN SEGUNDA · DE LA PRESIDENCIA DEL CONSEJO GENERAL
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### Artículo 351.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 1\. La persona titular de la Presidencia del Consejo General será designado por el Instituto Nacional y fungirá como titular del Instituto durante todo el tiempo que dure su encargo.
 
@@ -5644,9 +5644,9 @@ d) Sustanciar los demás procedimientos electorales que no competan expresamente
 
 e) Las demás que establezca el Consejo General, este Código y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 361.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La Comisión de Educación Cívica tendrá las siguientes atribuciones:
 
@@ -5736,9 +5736,9 @@ f) Proponer al Consejo General los lineamientos, criterios y disposiciones para 
 
 g) Las demás que le confiera el Consejo General, este Código y las demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### Artículo 364 Bis.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 1\. La Comisión de Paridad de Género e Inclusión, tiene por objeto coadyuvar, asesorar, supervisar, monitorear y transparentar las actividades que contribuyan a consolidar el derecho a la paridad e inclusión, bajo los criterios de transversalidad, interseccionalidad, y de perspectiva de género con la misión de garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de las mujeres, así como de cualquier grupo históricamente vulnerado, con la finalidad de implementar acciones que contribuyan a visibilizar, reconocer y garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de los mismos.
 
@@ -5794,9 +5794,9 @@ u) Supervisar la implementación de los mecanismos que favorecen una cultura ins
 
 v) Las demás que le confiera el Consejo General, este Código y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### Artículo 364 Ter.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 1\. La Comisión de Innovación e Informática tendrá las siguientes atribuciones:
 
@@ -5816,9 +5816,9 @@ g) Establecer un mecanismo para la difusión inmediata en el Consejo General, de
 
 h) Las demás que le confiera el Consejo General, este Código y las demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
-
 ###### Artículo 364 Quater.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
 1\. El Instituto contará con un Comité Editorial de Difusión de la Cultura Democrática, el cual tendrá por objeto las actividades de difusión del Instituto, así como la aprobación del diseño, elaboración y publicación oportuna y de calidad, de materiales relacionados con la democracia, participación ciudadana, política electoral, educación cívica y de cultura democrática.
 
@@ -6104,9 +6104,9 @@ c) (DEROGADO, P.O. 01 DE OCTUBRE DE 2020)
 
 ##### SECCIÓN PRIMERA · DE LOS COMITÉS DISTRITALES ELECTORALES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 372.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los comités distritales electorales son órganos encargados de la preparación, organización, desarrollo y vigilancia del proceso electoral para la elección de diputaciones del Congreso del Estado, dentro de sus respectivos distritos, conforme a lo estipulado en este Código y demás disposiciones aplicables.
 
@@ -6188,9 +6188,9 @@ l) Coadyuvar, cuando así se determine, a la implementación de programas de cap
 
 m) Las demás que les confiera este Código, otras disposiciones aplicables o el Consejo General.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
-
 ###### Artículo 377 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
 1\. El Consejo General del Instituto, conforme al principio de austeridad presupuestal, autorizará, conforme al Presupuesto de Egresos que corresponda, la creación, funcionalidad y competencia de los Comités Judiciales Electorales que proponga la Secretaría Ejecutiva, para llevar a cabo la celebración de las elecciones judiciales, ordinarias y extraordinarias.
 
@@ -6202,9 +6202,9 @@ m) Las demás que les confiera este Código, otras disposiciones aplicables o el
 
 ##### SECCIÓN SEGUNDA · DE LOS COMITÉS MUNICIPALES ELECTORALES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 378.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los comités municipales electorales son los órganos encargados de la organización, preparación, desarrollo y vigilancia, dentro de su circunscripción, de los procesos electorales para la elección de la Gubernatura e integrantes de los ayuntamientos.
 
@@ -6404,9 +6404,9 @@ iv. Las demás que le confiera este Código u otras disposiciones aplicables.
 
 1\. Los integrantes de las mesas directivas de casilla, deberán cumplir y hacer cumplir la Constitución General, la Constitución, las leyes que de ellas emanen, las normas contenidas en la ley aplicable y los acuerdos del Instituto y desempeñar leal y patrióticamente la función que se les ha encomendado.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 392.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Los partidos políticos nacionales y estatales, las coaliciones y, en su caso las candidaturas independientes podrán registrar representantes ante las mesas directivas de casilla, así como representantes generales, en los términos establecidos en la ley de la materia.
 
@@ -6752,9 +6752,9 @@ e) La destitución se aplicará, como primera sanción, en caso de faltas graví
 
 f) La inhabilitación sólo será aplicable por resolución de la autoridad competente, con arreglo a las leyes aplicables.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 419.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Las faltas serán valoradas y, en su caso sancionadas, de conformidad con los criterios establecidos, en lo conducente, en la Ley General de Responsabilidades Administrativas.
 
@@ -6806,21 +6806,21 @@ No se admitirá recurso o medios de impugnación no previstos en la Ley, ni tamp
 
 En el caso de las personas sancionadas por la violación al debido proceso judicial electoral, el Tribunal Electoral conocerá y resolverá, en los términos de su competencia, para determinar la responsabilidad y sus sanciones de las personas con interés jurídico, personal y directo.
 
-*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 423 BIS.
+
+*ADICIONADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
 Para el cumplimiento de sus fines institucionales, el Pleno del Tribunal Electoral podrá celebrar convenios de colaboración con Instituciones de Educación Superior, para establecer los términos de la formación, capacitación y especialización en materia de los derechos político- electorales, de conformidad con la disponibilidad presupuestaria del Tribunal.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 424.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Tribunal Electoral contará con una Secretaría General de Acuerdo y Trámite, Coordinaciones de Ponencia, Secretarías de Estudio y Cuenta “A”, Secretarías de Estudio y Cuenta “B”, Auxiliares, Actuarías, una Oficialía de Partes, Contraloría Interna cuyo titular será designada o designado por el Congreso de Estado en los términos previstos por la Constitución, y demás personal jurisdiccional y administrativo que considere necesario el Pleno o la Presidencia del Tribunal Electoral para el cumplimiento de sus atribuciones que le confiere este Código, el Reglamento Interior y demás ordenamientos electorales, de acuerdo con la disponibilidad presupuestal.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 425.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Tribunal Electoral se integrará por tres Magistradas y Magistrados, de entre los cuales se elegirá a su Presidenta o Presidente, y que deberán cumplir los requisitos previstos en la Constitución Federal y la Ley General, así como el principio de paridad, alternando el género mayoritario en su integración. Durarán en su encargo 7 años; y serán electos en forma escalonada por las dos terceras partes de los miembros presentes de la Cámara de Senadores, de conformidad con la Ley General.
 
@@ -6876,9 +6876,9 @@ j) Las impugnaciones que se realicen de algún supuesto de violencia política c
 
 k) Las demás que la Constitución, el Reglamento Interior, y las leyes aplicables determinen.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 428.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -6896,9 +6896,9 @@ El Tribunal Electoral no podrá adquirir o contratar con recursos públicos segu
 
 5\. Si la ausencia de una Magistratura es definitiva, la Presidencia del Tribunal Electoral de inmediato lo comunicará a la Cámara de Senadores para que se prevea el procedimiento de sustitución. En este caso, mientras se hace la elección respectiva, la ausencia será suplida por quien determine el Pleno, entre las Coordinaciones de Ponencia y las Secretarías de Estudio y Cuenta. Si la ausencia es de la persona titular de la Presidencia del Tribunal Electora esta será cubierta por la Magistratura con Mayor Antigüedad, en tanto se realice la designación por parte de la Cámara de Senadores, la comunicación a la Cámara de Senadores se hará por quien corresponde de acuerdo a lo establecido en este Código y en el Reglamento Interior.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 429.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. En el desempeño de sus funciones, las Magistraturas, la Secretaría General de Acuerdo y Trámite, las Coordinaciones de Ponencia, las Secretarías de Estudio y Cuenta “A” y “B”, Actuarías, así como el demás personal que integra el Tribunal Electoral, se conducirán en apego irrestricto a los principios rectores de la función jurisdiccional electoral: certeza, imparcialidad, legalidad, probidad y objetividad.
 
@@ -6914,9 +6914,9 @@ El Tribunal Electoral no podrá adquirir o contratar con recursos públicos segu
 
 1\. El Tribunal Electoral, al resolver los asuntos de su competencia, garantizará el principio de reserva respecto de los asuntos en trámite.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO SEGUNDO · DE LOS REQUISITOS PARA OCUPAR UNA MAGISTRATURA ELECTORAL,
+
+*REFORMADO SU DENOMINACIÓN, P.O. 01 DE OCTUBRE DE 2020*
 
 SECRETARÍA GENERAL DE ACUERDOS Y TRÁMITE Y SECRETARÍA Y SUS ATRIBUCIONES
 
@@ -7114,9 +7114,9 @@ c) La demás que el Reglamento Interior y las leyes aplicables les encomienden.
 
 #### CAPÍTULO TERCERO · DE SU INTEGRACIÓN Y FUNCIONAMIENTO
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 434.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Tribunal Electoral funcionará en Pleno y sus resoluciones se tomarán en forma colegiada por unanimidad o mayoría de votos.
 
@@ -7292,9 +7292,9 @@ z) Las demás que le confiera este Código u otras disposiciones legales aplicab
 
 #### CAPITULO QUINTO · DE LAS SESIONES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 437.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. El Pleno funcionará conforme a las bases siguientes:
 
@@ -7344,13 +7344,13 @@ xiv. Las resoluciones definitivas llevarán la firma de las Magistraturas presen
 
 xv. Los votos particulares y las observaciones por escrito deberán ser firmadas por la Magistrada o Magistrado que los formule y, en su caso, formarán parte de la resolución que corresponda.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE SEPTIEMBRE DE 2023*
-
 #### CAPÍTULO SEXTO · DE LOS CRITERIOS JURISPRUDENCIALES
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 ###### Artículo 438.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
 1\. El Tribunal Electoral, en ejercicio de su función jurisdiccional, emitirá tesis aisladas y jurisprudencia.
 
@@ -7366,9 +7366,9 @@ xv. Los votos particulares y las observaciones por escrito deberán ser firmadas
 
 #### CAPÍTULO SÉPTIMO · DE LA CONTRALORÍA INTERNA DEL TRIBUNAL ELECTORAL
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 439.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026*
 
@@ -7392,9 +7392,9 @@ xv. Los votos particulares y las observaciones por escrito deberán ser firmadas
 
 7\. En su desempeño, la Contraloría se sujetará a los principios de imparcialidad, legalidad, objetividad, certeza, honestidad, exhaustividad y transparencia.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 440.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. La contralora o el contralor deberá reunir los mismos requisitos que este Código establece para ocupar la Contraloría del Instituto.
 
@@ -7430,15 +7430,15 @@ La magistrada o el magistrado que presida el Tribunal Electoral dará aviso inme
 
 5\. Son supletorias, para los efectos del presente Libro, las disposiciones contenidas en la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
-
 ###### Artículo 443.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
 1\. Cuando la Contraloría encuentre responsabilidades administrativas atribuibles a cualquiera de las Magistradas o de los Magistrados del Tribunal Electoral, integrará el expediente y lo remitirá de inmediato a la Presidencia de la Cámara de Senadores para los efectos conducentes.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
-
 ## LIBRO OCTAVO · DEL PROCESO PARA LA ELECCIÓN DE CARGOS DE PERSONAS MAGISTRADAS O JUZGADORAS DEL PODER JUDICIAL DEL ESTADO
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -7896,9 +7896,9 @@ n) Las demás que establezcan este Código y los demás ordenamientos.
 
 #### CAPÍTULO SEXTO · DE LOS TOPES DE GASTOS Y SU FISCALIZACIÓN
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2025*
-
 ###### Artículo 477.
+
+*REFORMADO, P.O. 18 DE ABRIL DE 2025*
 
 1\. Los topes de los gastos inherentes al proceso electoral de las personas candidatas a los cargos judiciales populares se sujetará a los lineamientos que para tal efecto emita la Comisión Especial de Elecciones Judiciales. La Unidad de Fiscalización, se encargará de realizar la fiscalización correspondiente, cuando así se lo delegue el Instituto Nacional. La Unidad Técnica fiscalizará a las organizaciones de observación electoral que participen en el proceso electoral judicial local, aplicando los lineamientos de la autoridad nacional electoral.
 

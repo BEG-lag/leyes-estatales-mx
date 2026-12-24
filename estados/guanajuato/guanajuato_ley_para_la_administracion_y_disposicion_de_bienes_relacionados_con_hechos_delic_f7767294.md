@@ -92,9 +92,9 @@ X. Unidad: La unidad de la Procuraduría para la administración y disposición 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Legislación complementaria
 
@@ -118,9 +118,9 @@ La unidad es el área técnica especializada encargada del cumplimiento de las a
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Facultad de administración
 
@@ -138,9 +138,9 @@ Los bienes se podrán enajenar en los términos de esta ley.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Concepto
 
@@ -154,9 +154,9 @@ La unidad entregará los bienes a la persona que la autoridad judicial o ministe
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Notificación del levantamiento
 
@@ -166,9 +166,9 @@ Efectividad de la notificación
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Las notificaciones surtirán sus efectos conforme lo dispuesto en el Código Nacional.
 
@@ -184,9 +184,9 @@ Notificación de Declaración de Abandono
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Cuando se declare abandonado un bien a favor del Estado, la autoridad competente notificará tal determinación a la Unidad a efecto de que éstos se transfieran y destinen a la Procuraduría.
 
@@ -274,9 +274,9 @@ La Procuraduría hará constar en los registros públicos que correspondan el no
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Seguro de los bienes
 
@@ -294,9 +294,9 @@ Obligaciones del depositario, interventor o administrador
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La unidad y, en su caso, los depositarios, interventores o administradores que se hayan designado tendrán las obligaciones previstas en esta Ley, así como las establecidas en la legislación administrativa, civil, fiscal y penal aplicable.
 
@@ -324,9 +324,9 @@ Productos
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 El Fondo se integrará con los productos derivados de la administración y, en su caso, disposición de bienes abandonados, decomisados y aquellos sobre los cuales se haya decretado la extinción de dominio, así como con los recursos que prevean la Ley Orgánica del Ministerio Publico, su reglamento y demás normatividad aplicable, los que tendrán la naturaleza de recursos públicos.
 
@@ -504,17 +504,17 @@ Los bienes podrán ser dados en comodato a la Federación, a los Poderes del Est
 
 Control y vigilancia
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 En los procedimientos de administración y disposición, la Secretaría de la Transparencia y Rendición de Cuentas tendrá las facultades de control y vigilancia que establece la Ley.
 
 Intervención y seguimiento
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 La Secretaría de la Transparencia y Rendición de Cuentas intervendrá en los actos públicos que dentro de los procedimientos de administración o disposición de bienes, se realicen.
 

@@ -709,27 +709,27 @@ VI. La prevención, control y atención de riesgos y contingencias ambientales, 
 
 El Poder Ejecutivo y los Municipios, en el ámbito de sus respectivas competencias y conforme con la legislación aplicable, promoverán el establecimiento de agrupaciones comunitarias que participen en el desarrollo de las Ciudades Rurales Sustentables.
 
-(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
-
 ### Título Séptimo · De las Villas Rurales Sustentables
+
+(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
 
 #### Capítulo Único · Disposiciones Generales
 
-(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
-
 ###### Artículo 59.
+
+(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
 
 El programa de Villas Rurales tiene como objeto fortalecer la infraestructura básica de los centros poblacionales existentes o de nueva creación, para contribuir a la ordenación de las comunidades dispersas cercanas, así como asegurar a las personas que habitan en zonas de alto riesgo, adoptándose las directrices estratégicas territoriales que al efecto formulen las instancias correspondientes.
 
-(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
-
 ###### Artículo 60.
+
+(Se Adiciona publicada en el P.O. del estado numero 193 de fecha 21 de octubre de 2009)
 
 Para la implementación del programa de Villas Rurales Sustentables, se aplicarán las disposiciones contenidas en esta Ley, referentes al programa de Ciudades Rurales Sustentables.
 
-*Titulo Adicionado p.o. num. 263 de fecha 05 de Noviembre 2010*
-
 ### Título Octavo · Del Padrón de Familias Pertenecientes a los Poblados a Reubicar
+
+*Titulo Adicionado p.o. num. 263 de fecha 05 de Noviembre 2010*
 
 #### Capítulo Único · De su Funcionamiento
 

@@ -17,15 +17,15 @@ congress_last_reform: '2020-12-21'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Esta Ley tiene por objeto coordinar el Sistema Fiscal del Estado Libre y Soberano de Aguascalientes con sus Municipios; en base a la Ley de Coordinación Fiscal establecer las participaciones que correspondan a las haciendas públicas municipales de los ingresos federales, los mecanismos para su descuento; así como los incentivos aplicables; distribuir entre ellos dichas participaciones e incentivos y establecer las bases de cálculo de los mismos; establecer la participación de las haciendas públicas municipales en las Aportaciones y sus correspondientes afectaciones y retenciones; incentivar la recaudación de ingresos municipales; fijar las reglas de colaboración administrativa entre las diversas autoridades fiscales; constituir la Asamblea Fiscal Estatal y las bases de su organización y funcionamiento.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Para efectos de esta Ley se entenderá por:
 
@@ -75,9 +75,9 @@ XXI.- "Sistema", el Sistema de Coordinación Fiscal del Estado el cual consiste 
 
 #### CAPITULO II · De las Participaciones e Incentivos a los Municipios en Ingresos Federales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 Para efectos de esta Ley, son participaciones e incentivos, las asignaciones que correspondan al Estado y a los Municipios en los ingresos federales del Fondo General de Participaciones, del Fondo de Fomento Municipal, del Fondo de Fiscalización y Recaudación, del Fondo de Compensación del Régimen de Incorporación Fiscal, del Impuesto a la Gasolina y Diesel, del Impuesto Sobre la Renta Participable, del Impuesto Especial sobre Producción y Servicios, del Impuesto sobre Automóviles Nuevos, de conformidad con lo establecido en la Ley de Coordinación Fiscal, del Impuesto sobre Tenencia o Uso de Vehículos y el Impuesto sobre Tenencia o uso de vehículos Automotores y el Impuesto Sobre Tenencia o Uso de Vehículos Nuevos y de hasta 9 años modelo anterior, así como del artículo 126, de la Ley del Impuesto Sobre la Renta, en términos de lo dispuesto por el Convenio de Colaboración Administrativa en Materia Fiscal Federal, celebrado entre el Gobierno Federal, por conducto de la Secretaría de Hacienda y Crédito Público, y el Gobierno del Estado de Aguascalientes.
 
@@ -159,9 +159,9 @@ Los recursos que se transferirán a cada uno de los Municipios se realizará a r
 
 La Secretaría efectuará la distribución de participaciones e incentivos que correspondan a los municipios en los fondos municipales que se indican en la presente Ley, de acuerdo a las reglas, bases o fórmulas que en cada uno de ellos se señalen.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 La Asamblea Fiscal Estatal revisará la distribución de Participaciones, Aportaciones e Incentivos, vigilando el estricto cumplimiento de lo dispuesto en la Ley de Coordinación Fiscal, así como en la presente Ley.
 
@@ -169,9 +169,9 @@ La Asamblea Fiscal Estatal revisará la distribución de Participaciones, Aporta
 
 DE LOS FONDOS MUNICIPALES
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Las Participaciones e Incentivos al Estado señaladas en el Artículo 3° de esta Ley, que deban calcularse con carácter provisional, por la Federación serán entregadas a este, en los términos establecidos en la Ley de Coordinación Fiscal.
 
@@ -213,9 +213,9 @@ El Estado y los municipios efectuarán los pagos de las obligaciones garantizada
 
 No estarán sujetas a lo dispuesto en el primer párrafo de este Artículo, las compensaciones que se requieran efectuar a los municipios como consecuencia de ajustes en participaciones o descuentos originados del incumplimiento de metas pactadas con el Estado en materia de administración de contribuciones. Asimismo, procederán las compensaciones entre las participaciones federales e incentivos de los municipios y las obligaciones que tengan con el Estado, cuando exista acuerdo entre las partes interesadas o esta Ley así lo autorice.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 El Estado cubrirá el importe a cada Municipio de las Participaciones correspondientes a los Fondos señalados en las fracciones I, II, IV y VIII del Artículo 3° dentro de los cinco días siguientes a aquel en el que los reciba de la Federación, en el caso de la fracción I contados a partir de la fecha de vigencia que señale la Constancia respectiva que el Estado reciba de la Federación, efectuando las compensaciones aplicables a los municipios como consecuencia de ajustes realizados por la Federación. Los recursos derivados de las fracciones III, V, VI y VII, el Estado cubrirá el importe a cada Municipio dentro de los 30 días siguientes al mes en que éste sea recaudado.
 
@@ -335,13 +335,13 @@ a).- Establecer las aportaciones a que se refiere la fracción II del artículo 
 
 b).- Las demás que no se encuentren incluidas en la fracción anterior.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2014*
-
 #### CAPÍTULO V · De las Aportaciones
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2014*
 
 ###### ARTICULO 29.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Las Aportaciones materia de esta ley, son las siguientes:
 
@@ -351,37 +351,37 @@ II.- El Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las
 
 III.- Las demás cuyo entero deba realizarse a los municipios por conducto del Estado, en términos de la Ley de Coordinación Fiscal.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 30.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 De las cantidades que reciba el Estado, por concepto de las Aportaciones señaladas en el artículo anterior, se distribuirán, ejercerán y supervisarán de conformidad con lo previsto en la Ley de Coordinación Fiscal, en la presente Ley y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 31.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Los montos de recursos que integrarán estas Aportaciones serán los que se determinen anualmente en el Presupuesto de Egresos de la Federación y se enterarán al Estado por conducto de la Federación ya (sic) los Municipios a través del Estado.
 
 El Estado por conducto de la Secretaría distribuirá entre los municipios los recursos que correspondan a las Aportaciones, considerando criterios de pobreza extrema y número de habitantes de cada Municipio, por lo que con base en lo previsto en los artículos 35 y 38 de la Ley de Coordinación Fiscal, calculará las distribuciones y hará la entrega a los Municipios de las Aportaciones, debiendo publicar la Secretaría en el Periódico Oficial del Estado a más tardar el 31 de enero del ejercicio fiscal aplicable, las fórmulas y su respectiva metodología, justificando cada elemento, así como el calendario de enteros en que la Secretaría deberá entregar a los municipios, los recursos que les correspondan.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 32.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Los recursos de las Aportaciones señaladas en la fracción I y II del artículo 29 de esta Ley, serán destinados exclusivamente a lo establecido en la Ley de Coordinación Fiscal.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 33.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Las Aportaciones, no serán embargables, ni se destinarán a fines distintos a los expresados en la Ley de Coordinación Fiscal, pero se podrán afectar como fuente o garantía de pago de sus obligaciones, de conformidad con lo previsto en el artículo 50 de la Ley de Coordinación Fiscal.
 
 Las Aportaciones mencionadas en la fracción II del Artículo 29 de esta Ley, podrán afectarse como garantía del cumplimiento de obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 34.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Para efectos de lo dispuesto en el segundo párrafo del artículo inmediato anterior, se entenderá por:
 
@@ -389,9 +389,9 @@ Obligaciones de pago de los derechos y aprovechamientos por concepto de agua y d
 
 Incumplimiento: la falta de pago total o parcial de las obligaciones a que se refiere la fracción anterior, que deban realizar los municipios, incluyendo sus organismos operadores de agua.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 35.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 La Comisión Nacional del Agua podrá solicitar por escrito al Estado, a través de la Secretaría, previa acreditación del incumplimiento del pago de los derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, la retención de la cantidad que cubra el pago incumplido, con cargo a las Aportaciones mencionadas en la fracción II del artículo 29 de la Ley, que correspondan al Municipio de que se trate, en términos de lo previsto en el artículo 51 de la Ley de Coordinación Fiscal.
 
@@ -405,15 +405,15 @@ La Secretaría, realizará la retención de los adeudos a que se refiere el pár
 
 En caso de que los recursos señalados en la fracción II del Articulo 29 de la Ley no sean suficientes para cubrir las obligaciones de pago de los derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, la Comisión Nacional del Agua solicitará a la Secretaría, efectúe la retención y pago hasta donde alcancen los recursos de dicho Fondo. Sin perjuicio de lo anterior, los saldos pendientes deberán cubrirse conforme se reciban las aportaciones futuras en dicho Fondo.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 36.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Las retenciones y pagos que se realicen con cargo a los recursos señalados en la fracción II del Artículo 29 de la Ley por adeudos que correspondan a los municipios, sus organismos operadores de agua y, en su caso, sus organismos auxiliares, a que se refiere el artículo 51 de la Ley de Coordinación Fiscal, solo podrán solicitarse en el caso de incumplimiento de los pagos correspondientes generados a partir del primero de enero de 2014, en el entendido de que podrán efectuarse de manera gradual, considerando el 100% de la facturación o causación de los conceptos citados, con base en al menos los porcentajes establecidos en el séptimo transitorio del Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Contabilidad Gubernamental, publicado en el Diario Oficial de la Federación el día 09 de diciembre de 2013.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 37.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
 Respecto de las Aportaciones señaladas en la fracción I del Artículo 29 de esta Ley, los municipios deberán cumplir integralmente con las obligaciones contenidas en el Articulo 33 de la Ley de Coordinación Fiscal.
 

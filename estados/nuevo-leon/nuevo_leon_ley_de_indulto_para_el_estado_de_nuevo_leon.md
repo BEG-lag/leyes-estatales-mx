@@ -35,9 +35,9 @@ PARA EL ESTADO DE NUEVO LEÓN.
 
 El Jefe del Ejecutivo, de acuerdo con la facultad que le confiere la Fracción XXVI del artículo 85 reformado de la Constitución Política del Estado, concederá indulto a los reos ejecutoriados comprendidos en las disposiciones de esta Ley.
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
-
 ###### ARTICULO SEGUNDO.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2010*
 
 El indulto a que se refiere esta Ley, es una gracia, no constituye derecho en favor de persona alguna y para concederse se tomará en consideración que el agraciado tenga oficio, arte o profesión y que sus antecedentes familiares y morales, así como su comportamiento en la prisión o prisiones en que haya estado extinguiendo su condena, garanticen su reinserción a la sociedad, por haber desaparecido, en lo absoluto, su estado de peligrosidad.
 

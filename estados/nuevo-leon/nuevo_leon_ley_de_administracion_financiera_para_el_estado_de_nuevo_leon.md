@@ -17,9 +17,9 @@ congress_last_reform: '2018-12-31'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P. O. 7 JULIO DE 1995*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P. O. 7 JULIO DE 1995*
 
 La presente ley es de orden público e interés social y tiene por objeto regular la administración de las finanzas del Gobierno del Estado, para propiciar la aplicación óptima de sus recursos.
 
@@ -55,15 +55,15 @@ El Ejecutivo del Estado expedirá la reglamentación necesaria para la aplicaci�
 
 Para que surtan efectos las resoluciones, acuerdos, convenios o disposiciones, de carácter general, que establezcan obligaciones, afecten o generen derechos a particulares, deberán publicarse en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 5.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La aplicación de esta Ley se efectuará por el Ejecutivo, a través de la Secretaría de Finanzas y Tesorería General del Estado, y la Contraloría y Transparencia Gubernamental, en sus respectivos ámbitos de competencia.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 6.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 La reglamentación, interpretación y aplicación de esta ley, tendrá como principio fundamental el estricto cumplimiento de las disposiciones establecidas en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y la Ley General de Contabilidad Gubernamental. Las entidades a que se refiere el artículo 2º, se sujetarán a las disposiciones establecidas en la citada Ley y administrarán sus recursos con base en los principios de legalidad, honestidad, eficacia, eficiencia, economía, racionalidad, austeridad, transparencia, control y rendición de cuentas.
 
@@ -121,9 +121,9 @@ III.- La preservación y el perfeccionamiento del régimen democrático, republi
 
 IV.- La igualdad de oportunidades entre mujeres y hombres a través de la incorporación de la perspectiva de equidad de género en los programas, proyectos y acciones de la administración pública estatal.
 
-*ADICIONADO, P.O. 01 DE JULIO 2011*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 01 DE JULIO 2011*
 
 Las dependencias y entidades del Poder Ejecutivo, así como el Poder Judicial y el Poder Legislativo, llevarán a cabo la planeación, el diseño, programación, ejecución y evaluación del presupuesto, en el ámbito de su competencia, con perspectiva de equidad de género, entendiéndose por esto, el enfoque o herramienta que permite identificar y atender el fenómeno de la desigualdad e inequidad entre hombres y mujeres.
 
@@ -159,9 +159,9 @@ VI.- Las demás que le señalen expresamente las leyes y reglamentos del Estado.
 
 La programación del gasto público estatal, incluyendo al de los organismos descentralizados y fideicomisos, se basará en las políticas, directrices y planes de desarrollo económico y social que se formulen por el Poder Ejecutivo del Estado, con sujeción a lo dispuesto en esta Ley, en la Ley de Egresos y en la demás legislación aplicable en la materia.
 
-*REFORMADO, P.O. 05 DE FEBRERO DE 2014*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 05 DE FEBRERO DE 2014*
 
 En la programación, presupuestación y ejercicio del gasto público, las dependencias, organismos descentralizados y fideicomisos, deberán aplicar los principios de transparencia, rendición de cuentas, austeridad, optimización, racionalización, disciplina y eficientización de los recursos, estableciendo prioridad al gasto social y de inversión para realizar obras y prestar servicios públicos de beneficio a la comunidad, procurando optimizar, en la medida de lo posible, el gasto de administración.
 
@@ -181,9 +181,9 @@ En el Reglamento de esta ley se establecerá el catálogo de partidas presupuest
 
 Y APROBACION DEL PRESUPUESTO DE EGRESOS
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### ARTICULO 18.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2002*
 
 El proyecto de presupuesto que integrará la Iniciativa de Ley de Egresos, se elaborará conforme a los siguientes criterios:
 
@@ -199,9 +199,9 @@ El gasto de inversión, además de comprender las erogaciones destinadas a propo
 
 La aplicación de estas clasificaciones no será restrictiva. Los conceptos de gasto público no comprendidos en los rubros anteriores, así como aquéllos comprendidos en dos o más de ellos, se incluirán, para efectos de presupuestación y contabilización, en el rubro que corresponda según su finalidad primordial.
 
-*ADICIONADO, P.O. 01 DE JULIO 2011*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 01 DE JULIO 2011*
 
 El Estado impulsará la igualdad entre mujeres y hombres a través de la incorporación de la perspectiva de equidad de género en la planeación, diseño, elaboración, ejecución, seguimiento y evaluación del presupuesto a través de las unidades ejecutoras del gasto.
 
@@ -225,9 +225,9 @@ V.- Aplicar la perspectiva de equidad de género en las evaluaciones de los prog
 
 VI.- Incluir en sus programas y campañas de comunicación social contenidos que promuevan la igualdad entre mujeres y hombres, la erradicación de la violencia de género, y de roles y estereotipos que fomenten cualquier forma de discriminación. El Instituto Estatal de las Mujeres coadyuvará con las unidades administrativas responsables del gasto de las dependencias y entidades, en el contenido de estos programas y campañas.
 
-*REFORMADO, P.O. 01 DE JULIO 2011*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 01 DE JULIO 2011*
 
 El Presupuesto de Egresos del Estado contenido en la Ley de Egresos del Estado, incluirá los montos asignados a los Poderes Judicial, Legislativo y Ejecutivo, con excepción de sus entidades paraestatales, para su funcionamiento y el desarrollo de sus programas; señalándose además el monto de las transferencias y del servicio del financiamiento crediticio, formulándose con base en los principios de equilibrio presupuestal, unidad, programación, anualidad, universalidad, especificación, claridad, uniformidad y publicación. Adicionalmente deberá cumplir con lo dispuesto en el Artículo 10 fracción IV de esta Ley.
 
@@ -237,9 +237,9 @@ En consecuencia, el presupuesto se elaborará en función a que los egresos sean
 
 Conforme a lo previsto en la Constitución Política del Estado, durante el primer período ordinario de sesiones del Congreso del Estado, el titular del Ejecutivo presentará una iniciativa de Ley de Egresos, en la que se contenga el presupuesto de egresos para el año siguiente, clasificándose el gasto público conforme a lo previsto en el artículo 19 de esta Ley.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Para la elaboración del proyecto de Presupuesto de Egresos Estatal, el cual formará parte de la Iniciativa de Ley de Egresos, a más tardar en el mes de Octubre de cada año, los Poderes Legislativo y Judicial y los Organismos Autónomos enviarán al titular del Ejecutivo, las proyecciones, presupuestos y planes financieros para el año siguiente, quien a su vez girará las instrucciones respectivas al Secretario de Finanzas y Tesorero General del Estado, para su ponderación, análisis e inclusión en el citado proyecto de presupuesto.
 
@@ -255,17 +255,17 @@ Las dependencias de los sectores centralizado y paraestatal del Ejecutivo del Es
 
 Las entidades y dependencias a que se refiere este artículo deberán presentar su información conforme a las normas que expida la Secretaría de Finanzas y Tesorería General del Estado, la cual, en caso de no recibir oportunamente dicha información, podrá estimarla, de acuerdo con la información disponible. Los plazos a que se refiere este artículo podrán ser prorrogados por esta dependencia.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 Con base en la información disponible, la Secretaría de Finanzas y Tesorería General del Estado elaborará el proyecto de Presupuesto de Egresos Estatal siguiendo las políticas, directrices, prioridades e instrucciones que formule el Titular del Ejecutivo del Estado, para incluir dicho presupuesto en la Iniciativa de Ley de Egresos del Estado.
 
 Una vez integrado el proyecto de Presupuesto de Egresos Estatal, el Secretario de Finanzas y Tesorero General del Estado lo presentará a la consideración del titular del Ejecutivo, quien a su vez dará su aprobación o, en su caso, hará las modificaciones que estime pertinentes. Posteriormente, se elaborará la Iniciativa de Ley de Egresos del Estado, la cual, además de contener el proyecto de Presupuesto de Egresos mencionado, podrá incluir disposiciones relacionadas con las finanzas públicas.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 A toda iniciativa o proposición por parte de los Diputados integrantes del Congreso, de modificación de partidas al Presupuesto de Egresos contenido en la Iniciativa de Ley de Egresos, deberá agregarse la correspondiente iniciativa de ingreso, con la información necesaria para su análisis, si con tal proposición se altera el equilibrio presupuestal.
 
@@ -345,9 +345,9 @@ Los convenios de coordinación podrán ser de vigencia indefinida. En este caso,
 
 El ejercicio del gasto público comprende el manejo y aplicación de los recursos financieros, así como su justificación, comprobación y pago, con base en el presupuesto de egresos correspondiente.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 En el ejercicio del gasto público estatal se aplicará lo dispuesto en la Constitución Política del Estado Libre y Soberano de Nuevo León y en lo conducente, lo previsto en la Ley de Egresos del Estado, en la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado de Nuevo León, en la Ley de Obras Públicas para el Estado y Municipios de Nuevo León y en la demás legislación aplicable en la materia, en los términos previstos en esta Ley.
 
@@ -409,9 +409,9 @@ V.- Obras y servicios públicos financiados con créditos a largo plazo, relativ
 
 VI.- Erogaciones relativas a obligaciones de pago contraídas en el último año del período constitucional y pagaderas al inicio del siguiente período, comprendidas en la Ley de Egresos del Estado, incluyendo sus ampliaciones autorizadas en los términos de esta Ley.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 Para el ejercicio del Presupuesto de Egresos del Estado, se requiere que el gasto haya sido autorizado por la Secretaría de Finanzas y Tesorería General del Estado y se hayan cumplido los requisitos previstos en la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado de Nuevo León, la Ley de Obras Públicas para el Estado y Municipios de Nuevo León, en la Ley del Servicio Civil del Estado de Nuevo León y en las demás disposiciones aplicables en la materia.
 
@@ -471,9 +471,9 @@ DE LAS FINANZAS PUBLICAS
 
 ##### SECCION PRIMERA · DE LOS ORGANOS DE CONTROL
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las funciones relativas al control del ejercicio de las finanzas públicas del Estado serán ejercidas por la Secretaría de Finanzas y Tesorería General del Estado, por la Contraloría y Transparencia Gubernamental y por los órganos internos de control en el ámbito de su competencia, respecto de las entidades a que se refiere el Artículo 2o. de esta Ley.
 
@@ -527,21 +527,21 @@ El control interno que ejerzan los órganos a que se refiere el artículo 51 de 
 
 Las revisiones que efectúen estos órganos, podrán ser de tipo financiero, técnico, operacional, de resultado de programas y de legalidad.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las entidades a que se refiere el Artículo 2o., las dependencias que las integren, los servidores públicos adscritos a ellas y las personas que administren los recursos financieros de las entidades a que se refiere la fracción IV de dicho Artículo, deberán proporcionar a la Contraloría y Transparencia Gubernamental la información y documentos relacionados con la presupuestación y ejercicio de las finanzas públicas, que ésta les requiera, debiendo permitir la práctica de visitas en los domicilios, oficinas, locales, bodegas, almacenes y recintos oficiales de las dependencias que integren estas entidades, permitiéndoles incluso el acceso a los archivos propios de cada dependencia.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Contraloría y Transparencia Gubernamental, en el ejercicio de sus funciones, podrá actuar en cumplimiento a instrucciones giradas por el titular del Ejecutivo del Estado, por iniciativa propia o a solicitud de las entidades y dependencias del Poder Ejecutivo a ser revisadas. En lo que respecta a las solicitudes de revisión formuladas por las entidades y dependencias del Poder Ejecutivo, éstas únicamente podrán ser presentadas por los Secretarios del Ejecutivo y por los Directores Generales de los organismos paraestatales, o los servidores públicos equivalentes.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Contraloría y Transparencia Gubernamental informará al titular del Ejecutivo, así como al titular de la dependencia o entidad sujeta a revisión, de los resultados obtenidos con motivo de sus actividades. De encontrar irregularidades, se procederá en los términos de esta Ley y de las demás disposiciones legales aplicables.
 
@@ -625,17 +625,17 @@ Por lo que respecta a los inmuebles propiedad del Estado, Entidades Descentraliz
 
 Las operaciones inmobiliarias, incluso las enajenaciones, que realicen los organismos paraestatales a que se refiere el artículo 2o., se sujetarán a lo dispuesto en sus respectivas leyes, decretos o acuerdos de creación, a las disposiciones aplicables de esta Ley, así como a sus estatutos internos y a las reglas que al efecto expida el Ejecutivo del Estado.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 68.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las dependencias y entidades de carácter estatal a que se refiere al Artículo 2o. de esta Ley y, en general, cualquier persona física y moral, pública o privada, que tengan asignados para su custodia, administración, uso o aprovechamiento, bienes propiedad del Estado, estarán obligadas a cumplir con las disposiciones que sobre control y mantenimiento dicte la Secretaría de Finanzas y Tesorería General del Estado, debiendo informar a esta dependencia, a la mayor brevedad posible, bajo su responsabilidad, toda circunstancia o eventualidad distinta de su uso normal, que implique o pueda implicar un desgaste, deterioro o pérdida de los bienes que le fueron asignados.
 
 Las personas físicas y morales así como las de dependencias y entidades señaladas en el párrafo anterior estarán obligadas a cumplir las disposiciones sobre control de recursos financieros que al efecto emita la Secretaría de Finanzas y Tesorería General del Estado.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 69.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El activo fijo consistente en los bienes a que se refiere el Artículo 76, se mantendrá bajo un estricto control de inventarios, conforme a los sistemas que establezca la Secretaría de Finanzas y Tesorería General del Estado.
 
@@ -689,17 +689,17 @@ V.- Adquisiciones que deriven de actos expropiatorios en favor del Estado o de a
 
 En los casos a que se refiere este Artículo, el documento que consigne la operación respectiva tendrá el carácter de escritura pública y será inscrito en el Registro Público de la Propiedad y del Comercio. Tratándose de afectaciones derivadas de la realización de obras públicas, se estará a lo dispuesto en la Ley de Desarrollo Urbano del Estado de Nuevo León.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 74.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las dependencias y entidades de la administración pública estatal y las demás instituciones públicas o privadas que por cualquier concepto usen, administren o tengan a su cuidado bienes y recursos propiedad del Estado, tendrán la obligación de llevar los catálogos y actualizar los inventarios de dichos bienes, conforme a las normas y procedimientos aprobados. Adicionalmente, estarán obligadas a proporcionar los datos y los informes que les soliciten la Secretaría de Finanzas y Tesorería General del Estado, y la Contraloría y Transparencia Gubernamental.
 
 ##### SECCION SEGUNDA · DE LAS FACULTADES DE LAS AUTORIDADES
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 75.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 El Secretario de Finanzas y Tesorero General del Estado está facultado para expedir las normas relativas a la enajenación, arrendamiento, comodato, concesión, gravamen, afectación y cualquier otro derecho sobre bienes inmuebles propiedad del Estado.
 
@@ -709,9 +709,9 @@ No se podrán adquirir, enajenar, constituir gravámenes, derechos reales o limi
 
 En el caso de bienes muebles, la autorización que emita la Secretaría de Finanzas y Tesorería General del Estado podrá otorgarse mediante resoluciones de carácter general correspondiendo la ejecución y aplicación de dichas reglas a la misma Secretaría.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 76.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El registro unitario de bienes y el control e inventario del patrimonio del Estado, consistente en inmuebles y en mobiliario y equipo de oficina, equipo de cómputo, maquinaria, instrumentos, equipo de transporte y, en general, bienes muebles similares, así como la construcción, reconstrucción, mantenimiento, remodelación, conservación, adaptación y adecuación de espacios para oficinas de bienes inmuebles del Estado, se ejercerá por la Secretaría de Finanzas y Tesorería General del Estado, en los términos previstos por la Ley Orgánica de la Administración Pública para el Estado y demás disposiciones aplicables.
 
@@ -721,9 +721,9 @@ Asimismo, la Secretaría de Finanzas y Tesorería General del Estado, ejercerá 
 
 Las transferencias, inversiones y aportaciones en propiedad o administración, de recursos materiales o financieros estatales, así como el otorgamiento del uso o goce temporal de bienes del Estado, a título oneroso o gratuito, en favor de entidades paraestatales, serán efectuadas por el Ejecutivo a través de la Secretaría de Finanzas y Tesorería General del Estado. En los registros contables y patrimoniales del Estado y de las entidades paraestatales que reciban los recursos, se hará constar la naturaleza del suministro.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 78.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 El titular del Ejecutivo del Estado podrá disponer sobre el destino de los remanentes que tengan sus organismos descentralizados, fideicomisos y demás entidades del sector paraestatal, estando facultado para afectarlos en garantía, transferirlos en préstamo o en propiedad a otras entidades paraestatales o utilizarlos en el financiamiento del presupuesto de egresos del Estado. Los remanentes no comprenderán los recursos programados para cubrir pasivos o financiar programas de inversión aprobados por el Consejo de Administración u órgano equivalente.
 
@@ -731,9 +731,9 @@ El titular del Ejecutivo del Estado podrá disponer sobre el destino de los rema
 
 El patrimonio consistente en los activos financieros del Estado, será custodiado y administrado por la Secretaría de Finanzas y Tesorería General del Estado. Los órganos competentes de los Poderes Judicial y Legislativo serán responsables de la custodia y administración de los recursos públicos que les haya sido ministrados.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 80.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Con relación al patrimonio público del Estado, corresponderá a la Secretaría de Finanzas y Tesorería General del Estado:
 
@@ -757,9 +757,9 @@ IX. Asesorar en materia inmobiliaria a las dependencias y entidades del Estado y
 
 X. Ejercer las demás atribuciones que le otorgan ésta y las demás leyes.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 Con relación al patrimonio público del Estado, corresponderá a la Secretaría de Finanzas y Tesorería General del Estado:
 
@@ -787,9 +787,9 @@ g) Practicar los demás avalúos y justipreciaciones relacionados con inmuebles 
 
 V. Ejercer las demás atribuciones que le otorgan ésta y las demás leyes.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 82.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Finanzas y Tesorería General del Estado, y la Contraloría y Transparencia Gubernamental, podrán practicar indistintamente en forma conjunta o separada, visitas de inspección en las dependencias del Gobierno Estatal, para verificar la existencia en oficinas, locales, bodegas, almacenes e inventarios de los bienes muebles a que se refiere el Artículo 76 de ésta Ley, y el destino y afectación de los mismos.
 
@@ -873,9 +873,9 @@ Los bienes del dominio privado, en todo lo no previsto por esta ley, estarán su
 
 No pierden su carácter de bienes de dominio público los que, estando destinados a un servicio público, de hecho o por derecho fueren aprovechados temporalmente, en todo o en parte, en otro objeto que no pueda considerarse como servicio público.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 La Secretaría de Finanzas y Tesorería General del Estado expedirá las normas y procedimientos a que se sujetará la clasificación de los bienes del Estado, y el procedimiento que deba seguirse exclusivamente en lo relativo a la afectación, valuación y destino final.
 
@@ -1001,15 +1001,15 @@ El Gobierno del Estado procurará la enajenación de los bienes muebles de su pr
 
 Los bienes de dominio privado pueden ser objeto de todos los contratos que regula el derecho común, con excepción de la donación y del comodato, salvo en los casos en que estos contratos estén autorizados expresamente en la Ley.
 
-*REFORMADO, P. O. 7 JULIO DE 1995*
-
 ###### ARTICULO 103.
+
+*REFORMADO, P. O. 7 JULIO DE 1995*
 
 Para optimizar la utilización de los inmuebles pertenecientes al patrimonio del Estado, las dependencias de los Poderes Legislativo, Judicial y Ejecutivo presentarán a la Secretaría de Finanzas y Tesorería General del Estado, por los conductos legales correspondientes, las necesidades inmobiliarias para recabar la información que fundamente las políticas, directrices y decisiones que formulen las autoridades competentes en la materia.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para satisfacer los requerimientos de inmuebles que planteen las dependencias del Gobierno del Estado y racionalizar y optimizar sus recursos, la Secretaría de Finanzas y Tesorería General del Estado, con base en la información disponible en el registro de la propiedad inmobiliaria a su cargo, procederá como sigue:
 
@@ -1025,15 +1025,15 @@ En caso de que se requiera adquirir inmuebles, deberá hacerse con cargo a la pa
 
 Cuando se requiera ejecutar obras de construcción, modificación, adaptación, conservación y mantenimiento de bienes muebles o inmuebles que tengan el carácter de históricos, artísticos o arqueológicos, se obtendrá previamente la opinión de las autoridades competentes en estas materias.
 
-*REFORMADA SU DENOMINACION P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ##### SECCION SEXTA · DE LA ENAJENACION Y
+
+*REFORMADA SU DENOMINACION P.O. 29 DE SEPTIEMBRE DE 2006*
 
 ARRENDAMIENTO DE BIENES
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 106.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 La enajenación de inmuebles propiedad del Estado, así como su afectación por gravamen o cualquier acto que en alguna forma se afecte su libre uso por un término mayor de cinco años, será efectuada por los servidores públicos que señale el Congreso del Estado en el decreto por el cual se autoricen estas operaciones. En caso de no preverse en el decreto respectivo la designación del funcionario autorizado para efectuar la operación, se entenderá que corresponde al Titular de la Secretaría de Finanzas y Tesorería General del Estado.
 
@@ -1073,29 +1073,29 @@ En los casos de donación a que se refiere el artículo 107 de esta ley, el decr
 
 Tanto el bien objeto de la donación como sus mejoras revertirán en favor del Estado, si el donatario no iniciare la utilización del bien en el fin señalado, dentro del plazo máximo previsto, o si, habiéndolo hecho, diere al inmueble un uso distinto antes de que concluya el período mínimo a que se refiere el párrafo anterior, sin contar con la previa autorización del Ejecutivo del Estado. Cuando la donataria sea una asociación o institución privada, también procederá la reversión del bien y sus mejoras en favor del Estado, si la donataria desvirtúa la naturaleza o el carácter no lucrativo de sus fines, si deja de cumplir con su objeto o si se extingue antes de que concluya el plazo mencionado en el párrafo anterior. Las condiciones a que se refiere este artículo se insertarán en la escritura de donación respectiva, sin que su omisión afecte la aplicación de este artículo.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 110.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La venta a particulares de bienes del Estado o de sus organismos descentralizados y fideicomisos, cuyo valor de avalúo exceda de la cantidad que anualmente establezca el Congreso del Estado en la Ley de Egresos, deberá hacerse en licitación pública. La convocatoria se publicará por la Secretaría de Finanzas y Tesorería General del Estado, tratándose de bienes del Estado, o por el director general o funcionario equivalente en el caso de organismos descentralizados y fideicomisos, con quince días de anticipación, por lo menos, en el Periódico Oficial del Estado y en dos de los periódicos de mayor circulación en el Estado.
 
 En los demás casos, la operación podrá hacerse, a juicio del Ejecutivo, en licitación pública, en licitación por invitación o a través de enajenación directa.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTICULO 111.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 En los casos de enajenaciones, permutas, arrendamientos, garantías o cualquier otro acto jurídico relativo a los inmuebles del Estado o de sus organismos descentralizados, fideicomisos y demás entidades paraestatales, el importe de la operación no podrá ser inferior en un 20% del señalado en el dictamen respectivo, emitido por la autoridad estatal competente en materia de catastro.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 Para los efectos a que se refiere el artículo anterior, se podrán utilizar indistintamente un avalúo expedido por la autoridad estatal competente en materia de catastro, por instituciones de crédito o por el Instituto y Colegio Mexicano de Valuación de Nuevo León, A.C. u organismos con objeto semejante.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 La enajenación de bienes muebles del Estado y sus organismos descentralizados, fideicomisos y demás entidades paraestatales deberá hacerse con base en los precios de mercado de los mismos, según sus características técnicas y condiciones particulares, debiendo establecer tales precios con los medios en que sea factible.
 
@@ -1115,15 +1115,15 @@ En la enajenación de inmuebles del Estado, el Gobierno Estatal se reservará el
 
 Mientras no esté totalmente pagado el precio, los compradores de inmuebles estatales no podrán hipotecarlos ni constituir sobre ellos derechos reales en favor de terceros, ni tendrán facultad para derribar o modificar las construcciones, sin permiso expreso de la Secretaría de Finanzas y Tesorería General del Estado, sin perjuicio de lo establecido en otras disposiciones legales. Lo dispuesto en este artículo se asentará en el documento donde conste la enajenación del inmuebles, sin que su omisión afecte su aplicación.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 El Ejecutivo del Estado y sus organismos descentralizados, fideicomisos y demás entidades paraestatales podrán optar por enajenar bienes muebles mediante venta directa a particulares, sin sujetarse a licitación pública, cuando no existan por lo menos tres postores idóneos o capacitados legalmente para presentar ofertas; se obtengan mayores beneficios para la Entidad; se trate de programas de vivienda o de fomento empresarial; se den los supuestos previstos en la Ley de Egresos del Estado o el monto de los bienes no exceda del valor que anualmente establezca el Congreso del Estado.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
-
 ###### ARTÍCULO 118.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2006*
 
 Con excepción del caso en que el monto de los bienes no exceda del valor que anualmente establezca el Congreso del Estado, la Secretaría de Finanzas y Tesorería General del Estado o el director general o funcionario equivalente del organismo descentralizado o fideicomiso, según corresponda, en un plazo que no excederá de veinte días hábiles contados a partir de la fecha en que se hubieren dado los supuestos a que se refieren los artículos 114 y 117 de ésta Ley, lo hará del conocimiento de la Contraloría Interna, acompañando la documentación que justifica tal situación.
 
@@ -1145,9 +1145,9 @@ El derecho que este artículo concede deberá ejercitarse ante la autoridad que 
 
 (DEROGADO P.O. 29 DE SEPIEMBRE DE 2006)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE JULIO DE 2013*
-
 ###### Artículo 123.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE JULIO DE 2013*
 
 Se establece el Comité de Operaciones Inmobiliarias del Estado como un órgano colegiado e interinstitucional de carácter consultivo, de opinión, y en su caso dictaminador, con el propósito de auxiliar en las operaciones concernientes a la limitación, afectación, gravamen, transmisión de dominio y el otorgamiento del uso y goce de los bienes inmuebles propiedad del Estado a favor de terceros, ya sea que se lleve a cabo mediante la enajenación, concesión, aprovechamiento, permuta, donación, explotación, garantía, arrendamiento, usufructo, comodato, derecho real de superficie o cualquier otro acto jurídico, cuando se comprometa por un término de cinco años el libre uso de los bienes inmuebles estatales.
 
@@ -1183,9 +1183,9 @@ El Comité sólo sesionará cuando se encuentren presentes la mayoría de sus in
 
 El Ejecutivo del Estado emitirá las normas de carácter general que regularán las funciones, atribuciones, bases y lineamientos del Comité de Operaciones Inmobiliarias del Estado.
 
-*ADICIONADO, P.O. 04 DE JULIO DE 2013*
-
 ###### Artículo 123 Bis.
+
+*ADICIONADO, P.O. 04 DE JULIO DE 2013*
 
 Sin perjuicio de lo dispuesto en esta Ley respecto del Comité de Operaciones Inmobiliarias del Estado, corresponderá el procedimiento de adquisición y arrendamiento a terceros de bienes inmuebles al Comité de Adquisiciones de la Administración Pública Estatal.
 
@@ -1219,9 +1219,9 @@ Para los efectos de esta ley se entiende por financiamiento a través del crédi
 
 El titular del Ejecutivo Estatal informará al Congreso del Estado la situación relativa a los saldos del crédito público a cargo del Estado, al rendir la cuenta pública anual.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 127.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 Se requerirá autorización del Congreso del Estado para que cualquiera de las entidades a que se refieren las fracciones I a III del Articulo 2 de esta Ley, contrate créditos directos o contingentes, cuando se afecten en pago o en garantía ingresos o bienes del Estado. En los demás casos, incluyendo la reestructuración de créditos en los que no se afecten o incrementen las garantías de ingresos o bienes del Estado y los créditos contratados por fideicomisos que no sean considerados fideicomisos públicos en términos del Articulo 159 de esta Ley, serán autorizados por el Ejecutivo, a través de la Secretaría de Finanzas y Tesorería General del Estado.
 
@@ -1327,9 +1327,9 @@ Las dependencias del Gobierno del Estado, así como los Municipios, las entidade
 
 La Secretaría de Finanzas y Tesorería General del Estado llevará el registro de las obligaciones financieras, directa o contingentes, derivadas del crédito público, a cargo de las entidades a que se refiere el artículo 124, en el que se anotarán el monto, características y destino de los recursos captados en su forma particular y global, así como las autorizaciones otorgadas para su contratación.
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### Artículo 141 Bis.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2002*
 
 La Secretaría de Finanzas y Tesorería General del Estado llevará el registro de obligaciones y empréstitos del Gobierno del Estado y de los Municipios de la entidad, en los cuales se hayan afectado en pago o en garantía las participaciones que de ingresos federales le correspondan al Estado o a los Municipios.
 
@@ -1349,15 +1349,15 @@ Las entidades a que se refiere el párrafo anterior deberán además proporciona
 
 #### CAPITULO XI · DE LOS INFORMES FINANCIEROS
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 144.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Ejecutivo del Estado y sus organismos descentralizados y fideicomisos rendirán su cuenta pública en forma anual al Congreso del Estado, en los términos previstos por la Ley del Órgano de Fiscalización Superior del Estado.
 
-*REFORMADO, P.O. 26 ENERO DE 1996*
-
 ###### ARTICULO 145.
+
+*REFORMADO, P.O. 26 ENERO DE 1996*
 
 Dentro de los tres primeros meses de cada año, el titular del Ejecutivo del Estado presentará al Congreso del Estado o a la Diputación Permanente en su caso, la cuenta pública correspondiente al año fiscal inmediato anterior.
 
@@ -1413,9 +1413,9 @@ Los presupuestos de egresos de las entidades serán aprobados por sus respectivo
 
 Para que se considere aprobado el presupuesto, deberá contar con el voto favorable del Titular del Ejecutivo y del Secretario de Finanzas y Tesorero General del Estado.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 155.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 Las tarifas de los bienes que enajenan y de los servicios que prestan las entidades, se determinarán de acuerdo a lo dispuesto en sus respectivas leyes orgánicas u otros actos constitutivos; a falta de disposición en la respectiva ley orgánica o el acto constitutivo correspondiente, se estará a lo que dispongan las leyes fiscales, y cuando no estén establecidos en las leyes fiscales, serán aprobadas por sus respectivos consejos de administración u órgano equivalente, considerando la opinión a que se refiere el Artículo 29 de esta Ley; cuando así lo establezca la Ley Orgánica o el acto constitutivo correspondiente, podrá prescindirse de dicha opinión.
 
@@ -1427,9 +1427,9 @@ El gasto público de las entidades será ejercido por las unidades administrativ
 
 El Ejecutivo del Estado podrá disponer que el gasto público de las entidades se ejerza en forma directa por la Secretaría de Finanzas y Tesorería General del Estado.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 157.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El titular de los órganos de control interno de las entidades, así como los comisarios propietario y suplente, serán designados por el titular del Ejecutivo, a propuesta en terna del Contralor General del Estado.
 
@@ -1447,23 +1447,23 @@ Los comisarios deben rendir anualmente a la Contraloría y Transparencia Guberna
 
 Lo dispuesto en este Artículo no limita las facultades que esta y otras leyes otorgan a la Contraloría y Transparencia Gubernamental.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 158.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La evaluación financiera de las entidades será realizada a través de sus órganos internos, con la intervención que corresponda a la Secretaría de Finanzas y Tesorería General del Estado y a la Contraloría y Transparencia Gubernamental.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 159.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 Son Fideicomisos Públicos únicamente aquellos que se constituyan por el Ejecutivo del Estado, a través de la Secretaría de Finanzas y Tesorería General del Estado como fideicomitente, y que se organicen de manera análoga a los organismos descentralizados o empresas de participación estatal mayoritaria. Los Fideicomisos Públicos serán considerados como integrantes de la administración pública paraestatal y estarán sujetos a la normatividad administrativa correspondiente.
 
 Los fideicomisos constituidos por los organismos descentralizados y demás entidades del sector paraestatal que cuenten con patrimonio propio no serán considerados como fideicomisos públicos y se sujetarán en su operación, control y régimen financiero exclusivamente a la Ley Orgánica o el acto constitutivo que les corresponda y a las disposiciones que se estipulen en los contratos respectivos.
 
-*REFORMADO, P.O. 7 JULIO DE 1995*
-
 ###### ARTICULO 160.
+
+*REFORMADO, P.O. 7 JULIO DE 1995*
 
 Las entidades que tengan a su disposición bienes propiedad del Estado cuyo uso o aprovechamiento no se tenga previsto para el cumplimiento de sus funciones o la realización de programas autorizados, deberán hacerlo del conocimiento de la Secretaría de Finanzas y Tesorería General del Estado, para darles el destino que corresponda.
 
@@ -1475,17 +1475,17 @@ Los recursos que el Estado reciba en administración se ejercerán conforme a la
 
 En el registro contable de estos recursos y en la elaboración y rendición de los informes previstos en esta Ley, se hará constar la naturaleza de los recursos, la identificación genérica o individual de sus titulares y el concepto por el cual el Estado los ejerce, custodia o administra.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### Artículo 161 Bis.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 El Ejecutivo del Estado y los municipios, en el ámbito de sus respectivas competencias, podrán celebrar convenios, contratos, fideicomisos de pago, de garantía, o de fuente alterna de pago, mandatos o cualquier otro acto jurídico, para realizar el pago o garantizar el cumplimiento de las obligaciones y empréstitos a que se refiere el Artículo 141 Bis, mediante los ingresos derivados de participaciones federales.
 
 En el supuesto de la constitución de fideicomisos, el Ejecutivo del Estado estará facultado para instruir irrevocablemente a la Tesorería de la Federación, para que a partir de la fecha de formalización del fideicomiso respectivo, entregue a la Fiduciaria los recursos que derivan de las participaciones federales comprometidas, cuyos derechos conformarán el patrimonio fideicomitido. La instrucción Irrevocable mencionada, sólo podrá ser modificada previa autorización del H. Congreso del Estado de Nuevo León.
 
-*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2004*
-
 ###### ARTICULO 162.
+
+*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2004*
 
 En los casos en que se dicte sentencia emitida por autoridad jurisdiccional competente o laudo arbitral, en la que se determine una obligación de pago a cargo del Estado, deberá hacerse con cargo a las partidas de gastos generales, extraordinarios o sus equivalentes. De no haber fondos disponibles de inmediato, las erogaciones se efectuarán en el transcurso del año, en la medida en que sea factible. Si se estima que al finalizar el ejercicio las cantidades por estos conceptos a cargo del Estado no han sido cubiertas en su totalidad, en la Ley de Egresos del año siguiente se incluirá su pago en la partida correspondiente, en la medida de las posibilidades financieras del Estado, conservando en todo caso la estructura y el equilibrio presupuestal.
 
@@ -1523,9 +1523,9 @@ Los plazos a que se refiere este artículo serán interrumpidos en caso de prór
 
 La Secretaría de Finanzas y Tesorería General del Estado proporcionará asesoría en materia financiera a las entidades y dependencias del Estado y de los Municipios, que lo soliciten.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 167.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 La Secretaría de Finanzas y Tesorería General del Estado, la Contraloría y Transparencia Gubernamental, las Tesorerías Municipales y, en general, las dependencias, entidades y órganos públicos que ejerzan funciones relacionadas con las finanzas públicas, procurarán coordinarse para un mejor, adecuado y eficaz desempeño de sus funciones.
 
@@ -1533,9 +1533,9 @@ La Secretaría de Finanzas y Tesorería General del Estado, la Contraloría y Tr
 
 El servidor público que contravenga lo establecido en los artículos 56, 65 y 74 de esta Ley, será responsable administrativamente de acuerdo a lo dispuesto por la Ley de Responsabilidades de los Servidores Públicos para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 169.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Contra los actos o resoluciones definitivos dictados por las autoridades administrativas, basados y fundamentados en esta Ley, gozarán los particulares de los derechos de defensa a que se refiere la Ley de Justicia Administrativa del Estado de Nuevo León.
 

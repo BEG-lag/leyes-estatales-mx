@@ -468,9 +468,9 @@ II.- Los Servidores Públicos que tengan a su cargo el otorgamiento de permisos 
 
 III.- Los demás que señale el Código Fiscal del Estado.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION CUARTA · De la Base
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 20.
 
@@ -1196,9 +1196,9 @@ Del Impuesto Sobre Tenencia o Uso de Vehículos Nuevos y de hasta 9 Años Modelo
 
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, LA PRESENTE SECCIÓN QUEDARÁ DEROGADA A PARTIR DEL 1 DE ENERO DE 2016.]*
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2008*
-
 ##### SECCION PRIMERA · De los Sujetos
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2008*
 
 *N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE DICIEMBRE DE 2014, EL PRESENTE ARTÍCULO QUEDARÁ DEROGADO A PARTIR DEL 1 DE ENERO DE 2016.*
 
@@ -1662,9 +1662,9 @@ No se considerarán servicios de hospedaje, el albergue o alojamiento prestados 
 
 Los ingresos derivados de este impuesto se destinarán íntegramente al cumplimiento de las tareas de promoción a cargo del Organismo Descentralizado de la Administración Pública del Estado de Aguascalientes responsable de la promoción turística denominado Buró de Congresos y Visitantes de Aguascalientes.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEGUNDA · Del Sujeto
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 38.
 
@@ -1770,9 +1770,9 @@ I.- Cuando sean exigibles las contraprestaciones; y
 
 II.- En caso de anticipos por reservaciones, cuando se reciba total o parcialmente su importe.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEXTA · De las Obligaciones de los Contribuyentes
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 45.
 
@@ -1960,9 +1960,9 @@ Tratándose de premios en especie, será el valor con el que se promocione cada 
 
 El impuesto establecido en este capítulo, se calculará aplicando sobre la base gravable la tasa del 6%.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION SEXTA · Del Pago
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 52.
 
@@ -2342,9 +2342,9 @@ III.- Los intermediarios respecto de las adquisiciones gravadas por este impuest
 
 IV.- Los demás que señale el Código Fiscal del Estado.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
-
 ##### SECCION CUARTA · De la Base
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
 ###### Artículo 59.
 
@@ -2576,9 +2576,9 @@ Están obligados al pago de este impuesto, las personas físicas y morales, incl
 
 La Federación, el Estado, los Municipios, sus entidades paraestatales y los organismos autónomos, están obligadas al pago de este impuesto.
 
-*ADICIONADA CON EL ARTICULO QUE LO INTEGRA, P.O. 31 DE DICIEMBRE DE 2005*
-
 ##### SECCION TERCERA · De la Responsabilidad Solidaria
+
+*ADICIONADA CON EL ARTICULO QUE LO INTEGRA, P.O. 31 DE DICIEMBRE DE 2005*
 
 ###### Artículo 65.
 
@@ -2614,9 +2614,9 @@ La base de este impuesto es el monto de las erogaciones realizadas por concepto 
 
 Se podrán aplicar a la base del presente impuesto las deducciones, subsidios y estímulos fiscales que para tal efecto disponga la Ley de Ingresos del Estado de Aguascalientes para cada ejercicio fiscal. Para tal efecto, se aplicarán las reglas de operación que emita la Secretaría de Finanzas del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2013*
-
 ##### SECCION QUINTA · De la Tasa y el Pago
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2013*
 
 ###### Artículo 67.
 
@@ -2882,9 +2882,9 @@ Están obligadas al pago de este impuesto las personas físicas y las morales qu
 
 La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, aunque conforme a otras leyes o decretos no causen contribuciones estatales o estén exentos de ellos, deberán aceptar la traslación de este impuesto y, en su caso, pagarlo y trasladarlo, de acuerdo con los preceptos de esta Ley.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2013*
-
 ##### SECCION TERCERA · De la Base
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 31 DE DICIEMBRE DE 2013*
 
 ###### Artículo 70 C.
 
@@ -3112,9 +3112,9 @@ Para la percepción de estos ingresos se estará a lo dispuesto, según el caso,
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
 

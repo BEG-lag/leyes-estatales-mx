@@ -633,37 +633,37 @@ El Titular del Poder Ejecutivo del Estado, emitirá cada seis años el Programa 
 
 La ejecución, evaluación y modificación del Programa Sectorial Ambiental estará a cargo de la Secretaría, debiendo presentar al Titular del Poder Ejecutivo del Estado, un informe donde se detallen los avances y resultados obtenidos.
 
-*Derogado P.O. Extraordinário 192 11-Dic-2020*
-
 #### CAPÍTULO III · Derogado
 
 *Derogado P.O. Extraordinário 192 11-Dic-2020*
 
 ###### ARTÍCULO 28.
 
-Se deroga.
-
 *Derogado P.O. Extraordinário 192 11-Dic-2020*
+
+Se deroga.
 
 ###### ARTÍCULO 29.
 
-Se deroga.
-
 *Derogado P.O. Extraordinário 192 11-Dic-2020*
+
+Se deroga.
 
 ###### ARTÍCULO 30.
 
-Se deroga.
-
 *Derogado P.O. Extraordinário 192 11-Dic-2020*
+
+Se deroga.
 
 ###### ARTÍCULO 31.
 
-Se deroga.
-
 *Derogado P.O. Extraordinário 192 11-Dic-2020*
 
+Se deroga.
+
 ###### ARTÍCULO 32.
+
+*Derogado P.O. Extraordinário 192 11-Dic-2020*
 
 Se deroga.
 
@@ -1609,9 +1609,9 @@ Si la información solicitada es presentada, se reanudará el trámite respectiv
 
 En el caso de obras o actividades, por la complejidad que puedan presentar en sus características, dimensiones o ubicación, la Secretaría podrá solicitar opinión técnica a dependencias federales, estatales o municipales, o en su caso a colegios de profesionistas o universidades, a efecto de contar con mayores elementos técnicos y normativos en la emisión de los resolutivos correspondientes.
 
-*REFORMADO P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO P.O. 7606 Spto. B 29-Julio-2015*
 
 Una vez que la Secretaría reciba una manifestación de impacto ambiental la pondrá de inmediato a disposición del público por un periodo de diez días hábiles, con el fin de que pueda ser consultada por cualquier persona.
 
@@ -1637,9 +1637,9 @@ V. La Secretaría podrá agregar las observaciones realizadas por los interesado
 
 Se deroga.
 
-*REFORMADO P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### ARTÍCULO 122.
+
+*REFORMADO P.O. 7606 Spto. B 29-Julio-2015*
 
 La Secretaría deberá emitir por escrito la resolución que corresponda, en sentido procedente o improcedente, en un plazo no mayor a treinta días hábiles, contados a partir de la presentación de la manifestación de impacto ambiental.
 
@@ -3589,9 +3589,9 @@ A petición del presunto infractor, debidamente justificada, se podrán levantar
 
 #### CAPÍTULO IV · SANCIONES ADMINISTRATIVAS
 
-*Reformada P.O. 8000 Spto “D” de fecha 08-Mayo-2019*
-
 ###### ARTÍCULO 301.
+
+*Reformada P.O. 8000 Spto “D” de fecha 08-Mayo-2019*
 
 Las violaciones a los preceptos de esta Ley, sus reglamentos, las normas ambientales estatales o demás disposiciones, serán sancionados administrativamente por la Secretaría o la autoridad ambiental respectiva, con una o más de las siguientes sanciones:
 

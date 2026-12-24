@@ -23,9 +23,9 @@ Esta Ley tiene por objeto regular los procedimientos y formalidades, para conced
 
 Son sujetos de esta Ley, el afectado directo de ataque terrorista, cónyuge, concubina o concubinario, familiares dependientes económicos hasta el segundo grado consanguíneo en línea recta colateral ascendente y descendente; así como los premiados y recompensados que presten un servicio eminente al Estado o a la República.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 El Congreso del Estado es la autoridad competente para resolver sobre el otorgamiento de pensiones.
 
@@ -39,15 +39,15 @@ Ataque terrorista: Acción de violencia ejecutada en las personas o en las cosas
 
 *DEROGADO ULTIMO PÁRRAFO, P.O. 24 DE MAYO DE 2011*
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 Los michoacanos o avecindados en el Estado, conforme a lo establecido en el artículo 5° de la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, afectados por un ataque terrorista en la Entidad, podrán solicitar las pensiones a las que se refiere la presente Ley, así como los premiados y recompensados que presten un servicio eminente al Estado o a la República, siempre que se encuentren ellos o sus familiares directos en precarias condiciones económicas y que no sean servidores públicos o trabajadores con derecho a algún tipo de indemnización o prestación económica en materia de seguridad social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2011*
 
 La solicitud de pensión será presentada ante el Titular del Poder Ejecutivo del Estado de Michoacán de Ocampo, quien a su vez presentará ante el Congreso del Estado Iniciativa de Decreto que contenga el expediente técnico con los datos siguientes:
 
@@ -95,9 +95,9 @@ Cuando el posible beneficiario sea menor de edad, la solicitud deberá presentar
 
 (DEROGADO, P.O. 24 DE MAYO DE 2011)
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 Una vez presentada la Iniciativa de Decreto al Congreso del Estado se turnará por Pleno del Congreso a las Comisiones de Programación, Presupuesto y Cuenta Pública y de Hacienda y Deuda Pública quienes deberán:
 
@@ -115,9 +115,9 @@ VI. (DEROGADO, P.O. 24 DE MAYO DE 2011)
 
 VII. (DEROGADO, P.O. 24 DE MAYO DE 2011)
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 Las Comisiones dictaminarán en un término de treinta días naturales contados a partir de la fecha en que le sea turnada la Iniciativa de Decreto.
 
@@ -129,9 +129,9 @@ I. Temporal: cuando el daño físico sufrido por el solicitante sea curable, por
 
 Il. Vitalicia: cuando el daño físico sufrido produzca una incapacidad física permanente total, de acuerdo con el certificado médico, expedido por una institución pública de salud.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 Los hijos menores de edad de un beneficiario de pensión vitalicia que falleciera, podrán solicitar pensión temporal al Ejecutivo del Estado, hasta por el tiempo que falte para que cumplan la mayoría de edad y si estuvieran estudiando hasta terminar sus estudios de licenciatura o equivalente o al cumplir los veintitrés años de edad.
 
@@ -143,15 +143,15 @@ Cuando el daño físico sufrido cause la muerte, la pensión se otorgará bajo l
 
 Una vez aprobada la pensión por el Congreso del Estado, el Gobernador del Estado proveerá lo necesario para que la misma sea cubierta en los términos del Decreto correspondiente.
 
-*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2016*
 
 Anualmente, la Comisión de Programación, Presupuesto y Cuenta Pública revisará las pensiones aprobadas por el Congreso para la previsión presupuestal respecto a su refrendo, modificación o revocación, tomando en cuenta el Decreto y las condiciones actuales del beneficiario, así como las de sus dependientes. De igual forma cuando se trate de víctimas se considerará el dictamen emitido por la Comisión Ejecutiva Estatal de Atención a Víctimas de manera conjunta con el Ejecutivo del Estado, para efecto de aumentar, disminuir o extinguir las pensiones otorgadas.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2019*
 
 El monto mensual de la pensión podrá fijarse entre sesenta y trescientos días de salario mínimo.
 
@@ -179,9 +179,9 @@ VII. Los demás elementos que las Comisiones de Dictamen estimen pertinentes.
 
 Para que el Congreso del Estado conceda pensión, bajo cualquier modalidad, se requiere la aprobación de las dos terceras partes de los diputados presentes.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2019*
 
 El monto de las pensiones aprobado por el Congreso del Estado, se incrementará en la fecha y proporción en que aumente el salario mínimo. Lo anterior sin perjuicio del incremento que se realice en los términos del artículo 21 de esta Ley.
 
@@ -203,15 +203,15 @@ II. Cuando el daño físico sufrido no sea consecuencia directa de alguno de los
 
 III. Los michoacanos o avecindados en el Estado que tengan una participación intelectual o material directa o indirecta en algún ataque terrorista, ni su cónyuge, concubina o concubinario, familiares dependientes económicos en ningún grado consanguíneo en línea recta colateral ascendente y descendente.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2011*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2011*
 
 El derecho a la pensión se hará efectivo a partir del día siguiente al de la publicación del Decreto, en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo que autoriza al Titular del Poder Ejecutivo del Estado de Michoacán de Ocampo a otorgar la pensión.
 
-*ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 21.
+
+*ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2016*
 
 El Ejecutivo del Estado propondrá el aumento, reducción o extinción de las pensiones autorizadas por el Congreso del Estado en los términos de los artículos 4 y 14 de esta Ley.
 

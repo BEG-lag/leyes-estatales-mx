@@ -552,9 +552,9 @@ El sistema abarcará las fases de ingreso, promoción, permanencia y retiro de d
 
 Con base en lo previsto en este artículo, el Tribunal establecerá y regulará, mediante disposiciones generales, el sistema de carrera de los servidores públicos previstos en las fracciones VII a IX del artículo 16 de esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2022*
 
 La o el Presidente del Tribunal será electo por el Pleno en la última sesión que lleve a cabo, previa a la terminación del período de la presidencia en turno, iniciando funciones una vez concluida esta. Durará en su cargo cinco años, no podrá ser reelecto para ningún otro periodo y no integrará Sala Unitaria.
 

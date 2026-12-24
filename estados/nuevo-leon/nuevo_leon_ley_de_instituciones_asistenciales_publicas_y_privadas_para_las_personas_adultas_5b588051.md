@@ -243,9 +243,9 @@ Los expedientes individuales, podrán ser consultados en cualquier tiempo por lo
 
 #### CAPÍTULO ÚNICO · REQUISITOS PARA OBTENER EL AVISO DE FUNCIONAMIENTO
 
-*REFORMADO, P.O. 10 DE MAYO DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2019*
 
 Las instituciones Asistenciales para su legal funcionamiento deberán formar parte del Registro Estatal de lnstituciones Asistenciales que para efectos de control y vigilancia elabore la Secretaría de Salud. Esta a su vez, otorgará, en su caso, el Aviso de Funcionamiento Respectivo dentro de un plazo que no podrá exceder de treinta días hábiles, contados a partir del día siguiente de la fecha en que se presenta la solicitud del mismo. El Aviso de Funcionamiento, deberá ser refrendado cada 5 años, por la misma autoridad emisora.
 
@@ -259,9 +259,9 @@ ASISTENCIALES
 
 #### CAPÍTULO PRIMERO · DE LAS INSTALACIONES
 
-*REFORMADO, P.O. 10 DE MAYO DE 2019*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2019*
 
 Los inmuebles que sean destinados como establecimientos de las lnstituciones Asistenciales deberán contar con los servicios e instalaciones indispensables para proporcionar a los Residentes el bienestar, Ia comodidad, seguridad e higiene necesarias.
 
@@ -283,15 +283,15 @@ Las Instituciones Asistenciales deberán de realizar simulacros periódicamente 
 
 #### CAPÍTULO SEGUNDO · DEL PERSONAL
 
-*REFORMADO, P.O. 10 DE MAYO DE 2019*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2019*
 
 EI personal de las Instituciones Asistenciales, independientemente de su categoría y con el objetivo de mejoramiento constante de sus funciones, deberá asistir a cursos, capacitaciones, exhibiciones, seminarios, conferencias, mesas de diálogo o diplomados, así como en temas relacionados con el proceso de envejecimiento, la educación continua en la materia, plan de contingencias, preferentemente una vez al año.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2019*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2019*
 
 Las Instituciones Asistenciales con establecimientos de asistencia social permanente para personas adultas mayores, deberán de contar preferentemente con el siguiente personal:
 

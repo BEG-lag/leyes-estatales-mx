@@ -217,9 +217,9 @@ Las adquisiciones, arrendamientos y contratación de servicios que se lleven a c
 
 Adquisición de bienes muebles usados o reconstruidos
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Para determinar la conveniencia de la adquisición de bienes muebles usados o reconstruidos, los sujetos de la ley deberán realizar un estudio de costo beneficio, con el que se demuestre la conveniencia de su adquisición comparativamente con bienes nuevos; el citado estudio deberá acompañarse con el respectivo avalúo, expedido éste dentro de los seis meses previos, cuando el bien tenga un valor superior a cien mil veces la Unidad de Medida y Actualización diaria.
 
@@ -739,9 +739,9 @@ Procedimientos de contratación a través de medios electrónicos
 
 Los trámites relativos a los procedimientos de contratación previstos por esta ley, podrán llevarse a cabo en lo conducente, a través de medios electrónicos en los términos establecidos en la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Guanajuato y sus Municipios, y demás legislación aplicable.
 
-*ARTICULO ADICIONADO, P.O. 21 DE JULIO DEL 2022*
-
 ###### Artículo 52 Bis.
+
+*ARTICULO ADICIONADO, P.O. 21 DE JULIO DEL 2022*
 
 Notificaciones electrónicas
 
@@ -1175,9 +1175,9 @@ Corresponde a la Secretaría o al órgano de administración correspondiente, la
 
 La Secretaría podrá asignar a las dependencias o entidades los bienes muebles del gobierno del estado.
 
-*ARTICULO REFORMADO, P.O. 21 DE JULIO DEL 2022*
-
 ###### Artículo 84.
+
+*ARTICULO REFORMADO, P.O. 21 DE JULIO DEL 2022*
 
 Enajenación de bienes muebles
 
@@ -1191,17 +1191,17 @@ II. Previo dictamen que determine que no es recomendable la rehabilitación de l
 
 III. Se actualice alguna de las hipótesis previstas en las fracciones V y VII del artículo 86 de esta ley.
 
-*ARTICULO REFORMADO, P.O. 21 DE JULIO DEL 2022*
-
 ###### Artículo 85.
+
+*ARTICULO REFORMADO, P.O. 21 DE JULIO DEL 2022*
 
 Baja de bienes muebles
 
 Los bienes del patrimonio mobiliario que resulten inútiles, incosteables u obsoletos deberán ser dados de baja a través del dictamen formulado por la Secretaría u órgano de administración correspondiente.
 
-*PRIMER PARRAFO REFORMADO, P.O. 21 DE JULIO DEL 2022*
-
 ###### Artículo 86.
+
+*PRIMER PARRAFO REFORMADO, P.O. 21 DE JULIO DEL 2022*
 
 Excepciones a la subasta pública
 
@@ -1671,9 +1671,9 @@ No se impondrán sanciones cuando se haya incurrido en infracción por causa de 
 
 Multa e inhabilitación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 127.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JULIO DE 2022*
 
 Los licitantes, postores o proveedores que cometan las infracciones contenidas en el artículo 125 de esta Ley, serán sancionados conforme a lo siguiente:
 

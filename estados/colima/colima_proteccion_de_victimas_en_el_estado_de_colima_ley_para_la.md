@@ -583,9 +583,9 @@ La Comisión Ejecutiva Estatal como responsable de la creación y gestión del R
 
 El Sistema Estatal de Seguridad Pública recabará y concentrará información estadística sobre víctimas por modalidades de asistencia, ayuda o reparación y por tipo de delito o violación de derechos que la motivare. La información tendrá carácter público y en ningún caso incluirá datos personales.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2017*
 
 Conforme a los lineamientos desarrollados por la Comisión Ejecutiva, las secretarías, dependencias, organismos y entidades estatales del sector salud, educación, desarrollo social y las demás obligadas, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, adultos mayores, personas con discapacidad, migrantes, indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno.
 
@@ -1573,13 +1573,13 @@ IV. Cuando tenga acceso a información reservada, respetar y guardar la confiden
 
 Todo empleador de una víctima, sea público o privado, deberá permitir y respetar que la misma haga uso de los mecanismos, acciones y procedimientos reconocidos para hacer efectivos sus derechos y garantías, aunque esto implique ausentismo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE MARZO DE 2020*
-
 ### TÍTULO DÉCIMO · FONDO ESTATAL PARA LA ATENCIÓN, PROTECCIÓN, ASISTENCIA Y REPARACIÓN INTEGRAL A LAS VÍCTIMAS
 
 *REFORMADA SU DENOMINACIÓN, P.O. 7 DE MARZO DE 2020*
 
 #### CAPÍTULO I · DEL FONDO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE MARZO DE 2020*
 
 ###### ARTÍCULO 115.
 

@@ -211,9 +211,9 @@ XVII. Las demás que conforme a la presente Ley, y el reglamento municipal les c
 
 #### CAPÍTULO V · De la Poda, Derribo, y Trasplante del Arbolado Urbano
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 La solicitud para la poda, derribo, trasplante o restitución de árboles urbanos, referidos en la presente Ley, deberá contener:
 
@@ -235,9 +235,9 @@ V. Domicilio y ubicación del árbol o árboles a tratar, y
 
 VI. Evaluar la posibilidad de integrar el árbol en un sistema urbano de drenaje sostenible, que cumpla la función de biorretención a través de jardines de lluvia o parques inundables, en el caso de derribo, trasplante o restitución.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 11 Bis.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 Toda persona autorizada, antes de iniciar los trabajos de poda, deberá observar las condiciones en que se encuentra el árbol a podar, tomando en cuenta las características propias de la especie vegetal a la cual pertenece.
 
@@ -319,9 +319,9 @@ En todo trabajo de poda o derribo del arbolado urbano, las personas autorizadas 
 
 Será responsabilidad de quien realice los trabajos de poda y derribo del arbolado urbano, retirar los residuos, que de ellos se generen, en un plazo máximo de setenta y dos horas, a efecto de no obstruir el tránsito vehicular o peatonal.
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 Los materiales y desechos producto de la poda o derribo del arbolado urbano se utilizarán preferentemente para la elaboración de mulch o como insumo en sistemas de biorretención, como los jardines de lluvia, siempre y cuando se encuentren libres de plagas o enfermedades
 
@@ -351,9 +351,9 @@ Para los efectos de esta Ley, se considerará como casos de emergencia, la exist
 
 En caso de derribo por emergencia, se deberá incorporar nueva vegetación dentro de esquemas de sistemas urbanos de drenaje sostenible, a fin de mitigar el impacto ambiental y fortalecer la resiliencia urbana ante eventos extremos.
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 Cuando se avise de la existencia de algún caso de riesgo, alto riesgo o emergencia, la autoridad municipal contará con un período máximo de veinticuatro horas para evaluar la situación, y determinar si existe o no riesgo grave para la integridad física de una o más personas, o para la propiedad. En dicha evaluación se considerará la viabilidad de integrar el árbol o su reemplazo en un esquema de drenaje urbano sostenible como parques inundables o jardines de lluvia. En caso de proceder con el derribo, la autoridad municipal deberá priorizar la reforestación con especies adecuadas para la gestión del agua de lluvia y pluvial. El incumplimiento a esta disposición hará a la autoridad correspondiente, responsable civilmente por los daños provocados por el árbol.
 
@@ -405,21 +405,21 @@ La suspensión, extinción, nulidad, revocación, y caducidad de las autorizacio
 
 #### CAPÍTULO VIII · De la Restitución
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 Será responsable de la restitución física o económica quien realice sin autorización de la autoridad municipal, la poda excesiva, o derribo de uno o más árboles urbanos. En caso de restitución física, se priorizará la reforestación en áreas con trenes de SUDS o algún otro sistema bajo el enfoque de las soluciones basadas en la naturaleza, según lo determine la autoridad municipal.
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 La autoridad municipal establecerá un catálogo para la restitución de las especies de árboles aptas para ello, tomando en cuenta principalmente las nativas o propias de la región, de fácil adaptabilidad al suelo urbano y al clima del municipio. Dicho catálogo deberá incluir especies recomendadas para su integración en sistemas urbanos de drenaje sostenible, como jardines de lluvia, parques inundables y otras estrategias para fortalecer la resiliencia urbana.
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 Será posible cumplir con la obligación de restitución física con especies no recomendadas por el dictaminador o la autoridad municipal, siempre y cuando se encuentren contempladas dentro del catálogo municipal para la restitución y sean aptas para su integración en estrategias de drenaje sostenible o mejora de la gestión del agua de lluvia y pluvial. La propuesta deberá presentarse por escrito y será evaluada por la autoridad municipal.
 
@@ -457,9 +457,9 @@ Dichos recursos deberán destinarse prioritariamente a la reforestación y const
 
 Las restituciones económicas impuestas al particular que representen una cantidad determinada de dinero, tendrán el carácter de créditos fiscales y podrán ser exigibles mediante el ejercicio de la facultad económica coactiva.
 
-*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO EN EL P.O. DEL 04 DE NOVIEMBRE DE 2025*
 
 Las restituciones económicas y lo cobrado al solicitante por los servicios que preste la autoridad municipal señalados por esta Ley, serán destinadas exclusivamente para la conservación y mantenimiento del arbolado urbano, priorizando la integración de este en proyectos de sistemas urbanos de drenaje sostenible y estrategias de adaptación al cambio climático.
 
@@ -481,13 +481,13 @@ III. Las demás organizaciones de la sociedad civil que existan y que se formen,
 
 IV. Las demás que la Secretaría considere necesario incluir y que presten algún servicio en materia de arbolado urbano cumpliendo con los requisitos del Registro Estatal de Peritos.
 
-*REFORMADA SU DENOMINACION, P.O. 22 DE DICIEMBRE DE 2022*
-
 #### CAPÍTULO X · Del Perito Dictaminador; y del Dictamen Técnico
 
-*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2022*
+*REFORMADA SU DENOMINACION, P.O. 22 DE DICIEMBRE DE 2022*
 
 ##### Sección Primera · Del Perito Dictaminador
+
+*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2022*
 
 ###### ARTÍCULO 41.
 
@@ -501,13 +501,13 @@ Todo Perito Dictaminador deberá de contar con la capacitación técnica imparti
 
 Todo Perito Dictaminador deberá de contar con la licencia vigente emitida por la Secretaría, quien es la autoridad que lo acredita como: Perito Dictaminador en Poda, Derribo, Trasplante, y Restitución de Árboles.
 
-*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2022*
-
 ##### Sección Segunda · Del Dictamen Técnico
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
+*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2022*
 
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 El dictamen técnico sobre la poda, derribo, trasplante o restitución del árbol urbano, contendrá lo siguiente:
 
@@ -533,9 +533,9 @@ X. Las observaciones o sugerencias del perito dictaminador.
 
 Además, en cuanto la Secretaría de Ecología y Gestión Ambiental (SEGAM), cuente con el Inventario Estatal Forestal previsto en el artículo 12 fracción VII de la Ley de Fomento para el Desarrollo Forestal Sustentable del Estado de San Luis Potosí, en el dictamen técnico en el caso de un derribo, se establecerá el número de ejemplares de árboles de la especie que se derriba existentes en el municipio correspondiente, en la zona urbana del mismo.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 44 Bis.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 Si el dictamen técnico resuelve procedente la autorización de la poda, se tiene que acreditar que:
 
@@ -549,9 +549,9 @@ IV. Se rebase el sesenta por ciento del follaje del árbol sobre un bien inmuebl
 
 V. Exista un riesgo por factores climatológicos.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 44 Ter.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 Con el propósito de que el dictamen técnico determine la autorización del derribo, se debe constatar que:
 
@@ -561,9 +561,9 @@ II. El árbol esté causando alguna afectación, o representa algún peligro inm
 
 III. Resulte improcedente la viabilidad para el trasplante.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 44 Quáter.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 Para que el dictamen técnico resuelva procedente la autorización de trasplante, se debe constatar que:
 
@@ -729,9 +729,9 @@ VII. Se degrade o se elimine parcial o totalmente zonas y áreas donde se locali
 
 VIII. Se dañe o afecte de alguna forma árboles patrimoniales.
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2024*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2024*
 
 Para las sanciones a las infracciones a los preceptos contenidos en esta Ley, tratándose de servidor público en extralimitación u omisión de sus atribuciones, le será aplicable la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí. Se aplicarán sin perjuicio de las sanciones penales que procedan
 

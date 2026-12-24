@@ -19,9 +19,9 @@ congress_last_reform: '2022-12-22'
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 La presente Ley es de orden público e interés social y siendo reglamentaria del artículo 129 de la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo tiene por objeto regular el gasto y las acciones relativas a la planeación, programación, presupuestación, seguimiento, evaluación, licitación, adjudicación, ejecución, conservación, mantenimiento, remodelación, demolición y control de las obras públicas y los servicios relacionados con las mismas que, por sí o por conducto de terceros, realicen:
 
@@ -79,9 +79,9 @@ V. Las que resulten en algún grado de participación relacionadas con títulos 
 
 Los bienes muebles que deban incorporarse, adherirse o destinarse a un inmueble, necesario para la realización de las obras públicas por administración directa, o los que suministren las dependencias, entidades o ayuntamientos conforme a lo pactado en los contratos de obra, se sujetarán a las disposiciones de esta Ley, sin perjuicio de que las adquisiciones de los mismos se rijan por la ley respectiva.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Para los efectos de la presente Ley se entenderá por:
 
@@ -169,9 +169,9 @@ XXXI. Superintendente de construcción: El representante del contratista ante la
 
 El gasto de la obra pública del Gobierno del Estado y de los ayuntamientos se sujetará a lo previsto en sus respectivos Presupuestos de Egresos, y en lo conducente a las demás disposiciones aplicables.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 La aplicación de la presente Ley estará a cargo del Titular del Ejecutivo Estatal por conducto de la Secretaría, y de los ayuntamientos cuando las obras sean realizadas con recursos financieros propios, y la vigilancia de su cumplimiento se hará por medio de la Secretaría de Contraloría y del Ayuntamiento; así como de la Auditoría Superior de Michoacán en el ámbito de su competencia, sin perjuicio de la intervención que corresponda a otras dependencias conforme a esta Ley o a otras disposiciones legales.
 
@@ -333,15 +333,15 @@ VI. Los trabajos de conservación y mantenimiento ordinario, preventivo y correc
 
 VII. Las demás previsiones que deban tomarse en consideración según la naturaleza y características de la obra.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 En el caso de obras cuya ejecución rebase un ejercicio presupuestal, deberá determinarse tanto el presupuesto total que incluya los factores de probables incrementos o ajuste de costos, así como de financiamientos, los cuales dependerán del tiempo que para ejecutar la obra en relación con la probable autorización se tenga, en función a los ejercicios de que se trate; en la formulación de los presupuestos de los ejercicios subsecuentes se atenderá a los costos que, en ese momento se encuentren vigentes.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### Artículo 15 Bis.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 Para la autorización presupuestaria de la Secretaría de Finanzas y Administración respecto a obras que requieran presupuesto multianual, conforme a lo dispuesto en la Ley de Planeación Hacendaria, Presupuesto, Gasto Público y Contabilidad Gubernamental del Estado de Michoacán de Ocampo, los ejecutores del gasto deberán:
 
@@ -359,9 +359,9 @@ VI. La información sobre estos contratos se difundirá a través de la página 
 
 #### CAPÍTULO SEGUNDO · DEL PADRÓN DE CONTRATISTAS DE OBRAS PÚBLICAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 La Secretaría llevará el padrón de contratistas de obras públicas y fijará los criterios y procedimientos para clasificar a las personas físicas o morales inscritas en él, de acuerdo con su especialidad, capacidad técnica y económica, y domicilio legalmente acreditado conforme a las disposiciones jurídicas civiles y fiscales que de acuerdo con el origen de la constitución de la sociedad o la operación de la persona física resulten aplicables.
 
@@ -371,9 +371,9 @@ Las dependencias, entidades, ayuntamientos y entidades paramunicipales, sólo po
 
 La clasificación a que se refiere este artículo, deberá ser considerada por las dependencias, entidades, ayuntamientos y entidades paramunicipales, en la convocatoria y contratación de obras públicas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 Las personas físicas o morales interesadas en registrarse en el Padrón de Contratistas de Obras Públicas, deberán solicitarlo por escrito a la Secretaría acreditando ante ésta los siguientes requisitos:
 
@@ -411,9 +411,9 @@ La Secretaría podrá verificar en cualquier tiempo la información que los cont
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales, serán responsables de la protección de datos personales e información sensible en los términos de la Ley de Transparencia y Acceso a la Información Pública en vigor.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 La Secretaría dentro de un término que no excederá de veinte días hábiles, contados a partir de la fecha de recepción de la solicitud, resolverá sobre la inscripción. Transcurrido este plazo sin que haya respuesta se tendrá por registrado al solicitante sin necesidad de tramitación adicional alguna, salvo el pago de derechos correspondiente y el responsable de la omisión se hará acreedor a la sanción administrativa aplicable.
 
@@ -443,9 +443,9 @@ V. Cuando haya proporcionado información o documentos que contengan informació
 
 VI. Por contravención a las disposiciones legales en vigor.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Contra las resoluciones que nieguen la inscripción o determinen la suspensión o cancelación del registro en el Padrón de Contratistas de Obras Públicas, el interesado podrá interponer los recursos legales correspondientes.
 
@@ -467,13 +467,13 @@ No quedan comprendidos dentro de los servicios a que se refiere el artículo ant
 
 Solo para el caso en que se incrementara la obra se podrá modificar lo antes mencionado siempre y cuando no contravenga las disposiciones normativas en la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ABRIL DE 2015*
-
 #### CAPITULO CUARTO · DE LA ADJUDICACION, CONTRATACION Y EJECUCION DE LAS OBRAS
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ABRIL DE 2015*
 
 ###### Artículo 23.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales, para la realización de las obras públicas o prestación de servicios relacionados con estas, seleccionarán de entre los procedimientos que a continuación se señalan, aquél que de acuerdo con la naturaleza de la contratación asegure las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes:
 
@@ -489,9 +489,9 @@ II. Por administración directa.
 
 Las dependencias y entidades de los poderes del Gobierno del Estado que entre sus atribuciones se encuentren facultadas para realizar obra, podrán llevar a cabo la ejecución de cualquier obra o prestación de servicios relacionados con las mismas únicamente bajo las modalidades antes señaladas ajustándose en todo momento a las disposiciones de la presente Ley.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
 
 Se crea un Comité de Apoyo para la Adjudicación y Fallo de los Concursos de Obra Pública y Servicios Relacionados, como un Órgano del Ejecutivo del Estado de carácter interinstitucional, el cual, tiene por objeto emitir opinión y dictamen, debidamente fundado y motivado, previo al fallo, respecto de los procedimientos referentes a la adjudicación de obras públicas y servicios relacionados con la misma, tanto por licitación pública como por Invitación a cuando menos tres personas, con las facultades siguientes:
 
@@ -507,9 +507,9 @@ V. Las demás que sean necesarias para el cumplimiento de su objetivo y aquellas
 
 Previo al inicio de los procedimientos de contratación y la emisión del fallo de las obras públicas, las dependencias y entidades del Gobierno del Estado deberán enviar al Comité la documentación correspondiente.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 23 Ter.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
 
 El Comité de Apoyo para la Adjudicación y Fallo de los Concursos de Obra Pública y Servicios Relacionados, estará integrado por los siguientes miembros:
 
@@ -531,9 +531,9 @@ Además con el objeto de garantizar la participación ciudadana en su conformaci
 
 La organización, funcionamiento e intervención del Comité de Apoyo para la Adjudicación y Fallo de los Concursos de Obra Pública y Servicios Relacionados, deberá apegarse a lo dispuesto en el reglamento de la presente Ley.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2021*
-
 ###### Artículo 23 Quater.
+
+*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2021*
 
 La Secretaría será la responsable de elaborar el expediente técnico, ejecutar y supervisar las obras públicas por cooperación, de acuerdo a lo establecido en la presente Ley, el convenio respectivo y las Reglas de Operación.
 
@@ -551,9 +551,9 @@ IV. Dos vocales.
 
 El funcionamiento y atribuciones de los integrantes del comité vecinal de obras públicas por cooperación, se establecerá en las Reglas de Operación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales, podrán en los términos de la presente Ley y demás disposiciones legales aplicables, realizar obras públicas por administración directa, cuando posean la capacidad técnica y los elementos necesarios para tal efecto, consistentes en maquinaria, equipo de construcción y personal técnico con experiencia acreditada en construcción que se requiera para el desarrollo de los trabajos respectivos, y podrán, según el caso:
 
@@ -585,9 +585,9 @@ II. Se cuente con los estudios y proyectos ejecutivos; las normas y especificaci
 
 III. Se cumplan los trámites o gestiones complementarios que se relacionen con la obra y los que deban realizarse conforme a las disposiciones federales, estatales y municipales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 Los contratos de obra pública por regla general, se adjudicarán a través de licitaciones públicas, mediante convocatoria pública, para que libremente se presenten propuestas solventes en sobre cerrado que contendrá por separado la propuesta técnica y la propuesta económica, propuesta que será abierta públicamente a fin de asegurar al Estado las mejores condiciones disponibles en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes de acuerdo a lo que establece la presente Ley.
 
@@ -601,9 +601,9 @@ Los documentos con los que los licitantes acrediten su existencia legal y las fa
 
 La documentación distinta a la propuesta técnica y económica podrá entregarse, a elección del licitante, dentro o fuera de dicho sobre.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 26 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 En las licitaciones públicas se podrán utilizar medios electrónicos, conforme a las disposiciones administrativas que emita la Secretaría de Contraloría. Lo anterior, sin perjuicio de que los licitantes puedan optar por presentar sus proposiciones por escrito durante el acto de presentación y apertura de proposiciones para ello establecido, y en cumplimiento a lo establecido en la presente Ley y su Reglamento.
 
@@ -615,9 +615,9 @@ Las proposiciones en el caso de que éstas sean enviadas a través de medios rem
 
 En el caso que los licitantes opten por el uso de dichos medios para enviar sus proposiciones, ello no limita que participen en los diferentes actos derivados de las licitaciones.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 26 Ter.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
 
 El acto de presentación y apertura de proposiciones se llevará a cabo en el día, lugar y hora previstos en la convocatoria y bases de la licitación, conforme a lo siguiente:
 
@@ -631,9 +631,9 @@ Las dependencias y entidades para hacer la evaluación de las proposiciones, deb
 
 A los actos del procedimiento de licitación pública e invitación restringida podrá asistir cualquier persona en calidad de observador, bajo la condición de registrar su asistencia y abstenerse de intervenir en cualquier forma en los mismos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 Las convocatorias, que podrán referirse a una o más obras o servicios relacionados, se publicarán en el Periódico Oficial del Estado, en los portales electrónicos oficiales así como en los sitios de la Secretaría de Contraloría y de la dependencia, entidad, secretaría o entidad paramunicipal convocante, y en uno de los diarios de mayor circulación en el Estado, en el caso de los ayuntamientos la difusión electrónica será a través de sus portales electrónicos y contendrán:
 
@@ -869,9 +869,9 @@ El contratista a quien se adjudique el contrato, no podrá ejecutar la obra a tr
 
 Los derechos y obligaciones que se deriven de los contratos de obra pública no podrán cederse en forma total o parcial a favor de cualesquiera otra persona física o moral, con excepción de los derechos de cobro sobre las estimaciones por trabajos ejecutados, en cuyo supuesto se deberá contar con la conformidad previa de la dependencia, entidad, ayuntamiento o entidad paramunicipal de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 Los contratos de obra a que se refiere esta Ley, se celebrarán sobre la base de precios unitarios, por unidad de obra terminada y/o a precio alzado.
 
@@ -883,9 +883,9 @@ Formarán parte del contrato, la descripción pormenorizada de la obra que se de
 
 La dependencia, entidad u organismo en el caso del Poder Ejecutivo del Estado enviarán a la Secretaría de Finanzas y Administración para su certificación presupuestal y contable el contrato de obra que hayan formalizado para la realización de las obras o servicios relacionados con estos, afectándose las partidas presupuestales al efecto destinadas, teniendo para ello un plazo no mayor a tres días hábiles posteriores a la celebración y firma del mismo; en el caso de ayuntamientos o entidades paramunicipales dicho trámite se efectuará ante las respectivas tesorerías y para dependencias y entidades de poderes diversos, de acuerdo con el origen de sus recursos deberá de obtenerse la certificación presupuestal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 La ejecución de la obra contratada deberá iniciarse en la fecha señalada en el contrato, la cual no podrá exceder de quince días naturales contados a partir de la fecha en que se otorgue a el contratista la suma del importe de los anticipos pactados en el contrato correspondiente, debiendo para este efecto, la dependencia, entidad, ayuntamiento o entidad paramunicipal contratante, oportunamente poner a disposición del contratista el o los inmuebles en que deban llevarse a cabo los trabajos objeto de la obra contratada; en caso contrario, no implicará responsabilidad alguna para el contratista ejecutor la tenencia del importe de tales anticipos, ni menos aún la obligatoriedad de reintegrar tales importes, salvo que se declare firme la terminación o rescisión del contrato que al efecto se haya firmado.
 
@@ -901,9 +901,9 @@ En los contratos se pactará lo conducente.
 
 La fecha de inicio de la obra establecida en el contrato, deberá ser respetada por el contratista que recibió oportunamente el pago de los anticipos pactados en el contrato. La tardanza que se tenga en la entrega de los anticipos será motivo para diferir, a solicitud del contratista, el inicio de la ejecución de la obra, produciéndose el diferimiento del programa de ejecución de los trabajos en igual plazo al del atraso, requiriendo para ello, que se haya suscrito el contrato de obra correspondiente, que se hayan presentado las garantías referidas en el artículo 31 de este ordenamiento legal y se haya presentado la factura que ampare el importe de cada uno de los anticipos.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Los contratos que al amparo de esta Ley celebren las dependencias, entidades, ayuntamientos o entidades paramunicipales, cuando concurran razones fundadas y motivadas, deberá suscribirse un convenio modificatorio en monto, en plazo o ambos, según sea el caso, previo dictamen técnico que lo sustente, debidamente fundado y motivado.
 
@@ -917,9 +917,9 @@ El conjunto de los programas de ejecución que se deriven de las modificaciones 
 
 De las modificaciones a que se refiere el presente artículo, el titular de la dependencia, entidad, ayuntamiento o el titular de la entidad paramunicipal de que se trate, informará lo procedente a la Secretaría de Finanzas y Administración, a la Secretaría de Contraloría, y, en su caso, a la Dependencia Coordinadora de Sector, así como a la tesorería municipal y al órgano de gobierno, según corresponda, en un plazo no mayor de diez días hábiles contados a partir de la fecha en que se hubiere formalizado la modificación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales podrán rescindir administrativamente los contratos de obra en caso de incumplimiento de las obligaciones a cargo del contratista. Asimismo, podrán dar por terminados anticipadamente los contratos por razones de interés general; así como suspender temporalmente en todo o en parte la obra contratada por cualquier causa justificada, notificando al contratista, a la Secretaría de Contraloría y a las tesorerías estatal y municipal, según corresponda. Éstas últimas, a su vez, incluirán en la cuenta pública correspondiente las causas que motivaron tales suspensiones.
 
@@ -955,9 +955,9 @@ Si la dependencia, entidad, ayuntamiento o entidad paramunicipal considera que e
 
 Las dependencias, entidades, ayuntamiento y entidades paramunicipales, comunicarán la suspensión o la rescisión del contrato al contratista, a la Secretaría de Finanzas y Administración y a la Secretaría de Contraloría, y a la Dependencia Coordinadora del Sector, o bien, a la Tesorería Municipal, según corresponda, dentro de los diez días hábiles siguientes a la fecha de la resolución.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Las estimaciones de trabajos ejecutados correspondientes a contratos en ejercicio, se formularán por el contratista y se autorizarán por la dependencia, entidad, ayuntamiento o entidad paramunicipal contratante por conducto de la Residencia de Supervisión al efecto designada.
 
@@ -1001,9 +1001,9 @@ En tratándose de obras contratadas por dependencias estatales o entidades parae
 
 En este mismo sentido, los Ayuntamientos y entidades paramunicipales, por conducto de sus tesorerías municipales o áreas responsables de la gestión financiera, harán la correspondiente retención y lo remitirán a sus respectivas áreas de control interno para los mismos fines.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 Cuando a partir del acto de la presentación y apertura de proposiciones ocurran circunstancias de orden económico no previstas en el contrato de obra o prestación de servicios regulados por esta ley, que determinen un aumento o reducción de los costos de los trabajos aún no ejecutados conforme al programa pactado, dichos costos deberán ser ajustados aplicando para ello los factores de incremento conforme a los índices nacionales que al efecto se publiquen por la instancia competente, aplicando el ajuste que proceda conforme a la formula precio a precio. Cuando los costos relativos que requiera el contratista o la contratante no se encuentren dentro de los publicados, las instituciones procederán a calcularlos conforme a los lineamientos y metodología que formule la Secretaría de Contraloría. El aumento o reducción correspondiente deberá constar por escrito, y no será aplicable a los materiales adquiridos con el anticipo de acuerdo con la relación incluida en la propuesta económica.
 
@@ -1019,9 +1019,9 @@ Las dependencias, entidades, ayuntamientos y entidades paramunicipales, serán l
 
 Las dependencias, entidades, ayuntamientos o entidades paramunicipales, informarán del aumento o reducción correspondiente, a la Secretaría de Contraloría, a la Secretaría de Finanzas y Administración y a la Dependencia Coordinadora de Sector, a la Tesorería Municipal y al órgano de gobierno respectivo, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE ABRIL DE 2015*
 
 El contratista comunicará por escrito a la dependencia, entidad, dependencia municipal o entidad paramunicipal, la terminación de los trabajos que le fueron encomendados, y éstos por conducto de su Residencia de Supervisión al efecto designada verificarán que los mismos estén debidamente concluidos dentro de los quince días hábiles siguientes, salvo que se pacte expresamente otro plazo.
 
@@ -1127,9 +1127,9 @@ Para los efectos de la aplicación de este precepto, cada obra deberá considera
 
 Los rangos que limiten los tipos de adjudicación, se fijarán atendiendo a la cuantía de las obras, consideradas individualmente y en función de la inversión total autorizada a las dependencias, entidades, ayuntamientos y entidades paramunicipales.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 52 Bis.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
 
 El procedimiento de invitación restringida se sujetará a lo siguiente:
 
@@ -1153,9 +1153,9 @@ VI. Las demás disposiciones de esta Ley que resulten aplicables a la licitació
 
 #### CAPITULO QUINTO · DE LA INFORMACION, VERIFICACION Y CONTROL DE LAS OBRAS PUBLICAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 53.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales cuando corresponda, deberán remitir a la Secretaría de Finanzas y Administración y a la Secretaría de Contraloría; en la forma y términos que éstas señalen, la información relativa a las obras que realicen o contraten, en el supuesto de los ayuntamientos y sus entidades, la información será enviada a sus áreas financieras.
 
@@ -1165,41 +1165,41 @@ La Secretaría de Contraloría, los ayuntamientos, el órgano de gobierno en tra
 
 Para efectos del párrafo anterior las dependencias, entidades, ayuntamientos y entidades paramunicipales, conservarán en forma ordenada y sistemática la documentación completa y específica comprobatoria del gasto en las obras cuando menos por un lapso de cinco años contados a partir de la fecha de su recepción.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales, controlarán todas las fases de las obras públicas a su cargo; para tal efecto, establecerán los medios y procedimientos de control que requieran, de acuerdo con las normas que dicten el Ejecutivo Estatal a través de la Secretaría de Contraloría, los ayuntamientos y los órganos de gobierno de las entidades paramunicipales, en el ámbito de sus competencias.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 54 Bis.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2015*
 
 Las dependencias, entidades, ayuntamientos y entidades paramunicipales, controlarán todas las fases de las obras públicas a su cargo; para tal efecto, nombrarán una Residencia de Supervisión, la cual tendrá las atribuciones que el Reglamento de la presente ley señale.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 La Secretaría de Contraloría, los ayuntamientos, los órganos de gobierno de las entidades paramunicipales, el Congreso del Estado y la Auditoría Superior de Michoacán, en el ámbito de sus competencias, podrán verificar que las obras y los servicios relacionados con ellas, se realicen conforme a lo establecido en esta Ley o en otras disposiciones aplicables y a los programas y presupuestos autorizados.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 Las dependencias, entidades, órganos municipales y paramunicipales, proporcionarán todas las facilidades necesarias a fin de que la Secretaría de Contraloría, los ayuntamientos, los órganos de gobierno de las entidades paramunicipales, el Congreso del Estado y la Auditoría Superior de Michoacán, en el ámbito de sus respectivas competencias, puedan realizar el seguimiento y control de las obras públicas.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 Cuando la Secretaría de Contraloría, el Ayuntamiento, el órgano de gobierno de la entidad paramunicipal, el Congreso del Estado y la Auditoría Superior de Michoacán en el ámbito de su competencia, tenga conocimiento de que una dependencia, entidad, órgano municipal o paramunicipal, no se hubiera ajustado a las disposiciones de esta Ley y demás disposiciones aplicables, solicitará las aclaraciones que estime pertinentes; en su caso, comunicará la existencia de la violación precisando en qué consiste; asimismo, indicará las medidas que la dependencia, entidad, órgano municipal o paramunicipal deberá tomar para corregirla, fijando el plazo dentro del cual deberá subsanarla.
 
 Dentro del plazo que se hubiere señalado, la dependencia, entidad, órgano municipal o paramunicipal responsable, dará cuenta a la Secretaría de Contraloría y a la Dependencia Coordinadora del Sector, al Ayuntamiento, al órgano de gobierno, al Congreso del Estado o a la Auditoría Superior de Michoacán, según corresponda, sobre el cumplimiento que hubiera hecho.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 Las dependencias y entidades de la administración pública estatal centralizada, así como los ayuntamientos y entidades paramunicipales, al determinar el programa de realización de cada obra pública establecida en el artículo 2, fracción I de la presente Ley, deberán hacer de conocimiento público de forma impresa o mediante el uso de anuncios, de forma inmediata una vez que haya sido aprobada la obra pública a ejecutar y hasta el término de la misma, al menos la siguiente información:
 
@@ -1223,29 +1223,29 @@ b) Término; y,
 
 VIII. Teléfono de la autoridad responsable, del órgano fiscalizador, así como medios de acceso para información y posibles quejas.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Ter.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 El uso de los anuncios referentes a informar la obra pública contenida en el artículo 2 fracción I, de la presente Ley, no deberá de ser utilizada para fomentar el voto o promocionar a algún partido político, acorde a lo dispuesto en el Código Electoral del Estado de Michoacán.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Quater.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 Cada dependencia y entidad de la administración pública descentralizada, así como los ayuntamientos y entidades paramunicipales, asumirán el costo de generar la información impresa o en su caso de los anuncios.
 
 Cuando la obra pública referente al artículo 2, fracción I, de la presente Ley sea convenida a nivel estatal y municipal, entre ambas partes se acordará la forma mediante la cual se deberá distribuir el costo y la imagen pública de la información.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Quinquies.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 Cuando las dependencias y entidades de la administración pública centralizada, así como los ayuntamientos y entidades paramunicipales realicen obra pública conforme a lo establecido en el artículo 2, fracción I, de la presente Ley, ya sea esta por contrato o por adjudicación directa, bajo los procedimientos establecidos en la misma, los contratistas serán los directamente responsables de proporcionar la información señalada en el artículo 57 BIS de la presente Ley y sus reglamentos.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Sexies.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 Los criterios técnicos mediante los cuales deberá ser proporcionada la información contenida en el artículo 57 BIS, quedarán normados en el Reglamento de la presente Ley, así como en los reglamentos municipales. Debiendo conservar al menos los criterios siguientes:
 
@@ -1257,15 +1257,15 @@ III. Temporalidad de la información de forma inmediata una vez que se aprueba l
 
 IV. Durabilidad y elaboración preferentemente con materiales biodegradables o reutilizables.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Septies.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 Cuando la información sea dañada, alterada o extraviada, deberá ser inmediatamente repuesta por las autoridades responsables o por el contratista en su caso.
 
-*ADICIONADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 57 Octies.
+
+*ADICIONADO, P.O. 20 DE JULIO DE 2017*
 
 La correcta supervisión y vigilancia para el cumplimiento de la publicación de la información se hará por medio de la Secretaría de Contraloría y del Ayuntamiento, a través de los órganos fiscalizadores respectivos. Y ante la omisión de la misma, se sancionará conforme a lo establecido en la presente Ley.
 
@@ -1273,9 +1273,9 @@ La correcta supervisión y vigilancia para el cumplimiento de la publicación de
 
 #### CAPITULO UNICO · DE LAS INFRACCIONES Y SANCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Quienes infrinjan las disposiciones contenidas en esta Ley o las normas que con base a ella se dicten, serán sancionados con multa equivalente a la cantidad de trescientas a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -1305,9 +1305,9 @@ VII. Proporcionar datos o documentos falsos o en forma dolosa, en los procesos d
 
 VIII. Llevar a cabo cualquier acto en contravención a las disposiciones de la presente Ley y a los reglamentos que de ella emanen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 La multa a que se refiere el artículo 58 será impuesta por la Secretaría de Contraloría, la Auditoría Superior de Michoacán o por el Ayuntamiento en el ámbito de su respectiva competencia, conforme a los criterios siguientes:
 
@@ -1345,23 +1345,23 @@ La omisión a lo dispuesto en el párrafo anterior, será sancionada administrat
 
 Las responsabilidades a que se refiere la presente Ley, son independientes de las de orden civil y penal que pueden derivar de la comisión de los mismos hechos.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 2015*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2015*
 
 Los actos, convenios y contratos que las dependencias, entidades ayuntamientos o entidades paramunicipales realicen en la materia que regula esta Ley, y que contravengan lo dispuesto en ésta, serán nulos de pleno derecho, previa declaración de la autoridad correspondiente.
 
 En lo no previsto por esta Ley serán aplicables el Código de Justicia Administrativa y supletoriamente, el de (sic) Código de Procedimientos Civiles y el Código Civil del Estado de Michoacán según corresponda.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ABRIL DE 2015*
-
 ### TITULO CUARTO · DE LOS RECURSOS LEGALES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE ABRIL DE 2015*
 
 #### CAPITULO PRIMERO · DE LAS INCONFORMIDADES
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 Las personas interesadas podrán inconformarse por escrito ante la Secretaría de Contraloría, ante el Ayuntamiento o ante el órgano de gobierno de la entidad paramunicipal que corresponda, según proceda, por los actos que contravengan las disposiciones de esta Ley, dentro de los diez días hábiles siguientes a aquél en que éste ocurra, o el inconforme tenga conocimiento del acto impugnado, o bien, en los términos de lo dispuesto en el artículo 1° del Código de Justicia Administrativa del Estado, podrá optar por ejercer los recursos legales y procedimientos que en éste se establezcan.
 
@@ -1371,9 +1371,9 @@ Al escrito de inconformidad podrá acompañarse, en su caso, la manifestación a
 
 Transcurrido el plazo establecido en este artículo, precluye para los interesados el derecho a inconformarse, sin perjuicio de que la Secretaría de Contraloría, el Ayuntamiento, o el órgano de gobierno respectivo pueda actuar en cualquier tiempo en términos de ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 La Secretaría de Contraloría, el Ayuntamiento o el órgano de gobierno, según corresponda, de oficio o en atención a las inconformidades a que se refiere el artículo anterior, realizará las investigaciones procedentes dentro de los cinco días hábiles siguientes, contados a partir de la recepción de la respectiva solicitud, emitiendo la resolución que al respecto deba dictarse dentro de los cinco días naturales siguientes, misma que deberá comunicarse al promovente dentro de los tres días hábiles siguientes.
 

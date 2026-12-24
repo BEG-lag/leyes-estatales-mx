@@ -17,37 +17,37 @@ congress_last_reform: '2025-11-14'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 1º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 La presente Ley es reglamentaria de los artículos 109, 110 y 114 fracción II, de la Constitución Política del Estado Libre y Soberano de San Luis Potosí. Sus disposiciones son de orden público e interés social. Su aplicación corresponde al Ejecutivo, a los ayuntamientos del Estado, y a los Organismos Constitucionales Autónomos.
 
 Tratándose de concesiones que corresponda otorgar al Estado, se aplicará en todos los casos en que las leyes de la materia no prevengan un procedimiento específico, y será de aplicación supletoria para los municipios del Estado, en todo lo no previsto al respecto en la Ley Orgánica del Municipio Libre.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 El Estado, los municipios, y los Organismos Constitucionales Autónomos, tienen personalidad jurídica y, por tanto, plena capacidad para adquirir y poseer bienes para la prestación de los servicios públicos y el cumplimiento de sus fines.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 3º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los bienes del dominio público y privado del Estado, municipios, y los Organismos Constitucionales Autónomos, estarán sujetos a las disposiciones de esta Ley y sometidos a sus respectivas jurisdicciones.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los tribunales judiciales y administrativos del Estado de San Luis Potosí, en el ámbito de su competencia, conocerán de los juicios administrativos, civiles o penales, así como de los procedimientos judiciales no contenciosos, que se relacionen con bienes del dominio público o privado del Estado, municipios, y los Organismos Constitucionales Autónomos.
 
 #### CAPITULO II · De los Bienes del Dominio Público y Privado del Estado y Municipios
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los bienes del Estado, Organismos Constitucionales Autónomos, y municipios de San Luis Potosí son:
 
@@ -83,9 +83,9 @@ X. Los muebles de su propiedad que no sean normalmente substituibles, como los d
 
 XI. Los demás que señalen las leyes respectivas.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 7º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Son bienes del dominio privado del Estado, municipios, y Organismos Constitucionales Autónomos:
 
@@ -131,23 +131,23 @@ III. Los inmuebles del dominio público utilizados para la prestación de servic
 
 IV. Los demás a los que las leyes les asignen este carácter.
 
-*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 2009*
-
 ###### ARTICULO 9º. BIS.
+
+*ADICIONADO, P.O. 15 DE SEPTIEMBRE DE 2009*
 
 Los Bienes muebles destinados al servicio público, que por sus características físicas o mecánicas, sean considerados inservibles o inadecuados para la presentación del servicio correspondiente, sólo podrán enajenarse con fines de reciclaje.
 
-*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 9º TER.
+
+*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 El Ejecutivo del Estado, y los municipios, por conducto de la dependencia que corresponda, deberán llevar un padrón y registro de la propiedad inmobiliaria, con la finalidad de tener un control interno de los bienes del dominio público o privado que se encuentren dentro de su patrimonio, los que deberán ser organizados, clasificados y registrados en el Registro Público de la Propiedad y el Catastro del Estado.
 
 La clasificación y registro de los bienes inmuebles del dominio público o privado se llevará de conformidad con lo que establece la Ley del Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí, y las demás disposiciones administrativas y contables aplicables.
 
-*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 9º QUÁTER.
+
+*ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 Se inscribirán en el padrón de la propiedad inmobiliaria, y deberán ser inscritos en el Registro Público de la Propiedad y el Catastro del Estado, los siguientes:
 
@@ -169,9 +169,9 @@ VIII. Los contratos de arrendamiento de bienes inmuebles por más de seis años;
 
 IX. Los demás títulos que se equiparen a los anteriores.
 
-*REFORMADA SU DENOMINACION P.O. 01 DE OCTUBRE DE 2018*
-
 #### CAPITULO IV · Régimen Jurídico de los Bienes de Dominio Público del Estado, Municipios y Organismos Constitucionales Autónomos
+
+*REFORMADA SU DENOMINACION P.O. 01 DE OCTUBRE DE 2018*
 
 ###### ARTICULO 10.
 
@@ -205,11 +205,11 @@ Sólo podrán otorgarse concesiones, permisos, licencias o autorizaciones, sobre
 
 Las concesiones sobre bienes de dominio público no crean derechos reales; otorgan solamente frente a la administración y sin perjuicio de terceros, el derecho a realizar los usos, aprovechamientos o explotaciones de acuerdo con las reglas y condiciones que establezcan las leyes y el acto o título de la concesión.
 
+###### ARTÍCULO 17.
+
 *REFORMADO, P.O. 26 DE ENERO DE 2008*
 
 *REFORMADO, P.O. 29 DE OCTUBRE DE 2016*
-
-###### ARTÍCULO 17.
 
 Salvo lo establecido en otras leyes, las concesiones sobre bienes inmuebles del dominio público podrán otorgarse hasta por un plazo máximo de cincuenta años, dentro de los cuales podrá concederse una o varias prórrogas, a juicio del Ejecutivo del Estado o de los ayuntamientos, según sea el caso. Ninguna concesión, incluyendo su prórroga o prórrogas, podrá tener una duración mayor a cincuenta años. Para su otorgamiento se atenderá a lo siguiente:
 
@@ -327,13 +327,13 @@ Pueden aprovecharse de los bienes de uso común todos los habitantes del Estado,
 
 Corresponde al Honorable Congreso del Estado, decretar la desafectación de bienes destinados al servicio público o al uso común, en los términos de la Constitución Política del Estado, la Ley Orgánica del Poder Legislativo, el Reglamento Interior del Congreso, y demás leyes aplicables.
 
-*REFORMADA SU DENOMINACION P.O. 01 DE OCTUBRE DE 2018*
-
 #### CAPITULO V · Régimen Jurídico de los Bienes de Dominio Privado del Estado, Municipios y Organismos Constitucionales Autónomos
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
+*REFORMADA SU DENOMINACION P.O. 01 DE OCTUBRE DE 2018*
 
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los bienes del dominio privado estarán sujetos a las disposiciones de este Capítulo, y serán utilizados por los poderes del Estado, los municipios y los Organismos Constitucionales Autónomos para el desarrollo de sus actividades, en tanto no se declaren bienes de uso común o se destinen a un servicio público.
 
@@ -343,9 +343,9 @@ Los bienes del dominio privado pasarán a formar parte del dominio público cuan
 
 Los inmuebles del dominio privado son inembargables e imprescriptibles. Los bienes muebles de dominio privado son embargables y prescriptibles en los términos del Código Civil.
 
-*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
 
 Los bienes inmuebles del dominio privado de los poderes del Estado, y de los organismos constitucionales autónomos, podrán ser enajenados previa autorización del Honorable Congreso del Estado, mediante los requisitos que previene la Constitución Política del Estado y las leyes aplicables. En todos los casos deberá de acreditarse que el importe de la venta, será utilizado en infraestructura pública productiva.
 
@@ -353,11 +353,11 @@ Los bienes inmuebles del dominio privado de los municipios podrán ser enajenado
 
 En ningún caso, los bienes del dominio privado del Estado, de los organismos constitucionales autónomos, y de los municipios, podrán ser enajenados para cubrir el pago de obligaciones de cualquier tipo, incluyendo las de carácter laboral.
 
+###### ARTICULO 32.
+
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2007*
 
 *REFORMADO, P.O.19 DE DICIEMBRE DE 2009*
-
-###### ARTICULO 32.
 
 Los bienes muebles del domino privado que dejen de tener utilidad para la administración pública, o hayan sufrido menoscabo, o perdido las propiedades necesarias para prestar el servicio a que estén destinados, podrán ser enajenados por las autoridades que corresponda, mediante subasta pública. Para este caso, se deberá realizar un dictamen expedido por perito registrado, y fe notarial en la que se asiente el estado que guardan los bienes muebles objetos de la subasta, con las certificaciones de que los mismos carecen de valor artístico, y de que no forman parte del patrimonio histórico, conforme a la ley de la materia.
 
@@ -403,35 +403,35 @@ VII. Las demás que el Honorable Congreso del Estado solicite, para emitir el di
 
 Los procesos de subasta pública se llevarán a cabo con la participación y vigilancia de las contralorías internas de las autoridades respectivas; y se deberá informar a la ciudadanía cuando menos diez días hábiles anteriores a la celebración de las mismas, mediante dos publicaciones, en días consecutivos, en los dos diarios de mayor circulación en el Estado, indicando los bienes, el lugar, la fecha y hora de la subasta de los mismos.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 En ningún caso podrán realizarse operaciones con inmuebles del dominio privado del Estado, municipios, y Organismos Constitucionales Autónomos, que impliquen la transmisión del dominio en favor de servidores públicos que hayan intervenido directamente en el procedimiento u operación respectiva, de sus cónyuges, parientes consanguíneos o por afinidad hasta el cuarto grado, o civiles, o de terceros con los que aquéllos tengan vínculos de negocios.
 
-*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
 
 En las operaciones traslativas de dominio, el valor de los inmuebles no podrá ser inferior al avalúo comercial practicado por perito registrado.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 En los contratos de permuta celebrados sobre inmuebles del dominio privado del Estado, municipios, y Organismos Constitucionales Autónomos, deberá acreditarse fehacientemente la necesidad de la permuta y el beneficio social que ésta reporta.
 
-*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 36.
 
+*REFORMADO, P.O. 26 DE FEBRERO DE 2021*
+
 En los contratos de donación de bienes inmuebles del dominio privado del Estado y municipios, si el donatario no utiliza los bienes para el fin señalado dentro del plazo que determine el Congreso del Estado en el decreto respectivo en el caso del Estado, y para los fines y el plazo autorizados por el Cabildo en el caso de los municipios; o si habiéndolo hecho, diere a éste un uso distinto, o suspenda sus actividades por más de un año, la donación será revocada, y tanto el bien como sus mejoras, se revertirán de plano en favor de la autoridad donante, previo juicio tramitado ante la autoridad competente.
+
+###### ARTÍCULO 37.
 
 *REFORMADO, P.O. 26 DE FEBRERO DE 2021*
 
 *REFORMADO P.O. 14 DE NOVIEMBRE DE 2025*
-
-###### ARTÍCULO 37.
 
 Los bienes del dominio privado del Estado sólo podrán ser donados a instituciones o asociaciones privadas, cuando éstas persigan fines no lucrativos; asimismo, podrán ser donados en forma condicionada y previo estudio que así lo justifique, a entidades o instituciones generadoras de empleo en regiones o zonas marginadas de la Entidad. Los bienes del dominio privado de los municipios sólo podrán ser donados a instituciones públicas y personas físicas o morales con fines de asistencia social, en concordancia con las disposiciones establecidas en la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, siempre y cuando sobre los mismos se vayan a ejecutar obras que representen la satisfacción de servicios o necesidades de interés general para los habitantes del municipio. En estos casos también procederá la revocación y reversión de los mismos al patrimonio del Estado, y de los municipios, en los términos del artículo que antecede, si aquéllas cambian la naturaleza de su objeto o su carácter no lucrativo, o bien dejan de cumplir sus objetivos o se extingue su personalidad jurídica.
 
@@ -457,17 +457,17 @@ La enajenación a título oneroso de bienes inmuebles del dominio privado en fav
 
 Los contratos que tengan como materia bienes del dominio privado del Estado y municipios, se regularán por lo dispuesto en esta Ley y, en lo conducente y aplicable, por la Ley de Adquisiciones del Estado y el Código Civil del Estado.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 41.
 
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
+
 Los actos jurídicos relacionados con inmuebles del dominio privado del Estado, municipios, y Organismos Constitucionales Autónomos, que en términos de esta Ley requieran la intervención de fedatario, se celebrarán ante los notarios del Estado de San Luis Potosí.
+
+###### ARTÍCULO 42.
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 *REFORMADO, P.O. 26 DE FEBRERO DE 2021*
-
-###### ARTÍCULO 42.
 
 Ningún notario del Estado podrá autorizar definitivamente una escritura de adquisición o enajenación de bienes inmuebles del dominio privado del Estado, municipios, y organismos constitucionales autónomos, sin el cumplimiento de los requisitos y procedimientos establecidos en esta Ley o, en su caso, en la Ley Orgánica del Municipio Libre del Estado de San Luis Potosí. Además de contar con la aprobación previa del Honorable Congreso del Estado en los casos que ésta se requiera.
 
@@ -507,9 +507,9 @@ X. Los acuerdos por medio de los cuales se cambie o se sustituya a los usuarios 
 
 XI. Los demás actos que conforme a esta Ley deban ser registrados.
 
-*REFORMADO, P.O.23 DE FEBRERO DE 2012*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O.23 DE FEBRERO DE 2012*
 
 Los bienes del dominio público y privado del Estado y municipios, tienen tal carácter por disposición de la ley, independientemente de que no se encuentren inscritos con ese carácter en el Registro Público de la Propiedad del Estado.
 
@@ -543,13 +543,13 @@ Las instituciones privadas que por cualquier concepto utilicen, administren o te
 
 #### CAPITULO VII · Sanciones
 
+###### ARTÍCULO 52.
+
 *REFORMADO, P.O. 26 DE ENERO DE 2008*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 *REFORMADO, P.O. 02 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 52.
 
 Se sancionará con multa de cien a ochocientas veces el valor diario de la unidad de medida y actualización vigente al momento de los hechos, a quien concluido el plazo por el que se otorgó la concesión, licencia, permiso o autorización para la explotación, uso o aprovechamiento de un bien del dominio público, no lo devuelva a la autoridad competente, en un plazo de treinta días, previo requerimiento que se le haga.
 
@@ -571,9 +571,9 @@ Las sanciones que se establecen en este Capítulo, se aplicarán con independenc
 
 #### CAPITULO VIII · De los Medios de Defensa
 
-*REFORMADO, P.O. 22 DE MARZO DE 2019*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 22 DE MARZO DE 2019*
 
 Contra las resoluciones y actos administrativos se dicten o ejecuten en la aplicación de la presente Ley, las partes afectadas podrán interponer los recursos administrativos previstos en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 

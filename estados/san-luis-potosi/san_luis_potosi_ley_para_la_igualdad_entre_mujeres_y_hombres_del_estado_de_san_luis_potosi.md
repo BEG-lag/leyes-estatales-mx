@@ -57,17 +57,17 @@ II. El respeto a la dignidad y a los derechos humanos de las personas, y
 
 III. Todos aquellos contenidos en la Constitución Política del Estado Libre y Soberano de San Luis Potosí, la Constitución Política de los Estados Unidos Mexicanos, Leyes Generales y estatales, así como los Instrumentos Internacionales de Derechos Humanos de los que México sea parte.
 
-*REFORMADO P.O. 24 DE MARZO DE 2020*
-
 ###### ARTÍCULO 3°.
 
+*REFORMADO P.O. 24 DE MARZO DE 2020*
+
 Son sujetos de los derechos que establece esta Ley, las personas que se encuentren en territorio estatal, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico nacional o regional, condición social o económica, salud, religión, opinión, discapacidad, orientación, preferencia sexual, identidad de género, o cualquier otra causa, se encuentren con algún tipo de desventaja política, social, económica, cultural, civil o de cualquiera otra índole, ante la violación del principio de igualdad que esta Ley tutela.
+
+###### ARTÍCULO 4º.
 
 *REFORMADO P.O. 24 DE MARZO DE 2020*
 
 *REFORMADO EN EL P.O. DEL 23 DE JUNIO DE 2025*
-
-###### ARTÍCULO 4º.
 
 En lo no previsto en esta Ley, se aplicarán en forma supletoria y en lo conducente, las disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; Ley Federal para Prevenir y Eliminar la Discriminación; la Ley para Prevenir y Erradicar la Discriminación para el Estado de san Luis Potosí; la Ley de la Comisión Estatal de los Derechos Humanos, la Ley del Centro de Justicia para Mujeres del Estado de San Luis Potosí, el Reglamento Interior de la Secretaría de las Mujeres e Igualdad Sustantiva; los instrumentos internacionales ratificados por el Estado mexicano, y los demás ordenamientos aplicables en la materia.
 
@@ -163,9 +163,9 @@ El Gobierno y los ayuntamientos del Estado ejercerán sus atribuciones en materi
 
 Para la integración y funcionamiento del Sistema Estatal, el Gobierno y los ayuntamientos del Estado, participarán en él, para a su vez coordinarse en la integración y el funcionamiento del Sistema Nacional, conforme a las bases de coordinación que se establezcan en el Reglamento de la presente Ley.
 
-*REFORMADA P.O. DEL 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADA P.O. DEL 09 DE OCTUBRE DE 2026. DC. 0611*
 
 El Gobierno del Estado, a través del ente público que corresponda, según la materia que se trate, o los municipios, a través de las instancias municipales para el adelanto de las mujeres, podrán suscribir convenios o acuerdos de coordinación, con la coparticipación de la Secretaría, a fin de:
 
@@ -195,9 +195,9 @@ En la celebración de convenios o acuerdos de coordinación, deberán tomarse en
 
 Para facilitar el cumplimiento de este artículo, la Secretaría brindará capacitación a los servidores públicos de los entes públicos encargados de presupuestación, en materia de elaboración de presupuestos con perspectiva de género.
 
-*REFORMADO P.O. 24 DE MARZO DE 2020*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 24 DE MARZO DE 2020*
 
 En el seguimiento y evaluación de los resultados que se obtengan por la ejecución de los convenios y acuerdos que se celebren para el cumplimiento del objeto de esta Ley, participará la Comisión Estatal de Derechos Humanos, en su calidad de responsable de la protección, defensa y observancia de los derechos humanos de toda persona que se encuentre en el territorio del Estado, a través del área responsable, de acuerdo con las atribuciones que su propia ley le confiere.
 
@@ -287,9 +287,9 @@ VI. Impulsar la paridad en la asignación de puestos directivos en todos sus ór
 
 VII. Garantizar que todas las actuaciones judiciales tengan por sustento los principios de la Constitución Federal, la Constitución del Estado, y los Tratados Internacionales de los que México sea parte.
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
 
 Corresponde a la Secretaría:
 
@@ -413,9 +413,9 @@ VI. Los demás que esta Ley y otros ordenamientos aplicables le confieren.
 
 #### CAPÍTULO I · GENERALIDADES
 
-*REFORMADO P.O. 19 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 19 DE NOVIEMBRE DE 2026*
 
 La política estatal en materia de igualdad entre mujeres y hombres, deberá establecer las acciones conducentes a lograr la igualdad sustantiva en los ámbitos económico, político, social, cultural, laboral e institucional
 
@@ -615,15 +615,15 @@ XVII. Promover el desarrollo de programas y servicios que fomenten la igualdad e
 
 XVIII. Participar en el Sistema Nacional, conforme lo determinen las bases de coordinación expedidas al efecto, y lo dispuesto por la Ley General para la Igualdad entre Mujeres y Hombres.
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
 
 Corresponde a la Secretaría, la coordinación de las acciones que el Sistema Estatal genere, así como las medidas para vincularlo con otros de carácter nacional o municipal, sin perjuicio de las atribuciones y funciones contenidas en su ley orgánica, conforme lo determine e Reglamento de la presente Ley.
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
 
 En su carácter de Secretaría Ejecutiva del Sistema, corresponde a la Secretaría:
 
@@ -655,9 +655,9 @@ II. Determinación de las acciones de orientación, estímulo y apoyo que dichos
 
 #### CAPÍTULO IV · DEL PROGRAMA ESTATAL PARA LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
 
 El Programa Estatal será propuesto por la Secretaría al Sistema Estatal, considerando las propuestas de los entes públicos que integran el Sistema, y tomará en cuenta las desigualdades que prevalezcan en cada región del Estado, con base en las regiones y micro regiones que establece la Ley de Planeación del Estado.
 
@@ -667,9 +667,9 @@ El Programa Estatal, con visión de corto, mediano y largo alcance, contendrá c
 
 Para aplicar el principio de transversalidad, el Sistema llevará a cabo las acciones que se requieran a fin de que los programas sectoriales, institucionales, consideren los criterios e instrumentos de esta ley.
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026. DC. 0611*
 
 El cumplimiento del Programa Estatal deberá revisarse de manera anual por la Secretaría.
 
@@ -737,11 +737,11 @@ IV. Establecimiento de medidas para fortalecer el acceso de las mujeres al emple
 
 V. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y aprovechamiento de los derechos hereditarios y los derechos reales de propiedad; así como el uso, goce, control y disfrute de la tierra; su participación en el desarrollo rural y en sus beneficios. Se pondrá especial énfasis en los pueblos y comunidades indígenas para garantizar los derechos a que se refiere esta fracción para las mujeres indígenas.
 
+###### ARTÍCULO 35.
+
 *REFORMADO P.O. 24 DE MARZO DE 2020*
 
 *REFORMADO P.O. 19 DE NOVIEMBRE DE 2026*
-
-###### ARTÍCULO 35.
 
 Para los efectos de lo previsto en el artículo anterior, los entes públicos del Estado correspondientes garantizarán el principio de igualdad sustantiva y salarial entre mujeres y hombres en el ámbito del empleo, así como el derecho fundamental a la no discriminación de aquellas en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:
 
@@ -835,9 +835,9 @@ II. Garantizar la integración de la perspectiva de género en la concepción, a
 
 III. Evaluar de forma sistemática y permanente las políticas de prevención, atención, sanción y erradicación de la violencia de género.
 
-*REFORMADA P.O. 24 DE MARZO DE 2020*
-
 ###### ARTÍCULO 39.
+
+*REFORMADA P.O. 24 DE MARZO DE 2020*
 
 Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes desarrollarán las siguientes acciones:
 
@@ -907,9 +907,9 @@ IX. Generar estudios, diagnósticos y evaluaciones en materia de prevención, at
 
 ESTABLECIDOS EN FUNCIÓN DEL SEXO
 
-*REFORMADO P.O. 24 DE MARZO DE 2020*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO P.O. 24 DE MARZO DE 2020*
 
 Será objetivo de la política estatal en materia de igualdad, la eliminación de los estereotipos que fomentan la violencia la discriminación y la sumisión de las mujeres.
 
@@ -963,9 +963,9 @@ De acuerdo con lo establecido en la Ley de la Comisión Estatal de los Derechos 
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADA P.O. 24 DE MARZO DE 2020*
-
 ###### ARTÍCULO 49.
+
+*REFORMADA P.O. 24 DE MARZO DE 2020*
 
 La violación a los principios y programas que esta Ley prevé, por parte de los entes públicos será sancionada de acuerdo a lo dispuesto por la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí y, en su caso, por las leyes aplicables que regulen esta materia, lo anterior sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto por el Código Penal del Estado.
 

@@ -59,9 +59,9 @@ XIII. Diseñar e implementar una política digital que permita mejorar la comuni
 
 XIV. Los demás que se deriven de otras leyes y ordenamientos legales y estén vinculados con los principios de la Política de desarrollo social.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2026*
 
 La aplicación de la presente Ley corresponde a la persona titular del Poder Ejecutivo Estatal por conducto de la Secretaría de Desarrollo Económico y Social, dependencias y organismos y a los municipios en el ámbito de sus respectivas competencias.
 
@@ -211,9 +211,9 @@ VII. Ley de Protección de Datos Personales en Posesión de Sujetos Obligados pa
 
 Sin distinción, toda persona que habita en el estado tiene derecho a participar y a ser beneficiada por los programas de desarrollo social en los términos que establezca la presente Ley y las reglas de operación de cada programa.
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda digna y decorosa, el disfrute de un medio ambiente sano, el trabajo y la seguridad social, los relativos a la no discriminación, la igualdad sustantiva entre mujeres y hombres y los demás establecidos en la Constitución General y la Constitución Local.
 
@@ -259,9 +259,9 @@ V. Las demás que establezca el Gran Plan y los programas de desarrollo social, 
 
 #### CAPÍTULO TERCERO · COMPETENCIAS
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2026*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2026*
 
 La persona titular del Poder Ejecutivo, dentro de su competencia será la autoridad rectora para el desarrollo social del estado, en el diseño y ejecución de las políticas y programas de la materia, bajo los criterios de integralidad y transversalidad, con perspectiva de género y derechos humanos.
 
@@ -661,29 +661,29 @@ La planeación, aplicación y distribución de los recursos destinados a financi
 
 Los recursos estatales y municipales presupuestados para los programas de desarrollo social, podrán ser complementados con recursos provenientes del gobierno federal o de las organizaciones civiles o sociales, fondos internacionales, fundaciones, organismos de cooperación, donativos, o generados por cualquier otro acto jurídico.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 #### CAPÍTULO SÉPTIMO · PROGRAMAS SOCIALES Y SUS REGLAS DE OPERACIÓN
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 ###### Artículo 44.
 
 Los Programas Sociales son el instrumento rector de desarrollo social del estado, reflejados en proyectos y acciones gubernamentales de los tres órdenes de gobierno que llevan a cabo acciones que inciden en algunos de los derechos sociales establecidos en la Ley General o con alguna de las carencias identificadas en medición de la pobreza del Consejo Nacional de Evaluación de la Política de Desarrollo Social.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 Esta Ley regula de manera general los programas sociales a ejecutar por parte del Estado, en materia de nutrición, educación, pobreza, vivienda, cultura, trabajo y salud.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 El Estado garantizará la suficiencia presupuestaria para atender los aspectos sociales estipulados en el artículo anterior mediante la puesta en marcha de programas sociales.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 Para los programas sociales, el Estado en el ámbito de su competencia, expedirá Reglas de Operación claras, en donde se consideren los lineamientos, y mecanismos de supervisión y control de tales programas y las sanciones a que hubiere lugar para los beneficiarios.
 
@@ -707,9 +707,9 @@ Los municipios, deberán elaborar y publicar en su gaceta municipal u órgano of
 
 Las reglas de operación y la información general de los programas sociales, podrá difundirse a través de los medios digitales que sean adecuados.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 50.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 La planeación, programación y presupuestación de los programas sociales, estará a cargo del Estado a través de la Secretaría, dependencias y entidades que tengan injerencia en este tema.
 
@@ -767,9 +767,9 @@ XXI. Mecanismos de participación social y ciudadana.
 
 Las convocatorias para los programas sociales deberán publicarse en el portal de internet de cada dependencia y entidad, y en las gacetas municipales u órganos oficiales de difusión, según corresponda.
 
-*REFORMADO P.O. 27 DE FEBRERO DE 2026*
-
 ###### Artículo 53.
+
+*REFORMADO P.O. 27 DE FEBRERO DE 2026*
 
 Todo apoyo y subsidio que sea parte de los programas sociales que implemente el Estado, serán auditables en términos de la legislación correspondiente por los órganos facultados para ello.
 

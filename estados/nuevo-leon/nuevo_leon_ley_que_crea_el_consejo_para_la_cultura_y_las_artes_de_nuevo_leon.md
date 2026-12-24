@@ -20,15 +20,15 @@ La presente Ley es de orden público e interés social y crea el Consejo para la
 
 El Consejo para la Cultura y las Artes de Nuevo León también podrá ser denominado por su abreviatura CONARTE.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2025*
-
 ###### ARTÍCULO 2o.
+
+*REFORMADO, P.O. 15 DE ENERO DE 2025*
 
 El Consejo para la Cultura de Nuevo León tendrá por objeto propiciar y estimular las expresiones artísticas, la cultura popular y las diversas manifestaciones que propendan a la preservación y enriquecimiento de la cultura en Nuevo León; conservar, proteger, restaurar, recuperar y difundir el patrimonio cultural del estado; y promover los valores culturales de la sociedad nuevoleonesa; así como la erradicación de estereotipos culturales de género que propicien cualquier tipo de violencia contra las mujeres.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
 
 El Consejo para la Cultura y las Artes de Nuevo León tendrá las siguientes atribuciones:
 
@@ -88,17 +88,17 @@ XIII.- Supervisar la actualización y difusión permanente del inventario y cat�
 
 XIV.- Las demás que señalen ésta y otras Leyes aplicables.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2021*
-
 ###### ARTICULO 3 BIS.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2021*
 
 El Consejo establecerá en el sector educativo concursos que tengan por objeto difundir los valores culturales. Así como eventos de fomento a la cultura en zonas de marginación donde se encuentran las niñas, niños, adolescentes y jóvenes en situación de vulnerabilidad.
 
 El Consejo tendrá entre sus atribuciones, coordinarse con la Secretaria de Ecuación del Estado, a efecto de convocar a un concurso con temáticas específicas, donde participen los alumnos de enseñanza preescolar, elemental y secundaria del Sistema Educativo Estatal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
 
 El Patrimonio del Consejo para la Cultura y las Artes de Nuevo León, se integrará por los siguientes conceptos:
 
@@ -110,9 +110,9 @@ III.- Los ingresos que obtenga por concepto de rentas, cuotas de recuperación, 
 
 IV.- Los créditos que obtenga y los bienes y derechos que adquiera legalmente.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El. CONSEJO estará integrado por:
 
@@ -168,9 +168,9 @@ Sin perjuicio de lo señalado, sólo podrá sustituirse a los miembros del Conse
 
 Los vocales desempeñarán en forma honorífica las funciones que les otorguen esta Ley y el Reglamento Interno del Consejo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 6o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE JULIO DE 2002*
 
 El Consejo celebrará una sesión mensual ordinaria y las extraordinarias que sean necesarias, cuando lo soliciten el Presidente o la mayoría de sus miembros.
 
@@ -180,9 +180,9 @@ Las sesiones del Consejo en primera convocatoria serán válidas con la asistenc
 
 Al término de cada sesión se citará a los presentes a la siguiente reunión, enviando invitación a los miembros que no hubiesen asistido.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2002*
 
 Las decisiones del Consejo se tomarán por mayoría de votos de los miembros presentes y, en caso de empate, el Presidente tendrá voto de calidad.
 
@@ -236,9 +236,9 @@ XII.- Las demás que le confieran las leyes y reglamentos aplicables o le otorgu
 
 (DEROGADO, P.O. 10 DE JULIO DE 1998)
 
-*REFORMADO PRIMER PARRAFO, P.O. 10 JULIO DE 1998*
-
 ###### ARTICULO 10.
+
+*REFORMADO PRIMER PARRAFO, P.O. 10 JULIO DE 1998*
 
 El Secretario Técnico tendrá las facultades siguientes:
 
@@ -278,9 +278,9 @@ II.- Formar parte de los comités y comisiones que establezca el Consejo; y
 
 III.- Las demás que señalen la Ley y los reglamentos.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2002*
 
 Para el desarrollo de las tareas de carácter ejecutivo operativo, el Presidente se auxiliará de la estructura orgánica aprobada por el Consejo.
 
@@ -300,21 +300,21 @@ Las. funciones del fomento, estímulo y financiamiento a las actividades cultura
 
 El CONSEJO procurará establecer mecanismos financieros y fondos económicos de apoyo a las iniciativas de los creadores, artistas, intelectuales y promotores culturales de la entidad, que permitan allegarles recursos bajo esquemas modernos de financiamiento y propiciar con ello la multiplicación de la actividad cultural en todo el estado. Asimismo, se procurará fomentar el apoyo primordial de la cultura en todas sus expresiones para las niñas, niños, adolescentes y jóvenes que se encuentran en situación de vulnerabilidad y zonas de marginación.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2002*
 
 Las tarifas, rentas, cuotas de recuperación, contraprestaciones y cobros a que se refiere la fracción III del Artículo 4o, serán aprobadas por el Consejo a propuesta del Presidente o cualquiera de sus miembros.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 El pago de las cuotas tasadas en Unidades de Medida y Actualización por los servicios que preste el CONSEJO no será objeto de exención para los obligados, ya se trate de particulares, dependencias del gobierno federal, estatal o municipal, entidades paraestatales, instituciones educativas o de asistencia pública o privada, excepción hecha de aquéllas expresamente autorizadas por el CONSEJO.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2002*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2002*
 
 Las facultades y obligaciones de los miembros del Consejo para la Cultura y las Artes de Nuevo León, no previstas en el texto de la Ley, se establecerán reglamentariamente.
 

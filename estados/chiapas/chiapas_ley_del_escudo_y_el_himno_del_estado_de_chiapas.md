@@ -33,9 +33,9 @@ El Poder Ejecutivo y los Ayuntamientos, deberán promover, en el ámbito de sus 
 
 #### Capítulo Segundo · De las características de los emblemas estatales
 
-*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 4.
+
+*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
 
 El escudo de Chiapas está compuesto por elementos que resaltan la riqueza cultural, histórica y natural del estado.
 
@@ -49,9 +49,9 @@ Encima del lado derecho un árbol de ceiba, símbolo sagrado que conecta con la 
 
 Por encima una placa alusiva a un textil acompañado de dos representaciones estilizadas de patrones de bordados y rombos, en ambos extremos, al centro en representación de inscripción del cero maya. En la parte superior un tocado maya en color dorado, símbolo de la prosperidad y grandeza.
 
-*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 5.
+
+*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
 
 El significado de cada uno de los elementos que integran el Escudo es el siguiente:
 
@@ -179,11 +179,11 @@ La música oficial del Himno a Chiapas es la siguiente:
 
 #### Capítulo Sexto · De las fechas conmemorativas en el Estado de Chiapas
 
+###### Artículo 20.
+
 *REFORMA PUBLICADA MEDIANTE DECRETO 192, PUBLICADA EN EL PERIÓDICO OFICIAL NO. 299, SEGUNDA SECCIÓN DE FECHA 14 DE JUNIO 2017).*
 
 *REFORMA PUBLICADA EN EL P.O NO. 063 DE FECHA 18 DE OCTUBRE 2019).*
-
-###### Artículo 20.
 
 Son fechas conmemorativas en el Estado de Chiapas, además de las señaladas en el artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, las siguientes:
 

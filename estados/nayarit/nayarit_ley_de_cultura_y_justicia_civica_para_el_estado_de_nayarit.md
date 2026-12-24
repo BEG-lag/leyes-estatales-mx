@@ -266,9 +266,9 @@ Las infracciones establecidas en las fracciones I y II se sancionarán con multa
 
 Las infracciones establecidas en las fracciones III a V se sancionarán con multa de 10 a 40 veces la UMA o con arresto de 13 a 24 horas.
 
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2020*
 
 Son infracciones contra la seguridad ciudadana y la salud pública.
 
@@ -672,9 +672,9 @@ Cuando el probable infractor o infractora se encuentre en estado de ebriedad o b
 
 Tratándose de probables infractores o infractoras que por su estado físico o mental denoten peligrosidad o intención de evadirse del Juzgado, se les retendrá en el área de seguridad hasta que se inicie la audiencia.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 Cuando el probable infractor o infractora padezca alguna enfermedad o discapacidad intelectual, a consideración del personal médico adscrito a la Unidad de Sanidad Municipal, el Juez o Jueza suspenderá el procedimiento y citará a las personas obligadas a la custodia de la persona enferma o con discapacidad intelectual y, a falta de éstas, se remitirán a las autoridades de salud o instituciones de asistencia social competentes de los municipios que deban intervenir, a fin de que se le proporcione la ayuda o asistencia que requiera.
 

@@ -259,9 +259,9 @@ Las personas que formen parte del Comité lo harán sin recibir ningún tipo de 
 
 El Reglamento establecerá las facultades y funciones particulares de cada una de las personas integrantes del Comité.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2020*
 
 Sesiones del Comité.
 
@@ -293,9 +293,9 @@ IV. Verificar, con base al plan de restitución de derechos, que la adopción at
 
 V. Cerciorarse que las autoridades federales, estatales y municipales, en el ámbito de sus respectivas competencias, garanticen que en los procedimientos de adopción se respeten las normas que lo rigen.
 
-*REFORMADO, P.O. 25 DE AGOSTO DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 25 DE AGOSTO DE 2020*
 
 Requisitos de procedencia.
 

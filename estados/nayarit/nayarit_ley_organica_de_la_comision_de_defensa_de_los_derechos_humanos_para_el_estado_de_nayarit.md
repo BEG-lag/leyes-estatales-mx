@@ -90,9 +90,9 @@ Para garantizar su autonomía constitucional, la Comisión será independiente e
 
 La Comisión tendrá la facultad de establecer, con base en su presupuesto de egresos autorizado, la estructura, forma y modalidades de su organización interior, en los términos que establece esta Ley y su reglamento.
 
-*REFORMADO, P.O. 8 DE MARZO DE 2014*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 8 DE MARZO DE 2014*
 
 El Presidente de la Comisión tendrá la facultad de emitir los reglamentos, acuerdos, circulares o cualquier otra disposición general que sea necesaria para el cumplimiento del objeto de la misma.
 
@@ -372,15 +372,15 @@ VII. No haber sido dirigente nacional, estatal o municipal de partido o asociaci
 
 VIII. No desempeñar, ni haber desempeñado cargo de elección popular en los últimos seis años.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2012*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2012*
 
 El Presidente de la Comisión será designado por el voto de las dos terceras partes de los miembros presentes de la Cámara de Diputados o, en sus recesos, por la Diputación Permanente, con la misma votación. Durará en su cargo cinco años, pudiendo ser reelecto por única vez por un período igual. Solo podrá ser removido de sus funciones en los términos del Título Octavo de la Constitución Política del Estado Libre y Soberano de Nayarit.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2013*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2013*
 
 El proceso para la designación del Presidente de la comisión dará inicio en la segunda quincena del mes de noviembre del año correspondiente, y observará el siguiente procedimiento:
 
@@ -572,9 +572,9 @@ V. No desempeñar cargo o comisión como servidor público federal, estatal o mu
 
 VI. No haber sido condenado por delito doloso que amerite pena de prisión de más de un año; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime la buena fama en concepto público, que inhabilite para el cargo, cualquiera que haya sido la pena.
 
-*REFORMADO PRIMER PÁRRAFO, 29 DE OCTUBRE DE 2013*
-
 ###### ARTICULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, 29 DE OCTUBRE DE 2013*
 
 El proceso para la designación de los integrantes del Consejo de la Comisión, propietarios y suplentes, dará inicio en la segunda quincena del mes de noviembre del año correspondiente, y observará el procedimiento previsto en el artículo 23 de la presente Ley.
 
@@ -602,9 +602,9 @@ IV. Conocer y opinar en su caso, respecto del proyecto de presupuesto anual de e
 
 V. Las demás que le confiera esta ley, el reglamento de la misma y demás disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2014*
-
 ###### ARTICULO 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MARZO DE 2014*
 
 El Consejo celebrará sesiones ordinarias por lo menos una vez cada tres meses, sin perjuicio de celebrar, en cualquier tiempo, las sesiones extraordinarias que sean necesarias para el eficaz desempeño de la Comisión.
 
@@ -662,9 +662,9 @@ APARTADO PRIMERO
 
 DESIGNACIÓN
 
-*REFORMADO, P.O. 30 DE MAYO DE 2024*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2024*
 
 El Presidente de la Comisión, designará a la persona titular de la Secretaría Ejecutiva y a la persona titular de la Visitaduría General, quienes deberán reunir los requisitos señalados por esta ley; la remuneración económica por el ejercicio de su cargo no podrá ser menor al que percibe un Juez de Primera Instancia, así como el pago de viáticos, alimentos y hospedaje, según sean necesarios en el desempeño de sus funciones.
 
@@ -750,9 +750,9 @@ II. Atender, recibir, tramitar y realizar el proyecto de resolución de las quej
 
 La Visitaduría General tendrá su sede en la ciudad de Tepic, Nayarit.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2011*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2011*
 
 El Visitador General deberá reunir los mismos requisitos que se exigen para ser Presidente de la Comisión, a excepción de la edad, la cual deberá ser de 25 años cumplidos al día de la designación.
 
@@ -916,9 +916,9 @@ APARTADO SEGUNDO
 
 LA COORDINACIÓN DE ARCHIVOS
 
-*ADICIONADO, P.O. 2 DE MAYO DE 2023*
-
 ###### ARTÍCULO 61 Bis.
+
+*ADICIONADO, P.O. 2 DE MAYO DE 2023*
 
 La Comisión contará con una Coordinación de Archivos. Al frente de ella habrá un Director o Directora General que estará bajo el mando directo del Presidente y contará con las siguientes áreas:
 
@@ -932,9 +932,9 @@ IV. Archivo Histórico.
 
 Las atribuciones y facultades de cada una de las áreas anteriormente referidas, serán las que establezca el Reglamento Interior de la Comisión.
 
-*ADICIONADO, P.O. 2 DE MAYO DE 2023*
-
 ###### ARTÍCULO 61 Ter.
+
+*ADICIONADO, P.O. 2 DE MAYO DE 2023*
 
 La Coordinación de Archivos tendrá las siguientes funciones:
 
@@ -972,13 +972,13 @@ La Comisión contará con las unidades administrativas que sean necesarias para 
 
 Las unidades administrativas ejercerán las funciones que determinen el reglamento respectivo u otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ##### SECCIÓN QUINTA · DEL ÓRGANO INTERNO DE CONTROL
 
 *ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 ###### ARTÍCULO 62 Bis.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 La Comisión contará con un Órgano Interno de Control a cargo de promover, evaluar y fortalecer el buen funcionamiento del control interno, así como la investigación, substanciación y calificación de las faltas administrativas de su competencia.
 
@@ -1010,9 +1010,9 @@ VI.- No ser o haber sido dirigente de partido político nacional, estatal o muni
 
 VII.- No haber ejercido ministerio de algún culto religioso, en los tres años anteriores a su designación.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 62 Ter.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Además de las atribuciones señaladas con anterioridad, el Órgano Interno de Control será competente para:
 
@@ -1022,9 +1022,9 @@ II. Revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públ
 
 III. Presentar denuncias por hechos que las leyes señalen como delitos de corrupción ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 62 Quater.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Para prevenir la comisión de faltas administrativas y hechos de corrupción, el Órgano Interno de Control, realizará las siguientes acciones:
 
@@ -1042,21 +1042,21 @@ VI. Recibir y resguardar las declaraciones patrimoniales que deban presentar los
 
 VII. Las demás que establezcan las leyes de la materia y los lineamientos emitidos por el Sistema Local Anticorrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 62 Quinquies.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 El Órgano Interno de Control deberá valorar las recomendaciones que haga el Comité Coordinador del Sistema Local Anticorrupción a las autoridades, con el objeto de adoptar las medidas necesarias para el fortalecimiento institucional en su desempeño y control interno y con ello la prevención de faltas administrativas y hechos de corrupción. Asimismo, deberá informar a dicho Comité de la atención que se dé a éstas y, en su caso, sus avances y resultados.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 62 Sexies.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Los servidores públicos adscritos al Órgano Interno de Control y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### ARTÍCULO 62 Septies.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Los órganos, áreas ejecutivas y servidores públicos de la Comisión estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones legales.
 
@@ -1132,9 +1132,9 @@ La queja podrá presentarse solamente dentro del plazo de un año contado a part
 
 Tratándose de los casos que importen peligro de privación de la vida, ataques a la libertad personal fuera de procedimiento judicial, deportación o destierro, o alguno de los actos prohibidos por el artículo 22 de la Constitución General de la República, la queja podrá presentarse en cualquier tiempo.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 La queja deberá presentarse de manera física, en forma verbal o escrita, o por medios electrónicos, sin que sea necesaria la formalidad en el mismo.
 
@@ -1352,9 +1352,9 @@ El proyecto de recomendación será presentado al Visitador General para que és
 
 En caso de que se compruebe que las autoridades y/o servidores públicos no hayan cometido las violaciones de Derechos Humanos que se les hubiesen señalado, el visitador formulará el proyecto del acuerdo de no responsabilidad, mismo que turnará al Presidente.
 
-*REFORMADO, P.O. 4 DE ABRIL DE 2015*
-
 ###### ARTÍCULO 107.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2015*
 
 Una vez notificada la recomendación, la autoridad o el servidor público de que se trate, informará dentro de los diez días hábiles siguientes a su notificación, si acepta dicha recomendación. En otros diez días hábiles adicionales, entregará en su caso, las pruebas correspondientes de que ha cumplido con los puntos señalados en ella. Dicho plazo podrá ser ampliado por diez días hábiles más cuando la naturaleza de la recomendación así lo amerite. La Comisión determinará si se han satisfecho los extremos de la resolución no jurisdiccional por la autoridad.
 
@@ -1412,9 +1412,9 @@ o por la inacción de la Comisión Municipal de Derechos Humanos del Municipio q
 
 En caso de que el Organismo Municipal, acredite estar dando seguimiento adecuado a la queja o denuncia, el recurso de queja deberá ser desestimado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 El recurso de Queja deberá presentarse directamente ante la Comisión por escrito, de manera electrónica o en casos urgentes en forma oral; en este supuesto, la instancia deberá ratificarse dentro de los tres días siguientes por el interesado.
 

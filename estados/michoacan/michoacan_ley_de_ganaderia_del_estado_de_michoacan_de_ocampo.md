@@ -90,9 +90,9 @@ V. Las aguas existentes en la jurisdicción del Estado, utilizables para abrevad
 
 #### CAPÍTULO II · DE LOS TÉRMINOS EMPLEADOS EN LA LEY
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Para los efectos de esta Ley se entiende por:
 
@@ -186,9 +186,9 @@ II. La Secretaría de Seguridad Pública; y,
 
 III. La Policía Municipal.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Son organismos coadyuvantes en el desarrollo pecuario, las siguientes emanadas de sus respectivos ordenamientos legales:
 
@@ -244,9 +244,9 @@ XIV. Implementar programas de inspección de ganado en tránsito, para control d
 
 XV. Las demás que le otorguen la presente Ley y otros ordenamientos jurídicos estatales y federales que concurren en la regulación de las actividades pecuarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 Son atribuciones de la Secretaría de Desarrollo Rural y Agroalimentario, las siguientes:
 
@@ -328,9 +328,9 @@ XXX. Proponer al Titular del Poder Ejecutivo del Estado, que en el Presupuesto a
 
 XXXI. Las demás que definan la presente Ley, su Reglamento y convenios que celebre el Titular del Poder Ejecutivo.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 10 BIS.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Son atribuciones de los Ayuntamientos:
 
@@ -480,9 +480,9 @@ Las uniones y asociaciones ganaderas deberán registrarse en la Secretaría, de 
 
 #### CAPÍTULO I · DE LA PROPIEDAD
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Es obligatorio para los propietarios de ganado el marcar e identificar sus animales para acreditar su propiedad en los términos que señale la presente Ley, con los medios siguientes:
 
@@ -502,9 +502,9 @@ Los criadores deberán identificar el ganado en el lugar de origen, dentro de lo
 
 No deberán registrar fierro de herrar los engordadores, acopiadores e introductores de ganado, quienes manejaran su actividad comercial con las disposiciones de esta Ley y las normas fiscales correspondientes.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25 BIS.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 La propiedad del ganado se acredita con:
 
@@ -516,29 +516,29 @@ III. Con factura electrónica o comprobante fiscal digital, del ganado adquirido
 
 La patente de ganadería, es para uso exclusivo de su propietario, contendrá los datos del propietario, de las características de identificación del ganado, de la unidad de producción y del inventario del ganado, tendrá una vigencia de cinco años, se refrendará y actualizará el inventario ganadero cada año en los meses de enero y febrero, en la Presidencia Municipal y en la Asociación Ganadera Local.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25 TER.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El ganadero podrá designar a quien deba sucederle en sus derechos sobre el título de propiedad de la patente, para lo cual bastará que formule una lista de sucesión en la que consten los nombres de las personas y el orden de preferencia conforme al cual deba hacerse la adjudicación de los derechos de la patente a su fallecimiento, lo que podrá ser modificado o revocado por el propio titular de los derechos.
 
 El beneficiario de los derechos de propiedad del registro, para realizar el trámite de cambio de propietario, deberá presentar la patente o una constancia del registro expedida por la organización ganadera a que esté afiliado, acta de defunción del titular de los derechos e identificación oficial. Realizar el procedimiento de dar de baja el registro anterior y solicitar su alta cumpliendo con los requisitos que establece la Ley.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25 QUÁTER.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Los cambios de titular del registro de la propiedad ganadera por fallecimiento, cuando previamente no se haya hecho la designación de sucesor, se harán conforme al derecho común.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25 QUINQUIES.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 La cesión de derechos del título de la propiedad ganadera, deberá realizarla el titular con documento que haga constar su voluntad, con firma original del otorgante, asentando el número de patente y la cantidad de animales a la fecha de la cesión, lo que será ratificado por la autoridad municipal de la localidad.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 25 SEXIES.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Será causa de cancelación del registro de la propiedad ganadera y la patente, por cesión de derechos, fallecimiento del titular, la extinción o venta total del ganado, por no refrendar o renovar la patente dentro de los dos años consecutivos al vencimiento de la misma, por contravenir esta Ley.
 
@@ -550,9 +550,9 @@ Las crías de animales pertenecen al dueño de la madre y no al del padre, salvo
 
 La propiedad de las crías de los animales sin marca que se encuentren en terreno de dominio particular, se definirá de acuerdo con lo dispuesto en el Código Civil, salvo el caso de que no hayan pasado dos años desde que el dueño del terreno empezó a tener cría de la especie de que se trata. En este último caso los animales se considerarán mostrencos.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 La propiedad del ganado se transferirá por los medios que establece el derecho común y en la factura electrónica o comprobante fiscal digital que haga constar la operación, se hará una reseña pormenorizada de los animales que se enajenen, así como de las marcas de fuego, las señales de sangre, los tatuajes e identificadores del SINIIGA, debiendo cumplir con los requisitos que señala el Código Fiscal de la Federación.
 
@@ -588,9 +588,9 @@ La Secretaría establecerá el registro estatal de la propiedad ganadera, el cua
 
 Es obligatorio para los propietarios de ganado mayor usar fierro y sólo podrá tener un título de marca de herrar, señal de sangre o tatuaje y arete oficial.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
 
 Los fierros, marcas, tatuajes, aretes y señales de sangre se deberán inscribir en el Registro Estatal de la Propiedad Ganadera y en la Presidencia Municipal del lugar en que se encuentren los semovientes antes de ponerse en uso y trasladarse o cancelarse, cuando se transmita totalmente la propiedad de un negocio o se extinga éste, así como las patentes respectivas, mismas que se revalidarán en los años terminados en cero y cinco ante la Presidencia Municipal que corresponda.
 
@@ -598,9 +598,9 @@ Las figuras de fuego, los tatuajes, los aretes y las señales de sangre deberán
 
 El Registro Estatal de la Propiedad Ganadera será implementado en todo el Estado de Michoacán y estará a cargo de la Secretaría de Desarrollo Rural del Estado, el cual tendrá como finalidad el llevar acabo el registro de los fierros, marcas, tatuajes, aretes y señales de sangre, así como de la diversa información que esté ligada a la actividad pecuaria en el Estado de Michoacán.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
 
 El registro de fierros, marcas, tatuajes, aretes y señales de sangre se deberá inscribir en el Registro Estatal de la Propiedad Ganadera de la Secretaría, la cual expedirá, revalidará y cancelará el certificado correspondiente, previa solicitud del interesado o de su representante legal según sea el caso.
 
@@ -614,9 +614,9 @@ El fierro, marca, tatuaje, arete y señal de sangre que no se encuentren registr
 
 En la cabecera del Munipio (sic) habrá un fierro de venta oficial registrado, con el que se marcarán los animales que se hayan demostrado como mostrencos, vendidos en subasta pública por la autoridad municipal del lugar, debiendo estar presente el inspector de ganadería y de ser posible un representante de la Asociación Ganadera Local.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
 
 Las figuras a fuego y señales de sangre no inscritas, en el Registro Estatal de la Propiedad Ganadera de la Secretaría y/o en los municipios correspondientes carecerán de valor legal; así mismo cuando algún animal ostente figuras o señales registradas juntamente con otras no registradas, se considerará dueño de él a la persona que exhiba la documentación de propiedad y de registro, que cumplan con los requisitos legales correspondientes.
 
@@ -704,9 +704,9 @@ Sin demérito de las disposiciones sanitarias y fiscales aplicables, el funciona
 
 Se deberá cumplir con lo estipulado en la NOM-008-1994, especificaciones zoosanitarias para la construcción y equipamiento para el sacrificio de animales y los dedicados a la industrialización de productos cárnicos, así como también reunir los requisitos que señala la Ley de Salud del Estado de Michoacán.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 En todo rastro habrá un administrador o encargado, que será nombrado por la autoridad municipal de la jurisdicción, de la terna propuesta por la Asociación Ganadera Local respectiva, si la autoridad no considera adecuadas para el cargo a las personas propuestas, lo hará del conocimiento de la organización para que se presente otra terna.
 
@@ -716,9 +716,9 @@ En las poblaciones donde no se cuente con un rastro, la autoridad municipal habi
 
 Para ser administrador o encargado de un rastro, es necesario que se reúnan los requisitos que determine la Secretaría.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
 
 Los administradores o encargados de los rastros serán personalmente responsables de la legalidad con la que se realicen los sacrificios que efectúen a los animales en los establecimientos a su cargo y de que previamente se hayan cubierto los impuestos respectivos, estando obligados a inscribir en el Registro Estatal de la Propiedad Ganadera, el número de orden, fecha, la entrada de los animales al rastro, el nombre del introductor, el del lugar de procedencia, la especie, edad, clase, color y marcas de los animales, el número y fecha de la guía de tránsito y el nombre del inspector de ganadería que lo expidió; también se anotará los nombres del vendedor y del comprador, así como la fecha del sacrificio y el impuesto que se pagó.
 
@@ -728,9 +728,9 @@ Si por omisión, contravención o alteración de los requisitos anteriores, se s
 
 Las instalaciones y los registros de los rastros podrán ser revisados en cualquier tiempo por los inspectores de ganadería, por los representantes de los organismos ganaderos del Estado y por las autoridades de salud correspondientes, pudiendo hacer cualquiera de ellos las gestiones que procedan para remediar las irregularidades que perciban o denunciar el hecho para su corrección y sanción.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2010*
 
 Los administradores o encargados de rastros reportarán cada mes a la Secretaría, y al Registro Estatal de la Propiedad Ganadera en coordinación con la autoridad municipal correspondiente y la Asociación Ganadera Local respectiva, el movimiento de ganado y sacrificios registrados, con expresión de los datos del registro y los impuestos pagados.
 
@@ -1066,33 +1066,33 @@ La movilización de las especies pecuarias, sus productos y subproductos, que se
 
 La movilización de las especies pecuarias, sus productos y subproductos deberá ampararse con la guía de tránsito del Estado, y el certificado zoosanitario, que expedirá la Secretaría y los centros expedidores autorizados por la autoridad competente, y en su caso, con la constancia de baño garrapaticida, lo que se verificará mediante su inspección. De igual manera se hace obligatorio el uso del arete del Sistema de Identificación Nacional Ganadero (SINIGA) para el traslado de especies pecuarias en el Estado de Michoacán de Ocampo.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 116 BIS.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El identificador del ganado y la clave de la unidad de producción pecuaria UPP, del sistema nacional de identificación del ganado SINIIGA, en las guías de tránsito, será la base metodológica del control de movilización del ganado, la rastreabilidad y trazabilidad, para la preservación y mejoramiento del estatus zoosanitario, prevención de epizootias, combatir el abigeato y la integración de un banco de datos que permita control estadístico, para la programación y evaluación del sector pecuario.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 116 TER.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 La Secretaría en coordinación con las autoridades municipales y las organizaciones ganaderas, implementarán un programa de control y vigilancia de la movilización de ganado a nivel estatal, en carreteras, caminos, puntos de revisión, en casetas, volantas, rastros y demás lugares en donde se críe, engorde, acopie, sacrifique o beneficie el ganado.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 116 QUÁTER.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Se deberá revisar el ganado verificando que esté debidamente herrado y aretado con identificadores del SINIIGA, así como la documentación que acredite la propiedad y la autorización de movilización de origen; aquellos que carezcan de identificador o no cumplan con las normas de esta Ley, deberán ser retenidos hasta que se acredite la procedencia, la propiedad y el estado zoosanitario.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 116 QUINQUIES.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 Se restringirá la movilización del ganado bovino, provenientes de otras entidades y en las diferentes regiones del Estado, para cuidar la conservación del estatus zoosanitario y su posicionamiento como zonas libres de enfermedades, lo que permite la comercialización y movilización hacia otros Estados o el extranjero.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 116 SEXIES.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El Ejecutivo del Estado, en el presupuesto anual de egresos del Estado deberá destinar recursos suficientes para cubrir gastos de implementación, administración y operación del programa de control de movilización pecuaria y combate del delito de abigeato en el Estado.
 

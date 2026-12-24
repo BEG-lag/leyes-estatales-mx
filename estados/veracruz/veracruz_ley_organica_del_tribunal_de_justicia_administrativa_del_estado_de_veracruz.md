@@ -201,9 +201,9 @@ XIV. Haber sido Agente del Ministerio Público o Fiscal, asesor jurídico, perit
 
 #### CAPÍTULO I · De la Estructura
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El Tribunal, tendrá su residencia en municipio de Xalapa-Enríquez, Veracruz de Ignacio de la Llave; ejercerá su jurisdicción en todo el Estado en los términos de esta ley, y se integrará por los siguientes órganos jurisdiccionales y Unidades Administrativas:
 
@@ -235,9 +235,9 @@ VI. La Unidad de Género; y
 
 VII. El Órgano Interno de Control
 
-*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 9.
+
+*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 El Tribunal se compondrá por seis magistraturas, cuyo período de encargo será de diez años y solo serán removidos de conformidad con lo dispuesto por la Constitución del Estado y la Ley Las ausencias temporales de los magistrados hasta por treinta días o por incapacidad médica serán suplidas por el secretario de acuerdos de la Sala correspondiente. Si las faltas de los magistrados son definitivas, se aplicará lo dispuesto en este artículo entre tanto se hace la designación del nuevo magistrado; se considera que la falta de un magistrado es definitiva, cuando ocurre por fallecimiento o se prolonga por más de seis meses sin causa justificada.
 
@@ -245,9 +245,9 @@ El presidente del Tribunal será suplido, en sus faltas temporales que no exceda
 
 #### CAPÍTULO II · Del Pleno del Tribunal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 10.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El Pleno es la máxima autoridad administrativa del Tribunal, se forma con las tres magistraturas que integran la Sala Superior y las tres magistraturas de las Salas Regionales Unitarias, siendo necesaria la presencia de la mayoría para sesionar válidamente.
 
@@ -337,21 +337,21 @@ Para el cumplimiento de sus funciones, contará con el personal que designe de a
 
 #### CAPÍTULO III · De la Sala Superior
 
-*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 La Sala Superior se integrará por tres magistraturas designadas por el Pleno una de las cuales ocupará la Presidencia, conocerá y resolverá asuntos competencia del Tribunal que por razón de grado dispone esta Ley y el Reglamento Interior del Tribunal en segunda instancia.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Contará con un Secretario General, actuarios, oficiales jurisdiccionales, así como el demás personal técnico y administrativo que le sea asignado por el Pleno para su adecuado funcionamiento.
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Cada magistratura integrará una Ponencia que se identificará por número romano progresivo, que conocerá de asuntos que por razón de turno o materia les sean remitidos por el Secretario General a instrucciones del Presidente, a excepción de la última que conocerá de la materia de responsabilidades administrativas en carácter de sección especializada.
 
@@ -407,9 +407,9 @@ XIV. Ordenar la depuración y baja de los expedientes definitivamente concluidos
 
 XV. Las señaladas en la Constitución del Estado y las demás leyes como de su competencia.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Las sesiones de la Sala Superior del Tribunal se realizarán a convocatoria del Presidente del Tribunal, de manera presencial o virtual.
 
@@ -421,9 +421,9 @@ Las deliberaciones y discusiones de los asuntos jurisdiccionales a resolverse, d
 
 La ausencia del presidente del Tribunal será suplida por un magistrado designado por el mismo, en términos de Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 La Sala Superior sesionará con la presencia de todos sus integrantes. Las personas titulares de las magistraturas de la Sala Superior están obligadas a concurrir por sí a las sesiones que sean convocadas por el Presidente del Tribunal, salvo casos de ausencia justificada en los que serán suplidos en términos de ley.
 
@@ -455,9 +455,9 @@ Cuando la sesión no se pueda llevar a cabo por causas de fuerza mayor o de no s
 
 Cuando un proyecto de sentencia no alcance la mayoría y el relator se sostenga en su proyecto, quedará asentado en acta y se turnará de nueva cuenta el expediente al magistrado que designe el presidente para la formulación de otro proyecto, adoptando la postura mayoritaria. En caso de conformidad de la mayoría de los magistrados o de la aceptación de las observaciones hechas al proyecto por parte del magistrado relator, se procederá al engrose de la sentencia.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 19.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Para el despacho de los asuntos que se tratarán en las sesiones de la Sala Superior, corresponde al Secretario General publicar en estrados, la relación de expedientes con proyecto de resolución, enlistados para discusión y en su caso aprobación, dentro del orden del día de la sesión correspondiente.
 
@@ -469,9 +469,9 @@ El orden de las sesiones de la Sala Superior, las discusiones y votaciones se ll
 
 #### CAPÍTULO IV · Del Presidente del Tribunal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 20.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El Presidente del Tribunal en funciones convocará a los integrantes del Pleno, en la sesión ordinaria previa a concluir el cargo o en una extraordinaria a celebrarse a más tardar el último día de su gestión, a la elección de Presidente para el siguiente periodo.
 
@@ -483,9 +483,9 @@ El Presidente del Tribunal será electo entre los integrantes de la Sala Superio
 
 Una vez iniciado el desarrollo de la elección en la correspondiente sesión no se suspenderá hasta resolver en los términos del presente artículo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 21.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 En caso de falta definitiva del Presidente, el Pleno a convocatoria de tres de sus integrantes, designará en términos de los párrafos segundo y tercero del artículo anterior al Magistrado que lo sustituya con tal carácter para concluir dicho período. El electo de inmediato procederá en la forma descrita en el párrafo primero del artículo 33 de esta Ley.
 
@@ -599,9 +599,9 @@ XXVIII. Derogada.
 
 #### CAPÍTULO V · De las Salas del Tribunal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Las Salas Regionales Unitarias conocerán de asuntos, actos u omisiones de su competencia que, por razón de territorio, dicten, ordenen, ejecuten o traten de ejecutar autoridades o particulares con sede en su jurisdicción; así como de aquellos donde el actor o demandante tuviere su domicilio dentro de dicha jurisdicción, excepto cuando se trate de actos de autoridades municipales o entidades paramunicipales. Lo anterior a elección de la parte actora.
 
@@ -609,9 +609,9 @@ Las Salas Regionales Unitarias conocerán de asuntos, actos u omisiones de su co
 
 Las Salas Regionales Unitarias serán integradas por una magistratura y contarán, respectivamente, con una Secretaría de Acuerdos, Secretarias de Estudio y Cuenta, actuarías, oficiales jurisdiccionales y el personal administrativo que requieran para su efectivo funcionamiento, nombrados conforme a lo señalado por esta Ley y de acuerdo a la disponibilidad presupuestal.
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Las Salas Regionales Unitarias ejercerán su jurisdicción de la manera siguiente:
 
@@ -629,9 +629,9 @@ Cosamaloapan, Carlos A. Carrillo, Acula, Amatitlán, Chacaltianguis, Ixmatlahuac
 
 Las actuaciones jurisdiccionales que a cada una de estas corresponda, se desahogarán en el local de su residencia, excepto las que de conformidad con esta Ley y el Código de Procedimientos Administrativos deban celebrarse en diverso lugar. El dictado y autorización de acuerdos, resoluciones interlocutorias, sentencias y demás actuaciones, invariablemente se realizarán en el recinto arriba descrito.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 24.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Las Salas Regionales Unitarias conocerán de aquellos actos de autoridad, que se promuevan contra las resoluciones definitivas, actos administrativos, procedimientos y omisiones que se indican a continuación:
 
@@ -673,9 +673,9 @@ Fincará a los responsables el pago de las cantidades por concepto de responsabi
 
 De las Unidades Administrativas del Tribunal De la Dirección de Administración del Tribunal
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 25.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 La Dirección de Administración es la Unidad Administrativa del Tribunal que tiene a su cargo la administración, vigilancia, disciplina y la carrera profesional de justicia administrativa; contará con autonomía técnica y de gestión para el adecuado cumplimiento de sus funciones. Se integra por un director y las áreas administrativas señaladas en el Reglamento Interior conforme a la disponibilidad presupuestal.
 
@@ -745,9 +745,9 @@ XXIX. Resolver los demás asuntos que señalen las disposiciones aplicables y qu
 
 De la Dirección de Capacitación y Vinculación Institucional
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 La Dirección de Capacitación y Vinculación Institucional, es la Unidad Administrativa del Tribunal, que tiene a su cargo el desarrollo de las capacidades del personal, a través de esquemas de capacitación institucional para la profesionalización del servicio público. Se integra por un director y las áreas administrativas señaladas en el Reglamento Interior conforme a la disponibilidad presupuestal.
 
@@ -773,9 +773,9 @@ VIII. Las demás que determinen las disposiciones legales aplicables, el Pleno d
 
 De la Dirección de Comunicación Social
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26 Bis.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 La Dirección de Comunicación Social es la Unidad Administrativa del Tribunal que tiene a su cargo la difusión informativa, publicitaria y promocional de las actividades, obras y servicios del Tribunal, a través de los medios de comunicación propios o externos. Se integra por un director y funciona conforme a lo establecido en el Reglamento Interior.
 
@@ -803,9 +803,9 @@ IX. Las demás que determinen las disposiciones legales aplicables, el Pleno del
 
 De la Dirección de Asuntos Jurídicos
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26 Ter.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 La Dirección de Asuntos Jurídicos es la encargada de la asesoría, consultoría y defensa del Tribunal. Se integra por un director y las áreas administrativas señaladas en el Reglamento Interior conforme a la disponibilidad presupuestal.
 
@@ -847,9 +847,9 @@ XII. Las demás que determinen las disposiciones legales aplicables, el Pleno de
 
 De la Unidad de Transparencia
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26 Quáter.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 La Unidad de Transparencia es la encargada de cumplir con las políticas en materia de transparencia, rendición de cuentas, acceso a la información, seguridad y protección de datos personales. Se integra por un titular y las áreas administrativas señaladas en el Reglamento Interior conforme a la disponibilidad presupuestal.
 
@@ -889,9 +889,9 @@ XV. Las demás que expresamente le atribuyan las leyes, el Reglamento y demás d
 
 De la Unidad de Género
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26 Quinquies.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 La Unidad de Género es la encargada diseñar, aplicar y evaluar las actividades para promover, proteger y lograr la igualdad entre mujeres y hombres; así como la incorporación de la perspectiva de género en las políticas, lineamientos, estrategias y proyectos en el ejercicio de la labor del Tribunal. Se integra por un titular y las áreas administrativas señaladas en el Reglamento Interior conforme a la disponibilidad presupuestal.
 
@@ -913,9 +913,9 @@ VI. Las demás que determinen las disposiciones legales aplicables, el Pleno del
 
 Del Órgano Interno de Control
 
-*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 26 Sexies.
+
+*ADICIONADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 El Órgano Interno de Control es una Unidad Administrativa del Tribunal que, sin adscripción, ejerce sus funciones con autonomía técnica y de gestión, dotado de recursos suficientes y necesarios, los cuales se encontrarán etiquetados dentro del presupuesto del Tribunal.
 
@@ -1045,9 +1045,9 @@ También estarán impedidos para litigar durante el tiempo que dure su encargo, 
 
 #### CAPÍTULO II · De los Magistrados
 
-*REFORMADO, P´RIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 29.
+
+*REFORMADO, P´RIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 Son requisitos para ser Magistrado, indispensables:
 
@@ -1105,9 +1105,9 @@ II. Cumplir setenta años de edad.
 
 Con tres meses de anticipación a la conclusión del período para el que hayan sido nombrados los magistrados, el director de Administración se lo hará saber al presidente del Tribunal, quien notificará esa circunstancia al titular del Poder Ejecutivo Estatal para proponer al Congreso del Estado la designación de los nuevos magistrados.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 33.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 En caso de ausencias definitivas de los Magistrados, el Secretario General o los Secretarios de Acuerdos, según corresponda el caso, informarán al Presidente del Tribunal, quien deberá comunicar ello de forma inmediata al Gobernador del Estado para que se proceda en los términos previstos por la Constitución del Estado.
 
@@ -1125,9 +1125,9 @@ El Reglamento Interior del Tribunal establecerá las normas para el turno y reas
 
 De los magistrados de las Salas Regionales Unitarias
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 34.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Los magistrados de las Salas Regionales Unitarias tendrán las siguientes atribuciones, en términos de los artículos 23 y 24 de esta Ley, el Código de Procedimientos Administrativos, así como demás leyes aplicables:
 
@@ -1225,9 +1225,9 @@ XXX. Las demás que les correspondan conforme a esta Ley, la Ley General, la Ley
 
 Del secretario General, Secretarios de Acuerdos y Secretarios de Estudio y Cuenta
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Para ser Secretario General, Secretarios de Acuerdos, así como Secretarios de Estudio y Cuenta se requiere:
 
@@ -1251,9 +1251,9 @@ Los oficiales Jurisdiccionales deberán ser mexicanos, mayores de dieciocho año
 
 Del Secretario General
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Corresponde al Secretario General:
 
@@ -1295,9 +1295,9 @@ XVI. Llevar el correcto registro de la firma electrónica y de las cédulas prof
 
 XVII. Las que señale el presidente del Tribunal, el Pleno, la Sala Superior y las disposiciones jurídicas aplicables.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Las faltas temporales del Secretario General serán suplidas por el servidor público que al efecto designe el Pleno.
 
@@ -1307,9 +1307,9 @@ Las faltas temporales del Secretario General serán suplidas por el servidor pú
 
 De los Secretarios de Acuerdos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 38.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Corresponde a los Secretarios de Acuerdos:
 
@@ -1353,17 +1353,17 @@ XI. Supervisar la correcta operación y funcionamiento de la oficialía de parte
 
 XII. Las que le encomienden el Magistrado de la Sala Regional Unitaria a la que estén adscritos y las demás disposiciones legales aplicables.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Las faltas temporales de los Secretarios de Acuerdos serán suplidas por el Secretario de Estudio y Cuenta adscrito a la respectiva Sala Regional Unitaria que el Magistrado designe, o cuando ello no sea posible por la persona que designe el Magistrado.
 
 ##### Sección Tercera · De los Secretarios de Estudio y Cuenta
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Corresponde a los Secretarios de Estudio y Cuenta:
 
@@ -1421,9 +1421,9 @@ V. Llevar el control y estadística de las notificaciones practicadas, informán
 
 VI. Las demás que le encomiende el titular del órgano jurisdiccional o administrativo al que se encuentre adscrito y las demás disposiciones legales aplicables.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Las faltas temporales del actuario serán suplidas por la persona que designe el titular del órgano jurisdiccional o administrativo al que se encuentre adscrito.
 
@@ -1435,35 +1435,35 @@ El Tribunal contará con un padrón de registro de peritos que auxiliarán con e
 
 Para la integración del registro y permanencia en el mismo, así como para contratación y pago de los honorarios de los peritos, se estará a los lineamientos que señale el Reglamento Interior del Tribunal.
 
-*DEROGADO, G.O. 20 DE DICIEMBRE 2022*
-
 #### CAPÍTULO VI · Se deroga
 
 *DEROGADO, G.O. 20 DE DICIEMBRE 2022*
 
 ###### Artículo 44.
 
-Se deroga
-
 *DEROGADO, G.O. 20 DE DICIEMBRE 2022*
+
+Se deroga
 
 ###### Artículo 44 Bis.
 
-Se deroga.
-
 *DEROGADO, G.O. 20 DE DICIEMBRE 2022*
+
+Se deroga.
 
 ###### Artículo 45.
 
-Se deroga
-
 *DEROGADO, G.O. 20 DE DICIEMBRE 2022*
+
+Se deroga
 
 #### CAPÍTULO VII · Se deroga.
 
 *DEROGADO, G.O. 20 DE DICIEMBRE 2022*
 
 ###### Artículo 46.
+
+*DEROGADO, G.O. 20 DE DICIEMBRE 2022*
 
 Se deroga.
 
@@ -1473,15 +1473,15 @@ Se deroga.
 
 El Tribunal contará con un sistema de carrera profesional de justicia administrativa, basado en los principios de honestidad, eficiencia, capacidad y experiencia, el cual comprenderá a los servidores públicos a que se refiere el artículo 27 inciso A) fracciones III, IV, V y VI de esta Ley. El sistema abarcará las fases de ingreso, promoción, permanencia y retiro de dichos servidores públicos, de manera que se procure la excelencia por medio de concursos y evaluaciones periódicas, de acuerdo con los procedimientos y criterios establecidos en el Estatuto correspondiente.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 20 DE DICIEMBRE DE 2022*
-
 ### TÍTULO CUARTO · DE LAS SESIONES DEL PLENO Y SALA SUPERIOR
+
+*REFORMADA SU DENOMINACIÓN; G.O. 20 DE DICIEMBRE DE 2022*
 
 #### CAPÍTULO ÚNICO · Disposiciones Comunes
 
-*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 48.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
 
 Las sesiones del Pleno y Sala Superior se realizarán en el lugar de su residencia.
 
@@ -1493,9 +1493,9 @@ En ella intervendrán el Presidente y Secretario General, así como los magistra
 
 Serán dirigidas por el Presidente conforme al orden día correspondiente, pudiendo intervenir con voz y voto los magistrados que en cada caso corresponda así como el Secretario General, correspondiendo a este último verificar el quórum legal así como declarar el inicio de la sesión y dar fe y constancia de lo actuado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 49.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
 
 Las sesiones del Pleno y de la Sala Superior se realizarán a convocatoria del presidente del Tribunal.
 
@@ -1511,9 +1511,9 @@ Para las sesiones de la Sala Superior, en que deba de tratarse asuntos en que el
 
 Para la celebración de las sesiones, el orden del día deberá darse a conocer a los magistrados en un término de cuando menos veinticuatro horas previas a la misma, una vez que los asuntos a tratar ya se hubieren circulado debidamente y el cierre de instrucción conste en autos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O 20 DE DICIEMBRE DE 2022*
 
 En las sesiones públicas podrán estar presentes las personas interesadas y público en general.
 

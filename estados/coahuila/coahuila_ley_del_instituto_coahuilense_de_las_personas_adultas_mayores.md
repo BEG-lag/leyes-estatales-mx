@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025) (REFORMADO PRIMER PÁRRAFO, P.O.10 DE FEBRERO DE 2009*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025) (REFORMADO PRIMER PÁRRAFO, P.O.10 DE FEBRERO DE 2009*
 
 Se crea el Instituto Coahuilense de las Personas Adultas Mayores, como órgano desconcentrado del Sistema para el Desarrollo Integral de la Familia y Protección de Derechos del Estado de Coahuila de Zaragoza, con autonomía técnica y de gestión.
 
@@ -158,9 +158,9 @@ LI. El Instituto deberá realizar visitas de inspección y vigilancia a instituc
 
 LII. Las demás que le confiera esta Ley u otras disposiciones aplicables.
 
-*ADICIONADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 3° BIS.
+
+*ADICIONADO, P.O.29 DE AGOSTO DE 2025*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -174,9 +174,9 @@ IV. Junta de Gobierno del Sistema: La Junta de Gobierno del Sistema para el Desa
 
 V. Sistema: Sistema para el Desarrollo Integral de la Familia y Protección de Derechos del Estado de Coahuila de Zaragoza.
 
-*DEROGADO, P.O.29 DE AGOSTO DE 2025*
-
 #### CAPÍTULO SEGUNDO · EL PATRIMONIO DEL INSTITUTO
+
+*DEROGADO, P.O.29 DE AGOSTO DE 2025*
 
 ###### ARTÍCULO 4°.
 
@@ -190,37 +190,37 @@ V. Sistema: Sistema para el Desarrollo Integral de la Familia y Protección de D
 
 ##### SECCIÓN PRIMERA · BASES GENERALES
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 El Instituto estará a cargo de una Directora o Director, contará con las unidades administrativas que le sea autorizadas de conformidad con la disponibilidad presupuestaria y con un órgano de apoyo que se denominará Consejo Consultivo.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025) (REFORMADO, P.O.22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025) (REFORMADO, P.O.22 DE MARZO DE 2013*
 
 La persona Titular de la Dirección del Instituto será designada y removida por la persona que ocupe la Dirección General del Sistema, informando de ello a la Junta de Gobierno del Sistema.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.22 DE MARZO DE 2013*
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2025)
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Las atribuciones concedidas en esta u otras leyes, reglamentos o cualquier disposición administrativa al Instituto o a quien ocupe la Dirección de este, podrán ser ejercidas directamente por la persona que ocupe la Dirección General del Sistema.
 
-*REFORMADA SU DENOMINACIÓN, P.O.29 DE AGOSTO DE 2025*
-
 ##### SECCIÓN SEGUNDA · DE LA ORIENTACIÓN Y ASESORÍA QUE PRESTA EL INSTITUTO
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O.29 DE AGOSTO DE 2025*
 
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 El Instituto proporcionará orientación y asesoría gratuita a las y los usuarios, sobre los derechos para las personas adultas mayores, así como los procedimientos y órganos competentes ante los cuales acudir para hacerlos valer.
 
@@ -228,9 +228,9 @@ I. Orientación: Es el servicio que se proporciona a la persona usuaria para det
 
 II. Asesoría: Es el servicio personal directo que se otorga a la persona usuaria de forma escrita o verbal, cuando este expone un conflicto, a fin de determinar la acción que se pueda ejercitar.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Las funciones que realiza el Instituto son de interés público, por lo que en el desempeño de sus actividades podrá solicitar, con autorización de la persona que ocupe la Dirección General del Sistema, la asistencia y auxilio de las autoridades federales, estatales y municipales.
 
@@ -246,21 +246,21 @@ Las funciones que realiza el Instituto son de interés público, por lo que en e
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2025)
 
-*REFORMADA SU DENOMINACIÓN, P.O.29 DE AGOSTO DE 2025*
-
 ##### SECCIÓN TERCERA · DE LA DIRECCIÓN DEL INSTITUTO COAHUILENSE DE LAS PERSONAS ADULTAS MAYORES
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O.29 DE AGOSTO DE 2025*
 
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Las atribuciones del Instituto previstas en esta Ley, podrán ser ejercidas directamente por la persona titular de la Dirección.
 
 La persona Titular de la Dirección del Instituto, así como su personal adscrito, percibirán los emolumentos que determine el presupuesto de egresos correspondiente.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Son facultades de la Dirección del Instituto:
 
@@ -298,9 +298,9 @@ El Consejo Consultivo será un órgano plural, de apoyo técnico, de asesoría y
 
 La Junta de Gobierno del Sistema, la Dirección General del Sistema, así como la Dirección del Instituto, deberán ponderar y, en su caso, aceptar las opiniones y recomendaciones emitidas por el Consejo Consultivo.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 El Consejo Consultivo se integrará por:
 
@@ -344,19 +344,19 @@ Todo conflicto de competencia será resuelto por la persona Titular del Ejecutiv
 
 La organización y el funcionamiento del Consejo Consultivo se definirán en el reglamento correspondiente.
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Para el efecto de establecer mecanismos de coordinación y sin perjuicio de las atribuciones que corresponden al Consejo Consultivo, a la Junta de Gobierno del Sistema, a la persona que ocupe la Dirección General del Sistema y a la Dirección del Instituto, podrán solicitar al Consejo Estatal de Atención al Envejecimiento o, en su caso, a los órganos a los que se encomienden funciones específicas de atención a las personas adultas mayores que, de acuerdo al ámbito de sus correspondientes competencias, les proporcionen las opiniones y recomendaciones que estimen necesarias.
 
-*DEROGADA, P.O.29 DE AGOSTO DE 2025*
-
 ##### SECCIÓN QUINTA · LA COMISARÍA
 
-*REFORMADO, P.O.22 DE MARZO DE 2013*
+*DEROGADA, P.O.29 DE AGOSTO DE 2025*
 
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O.22 DE MARZO DE 2013*
 
 (DEROGADO, P.O.29 DE AGOSTO DE 2025)
 
@@ -412,9 +412,9 @@ El Programa Estatal de las Personas Adultas Mayores deberá publicarse en el Per
 
 #### CAPÍTULO QUINTO · RELACIONES DE TRABAJO
 
-*REFORMADO, P.O.29 DE AGOSTO DE 2025*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O.29 DE AGOSTO DE 2025*
 
 Las relaciones laborales entre el Instituto y sus trabajadoras y trabajadores se regirán, por las normas en la materia, aplicables al Sistema.
 

@@ -17,9 +17,9 @@ congress_last_reform: '2006-09-02'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 1°.
+
+*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 La Ley es de orden público, de interés social, de observancia en todo el territorio del Estado, y tiene por objeto organizar los esfuerzos del Gobierno Estatal, para fomentar la lectura entre los colimenses y dotar al gobierno de los instrumentos normativos necesarios, para aprovechar las políticas federales en la materia y alentar la participación de los Gobiernos Municipales.
 
@@ -33,15 +33,15 @@ lll. Fomentar y apoyar el establecimiento y desarrollo de librerías, biblioteca
 
 IV. Hacer accesible el libro en igualdad de condiciones en todo el territorio estatal, para aumentar su disponibilidad y acercarlo al lector.
 
-*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 2°.
+
+*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El fomento a la lectura y el libro se establece en esta Ley en el marco de las garantías constitucionales de libertad de escribir, editar y publicar libros sobre cualquier materia, propiciando el acceso a la lectura y el libro en toda la población; ya que esta última es un elemento fundamental para el progreso individual y colectivo' y que el grado de desarrollo de una sociedad, puede medirse por el número y calidad de sus lectores, así como por la infraestructura que sostiene a la lectura.
 
-*REFORMADO DECRETO 447, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 3°.
+
+*REFORMADO DECRETO 447, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El Gobierno Estatal, a través de sus dependencias, mediante las disposiciones de esta Ley, tendrá las atribuciones siguientes:
 
@@ -81,9 +81,9 @@ XIV. Facilitar a la población interesada el acceso a los libros, participando a
 
 XV. Promover la creación de bibliotecas digitales en el Estado.
 
-*ADICIONADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 3° BlS.
+
+*ADICIONADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 Las Secretarías de Cultura y de Educación, son las instancias responsables de incentivar y promover la concurrencia, vinculación y congruencia de los programas y acciones de los distintos órdenes de gobierno, con base en los objetivos, estrategias y prioridades de la política estatal de fomento a la lectura y el libro.
 
@@ -91,21 +91,21 @@ Las Secretarías de Cultura y de Educación, son las instancias responsables de 
 
 Para el cumplimiento de estos objetivos, el Gobierno Estatal promoverá una adecuada coordinación de esfuerzos con las familias, las escuelas, las instituciones públicas y privadas de educación superior, las instituciones y organismos dedicados a la cultura, las organizaciones cívicas, las empresas privadas, los medios de comunicación y las distintas dependencias de gobierno, siempre dentro de sus atribuciones legales. Se promoverá, además, la participación de ciudadanos especialmente interesados en la promoción cultural y el fomento a la lectura.
 
-*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 5°.
+
+*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El Gobierno Estatal intervendrá activamente, de acuerdo a su ámbito de responsabilidad, en las políticas destinadas al fomento a Ia lectura y el libro, diseñadas y aplicadas por el Gobierno Federal.
 
-*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 6°.
+
+*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El Gobierno Estatal promoverá la activa participación de los Gobiernos Municipales en las tareas establecidas por esta Ley. De igual forma, estimulará en ellos la creación de comisiones municipales de fomento a la lectura y al libro, involucrándolas en el diseño y aplicación de estrategias estatales.
 
-*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 7°.
+
+*REFORMADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El Gobierno Estatal promoverá la participación de las escuelas públicas de todos los niveles establecidas en la entidad, así como de los colegios e instituciones educativas privadas, en la celebración de actividades relacionadas con el fomento a la lectura y al libro.
 
@@ -127,9 +127,9 @@ El Gobierno Estatal creará una Comisión con el fin de apoyarse en el diseño, 
 
 Se entenderá como Comisión a la Comisión Estatal para el Fomento a la Lectura y el Libro.
 
-*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 La Comisión estará integrada por el Gobernador del Estado, en calidad de Presidente, por los Secretarios de Cultura, en su calidad de Vicepresidente; de Educación y de Planeación y Finanzas, en su calidad de vocales, y por un Secretario Técnico designado por el Gobernador del Estado.
 
@@ -139,9 +139,9 @@ También serán integrantes los representantes de cultura de cada Gobierno Munic
 
 Los integrantes de la Comisión no percibirán remuneración alguna en el desempeño de su función.
 
-*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 La Comisión estará obligada a sesionar por lo menos dos veces al año. Una de esas sesiones será para dar a conocer las actividades previstas para el año en curso, de acuerdo al Programa de Fomento para la Lectura y el Libro, y la otra para analizar las actividades realizadas.
 
@@ -225,9 +225,9 @@ XXII. Participar en el diseño y creación de las Bibliotecas digitales en el Es
 
 XXIII. Las demás que le indique el Gobernador del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 El Gobierno del Estado, con la asesoría y participación de la Comisión, así como de las Secretarías de Cultura, de Educación y de Planeación y Finanzas, estimulará, de acuerdo a la disponibilidad que le permitan sus finanzas, las iniciativas individuales o colectivas de creación, edición, publicación y distribución de libros. Los estímulos podrán consistir en los siguientes:
 
@@ -269,9 +269,9 @@ Los integrantes de este equipo participarán en todas las actividades establecid
 
 El Gobierno estatal, con la participación de la Comisión, propondrá los estímulos necesarios para el buen desempeño de los promotores y coordinadores de salas de lectura, sujetándolos a los mecanismos de información y control que considere necesarios.
 
-*ADICIONADO DEC. 447, P.O. 23, 24 MARZO 2018*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO DEC. 447, P.O. 23, 24 MARZO 2018*
 
 El Gobierno del Estado, con la participación de la Comisión, fomentará la creación de Bibliotecas Digitales, en las cuales se pondere la publicación de obras de autores colimenses y de la región; garantizando el acceso a obras digitalizadas y fomentando, a su vez, la lectura en la entidad.
 
@@ -313,9 +313,9 @@ Estas previsiones deberán ser adoptadas por los Gobiernos Municipales en el ám
 
 La Secretaría de Cultura, por medio de la Dirección de Bibliotecas y con la participación de la Comisión, dispondrá las medidas necesarias para el pleno aprovechamiento del presupuesto destinado a las bibliotecas públicas, considerando su administración, equipamiento e infraestructura, así como la contratación y capacitación de su personal.
 
-*REFORMADO DEC. 447, P.O. 23, 24 MARZO 2018*
-
 ###### Artículo 30.
+
+*REFORMADO DEC. 447, P.O. 23, 24 MARZO 2018*
 
 La Secretaría de Cultura, por medio de las direcciones de Bibliotecas y de Ciencia y Tecnología, y con la participación de la Comisión, promoverá el aprovechamiento de los adelantos tecnológicos en materia de comunicaciones e informática, así como en programas computacionales destinados a la materia, para la creación e implementación de las bibliotecas digitales en el Estado. Para estos efectos, estará facultada para celebrar convenios con organismos públicos o privados, del país o del extranjero, que puedan participar en la consecución de estos objetivos.
 

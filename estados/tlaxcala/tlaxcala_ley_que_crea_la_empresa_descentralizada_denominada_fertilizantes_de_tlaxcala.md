@@ -205,9 +205,9 @@ b).- Especulación con los productos y su distribución.
 
 c).- Aplicación indebida de las utilidades de la Empresa.
 
-*ADICIONADO, P.O. 6 DE AGOSTO DE 1985*
-
 ###### ARTICULO 20.
+
+*ADICIONADO, P.O. 6 DE AGOSTO DE 1985*
 
 La Contraloría del Ejecutivo será el órgano de vigilancia e implantará las medidas administrativas y los sistemas efectivos de control de gestión y fiscalización; así mismo, ejercerá las demás facultades que le correspondan conforme a los ordenamientos legales aplicables.
 

@@ -215,9 +215,9 @@ Los miembros del Comité Coordinador podrán emitir voto particular de los asunt
 
 El Comité de Participación Ciudadana tiene como objetivo coadyuvar, en términos de esta Ley, al cumplimiento de los objetivos del Comité Coordinador, así como ser la instancia de vinculación con la ciudadanía, las organizaciones de la sociedad civil, colegios, barras de profesionistas e instituciones académicas relacionadas con las materias del Sistema Estatal.
 
-*REFORMADO P.O. 8690 “K” 17-DIC-2025*
-
 ###### Artículo 15.
+
+*REFORMADO P.O. 8690 “K” 17-DIC-2025*
 
 El Comité de Participación Ciudadana estará integrado por hasta cinco ciudadanos de probidad, reconocidos por su participación en asuntos de interés público, con sentido social, de corresponsabilidad y transparencia, o que se hayan destacado por su contribución a la rendición de cuentas o el combate a la corrupción.
 
@@ -261,9 +261,9 @@ El cargo como personas integrantes del Comité de Participación Ciudadana será
 
 En la conformación del Comité de Participación Ciudadana se procurará que prevalezca la equidad de género.
 
-*REFORMADO EN SU TOTALIDAD P.O. 8690 “K” 17-DIC-2025*
-
 ###### Artículo 17.
+
+*REFORMADO EN SU TOTALIDAD P.O. 8690 “K” 17-DIC-2025*
 
 La designación de las personas que integren el Comité de Participación Ciudadana se realizará mediante convocatoria pública emitida por la Comisión Ordinaria de Gobernación y Puntos Constitucionales del Congreso del Estado, garantizando los principios de legalidad, imparcialidad, transparencia, equidad de género y no discriminación.
 
@@ -389,9 +389,9 @@ El Comité de Participación Ciudadana podrá solicitar al Comité Coordinador l
 
 #### CAPÍTULO IV · DE LA SECRETARÍA TÉCNICA DEL SISTEMA ESTATAL ANTICORRUPCIÓN
 
-*REFORMADO P.O. 8690 “K” 17-DIC-2025*
-
 ###### Artículo 23.
+
+*REFORMADO P.O. 8690 “K” 17-DIC-2025*
 
 La Secretaría Técnica será una Unidad Administrativa adscrita a la Secretaría Anticorrupción y Buen Gobierno, con autonomía técnica, cuya persona titular será la encargada de proveer al Comité Coordinador la asistencia técnica para el desempeño de sus atribuciones, así como de actuar como instancia de apoyo y coordinación técnica entre los integrantes del Sistema Estatal conforme a lo dispuesto por la presente Ley, y demás disposiciones aplicables.
 

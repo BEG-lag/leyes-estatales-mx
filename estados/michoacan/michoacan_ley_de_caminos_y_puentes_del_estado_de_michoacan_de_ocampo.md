@@ -255,9 +255,9 @@ Sólo podrán realizarse trabajos de construcción dentro del derecho de vía es
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Se requiere de concesión para construir, operar, explotar, conservar y mantener las Vías de comunicación terrestres.
 
@@ -457,9 +457,9 @@ IX. La garantía a favor del Estado para el debido cumplimiento de la concesión
 
 X. Las demás que sean acordadas por el Ejecutivo del Estado y el concesionario.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2017*
 
 Las concesiones se otorgarán hasta por un plazo de treinta años, las cuales podrán ser prorrogadas hasta por un periodo igual, en cualquier momento siempre y cuando se sigan cumpliendo los requisitos y condiciones, actualizados, que sirvieron de base y fundamento para el otorgamiento de la concesión, y a juicio de la Secretaría se presente cualquiera de los siguientes supuestos:
 

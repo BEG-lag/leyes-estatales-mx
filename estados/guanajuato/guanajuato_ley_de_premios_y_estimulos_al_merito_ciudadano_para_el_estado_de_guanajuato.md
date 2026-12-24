@@ -31,9 +31,9 @@ Los premios se otorgarán exclusivamente a los guanajuatenses, por nacimiento o 
 
 Los premios podrán concederse con carácter póstumo, en cuyo caso serán entregados a los familiares de los premiados.
 
-*REFORMADO, P.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 13 DE MARZO DE 2015*
 
 Durante el tercer año en el primer periodo ordinario, en sesión solemne, el Congreso del Estado otorgará los premios señalados en el artículo 5 de este ordenamiento.
 
@@ -155,9 +155,9 @@ Del Premio Estatal al Periodismo
 
 “María Luisa la China Mendoza”
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 18.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
 
 El Premio Estatal al Periodismo “María Luisa la China Mendoza”, podrá otorgarse en una o varias de las siguientes categorías:
 
@@ -183,15 +183,15 @@ X. Caricatura; y
 
 XI. Fotografía.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
 
 Para la entrega del Premio Estatal al Periodismo “María Luisa la China Mendoza”, podrán ser postuladas las personas periodistas, reporteras, articulistas, analistas, fotógrafas y todas las personas cuya actividad laboral o profesional se relacione con alguna de las categorías que se mencionan en el artículo anterior o los medios de comunicación cuyos contenidos se encuentren vinculados con las mismas.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 20.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DE 2026*
 
 Los criterios para seleccionar a las personas candidatas que se harán acreedoras al Premio Estatal al Periodismo “María Luisa la China Mendoza”:
 
@@ -209,13 +209,13 @@ VI. La actividad del propuesto durante el año que anteceda a la fecha de la pre
 
 VII. Su apego, en el marco de la libertad de expresión, a la responsabilidad profesional y a los principios de ética que rijan la actividad periodística.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE JUNIO DE 2014*
-
 #### Capítulo XI · Del Premio Estatal a la Mujer “Emma Godoy Lobato”
 
-*ADICIONADO, P.O. 20 DE JUNIO DE 2014*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE JUNIO DE 2014*
 
 ###### Artículo 20 Bis.
+
+*ADICIONADO, P.O. 20 DE JUNIO DE 2014*
 
 El Premio Estatal a la Mujer “Emma Godoy Lobato” podrá otorgarse en una o varias de las siguientes categorías:
 
@@ -247,9 +247,9 @@ P.O. 14 DE MAYO DEL 2026)
 
 Serán acreedores a este Premio Estatal, las personas migrantes que se distingan por sus aportaciones realizadas a favor de las y los migrantes en sus comunidades de origen o en donde residan, así como por sus actividades, trabajos y contribuciones para el mejoramiento del desarrollo y protección de los derechos de las personas migrantes y sus familias, en el estado y a nivel internacional.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
-
 #### Capítulo XIII · De los Reconocimientos Especiales
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
 
 ###### Artículo 21.
 
@@ -273,9 +273,9 @@ El otorgamiento de un reconocimiento especial no inhabilita a una persona para o
 
 La entrega de los reconocimientos especiales a que se refiere este Capítulo podrá llevarse a cabo en la sesión solemne que se celebre el 8 de mayo o en la fecha que determine el Comité de Premiación.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
-
 #### Capítulo XIV · Del Comité de Premiación
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
 
 ###### Artículo 26.
 
@@ -309,13 +309,13 @@ Tratándose del Premio Estatal al Periodismo “María Luisa la China Mendoza”
 
 (SIC) I. a VII. …
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
-
 #### Capítulo XV · Del Consejo Ciudadano Consultivo
 
-*REFORMADO, P.O. 20 DE JUNIO DE 2014*
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
 
 ###### Artículo 28.
+
+*REFORMADO, P.O. 20 DE JUNIO DE 2014*
 
 El Comité de Premiación podrá auxiliarse, para el análisis de las propuestas que se presenten para recibir alguno de los premios previstos en las fracciones I a VIII del artículo 5, cuando así lo estime necesario o conveniente, de la opinión de los representantes de las instituciones de educación superior, colegios de profesionistas, asociaciones civiles, organismos no gubernamentales y personas físicas de reconocida trayectoria y prestigio en la comunidad constituidos en un Consejo Ciudadano Consultivo, en los términos del presente Capítulo.
 
@@ -341,9 +341,9 @@ Las resoluciones que adopte el Consejo serán por mayoría de votos, observándo
 
 La integración deberá realizarse con la anticipación que sea necesaria para que el Consejo Ciudadano Consultivo pueda emitir su opinión al Comité de Premiación. Dicha opinión podrá ser recogida en las deliberaciones que realice el Comité para la dictaminación de las candidaturas a los Premios Estatales.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 33.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 18 DE NOVIEMBRE DEL 2026*
 
 El Consejo Ciudadano Consultivo para la designación de la persona merecedora al Premio Estatal al Periodismo “María Luisa la China Mendoza” se integrará con:
 
@@ -353,9 +353,9 @@ II. Dos representantes de las Universidades del Estado, preferentemente aquélla
 
 III. Un representante de los Colegios de Profesionistas o Asociaciones Civiles del Estado legalmente constituidas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MARZO DE 2015*
 
 La integración del Consejo Consultivo se hará durante el mes de octubre del tercer año de ejercicio de la legislatura del Congreso del Estado. Para tal efecto, la Junta de Gobierno y Coordinación Política hará las designaciones respectivas de entre las personas, asociaciones e instituciones educativas de reconocida trayectoria y prestigio en el Estado a que se refiere el artículo anterior.
 
@@ -365,9 +365,9 @@ Si uno o varios de los integrantes del Consejo Ciudadano Consultivo son director
 
 El Consejo Ciudadano Consultivo contará con el auxilio de la Secretaría General del Congreso para el cumplimiento de las funciones que le encomiende el Comité de Premiación.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
-
 #### Capítulo XVI · Del Procedimiento
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 14 DE MAYO DEL 2026*
 
 ###### Artículo 36.
 

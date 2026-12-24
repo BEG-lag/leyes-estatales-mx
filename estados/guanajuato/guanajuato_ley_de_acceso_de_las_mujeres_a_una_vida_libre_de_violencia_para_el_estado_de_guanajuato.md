@@ -19,9 +19,9 @@ congress_last_reform: '2026-11-03'
 
 Objeto de la Ley
 
-*ARTÍCULO REFORMADO, P.O. 14 DE ABRIL DE 2023*
-
 ###### Artículo 1.
+
+*ARTÍCULO REFORMADO, P.O. 14 DE ABRIL DE 2023*
 
 La presente Ley es de orden público, interés social y de observancia general en el Estado de Guanajuato. Tiene por objeto establecer los principios y criterios que, desde la perspectiva de género, orienten las políticas públicas para respetar, reconocer, promover, proteger y garantizar el goce y ejercicio de los derechos humanos de las mujeres, adolescentes y niñas, así como su pleno acceso a una vida libre de violencias, estableciendo la coordinación entre las autoridades para su prevención, atención, sanción y erradicación.
 
@@ -161,9 +161,9 @@ X. El enfoque diferencial.
 
 Planeación presupuestal y administrativa
 
-*REFORMADO, 25 DE JUINIO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, 25 DE JUINIO DE 2025*
 
 La persona titular del Poder Ejecutivo del Estado y los ayuntamientos deberán tomar las medidas presupuestales y administrativas correspondientes, para garantizar el cumplimiento de esta Ley, de las obligaciones que impone la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia al Estado y, de los objetivos correspondientes del Sistema Estatal y del Programa Estatal.
 
@@ -245,9 +245,9 @@ XVII. Violencia estética: Es todo acto a través del cual se ejerce presión a 
 
 XVIII. Cualquier otra forma análoga que lesione o sea susceptible de dañar la dignidad, integridad o libertad de las mujeres.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 5 Bis.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Formas de expresión
 
@@ -387,9 +387,9 @@ Consejo Estatal
 
 El Sistema Estatal contará con un Consejo Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres, como órgano de dirección.
 
-*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 10.
+
+*ARTÍCULO REFORMADO, P.O. 20 DE NOVIEMBRE DE 2023*
 
 Integración del Consejo Estatal
 
@@ -719,9 +719,9 @@ V. Las demás previstas para el cumplimiento de esta Ley.
 
 Facultades de la persona titular de la Secretaría de Gobierno
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
-
 ###### Artículo 18.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DEL 2026*
 
 La persona titular de la Secretaría de Gobierno ejercerá las siguientes facultades:
 
@@ -789,9 +789,9 @@ Para los efectos de las fracciones I y II, deberá tomar en consideración, entr
 
 Facultades de la persona titular de la Secretaría de Educación
 
-*PÁRRAFO REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
-
 ###### Artículo 20.
+
+*PÁRRAFO REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
 
 La persona titular de la Secretaría de Educación ejercerá las siguientes facultades:
 
@@ -827,9 +827,9 @@ X. Educar en los derechos humanos a las mujeres indígenas en su lengua materna 
 
 XI. Las demás previstas para el cumplimiento de esta Ley.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 29 DE DICIEMBRE DE 2015*
-
 ##### SECCIÓN SEXTA · Facultades del titular de la Secretaría de Innovación,
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 29 DE DICIEMBRE DE 2015*
 
 ###### Artículo 20 Bis.
 
@@ -837,9 +837,9 @@ Ciencia y Educación Superior
 
 (DEROGADO, P.O. 22 DE JULIO DE 2020)
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 08 DE JULIO DE 2026*
-
 ##### SECCIÓN SEXTA BIS · Facultades de la persona titular de la Secretaría del Campo
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 08 DE JULIO DE 2026*
 
 ###### Artículo 20 Ter.
 
@@ -861,9 +861,9 @@ IV. Las demás previstas para el cumplimiento de esta Ley.
 
 Facultades de la persona titular de la Secretaría de Salud
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
-
 ###### Artículo 21.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
 
 La persona titular de la Secretaría de Salud ejercerá las siguientes facultades:
 
@@ -889,17 +889,17 @@ IX. Brindar atención de emergencia y, canalizar en su caso a las víctimas, a l
 
 X. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
-
 ##### Sección Octava · Facultades de la persona titular de la Secretaría de la Honestidad
+
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
 
 *EPIGRAFE REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Facultades de la persona titular de la Secretaría de la Honestidad
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 22.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona titular de la Secretaría de la Honestidad ejercerá las siguientes facultades:
 
@@ -911,17 +911,17 @@ III. Fomentar la conducta ética del servidor público en atención al respeto d
 
 IV. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADA EN SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
-
 ##### SECCIÓN NOVENA · Facultades de la persona titular de la Fiscalía General del Estado
+
+*REFORMADA EN SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
 
 *REFORMADO SU EPÍGRAFE, P.O. 25 DE NOVIEMBRE DE 2019*
 
 Facultades de la Fiscalía General del Estado
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 23.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 La persona titular de la Fiscalía General del Estado ejercerá las siguientes facultades:
 
@@ -965,17 +965,17 @@ XI. Integrar, procesar y actualizar la información en el Registro Nacional; y
 
 XII. Las demás previstas para el cumplimiento de esta Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
-
 ##### SECCIÓN DÉCIMA · Facultades de la persona titular de la Secretaría
+
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE JUNIO DE 2025*
 
 *EPIGRAFE REFORMADA, P.O. 25 DE JUNIO DE 2025*
 
 Facultades de la persona titular de la Secretaría
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 24.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La persona titular de la Secretaría ejercerá las siguientes facultades:
 
@@ -1037,9 +1037,9 @@ Facultades del titular del Instituto para el Desarrollo y Atención a las Juvent
 
 Facultades del titular del Instituto para el Desarrollo y Atención a las Juventudes del Estado de Guanajuato
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2020*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2020*
 
 El titular del Instituto para el Desarrollo y Atención a las Juventudes del Estado de Guanajuato ejercerá las siguientes facultades:
 
@@ -1063,9 +1063,9 @@ Facultades de la persona titular de la Dirección General Sistema para el Desarr
 
 Facultades de la persona titular de la Dirección General del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato
 
-*PÁRRAFO REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
-
 ###### Artículo 26.
+
+*PÁRRAFO REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
 
 La persona titular de la Dirección General del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato ejercerá las siguientes facultades:
 
@@ -1185,9 +1185,9 @@ VII. Contar con el personal debidamente capacitado y especializado en la materia
 
 VIII. Realizar las acciones inherentes a la prevención, protección y atención de las víctimas que se encuentren en ellos.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 33.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Seguridad y especialización
 
@@ -1195,9 +1195,9 @@ Los refugios deberán ser lugares seguros para las víctimas, sus hijas, hijos y
 
 Funcionarán con una estrategia que incluya la formación, especialización y actualización permanente de todo el personal que los integra. Los refugios deberán contar con personal especializado en la atención de las víctimas. En ningún caso podrán laborar en los refugios personas que hayan sido sancionadas por ejercer algún tipo de violencia.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 34.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Servicios brindados
 
@@ -1225,9 +1225,9 @@ IX. Capacitación, para que puedan adquirir conocimientos para el desempeño de 
 
 X. Bolsa de trabajo, con la finalidad de que puedan tener una actividad laboral remunerada en caso de que lo soliciten.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Atención a víctimas
 
@@ -1257,9 +1257,9 @@ Las víctimas podrán acudir a cualquier dependencia o entidad de gobierno a bus
 
 Obligaciones de las autoridades para garantizar el acceso a la justicia
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
-
 ###### Artículo 39.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DEL 2026*
 
 Las autoridades estatales y municipales, para garantizar el acceso a la justicia a las mujeres, deberán:
 
@@ -1285,9 +1285,9 @@ Representación legal para víctimas
 
 La representación legal para la víctima se hará por medio de abogados titulados y consistirá en la asesoría y la tramitación de lo referente a los procedimientos judiciales y administrativos que le permitan superar la problemática de violencia en que se encuentre, así como cuidar que se respeten sus derechos dentro de los mismos.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2014*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2014*
 
 Reparación del daño
 
@@ -1315,9 +1315,9 @@ d) La verificación de los hechos.
 
 Órdenes de protección
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 42.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 Las órdenes de protección son actos de urgente aplicación en función del interés superior de la víctima y son fundamentalmente precautorias y cautelares, deberán otorgarse de oficio o a petición de parte, según sea el caso, a través del Ministerio Público, las autoridades administrativas, o por los órganos jurisdiccionales competentes, conforme al momento en que tengan conocimiento del hecho de violencia presuntamente constitutivo de un delito o infracción, que ponga en riesgo la integridad, la libertad o la vida de las mujeres, adolescentes, niñas y niños, evitando en todo momento que la persona agresora, directamente o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima.
 
@@ -1329,9 +1329,9 @@ Las órdenes de protección tienen como propósito prevenir o hacer cesar un act
 
 En materia de violencia política contra las mujeres en razón de género, el Tribunal Estatal Electoral de Guanajuato y el Instituto Electoral del Estado de Guanajuato, podrán solicitar a las autoridades competentes el otorgamiento de las medidas a que se refiere el presente capítulo.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Principio de las órdenes de protección
 
@@ -1357,9 +1357,9 @@ Fundamentación y motivación
 
 Todas las órdenes de protección que se dicten deberán ser fundadas y motivadas.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2022*
 
 Tipos y temporalidad de las órdenes de protección
 
@@ -1377,9 +1377,9 @@ Las órdenes de protección tendrán una duración de hasta 60 días, prorrogabl
 
 Deberán expedirse de manera inmediata o a más tardar dentro de las 4 horas siguientes al conocimiento de los hechos que las generan.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Autoridades Administrativas
 
@@ -1401,9 +1401,9 @@ De ser necesario, dichas autoridades deberán coordinarse para garantizar el cum
 
 Información en las órdenes de protección
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 44 Ter.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 Cuando una mujer, adolescente o niña víctima de violencia soliciten una orden de protección a las autoridades administrativas, ministeriales o judiciales, se les deberá brindar toda la información disponible sobre el procedimiento relacionado con la propia orden.
 
@@ -1437,9 +1437,9 @@ El Ministerio Público que reciba una denuncia anónima de mujeres, adolescentes
 
 (DEROGADO, P.O. 21 DE JULIO DE 2022)
 
-*REFORMADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2022*
 
 Consideraciones generales para el otorgamiento de órdenes
 
@@ -1491,9 +1491,9 @@ Las autoridades administrativas, El Ministerio Público el órgano jurisdicciona
 
 En el caso de las órdenes de protección administrativas podrán ser ampliadas o modificadas por la autoridad administrativa, el Ministerio Público o el órgano jurisdiccional competente, siempre procurando la mayor protección a la víctima.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Quáter.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Competencia
 
@@ -1505,9 +1505,9 @@ Para efecto del párrafo anterior, las autoridades competentes celebrarán conve
 
 Durante los primeros seis días posteriores a la implementación de las órdenes, la autoridad que la emitió mantendrá contacto directo con la víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Quinquies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Lineamientos
 
@@ -1515,9 +1515,9 @@ Las autoridades competentes deberán de establecer los lineamientos básicos par
 
 En los casos donde presuntamente exista conexidad con los delitos de competencia federal, se procederá conforme a lo dispuesto en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Sexies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Integralidad
 
@@ -1527,9 +1527,9 @@ La tramitación y otorgamiento de una orden de protección podrá contener una o
 
 No se necesita una orden para cada medida, una sola orden de protección podrá concentrar el número de medidas para garantizar la seguridad y bienestar de la mujer, adolescente o niña en situación de violencia y, en su caso, de las víctimas indirectas.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Septies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Obligaciones de las autoridades
 
@@ -1537,17 +1537,17 @@ Las órdenes de protección deberán ser evaluadas para modificarse o adecuarse,
 
 Previo a la suspensión de las órdenes de protección decretadas, las autoridades competentes, deberán asegurarse bajo su responsabilidad que la situación de riesgo o peligro de la víctima ha cesado, realizando una nueva evaluación de riesgo y analizando los informes de implementación por parte de las autoridades responsables de su cumplimiento.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Octies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Retiro del arma
 
 En los casos donde la persona agresora pertenezca a los cuerpos policiacos o de seguridad, ya sea de corporaciones públicas o privadas, la autoridad deberá retirar el arma de cargo o cualquier otra.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Nonies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Dictaminación de órdenes de protección
 
@@ -1557,9 +1557,9 @@ Las órdenes de protección podrán ser dictadas de oficio o a solicitud de la m
 
 Tratándose de niñas víctimas de un delito, la autoridad judicial se encuentra obligada a hacer la determinación del interés superior de la niñez, a fin de dictar órdenes de protección aun cuando no exista una solicitud.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Decies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Notificación responsabilidad exclusiva de la autoridad
 
@@ -1567,9 +1567,9 @@ Por ninguna circunstancia las autoridades administrativas, el Ministerio Públic
 
 Las autoridades que intervengan en el cumplimiento de una orden también serán las responsables de informar a la autoridad ordenadora sobre su implementación de forma periódica.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 50 Undecies.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2022*
 
 Situación migratoria
 
@@ -1577,23 +1577,23 @@ A ninguna mujer y sus hijas e hijos o niña, en situación de violencia, que sol
 
 Registro de órdenes de protección
 
-*REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 50 Duodecies.
+
+*REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 Las órdenes de protección deberán ser integradas en el Registro Nacional.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2022*
 
 Órdenes de protección para menores de edad
 
 La Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2022*
-
 ###### Artículo 51 bis.
+
+*REFORMADO, P.O. 21 DE JULIO DE 2022*
 
 Desacato de una orden de protección
 

@@ -1528,9 +1528,9 @@ Si existiere algún crédito por concepto de contribuciones por mejoras a favor 
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada, la tasa del uno por ciento.
 
-*ADICIONADO, G.O. 07 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 136 Bis.
+
+*ADICIONADO, G.O. 07 DE SEPTIEMBRE DE 2009*
 
 Para los traslados de dominio en que el inmueble sea destinado a la industria, el impuesto se causará, liquidará y pagará aplicando a la base gravable determinada el .3% siempre que se cumpla con los siguientes requisitos:
 
@@ -3850,9 +3850,9 @@ Las participaciones que correspondan al Municipio en materia de ingresos federal
 
 ### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 268.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Las aportaciones federales son ingresos que percibe el Municipio, derivados de los fondos establecidos en el Capitulo V de la Ley de Coordinación Fiscal.
 
@@ -4594,9 +4594,9 @@ La Tesorería será responsable de integrar la cuenta pública del Municipio, la
 
 La Tesorería determinará la forma en que se presentarán los informes para la integración de la cuenta pública, para lo cual podrá solicitar a las dependencias y entidades la información complementaria y aclaraciones que considere convenientes.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 380.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la consideración del Cabildo la Cuenta Pública Municipal del ejercicio inmediato anterior durante el mes de enero de cada año.
 
@@ -4850,9 +4850,9 @@ XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conf
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 400 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
-*REFORMADO, PÁRRARO PRIMERO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 407.
+
+*REFORMADO, PÁRRARO PRIMERO; G.O. 25 DE JULIO DE 2008*
 
 Corresponde al H. Congreso del Estado:
 
@@ -4998,9 +4998,9 @@ Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación 
 
 DE LAS GARANTÍAS Y FUENTES DE PAGO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 422.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
 
 Se podrá otorgar como fuente de pago o garantía cualquier bien, derecho o ingresos que se encuentren dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimentos para tales efectos.
 
@@ -5262,9 +5262,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 447.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

@@ -727,13 +727,13 @@ En caso de ausencias temporales menores a treinta días de los titulares de las 
 
 En caso de ausencia de alguno de los titulares de las Unidades que integran al Órgano Interno de Control y Evaluación, se estará con lo dispuesto por la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes y demás disposición normativa aplicable a la materia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO VI · Del Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### Sección Primera · El Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 41.
 
@@ -755,21 +755,21 @@ VII. Las utilidades, intereses, dividendos, rentas, aprovechamientos y esquilmos
 
 VIII. Los bienes, derechos y demás ingresos que adquiera por el Títulos (sic) legal.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### Sección Segunda · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 41 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 41 B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 

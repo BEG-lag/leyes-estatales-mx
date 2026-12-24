@@ -517,9 +517,9 @@ II. La autoridad o autoridades responsables; y
 
 III. El tercero interesado.
 
-*REFORMADO, P.O. 30 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 30 DE NOVIEMBRE DE 2026*
 
 Las niñas, niños y adolescentes pueden promover el juicio aun cuando su representante legítimo esté ausente o impedido, en cuyo caso, la Magistratura Ponente, le proveerá de un tutor especial, pero si han cumplido catorce años y lo justifican con su acta de nacimiento, ellos podrán hacer la designación.
 

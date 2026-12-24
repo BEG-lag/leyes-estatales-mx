@@ -399,9 +399,9 @@ El Consejo Estatal difundirá periódicamente los avances, resultados e impactos
 
 Los Ayuntamientos, en el ámbito de sus respectivas competencias, podrán crear Consejos Municipales honoríficos análogos al Consejo Estatal, para coadyuvar al cumplimiento de los objetivos establecidos en la presente Ley.
 
-*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
-
 ###### Artículo 28.
+
+*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
 
 El Consejo Estatal, a propuesta del Gobernador o Gobernadora, aprobará el nombramiento de la persona que ocupe la titularidad de la Secretaría Ejecutiva del Consejo, quien deberá reunir para su designación los siguientes requisitos:
 
@@ -413,9 +413,9 @@ III. Tener como mínimo treinta años de edad, al día de su nombramiento; y
 
 IV. Contar con título y cédula profesional.
 
-*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
-
 ###### Artículo 29.
+
+*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
 
 La persona titular de la Secretaría Ejecutiva tendrá las siguientes obligaciones y atribuciones:
 
@@ -519,9 +519,9 @@ Los Entes Públicos según corresponda a su competencia, deberán proceder confo
 
 No obstante, los costos que se generen por esos conceptos deberán ser asumidos por la persona a la que se le haya imputado el acto, omisión o práctica discriminatoria.
 
-*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
-
 ###### Artículo 40.
+
+*REFORMADA P.O. 8707 SPTO. Ñ 14-FEB-2026*
 
 Las personas servidoras públicas que sean sancionadas en términos de la presente Ley, podrán recurrir a los recursos que para cada caso se encuentren expresamente contemplados en los procedimientos administrativos a los que sean sometidas.
 

@@ -251,9 +251,9 @@ N) Las análogas a las establecidas en los incisos anteriores, de igual manera g
 
 Cuando el trabajador incurra en alguna de las causales de terminación a que se refiere la fracción V del Artículo anterior dentro de los 10 días siguientes, el titular o encargado de la Entidad Pública o Dependencia, podrá levantar acta administrativa, en la que se asentarán con toda precisión los hechos, declaraciones y pruebas que se estimen procedentes, firmándose ante la presencia de los testigos de asistencia en todo caso se otorgará el derecho de audiencia al trabajador e intervención a la representación sindical si la solicitare.
 
-*ADICIONADA EN SU TOTALIDAD P.O. 7606 SPTO. B 29-JULIO-2015*
-
 ###### Artículo 21 Bis.
+
+*ADICIONADA EN SU TOTALIDAD P.O. 7606 SPTO. B 29-JULIO-2015*
 
 El trabajador podrá solicitar a su elección, ante el Tribunal de Conciliación y Arbitraje, que se le reinstale en el trabajo que desempeñaba o que se le indemnice con el importe de tres meses de salario, a razón del que corresponda a la fecha en que se realice el pago.
 
@@ -371,9 +371,9 @@ Salario es la remuneración que debe pagarse al trabajador por sus servicios pre
 
 El salario para los trabajadores será uniforme para cada una de las categorías; y se fijará en los presupuestos de egresos respectivos, de acuerdo a la capacidad económica de la Entidad Pública, sin que puedan ser disminuidos.
 
-*REFORMADA P.O. 7632 SPTO. C 28-OCT-2015*
-
 ###### Artículo 37.
+
+*REFORMADA P.O. 7632 SPTO. C 28-OCT-2015*
 
 Los pagos se efectuarán en el lugar que disponga la entidad pública, se harán en moneda de curso legal, por medio de cheques nominativos o mediante depósitos bancarios electrónicos, previa autorización por escrito del trabajador, en días laborales durante la jornada de trabajo. La institución bancaria encargada de los depósitos electrónicos será seleccionada por la entidad pública, respetando el derecho de portabilidad de nómina de los trabajadores. Los gastos o costos que originen estos medios alternativos de pago, serán cubiertos por la entidad pública.
 
@@ -599,19 +599,19 @@ La seguridad social será proporcionada por el Instituto de Seguridad Social del
 
 Tratándose de enfermedades no profesionales, el trabajador tendrá derecho a que, por conducto del servicio médico del Instituto de Seguridad Social del Estado, se expida la incapacidad correspondiente, a fin de que sea cubierto su salario.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 55.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Los riesgos de trabajo que sufran los trabajadores, se regirán por las disposiciones de la Ley de Seguridad Social del Estado de Tabasco. Las incapacidades que con este motivo se autoricen, serán con goce de salario de acuerdo con dicha Ley.
 
-*ADICIONADO P.O. 7365 SPTO. E 06-ABRIL-2013*
-
 #### CAPÍTULO IV · DEL TRABAJO DE LAS MADRES TRABAJADORAS
 
-*REFORMADO P.O. 7365 SPTO. E 06-ABRIL-2013*
+*ADICIONADO P.O. 7365 SPTO. E 06-ABRIL-2013*
 
 ###### Artículo 56.
+
+*REFORMADO P.O. 7365 SPTO. E 06-ABRIL-2013*
 
 Las madres trabajadoras tendrán los siguientes derechos:
 
@@ -645,15 +645,15 @@ X. Cuando se ponga en peligro la salud de la mujer, o la del producto, ya sea du
 
 Sindicato es la asociación de trabajadores constituida para el estudio, mejoramiento y defensa de sus intereses.
 
-*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
-
 ###### Artículo 58.
+
+*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
 
 Los sindicatos podrán contar con las delegaciones necesarias, por cada entidad pública en donde laboren trabajadores afiliados a los mismos.
 
-*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
-
 ###### Artículo 59.
+
+*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
 
 Los trabajadores de base tendrán derecho a sindicalizarse libremente, así como a separarse del sindicato al que se encuentren afiliados, cuando así convenga sus intereses. Ningún trabajador podrá ser obligado a formar parte de un sindicato o a no formar parte de él.
 
@@ -669,9 +669,9 @@ Los trabajadores de confianza, de obras y tiempo determinado, no podrán formar 
 
 Cuando los trabajadores de base sindicalizados desempeñen un puesto de confianza o de elección popular, quedarán suspendidas todas las obligaciones y derechos sindicales.
 
-*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
-
 ###### Artículo 62.
+
+*REFORMADA P.O. 6707 SPTO. Y 16-DIC-2006*
 
 En las Entidades Públicas podrán constituirse sindicatos con veinte o más trabajadores en servicio activo, siempre y cuando cumplan con los requisitos que establece esta Ley.
 
@@ -699,9 +699,9 @@ B) Si no se constituyó con el número de miembros fijados en el Artículo 62.
 
 C) Si no se exhiben los documentos a que se refiere el presente Artículo.
 
-*DEROGADA P.O. 6707 SPTO. Y 16-DIC-2006*
-
 ###### Artículo 64.
+
+*DEROGADA P.O. 6707 SPTO. Y 16-DIC-2006*
 
 Derogada.
 
@@ -987,9 +987,9 @@ Así mismo, del personal necesario para realizar las funciones que le sean inher
 
 Por cada Magistrado o Magistrada representante de las Entidades Públicas y de los trabajadores, se nombrará una persona suplente de la misma manera que los propietarios.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 103.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Para ser Magistrado o Magistrada del Tribunal de Conciliación y Arbitraje, se requiere:
 
@@ -1029,9 +1029,9 @@ El Tribunal de Conciliación y Arbitraje nombrará, suspenderá o cesará a sus 
 
 Los gastos que origine el funcionamiento del Tribunal serán cubiertos por el Estado, consignándoseles en el Presupuesto de Egresos correspondiente.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 104 bis-A.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Se crea la Procuraduría de la Defensa de los Trabajadores al Servicio del Estado, dependiente de la Persona Titular del Poder Ejecutivo, como órgano de buena fe, de interés público y de carácter permanente, que tiene por objeto la defensa de los derechos de los trabajadores al servicio del Estado y los Municipios, con facultades de representación ante conflictos individuales y colectivos suscitados con motivo de la relación laboral de los trabajadores con el ente público, actuando éste como patrón; misma que orgánicamente estará adscrita a la Consejería Jurídica del Poder Ejecutivo del Estado.
 
@@ -1071,15 +1071,15 @@ VI. Tener 21 años como mínimo en la fecha de su designación; y
 
 VII. No pertenecer al estado eclesiástico.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 104 bis-B.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 El Procurador o Procuradora de la Defensa de los Trabajadores al Servicio del Estado, será nombrado o nombrada por el Gobernador o Gobernadora del Estado, a propuesta mediante terna, del Consejero Jurídico o Consejera Jurídica del Poder Ejecutivo del Estado. Los Procuradores y Procuradoras Auxiliares serán designados por el Consejero Jurídico o Consejera Jurídica del Poder Ejecutivo del Estado.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 104 bis-C.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 El Procurador o Procuradora de la Defensa de los Trabajadores al Servicio del Estado, tendrá las facultades y obligaciones siguientes:
 
@@ -1169,9 +1169,9 @@ Los Procuradores y Procuradoras Auxiliares tendrán las facultades y obligacione
 
 #### CAPITULO II · DEL PROCEDIMIENTO ORDINARIO
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 105.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 El Tribunal de Conciliación y Arbitraje actuará en pleno, las votaciones serán nominales sin perjuicio de que en caso de discrepancia, el Magistrado o Magistrada inconforme emita voto particular por escrito.
 
@@ -1183,9 +1183,9 @@ El procedimiento ante el Tribunal de Conciliación y Arbitraje será público, g
 
 El Tribunal de Conciliación y Arbitraje garantizará la imparcialidad y autonomía jurisdiccional en su toma de decisiones.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 107.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Tan pronto se reciba la primera promoción relativa a un conflicto, el Presidente o Presidenta del Tribunal de Conciliación y Arbitraje citará a las partes a una audiencia de conciliación, que deberá llevarse a cabo dentro del término de diez días. En esta audiencia se procurará avenir a las partes y en caso de celebrarse convenio, se elevará a la categoría de laudo, que obligará a las partes como si se tratara de sentencia ejecutoriada. Si las partes no se avienen, remitirá el expediente a la Secretaría General del Tribunal para que se proceda al arbitraje, de conformidad con el procedimiento que establece este Capítulo.
 
@@ -1193,9 +1193,9 @@ Tan pronto se reciba la primera promoción relativa a un conflicto, el President
 
 El procedimiento para resolver las controversias que se someten al Tribunal de Conciliación y Arbitraje, se reducirá a la presentación de la demanda respectiva que deberá hacerse por escrito; a la contestación, que se hará en igual forma; y a una sola audiencia en la que se recibirán las pruebas y alegatos de las partes; y se pronunciará resolución; salvo cuando, a juicio del propio Tribunal, se requiera la práctica de otras diligencias, en cuyo caso se ordenará que se lleven a cabo, y, una vez desahogadas, se dictará laudo.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 109.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Las Audiencias estarán a cargo de los y las auxiliares del Tribunal. El presidente o presidenta resolverá todas las cuestiones que en ellas se susciten. Las actuaciones se efectuarán con los Magistrados y Magistradas que asistan. Sus resoluciones se dictarán por mayoría de votos.
 
@@ -1215,9 +1215,9 @@ V. La indicación del lugar en que se puedan obtener las pruebas que el reclaman
 
 A la demanda se acompañarán las pruebas de que disponga la oferente y los documentos que acrediten la personalidad de su representante, si no concurre personalmente.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 111.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 La contestación de la demanda se presentará en un término que no exceda de 15 días hábiles, contados a partir del siguiente a la fecha de su notificación; deberá referirse a todos y cada uno de los hechos que comprenda la demanda y ofrecer pruebas, en los términos de la Fracción V del Artículo anterior.
 
@@ -1249,9 +1249,9 @@ Cuando el demandado no conteste la demanda dentro del término concedido o si re
 
 El Tribunal apreciará en conciencia las pruebas aceptadas, sin sujetarse a reglas fijas para su estimación; y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en su laudo las consideraciones en que se funde su decisión.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 118.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Antes de pronunciarse el laudo, los Magistrados y Magistradas podrán solicitar mayor información para mejor proveer; en este caso, el Tribunal acordará la práctica de las diligencias necesarias.
 
@@ -1269,9 +1269,9 @@ No operará la caducidad, aún cuando el término transcurra, por el desahogo de
 
 Los incidentes que se susciten con motivo de la personalidad de las partes o de sus representantes, de la competencia del Tribunal, del interés de tercero, de nulidad de actuaciones u otros motivos, serán resueltos de plano.
 
-*ADICIONADA EN SU TOTALIDAD P.O. 7541 SPTO. C 13-DICIEMBRE-2014*
-
 ###### Artículo 121 bis.
+
+*ADICIONADA EN SU TOTALIDAD P.O. 7541 SPTO. C 13-DICIEMBRE-2014*
 
 A los abogados, litigantes o representantes de las partes que promuevan acciones, excepciones, incidentes, diligencias, ofrecimiento de pruebas, recursos y, en general, toda actuación en forma notoriamente improcedente, con la finalidad de prolongar, dilatar u obstaculizar la sustanciación o resolución de un juicio laboral, el Tribunal de Conciliación y Arbitraje le impondrá una multa de acuerdo a los artículos 128 y 129 de esta ley.
 
@@ -1285,9 +1285,9 @@ La demanda, la citación para absolver posiciones, la declaratoria de caducidad,
 
 Todos los términos correrán a partir del día hábil siguiente a aquel en que se haga el emplazamiento, citación o notificación y no se contará en ellos el día del vencimiento.
 
-*REFORMADA P.O. 7808, 05-JULIO-2017*
-
 ###### Artículo 123.
+
+*REFORMADA P.O. 7808, 05-JULIO-2017*
 
 El Tribunal sancionará las faltas de respeto que se cometan, ya sea por escrito o en cualquiera otra forma. Las sanciones consistirán en amonestación o multa. Esta no excederá de siete veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -1295,9 +1295,9 @@ El Tribunal sancionará las faltas de respeto que se cometan, ya sea por escrito
 
 El Tribunal de Conciliación y Arbitraje no podrá condenar el pago de costas.
 
-*REFORMADA P.O. 8746 “F” 01-JUL-2026*
-
 ###### Artículo 125.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 Las personas integrantes del Tribunal de Conciliación y Arbitraje, así como los y las Auxiliares no son recusables; pero deben excusarse cuando tengan impedimento legal.
 
@@ -1311,21 +1311,21 @@ Las autoridades están obligadas a prestar auxilio al Tribunal de Conciliación 
 
 #### CAPITULO III · DE LOS MEDIOS DE APREMIO
 
+###### Artículo 128.
+
 *REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 *REFORMADA P.O. 7808, 05-JULIO-2017*
 
-###### Artículo 128.
-
 El Tribunal, para hacer cumplir sus determinaciones, podrá imponer multas de siete veces el valor diario de la Unidad de Medida y Actualización como mínimo y hasta cien veces el valor diario de la Unidad de Medida y Actualización como máximo; tratándose de los trabajadores y los titulares de las Entidades Públicas a que se refiere esta Ley.
+
+###### Artículo 129.
 
 *REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 *REFORMADA P.O. 8528 29-MAYO-2024*
 
 *REFORMADA P.O. 7808, 05-JULIO-2017*
-
-###### Artículo 129.
 
 Las multas se harán efectivas por la Secretaría de Administración y Finanzas; para lo cual el Tribunal girará el oficio correspondiente. La Secretaría aludida informará al Tribunal de haber hecho efectiva la multa, señalando los datos relativos que acrediten su cobro.
 

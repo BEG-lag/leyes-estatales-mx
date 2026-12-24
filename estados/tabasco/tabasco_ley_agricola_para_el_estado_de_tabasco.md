@@ -561,9 +561,9 @@ La Secretaría promoverá acciones de demostración, validación y capacitación
 
 La Secretaría en coordinación con los colegios promoverá la participación y registro de técnicos y prestadores de servicios, a fin de que los productores puedan contratar sus servicios a la altura de sus necesidades.
 
-*REFORMADA P.O. 8693 “G” 27-DIC-2025*
-
 ###### ARTÍCULO 65.
+
+*REFORMADA P.O. 8693 “G” 27-DIC-2025*
 
 La Secretaría, en coordinación con la Secretaría de Agricultura, colegios y demás organismos nacionales e internacionales públicos y privados, elaborará y aplicará en forma permanente programas de capacitación técnica y acreditación en materia de sanidad vegetal, su normatividad y asistencia técnica.
 
@@ -603,9 +603,9 @@ X. En general, el mejoramiento de la economía rural.
 
 La Secretaría a través de los convenios respectivos implementará, en coordinación con las instancias federales, otras entidades federativas, municipios, organizaciones sociales y particulares, la vigilancia y control de aspectos fitosanitarios en la producción, industrialización, comercialización y movilización de vegetales, sus productos y subproductos.
 
-*REFORMADA P.O. 8693 “G” 27-DIC-2025*
-
 ###### ARTÍCULO 69.
+
+*REFORMADA P.O. 8693 “G” 27-DIC-2025*
 
 La Secretaría, en coordinación con la Secretaría de Agricultura y el CESVETAB, ejecutará las campañas fitosanitarias y apoyará la operación de los puntos de inspección que estarán a cargo de la unidad administrativa que la Secretaría designe.
 
@@ -613,9 +613,9 @@ La Secretaría, en coordinación con la Secretaría de Agricultura y el CESVETAB
 
 La Secretaría, en coordinación con otras instituciones relacionadas con la sanidad vegetal, preverá la integración de una base de datos sobre aspectos fitosanitarios, con la finalidad de determinar las campañas fitosanitarias prioritarias en el Estado.
 
-*REFORMADA P.O. 8693 “G” 27-DIC-2025*
-
 ###### ARTÍCULO 71.
+
+*REFORMADA P.O. 8693 “G” 27-DIC-2025*
 
 La Secretaría en coordinación con la Secretaría de Agricultura, vigilará que los viveros, huertos, empacadoras, almacenes, industrias, patios de concentración, maquinaria, equipo y transporte; cumplan con los requisitos fitosanitarios establecidos en la normatividad aplicable, con el objeto de evitar la contaminación, diseminación o dispersión de plagas.
 
@@ -639,9 +639,9 @@ Para la instrumentación del dispositivo estatal de emergencia, la Secretaría d
 
 Con la finalidad de garantizar la correcta aplicación de las acciones del dispositivo estatal de emergencia, la Secretaría determinará la obligatoriedad de adoptar las medidas que se establezcan para evitar la propagación de las plagas de las especies vegetales de la Entidad.
 
-*REFORMADA P.O. 8693 “G” 27-DIC-2025*
-
 ###### ARTÍCULO 76.
+
+*REFORMADA P.O. 8693 “G” 27-DIC-2025*
 
 La Secretaría, en coordinación con la Secretaría de Agricultura y el CESVETAB determinará los casos en que para el traslado, movilización de vegetales, productos y subproductos de origen agrícola; así como, de sus envases y medios de transporte, sea requisito indispensable contar con la documentación que para el efecto le requiera la Secretaría de conformidad a las disposiciones administrativas y demás normatividad aplicable.
 
@@ -677,9 +677,9 @@ La Secretaría, en coordinación con las instancias federales competentes, coady
 
 La Secretaría promoverá, la celebración de convenios con las dependencias federales competentes, que permitan controlar y vigilar la utilización de semillas y material vegetativo para siembra.
 
-*REFORMADA P.O. 8693 “G” 27-DIC-2025*
-
 ###### ARTÍCULO 84.
+
+*REFORMADA P.O. 8693 “G” 27-DIC-2025*
 
 La Secretaría en coordinación con la Secretaría de Agricultura, vigilará y exigirá que los expendedores de semilla para siembra, cumplan con las normas de calidad que garantice la germinación, vigor y características vegetales de la propia variedad de semilla, señalando o acompañando esta información en las etiquetas adheridas al envase del producto, de conformidad con las normas y demás disposiciones legales aplicables.
 

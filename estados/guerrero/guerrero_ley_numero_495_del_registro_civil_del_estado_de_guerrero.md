@@ -30,9 +30,9 @@ El Registro Civil es la institución de orden público y de interés social, por
 
 El estado civil de las personas sólo se comprueba con las constancias relativas del Registro Civil, ningún otro documento ni medio de prueba es admisible para comprobar el estado civil, con excepción de los casos previstos por la Ley.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 El Estado de Guerrero garantizará el derecho a la identidad de las niñas y los niños para que sean registrados en forma inmediata a su nacimiento, mediante la expedición gratuita de la primera copia certificada del acta correspondiente, conforme a lo establecido en esta Ley y su Reglamento.
 
@@ -370,9 +370,9 @@ II. Por la creación de nuevos municipios que obligue al cambio de número de la
 
 Cuando se autorice la apertura de una Oficialía del Registro Civil la Coordinación Técnica del Sistema Estatal del Registro Civil deberá asignar una clave que la identifique. Cuando en un municipio exista más de una oficialía, deberán de identificarse con el número progresivo que le corresponda a cada una de ellas, de acuerdo a su fecha de creación.
 
-*ADICIONADO, P.O. EDICIÓN No. 102 ALCANCE XXIX, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 102 ALCANCE XXIX, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 En los casos de creación de nuevos municipios en el estado, la Coordinación Técnica del Sistema Estatal del Registro Civil, deberá garantizar la continuidad de los servicios registrales y la conservación integra de los acervos.
 
@@ -740,9 +740,9 @@ I. Oficio dirigido al Oficial del Registro Civil; y
 
 II. Copia certificada de la sentencia judicial ejecutoriada.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-485*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-485*
 
 Para llevar a cabo los registros de inscripción relativos a los actos celebrados en el extranjero, se deberá establecer como requisito la transcripción al español del documento extranjero, el cual deberá de realizarse preferentemente por los peritos autorizados por el Tribunal Superior de Justicia del Estado de Guerrero, así como lo que establezca el Código Nacional de Procedimientos Civiles y Familiares y demás normatividad aplicable.
 
@@ -772,9 +772,9 @@ Los registros de nacimiento correspondientes a quienes tengan mayor edad de la s
 
 La Coordinación Técnica del Sistema Estatal del Registro Civil otorgará autorizaciones administrativas de registros extemporáneos de nacimiento, sin la copia certificada de las diligencias de información testimonial respectiva.
 
-*REFORMADO, P.O. EDICIÓN No. 90 ALCANCE III, VIERNES 08 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. EDICIÓN No. 90 ALCANCE III, VIERNES 08 DE NOVIEMBRE DE 2019*
 
 Se otorgarán gratuitamente autorizaciones administrativas de registros extemporáneos de nacimiento en los dos casos siguientes:
 
@@ -796,15 +796,15 @@ Las campañas a que se refiere el artículo anterior tendrán la temporalidad qu
 
 #### CAPÍTULO II · DEL REGISTRO EXTEMPORÁNEO DE DEFUNCIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
 
 Los registros de defunción serán autorizados por los oficiales del Registro Civil, cuando el fallecimiento no rebase el termino de 12 meses de haber ocurrido.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
 
 Los registros de defunción deberán ser autorizados de manera extemporánea por el Coordinador Técnico del Sistema Estatal del Registro Civil, cuando el fallecimiento rebase los 12 o hasta los 18 meses de haber ocurrido, los cuales se tramitarán en la forma que dispone la presente Ley en sus artículos respectivos.
 
@@ -934,9 +934,9 @@ El Oficial del Registro Civil que tenga conocimiento de que existen dos o más r
 
 El Oficial del Registro Civil que tenga conocimiento de la existencia de una inscripción anterior deberá abstenerse de asentar o inscribir otra sobre el mismo acto, la desobediencia de lo anterior se sancionará con la destitución de su cargo, independientemente de las responsabilidades de carácter penal que se deriven conforme a la ley.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Cuando exista duplicidad de registros, la Coordinación Técnica del Sistema Estatal del Registro Civil y los Oficiales del Registro Civil, podrán expedir copia certificada, sólo después de que los interesados presenten copia certificada de la sentencia ejecutoriada del juicio de nulidad o constancia del procedimiento administrativo de alguno de los registros a la Coordinación Técnica del Sistema Estatal del Registro Civil y a la Oficialía respectiva.
 
@@ -944,9 +944,9 @@ Cuando exista duplicidad de registros, la Coordinación Técnica del Sistema Est
 
 Con excepción de la duplicidad de registro a que hace referencia la fracción IV Bis del artículo 12 y XXVI Bis del artículo 22 de la presente Ley.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Cuando la Coordinación Técnica del Sistema Estatal del Registro Civil y las Oficialías del Registro Civil reciban copia certificada de la sentencia ejecutoriada del juicio de nulidad o constancia del procedimiento administrativo, procederán a realizar la anotación marginal en el acta respectiva y darán de baja los registros nulificados de la base de datos.
 
@@ -976,9 +976,9 @@ II. Oficio dirigido al Coordinador Técnico del Sistema Estatal del Registro Civ
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Los procedimientos administrativos de rectificación, aclaración y nulidad de actas del estado civil, deberán solicitarse a la Coordinación Técnica del Sistema Estatal del Registro Civil en forma directa o a través de las Oficialías del Registro Civil de la Cabecera Municipal donde tuvo lugar el acto registral. Se iniciaran, tramitaran y resolverán con arreglo a las disposiciones de los capítulos I, II, III, III Bis y IV de la presente Ley.
 
@@ -1004,9 +1004,9 @@ VIII.- La enumeración precisa y concreta de las peticiones; y
 
 IX.- Las pruebas que se ofrezcan, en su caso.
 
-*ADICIONADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 91 Bis.
+
+*ADICIONADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Las solicitudes de nulidad de las actas del estado civil, se deberán realizar por escrito en el que se señale:
 
@@ -1048,15 +1048,15 @@ II.- Las copias certificadas de las actas, tanto de la que se solicita la nulida
 
 III.- Los documentos y probanzas que justifiquen la nulidad de acta que demanda.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Cuando el escrito de aclaración, rectificación o nulidad administrativa carezca de algún requisito formal o no se adjunten los documentos respectivos, se requerirá al promovente para que, en un plazo de tres días corrija o complete el escrito o exhiba los documentos ofrecidos, apercibiéndole que en caso de no hacerlo, se tendrán por no presentado el escrito o las pruebas, según el caso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 94.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Podrán solicitar la rectificación, aclaración o nulidad de las actas del Registro Civil:
 
@@ -1088,9 +1088,9 @@ Cuando la Coordinación Estatal del Registro Civil requiera el apoyo de otras in
 
 Cuando en el procedimiento sea necesario el desahogo de las pruebas ofrecidas, la Coordinación Técnica del Sistema Estatal del Registro Civil fijará el día y hora dentro de un plazo no mayor de diez días siguientes a la presentación de la promoción inicial.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 Ejecutoriadas las resoluciones sea que concedan o nieguen la aclaración, rectificación o nulidad administrativa de la (sic) actas del estado civil, se enviarán un tanto al Oficial del Registro Civil correspondiente y otro al Jefe del Archivo Estatal, para que efectúe las anotaciones respectivas.
 
@@ -1098,23 +1098,23 @@ Ejecutoriadas las resoluciones sea que concedan o nieguen la aclaración, rectif
 
 A falta de disposición expresa en esta Ley, se aplicará en forma supletoria, el Código Procesal Civil del Estado de Guerrero y los Principios Generales del Derecho.
 
-*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 En los procedimientos de aclaración, rectificación o nulidad administrativa, no tendrá aplicación el principio de preclusión, en cuanto signifique un obstáculo para el logro de la verdad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
-
 ###### Artículo 102.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 55 ALCANCE I, DE FECHA VIERNES 08 DE JULIO DE 2016*
 
 En los procedimientos de aclaración, rectificación o nulidad administrativa, se admitirán toda clase de pruebas, excepto la que resulten ociosas para la decisión del asunto. Las autoridades administrativas ordenaran, admitirán y desahogaran, en todo tiempo, la práctica, recepción o ampliación de cualquier prueba, siempre y cuando sean necesarias y conducentes para el conocimiento de la verdad sobre el asunto.
 
 #### CAPÍTULO II · DE LA ACLARACIÓN ADMINISTRATIVA
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
 
 La aclaración administrativa deberá solicitarse ante la Oficialía del Registro Civil de la Cabecera Municipal del municipio donde tuvo verificativo el acto registral, o bien, a consideración del solicitante ante Coordinación Técnica del Sistema Estatal del Registro Civil.
 
@@ -1138,9 +1138,9 @@ II.- Cuando se pretenda aclarar cualquier otro error que no alteren los datos es
 
 III. Cuando en los libros que obran en poder de la Coordinación Técnica del Sistema Estatal del Registro Civil o en el Registro Civil que corresponda, se haya omitido el segundo apellido de los padres del registrado, así como el municipio como lugar de nacimiento, se deberá subsanar la omisión, sin costo alguno del beneficiario.
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
 
 En el procedimento (SIC) de aclaración administrativa, las oficialías del Registro Civil de los Municipios, recibirán la solicitud correspondiente, otorgándole la orientación necesaria a las personas que soliciten el trámite, debiéndole indicar que en aquellos que pertenezcan a grupos vulnerables como: persona con discapacidad, adulto mayor de escasos recursos o indígena, será gratuito.
 
@@ -1154,9 +1154,9 @@ La Coordinación Técnica del Sistema Estatal del Registro Civil, en todos los c
 
 #### CAPÍTULO III · DE LA RECTIFICACIÓN ADMINISTRATIVA
 
-*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 12 DE JUNIO DE 2026*
 
 La rectificación del acta del registro civil deberá solicitarse ante la Oficialía del Registro Civil de la Cabecera Municipal del municipio donde tuvo verificativo el acto registral, o bien, por decisión del solicitante ante Coordinación Técnica del Sistema Estatal del Registro Civil.
 
@@ -1194,9 +1194,9 @@ XII Por falsedad, cuando se alegue que el acta registrada no pasó; y
 
 XIII. Por enmienda, cuando se solicite variar alguna otra circunstancia esencial.
 
-*ADICIONADO P.O. No. 43 ALCANCE II, DE FECHA VIERNES 29 DE MAYO DE 2015*
-
 ###### Artículo 108 Bis.
+
+*ADICIONADO P.O. No. 43 ALCANCE II, DE FECHA VIERNES 29 DE MAYO DE 2015*
 
 Estará permitida la modificación, cambio de nombre o apellido por una sola ocasión, en los siguientes casos:
 
@@ -1212,9 +1212,9 @@ V.- Cuando en el acta de nacimiento se cometió algún error en la atribución d
 
 Declarada la modificación, cambio de nombre o apellido en los casos que establece esta ley u ordenamientos complementarios, se asentará el mismo en el acta de nacimiento, subsistiendo en los libros del Registro Civil los datos de la persona que primeramente se haya asentado. La persona deberá notificar a todas las instituciones pertinentes la modificación, cambio de nombre o apellido, para que actualicen sus bases de datos.
 
-*ADICIONADO P.O. No. 43 ALCANCE II, DE FECHA VIERNES 29 DE MAYO DE 2015*
-
 ###### Artículo 108 Bis 1.
+
+*ADICIONADO P.O. No. 43 ALCANCE II, DE FECHA VIERNES 29 DE MAYO DE 2015*
 
 La modificación, cambio de nombre o apellido de una persona, no liberan ni eximen a ésta de responsabilidades, derechos y obligaciones que haya contraído o tenga actualmente con el nombre o apellido anterior.
 

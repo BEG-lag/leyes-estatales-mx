@@ -534,9 +534,9 @@ El Expediente Electrónico operará de conformidad con la Ley de Mejora Regulato
 
 Los Sujetos deberán generar un Expediente Electrónico por cada persona usuaria, debiendo validar la información que recaben previo a su vinculación con este. Dicho expediente deberá vincularse a la Cédula Ciudadana, así como garantizar su seguridad, disponibilidad, integridad, autenticidad, confidencialidad y custodia.
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
 
 La información de los documentos electrónicos que se integren a los Expedientes Electrónicos, generada por los Sujetos en el ejercicio de sus atribuciones y signados mediante Firma Electrónica Avanzada o mecanismos tecnológicos que establezca la normatividad aplicable, gozarán ante toda autoridad pública de la misma validez jurídica y fuerza probatoria que los documentos originales en soporte físico firmados autógrafamente, incluyendo aquellos que tradicionalmente se expidan con hologramas u otros elementos de seguridad física.
 
@@ -648,15 +648,15 @@ VI. Las demás que establezca la Coordinación General en los lineamientos corre
 
 #### Capítulo XII · Sanciones
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
 
 El desacato a los lineamiento e instrucciones que con apego a esta Ley y demás normatividad aplicable dicte la Coordinación General al interior de la administración pública será considerada como Falta Grave y tratada conforme a la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero y la Ley Número 760 de Responsabilidad Política, Penal y Civil de los Servidores Públicos del Estado de Guerrero, así como demás normatividad aplicable.
 
-*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. EDICIÓN No. 85 ALCANCE III, VIERNES 23 DE OCTUBRE DE 2026*
 
 En términos generales independientemente de lo establecido en el artículo anterior el incumplimiento a lo dispuesto en la presente Ley, será causa de responsabilidades administrativas, penales y civiles, sin perjuicio de las demás que pudieran resultar de la inobservancia o violación de otras disposiciones jurídicas aplicables.
 

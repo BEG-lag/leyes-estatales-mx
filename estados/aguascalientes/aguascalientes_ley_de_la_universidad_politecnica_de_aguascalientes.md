@@ -101,13 +101,13 @@ XVIII. Promover la creación de personas autoras y escritoras dentro de la UPA, 
 
 XIX. Realizar las demás acciones y facultades que le confieran otras disposiciones legales y reglamentarias aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPÍTULO III · Del Patrimonio de la Universidad, la Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### Sección Primera · El Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 7°.
 
@@ -151,21 +151,21 @@ II. Los derechos de autor, propiedad industrial y, en general, los resultados ob
 
 El ejercicio de los recursos en la UPA se ajustará siempre a los criterios de racionalidad y disciplina presupuesta! (sic) y al cumplimiento de las disposiciones legales aplicables en esta materia
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### Sección Segunda · La Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### Artículo 10 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 10 B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 

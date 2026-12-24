@@ -317,9 +317,9 @@ III. Constituir el Comité para facilitar la planeación, diseño, ejecución, s
 
 IV. Invitar a participar en el seno del Comité a cualquier representante del sector público, social o privado que debido a su competencia o actividad se considere necesario tomar en consideración.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 Corresponde a la Secretaría de Igualdad e Inclusión, las siguientes atribuciones:
 
@@ -347,9 +347,9 @@ IX. Conocer de las infracciones a esta Ley e imponer las sanciones correspondien
 
 X. Las demás que le atribuyan las leyes, reglamentos y acuerdos aplicables.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 Los Ayuntamientos en el ámbito de su respectiva competencia constituirán los mecanismos y órganos que consideren necesarios para garantizar el fomento a las actividades que realicen las organizaciones de la sociedad civil, redes y agrupaciones registradas debiendo observar en todo caso el establecido en esta ley en cuanto al objeto y requisitos legales aplicables a cada una de ellas para recibir apoyos establecidos en ésta Ley.
 
@@ -409,9 +409,9 @@ La Convocatoria para sesionar será emitida por El Presidente del Comité o su r
 
 Los acuerdos del Comité se tomarán por mayoría de votos de los asistentes. En caso de empate, tendrá voto de calidad la persona Titular del Ejecutivo del Estado o un representante que el designe.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 El Comité implementará consultas con las organizaciones de la sociedad civil, redes y agrupaciones mediante una convocatoria pública, sobre las acciones, planes y programas que vaya a desarrollar con motivo del fomento al apoyo a estas.
 
@@ -441,9 +441,9 @@ VIII. Expedir su reglamento interior; y
 
 IX. Las demás que señale la Ley.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 El Comité, en coordinación con las dependencias y entidades de la administración pública Estatal, deberá elaborar y publicar un informe anual de las acciones de fomento, así como de los apoyos y estímulos otorgados a favor de las organizaciones de la sociedad civil que se señalan en esta Ley.
 
@@ -457,9 +457,9 @@ El Informe respectivo, consolidado por la Secretaría de Igualdad e Inclusión, 
 
 #### CAPÍTULO VI · ACCIONES PARA EL FOMENTO DE LA SOCIEDAD CIVIL ORGANIZADA
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 El Gobierno del Estado a través de la Secretaría de Igualdad e Inclusión y los Municipios fomentará las actividades de las organizaciones de la sociedad civil, redes y agrupaciones registradas mediante el cumplimiento de las siguientes obligaciones:
 
@@ -577,9 +577,9 @@ En el Registro Estatal se concentrará toda la información que forme parte o se
 
 Dicha información incluirá todas las acciones de fomento que las dependencias o entidades de la Administración Pública emprendan con relación a las organizaciones de la sociedad civil, redes y agrupaciones.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 Las dependencias y entidades públicas, las organizaciones de las sociedades civiles inscritas, redes, agrupaciones y el público en general, tendrán acceso a la información existente en el Registro Estatal, con el fin de dar transparencia a esta información.
 
@@ -607,9 +607,9 @@ III. En su caso, exista resolución emitida por autoridad competente en la que s
 
 IV. Omita presentar toda o parte de la documentación requerida en esta Ley, habiéndosele prevenido para que lo hiciere.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 El Registro resolverá sobre la procedencia de la inscripción en un plazo no mayor a diez días hábiles contados a partir de que reciba la solicitud. En caso de falta de documentos o inconsistencias la Secretaría de Igualdad e Inclusión prevendrá a la organización de la sociedad civil, red o agrupación para que un plazo de 10 días hábiles subsane las omisiones.
 
@@ -619,9 +619,9 @@ Vencido el plazo, si no lo hiciese se desestimará su solicitud, dejando salvagu
 
 El Registro funcionará mediante una base de datos distribuida y compartida entre las dependencias y entidades Estatales y Municipales de la Administración Pública.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 En el Registro se concentrará toda la información que forme parte o se derive del trámite y gestión respecto de la inscripción de las organizaciones de la sociedad civil, redes y agrupaciones. Dicha información incluirá todas las acciones de fomento que las dependencias o entidades de la Administración Pública emprendan con relación a todos los registrados.
 
@@ -723,9 +723,9 @@ El Consejo sesionará ordinariamente en pleno por lo menos cada seis meses, a co
 
 #### CAPÍTULO IX · MEDIDAS DISCIPLINARIAS
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2026*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2026*
 
 Se consideran medidas disciplinarias aquellas que dicte y ejecute la autoridad Estatal o Municipal competente con base en la presente Ley, su Reglamento y demás disposiciones aplicables para garantizar la regularidad en el cumplimiento de las disposiciones previstas en la Ley, evitar daños a la hacienda, al patrimonio público o proteger derechos de terceros.
 

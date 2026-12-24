@@ -49,9 +49,9 @@ VI. Promover la cultura de protección y respeto a la naturaleza; y
 
 VII. Fortalecer y fomentar la educación para el debido trato humanitario de los animales domésticos.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
 
 Son objeto de tutela y protección de esta ley las especies de fauna silvestre y doméstica, incluidos los ejemplares o poblaciones exóticos, conforme a la distribución de competencias establecida en la legislación general aplicable.
 
@@ -59,9 +59,9 @@ Son objeto de tutela y protección de esta ley las especies de fauna silvestre y
 
 Las autoridades estatales y municipales ejercerán sus atribuciones en materia de protección, bienestar y trato digno y respetuoso de los animales observando la legislación general aplicable y, en su caso, de los convenios de coordinación celebrados con la Federación.
 
-*REFORMADO, P.O. 5 DE SEPTIEMBRE DE 2016*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 5 DE SEPTIEMBRE DE 2016*
 
 Para los efectos de esta ley, se entiende por:
 
@@ -141,9 +141,9 @@ XX. Unidades de manejo de conservación de la fauna silvestre.- Los predios e in
 
 Son supletorias del presente ordenamiento las disposiciones de la Ley General de Vida Silvestre, las Leyes General y Estatal del Equilibrio Ecológico y Protección al Ambiente, y en su caso, las del derecho común.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La aplicación y vigilancia del cumplimiento de esta ley corresponde, en el ámbito de sus respectivas competencias:
 
@@ -155,9 +155,9 @@ I. A la persona titular del Poder Ejecutivo Estatal, en los términos de esta le
 
 II. A las autoridades municipales.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La política que la persona titular del Poder Ejecutivo Estatal, establezca en relación con la fauna silvestre y doméstica se incluirá como parte del Programa Estatal de Protección al Ambiente previsto en la ley de la materia. Asimismo, le corresponderá:
 
@@ -179,9 +179,9 @@ VII. Participar a través de la persona representante respectiva, en el Consejo 
 
 VIII. Promover y celebrar los convenios necesarios con la Federación, al objeto de asumir las funciones susceptibles de transferencia conforme a la Ley General de Vida Silvestre, revertirlas al gobierno federal y renovar dichos convenios cuando fueren temporales.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las atribuciones que esta ley otorga a la persona titular del Poder Ejecutivo Estatal serán ejercidas a través de la Secretaría de Desarrollo Rural, la Secretaría de Seguridad y Protección Ciudadana, y la Procuraduría Estatal de Protección al Ambiente y Ordenamiento Territorial en el ámbito de sus respectivas competencias de conformidad con la legislación vigente.
 
@@ -193,9 +193,9 @@ DE PROTECCIÓN A LA FAUNA
 
 Se crea la Comisión Estatal, como un organismo de consulta y apoyo dedicado a la protección de los animales en todos sus órdenes, que tendrá por objeto analizar, proponer, evaluar, consensar y dar seguimiento a los programas, estrategias, acciones y políticas relacionadas con las tareas de protección a la fauna.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La Comisión Estatal se integra por:
 
@@ -233,15 +233,15 @@ VIII. Una persona representante de las Fundaciones, Organizaciones sociales o pr
 
 Los cargos serán de carácter honorífico, y no recibirán emolumento o contraprestación alguna.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Quienes ocupen la Presidencia y la Secretaría Técnica de la Comisión Estatal, se designarán y removerán libremente por la persona titular del Poder Ejecutivo Estatal, debiendo recaer estos cargos en personas que formen parte de organizaciones dedicadas a la protección de la fauna.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
 
 Son atribuciones de la Comisión Estatal, en el ámbito de su competencia:
 
@@ -351,15 +351,15 @@ XII. Ejercer las demás atribuciones que determine la presente ley y sus disposi
 
 Las autoridades estatales y municipales en el ámbito de sus respectivas competencias, deberán fomentar la participación corresponsable de la sociedad en la formulación y seguimiento de la aplicación de las políticas de protección a la fauna, mediante la creación de fundaciones, asociaciones u organizaciones sociales o privadas que coadyuven en el cumplimiento de los objetivos del presente ordenamiento.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas particulares promoverán el otorgamiento de reconocimientos a los esfuerzos más destacados de la sociedad dedicados a la conservación, protección, preservación y aprovechamiento sustentable de la fauna en general, en cualquiera de los medios o ámbitos en los que se desarrolla.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Son prerrogativas de las personas particulares:
 
@@ -377,9 +377,9 @@ Toda persona que tenga conocimiento del ejercicio ilegal de la caza, pesca, capt
 
 Las autoridades podrán celebrar convenios de colaboración con los diferentes sectores de la sociedad constituidos legalmente, y registrados en el Padrón Estatal, con el fin de fomentar el establecimiento de refugios, campamentos, albergues o cualquier establecimiento que tenga por objeto la conservación, protección, preservación y aprovechamiento sustentable de la fauna en cualquiera de los medios o ámbitos en que se desarrolla.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las asociaciones protectoras de animales, así como las personas profesionistas de la medicina veterinaria colegiadas, podrán colaborar con las autoridades municipales y sanitarias en las campañas que implementen en tratándose de vacunación antirrábica, esterilización, promoción de la cultura de respeto a los animales y demás acciones para el desarrollo de las políticas en materia de esta ley.
 
@@ -395,29 +395,29 @@ III. Promover y fomentar la participación ciudadana en las diversas campañas d
 
 IV. Promover la cultura de trato digno y respetuoso a la fauna en general y demás acciones para el desarrollo de las políticas en la materia establecidas en esta ley.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Toda persona física o moral deberá denunciar ante la autoridad correspondiente los actos u omisiones de las personas servidoras públicas que contravengan la presente ley.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La autoridad que conozca de la denuncia tiene la obligación de proceder conforme a las disposiciones de la Ley General de Responsabilidades Administrativas, la Ley de Responsabilidades Administrativas del Estado de Nayarit, así como la normatividad aplicable en la materia.
 
 #### CAPITULO IV · DE LA CULTURA DE PROTECCIÓN A LA FAUNA
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las autoridades estatales y municipales en el ámbito de su competencia, promoverán mediante programas y campañas de difusión, valores y conductas de trato digno y respetuoso por parte del ser humano hacia los animales, encaminadas a fomentar la cultura de protección a la fauna silvestre y doméstica, con base en las disposiciones establecidas en la presente ley y su reglamento.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La Comisión Estatal promoverá ante las autoridades competentes, que las instituciones de educación básica, media, superior y de investigación, así como con las organizaciones no gubernamentales, fundaciones y asociaciones protectoras de animales legalmente constituidas y registradas en el Padrón Estatal, implementen el desarrollo de programas de formación en la cultura de respeto y protección a la fauna.
 
@@ -433,21 +433,21 @@ Las Comisiones Estatal y Municipales promoverán y participarán en la capacitac
 
 Toda persona, física o moral, tiene la obligación de brindar un trato digno y respetuoso a cualquier especie animal.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas propietarias o poseedoras de ejemplares de fauna de cualquier tipo, deben usar y disponer de ellos en forma que no perjudique a la colectividad, bajo las sanciones establecidas en esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas propietarias o legítimas poseedoras de los predios en los que se distribuya la fauna silvestre, poseen derechos y obligaciones al aprovechamiento sustentable sobre sus ejemplares, partes y derivados a través de unidades de manejo para la conservación de la fauna silvestre, en los términos previstos por la Ley General de Vida Silvestre, Ley General del Equilibrio Ecológico y la Protección al Ambiente y demás disposiciones aplicables, pero serán responsables de los efectos negativos que el aprovechamiento produzca.
 
-*ADICIONADO, P.O. 8 DE JULIO DE 2015*
-
 ###### ARTÍCULO 30 BIS.
+
+*ADICIONADO, P.O. 8 DE JULIO DE 2015*
 
 Las colecciones científicas y museográficas, públicas o privadas, de especímenes de especies silvestres, deberán registrarse, además de actualizar sus datos anualmente ante la autoridad correspondiente.
 
@@ -457,9 +457,9 @@ Los predios e instalaciones que manejen fauna silvestre en forma confinada, como
 
 Queda prohibido el uso de ejemplares de fauna silvestre en circos.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2026*
 
 Se prohíbe el maltrato, sacrificio, destrucción, daño o perturbación directa o indirecta en perjuicio de ejemplares, poblaciones o especies de la fauna silvestre, doméstica y exótica en forma que no sea prescrita por la ley; salvo lo previsto en el último párrafo del artículo 34 de este ordenamiento.
 
@@ -543,17 +543,17 @@ Se prohíbe el uso de animales enfermos, heridos o desnutridos, o de hembras en 
 
 Ningún animal destinado al tiro, carga o cabalgadura será golpeado, fustigado o espoleado con exceso o brutalidad durante el desempeño del trabajo o fuera de él, y si cae al suelo deberá ser descargado, sin golpearlo para reiniciar la carga o tracción.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas propietarias, poseedoras o encargadas de animales de carga, tiro o cabalgadura deberán hacerlos descansar a intervalos necesarios.
 
 #### CAPITULO III · FAUNA DOMÉSTICA
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas propietarias de animales domésticos están obligadas a que sus mascotas porten, de manera permanente, una placa de identificación que contenga los datos siguientes:
 
@@ -571,9 +571,9 @@ III. Indicación de la vacuna vigente.
 
 A los animales domésticos cuya naturaleza o comportamiento constituya un peligro para la seguridad o salud de las personas, les serán aplicadas las medidas de prevención que al efecto establezca las autoridades competentes, previa audiencia del propietario de los mismos.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Se crea el Padrón Estatal de Mascotas como un instrumento de información y control en materia de fauna doméstica o de compañía, mascotas silvestres y aves de presa, el cual estará a cargo de la PROEPAOT. La inscripción de las mascotas al Padrón es voluntaria, y las personas propietarias o poseedoras de animales domésticos la efectuarán de conformidad con el Reglamento del presente ordenamiento legal.
 
@@ -599,29 +599,29 @@ EXHIBICIÓN Y SACRIFICIO DE LA FAUNA.
 
 #### CAPITULO I · DE LA COMERCIALlZACIÓN
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La exhibición y venta de animales será realizada en locales o instalaciones adecuadas para su correcto cuidado, manutención y protección respetando las normas de salubridad y seguridad, y deberá contar con el personal capacitado para ello. En ningún caso dichas operaciones podrán efectuarse en la vía pública.
 
-*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2019*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 2 DE SEPTIEMBRE DE 2019*
 
 Las autoridades estatales y municipales deberán supervisar periódicamente todo expendio de animales a fin de verificar que no se cometa
 
 maltrato en contra de los animales y que los mismos cumplan las disposiciones legales que establece esta ley y las leyes sanitarias aplicables.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Los establecimientos de venta de animales, deberán contar con la asesoría de una persona profesional de la medicina veterinaria que brinde bienestar a los animales en el tiempo que se encuentren a la venta, así como con la licencia otorgada por las autoridades municipales, comprobar la procedencia de los mismos, así como demostrar estar autorizado su comercio.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Se prohíbe la venta de animales vivos, a niñas, niños y adolescentes menores de 12 años de edad, si no están acompañadas por una persona adulta, quien se responsabilice de la adecuada subsistencia y trato para el animal.
 
@@ -653,9 +653,9 @@ En ningún caso se llevará a cabo la movilización por medio de golpes, instrum
 
 #### CAPITULO III · DE LA EXPERIMENTACIÓN
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Para realizar experimentos con animales, las personas interesadas deberán demostrar ante las autoridades correspondientes que el acto por realizar es en beneficio de la investigación científica o docencia en las carreras a nivel superior relacionadas con la materia; para tal efecto, se requiere el permiso de experimentación en animales expedido por la PROEPAOT.
 
@@ -679,9 +679,9 @@ Se prohíbe la experimentación con animales, sin la supervisión de personas co
 
 #### CAPITULO IV · DE LA EXHIBICIÓN
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Corresponde a las Comisiones Municipales, vigilar las condiciones en que se encuentren los animales en exposiciones o concursos.
 
@@ -693,9 +693,9 @@ Los ayuntamientos expedirán el permiso para la celebración de festividades pú
 
 Las sanciones que dispone la Ley, serán aplicables también a quienes hagan uso de ejemplares de fauna silvestre en los circos.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas propietarias o responsables de la empresa o negocio que utilicen animales para ofrecer espectáculos públicos sacrificarán inmediatamente a aquellos que por cualquier motivo se hubiesen lesionado gravemente, mutilado un miembro u órgano necesario para su desarrollo o subsistencia.
 
@@ -727,9 +727,9 @@ Se prohíbe el sacrificio de animales en la vía pública, salvo por causas de f
 
 #### CAPITULO VI · SACRIFICIO PARA COMERCIALlZACIÓN, ABASTO O CONSUMO HUMANO
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 El Sacrificio de animales para comercialización, abasto o consumo humano se ajustará a lo dispuesto por las disposiciones expresamente emitidas por las autoridades sanitarias, por las de la Ley Ganadera y de Desarrollo Pecuario para el Estado de Nayarit, y por los reglamentos y normas oficiales mexicanas aplicables, pero en cualquier caso se prohíbe:
 
@@ -757,9 +757,9 @@ Las personas de la localidad que realizan aprovechamiento de ejemplares, partes 
 
 Las autoridades competentes promoverán la constitución de asociaciones para estos efectos.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La persona propietaria que por razones de comercialización o abasto pretenda sacrificar a un animal, acudirá con ese objeto a las instalaciones del rastro municipal o establecimiento debidamente autorizado para ese objeto.
 
@@ -775,9 +775,9 @@ Los lugares que bajo la denominación de rastros o establecimientos, que se dedi
 
 En las actividades de matanza de animales, dichos establecimientos quedan sujetos a muestreos aleatorios ante y post mortem, a fin de que las autoridades sanitarias verifiquen el cumplimiento de las normas oficiales mexicanas que regulen el empleo de sustancias, cuyo empleo en el proceso de crianza están prohibidas.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La PROEPAOT, en coordinación con el Instituto Nacional de los Pueblos Indígenas, integrará y hará públicas, mediante una lista, las prácticas y los volúmenes de aprovechamiento de ejemplares, partes o derivados de vida silvestre para ceremonias y ritos tradicionales por parte de integrantes de pueblos y comunidades indígenas, el cual, se podrá realizar dentro de sus predios o con el consentimiento de sus propietarios o legítimos poseedores, siempre que no se afecte la viabilidad de las poblaciones, y las técnicas y medios de aprovechamiento sean las utilizadas tradicionalmente, a menos que estos se modifiquen para mejorar las condiciones de sustentabilidad en el aprovechamiento. En todo caso promoverá que se incorporen acciones de manejo y conservación de hábitat a través de programas de capacitación a dichos pueblos y comunidades indígenas.
 
@@ -803,9 +803,9 @@ Las denuncias podrán ser anónimas, en cuyo caso, las autoridades deberán mant
 
 La autoridad distinta a la municipal que reciba la denuncia, la turnará de inmediato a dicha dependencia, sin mayor pronunciamiento.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 La denuncia podrá contener el nombre o razón social, domicilio de la persona denunciante y, en su caso, de su representante legal. En caso de que esta no lo autorice se entenderá como denuncia anónima.
 
@@ -843,15 +843,15 @@ Las Comisiones Municipales podrán efectuar visitas de inspección y vigilancia 
 
 Los procedimientos que deriven de la aplicación de la presente ley se regirán conforme a las disposiciones de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit, y en forma supletoria, conforme a la Ley Estatal del Equilibrio Ecológico y Protección al Ambiente y el Código de Procedimientos Civiles del Estado, en lo que resulte conducente.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2023*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2023*
 
 Toda persona, autoridades estatales y municipales que tenga conocimiento de actos u omisiones que pudieran constituir un delito conforme a lo previsto por el Código Penal para el Estado de Nayarit en lo relativo a los Delitos contra la Ecología y la Fauna, están obligadas a denunciarlas inmediatamente a la Fiscalía General del Estado de Nayarit.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Toda autoridad, estatal y municipal que detecte irregularidades o deficiencias administrativas del ámbito federal, está obligada a denunciarlas de inmediato a la Procuraduría Federal de Protección al Ambiente.
 
@@ -861,9 +861,9 @@ Cuando se trate de delitos de orden federal, se dará aviso a la Fiscalía Gener
 
 #### CAPITULO III · DE LAS SANCIONES
 
-*REFORMADO, P.O. 18 DE MAYO DE 2023*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2023*
 
 La autoridad municipal competente que tenga a cargo la atención, cuidado, control, protección y bienestar animal, será la responsable de aplicar las sanciones a que se refiere el presente capítulo.
 
@@ -919,33 +919,33 @@ Las infracciones que no tengan prevista una sanción específica en esta Ley ser
 
 En los casos en que se realicen sacrificios de especies en veda o protegidas o se lleven a cabo actos que contravengan las disposiciones de conservación de vida silvestre fuera de su hábitat natural, se estará a lo dispuesto por la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y la Ley General de Vida Silvestre
 
-*REFORMADO, P.O. 18 DE MAYO DE 2023*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2023*
 
 Para efectos de determinar el monto de la multa, la autoridad municipal analizará los actos de crueldad, la gravedad de la falta y el daño causado, quedando prohibidas las multas fijas.
 
 En caso de reincidencia, la autoridad municipal competente podrá duplicar las sanciones económicas. Se consideran reincidentes quienes cometan una falta dentro del año siguiente a la fecha en que hubieren sido sancionados por violaciones a lo previsto en esta ley.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Las personas servidoras públicas obligadas a hacer cumplir la presente ley y que hagan caso omiso a sus obligaciones, serán sancionadas según las consecuencias que se deriven de su conducta u omisión conforme a lo dispuesto en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Nayarit.
 
 #### CAPITULO IV · DE LOS RECURSOS
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 Contra los actos y resoluciones administrativas que dicten o ejecuten las autoridades competentes, en aplicación del presente ordenamiento, los afectados podrán interponer juicio ante el Tribunal de Justicia Administrativa de Nayarit, en los términos de la ley de la materia, o el recurso de inconformidad ante la Comisión Municipal, mismo que deberá interponerse dentro de los cinco días siguientes a la fecha de su notificación.
 
 El recurso tiene como objeto revocar, modificar o confirmar la resolución reclamada.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2026*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2026*
 
 El recurso se interpondrá por escrito, debiéndose plasmar el nombre, domicilio y firma de la persona promovente, señalar los agravios y adjuntar las pruebas de que se dispongan, así como la constancia que acredite su personalidad.
 

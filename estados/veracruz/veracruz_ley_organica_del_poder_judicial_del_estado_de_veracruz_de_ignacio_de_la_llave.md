@@ -334,9 +334,9 @@ XXII. Conocer de los demás asuntos que expresamente establezcan la Constitució
 
 ##### SECCIÓN TERCERA · De la Presidencia del Tribunal Superior de Justicia
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 16.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El Tribunal Superior será presidido por una Magistrada o Magistrado electo para integrar dicho órgano, que no integrará Sala. La Presidencia se renovará cada tres años en términos de lo dispuesto por el segundo párrafo del artículo 57 de la Constitución Política del Estado..
 
@@ -418,9 +418,9 @@ Cuando se trate de asuntos cuya resolución requiera el colegio, deberá estar p
 
 En caso de que el proyecto de la ponencia no resulte aprobado, otra Magistratura redactará la resolución correspondiente, quedando el proyecto de la ponencia como voto particular. Las sesiones en las que se expongan y discutan los asuntos serán públicas, salvo en los casos en que la ley, la moral o el interés público exijan que sean privadas.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 Las excusas o impedimentos para conocer de un asunto que presenten las y los Magistrados serán calificados y resueltos de inmediato por la Sala de su adscripción, y se comunicarán a la Presidencia del Tribunal Superior para proveer lo conducente a la suplencia, en la forma y términos previstos en esta Ley y el Reglamento del Tribunal Superior.
 
@@ -648,9 +648,9 @@ VIII. Conocer de los demás asuntos que expresamente establezcan la Constitució
 
 ##### SECCIÓN CUARTA · De la Presidencia del Tribunal de Conciliación y Arbitraje
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 Ocupará la Presidencia del Tribunal de Conciliación la Magistrada o el Magistrado electo para integrar dicho Tribunal que haya obtenido la mayor votación en la elección que corresponda; durará en el cargo dos años y se renovará de manera rotativa en función de la votación obtenida.
 
@@ -778,9 +778,9 @@ II. Órgano de Evaluación del Desempeño Judicial.
 
 El Órgano de Investigación tendrá a su cargo la investigación de los hechos u omisiones que puedan constituir responsabilidades administrativas de las personas que ejercen funciones jurisdiccionales en el Poder Judicial, en los términos establecidos en esta Ley, en los acuerdos generales que emita el propio Tribunal de Disciplina, así como en la Ley General de Responsabilidades Administrativas.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El Órgano de Evaluación será competente para la evaluación y el seguimiento del desempeño de las Magistradas, los Magistrados, las Juezas, los Jueces y los órganos jurisdiccionales del Poder Judicial, en los términos previstos en esta Ley y en los acuerdos generales que emita el propio Tribunal de Disciplina.
 
@@ -958,9 +958,9 @@ El Órgano de Evaluación podrá aplicar los métodos de evaluación que estime 
 
 Los procesos de evaluación del desempeño serán las evaluaciones ordinarias, extraordinarias y de seguimiento.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El Órgano de Evaluación realizará el procedimiento de evaluación ordinaria del desempeño de las Magistradas, los Magistrados, las Juezas y los Jueces una vez transcurridos los primeros noventa días naturales desde su toma de protesta y antes de que concluya el primer año de su mandato. La evaluación tendrá como finalidad identificar necesidades de capacitación y fortalecer la calidad de la función jurisdiccional.
 
@@ -1538,17 +1538,17 @@ La integración de los juzgados Mixtos, será similar a la de los Civiles y Merc
 
 ##### SECCIÓN TERCERA · De los requisitos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 116.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
 
 Las Juezas y Jueces de Primera Instancia se elegirán por el principio de mayoría relativa, en una sola circunscripción estatal y atendiendo a la materia o especialidad del cargo, a través de sufragio universal, libre, secreto, directo, personal e intransferible; durarán en su encargo nueve años, podrán ser reelectos y, si lo fueren, sólo podrán ser privados de sus cargos en términos del Título Quinto de la Constitución Política del Estado de Veracruz, salvo que se ausenten de manera definitiva, dejen de cumplir con los requisitos señalados para ser Jueza o Juez, se actualicen los supuestos previstos para el retiro forzoso o exista resolución del Tribunal de Disciplina.
 
 Los requisitos e impedimentos, para ser Jueza o Juez de Primera Instancia, serán los señalados por la Constitución Política del Estado.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 116 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 Dentro de los tres días hábiles siguientes a la toma de protesta, el Órgano de Administración Judicial realizará la adscripción de las Juezas y los Jueces electos. La adscripción deberá corresponder a la materia o especialidad para la cual fueron electos y atender las necesidades del servicio, sin alterar el resultado de la elección.
 
@@ -1866,9 +1866,9 @@ IV. Podrán otorgarse licencias hasta por el plazo de un año para realizar, con
 
 Las ausencias a que se refieren las fracciones II, III y IV se concederán sin goce de sueldo. Las mismas disposiciones, en lo conducente, aplicarán para quienes integren el Órgano de Administración.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 150 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 Las licencias de las Juezas y los Jueces de Primera Instancia que excedan de un mes serán resueltas por el Órgano de Administración Judicial, sin goce de sueldo y por causa justificada. No podrán otorgarse con carácter indefinido ni modificar la duración constitucional del encargo.
 
@@ -1894,17 +1894,17 @@ II. El Órgano de Administración lo acordará e incluirá la vacante en el info
 
 En lo conducente, se observará el mismo procedimiento en el caso de ausencias definitivas de integrantes del Órgano de Administración.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 152 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 La Magistrada, el Magistrado, la Jueza o el Juez que pretenda contender por un cargo de elección judicial distinto al que ocupa deberá separarse mediante renuncia expresa e irrevocable, en los términos y plazos previstos en la Constitución y en la legislación electoral.
 
 La postulación para el mismo cargo no exigirá renuncia, sin perjuicio de las reglas electorales aplicables
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 153.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 El órgano de administración judicial resolverá sobre los casos de renuncia, licencia, ausencia temporal y falta definitiva del personal que integre los Tribunales, los Juzgados de Primera Instancia y los órganos administrativos, con excepción de Magistradas y Magistrados.
 
@@ -2068,9 +2068,9 @@ El Órgano de Administración se integrará por cinco personas en los términos 
 
 Cada integrante del Órgano de Administración contará con las Secretarías de Estudio y Cuenta, así como Oficiales Judiciales, necesarios para el ejercicio de sus atribuciones, de conformidad con la disponibilidad presupuestal.
 
-*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 168.
+
+*REFORMADO, G.O. 28 DE AGOSTO DE 2026*
 
 La Presidencia del Órgano de Administración Judicial durará tres años y será rotatoria entre sus integrantes. Al inicio de cada periodo, el Pleno del Órgano de Administración Judicial determinará mediante insaculación pública quién la ejercerá entre las personas integrantes que no la hayan ocupado durante su encargo. La Presidencia ejercerá las atribuciones que le confiere el artículo 184 de esta Ley.
 
@@ -2092,9 +2092,9 @@ Las sesiones ordinarias del Pleno del Órgano de Administración serán privadas
 
 El Pleno del Órgano de Administración podrá sesionar de manera extraordinaria a solicitud de cualquiera de sus integrantes. Dicha solicitud deberá presentarse a la Presidencia del propio Órgano de Administración a fin de que emita la convocatoria correspondiente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 173.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE AGOSTO DE 2026*
 
 Las resoluciones del Pleno del Órgano de Administración Judicial se tomarán por el voto de la mayoría de las y los integrantes presentes, y por mayoría calificada de cuatro votos tratándose de los casos previstos en las fracciones I, II, XI, XIII, XIV, XV, XVI, XVII, XL, XLII, XLIV y XLV del artículo 174 de esta Ley.
 
@@ -2208,9 +2208,9 @@ XLIV. Generar y coordinar una política estatal de difusión de la cultura jurí
 
 XLV. Desempeñar cualquier otra función que la ley encomiende al Órgano de Administración.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 174 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 Para efectos de la elección judicial, el órgano de administración judicial integrará y mantendrá actualizado un informe de cargos que contendrá, por cada plaza, la denominación del cargo, órgano jurisdiccional, materia o especialidad, distrito judicial, periodo constitucional, situación de vacancia y fecha en que deba renovarse.
 
@@ -2302,9 +2302,9 @@ El Secretariado Ejecutivo del Pleno, a través de la Junta de Coordinación, aux
 
 Corresponderá al Secretariado Ejecutivo del Pleno del Órgano de Administración presentar quejas o denuncias ante el Tribunal de Disciplina, así como proporcionarle, de oficio o cuando el Tribunal de Disciplina formalmente lo requiera, la información y documentación que pueda constituir indicio o medios de prueba en la investigación y determinación de responsabilidades administrativas de las personas trabajadoras del Poder Judicial.
 
-*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 187 Bis.
+
+*ADICIONADO, G.O. 28 DE AGOSTO DE 2026*
 
 Corresponderá al Secretariado Ejecutivo del Pleno del órgano de administración judicial certificar las copias o reproducciones de las actas, acuerdos, resoluciones, constancias, documentos, correspondencia y expedientes de naturaleza administrativa que obren bajo su resguardo.
 

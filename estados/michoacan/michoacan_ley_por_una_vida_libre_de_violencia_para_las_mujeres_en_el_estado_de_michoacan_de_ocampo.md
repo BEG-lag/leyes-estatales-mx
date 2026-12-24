@@ -150,9 +150,9 @@ XVI. El establecer procedimientos arbitrales y administrativos para los casos do
 
 La violencia familiar es todo acto de poder u omisión intencional dirigido a dominar, someter, controlar o agredir física, verbal, psicoemocional, sexual, patrimonial o económicamente a las mujeres, dentro o fuera del domicilio conyugal, realizado por personas con quien tengan relación de parentesco por consanguinidad y tengan o hayan tenido relación por matrimonio, concubinato o mantengan o hayan mantenido una relación de hecho.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 Los tipos de violencia contra las mujeres son:
 
@@ -220,9 +220,9 @@ Para efectos del presente artículo se entiende por persona significativa cualqu
 
 X. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad, la salud y la libertad de las mujeres.
 
-*ADICIONADO, P.O. 7 DE JULIO DE 2020*
-
 ###### ARTÍCULO 9 BIS.
+
+*ADICIONADO, P.O. 7 DE JULIO DE 2020*
 
 La violencia política contra las mujeres puede expresarse, entre otras, a través de las siguientes conductas:
 
@@ -240,9 +240,9 @@ VI. Proporcionar a las mujeres que ocupan un cargo de elección popular, informa
 
 VII. Obstaculizar la campaña de modo que se impida que la competencia electoral se desarrolle en condiciones de igualdad.
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 18 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 18 DE FEBRERO DE 2022*
 
 La violencia familiar también incluye:
 
@@ -320,9 +320,9 @@ IV. Prohibir procedimientos de mediación o conciliación, por ser inviables en 
 
 V. Garantizar la instalación y el mantenimiento de refugios para las víctimas y sus hijas e hijos menores de edad o incapaces; la información sobre su ubicación será reservada y proporcionarán apoyo psicológico y legal especializados y gratuitos. Las personas que laboren en los refugios deberán contar con la cédula profesional expedida por la autoridad competente, correspondiente a la especialidad en que desarrollen su trabajo. En ningún caso podrán laborar en los refugios personas que hayan sido sancionadas por ejercer algún tipo violencia.
 
-*REFORMADO, P.O. 7 DE JULIO DE 2020*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 7 DE JULIO DE 2020*
 
 Las autoridades responsables de la aplicación de esta Ley, estarán obligadas a elaborar acciones y políticas públicas que integren:
 
@@ -350,9 +350,9 @@ III. El establecimiento de un banco de datos sobre las órdenes de protección y
 
 #### CAPÍTULO IV · SISTEMA Y SUBSISTEMAS
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 El Sistema Estatal es el conjunto de dependencias y entidades de la administración pública estatal, las autoridades municipales, los representantes de los poderes Legislativo y Judicial y representaciones de instituciones académicas y de investigación, así como organismos de la sociedad civil.
 
@@ -436,9 +436,9 @@ Las organizaciones de la sociedad civil que se incorporen al Sistema Estatal, de
 
 El procedimiento para la incorporación de instituciones académicas, de investigación y organizaciones de la sociedad civil, estará debidamente contemplado en el Reglamento, y ante la falta de respuesta institucional para el ingreso, aplicará la afirmativa ficta.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 El Sistema Estatal será presidido por el Secretario de Gobierno, siendo la Secretaria Ejecutiva del mismo la titular de la Secretaría de Igualdad Sustantiva y Desarrollo de las Mujeres Michoacanas, y podrán ser invitados a las sesiones ordinarias o extraordinarias, a propuesta de dos o más miembros del Sistema Estatal, los servidores públicos o miembros de la sociedad civil que se considere conveniente. El Sistema Estatal se creará por medio de un acuerdo institucional suscrito por los respectivos titulares de las instituciones que lo integran.
 
@@ -452,9 +452,9 @@ II. Subsistema de Acciones Temporales; y,
 
 III. Subsistema de Armonización.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2017*
 
 El Sistema Estatal se reunirá por lo menos trimestralmente en sesiones ordinarias, que serán convocadas por la Presidencia a través de la Secretaría Ejecutiva, misma que deberá elaborar una propuesta de calendario anual de sesiones para su aprobación en el Pleno.
 
@@ -524,9 +524,9 @@ VI. Brindar la asesoría que requieran los municipios a fin de suscribir conveni
 
 VII. Rendir ante el Congreso del Estado un informe anual en el mes de noviembre respecto de las políticas públicas, acciones gubernamentales que señala el presente ordenamiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
 
 Corresponde al Titular de la Secretaría de Desarrollo Social y Humano desempeñar las siguientes facultades:
 
@@ -546,9 +546,9 @@ III. Proporcionar información, formación y capacitación a todo el personal de
 
 IV. Formular y aplicar programas que permitan la detección temprana de los problemas de violencia contra las mujeres en los centros educativos, para que se dé una primera respuesta urgente a las alumnas que sufren algún tipo de violencia.
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 31 bis.
+
+*ADICIONADO, P.O. 14 DE AGOSTO DE 2018*
 
 Corresponde al titular de la Secretaría de Cultura desempeñar las siguientes facultades:
 
@@ -624,9 +624,9 @@ VIII. Cumplir con cada una de las atribuciones que le confiere la normatividad a
 
 La seguridad pública deberá prestarse con perspectiva de género, atendiendo en todo momento a la precaución razonable que requieran las mujeres.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2017*
 
 La Secretaría de Igualdad Sustantiva y Desarrollo de las Mujeres Michoacanas establecerá las políticas en materia de violencia contra las mujeres en el Estado, en coordinación con las dependencias, entidades y unidades administrativas de la Administración Pública Estatal y Municipal, en apego a la Política Nacional respectiva, desarrollando, entre otras facultades, las siguientes:
 
@@ -656,9 +656,9 @@ XII. Proporcionar la asistencia y protección social a las mujeres víctimas de 
 
 XIII. Integrar, organizar y sistematizar el Banco Estatal de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Corresponde a la Fiscalía General del Estado desempeñar las siguientes facultades:
 
@@ -716,9 +716,9 @@ La orden de protección deberá estar debidamente fundada y motivada y ser ejecu
 
 La presente orden de protección debe ser notificada a las autoridades que se considere deban enterarse para efectos de su cooperación inmediata, considerando como mínimo, a la laboral, para efecto de permitir la ausencia de la trabajadora, con goce de sueldo, por el tiempo que se emita la orden; y la educativa, de tener menores hijos a su guarda y custodia, para que sea justificada la inasistencia de los menores de edad a clase; independientemente de las demás a quien deba notificarse, según el caso particular de la mujer violentada, para su colaboración en mantener la integridad y seguridad de la víctima y sus menores hijos.
 
-*ADICIONADO, P.O. 7 DE JULIO DE 2020*
-
 ###### ARTÍCULO 39 BIS.
+
+*ADICIONADO, P.O. 7 DE JULIO DE 2020*
 
 Corresponde al Instituto Electoral de Michoacán en el ámbito de su competencia:
 
@@ -958,9 +958,9 @@ IV. El Gobernador del Estado deberá asignar los recursos presupuestales necesar
 
 V. Hacer del conocimiento público el motivo de la alerta de violencia de género, y la zona territorial que abarcan las medidas a implementar.
 
-*ADICIONADO, P.O. 30 DE AGOSTO DE 2022*
-
 ###### ARTÍCULO 59 BIS.
+
+*ADICIONADO, P.O. 30 DE AGOSTO DE 2022*
 
 El Poder Legislativo, a través de la Comisión de Igualdad Sustantiva y de Género, crea el Observatorio para dar seguimiento al Programa de Trabajo que atiende las Alertas de Violencia de Género contra las Mujeres en el Estado de Michoacán de Ocampo, el cual estará integrado por:
 
@@ -992,9 +992,9 @@ II. Preventivas; y,
 
 III. De naturaleza Civil.
 
-*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 22 DE AGOSTO DE 2016*
 
 Las órdenes de protección de emergencia y preventivas deberán otorgarse por las autoridades competentes inmediatamente que se hacen del conocimiento de los hechos que las generan y se mantendrán vigentes hasta que la víctima de violencia deje (sic) estar expuesta al riesgo, en función del interés superior a la víctima.
 

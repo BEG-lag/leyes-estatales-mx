@@ -469,23 +469,23 @@ El desarrollo tecnológico y la innovación, asociados a la actualización, a la
 
 #### Capítulo VI · Educación Indígena
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 En el Estado de San Luis Potosí se garantizará el ejercicio de los derechos educativos, culturales y lingüísticos a todas y todos los integrantes de pueblos y comunidades indígenas o afromexicanas, así como migrantes y jornaleros conforme a lo establecido en los tratados internacionales sobre la materia, la Constitución Política de los Estados Unidos Mexicanos y la presente ley. Las acciones educativas para estos pueblos y comunidades, por parte del Gobierno del Estado y los Municipios, se encaminarán a garantizar e incrementar los niveles de escolaridad, favoreciendo la educación bilingüe intercultural, la alfabetización, la conclusión de la educación básica, la capacitación productiva y la educación media superior y superior, y contribuirán al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de sus tradiciones oral y escrita, como de sus lenguas, como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.
 
 La educación que se imparta en poblaciones en donde se encuentren asentadas comunidades indígenas de las diferentes etnias de la entidad, así como granjas agrícolas deberá ser plurilingüe e intercultural y atenderá las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y las culturas de la Entidad.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 Las autoridades educativas estatal y municipal, en el ámbito de sus competencias, consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2° de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 En materia de educación indígena, las autoridades educativas estatal y municipal deberán realizar, entre otras acciones, las siguientes:
 
@@ -525,17 +525,17 @@ Así mismo, se fomentará entre las instituciones educativas la apreciación y l
 
 #### Capítulo VIII · Educación Inclusiva
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 La educación inclusiva se refiere al conjunto de acciones orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos, al eliminar prácticas de discriminación, exclusión y segregación.
 
 La educación inclusiva se basa en la valoración de la diversidad, adaptando el sistema para responder con equidad a las características, necesidades, intereses, capacidades, habilidades y estilos de aprendizaje de todos y cada uno de los educandos.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 La educación inclusiva tiene como finalidad favorecer el aprendizaje de todos los educandos en todos los tipos y niveles educativos, con énfasis en los que están excluidos, marginados o en riesgo de estarlo. Para tal efecto, las acciones del Gobierno del Estado y los municipios, en el ámbito de su competencia, en la materia buscarán:
 
@@ -551,9 +551,9 @@ V. Realizar los ajustes razonables para las personas con discapacidad; tales com
 
 VI. Proporcionar a las personas con discapacidad la posibilidad de aprender y desarrollar habilidades para la vida que favorezcan su inclusión laboral, a fin de propiciar su participación plena y en igualdad de condiciones en el ámbito educativo y social.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 En la aplicación de esta Ley, se garantizará el derecho a la educación a los niños, niñas y jóvenes con discapacidad, o que enfrenten barreras para el aprendizaje y la participación o aptitudes sobresalientes garantizando una educación inclusiva en todos los niveles y modalidades educativas
 
@@ -575,9 +575,9 @@ VII. Promover actitudes, prácticas y políticas incluyentes para la eliminació
 
 Para la prestación de los servicios de educación especial a los que se refiere el presente artículo y que se cumpla con el principio de inclusión, deberán observarse los lineamientos con los criterios orientadores que al efecto emita la autoridad educativa federal y local.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 Para garantizar la educación inclusiva, las autoridades educativas estatal y municipales, en el ámbito de su competencia, ofrecerán las medidas pertinentes, entre ellas:
 
@@ -593,17 +593,17 @@ V. Proporcionar a los educandos con barreras en el aprendizaje y la participaci�
 
 VI. Facilitar el aprendizaje de las diferentes lenguas originarias a efecto de atender a educandos de Educación indígena que presenten: discapacidad, barreras en el aprendizaje y la participación o aptitudes sobresalientes.
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 En el Sistema Educativo Estatal se atenderán, en lo conducente, las disposiciones en materia de accesibilidad señaladas en la presente Ley, en la Ley para la Inclusión de las Personas con Discapacidad en el Estado y Municipios de San Luis Potosí, en Ley para Prevenir y Erradicar la Discriminación para el Estado de San Luis Potosí y en los demás ordenamientos jurídicos aplicables.
 
 #### Capítulo IX · Educación para Personas Adultas
 
-*REFORMADO P.O. DEL 30 DE ABRIL 2026*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. DEL 30 DE ABRIL 2026*
 
 El Gobierno del Estado y los municipios, en el ámbito de sus competencias, generarán y aplicarán estrategias que aseguren el derecho de las personas adultas a ingresar a las instituciones educativas en sus distintos tipos y modalidades, para lo cual, entre otras, ofrecerán acceso a programas y servicios educativos para personas adultas, que consideren sus contextos familiares, comunitarios, laborales y sociales; de igual manera, se promoverá la capacitación de las tecnologías de la información y la comunicación, promoviendo la alfabetización digital como un medio para fortalecer el ejercicio de sus derechos y favorecer su plena integración social.
 
@@ -939,9 +939,9 @@ El Gobierno del Estado y los municipios, en el ámbito de su competencia, establ
 
 El Gobierno del Estado y los municipios, en el ámbito de su competencia, ofrecerán servicios de orientación educativa, de trabajo social y de psicología desde la educación básica hasta la educación superior, de acuerdo con la suficiencia presupuestal y a las necesidades de cada plantel, a fin de fomentar una conciencia crítica que perfile a los educandos en la selección de su formación a lo largo de la vida para su desarrollo personal y contribuir al bienestar de sus comunidades.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 76 BIS.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 Las autoridades educativas en el Estado capacitarán técnica y operativamente al personal docente en primeros auxilios psicológicos, para tal efecto se coordinarán con la Secretaría de Salud, y podrán celebrar convenios de colaboración con las instituciones educativas para tal fin.
 
@@ -993,9 +993,9 @@ La omisión de esta obligación será sancionada conforme a la legislación pena
 
 Cuando exista ausentismo del educando por cinco días consecutivos o siete acumulados en un mes, sin que exista justificación por escrito de madres y padres de familia o tutores o quienes ejerzan la patria potestad, las autoridades escolares de las escuelas públicas y privadas del tipo básico deberán dar aviso a las instancias encargadas de la protección de los derechos de niñas, niños y adolescentes, para los efectos correspondientes, en términos de la legislación aplicable.
 
-*ADICIONADO P.O. 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 83 BIS.
+
+*ADICIONADO P.O. 17 DE NOVIEMBRE DE 2026*
 
 En los casos en que estudiantes incurran en actos de violencia en contra de personal docente o educativo, las autoridades escolares deberán:
 
@@ -1051,9 +1051,9 @@ IX. Elaborar y difundir materiales educativos para la prevención y atención de
 
 X. Elaborar y difundir materiales educativos para la prevención del embarazo en niñas, niños y adolescentes, así como relativas al suicidio.
 
-*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
-
 ###### ARTÍCULO 85.
+
+*REFORMADO P.O. DEL 22 DE MAYO DE 2026*
 
 Los protocolos de actuación que refiere el artículo 83 de esta Ley entre otros, serán elaborados de manera conjunta por la Autoridad Educativa Estatal, Fiscalía General del Estado, el Sistema Estatal para el Desarrollo Integral de la Familia, la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado y la Comisión Estatal de Derechos Humanos, para la prevención y atención de la violencia que se genere en el entorno escolar, familiar o comunitario contra cualquier integrante de la comunidad educativa, para su detención oportuna y para la atención de accidentes que se presenten en el plantel educativo, A su vez, determinará, los mecanismos para la medición y resolución pacífica de controversias que se presenten entre los integrantes de la comunidad educativa.
 
@@ -1105,9 +1105,9 @@ Al efecto deberán observarse los criterios para la reducción de la carga admin
 
 En las actividades de supervisión las autoridades educativas darán prioridad, respecto de los aspectos administrativos, a los apoyos técnicos, didácticos y demás para el adecuado desempeño de la función docente. Asimismo, se fortalecerá la capacidad de gestión de las autoridades escolares y la participación de las madres y padres de familia o tutores.
 
-*ADICIONADO EN EL P.O. DEL 16 DICIEMBRE 2025*
-
 ###### ARTÍCULO 88 BIS.
+
+*ADICIONADO EN EL P.O. DEL 16 DICIEMBRE 2025*
 
 Las autoridades educativas estatales y municipales deberán actuar con apego a los derechos humanos y la dignidad del personal docente que hayan sido denunciados por presuntos actos de violencia, acoso u hostigamiento en contra de docentes.
 
@@ -1757,9 +1757,9 @@ II. Con dictámenes, certificados, constancias o documentos emitidos por autorid
 
 III. Con planes y programas de estudio que la autoridad otorgante considere procedentes, en el caso de educación distinta de la inicial, preescolar, la primaria, la secundaria, la normal, y demás para la formación de maestros de educación básica.
 
-*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 134.
+
+*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
 
 La autoridad educativa estatal publicará, en el Periódico Oficial del Estado, “Plan de San Luis” y en su portal electrónico, una relación de las instituciones a las que hayan concedido autorización o reconocimiento de validez oficial de estudios. Asimismo, publicarán, oportunamente y en cada caso, la inclusión o la supresión en dicha lista de las instituciones a las que se les revoquen o retiren las autorizaciones o reconocimientos respectivos, así como aquellas que sean clausuradas.
 
@@ -1775,9 +1775,9 @@ Los particulares que impartan estudios con autorización o con reconocimiento de
 
 La documentación o publicación relacionada con la prestación u oferta del servicio educativo que imparten deberá ajustarse a los lineamientos que emita la autoridad educativa estatal y serán objeto de verificación por la unidad administrativa competente, conforme al procedimiento que se establezca en el reglamento aplicable y previo pago de los derechos que determine la Ley de Ingresos del Estado de San Luis Potosí para el Ejercicio Fiscal respectivo.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 134 BIS.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 La publicidad educativa observará los principios de veracidad, verificabilidad, claridad, completitud, identificación de su carácter y ausencia de inducción al error, conforme a lo previsto en la legislación aplicable. Dichos principios deberán interpretarse en congruencia con las disposiciones federales en materia de accesibilidad universal, sin que ello implique la creación de obligaciones adicionales a las ya contempladas en la normativa federal vigente.
 
@@ -1825,9 +1825,9 @@ IX. Dar aviso a la autoridad educativa competente del cambio de domicilio donde 
 
 X. Garantizar un ambiente libre de violencia física, sexual y mental, mediante protocolos autorizados por la Secretaría de Educación.
 
-*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 136.
+
+*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Los particulares que presten servicios por los que se impartan estudios sin reconocimiento de validez oficial, deberán mencionarlo de manera expresa en su correspondiente documentación y en la publicidad que dirijan al público. Asimismo, deberán:
 
@@ -1859,21 +1859,21 @@ Para efectos del presente artículo, las personas usuarias de estos servicios pr
 
 Derivado de las acciones de vigilancia, si las autoridades respectivas identifican que los particulares han aumentado los costos en la prestación de los servicios educativos sin apego a las disposiciones aplicables en la materia, darán aviso a las autoridades competentes para los efectos a los que haya lugar.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 137 BIS.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 La autoridad educativa estatal podrá ordenar visitas de inspección de verificación respecto de solicitudes de incorporación o modificaciones al acuerdo de incorporación o de reconocimiento de validez oficial, para verificar el cumplimiento de requisitos de higiene, protección civil, accesibilidad y demás aplicables.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 137 TER.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Las visitas de inspección ordinarias se realizarán al menos una vez al año, para verificar el cumplimiento del artículo 3° de la Constitución Política de los Estados Unidos Mexicanos, de la Ley General de Educación, de esta Ley y demás disposiciones aplicables.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 137 QUÁTER.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Las visitas de inspección extraordinarias, procederán cuando exista hecho susceptible de constituir infracción o riesgo a los derechos de los educandos.
 
@@ -2003,9 +2003,9 @@ Para determinar la sanción, se considerarán las circunstancias en que se comet
 
 Respecto de las infracciones señaladas en las fracciones II, III, IV, V, VI, VIII, XXI, XXII y XXIV del artículo 138 de esta Ley, siempre y cuando no sea reincidente, si el particular se allanaré al procedimiento, esta circunstancia se tomará en consideración para determinar la multa en los montos mínimos de conformidad con lo establecido en el anterior artículo.
 
-*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 141.
+
+*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Las multas impuestas por la autoridad educativa estatal que no sean pagadas dentro del término establecido en la resolución correspondiente se constituirán en crédito fiscal y serán ejecutadas por la instancia que determine la Secretaría de Finanzas del Estado, conforme a los procedimientos y disposiciones aplicables.
 
@@ -2229,9 +2229,9 @@ Para imponer una sanción, la autoridad educativa estatal deberá notificar prev
 
 El particular tendrá siempre el derecho de allanarse en cualquiera de las etapas del procedimiento, aceptando la comisión parcial o total de las infracciones por las que se instauró el procedimiento.
 
-*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 157 BIS.
+
+*ADICIONADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Presentado el allanamiento por el particular, la autoridad educativa fijará fecha y hora para su ratificación. Ratificado el allanamiento, se procederá a dictar la resolución correspondiente dentro de los diez días hábiles siguientes, imponiendo las sanciones aplicables.
 
@@ -2249,9 +2249,9 @@ El desahogo de las pruebas ofrecidas y admitidas se realizará dentro de un plaz
 
 Concluido el desahogo de pruebas, y antes de dictar resolución, se pondrán las actuaciones a disposición de los interesados, para que, en su caso, en un plazo de diez días hábiles formulen alegatos, los que serán tomados en cuenta por la autoridad educativa estatal al dictar la resolución.
 
-*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
-
 ###### ARTÍCULO 160.
+
+*REFORMADO P.O. DEL 04 DE JUNIO DE 2026*
 
 Transcurrido el plazo para formular alegatos, se dictará la resolución definitiva dentro de los diez días hábiles siguientes.
 

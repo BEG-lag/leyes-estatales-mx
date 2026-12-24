@@ -336,15 +336,15 @@ c) Consejero de dirección académica designado por autoridad.
 
 II. Integrantes de órganos de control, jurisdicción y vinculación que se denominan, según sea el caso: Contralor, Defensor y Presidente e integrantes de estas instancias.
 
-*REFORMADO, P.O. EDICIÓN No. 92 ALCANCE III, 14 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. EDICIÓN No. 92 ALCANCE III, 14 DE NOVIEMBRE DE 2025*
 
 El proceso de elección, nombramiento, remoción y revocación de mandato de las autoridades universitarias y de las y los integrantes de los órganos de gobierno, se sujetará a lo establecido en la presente Ley, el Estatuto y el Reglamento respectivo.
 
-*REFORMADO, P.O. EDICIÓN No. 92 ALCANCE III, 14 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. EDICIÓN No. 92 ALCANCE III, 14 DE NOVIEMBRE DE 2025*
 
 La duración en el cargo de las autoridades universitarias y de las y los integrantes de los órganos de gobierno, será la siguiente:
 

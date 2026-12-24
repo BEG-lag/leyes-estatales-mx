@@ -26,9 +26,9 @@ Las disposiciones de esta ley son de orden público, de interés social y de obs
 
 El objeto de la presente ley es reducir la pobreza extrema en el estado, procurar la igualdad de oportunidades y la ampliación de capacidades, para que todos los coahuilenses que viven en esta condición, mejoren su calidad de vida y tengan garantizado el derecho a la alimentación, acceso a los servicios de salud y seguridad social, educación, calidad y espacios de la vivienda, el acceso a servicios básicos y un medio ambiente adecuado para su desarrollo, que favorezca el grado de cohesión social en el estado.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Serán sujetos de esta ley las personas o familias en situación de pobreza extrema en el estado, quienes gozan de los derechos y garantías sociales, en los términos de la Constitución Política del Estado de Coahuila de Zaragoza, de la Ley para el Desarrollo Social para el Estado de Coahuila de Zaragoza, los planes, estatales y municipales de desarrollo.
 
@@ -44,9 +44,9 @@ Los ayuntamientos, en la formulación de los planes de desarrollo municipal, deb
 
 Los planes de desarrollo municipal, deberán publicarse conforme a la normativa aplicable y hacerse del conocimiento del Congreso del Estado, a fin de que la Auditoría Superior, evalúe su cumplimiento de conformidad a los indicadores señalados en el párrafo anterior y emita las observaciones y recomendaciones procedentes.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Son de aplicación supletoria en lo conducente a la presente ley, las disposiciones de la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza, Ley General de Responsabilidades Administrativas, Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza, Ley de Desarrollo Social para el Estado de Coahuila de Zaragoza, y la Ley de Asistencia Social y Protección de Derechos del Estado de Coahuila de Zaragoza, así como las disposiciones legales aplicables.
 
@@ -114,9 +114,9 @@ II. Los ayuntamientos; y
 
 III. Los organismos públicos cuyo objeto tenga relación con la aplicación de la presente ley.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Además de los principios mencionados en el artículo 6 de la Ley para el Desarrollo Social para el Estado de Coahuila de Zaragoza, se deberán observar los siguientes:
 
@@ -200,9 +200,9 @@ a) Localizar zonas de atención prioritaria;
 
 b) Identificar y ubicar las familias o personas en situación de pobreza extrema.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 La Secretaría de Inclusión y Desarrollo Social, establecerá un registro o padrón de personas o familias en pobreza extrema en el que se documente la información relativa a los datos personales y apoyos que se brindarán, el cual deberá ser actualizado de manera constante.
 
@@ -238,9 +238,9 @@ Se otorgará en forma periódica en zonas de atención prioritaria, atención ju
 
 ##### Sección III · Acceso a la educación
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Se emprenderán acciones orientadas a apoyar la inscripción, permanencia y asistencia regular a la escuela primaria, secundaria y media superior de los hijos de las familias en situación de pobreza extrema. Las Secretarías de Inclusión y Desarrollo Social y de Educación, garantizarán que la inscripción a las escuelas de educación media, sean condonadas a los integrantes de las familias en pobreza extrema de acuerdo a los programas y sus reglas de operación; además se otorgarán becas educativas, apoyos para la adquisición de útiles escolares y uniformes escolares a cada uno de los niños, niñas y jóvenes favorecidos con los programas. Adicionalmente, en el caso de los becarios de educación media superior se otorgará un incentivo económico para que concluyan este nivel de estudios.
 
@@ -288,9 +288,9 @@ Se emprenderán acciones dirigidas a las personas que formen parte de las famili
 
 El estado y los municipios a través de sus unidades administrativas competentes, promoverán que el empleo que se ofrece a través de programas que se encuentran vigentes, proporcione acceso a sistema de pensiones y sea otorgado de acuerdo a las habilidades de la persona.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Para generar ingresos en forma autónoma, se fomentará a través de capacitaciones, talleres y cursos el establecimiento de microempresas y el autoempleo, e incorporación a la economía formal de aquellos que operen en forma irregular, procurando tengan acceso a sistemas de pensiones.
 
@@ -498,9 +498,9 @@ IV. Las aportaciones que al respecto aporten los ayuntamientos.
 
 El estado y los ayuntamientos deberán asignar la partida dentro de su presupuesto anual para que sea destinada al Fondo para la Prevención y el Combate a la Pobreza Extrema.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Los recursos del fondo serán administrados por la Comisión Interinstitucional a través de la Secretaría de Inclusión y Desarrollo Social. Trimestralmente la Secretaría de Fiscalización y Rendición de cuentas, revisará el correcto ejercicio del Fondo
 
@@ -508,9 +508,9 @@ Los recursos del fondo serán administrados por la Comisión Interinstitucional 
 
 #### Capítulo único · De las Quejas y denuncias
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021*
 
 Los servidores públicos que con motivo de la materia que regula esta ley, realicen acciones y a través de ellas, utilicen indebidamente su posición, para beneficiarse o favorecer a terceros que no se encuentran en situación de extrema pobreza, serán sancionados conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza, sin perjuicio de las acciones civiles o penales que procedan.
 

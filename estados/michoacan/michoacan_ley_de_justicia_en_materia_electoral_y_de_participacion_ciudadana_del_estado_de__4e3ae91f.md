@@ -21,9 +21,9 @@ congress_last_reform: '2023-06-02'
 
 #### CAPÍTULO I · DEL ÁMBITO DE APLICACIÓN Y DE LOS CRITERIOS DE INTERPRETACIÓN
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 La presente Ley es de orden público, de observancia general en todo el Estado y tiene por objeto resolver las controversias emanadas de los procesos electorales, así como todas aquellas que se susciten con motivo del ejercicio de los derechos político-electorales; y, en su caso, de los procedimientos de participación ciudadana previstos en la Constitución Local, así como de la elección de autoridades indígenas, conforme a sus normas, procedimientos y prácticas tradicionales, con pleno respeto a los derechos humanos.
 
@@ -113,9 +113,9 @@ Durante el proceso electoral todos los días y horas son hábiles. Los plazos se
 
 Cuando la violación reclamada en el medio de impugnación respectivo no se produzca durante el desarrollo de un proceso electoral, el cómputo de los plazos se hará contando solamente los días hábiles, debiendo entenderse por tales todos los días a excepción de los sábados, domingos y los inhábiles en términos de ley.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2020*
 
 Los medios de impugnación previstos en esta Ley deberán presentarse dentro de los cuatro días contados a partir del día siguiente a aquel en que se tenga conocimiento del acto, acuerdo o resolución impugnado, con excepción del juicio de inconformidad y del juicio para la protección de los derechos políticos electorales que serán de cinco días.
 
@@ -1067,35 +1067,35 @@ b) A la autoridad u órgano partidista responsable, a más tardar dentro de los 
 
 En los casos a que se refieren los incisos a) al c) del párrafo 1, del artículo 74 de este ordenamiento, cuando la sentencia que se dicte resulte favorable a los intereses de los promoventes y la autoridad responsable, federal o local, por razón de los plazos legales o por imposibilidad técnica o material, no los pueda incluir debidamente en la lista nominal de electores correspondiente a la sección de su domicilio, o expedirles el documento que exija la ley electoral para poder sufragar, bastará la exhibición de la copia certificada de los puntos resolutivos del fallo así como de una identificación para que los funcionarios electorales permitan que los ciudadanos respectivos ejerzan el derecho de voto el día de la jornada electoral, en la mesa de casilla que corresponda a su domicilio o, en su caso, en una casilla especial en los términos de la ley de la materia.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 79.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Tribunal en el desempeño de sus funciones en materia de acceso a la transparencia y protección de datos personales, se regirá de conformidad con las normas previstas en esta Ley, así como en la Ley de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Michoacán.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 80.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Toda la información en posesión del Tribunal será pública, completa, oportuna y accesible, sujeta a un claro régimen de excepciones que deberán estar definidas y ser además legítimas y estrictamente necesarias en una sociedad democrática.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 81.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 Toda la información pública generada, obtenida, adquirida, transformada o en posesión del Tribunal es pública y será accesible a cualquier persona, para lo que se deberán habilitar todos los medios, acciones y esfuerzos disponibles en los términos y condiciones que establezca la normativa aplicable.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 82.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Tribunal buscará, en todo momento, que la información generada tenga un lenguaje sencillo para cualquier persona y se procurará, en la medida de lo posible, su accesibilidad y traducción a lenguas indígenas.
 
 En la generación, publicación y entrega de información se deberá garantizar que ésta sea accesible, confiable, verificable, veraz, oportuna y atenderá las necesidades del derecho de acceso a la información de toda persona.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 ###### ARTÍCULO 83.
+
+*ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
 El Tribunal deberá documentar todo acto que derive del ejercicio de sus facultades, competencias o funciones.
 

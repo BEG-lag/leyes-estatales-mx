@@ -53,15 +53,15 @@ V.-El Patronato.
 
 La Junta Académica se constituye por dos representantes de cada Escuela, Instituto o Facultad que integran la Universidad Femenina, uno designado por los Maestros y otro por el alumnado y será el órgano técnico superior que determine toda la parte reglamentaria y pedagógica del funcionamiento de la Institución, conforme al Reglamento Interior de la misma. La Junta Académica la presidirá el Rector.
 
-*REFORMADO, G.O 14 DE FEBRERO DE 1959*
-
 ###### ARTICULO 6°.
+
+*REFORMADO, G.O 14 DE FEBRERO DE 1959*
 
 El Consejo de Administración estará constituído por cinco personas cuya designación estará a cargo de la Junta Académica de la propia Universidad.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
 
 El Rector o Rectora es el representante legal de la Universidad y su órgano ejecutivo, tanto técnico como administrativo. Su designación la hará el Consejo de Administración a propuesta de la Junta Académica.
 
@@ -69,9 +69,9 @@ El Rector o Rectora es el representante legal de la Universidad y su órgano eje
 
 Los Directores o Directoras de las Escuelas, Institutos, Facultades o Jefes de Departamento de Cultura Extra-escolar, serán designados por la Junta Académica a propuesta del Rector de la Universidad.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
-
 ###### ARTICULO 9°.
+
+*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
 
 El Patronato se integra por cinco personas que designará el Consejo de Administración por tiempo indefinido y con carácter honorario. Será este Patronato de carácter privado, independiente y exclusivament e ligado a la Universidad Femenina de Veracruz – Llave, en lo que respecta a las solicitudes de ésta y sus problemas específicos de organización sin intervención oficial. Asimismo, corresponderá al Patronato, conforme al plan de trabajo elaborado por la Rectoría, gestionar el mayor incremento del patrimonio universitario, así como el aumento a los ingresos de la Institución, pudiendo recurrir tanto a las esferas oficiales, como a la iniciativa privada en solicitud de cooperación.
 
@@ -79,9 +79,9 @@ El Patronato se integra por cinco personas que designará el Consejo de Administ
 
 Las Autoridades de la Universidad sólo podrán ser removidas de sus cargos, por causa justificada y después de ser oídas, en los términos que se fije en el Reglamento correspondiente.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
-
 ###### ARTICULO 11.
+
+*REFORMADO, G.O. 14 DE FEBRERO DE 1959*
 
 La Universidad tendrá un patrimonio propio para cumplir los fines a que se refiere el artículo 1° de esta Ley, y se constituirá con subsidios, donativos, derechos de colegiatura, inscripciones, exámenes, revalidación de estudios, expedición de títulos, y demás percepciones arancelarias.
 

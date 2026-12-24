@@ -34,15 +34,15 @@ Las personas que posean título de abogado, antes de ejercer la profesión, debe
 
 Únicamente serán registrados en el Libro especial que llevará el Superior Tribunal de Justicia, los títulos de abogado cuya legalidad y autenticidad quede satisfecha a juicio del propio Tribunal, sin perjuicio de que el interesado compruebe su personalidad y se identifique como poseedor legal del título.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 1937*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 1937*
 
 En los lugares del Estado en que se carezca de abogados Titulados podrá permitirse el ejercicio de esta profesión a tres personas de reconocida honorabilidad, que comprueben tener los conocimientos indispensables, a juicio del Superior Tribunal de Justicia.
 
-*REFORMADO, P.O. 7 DE MAYO DE 1938*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 7 DE MAYO DE 1938*
 
 Para los efectos del artículo anterior, los interesados dirigirán una solicitud al Superior Tribunal de Justicia, acompañando tres constancias escritas de Abogados Postulantes titulados radicados en el Estado, en las que se testimonie la aptitud práctica de los solicitantes en la materia, y una certificación del Presidente Municipal del lugar donde desea (sic) intachable conducta. El Superior Tribunal de Justicia al reren (sic) ejercer, comprobando que son conocidos del vecindario y de (sic) cibir (sic) la solicitud mandará publicarla, a costa del interesado, en el Periódico Oficial del Estado, y en un diario de información que se publique en el lugar más cercano a aquél en que radique el peticionario, siendo dichas publicaciones por tres veces de cinco en cinco días, agregando que se efectúa esa publicación, para que si hay alguien que tenga que hacer observaciones sobre la moralidad del solicitante, las haga y las pruebe suficientemente a juicio del propio Tribunal. Si hechas las publicaciones no se presenta observación alguna, o las que se hagan resultan infundadas, el Tribunal en vista de esta circunstancia y de los documentos que se mencionan, tiene facultades para conceder o negar el permiso por medio de oficio que se entregará a los peticionarios y que deberán exhibirlo ante los Tribunales cuando fueren requeridos para ello. Estos permisos podrá revocarlos cuando lo estime conveniente a los intereses de la sociedad, cuando se presentare queja de mal comportamiento en los beneficiados, o cuando en el lugar donde ejerzan se establezca con residencia fija, tres o más abogados titulados postulantes. En este último caso quedan sin efecto y se considerarán insubsistentes los permisos expedidos, sin necesidad de revocación especial. Los beneficiados con los permisos a que se refiere este Artículo deberán presentar en la primera promoción de los asuntos que se les encomienden el comprobante de estar al corriente en el pago de las contribuciones municipales o del Estado que les asignen las Leyes, sin cuyo requisito los Jueces repelarán las promociones que hicieron.
 

@@ -17,9 +17,9 @@ congress_last_reform: '2025-07-28'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Naturaleza y objeto de la Ley
 
@@ -55,17 +55,17 @@ V. Propiciar el fortalecimiento de la hospitalidad e interculturalidad en el est
 
 VI. Fomentar la participación individual y colectiva de la sociedad organizada con organismos gubernamentales, que promueva o procure la protección de los derechos humanos de las personas migrantes y sus familias.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Principios rectores de la Ley
 
 Los principios rectores de la presente Ley son: el respeto a la dignidad humana, igualdad, no discriminación, inclusión, la unión familiar, el interés superior de las niñas, niños y adolescentes, la integración cultural y social y la interseccionalidad; orientados a reconocer el respeto irrestricto de los derechos humanos de las personas migrantes y sus familias, en especial atención a los grupos en situación de vulnerabilidad.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Glosario
 
@@ -123,9 +123,9 @@ XIII. Secretaría: la Secretaría de Derechos Humanos.
 
 Derechos de los migrantes
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 5.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Son derechos de las personas migrantes y sus familias todos los conferidos por la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales ratificados por el Estado Mexicano, la Constitución Política para el Estado de Guanajuato y los demás ordenamientos aplicables.
 
@@ -231,17 +231,17 @@ A toda persona migrante le serán respetados sus derechos humanos sin distinció
 
 De manera adicional, en el caso de niñas, niños y adolescentes migrantes se garantizarán y atenderán, los derechos y principios establecidos para estos en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato, incluyendo el de la no privación de la libertad por motivos migratorios.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Coordinación entre autoridades
 
 El Poder Ejecutivo del Estado y los Ayuntamientos deberán coordinarse para el cumplimiento de los fines de la presente Ley, promoviendo la participación individual y colectiva de la sociedad organizada que procure la protección de los derechos humanos de las personas migrantes y sus familias.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Deber de protección de las autoridades
 
@@ -253,9 +253,9 @@ Supletoriedad
 
 En todo lo no previsto por la presente Ley, se observarán las disposiciones contenidas en la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, en los Tratados Internacionales de la materia ratificados por el Estado Mexicano y en las demás disposiciones legales en materia de población y de migración.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Previsión presupuestaria
 
@@ -265,9 +265,9 @@ Los Ayuntamientos deberán considerar lo previsto en este artículo dentro del P
 
 #### CAPÍTULO II · AUTORIDADES COMPETENTES
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Autoridades
 
@@ -277,9 +277,9 @@ Son autoridades competentes para la aplicación de esta ley: el Gobernador del E
 
 Atribuciones del Gobernador
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 11.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 La persona Titular del Poder Ejecutivo tendrá las siguientes atribuciones:
 
@@ -307,9 +307,9 @@ VI. Implementar acciones que fomenten el arraigo comunitario de las personas mig
 
 VII. Las demás que le otorgue esta Ley y demás ordenamientos legales.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Atribuciones de la Secretaría
 
@@ -457,9 +457,9 @@ VII. Establecer un subsistema de información sobre migración municipal que gen
 
 VIII. Las demás que le otorgue esta Ley y otros ordenamientos aplicables.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Oficinas municipales de atención
 
@@ -479,9 +479,9 @@ II. Tener la capacidad de hablar y escribir el idioma inglés; y
 
 III. Contar con estudios o experiencia comprobada en alguna de las materias de hospitalidad, interculturalidad o migración, así como en atención con perspectiva de género.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Deber de difusión
 
@@ -491,9 +491,9 @@ Las autoridades estatales y municipales, en el ámbito de su competencia, impuls
 
 Las campañas que sean promovidas contendrán lenguaje incluyente y mensajes con perspectiva de género.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Coadyuvancia del Estado con el Gobierno Federal y los municipios
 
@@ -505,9 +505,9 @@ P.O. 21 DE SEPTIEMBRE DE 2018)
 
 #### CAPÍTULO III · CONSEJO CONSULTIVO DE MIGRACIÓN
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Atribuciones del Consejo
 
@@ -537,9 +537,9 @@ VI. Coadyuvar en el diseño de proyectos específicos que tiendan a la protecci�
 
 VII. Las demás que le encomiende la Secretaría y las que se señalen en esta ley y en su reglamento.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 16 Ter.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Integración del Consejo
 
@@ -573,45 +573,45 @@ Las personas integrantes del Consejo tendrán derecho a voz y voto, con excepci�
 
 La inclusión de los tres municipios se realizará de manera rotatoria, anualmente y en el lugar subsecuente que arrojen lo estudios de población migrante.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 16 Quáter.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Carácter honorífico del cargo
 
 Los cargos de las personas integrantes del Consejo tendrán el carácter de honoríficos, por lo que no recibirán retribución, emolumento ni compensación alguna por el desempeño de sus funciones.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 16 Quinquies.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Colaboración y apoyo de la Secretaría
 
 La Secretaría prestará al Consejo la colaboración y el apoyo necesario para el ejercicio de sus atribuciones.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE JULIO DE 2024*
-
 #### CAPÍTULO IV · PROGRAMAS Y ACCIONES PARA LAS PERSONAS MIGRANTES Y SUS FAMILIAS
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 08 DE JULIO DE 2024*
 
 ###### Artículo 17.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Congruencia con la planeación nacional
 
 En su formulación y ejecución, el Plan Estatal de Desarrollo, el Programa de Gobierno, los Programas Sectoriales y los Programas Especiales deberán ser congruentes con los principios, objetivos e instrumentos de los programas de atención a las personas migrantes, integrados en la política nacional asegurando la incorporación de la perspectiva de género y de derechos humanos.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Generación de políticas públicas
 
 En la generación de las políticas públicas a cargo de la Administración Pública Estatal y Municipal, conforme a sus respectivos ámbitos de competencia, se observará como criterio obligatorio el reconocer, promover y garantizar los derechos de las personas migrantes y sus familias con un enfoque de género, de interseccionalidad y de interculturalidad.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Objetivos de los programas
 
@@ -653,9 +653,9 @@ X. Crear estrategias y acciones para atender los impactos de la migración en la
 
 XI. Implementar acciones dirigidas a la atención de las personas migrantes jornaleras agrícolas y sus familias.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Acceso a los programas
 
@@ -665,9 +665,9 @@ Las autoridades preverán los medios para facilitar el acceso a los programas gu
 
 Derechos y obligaciones de las personas beneficiarias
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 21.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Las personas beneficiarias de los programas y acciones de atención a migrantes tendrán los derechos y obligaciones siguientes:
 
@@ -693,9 +693,9 @@ II. Integrarse en los procesos de participación social, en apego a la normativi
 
 Deportación de personas migrantes
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 22.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Las autoridades estatales o municipales, en el ámbito de su competencia, coadyuvarán con las autoridades federales, en el caso de la deportación de personas migrantes guanajuatenses.
 
@@ -707,9 +707,9 @@ Para tal efecto se podrá apoyar a la persona deportada con un porcentaje del co
 
 Se deberá brindar atención de manera integral a las personas migrantes que, por diferentes factores o la combinación de ellos, enfrentan situaciones de vulnerabilidad con un enfoque intercultural, interseccional y con perspectiva de género.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Deportación por un delito
 
@@ -719,15 +719,15 @@ Cuando la causa de deportación haya sido la comisión de un delito grave en Mé
 
 Salvaguarda de los derechos del deportado
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 24.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 La Secretaría podrá solicitar la intervención de la Comisión Nacional de los Derechos Humanos o de la Procuraduría de los Derechos Humanos del Estado de Guanajuato, cuando una persona guanajuatense haya cometido un delito en el extranjero o en el país y sea extraditado conforme los tratados internacionales vigentes y la legislación penal aplicable, a fin de vigilar que la entrega a las autoridades correspondientes, se realice salvaguardando sus derechos a un trato digno y humano, sin que esto ponga en riesgo y la confidencialidad de las acciones.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Internación de cadáveres
 
@@ -735,17 +735,17 @@ Cuando una persona guanajuatense fallezca en el extranjero, las autoridades esta
 
 Los deudos de la persona guanajuatense fallecida podrán solicitar al Estado o al Municipio, según sea el caso, se les brinde asesoría para la realización de los trámites de internación al territorio nacional.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Petición de clemencia
 
 Cuando se notifique a la Secretaría de que una persona guanajuatense haya sido sentenciada a pena de muerte, ésta podrá solicitar la intervención oficial de la Secretaría de Relaciones Exteriores a fin de hacer una petición de clemencia, en los términos de la legislación aplicable.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Asistencia a la persona migrante
 
@@ -753,17 +753,17 @@ La Secretaría promoverá con el Sistema para el Desarrollo Integral de la Famil
 
 Toda persona migrante tiene derecho a recibir asistencia de las autoridades estatales y municipales en caso de retorno y, ante la presencia de desastres naturales, terrorismo u otros que afecten su salud, seguridad e integridad física, dentro y fuera del territorio del estado.
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 27 Bis.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Espacios de alojamiento o albergues
 
 La Secretaría promoverá con el Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato y ayuntamientos, así como con los titulares o responsables de los centros de asistencia social y las organizaciones de asistencia social, la habilitación de espacios de alojamiento o albergues para recibir personas migrantes deportados o en tránsito que enfrentan situaciones de vulnerabilidad, debiendo cubrir los estándares mínimos para que la atención se brinde con un enfoque intercultural, interseccional y con perspectiva de género en términos de la normatividad aplicable.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
-
 ###### Artículo 27 Bis-1.
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 Niñas, niños y adolescentes migrantes en tránsito
 
@@ -811,9 +811,9 @@ P.O. 21 DE SEPTIEMBRE DE 2018)
 
 #### CAPÍTULO V · PROGRAMAS Y ACCIONES DE HOSPITALIDAD E INTERCULTURALIDAD
 
-*ADICIONADO, P.O. 27 DE MARZO DE 2020*
-
 ###### Artículo 27 Ter.
+
+*ADICIONADO, P.O. 27 DE MARZO DE 2020*
 
 Programa Estatal
 
@@ -835,9 +835,9 @@ IV. Fortalecer la coordinación del Estado con la Federación, los ayuntamientos
 
 V. Propiciar la vinculación con instancias internacionales a efecto de consolidar la presencia del Estado en el mundo.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 27 Quáter.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Generación de políticas públicas
 
@@ -853,33 +853,33 @@ III. Respeto de los derechos humanos de toda persona, evitando la discriminació
 
 La generación de las políticas públicas municipales deberá guardar congruencia con lo establecido en el Plan Municipal de Desarrollo, así como en el Programa de Gobierno Municipal.
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 27 Quinquies.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Habilitación reglamentaria
 
 En el reglamento de esta ley y, en su caso, en la normatividad municipal, se establecerán los mecanismos para la instrumentación de las políticas públicas referidas en el artículo anterior.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 #### CAPÍTULO VI · PRESENCIA DE GUANAJUATO EN EL MUNDO
 
-*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 ###### Artículo 27 Sexies.
+
+*ADICIONADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Vinculación
 
 La Secretaría se vinculará con las dependencias y entidades de la Administración Pública Estatal que desarrollen acciones en el ámbito internacional, a efecto de colaborar en el cumplimiento de los objetivos establecidos en los instrumentos de planeación previstos en esta ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE ABRIL DE 2021*
-
 #### CAPÍTULO VII · REGISTRO ESTATAL DE ORGANIZACIONES MIGRANTES GUANAJUATENSES
 
-*REFORMADO, P.O. 08 DE JULIO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE ABRIL DE 2021*
 
 ###### Artículo 27 Septies.
+
+*REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 Registro Estatal
 
@@ -887,9 +887,9 @@ El Registro Estatal es el instrumento de inscripción y consulta de las organiza
 
 Todas las organizaciones de migrantes guanajuatenses deben inscribirse en el Registro Estatal. La inscripción será gratuita y se sujetará a los lineamientos que al efecto emita la persona titular de la Secretaría.
 
-*ADICIONADO, P.O. 13 DE ABRIL DE 2021*
-
 ###### Artículo 27 Octies.
+
+*ADICIONADO, P.O. 13 DE ABRIL DE 2021*
 
 Publicidad del Registro Estatal
 
@@ -917,15 +917,15 @@ La información derivada del Registro Estatal se integrará al subsistema de inf
 
 Reconocimiento como organización de migrantes guanajuatenses
 
-*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
-
 ###### Artículo 27 Nonies.
+
+*PÁRRAFO REFORMADO, P.O. 08 DE JULIO DE 2024*
 
 La inscripción en el Registro Estatal tiene como efecto el reconocimiento como organización de migrantes guanajuatenses por parte de la Secretaría, para los efectos de la presente Ley.
 
-*REFORMADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE JULIO DE 2025*
-
 #### CAPÍTULO VIII · DE LA VENTANILLA DIGITAL DE ATENCIÓN A PERSONAS MIGRANTES
+
+*REFORMADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE JULIO DE 2025*
 
 ###### Artículo 28.
 
@@ -933,9 +933,9 @@ Creación y objeto
 
 Se crea la Ventanilla Digital de Atención a las Personas Migrantes, como una herramienta tecnológica de carácter público, gratuito y de acceso universal, con el objeto de facilitar la gestión, orientación y acceso trámites y servicios en favor de las personas migrantes guanajuatenses y sus familias, bajo un enfoque de derechos humanos e inclusión digital.
 
-*ADICIONADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 29.
+
+*ADICIONADO, P.O. 28 DE JULIO DE 2025*
 
 Principios rectores
 
@@ -949,9 +949,9 @@ III. Protección de datos personales: La información proporcionada por los usua
 
 IV. Interoperabilidad y coordinación institucional: La Ventanilla Digital operará de manera coordinada con los distintos órdenes de gobierno, organismos internacionales y sociedad civil, garantizando una respuesta integral y eficiente a las necesidades de la población migrante.
 
-*ADICIONADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 30.
+
+*ADICIONADO, P.O. 28 DE JULIO DE 2025*
 
 Funciones y atribuciones
 
@@ -969,17 +969,17 @@ V. Canalizar solicitudes a programas estatales y en su caso federales o municipa
 
 VI. Proporcionar servicios de asesoría para canalizar la presentación de denuncias mediante el cual las personas migrantes puedan reportar actos de abuso, violencia, trata de personas, discriminación o cualquier otra vulneración a sus derechos humanos, asegurando su debida atención y seguimiento por las autoridades competentes.
 
-*ADICIONADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 31.
+
+*ADICIONADO, P.O. 28 DE JULIO DE 2025*
 
 Convenios y acuerdos con otros órdenes de gobierno
 
 El Estado a través de la Secretaría, podrá suscribir convenios o acuerdos de coordinación y colaboración con la Federación y los municipios, con el objeto de vincular los trámites y servicios para las personas migrantes y sus familias.
 
-*ADICIONADO, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 32.
+
+*ADICIONADO, P.O. 28 DE JULIO DE 2025*
 
 Evaluación y mejora continua
 
@@ -989,9 +989,9 @@ Anualmente se presentará la información ante el Consejo, sobre los servicios q
 
 #### CAPÍTULO IX · RESPONSABILIDADES
 
-*REFORMADO Y REUBICADO EN SU ORDEN ANTES ARTÍCULO 28, P.O. 28 DE JULIO DE 2025*
-
 ###### Artículo 33.
+
+*REFORMADO Y REUBICADO EN SU ORDEN ANTES ARTÍCULO 28, P.O. 28 DE JULIO DE 2025*
 
 Responsabilidad administrativa
 

@@ -61,9 +61,9 @@ IV. Los programas y acciones tendientes a mejorar la calidad del aire, suelo y a
 
 V. La preservación de los sitios necesarios para asegurar el mantenimiento e incremento de los recursos genéticos, de la flora y fauna silvestre, frente al peligro de deterioro grave o de extinción.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 21 DE SEPTIEMBRE DE 2018]*
-
 ###### Artículo 4o.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 21 DE SEPTIEMBRE DE 2018]*
 
 Tratándose de definiciones y conceptos ambientales serán supletorias la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Vida Silvestre, la Ley de Aguas Nacionales y la Ley General de Desarrollo Forestal Sustentable.
 
@@ -185,9 +185,9 @@ XXIX. Vehículo híbrido: Vehículo que combina un motor de combustión interna 
 
 #### CAPITULO SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 21 DE SEPTIEMBRE DE 2018]*
-
 ###### Artículo 5o.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 21 DE SEPTIEMBRE DE 2018]*
 
 Son autoridades competentes para aplicar la presente Ley:
 
@@ -347,9 +347,9 @@ XXVII. Participar con la Federación en la integración del Sistema Nacional de 
 
 XXVIII. Atender los demás asuntos que en materia de preservación del equilibrio ecológico y protección al ambiente les conceda esta Ley y otros ordenamientos en concordancia con ella y que no estén otorgados expresamente a la Federación o al Estado.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 8o.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Agua y Medio Ambiente tendrá además de las atribuciones que le refiere la Ley Orgánica del Poder Ejecutivo para el Estado de Guanajuato, las siguientes:
 
@@ -397,9 +397,9 @@ XVIII. Declarar la contingencia ambiental en coordinación con el Comité Técni
 
 XIX. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 9o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, se constituye como organismo descentralizado de la administración pública estatal, con personalidad jurídica y patrimonio propios, y tendrá las siguientes atribuciones:
 
@@ -615,15 +615,15 @@ XV. Los demás que señale la Ley General del Equilibrio Ecológico y la Protecc
 
 ##### SECCION PRIMERA · DE LA PLANEACION AMBIENTAL
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En la planeación del desarrollo estatal será considerada la política ambiental que se establezca de conformidad con esta Ley y las demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El Ejecutivo del Estado promoverá la participación de los distintos grupos sociales en la formulación de las estrategias que en materia de protección al ambiente se integren en el Programa de Gobierno del Estado y en aquéllos derivados del mismo.
 
@@ -673,9 +673,9 @@ IV. Promover una mayor equidad social en la distribución de costos y beneficios
 
 V. Procurar su utilización conjunta con otros instrumentos de política ambiental, en especial cuando se trate de observar umbrales o límites en la utilización de los ecosistemas, de tal manera que se garantice su integridad y equilibrio, así como la salud y el bienestar de la población.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 25-A.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
 
 Se consideran instrumentos económicos los mecanismos normativos y administrativos de carácter fiscal, financiero o de mercado, mediante los cuales las personas asumen los beneficios y costos ambientales que generen sus actividades económicas, incentivándolas a realizar acciones que favorezcan el ambiente.
 
@@ -699,15 +699,15 @@ VIII. Aprovechar fuentes renovables de energía, o
 
 IX. Promover la educación y cultura ambiental.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 25-B.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
 
 El diseño, desarrollo y aplicación de los instrumentos financieros, fiscales o de mercado de los que haga uso el titular del Poder Ejecutivo en coordinación con los ayuntamientos incluirán mecanismos de organización y operación conforme a la Ley de Planeación para el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
-
 ###### Artículo 25-C.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
 
 El titular del Poder Ejecutivo en coordinación con los ayuntamientos en el ámbito de sus respectivas competencias, podrán desarrollar los diferentes mecanismos para la mezcla de recursos financieros con la finalidad de diseñar, desarrollar y aplicar proyectos encaminados a favorecer la política ambiental en el Estado.
 
@@ -719,9 +719,9 @@ El titular del Poder Ejecutivo en coordinación con los ayuntamientos en el ámb
 
 ##### SECCION QUINTA · DE LA EVALUACION DEL IMPACTO AMBIENTAL
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La evaluación de impacto ambiental es el procedimiento preventivo a través del cual se establecen las condiciones a que se sujetará la realización de obras y actividades públicas o privadas que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en las disposiciones aplicables para proteger el ambiente y preservar y restaurar los ecosistemas, a fin de evitar o reducir al mínimo sus efectos negativos.
 
@@ -761,29 +761,29 @@ XII. Las de exploración, explotación y beneficio de minerales y sustancias no 
 
 El reglamento determinará las obras o actividades que por su ubicación y características no produzcan impactos ambientales y que por lo tanto no deban sujetarse al procedimiento de evaluación de impacto ambiental previsto en esta Ley.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Los efectos negativos que sobre el ambiente y los recursos naturales a que se refiere esta Ley, pudieran causar las obras o actividades de competencia estatal que no requieran someterse al procedimiento de evaluación de impacto ambiental a que se refiere la presente sección, estarán sujetas en lo conducente a las disposiciones de la misma, sus reglamentos, las normas oficiales mexicanas en materia ambiental, la legislación sobre recursos naturales que resulte aplicable, así como a los permisos, licencias, autorizaciones y concesiones que conforme a dicha normatividad se requieran.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Corresponde a la Secretaría del Agua y Medio Ambiente la expedición de las autorizaciones de impacto ambiental en el Estado que resulten procedentes, conforme a las disposiciones de esta Ley y el reglamento que al efecto expida, señalando las condiciones a que se sujetará la realización de las obras y actividades, a fin de evitar o reducir al mínimo sus efectos negativos sobre el ambiente.
 
 Para efecto de lo anterior, en las autorizaciones se establecerán las medidas de prevención, mitigación y compensación necesarias.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Los ayuntamientos para efectos de las obras y actividades a que se refiere el artículo 44 de esta Ley, determinarán la unidad, dependencia o entidad especializada, responsable de llevar a cabo la evaluación de impacto ambiental y emitir las resoluciones correspondientes, misma que deberá realizarse de conformidad con el procedimiento establecido en esta Sección y en el reglamento de la ley, en materia de evaluación de impacto ambiental, a fin de garantizar la protección al ambiente.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Antes de iniciar la ejecución, quienes pretendan realizar alguna de las obras o actividades previstas en el artículo 27 deberán solicitar a la Secretaría del Agua y Medio Ambiente su determinación sobre la procedencia de la evaluación de impacto ambiental, acompañando a su solicitud la información que al efecto señale el reglamento de esta Ley.
 
@@ -791,9 +791,9 @@ Recibida la solicitud, la Secretaría del Agua y Medio Ambiente dispondrá de un
 
 En caso de que sea necesario realizar una evaluación de impacto ambiental, en la determinación correspondiente, la Secretaría del Agua y Medio Ambiente establecerá la modalidad de la manifestación que proceda, la cual podrá ser general, intermedia o específica, en los términos de esta Ley.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Se deberá presentar un estudio de riesgo de la obra o actividad, en los siguientes supuestos:
 
@@ -809,9 +809,9 @@ d) El capítulo de medidas preventivas y correctivas, contenido en la manifestac
 
 II. En los casos de emisiones, descargas y manejo de residuos y sustancias cuya autorización no corresponda al ámbito federal que impliquen un riesgo a la salud y bienestar de las personas, de los ecosistemas del medio ambiente en general.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Presentada la manifestación de impacto ambiental, la Secretaría del Agua y Medio Ambiente podrá requerir a las personas interesadas para que aclaren su contenido o para que presenten información adicional en los siguientes supuestos:
 
@@ -821,9 +821,9 @@ II. Cuando se pretenda realizar modificaciones en caso de obras o actividades qu
 
 El requerimiento deberá realizarse dentro de los cinco días hábiles siguientes a la presentación de la manifestación de impacto ambiental o del aviso de las modificaciones al proyecto de la obra; en esos casos, las personas interesadas dispondrán de un plazo no mayor de diez días hábiles siguientes a la notificación correspondientes para dar cumplimientos al requerimiento efectuado, bajo apercibimiento de que, en caso de incumplimiento, se negará la autorización en los términos de la fracción III del artículo 41.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La opinión del Ayuntamiento de que se trate formará parte del expediente para la evaluación del impacto ambiental, para lo cual la Secretaría del Agua y Medio Ambiente le notificará que ha recibido una manifestación de impacto ambiental, en los siguientes casos:
 
@@ -837,23 +837,23 @@ El Ayuntamiento deberá emitir su opinión en un término de diez días hábiles
 
 En su caso, la autorización que expida la Secretaría del Agua y Medio Ambiente no obligará en forma alguna a ninguna otra autoridad a expedir las autorizaciones que les correspondan en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Una vez recibida la manifestación de impacto ambiental, el estudio de riesgo o, en su caso, la información adicional, en un plazo no mayor de diez hábiles la Secretaría del Agua y Medio Ambiente integrará el expediente respectivo e iniciará el procedimiento de evaluación para lo cual revisará que la solicitud se ajuste a las formalidades previstas en esta Ley, su reglamento y las normas oficiales mexicanas aplicables.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Integrado el expediente a que se refiere el artículo 35, la Secretaría del Agua y Medio Ambiente pondrá este a disposición del público y dentro de los cinco días hábiles siguientes publicará un aviso en la Gaceta Ecológica Estatal, respecto del proyecto, obra o actividad a evaluar, con el fin de que pueda ser consultado por cualquier persona.
 
 El promovente podrá requerir que se mantenga en reserva la información integrada al expediente que, de hacerse pública, pudiera afectar derechos de propiedad industrial o la confidencialidad de la información comercial que aporte.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Agua y Medio Ambiente a solicitud de cualquier persona de la comunidad de que se trate, podrá llevar a cabo una consulta pública, conforme a las bases que se establezcan en el reglamento de esta Ley, cuando se trate de los siguientes casos:
 
@@ -869,31 +869,31 @@ V. Plantas de tratamiento de aguas residuales destinadas a la prestación de un 
 
 VI. Los demás que se señalen en el reglamento.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 La Secretaría del Agua y Medio Ambiente podrá solicitar aclaraciones, rectificaciones o ampliaciones al contenido de la manifestación de impacto ambiental que le sea presentada, suspendiéndose el término que restare para concluir el procedimiento. En ningún caso la suspensión podrá exceder el plazo de sesenta días hábiles, contados a partir de que ésta sea declarada por la Secretaría del Agua y Medio Ambiente, siempre y cuando le sea entregada la información requerida.
 
 Excepcionalmente, cuando por la complejidad y dimensiones de una obra o actividad la Secretaría del Agua y Medio Ambiente requiera de un plazo mayor para su evaluación, éste se podrá ampliar hasta por sesenta días hábiles adicionales, siempre que se justifique conforme a lo dispuesto en el reglamento de esta Ley.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Para la evaluación del impacto ambiental de las obras y actividades a que se refiere el artículo 27, la Secretaría del Agua y Medio Ambiente se sujetará a lo que establezca la Constitución, los Tratados Internacionales en materia de Derechos Humanos, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, esta misma Ley, los instrumentos de planeación territorial, las declaratorias de áreas naturales protegidas y las demás disposiciones jurídicas que resulten aplicables.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
 Para la evaluación del impacto ambiental de las obras y actividades a que se refiere el artículo 27, la Secretaría del Agua y Medio Ambiente deberá evaluar los posibles efectos de dichas obras o actividades en el o los ecosistemas de que se trate, considerando el conjunto de elementos que los conforman y no únicamente los recursos que, en su caso, serían sujetos de aprovechamiento o afectación.
 
 En su procedimiento de evaluación, de toma de decisiones e invariablemente en su resolución la Secretaría del Agua y Medio Ambiente atenderá a lo dispuesto por los principios de prevención y precaución.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Agotado el procedimiento de evaluación de impacto ambiental, la Secretaría de Medio Ambiente y Ordenamiento Territorial, en un plazo no mayor de treinta días hábiles, emitirá debidamente fundada y motivada la resolución correspondiente, en la que podrá:
 
@@ -923,9 +923,9 @@ La autoridad podrá exigir el otorgamiento de una fianza, previa a la expedició
 
 La resolución de la Secretaría de Medio Ambiente y Ordenamiento Territorial sólo se referirá a los aspectos ambientales de las obras y actividades de que se trate.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las personas que presten servicios de impacto ambiental serán responsables ante la Secretaría de Medio Ambiente y Ordenamiento Territorial de las manifestaciones de impacto ambiental y estudios de riesgo que elaboren, quienes declararán bajo protesta de decir verdad que en ellos se incorporan las mejores técnicas y metodologías existentes, así como la información y medidas de prevención y mitigación más efectivas.
 
@@ -983,9 +983,9 @@ III. (DEROGADA, P.O. 25 DE SEPTIEMBRE DE 2012)
 
 En lo posible, la evaluación de impacto ambiental deberá realizarse de manera integral en forma tal que contemple la totalidad de los procesos, elementos, etapas, actividades, servicios y giros a evaluar, por unidad general.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 A petición expresa del interesado, la Secretaría de Medio Ambiente y Ordenamiento Territorial podrá expedir la autorización del control de emisiones contaminantes para obras o actividades en proceso u operación, que no generen impactos ambientales significativos.
 
@@ -999,9 +999,9 @@ Recibida la información adicional, la Secretaría de Medio Ambiente y Ordenamie
 
 En los casos que resulte procedente, la autorización del control de emisiones, hará constar únicamente el cumplimiento de la viabilidad en la materia, sin perjuicio de las funciones y atribuciones que correspondan a las autoridades competentes.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Corresponde a la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, la supervisión y control del cumplimiento de las condicionantes señaladas en la autorización, así como de las disposiciones contenidas en esta Ley, su reglamento, las normas oficiales mexicanas y demás disposiciones aplicables, durante la realización de las obras, en etapa de operación y abandono.
 
@@ -1035,17 +1035,17 @@ Los proyectos de normas técnicas ambientales deberán ser remitidos al Consejo 
 
 En caso de recibirse propuestas, se tomarán en consideración conforme a las disposiciones del reglamento de la presente Ley.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, vigilará el cumplimiento de las normas técnicas ambientales.
 
 ##### SECCION SEPTIMA · DE LA VIGILANCIA DE LAS NORMAS OFICIALES MEXICANAS
 
-*REFORMADA PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 55.
+
+*REFORMADA PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, en el ámbito de su competencia, coadyuvará en la vigilancia del cumplimiento de las normas oficiales mexicanas en los siguientes supuestos:
 
@@ -1061,9 +1061,9 @@ III. En la prevención y el control de la contaminación generada por la emisió
 
 Los productores, empresas y organizaciones empresariales podrán desarrollar procesos voluntarios de autorregulación ambiental, a través de los cuales mejoren su desempeño ambiental, respetando la legislación y normatividad vigente en la materia y se comprometan a superar o cumplir mayores niveles, metas o beneficios en materia de protección ambiental, obteniendo con ello la certificación correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Es competencia de la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato:
 
@@ -1077,29 +1077,29 @@ III. Realizar acciones que induzcan a las empresas a alcanzar los objetivos de l
 
 Los responsables del funcionamiento de una empresa podrán en forma voluntaria, a través de la auditoría ambiental, realizar el examen metodológico de sus operaciones, respecto de la contaminación y el riesgo que generan, así como el grado de cumplimiento de la normatividad ambiental y de los parámetros internacionales y de buenas prácticas de operación e ingeniería aplicables, con el objeto de definir las medidas preventivas y correctivas necesarias para proteger el ambiente.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato celebrará convenios con los productores, empresas u organizaciones empresariales para el cumplimiento de las actividades derivadas del esquema de la auditoría ambiental.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato desarrollará programas dirigidos a fomentar la realización de auditorías ambientales, aplicando para tal efecto términos de referencia que indiquen la metodología y criterios que se requieran para lograr la protección al ambiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato pondrá a disposición de quienes resulten o puedan resultar directamente afectados, los programas preventivos y correctivos derivados de las auditorías ambientales, así como el diagnóstico básico del cual derivan.
 
 En todo caso deben observarse las disposiciones legales relativas a la confidencialidad de la información industrial y comercial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Corresponde a la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato elaborar y estructurar la metodología necesaria para llevar un padrón de prestadores de servicios ambientales única y exclusivamente para la realización de auditorías ambientales.
 
@@ -1111,21 +1111,21 @@ Las auditorias ambientales se realizarán preferentemente por personas físicas 
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato determinará con base en el reglamento respectivo, los requisitos que se deberán cubrir para inscribirse y permanecer en el padrón de prestadores de servicios ambientales.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato pondrá a disposición de la Secretaría de Medio Ambiente y Ordenamiento Territorial el padrón de prestadores de servicios ambientales en materia de auditoría ambiental, para el debido cumplimiento de las funciones que le señala esta Ley.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las personas que se encuentren laborando en la Secretaría de Medio Ambiente y Ordenamiento Territorial, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato o en la administración pública municipal en el área ambiental, no podrán registrarse en el padrón de prestadores de servicios ambientales.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato podrá realizar visitas de seguimiento para verificar que se atiendan las acciones recomendadas por el auditor, para cumplir con el propósito de la auditoría ambiental, así como con los convenios de concertación celebrados, levantando un acta para tal efecto.
 
@@ -1143,9 +1143,9 @@ El Ejecutivo del Estado promoverá la transformación del desarrollo de las acti
 
 El Ejecutivo del Estado y los ayuntamientos promoverán la incorporación de contenidos de carácter ecológico en los programas del sistema educativo estatal, especialmente en los niveles básicos y medio superior, así como en las actividades de investigación, difusión, extensión y vinculación respectivas. Asimismo, fomentarán la realización de acciones de concientización y cultura que propicien el fortalecimiento de la educación ambiental de la población.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Medio Ambiente y Ordenamiento Territorial y la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, con la participación de las autoridades competentes, promoverá ante las instituciones de educación superior en el Estado y los organismos dedicados a la investigación científica y tecnológica, el desarrollo de programas para la formación de profesionales en la materia y para la investigación de las causas y efectos de los fenómenos ambientales en el Estado. Así como programas para el desarrollo de técnicas y procedimientos que permitan prevenir, controlar y abatir la contaminación y proteger los ecosistemas de la entidad.
 
@@ -1159,9 +1159,9 @@ Los ayuntamientos formularán programas de educación ambiental no formal dirigi
 
 El Estado celebrará acuerdos con instituciones de educación superior para la creación de las carreras ambientales, así como convenios con centros de investigación, instituciones de los sectores social y privado y organismos a nivel nacional.
 
-*REFORMADO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2020*
 
 El Ejecutivo del Estado promoverá con la participación de la Secretaría de Educación, y de instituciones educativas de tipo superior, centros de investigación y autoridades federales, un programa estatal de educación ambiental.
 
@@ -1305,9 +1305,9 @@ IV. La operación y administración de los sistemas de agua potable y alcantaril
 
 V. Las políticas y programas para la protección de especies acuáticas endémicas, amenazadas, en peligro de extinción o sujetas a protección especial.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 La Comisión Estatal del Agua de Guanajuato coadyuvará en la vigilancia para el cumplimiento de las normas oficiales mexicanas relativas al establecimiento y manejo de zonas de protección de aguas de jurisdicción estatal y promoverá el establecimiento de reservas de agua para consumo humano.
 
@@ -1381,13 +1381,13 @@ Los ayuntamientos podrán fijar restricciones de carácter ambiental, tanto al u
 
 ### TITULO CUARTO · PROTECCION AL AMBIENTE
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO PRIMERO · DEL REGISTRO DE EMISIONES Y TRANSFERENCIA DE CONTAMINANTES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Ejecutivo del Estado, a través de la Secretaría de Medio Ambiente y Ordenamiento Territorial y con la colaboración de los Ayuntamientos, integrará un registro de fuentes, emisiones y transferencia de contaminantes al aire, agua, suelo y subsuelo, materiales y residuos de su competencia, así como de aquellas sustancias que determinen las disposiciones jurídicas aplicables.
 
@@ -1407,17 +1407,17 @@ La información registrada será pública y tendrá efectos declarativos. La Sec
 
 La información contenida en el registro será útil además, para efectos de coadyuvar con la autoridad ambiental federal, en la integración del registro de emisiones y transferencia de contaminantes a que se refiere el artículo 109 Bis de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO SEGUNDO · DE LA PREVENCION Y CONTROL DE LA CONTAMINACION DE LA ATMOSFERA
 
-*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ##### SECCION PRIMERA · DE LA REGULACION DE LAS EMISIONES A LA ATMOSFERA
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
+*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 109.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 En todas las emisiones a la atmósfera deberán observarse las previsiones de esta Ley, y las disposiciones reglamentarias que de ella emanen, así como las normas oficiales mexicanas expedidas por la Federación. Se prohíbe emitir contaminantes a la atmósfera que ocasionen o puedan ocasionar desequilibrios ecológicos o daños al ambiente y a la salud de la población.
 
@@ -1429,15 +1429,15 @@ II. La mitigación de los efectos que coadyuvan en el cambio climático; y
 
 III. La promoción del uso de combustibles alternativos en fuentes fijas y móviles.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Todas aquellas personas que realicen o vayan a realizar actividades generadoras de contaminación atmosférica, deberán instalar y operar equipos o sistemas para el control de sus emisiones, que garanticen el cumplimiento de lo establecido en la normatividad aplicable.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 En materia de prevención y control de la contaminación de la atmósfera generada por fuentes fijas y móviles de jurisdicción estatal, compete al Ejecutivo del Estado:
 
@@ -1457,9 +1457,9 @@ VII. Emitir las disposiciones y establecer las medidas tendientes a evitar la qu
 
 VIII. Expedir las autorizaciones que en el ámbito de sus atribuciones le correspondan, aplicando las sanciones pertinentes.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 En materia de prevención y control de la contaminación atmosférica, compete a los Ayuntamientos:
 
@@ -1479,9 +1479,9 @@ VI. Aplicar las normas oficiales mexicanas y técnicas ambientales para la prote
 
 VII. Ejercer las demás atribuciones que le confiera esta Ley y sus reglamentos.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Corresponde al Ejecutivo del Estado y a los Ayuntamientos:
 
@@ -1507,13 +1507,13 @@ VI. Establecer mecanismos de coordinación y financiamiento con la participació
 
 VII. Ejercer las demás atribuciones que les confiere esta Ley y sus reglamentos.
 
-*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ##### SECCION SEGUNDA · DE LA EMISION DE CONTAMINANTES GENERADOS POR FUENTES FIJAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
+*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Para la operación y funcionamiento de las fuentes fijas de jurisdicción estatal que emitan o puedan emitir olores, gases o partículas sólidas o líquidas, se requerirá autorización de la Secretaría de Medio Ambiente y Ordenamiento Territorial.
 
@@ -1525,9 +1525,9 @@ Para obtener la autorización a que se refiere este artículo, los responsables 
 
 La información a que se refiere este artículo deberá presentarse en el formato que determine la Secretaría de Medio Ambiente y Ordenamiento Territorial, quien podrá requerir la información adicional o complementaria que considere necesaria y verificar en cualquier momento la veracidad de la misma.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Una vez recibida la información a que se refiere el artículo que antecede e integrado el expediente, la Secretaría de Medio Ambiente y Ordenamiento Territorial fundada y motivadamente otorgará o negará la autorización correspondiente, dentro del plazo de treinta días hábiles contados a partir de la fecha en que se presente toda la información requerida. Transcurrido dicho plazo sin que la autoridad resuelva, se entenderá que se ha negado la autorización solicitada.
 
@@ -1595,19 +1595,19 @@ j) Establecer una franja perimetral de amortiguamiento de la contaminación gene
 
 V. Las demás que establezca esta Ley o las disposiciones que de ella se deriven.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato requerirá a los responsables de la operación de fuentes fijas de jurisdicción estatal, el cumplimiento de los límites máximos permisibles de emisión de contaminantes, de conformidad con lo dispuesto en la presente Ley, así como las autorizaciones o permisos conducentes.
 
-*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ##### SECCION TERCERA · DE LA EMISION DE CONTAMINANTES GENERADOS POR FUENTES MÓVILES
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
+*ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 117.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Queda prohibida la circulación de vehículos automotores que emitan gases, humos, polvos o partículas, cuyos niveles de emisión de contaminantes a la atmósfera rebasen los límites máximos permisibles establecidos en las normas oficiales mexicanas.
 
@@ -1621,9 +1621,9 @@ II. Someter sus vehículos automotores a la verificación de emisiones contamina
 
 III. Observar las medidas y restricciones que las autoridades competentes dicten para prevenir y controlar emergencias y contingencias ambientales, así como para mejorar la vialidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 118.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 En materia de prevención y control de la contaminación atmosférica producida por fuentes móviles, la Secretaría de Medio Ambiente y Ordenamiento Territorial tendrá las siguientes atribuciones:
 
@@ -1651,9 +1651,9 @@ V. Promover el establecimiento de electrolineras; y
 
 VI. Las demás que le correspondan de conformidad con este ordenamiento y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Para controlar, reducir o evitar la contaminación de la atmósfera generada por vehículos automotores, los Ayuntamientos deberán:
 
@@ -1667,9 +1667,9 @@ III. Promover el mejoramiento de los sistemas de tránsito y transporte e implem
 
 IV. Establecer programas para fomentar e incentivar el uso de vehículos eléctricos, híbridos y de bajas emisiones que utilicen energías limpias.
 
-*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO TERCERO · DE LA PREVENCION Y CONTROL DE LA CONTAMINACION DEL AGUA Y DE LOS ECOSISTEMAS ACUATICOS
+
+*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 120.
 
@@ -1717,15 +1717,15 @@ Las aguas residuales tratadas de jurisdicción estatal, podrán utilizarse en la
 
 En los aprovechamientos existentes de aguas residuales en la agricultura, se promoverán acciones para mejorar la calidad del recurso, la reglamentación de los cultivos y las prácticas de riego.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 La Comisión Estatal del Agua de Guanajuato, en coordinación con otras instancias de gobierno, realizará un sistemático y permanente monitoreo de la calidad de las aguas de jurisdicción estatal, para detectar la presencia de contaminantes o exceso de desechos orgánicos y aplicar las medidas que procedan.
 
-*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO CUARTO · DE LA PREVENCION Y CONTROL DE LA CONTAMINACION DEL SUELO
+
+*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 127.
 
@@ -1751,9 +1751,9 @@ III. Las alteraciones en el suelo que perjudiquen su aprovechamiento, uso o expl
 
 Los ayuntamientos autorizarán el funcionamiento de los sistemas de recolección, traslado, tratamiento y disposición final de residuos sólidos municipales, debiendo observar las normas oficiales mexicanas expedidas sobre los sitios, el diseño, la construcción y la operación de las instalaciones.
 
-*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO QUINTO · DE LA COORDINACION PARA EL CONTROL DE LAS ACTIVIDADES CONSIDERADAS COMO NO ALTAMENTE RIESGOSAS
+
+*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 130.
 
@@ -1763,9 +1763,9 @@ La realización de actividades consideradas como no altamente riesgosas para el 
 
 Las personas físicas o morales que realicen actividades consideradas como no altamente riesgosas, deberán observar los lineamientos, medidas preventivas, correctivas, de control y mitigación, así como utilizar sistemas, procesos, instalaciones, equipos y materiales que prevén las normas oficiales mexicanas y en su caso, las normas técnicas ambientales emitidas por la autoridad competente, con el objeto de prevenir y controlar accidentes que puedan afectar la integridad de las personas, sus bienes o el ambiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 132.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría de Medio Ambiente y Ordenamiento Territorial establecerá la clasificación y listado de las actividades consideradas como no altamente riesgosas, en virtud de las características de las sustancias involucradas en los procesos, así como sus volúmenes, manejo, almacenamiento, transporte y vulnerabilidad de los equipos.
 
@@ -1773,9 +1773,9 @@ Se exceptuarán de la regulación estatal las actividades comprendidas en los li
 
 El respectivo listado deberá ser publicado en el Periódico Oficial del Gobierno del Estado y en el diario de mayor circulación en la Entidad.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato y los ayuntamientos vigilarán las actividades consideradas como no altamente riesgosas.
 
@@ -1811,9 +1811,9 @@ Cuando para garantizar la seguridad de los vecinos de una industria que lleve a 
 
 El Ejecutivo del Estado promoverá ante los ayuntamientos que los programas de desarrollo urbano establezcan que en dichas zonas no se permitirán los usos habitacionales, comerciales y otros que pongan en riesgo a la población.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO SEXTO · DEL RUIDO, VIBRACIONES, ENERGIA TERMICA Y LUMINICA, OLORES Y CONTAMINACION VISUAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 138.
 
@@ -1829,9 +1829,9 @@ Cualquier actividad no cotidiana que se realice en los centros de población cuy
 
 Los ayuntamientos deberán incorporar en sus bandos de policía y buen gobierno y reglamentos, disposiciones que regulen obras, actividades y anuncios publicitarios, a fin de crear una imagen agradable de los centros de población y evitar la contaminación visual de los mismos. Igualmente determinarán las zonas que tengan un valor escénico o de paisaje y regularán y autorizarán los tipos de obras o actividades que se puedan realizar con el propósito de evitar su deterioro.
 
-*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
-
 #### CAPITULO SEXTO · DE LA COMISION TECNICO CONSULTIVA SOBRE ORGANISMOS
+
+*REFORMADA SU NUMERACIÓN, P.O. 12 DE NOVIEMBRE DE 2004*
 
 GENETICAMENTE MODIFICADOS
 
@@ -1901,9 +1901,9 @@ VII. Impulsar la investigación y promover la educación ambiental en los divers
 
 VIII. Opinar sobre los proyectos de normas técnicas ambientales que se sometan a su consideración.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 149.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 En la integración de los Consejos Consultivos Ambientales podrán participar la Secretaría de Medio Ambiente y Ordenamiento Territorial y la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, asimismo se conformarán preferentemente con la representación de un titular y un suplente de los siguientes sectores:
 
@@ -1933,21 +1933,21 @@ El funcionamiento y organización de los Consejos Consultivos Ambientales se reg
 
 #### CAPITULO TERCERO · DEL SISTEMA ESTATAL DE INFORMACION AMBIENTAL
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Ejecutivo del Estado establecerá y coordinará a través de la Secretaría de Medio Ambiente y Ordenamiento Territorial, el Sistema Estatal de Información Ambiental que se integrará con los datos e información que generen las dependencias y entidades de la administración pública, estatal y municipal, que realicen funciones en la materia; además de toda aquella información de índole ambiental recopilada de cualquier fuente y la proporcionada por las instituciones de investigación y educación superior en el Estado.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Los Ayuntamientos y sus Consejos Consultivos Ambientales, emitirán informes ambientales en forma anual, mismos que serán dados a conocer a la ciudadanía en general para su conocimiento y a las autoridades ambientales del Estado como insumo para la formulación y ejecución de la política ambiental de la Entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 154.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 El Ejecutivo del Estado a través de la Secretaría de Medio Ambiente y Ordenamiento Territorial integrará bianualmente un informe ambiental del Estado, en el que se dé a conocer el estado que guardan las políticas ambientales de la Entidad. Dicho informe deberá incluir la siguiente información:
 
@@ -1963,15 +1963,15 @@ V. Infraestructura ambiental; y
 
 VI. Prospectiva ambiental.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 El informe bianual deberá publicarse en el Periódico Oficial del Gobierno del Estado, durante el mes de marzo siguiente al que corresponda y difundirse en todos los sectores de la sociedad para su conocimiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 156.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Toda persona tendrá derecho a que se ponga a su disposición la información ambiental que solicite, en los términos previstos por esta Ley, la Ley de Transparencia y Acceso a la Información Pública para el Estado de Guanajuato, y las demás disposiciones jurídicas aplicables.
 
@@ -1995,15 +1995,15 @@ Quién reciba información ambiental de las autoridades competentes, en los tér
 
 #### CAPITULO PRIMERO · DE LA INSPECCION Y VIGILANCIA
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato realizará en el ámbito de su competencia, los actos de inspección y vigilancia del cumplimiento de las disposiciones contenidas en el presente ordenamiento, así como las que del mismo se deriven.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 161.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato podrá realizar, por conducto del personal debidamente autorizado, visitas de inspección.
 
@@ -2029,23 +2029,23 @@ Si la persona con quien se entendió la diligencia o los testigos se negaren a f
 
 La persona con quien se entienda la diligencia estará obligada a permitir al personal autorizado el acceso al lugar o lugares sujetos a inspección en los términos previstos en la orden a que se hace referencia en el artículo 161 de esta Ley, así como a proporcionar toda clase de información que conduzca a la verificación del cumplimiento de esta Ley y demás disposiciones aplicables, con excepción de lo relativo a derechos de propiedad industrial que sean confidenciales conforme a la Ley. La información deberá mantenerse por la autoridad en absoluta reserva si así lo solicita el interesado, salvo en caso de requerimiento judicial.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 165.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El personal autorizado por la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato podrá solicitar el auxilio de la fuerza pública para efectuar la visita de inspección, cuando alguna o algunas personas obstaculicen o se opongan a la práctica de la diligencia, independientemente de las sanciones a que haya lugar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 166.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Levantada el acta de inspección, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato requerirá al interesado, mediante notificación personal o por correo certificado con acuse de recibo, para que adopte de inmediato las medidas correctivas o de urgente aplicación necesarias para cumplir con las disposiciones jurídicas aplicables, así como con los permisos, licencias, autorizaciones o concesiones respectivas, fundando y motivando el requerimiento, señalando el plazo que corresponda, y para que dentro del término de diez días exponga lo que a su derecho convenga y, en su caso, aporte las pruebas que considere procedentes.
 
 Admitidas y desahogadas las pruebas ofrecidas por el interesado, o habiendo transcurrido el plazo a que se refiere el párrafo anterior, sin que haya hecho uso de ese derecho, se pondrán a su disposición las actuaciones, para que en un plazo de tres días hábiles, presente por escrito sus alegatos.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 167.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Una vez recibidos los alegatos o transcurrido el término para presentarlos, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato procederá, dentro de los veinte días siguientes, a dictar por escrito la resolución respectiva, misma que se notificará al interesado personalmente o por correo certificado con acuse de recibo.
 
@@ -2065,9 +2065,9 @@ En los casos en que el infractor realice las medidas correctivas o de urgente ap
 
 #### CAPITULO SEGUNDO · DE LAS MEDIDAS DE SEGURIDAD
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 169.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Cuando exista riesgo inminente de desequilibrio ecológico, o de daño o deterioro grave a los recursos naturales, casos de contaminación con repercusiones peligrosas para los ecosistemas, sus componentes o para la salud pública, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, fundada y motivadamente, podrá ordenar alguna o algunas de las siguientes medidas de seguridad:
 
@@ -2081,17 +2081,17 @@ III. La neutralización o cualquier acción análoga que impida que los material
 
 Asimismo, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato podrá promover ante la autoridad competente, la ejecución de alguna o algunas medidas de seguridad que se establezcan en otros ordenamientos.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 170.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Cuando la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato ordene alguna de las medidas de seguridad previstas en esta Ley, indicará al interesado, cuando proceda, las acciones que debe llevar a cabo para subsanar las irregularidades que motivaron la imposición de dichas medidas, así como los plazos para su realización, a fin de que una vez cumplidas éstas, se ordene el retiro de la medida de seguridad impuesta.
 
 #### CAPITULO TERCERO · DE LAS SANCIONES ADMINISTRATIVAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 171.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Las violaciones a los preceptos de esta Ley, sus reglamentos y las disposiciones que de ella emanen, serán sancionadas administrativamente por la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, y las autoridades municipales en el ámbito de sus respectivas competencias, con una o más de las siguientes sanciones:
 
@@ -2175,9 +2175,9 @@ El Estado y los ayuntamientos, podrán promover ante las autoridades competentes
 
 #### CAPITULO CUARTO · DEL RECURSO DE REVISION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 177.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las resoluciones definitivas dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, sus reglamentos y disposiciones que de ella emanen, podrán ser impugnadas por los afectados, mediante el recurso de revisión, dentro de los quince días hábiles siguientes a la fecha de su notificación, directamente ante la autoridad que emitió la resolución impugnada o acudir ante el Tribunal de Justicia Administrativa.
 
@@ -2195,15 +2195,15 @@ III. Sean susceptibles de apropiación.
 
 Por lo que se refiere a los bienes distintos a los señalados, éstos se mantendrán en depósito y no podrá disponerse de ellos hasta en tanto cause estado la resolución correspondiente.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 179.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 Por lo que se refiere a los demás trámites relativos a la substanciación del recurso de revisión de esta Ley, se estará a lo dispuesto por el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 180.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Tratándose de obras o actividades que contravengan las disposiciones de esta Ley, los programas de desarrollo urbano y de ordenamiento ecológico territorial, las declaratorias de áreas naturales protegidas o los reglamentos y normas oficiales mexicanas en la materia, las personas físicas o morales de las comunidades afectadas tendrán derecho a impugnar los actos administrativos correspondientes, así como a exigir que se lleven a cabo las acciones necesarias para que sean observadas las disposiciones jurídicas aplicables, siempre que demuestren en el procedimiento que dichas obras o actividades originan o pueden originar un daño a los recursos naturales, la salud pública o la calidad de vida. Para tal efecto, deberán interponer el recurso administrativo de revisión a que se refiere este capítulo.
 
@@ -2213,9 +2213,9 @@ En caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 #### CAPITULO QUINTO · DE LA DENUNCIA POPULAR
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 182.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Toda persona física o moral podrá denunciar ante la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato o ante otras autoridades todo hecho, acto u omisión que produzca o pueda producir desequilibrio ecológico o daños al ambiente o a los recursos naturales, o contravenga las disposiciones de la presente Ley y demás ordenamientos que rigen materias relacionadas con la protección al ambiente y la preservación y restauración del equilibrio ecológico.
 
@@ -2225,9 +2225,9 @@ Si la denuncia fuera presentada ante la autoridad municipal y resulta del orden 
 
 Los municipios aplicarán el presente procedimiento en el ámbito de su competencia.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 184.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 La denuncia popular podrá presentarse por cualquier persona, en cualquiera de las siguientes formas:
 
@@ -2253,9 +2253,9 @@ III. Por teléfono o cualquier otro medio electrónico, en cuyo supuesto el serv
 
 Si el denunciante solicita a la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato quedar en el anonimato, por razones de seguridad e interés particular, ésta llevará a cabo el seguimiento de la denuncia conforme a las atribuciones que la presente Ley y demás disposiciones jurídicas le otorgan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, una vez recibida la denuncia, acusará recibo de su recepción, le asignará un número de expediente y la registrará.
 
@@ -2269,9 +2269,9 @@ Una vez registrada la denuncia, la Procuraduría Ambiental y de Ordenamiento Ter
 
 Si la denuncia presentada fuera competencia de otra autoridad, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato acusará de recibo al denunciante pero no admitirá la instancia y la turnará a la autoridad competente para su trámite y resolución, notificándole de tal hecho al denunciante, mediante acuerdo fundado y motivado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 186.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Una vez admitida la instancia, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato llevará a cabo la identificación del denunciante, y hará del conocimiento la denuncia a la persona o personas, o a las autoridades a quienes se imputen los hechos denunciados o a quienes pueda afectar el resultado de la acción emprendida, a fin de que presenten los documentos y pruebas que a su derecho convenga en un plazo máximo de quince días hábiles, a partir de la notificación respectiva.
 
@@ -2281,21 +2281,21 @@ La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuat
 
 Asimismo, en los casos previstos en esta Ley, podrá iniciar los procedimientos de inspección y vigilancia que fueran procedentes, en cuyo caso se observarán las disposiciones respectivas del presente título.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 187.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El denunciante podrá coadyuvar con la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, aportándole las pruebas, documentación e información que estime pertinentes. Dicha dependencia deberá manifestar las consideraciones adoptadas respecto de la información proporcionada por el denunciante, al momento de resolver la denuncia.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 188.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato podrá solicitar a las instituciones académicas, centros de investigación y organismos del sector público, social y privado, la elaboración de estudios, dictámenes o peritajes sobre cuestiones planteadas en las denuncias que le sean presentadas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 189.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Si del resultado de la investigación realizada por la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, o los municipios se desprende que se trata de actos u omisiones en que hubieren incurrido autoridades estatales o municipales, emitirá las recomendaciones necesarias para promover ante éstas la ejecución de las acciones procedentes.
 
@@ -2305,15 +2305,15 @@ Cuando se refiera a actos u omisiones atribuibles a autoridades federales, se re
 
 Las recomendaciones que emita la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato serán públicas, autónomas y no vinculatorias.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 190.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En caso de que no se compruebe que los actos u omisiones denunciados producen o pueden producir desequilibrio ecológico o daños al ambiente o a los recursos naturales o contravengan las disposiciones de la presente Ley, la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato lo hará del conocimiento del denunciante, a efecto de que éste emita las observaciones que juzgue convenientes.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 191.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La formulación de la denuncia popular, así como los acuerdos, resoluciones y recomendaciones que emita la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, no afectarán el ejercicio de otros derechos o medios de defensa que pudieran corresponder a los afectados conforme a las disposiciones jurídicas aplicables, no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la instancia.
 
@@ -2339,9 +2339,9 @@ VI. Por la emisión de una resolución derivada del procedimiento de inspección
 
 VII. Por desistimiento del denunciante.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 193.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Las autoridades y servidores públicos involucrados en asuntos de la competencia de la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, o que por razón de sus funciones o actividades puedan proporcionar información pertinente deberán cumplir en sus términos con las peticiones que dicha dependencia les formule en tal sentido.
 
@@ -2353,29 +2353,29 @@ P.O. 12 DE NOVIEMBRE DE 2004)
 
 #### CAPITULO SEXTO · DE LOS DAÑOS AMBIENTALES
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 194.
+
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 Sin perjuicio de las demás disposiciones aplicables y de las sanciones penales o administrativas que procedan, toda persona que contamine o deteriore el ambiente, produciendo con su acción u omisión desequilibrios ecológicos, daños al medio ambiente, afectación a los recursos naturales, a la biodiversidad, a la vida silvestre o su hábitat, será responsable y estará obligada a reparar los daños causados, conforme a la legislación aplicable.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 195.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Cualquier persona física o moral podrá denunciar ante la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato, daños al ambiente, a los recursos naturales o a la vida silvestre o a su hábitat, sin necesidad de demostrar que sufre una afectación personal y directa en razón de dichos daños.
 
 La Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato evaluará cuidadosamente la denuncia presentada y, en caso de ser procedente, ejercerá la acción de responsabilidad por daños a los recursos naturales y a la vida silvestre y su hábitat, sin perjuicio de la acción de indemnización que promueva el afectado.
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 196.
+
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 La acción para demandar la reparación del daño al medio ambiente, prescribirá en cinco años, a partir de la fecha en que hayan cesado los efectos del daño.
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 197.
+
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2004*
 
 La reparación del daño consistirá en la restitución de las cosas al estado que guardaban antes de producirse el daño y si ello no fuera posible, la conmutación de la pena por el pago de una indemnización.
 

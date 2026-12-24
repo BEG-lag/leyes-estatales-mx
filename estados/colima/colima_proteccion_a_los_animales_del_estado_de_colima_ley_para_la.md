@@ -289,9 +289,9 @@ II. Celebrar convenios de coordinación con las autoridades federales para la vi
 
 III. Las demás que le confiera esta Ley y otros ordenamientos jurídicos aplicables.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 13.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Corresponde a la Secretaría, por conducto del Instituto para el Medio Ambiente y Desarrollo Sustentable, en el ámbito de su competencia, el ejercicio de las siguientes facultades:
 
@@ -305,9 +305,9 @@ IV. Establecer y operar el Padrón de las Asociaciones Protectoras de Animales y
 
 V. Las demás que esta Ley y otros ordenamientos jurídicos aplicables le confieran.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 14.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Corresponde a la Secretaría de Salud, el ejercicio de las siguientes facultades:
 
@@ -325,9 +325,9 @@ V. Fomentar, en coordinación con la Secretaría de Educación y Cultura, la cul
 
 VI. Las demás que esta Ley y otros ordenamientos jurídicos aplicables le confieran.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Corresponde a la Secretaría de Educación y Cultura, ejercer las siguientes funciones:
 
@@ -399,15 +399,15 @@ DE UNA CULTURA DE PROTECCIÓN A LOS ANIMALES
 
 Todas las dependencias y entidades públicas, en el ámbito de sus respectivas competencias, se encargarán de difundir por los medios apropiados el espíritu y contenido de esta Ley, inculcando en el niño, el adolescente y el adulto el respeto hacia todas las formas de vida animal, transmitiendo el conocimiento de su relación indispensable con la preservación del medio ambiente.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 19.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 La Secretaría de Educación y Cultura fomentará acciones de promoción y difusión de información que generen una cultura cívica de protección, responsabilidad, respeto y trato digno a los animales.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 20.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 La Secretaría, por conducto del Instituto para el Medio Ambiente y Desarrollo Sustentable, en coordinación con la Secretaría de Educación y Cultura, con la participación de las asociaciones protectoras de animales legalmente constituidas, además de los sectores social, privado y académico desarrollarán programas de educación y capacitación en materia de protección, trato digno y respetuoso a los animales, dirigidos a los estudiantes de las instituciones de educación básica, media superior y superior del Estado.
 
@@ -453,9 +453,9 @@ Toda persona física o moral, tiene la obligación de brindar un trato digno y r
 
 Cuando un menor de edad cometa actos de crueldad en contra de cualquier especie animal, o los presencie, deberá ser canalizado al respectivo Sistema Municipal para el Desarrollo Integral de la Familia para ser evaluado y, en su caso, recibir la atención psicológica correspondiente.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Las autoridades estatales y municipales, en el ámbito de su competencia, promoverán y fomentarán en la sociedad el trato digno y respetuoso hacia los animales.
 
@@ -475,23 +475,23 @@ Las autoridades estatales y municipales, en el ámbito de sus competencias, debe
 
 Para la realización de lo previsto por el párrafo anterior, las autoridades estatales y municipales podrán auxiliarse de colegios de veterinarios, asociaciones protectoras de animales y de organizaciones sociales legalmente constituidas que tengan como objeto la asistencia, protección y bienestar de los animales.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 27 Bis 1.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 El Estado en coordinación con los municipios, garantizarán en la medida de lo posible, la esterilización gratuita de animales, y su trato digno y respetuoso en los centros de control animal, debiendo aplicar las sanciones que las disposiciones legales prevean para todo aquel que maltrate animales.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 27 Bis 2.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Los propietarios o poseedores de animales domésticos o silvestres en cautiverio, deberán proporcionarles alimento y agua en cantidad y calidad adecuada de acuerdo a su especie y etapa productiva.
 
 Los animales deberán estar sujetos a un programa de medicina preventiva bajo supervisión de un médico veterinario, y deberán ser revisados y atendidos regularmente. Así mismo se les proporcionará atención inmediata en caso de enfermedad o lesión.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 27 Bis 3.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Los Ayuntamientos en colaboración con el Estado, se encargarán de difundir a través de los medios de comunicación que consideren apropiados, el contenido de esta ley; inculcando en el niño, adolescente y adulto, el respeto hacia todas las formas de vida animal, las acciones preventivas que permitan conocer los posibles riesgos derivados de la posesión de especies o animales domésticos que pudieren ser peligrosas para la vida e integridad de los miembros de la familia y el conocimiento de su relación indispensable con la preservación del medio ambiente.
 
@@ -735,9 +735,9 @@ Los centros de control animal no podrán destinar animales para que se realicen 
 
 I. PARA ABASTO.
 
-*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 61 Bis.
+
+*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
 
 En las unidades de producción pecuaria de cualquier especie de animal doméstico destinado al abasto, se debe cumplir con lo siguiente:
 
@@ -757,27 +757,27 @@ VII. Así como las demás disposiciones de otras Leyes, Reglamentos, Normas, Lin
 
 Los criterios para medir el bienestar de cada especie animal de abasto estarán descritos en la normatividad reglamentaria aplicable.
 
-*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 61 Ter.
+
+*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
 
 Durante la producción primaria, las intervenciones dolorosas deberán realizarse exclusivamente por operarios registrados, bajo supervisión de médico veterinario, y sólo cuando sean necesarias, de tal modo que se minimice cualquier dolor, estrés o sufrimiento del animal.
 
-*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 61 Quater.
+
+*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
 
 En los sistemas de producción de pollo para engorde, la densidad de carga deberá ser de máximo 30 kilogramos por metro cuadrado, la cual deberá permitir el acceso al alimento, agua y luz natural, así como el espacio suficiente para desplazarse y cambiar de postura con normalidad.
 
-*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 61 Quinquies.
+
+*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
 
 En los sistemas de producción de gallina ponedora de huevo destinado al consumo humano, para inducir la muda de plumas se debe implementar una dieta adecuada.
 
-*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 61 Sexies.
+
+*ADICIONADO DECRETO 472, P.O. 74, 24 AGOSTO 2024*
 
 Se considera sistema de producción de huevo libre de jaula aquel que se lleve a cabo en Casetas o Naves, con o sin acceso al exterior, donde las gallinas disponen de un mayor espacio para moverse sin restricciones y realizar algunos comportamientos naturales que incluyen elementos de enriquecimiento que brindan a las gallinas un entorno de mayor bienestar animal. Ningún tipo de jaula se deberá permitir para la producción de huevo libre de jaula.
 
@@ -997,9 +997,9 @@ V. Clausura temporal o definitiva del establecimiento; y
 
 VI. La pérdida de la custodia del animal.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### Artículo 90.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 A la persona que en eventos o lugares públicos, moleste o incite a un animal en cautiverio o domesticado en exhibición, independientemente de que el hecho se produzca en lugares cerrados o abiertos, se le impondrá por el ayuntamiento correspondiente una multa de tres a veinte unidades de medida y actualización.
 
@@ -1007,23 +1007,23 @@ A la persona que en eventos o lugares públicos, moleste o incite a un animal en
 
 A quien incite a dos o más animales para que se acometan entre sí, haciendo de las peleas así provocadas un espectáculo público o privado, cuyo acto de crueldad prevé la fracción VIII del artículo 43 de esta Ley, le será impuesta por el ayuntamiento respectivo una multa de cien a doscientas unidades de medida y actualización o arresto administrativo hasta por 36 horas, así como perdida de la custodia del animal o animales, procediéndose a trasladarlos al centro de control animal del ayuntamiento que corresponda.
 
-*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 91.
+
+*REFORMADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 A quién incurra en las conductas previstas en las fracciones I, II, III, IV, V, Vl y VIII del artículo 28 de esta Ley, será sancionado por el ayuntamiento respectivo con multa de cinco a cien unidades de medida y actualización y, además se emitirá la suspensión del permiso respectivo, y se ordenará el retiro de las instalaciones en que se desarrolle el espectáculo circense. En el caso de la fracción de VII del artículo 28, la multa será de treinta a trescientas unidades de medida y actualización.
 
 A quien realice acciones de crianza, comercialización o reproducción clandestina de perros y gatos será sancionado por el ayuntamiento respectivo con multa de diez a cien unidades de medida y actualización.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### Artículo 92.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 Cuando se compruebe la intención de ocasionar la muerte de un animal, el culpable podrá ser sancionado por la Secretaría de Salud con una multa de veinte a cien unidades de medida y actualización, independientemente de las responsabilidades civiles y penales en que se incurran por la enfermedad, las lesiones o los daños causados.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### Artículo 93.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 Quién incurra en las conductas previstas en las fracciones I, II, III, VII y IX del artículo 43 de esta Ley, será sancionado por el ayuntamiento correspondiente con una multa de diez a cien unidades de medida y actualización o arresto administrativo hasta por 36 horas, según la gravedad de la falta, a juicio de la citada autoridad municipal.
 
@@ -1035,9 +1035,9 @@ En caso de que el médico veterinario responsable del centro de control animal d
 
 En todo caso de incumplimiento, dicho apercibimiento se hará efectivo.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### Artículo 94.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 A quién incurra en las conductas previstas en la fracción II del artículo 14 en relación con la fracción V del artículo 17 de la presente Ley, así como en las fracciones IV, V y VI del artículo 43 de la misma, será sancionado por la Secretaría de Salud con multa de veinte a doscientas unidades de medida y actualización o arresto administrativo hasta por 36 horas.
 
@@ -1045,9 +1045,9 @@ A quién incurra en las conductas previstas en la fracción II del artículo 14 
 
 Tratándose de reincidencia, se le podrá imponer al infractor de la conductas descritas en la fracción II del artículo 14 en relación con la fracción V del artículo 17, así como la relativa a la fracción IV del artículo 43 de la presente Ley, a juicio de la Secretaría de Salud, el doble de multa, la cual, no podrá exceder en ningún caso de doscientas unidades de medida y actualización y, previa solicitud al ayuntamiento respectivo, la clausura temporal de ocho a treinta días naturales o, en su caso, la clausura definitiva del establecimiento.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 94 Bis.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Los establecimientos comerciales, criaderos, estéticas caninas, y prestadores de servicios vinculados con el manejo, producción, exhibición y venta de animales que presten servicios médicos veterinarios, apliquen vacunas o presten cualquier otro servicio que implique tratamiento veterinario que no sean atendidos por médicos veterinarios zootecnistas con cédula profesional serán objeto de clausura temporal o definitiva por parte de la autoridad municipal competente.
 
@@ -1055,9 +1055,9 @@ Los establecimientos comerciales, criaderos, estéticas caninas, y prestadores d
 
 Independientemente de las sanciones descritas en los dos artículos anteriores, y a juicio de la autoridad aplicadora de la sanción, ésta podrá ordenar al infractor que le haga entrega del animal respectivo, para ponerlo a disposición de las asociaciones protectoras de animales o centros de control animal, procurando su protección y buen cuidado.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### Artículo 96.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 En caso de reincidencia, la multa podrá ser hasta por dos veces del monto originalmente impuesto, sin que ésta exceda en ningún caso de doscientas unidades de medida y actualización.
 
@@ -1075,17 +1075,17 @@ En caso de que el infractor subsane las irregularidades en que hubiere incurrido
 
 De lo recaudado por concepto de multas derivadas de violaciones a esta Ley, el gobierno del Estado y los ayuntamientos de la entidad, destinarán el 50 por ciento de los montos recaudados para atender acciones relacionadas con las atribuciones que la propia Ley les confiere en relación con el bienestar animal.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 #### CAPÍTULO XIII · DE LOS MEDIOS DE IMPUGNACIÓN
+
+*REFORMADA SU DENOMINACIÓN DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 ###### Artículo 99.
 
 Las resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, su Reglamento y demás disposiciones jurídicas aplicables, podrán ser impugnadas por las personas físicas o morales mediante la interposición del Recurso de Revisión conforme a las reglas establecidas en la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios.
 
-*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
-
 ###### Artículo 99 Bis.
+
+*ADICIONADO DECRETO 144, P.O. 64, 10 SEPTIEMBRE 2022*
 
 Las multas impuestas con motivo de la aplicación de esta Ley, su Reglamento y demás disposiciones jurídicas aplicables, podrán ser impugnadas por las personas físicas o morales mediante la interposición del Recurso de Inconformidad conforme a las reglas establecidas en la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios.
 

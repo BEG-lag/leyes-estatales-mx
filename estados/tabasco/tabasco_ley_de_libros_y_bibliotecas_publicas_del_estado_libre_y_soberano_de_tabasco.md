@@ -959,9 +959,9 @@ Las Depositarias realizarán semestralmente un inventario de los ejemplares que 
 
 De las Sanciones
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 68.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Los editores, productores y autores residentes en el Estado que no cumplan con la obligación de realizar el depósito legal establecido en esta Ley, se harán acreedores a una multa de hasta 80 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -979,9 +979,9 @@ El Instituto será la dependencia facultada para aplicar las sanciones correspon
 
 La aplicación de la sanción no excusa al infractor de cumplir con la entrega de los ejemplares.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 69.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 El monto de las multas, aplicadas conforme a esta Ley, y que se recuperen por medio de la Secretaría de Planeación y Finanzas del Gobierno del Estado, deberá ser transferido al Instituto con la finalidad de que éste lo destine a la adquisición de materiales bibliográficos, hemerográficos y documentales, que enriquezca el acervo de las depositarias. .
 

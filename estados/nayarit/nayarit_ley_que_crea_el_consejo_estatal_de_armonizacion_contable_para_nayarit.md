@@ -17,9 +17,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 El Consejo Estatal de Armonización Contable para Nayarit es el órgano de coordinación responsable de la armonización de la contabilidad gubernamental de los Poderes Ejecutivo, Legislativo y Judicial del Estado, organismos autónomos, municipios del Estado, así como las entidades de la administración pública paraestatal estatal y municipal, encargado de la difusión y aplicación de las decisiones emitidas por el Consejo Nacional de Armonización Contable, de conformidad con lo dispuesto en la Ley General de Contabilidad Gubernamental.
 
@@ -85,9 +85,9 @@ XI. El titular de la Coordinación General de Fortalecimiento Municipal.
 
 Los integrantes del CEAC tendrán derecho a voz y voto, a excepción de los señalados en las fracciones VIII y IX de este artículo, los cuales únicamente tendrán derecho a voz. Cada integrante propietario podrá designar a un suplente, quien deberá ser el servidor público que ocupe el puesto inmediato inferior al del respectivo miembro, lo que deberá comunicar por escrito al Presidente del Consejo.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 Los cargos de los integrantes del CEAC y de los Grupos de Trabajo que se establezcan serán honoríficos, por lo que no recibirán retribución, emolumento, ni compensación alguna por su desempeño.
 
@@ -97,15 +97,15 @@ Todas las comunicaciones, nombramientos o designaciones que se efectúen respect
 
 El Presidente del CEAC podrá invitar a participar a las sesiones a representantes de los sectores público, social y privado, atendiendo al tema que se trate en las mismas, quienes tendrán derecho a voz pero no a voto.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 Los representantes de los municipios deberán ser quienes ocupen el cargo de tesoreros en las administraciones públicas municipales en funciones y serán propuestos por cada grupo de municipios de conformidad con el procedimiento que señale el Estatuto Interno del CEAC y la LGCG.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 Los representantes de los municipios durarán en su cargo dos años; se elegirán por dicho periodo de forma rotativa, y no podrán ser designados para un periodo inmediato.
 
@@ -113,9 +113,9 @@ Los representantes de los municipios durarán en su cargo dos años; se elegirá
 
 Los representantes que integren el CEAC por parte de los poderes Legislativo y Judicial deberán ser del área administrativa o contable y serán designados por el Presidente de la Comisión de Gobierno Legislativo y por el Presidente del Consejo de la Judicatura, respectivamente.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 El representante del Colegio de Contadores Públicos, será designado por el titular correspondiente.
 
@@ -319,9 +319,9 @@ IV. Los acuerdos aprobados en las reuniones de los Consejos, y
 
 V. Las consideraciones que, en su caso, cualquier integrante del CEAC solicite sean consignadas en el acta.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2016*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2016*
 
 El CEAC se regirá en lo que hace a su organización, estructura y funcionamiento, además de lo dispuesto por esta ley, su estatuto interno, y por lo que establezca la Ley General de Contabilidad Gubernamental, así como las reglas de operación emitidas por el CONAC.
 
@@ -331,17 +331,17 @@ En la última sesión en la que participen los Consejeros que terminan el encarg
 
 La Secretaría Técnica proveerá lo conducente para que el CEAC lleve a cabo sus sesiones, así como para que difunda la información en la materia.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE ABRIL DE 2016*
-
 #### Capítulo V · Plan de trabajo
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE ABRIL DE 2016*
 
 ###### Artículo 18.
 
 El plan anual de trabajo del CEAC será elaborado por el Secretario Técnico y se someterá a votación durante el primer trimestre del ejercicio fiscal. Una vez aprobado, deberá publicarse en los medios oficiales de difusión del Estado y divulgarse en la página de Internet del CEAC dentro de los cinco días naturales siguientes a la sesión en que fue aprobado.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE ABRIL DE 2016*
-
 #### Capítulo VI · De la operación y funcionamiento de los grupos de trabajo
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE ABRIL DE 2016*
 
 ###### Artículo 19.
 
@@ -365,9 +365,9 @@ IV. Dar atención a los asuntos que reciba, y
 
 V. Preparar el informe de actividades y sus resultados para ser presentado al Consejo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE ABRIL DE 2016*
-
 #### Capítulo VII · Disposiciones finales
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE ABRIL DE 2016*
 
 ###### Artículo 22.
 

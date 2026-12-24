@@ -22,9 +22,9 @@ numbering_gaps:
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 1°.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La presente Ley es de orden público e interés social y de observancia general, su objeto es establecer las normas de protección y los derechos de las Personas Adultas Mayores, para que puedan integrarse a la vida social, productiva, cultural y educativa, así como establecer las bases y disposiciones para su cumplimiento, mediante la regulación de:
 
@@ -90,39 +90,39 @@ II. Desarrollar, en forma coordinada con los municipios, programas de apoyo fina
 
 III. Fomentar la participación y apoyar la actividad de las organizaciones privadas cuyas acciones vayan orientadas a favorecer a las personas adultas mayores, a través de apoyos técnicos, humanos, laborales y de servicio.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 5°.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las Dependencias Estatales y Municipales dentro de sus planes, proyectos y programas que lleven a cabo, deberán incluir de manera expresa el apoyo a las personas adultas mayores.
 
-*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
-
 ###### Artículo 6°.
+
+*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
 
 Corresponde a las Secretarías de Desarrollo Social y de Salud y Bienestar Social, así como al DIF Estatal, apoyar al Instituto para promover la interrelación sistemática de acciones a favor de los adultos mayores que lleven a cabo las instituciones públicas; además de realizar estudios e investigaciones en la materia y participar en programas de educación para adultos, psicología de la vejez, planeación de servicios asistenciales, ejecución de programas en relación con la vejez, nutrición, salud y brindar asistencia social a este sector de la población.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 7°.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Ejecutivo del Estado a través del Instituto, promoverá, ejecutará y coordinará con la Federación y los Municipios convenios de colaboración, para que las Instituciones Públicas de Salud y Asistencia Social implementen programas preventivos hacia las personas adultas mayores, brinden información gerontológica disponible en los ámbitos médico, socioeconómico, jurídico y demás relativos, con el objeto de incrementar la cultura de las personas adultas mayores.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 8°.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Corresponderá al titular del Poder Ejecutivo a través del Instituto, a los Ayuntamientos, a los sistemas DIF, Estatal y Municipales, a las instituciones públicas y privadas en el ámbito de su competencia y a las familias de las personas adultas mayores, informar sobre el nivel de bienestar y calidad de vida de las personas adultas mayores, así como conocer y difundir la presente Ley.
 
 La información obtenida deberá utilizarse para actualizar el padrón de beneficiarios de las personas adultas mayores con el fin de que las autoridades, en el ámbito de sus competencias, brinden y presten los servicios que señala esta Ley, en favor de las personas adultas mayores que así lo requieran.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 #### CAPITULO II · De los Derechos de las Personas Adultas Mayores
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
+*REFORMADA SU DENOMINACIÓN DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 ###### Artículo 9º.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Son derechos que la Ley reconoce y protege a favor de las personas adultas mayores:
 
@@ -192,29 +192,29 @@ XXV. Ser sujetos de programas para tener acceso a una casa hogar o albergue, u o
 
 XXVI.- Una vida libre de violencia física, psicológica, sexual, económica, patrimonial o de cualquier otro tipo.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 10.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 En el Estado de Colima, las personas adultas mayores gozarán de las facilidades de tránsito que les otorgue la presente Ley y la Legislación Vial, debiéndose promover las adecuaciones urbanísticas y arquitectónicas acordes a las necesidades de este sector de la población, siendo responsables de toda acción u omisión. Asimismo, promover campañas de difusión y medidas en materia de educación vial.
 
-*REFORMADA SU DENOMINACIÓN, DECRETO 73, P.O. 03 JULIO 2019*
-
 ### TITULO SEGUNDO · DEL INSTITUTO PARA LA ATENCION DE
+
+*REFORMADA SU DENOMINACIÓN, DECRETO 73, P.O. 03 JULIO 2019*
 
 LOS ADULTOS MAYORES
 
 #### CAPITULO I · De su naturaleza, objeto y atribuciones
 
-*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
-
 ###### Artículo 11.
+
+*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
 
 Se crea el Instituto para la atención de los Adultos Mayores como un organismo público descentralizado de la Administración Pública Estatal, con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión para el cumplimiento de sus objetivos y fines.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 12.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Este organismo público tiene por objeto coordinar todas las acciones públicas a favor de las personas adultas mayores, así como promover, apoyar, fomentar, vigilar y evaluar estrategias y programas que se deriven de ella, de conformidad con los principios, objetivos y disposiciones contenidas en la presente Ley.
 
@@ -348,15 +348,15 @@ XXX.- Promover la capacitación necesaria sobre el uso de las nuevas tecnología
 
 Para el estudio, planeación y despacho de los asuntos que le competen, el Instituto contará con un Consejo Directivo y una Dirección General y las estructuras administrativas que establezca su Reglamento Interno.
 
-*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 16.
+
+*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Consejo Directivo es el órgano de gobierno del Instituto, responsable de la planeación y del diseño y programación de las políticas públicas anuales que permitan coordinar y ejecutar los programas y acciones a favor de las personas adultas mayores.
 
-*REFORMADO DECRETO 73, 03 JULIO 2019*
-
 ###### Artículo 17.
+
+*REFORMADO DECRETO 73, 03 JULIO 2019*
 
 El Consejo Directivo estará integrado por los siguientes servidores públicos y ciudadanos:
 
@@ -496,13 +496,13 @@ XI. Ejecutar los acuerdos que tome el Consejo Directivo.
 
 Las relaciones de trabajo entre el Instituto y sus trabajadores, se regirán por la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 #### CAPÍTULO III · Del Consejo Técnico de las Personas Adultas Mayores
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
+*REFORMADA SU DENOMINACIÓN DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 ###### Artículo 27.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Instituto contará con un Consejo Técnico de Personas Adultas Mayores, que tendrá por objeto dar seguimiento a los programas, opinar sobre los mismos, recabar las propuestas de la ciudadanía con relación a las personas adultas mayores y presentarlas al Consejo Directivo.
 
@@ -538,9 +538,9 @@ V. Las aportaciones del gobierno federal y ayuntamientos; y los demás bienes, r
 
 #### CAPITULO I · De la Competencia de las Autoridades
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 29.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Corresponde a los Titulares de los Poderes Ejecutivo, Legislativo y Judicial del Estado, a las Secretarías, al DIF, a los Gobiernos Municipales y a las dependencias y organismos públicos descentralizados, en los ámbitos de su competencia, acatar los siguientes derechos con relación a las personas adultas mayores:
 
@@ -598,17 +598,17 @@ a) Hombres y Mujeres de más de 100 años de edad; y
 
 b) Hombres y Mujeres de 65 años de edad o más, que se hayan destacado por su labor humanística o profesional, en el deporte, en la ciencia o en el arte.
 
-*DEROGADO MEDIANTE DECRETO 111, P.O. 03 DE AGOSTO 2019*
-
 ###### Artículo 30.
+
+*DEROGADO MEDIANTE DECRETO 111, P.O. 03 DE AGOSTO 2019*
 
 Se deroga.
 
 #### CAPITULO II · De los Deberes del Estado
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 31.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Estado garantizará las condiciones óptimas de salud, educación, nutrición, vivienda y seguridad social, procurando con ello el desarrollo integral de las personas adultas mayores. Asimismo, deberá establecer programas para asegurar a todos los trabajadores una preparación adecuada para su retiro. El Estado promoverá la existencia de condiciones adecuadas para las personas adultas mayores, tanto en el transporte público como en los espacios arquitectónicos.
 
@@ -622,41 +622,41 @@ I. Organizar, operar, supervisar y evaluar acciones que en materia de asistencia
 
 II. Establecer normas técnicas correspondientes.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 33.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Estado promoverá la publicación y difusión de esta Ley para que la sociedad y las familias respeten a las personas adultas mayores y otorguen el reconocimiento a su dignidad.
 
 #### CAPITULO III · De los Deberes de la Sociedad
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 34.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Ninguna persona adulta mayor podrá ser objeto de discriminación en ningún espacio público o privado por razón de su edad, género, estado físico o mental, creencia religiosa o condición social.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 34 bis.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Cualquier miembro de la sociedad tiene el deber de auxiliar y apoyar a las personas adultas mayores en casos de necesidad o emergencia, tenga o no parentesco con ellos.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 35.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La población en general tiene el deber de aceptar a las personas adultas mayores en las actividades sociales, económicas y políticas de la comunidad, evitando su marginación o discriminación, o hacerlos objeto de burla, de abuso o simple indiferencia, para lo cual el DIF Estatal y Municipal en coordinación con el Instituto y con la participación de las dependencias y entidades del Estado, diseñarán e instrumentarán programas y campañas permanentes de cortesía urbana y respeto hacia las personas adultas mayores debiéndose difundir las mismas en los medios masivos de comunicación existentes en la Entidad.
 
-*ADICIONADO DECRETO 183, P.O. 112, SUPL. 1, 15 NOVIEMBRE 2025*
-
 ###### Artículo 35 BIS.
+
+*ADICIONADO DECRETO 183, P.O. 112, SUPL. 1, 15 NOVIEMBRE 2025*
 
 Las Instituciones públicas, así como las privadas que presten servicios financieros, administrativos o de carácter esencial, deberán garantizar a las personas adultas, mayores facilidades administrativas, tecnológicas y de acceso en la realización de trámites y en la prestación de sus servicios. Dichas facilidades incluirán, entre otras, la simplificación de procesos, atención preferencial, mecanismos de representación legal y el uso de medios accesibles, con el fin de proteger su integridad física y psicológica, evitando cualquier acción que violente, limite, obstaculice o ponga en riesgo sus derechos.
 
-*ADICIONADO DECRETO 488, P.O. 77, 31 AGOSTO 2024*
-
 ###### Artículo 36.
+
+*ADICIONADO DECRETO 488, P.O. 77, 31 AGOSTO 2024*
 
 Se entenderá por violencia contra las personas adultas mayores, cualquier acción u omisión que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte tanto en el ámbito privado como en el Público.
 
@@ -668,9 +668,9 @@ Cuando algún ciudadano cometa cualquier acto de discriminación, abuso, explota
 
 De igual forma se sancionará a las instituciones públicas o privadas que cometan las conductas mencionadas.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 36 Bis.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Los tipos de violencia contra las personas adultas mayores, son:
 
@@ -692,15 +692,15 @@ VI. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañ
 
 #### CAPITULO IV · De los Deberes de la Familia
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 37.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La familia de la persona adulta mayor deberá cumplir su función social de manera constante y permanente, debiendo velar por el, responsabilizándose de proporcionarle lo necesario para su atención y desarrollo integral, protegiéndolo, apoyándolo, y evitando que alguno de sus integrantes cometa cualquier acto de discriminación, abuso, explotación, aislamiento, violencia y actos jurídicos que pongan en riesgo su persona y derechos, caso contrario, serán sancionados conforme la Ley.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 38.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Todas las personas adultas mayores, tiene derecho a permanecer en su hogar del cual no podrá ser expulsado, debiéndole asegurar la convivencia familiar, salvo que el cumplimiento de este derecho peligre por causas socioeconómicas, ambientales o de salud, en tal caso, las instituciones públicas competentes procurarán las condiciones que se requieran para superar la problemática familiar, así como la capacitación y orientación de los descendientes.
 
@@ -708,35 +708,35 @@ Todas las personas adultas mayores, tiene derecho a permanecer en su hogar del c
 
 Cuando por circunstancias especiales la persona adulta mayor sea separado judicialmente de su familia, tendrá derecho a la protección y asistencia por parte del Instituto.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 39.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La medida cautelar de protección tendiente a remover temporalmente del seno familiar a la persona adulta mayor, sólo se aplicará, cuando la conducta que la originó sea atribuible a alguien que conviva con él y no exista otra alternativa. En todo caso deberá informarse a la persona adulta mayor en forma adecuada sobre los motivos que justifiquen esa medida escuchándose su opinión.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 40.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El derecho de las personas adultas mayores a percibir alimentos se garantizará en los términos previstos en el Código Civil vigente en el Estado.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 41.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Cuando el obligado a dar los alimentos a la persona adulta mayor se tuviera que ausentar o presentare incapacidad temporal o imposibilidad de hecho para cumplir con esa obligación, el Estado procurará brindar supletoriamente los alimentos por medio de su incorporación a procesos de promoción social y desarrollo humano, mediante programas interinstitucionales en los que, de acuerdo con su situación particular, intervendrán los sistemas DIF Estatal y Municipal.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 41 bis.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Todas las instituciones públicas y privadas que lleven a cabo programas de atención a las personas adultas mayores, deberán tomar las medidas de prevención para que la familia participe en la atención de este sector de la sociedad, principalmente de las personas adultas mayores que se encuentren en situación de desamparo o riesgo.
 
 #### CAPITULO V · De la Libertad de Desplazamiento
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 42.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Son derechos que esta Ley reconoce y protege a favor de las personas adultas mayores los siguientes:
 
@@ -746,75 +746,75 @@ II. Disfrutar de los servicios públicos en igualdad de circunstancias que cualq
 
 III. Tener acceso y facilidades de desplazamiento físico dentro de los espacios laborales, comerciales, oficiales, recreativos y de transporte, mediante la construcción de las especificaciones arquitectónicas de diseño y mecánicas de los medios de transporte apropiados.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 43.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las personas adultas mayores tendrán derecho a hacer uso de los asientos y espacios preferentes, que para tal efecto sean destinados en las unidades de transporte público de pasajeros.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 44.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Instituto, conjuntamente con las autoridades, establecerá programas tendientes a que toda institución pública o privada que brinde servicios a las personas adultas mayores, cuente con la infraestructura, mobiliario y equipo adecuado, así como los recursos humanos necesarios para procedimientos alternativos en los trámites administrativos.
 
 #### CAPITULO VI · De los Derechos a la Salud
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 45.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las personas adultas mayores tendrán derecho a la salud en los términos que determine la Ley de Salud del Estado.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 46.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las personas adultas mayores gozarán de atención médica oportuna en los centros y servicios públicos de prevención y atención de la salud, los que procurarán prestar en forma inmediata el servicio que requieran sin discriminación de raza, género, condición social ni nacionalidad, debiendo recibir una cartilla medica de salud y auto cuidado, misma que será utilizada indistintamente en las instituciones públicas y privadas, en la cual se especificará el estado general de salud, tipo de sangre, medicamentos, dosis, alergias y dieta suministrada.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 47.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las personas adultas mayores deberán recibir los programas de detección oportuna y tratamiento temprano de enfermedades crónicas degenerativas y neoplasias, así como de atención y asistencia a quienes sufren de discapacidades funcionales.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 48.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las personas adultas mayores deberán ser vacunados contra enfermedades que las autoridades de salud determinen.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 49.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Cuando una persona adulta mayor requiera de internación por enfermedad grave o incurable, los hospitales y clínicas públicas o privadas, proporcionarán las condiciones necesarias para la permanencia de los descendientes, representante legal o encargado.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 50.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 En todos los centros de salud públicos o privados a donde se lleve para su atención a una persona adulta mayor, los directores y el personal encargado de los mismos estarán obligados a denunciar ante el Ministerio Público cualquier sospecha razonable de maltrato o abuso cometido en contra de ellos. Igual obligación, tendrán las autoridades y el personal de centros educativos, estancias, o cualquier otro sitio en donde permanezcan ó se atienda algún servicio a estas personas.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 51.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Cuando una persona adulta mayor maltratado o en condiciones de pobreza carezca de parientes o de obligado preferente, recibirá atención por parte del Estado, a través de los programas de las instituciones afines.
 
 #### CAPITULO VII · Del Derecho a Cultura, Recreación y Deporte
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 52.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Toda persona adulta mayor tendrá derecho a participar en actividades recreativas, deportivas y culturales, que les permitan ocupar provechosamente su tiempo libre y contribuyan a su desarrollo humano integral, con las únicas restricciones que la Ley señale. Corresponde en forma prioritaria a los descendientes y representantes, darles las oportunidades para ejercer estos derechos.
 
 El Instituto en coordinación con las autoridades competentes velarán porque las actividades culturales, deportivas, recreativas o de otra naturaleza, sean públicas o privadas que se brinden a esta población sean conformes a su estado físico y promuevan su pleno desarrollo.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Articulo 53.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Los Ayuntamientos establecerán las políticas públicas necesarias y ejecutarán las acciones pertinentes para facilitar, a las personas adultas mayores los espacios adecuados a nivel comunitario y estatal que les permitan ejercer sus derechos recreativos y culturales.
 
@@ -826,9 +826,9 @@ Los campos deportivos, gimnasios y la infraestructura oficial adecuada para la p
 
 Corresponde al Instituto, con el apoyo del DIF Estatal, promover la creación de equipos multiprofesionales públicos, privados y mixtos, que aseguren la atención a cada persona que lo requiera para garantizar la integración a su entorno social. El personal que integre los equipos deberá contar con experiencia profesional y la capacidad necesaria para cumplir con la función encomendada.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Articulo 55.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La prestación de servicios asistenciales a las personas adultas mayores comprenderá:
 
@@ -858,47 +858,47 @@ X. Integración a clubes de personas adultas mayores; y
 
 XI. Incorporación y entrenamiento físico especializado.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 56.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Los servicios sociales para las personas adultas mayores tienen como objetivo garantizar el logro de adecuados niveles de desarrollo personal y de su integración a la comunidad.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 57.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Sin perjuicio de lo dispuesto en otros artículos de esta Ley todas las personas adultas mayores tendrán derecho a los servicios sociales de orientación familiar, de información, actividades culturales, recreativas, deportivas y ocupación del tiempo libre.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 58.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La orientación familiar tendrá como objetivo la información a las familias, su capacitación y adiestramiento para atender a la estimulación de las personas adultas mayores y a la adecuación del entorno familiar para satisfacerles sus necesidades.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Articulo 59.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Los servicios de información oficiales deben facilitar a las personas adultas mayores el conocimiento de las prestaciones que estén a su alcance, así como las condiciones de acceso a las mismas, para ello el Instituto con el apoyo del DIF Estatal y Municipales, establecerá oficinas de atención y recepción de quejas.
 
 También implementarán campañas de información al público en general, ciclos de conferencias y diversos eventos que promuevan la integración de los adultos en plenitud a la sociedad
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 60.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las actividades deportivas, culturales, recreativas y de uso del tiempo libre de las personas adultas mayores, se desarrollarán preferentemente en las instalaciones que al efecto tenga el DIF Estatal y los DIF municipales y los que se integren a través de los convenios de colaboración respectivos.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 61.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Ejecutivo del Estado a través de la Secretaria de Desarrollo Social, establecerá con la participación del Instituto programas de promoción del empleo para las personas adultas mayores, creando al efecto una bolsa de trabajo en la que se concentren listas de aspirantes con sus aptitudes y capacidades.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 62.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Los servicios de apoyo económicos consisten en:
 
@@ -918,9 +918,9 @@ IV. La instrumentación de programas especiales para la obtención de créditos 
 
 El Instituto establecerá acuerdos con las dependencias, Instituciones y Organismos competentes, estatales y municipales, para el establecimiento de las bases, requisitos y condiciones en que se otorgaran los apoyos a que se refieren las fracciones I, II y IV del artículo anterior.
 
-*REFORMADO DECRETO 159, P.O. 29 OCTUBRE 2016*
-
 ###### Artículo 64.
+
+*REFORMADO DECRETO 159, P.O. 29 OCTUBRE 2016*
 
 El monto de la pensión económica a cargo del Estado a que se refiere la fracción III del artículo 62 de esta Ley, se determinará conforme a la evolución mensual de la “Línea de Bienestar” establecida por el Consejo Nacional de Evaluación de la Política de Desarrollo Social, de conformidad con los Lineamientos y Criterios Generales para la Definición, Identificación y Medición de la Pobreza que emita el Gobierno Federal, y se otorgará por el Instituto a los beneficiarios de conformidad con los siguientes requisitos:
 
@@ -940,15 +940,15 @@ V. Que se realice un estudio socioeconómico por el cual se determinen las circu
 
 Serán sujetos del otorgamiento de esta pensión económica en los términos de esta Ley y su Reglamento las personas adultas mayores a partir de los 60 años de edad que además de reunir los requisitos anteriores, se encuentren en situación de extrema pobreza o que por circunstancias especiales carezcan de un ingreso.
 
-*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 65.
+
+*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Instituto elaborará, vigilará y mantendrá actualizado de manera permanente y transparente, el padrón de personas adultas mayores beneficiarios de la pensión.
 
-*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 66.
+
+*REFORMADA DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Las solicitudes de pensión, trámites, verificación de requisitos y demás procedimientos necesarios que debe llevar a cabo la persona adulta mayor para el ejercicio de este derecho, así como los que debe realizar el Instituto para determinar la procedencia de la pensión, se fijarán en el Reglamento de esta Ley que el Ejecutivo del Estado para tal efecto expida.
 
@@ -956,31 +956,31 @@ Las solicitudes de pensión, trámites, verificación de requisitos y demás pro
 
 El Instituto deberá considerar en su proyecto de presupuesto anual el monto que servirá para el pago de esta prestación.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE JULIO DE 2022*
-
 #### CAPÍTULO VIII BIS · Alerta Plateada
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE JULIO DE 2022*
 
 ###### Artículo 67 Bis.
 
-(Sic) La alerta plateada es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de personas adultas mayores con reporte de extravío o en estado de abandono.
-
 *ADICIONADO, P.O. 30 DE JULIO DE 2022*
+
+(Sic) La alerta plateada es el mecanismo institucional que permite la coordinación de esfuerzos de los tres órdenes de gobierno comprometidos en la promoción y ejecución de actividades conducentes para la localización de personas adultas mayores con reporte de extravío o en estado de abandono.
 
 ###### Artículo 67 Ter.
 
-La alerta plateada tiene como objetivo llevar a cabo la búsqueda inmediata, para la localización de personas adultas mayores extraviadas o en estado de abandono, con el fin de proteger su vida, libertad personal e integridad, mediante un plan de atención y coordinación entre las autoridades de los tres niveles de gobierno, que involucren a medios de comunicación, sociedad civil, organismos públicos y privados, en todo el territorio mexicano.
-
 *ADICIONADO, P.O. 30 DE JULIO DE 2022*
+
+La alerta plateada tiene como objetivo llevar a cabo la búsqueda inmediata, para la localización de personas adultas mayores extraviadas o en estado de abandono, con el fin de proteger su vida, libertad personal e integridad, mediante un plan de atención y coordinación entre las autoridades de los tres niveles de gobierno, que involucren a medios de comunicación, sociedad civil, organismos públicos y privados, en todo el territorio mexicano.
 
 ###### Artículo 67 Quater.
 
-La operatividad de la Alerta Plateada, estará a cargo de la Procuraduría de la defensa del Adulto Mayor, dependiente del Instituto para la Atención de los Adultos Mayores quienes contribuirán con la Fiscalía General del Estado a la localización de la persona adulta mayor.
-
 *ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
+La operatividad de la Alerta Plateada, estará a cargo de la Procuraduría de la defensa del Adulto Mayor, dependiente del Instituto para la Atención de los Adultos Mayores quienes contribuirán con la Fiscalía General del Estado a la localización de la persona adulta mayor.
+
 ###### Artículo 67 Quinquies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 Para que la Alerta Plateada sea activada por parte de la Procuraduría de la Defensa del Adulto Mayor, deberán considerarse los siguientes criterios:
 
@@ -990,9 +990,9 @@ II. Que se encuentre en riesgo de sufrir un daño a su integridad personal, por 
 
 III. Que se tenga información suficiente de la persona adulta mayor en la que se incluya nombre, fecha de nacimiento, edad, género, media filiación (estatura, cabello, color de ojos, peso), nacionalidad, señas particulares, padecimientos o discapacidades, fotografía o retrato hablado, vestimenta, fecha de la última vez en que fue vista y cualquier otra información que se considere relevante para su localización.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
-
 ###### Artículo 67 Sexies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 En el supuesto de que una persona adulta mayor se extravíe, sus familiares, personas allegadas o cuidadoras deberán realizar las siguientes acciones:
 
@@ -1008,9 +1008,9 @@ V. En caso de que la persona adulta mayor sea localizada, la Procuraduría de la
 
 VI. En caso de que, de la intervención que se realice por parte de la Procuraduría de la Defensa del Adulto Mayor se adviertan necesidades de naturaleza asistencial para la persona adulta mayor localizada, se deberá realizar un plan de intervención en colaboración con las instituciones públicas o privadas con las que se haya establecido coordinación.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
-
 ###### Artículo 67 Septies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 Cuando el reporte de extravío de una persona adulta mayor se dé a conocer primero a las Instituciones de seguridad pública a través del 911, la autoridad estatal o municipal que atienda el reporte, deberá hacerlo del conocimiento de la Procuraduría de la Defensa del Adulto Mayor, debiendo proporcionar toda la información necesaria de la persona adulta mayor extraviada, que se requiere para emitir la ficha de búsqueda, o en su caso, canalizar a las reportantes que acudan ante la citada dependencia a proporcionar la media filiación, así como fotografía de identificación.
 
@@ -1018,15 +1018,15 @@ En caso de que, la institución de seguridad pública estatal o municipal atiend
 
 Si no se cuenta con la información necesaria para la emisión de la ficha de búsqueda de Alerta Plateada, la Procuraduría de la Defensa del Adulto Mayor deberá contactar con la familia o reportantes con la finalidad de allegarse de ésta.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
-
 ###### Artículo 67 Octies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 Al localizarse la persona, se deberá desactivar la alerta plateada, lo que se deberá hacer del conocimiento de las instituciones públicas o privadas que participaron en la difusión de la ficha de búsqueda.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
-
 ###### Artículo 67 Nonies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 Cuando una persona adulta mayor se encuentre en situación de extravío y no ubique, desconozca o no recuerde su domicilio, habitación, así como la identidad de familiares, amistades o personas allegadas, se deberá reportar al Instituto para la Atención de los Adultos Mayores, quien a su vez dará vista a la Procuraduría de la Defensa del Adulto Mayor, para que se emita la Alerta Plateada, para efecto de la localización de familiares de la persona adulta mayor con la finalidad de reintegrarle a su núcleo familiar.
 
@@ -1034,19 +1034,19 @@ Cuando el reporte de localización de persona adulta mayor extraviada se inicie 
 
 En estos casos, la Procuraduría de la Defensa del Adulto Mayor, deberá llevar a cabo las acciones establecidas en las fracciones II a la VI del artículo 67 Sexies.
 
-*ADICIONADO, P.O. 30 DE JULIO DE 2022*
-
 ###### Artículo 67 Decies.
+
+*ADICIONADO, P.O. 30 DE JULIO DE 2022*
 
 El Instituto para la Atención de los Adultos Mayores, deberá contar un directorio general que incluya domicilio, datos de contacto y servicios que brindan las instituciones que otorguen servicios a personas adultas mayores, o aquellas que puedan contribuir con su bienestar. El directorio deberá actualizarse cada seis meses.
 
-*ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 589, P.O. 43, SUPL. 26, 01 SEPTIEMBRE DE 2012*
-
 #### CAPITULO IX · DE LA ATENCION PREFERENCIAL
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
+*ADICIONADO INCLUYENDO ARTÍCULOS DECRETO 589, P.O. 43, SUPL. 26, 01 SEPTIEMBRE DE 2012*
 
 ###### Artículo 67 Bis.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 Será obligación de las dependencias y entidades de la administración pública estatal centralizada y paraestatal, así como las dependencias y entidades de las administraciones públicas municipales centralizadas y paramunicipales, en el ámbito de sus respectivas competencias y jurisdicción, vigilar y garantizar la defensa de los derechos de las personas adultas mayores otorgándoles una atención preferencial que agilice los trámites y procedimientos administrativos a realizar en esas dependencias.
 
@@ -1054,9 +1054,9 @@ Será obligación de las dependencias y entidades de la administración pública
 
 Todas las instituciones de orden público y privado del Estado, garantizarán que en sus instalaciones existan las condiciones necesarias, para que se les dé a las personas adultas mayores un trato digno, especial y prioritario al momento de realizar un trámite personal, otorgándoles sillas de espera y una fila preferencial.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Artículo 67 Bis 1.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 El Gobierno del Estado por conducto de las dependencias correspondientes fomentará que la atención preferencial para las personas adultas mayores sea prestada también en las tiendas de autoservicio y otras empresas mercantiles.
 
@@ -1064,9 +1064,9 @@ El Gobierno del Estado por conducto de las dependencias correspondientes fomenta
 
 Todas las instituciones de orden público y privado del Estado, garantizarán que en sus instalaciones existan las condiciones necesarias, para que se les dé a las personas adultas mayores un trato digno, especial y prioritario al momento de realizar un trámite personal, otorgándoles sillas de espera y una fila preferencial.
 
-*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
-
 ###### Artículo 67 Bis 2.
+
+*REFORMADO DECRETO 73, P.O. 03 JULIO 2019*
 
 Cualquier estacionamiento, encierro o pensión, público y privado, deberá disponer de por lo menos el 10% de cajones para personas adultas mayores debidamente identificadas con calcomanía oficial. Este espacio para personas adultas mayores deberá compartirse para personas con discapacidad.
 
@@ -1084,17 +1084,17 @@ I.- La orientación ocupacional y vocacional; y
 
 II.- La ubicación de acuerdo con la aptitud y actitud ante el trabajo.
 
-*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
-
 ###### Articulo 69.
+
+*REFORMADO DECRETO 327, P.O. 59, SUPL. 4, 20 JUNIO 2026*
 
 La orientación ocupacional tendrá en cuenta las potencialidades reales de las personas adultas mayores, tomando como base la educación escolar recibida, la capacitación laboral o profesional y las perspectivas de empleo existentes en cada caso; asimismo, la atención a sus motivaciones, aptitudes y preferencias vocacionales.
 
 #### CAPITULO II · De la Integración a la Vida Productiva
 
-*REFORMADO DECRETO 73, P.O. 05 JULIO 2019*
-
 ###### Artículo 70.
+
+*REFORMADO DECRETO 73, P.O. 05 JULIO 2019*
 
 Las empresas, industrias, comercios y establecimientos en general cuyo capital sea privado, procurarán contratar a personas adultas mayores, en el caso de que así les sea solicitado por éstas, quienes deberán presentar el certificado de capacitación correspondiente.
 
@@ -1144,9 +1144,9 @@ VII. Las previstas en la Ley de la materia, en caso de infracciones cometidas po
 
 En el caso de que la transgresión constituya un hecho punible, se hará del conocimiento del Ministerio Público, a efecto de que se proceda en contra de los responsables.
 
-*REFORMADO DECRETO 345, P.O. 57, 16 SEPTIEMBRE 2023*
-
 ###### Articulo 75.
+
+*REFORMADO DECRETO 345, P.O. 57, 16 SEPTIEMBRE 2023*
 
 Todas las infracciones a las disposiciones contenidas en esta Ley, se harán del conocimiento de la o el Director General quien las canalizará ante la Procuraduría de la Defensa del Adulto Mayor del Estado de Colima, para que de conformidad a la gravedad de la falta, sean denunciadas ante la autoridad competente, a efecto de que ésta, aplique la sanción correspondiente.
 

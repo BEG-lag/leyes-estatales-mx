@@ -29,9 +29,9 @@ La aplicación de esta Ley corresponde, en los términos que establece la Consti
 
 La interpretación de esta Ley se hará conforme a los criterios gramatical, sistemático y funcional, además conforme a lo dispuesto en el último párrafo del artículo 14 de la Constitución Federal.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Los Partidos Políticos en el Estado tienen la obligación insoslayable de promover, respetar, proteger y garantizar el respeto a los derechos humanos consagrados en la Constitución Federal, la Constitución del Estado y los Tratados Internacionales de la materia, favoreciendo en todo tiempo a las personas en la protección más amplia y a sujetar todos sus actos y decisiones en torno a ello; cuyos dirigentes son responsables de garantizar que en sus instituciones se respeten los derechos de las mujeres participantes y ésta se genere en un ambiente libre de discriminación y violencia política.
 
@@ -39,9 +39,9 @@ Los Partidos Políticos en el Estado tienen la obligación insoslayable de promo
 
 La interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos deberá tomar en cuenta el carácter de entidad de interés público de éstos como organizaciones de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus afiliados o militantes, basados éstos en lo mandatado por sus propios estatutos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE AGOSTO DE 2020*
 
 Son derechos político-electorales de las ciudadanas y los ciudadanos tlaxcaltecas, con relación a los partidos políticos, los siguientes:
 
@@ -699,9 +699,9 @@ El Instituto emitirá la normatividad que regirá el procedimiento para la pérd
 
 La pérdida del registro o de la acreditación de un partido político no tendrá efectos jurídicos con relación a los triunfos que sus candidatos obtengan de manera válida en procesos electorales que se realicen conforme a las leyes en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 Los activos adquiridos con financiamiento público estatal, de los partidos políticos que pierdan su registro o se cancele su acreditación, pasarán a formar parte del Instituto Tlaxcalteca de Elecciones.
 
@@ -1043,15 +1043,15 @@ Del total de tiempo que asigne el Instituto Nacional al Instituto, para la difus
 
 Serán con cargo a los partidos políticos y candidatos independientes los costos que se originen por concepto de producción de los mensajes de radio y televisión.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 Para preservar la igualdad en la contienda electoral, en ningún caso los partidos políticos o candidatos independientes en su caso, podrán disponer de los tiempos que les asigne el Instituto Nacional en radio y televisión, para difundir la propaganda de candidatos a presidentes de comunidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 Durante las precampañas y campañas electorales, los espacios contratados por los partidos políticos o candidatos independientes en su caso, en medios de comunicación electrónicos e impresos, con excepción de radio y televisión, serán fiscalizados por el Instituto Nacional o el Instituto, si cuenta con dicha atribución delegada, conforme a los lineamientos que para tal efecto emita el propio Instituto Nacional.
 
@@ -1065,9 +1065,9 @@ El Presidente del Instituto, a más tardar dos meses antes del inicio del proces
 
 El Instituto, por conducto de la Comisión de Medios de Comunicación Masiva, pondrá a disposición de los partidos políticos y candidatos independientes, en la sesión de inicio del proceso electoral, el catálogo de espacios y tarifas, de los medios de comunicación electrónicos e impresos, con excepción de radio y televisión, el que será consultado por los partidos políticos y candidatos independientes para prever su contratación.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 La Comisión de Medios de Comunicación Masiva del Instituto se reunirá a más tardar diez días antes del inicio del proceso electoral, con la Coordinación de Radio, Cine y Televisión o su equivalente y con los medios de comunicación concesionados a particulares o instituciones para acordar los lineamientos generales aplicables en sus noticieros que garanticen la equidad en el otorgamiento de tiempos y espacios a los partidos políticos y candidatos independientes.
 
@@ -1375,9 +1375,9 @@ Los partidos políticos deberán retener y enterar a las autoridades fiscales, c
 
 #### CAPÍTULO I · Fiscalización de las Actividades Ordinarias Permanentes de los Partidos Políticos
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 La fiscalización de los ingresos y egresos de los partidos políticos y candidatos estará a cargo del Instituto, en los casos que así le sea delegada por el Instituto Nacional y se desarrollará conforme al párrafo 4, del artículo 125 de la Ley General de Instituciones y Procedimientos Electorales y demás disposiciones aplicables.
 
@@ -1447,9 +1447,9 @@ II. Candidaturas Comunes entre dos o más partidos políticos, con relación a u
 
 III. Fusiones de dos o más partidos políticos estatales para constituir un nuevo partido o para incorporarse en uno de ello (sic).
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 131.
+
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 Los partidos de nuevo registro o acreditación no podrán convenir frentes, candidaturas comunes o fusiones con otro partido político antes de la conclusión del primer proceso electoral local inmediato posterior a su registro o acreditación según corresponda.
 
@@ -1573,9 +1573,9 @@ La cancelación o pérdida del registro extinguirá la personalidad jurídica de
 
 #### CAPÍTULO II · De la Liquidación del Patrimonio de los Partidos Políticos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 145.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 De conformidad a lo dispuesto en las leyes en la materia, el Instituto dispondrá lo necesario para que le sean adjudicados los recursos y bienes remanentes de los partidos políticos estatales que pierdan su registro legal; para tal efecto se estará a lo que se determine en las reglas de carácter general que emita su Consejo General, y a lo siguiente:
 

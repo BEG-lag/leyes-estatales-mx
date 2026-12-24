@@ -23,25 +23,25 @@ pending_reforms:
 
 ### TÍTULO PRIMERO
 
-*REFORMADA SU NUMERACIÓN, P.O. 21 DE MAYO DE 2014*
-
 #### CAPITULO ÚNICO · DISPOSICIONES GENERALES
+
+*REFORMADA SU NUMERACIÓN, P.O. 21 DE MAYO DE 2014*
 
 ###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, de interés social y de observancia obligatoria en la entidad, sin perjuicio de la aplicación, en su caso; de las leyes generales expedidas por el Congreso de la Unión en la materia.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Queda prohibida toda forma de discriminación, entendiéndose por esta, toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella, no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, la preferencia u orientación sexual, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, el idioma, los antecedentes penales o cualquier otro motivo.
 
 También se entenderá como discriminación la homofobia, misoginia, cualquier manifestación de xenofobia, segregación racial, antisemitismo, así como la discriminación racial y otras formas conexas de intolerancia
 
-*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
 
 El objeto de esta Ley es establecer medidas para garantizar y hacer efectivo el derecho a la igualdad de oportunidades de las personas, por lo que se habrá de prevenir y erradicar todas las formas de discriminación que se ejerzan contra cualquier persona en los términos de la Constitución General de la República, la del Estado Libre y Soberano de Nayarit y los Tratados en que el Estado Mexicano es parte.
 
@@ -51,21 +51,21 @@ A estos efectos, se entiende por igualdad de oportunidades la ausencia de discri
 
 Corresponde al Estado promover las condiciones para que la libertad y la igualdad de las personas sean reales y efectivas. Los poderes públicos estatales deberán eliminar aquellos obstáculos que limiten en los hechos su ejercicio e impidan el pleno desarrollo de las personas así como su efectiva participación en la vida política, económica, cultural y social del Estado y promoverán la participación de las autoridades de los demás órdenes de Gobierno y de los particulares en la eliminación de dichos obstáculos.
 
-*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
 
 Cada una de las autoridades y de los órganos públicos estatales, de manera coordinada y en lo individual adoptará las medidas que estén a su alcance, de conformidad con la disponibilidad de recursos que se haya determinado para tal fin en el Presupuesto de Egresos del Estado, para que toda persona goce, sin discriminación alguna, de todos los derechos y libertades consagrados en la Constitución General de la República, en la particular del Estado, así como en los Tratados de los que México sea parte.
 
-*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2010*
 
 Para los efectos de esta Ley se entiende por discriminación, toda distinción, exclusión o restricción que, basada en las causas previstas en el artículo 2 del presente ordenamiento, que tenga por efecto impedir, menoscabar o anular el reconocimiento o el ejercicio de los derechos y libertades fundamentales de las personas, y la igualdad real de oportunidades de los individuos.
 
-*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2025*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2025*
 
 Serán consideradas conductas discriminatorias, de manera enunciativa y no limitativa:
 
@@ -181,9 +181,9 @@ V. Las distinciones, exclusiones, restricciones o preferencias que se hagan entr
 
 VI. En general, todas las que no tengan el propósito de anular o menoscabar los derechos, y libertades o la igualdad de oportunidades de las personas ni de atentar contra la dignidad humana.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 La interpretación del contenido de esta Ley, así como la actuación de las autoridades estatales y municipales será congruente con las disposiciones contenidas en la Constitución General de la Republica, la particular del Estado, los instrumentos internacionales aplicables de los que el Estado Mexicano sea parte en materia de derechos humanos, así como con la jurisprudencia emitida por los órganos jurisdiccionales internacionales, las recomendaciones y resoluciones adoptadas por los organismos multilaterales y regionales y demás legislación aplicable.
 
@@ -191,21 +191,21 @@ La interpretación del contenido de esta Ley, así como la actuación de las aut
 
 Para los efectos del Artículo anterior, cuando se presenten diferentes interpretaciones, se deberá preferir aquella que proteja con mayor eficacia a las personas o a los grupos que sean afectados por conductas discriminatorias.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 En la aplicación de la presente Ley intervendrán las autoridades y los órganos públicos estatales, municipales, la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit, así como el Consejo para Prevenir y Erradicar la Discriminación para el Estado de Nayarit, en el ámbito de sus respectivas competencias.
 
-*ADICIONADA SU DENOMINACIÓN, P.O. 17 DE MARZO DE 2017*
-
 ### TITULO SEGUNDO · DEL COMBATE A LA DISCRIMINACIÓN Y DEL FORTALECIMIENTO DE LA IGUALDAD DE OPORTUNIDADES
+
+*ADICIONADA SU DENOMINACIÓN, P.O. 17 DE MARZO DE 2017*
 
 #### CAPITULO I · MEDIDAS PARA PREVENIR LA DISCRIMINACIÓN
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 La presente Ley protege a toda persona o grupo, que resida o transite en el territorio estatal, que pudiera sufrir cualquier tipo de discriminación proveniente de autoridades, órganos públicos, personas servidoras públicas o de algún particular, sea éste, una persona física o moral.
 
@@ -213,9 +213,9 @@ La presente Ley protege a toda persona o grupo, que resida o transite en el terr
 
 Se consideran medidas contra la discriminación aquellas que tengan como finalidad prevenir y corregir la situación de vulnerabilidad que haga que una persona sea discriminada o tratada de una manera directa o indirecta menos favorablemente que otra que no lo sea, en una situación análoga o comparable.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Queda prohibida toda práctica discriminatoria que tenga por objeto impedir o anular el reconocimiento o ejercicio de los derechos y la igualdad real de oportunidades entre mujeres y hombres, con pleno respeto a los derechos humanos.
 
@@ -343,23 +343,23 @@ DE LAS MEDIDAS DE NIVELACIÓN, MEDIDAS DE INCLUSIÓN
 
 Y ACCIONES AFIRMATIVAS.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 Cada uno de los órganos públicos y las autoridades estatales y municipales y aquellas instituciones que estén bajo su regulación o competencia, están obligados a realizar las medidas de nivelación, las medidas de inclusión y las acciones afirmativas necesarias para garantizar a toda persona la igualdad real de oportunidades y el derecho a la no discriminación, con especial énfasis en mujeres, adolescentes, niñas y niños considerando la perspectiva de género, respeto a los derechos humanos y el interés superior de la niñez.
 
 La adopción de estas medidas forma parte de la perspectiva antidiscriminatoria, la cual debe ser incorporada de manera transversal y progresiva en el quehacer público, y de manera particular en el diseño, implementación y evaluación de las políticas públicas que lleven a cabo cada uno de los poderes públicos estatales.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Las medidas de nivelación son aquellas que buscan hacer efectivo el acceso de todas las personas a la igualdad real de oportunidades eliminando las barreras físicas, comunicacionales, normativas o de otro tipo, que obstaculizan el ejercicio de derechos y libertades prioritariamente a las mujeres y a los grupos en situación de discriminación o vulnerabilidad.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Las medidas de nivelación incluyen, entre otras:
 
@@ -379,9 +379,9 @@ VII. Derogación o abrogación de las disposiciones normativas que impongan requ
 
 VIII. Creación de licencias de paternidad, homologación de condiciones de derechos y prestaciones para los grupos en situación de discriminación o vulnerabilidad.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Las medidas de inclusión son aquellas disposiciones, de carácter preventivo o correctivo, cuyo objeto es eliminar mecanismos de exclusión o diferenciaciones desventajosas para que todas las personas gocen y ejerzan sus derechos en igualdad de trato.
 
@@ -407,29 +407,29 @@ V. El llevar a cabo campañas de difusión al interior de los poderes públicos 
 
 VI. Procurar el diseño e implementación de políticas públicas de atención integral a personas migrantes, que garanticen el respeto a sus derechos humanos con especial énfasis en la protección contra la discriminación por orientación sexual, identidad y expresión de género, privilegiando la protección contra cualquier tipo de discriminación y violencias.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Las acciones afirmativas son las medidas especiales, específicas y de carácter temporal, a favor de personas o grupos en situación de discriminación, cuyo objetivo es corregir situaciones patentes de desigualdad en el disfrute o ejercicio de derechos y libertades, aplicables mientras subsistan dichas situaciones. Se adecuarán a la situación que quiera remediarse, deberán ser legítimas y respetar los principios de justicia y proporcionalidad. Estas medidas no serán consideradas discriminatorias en términos del artículo 7 de la presente Ley.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 21 DE MAYO DE 2014*
 
 Las acciones afirmativas podrán incluir, entre otras, las medidas para favorecer el acceso, permanencia y promoción de personas pertenecientes a grupos en situación de discriminación y sub representados, en espacios educativos, laborales y cargos de elección popular a través del establecimiento de porcentajes o cuotas.
 
 Las acciones afirmativas serán prioritariamente aplicables hacia personas pertenecientes a los pueblos indígenas, los afro descendientes, las mujeres, las niñas, niños y adolescentes, las personas con discapacidad, las personas en razón de su preferencia u orientación sexual y las personas adultas mayores.
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2014*
-
 ###### Artículo 20 Bis.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2014*
 
 Los órganos públicos y las autoridades estatales y municipales adoptarán las medidas que tiendan a favorecer la igualdad real de oportunidades y a prevenir y erradicar las formas de discriminación de las personas a que se refiere el artículo 2 de esta Ley.
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2017*
-
 #### CAPÍTULO III · MEDIDAS POSITIVAS A FAVOR DE LA IGUALDAD DE OPORTUNIDADES
+
+*ADICIONADO, P.O. 17 DE MARZO DE 2017*
 
 ###### Artículo 20 Ter.
 
@@ -705,15 +705,15 @@ VIII. Promover campañas de información en los medios de comunicación para sen
 
 IX. Diseñar e implementar programas de prevención y atención para la población en situación de calle desde un enfoque de derechos humanos y de género.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
-
 ### TITULO TERCERO · CONSEJO PARA PREVENIR Y ERRADICAR LA DISCRIMINACIÓN PARA EL ESTADO DE NAYARIT
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
 
 #### CAPÍTULO I · DE LA DENOMINACIÓN
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo para Prevenir y Erradicar la Discriminación para el Estado de Nayarit, en adelante el "Consejo" es un organismo público sectorizado a la Secretaría de General de Gobierno, para el desarrollo de sus atribuciones gozará de personalidad jurídica, autonomía técnica y de gestión; se integrará por cinco personas expertas en materia de Igualdad y no discriminación, mediante convocatoria pública a propuesta de los colectivos en materia de Derechos Humanos.
 
@@ -723,9 +723,9 @@ La Secretaría General de Gobierno destinará los elementos operativos necesario
 
 #### CAPÍTULO II · DE LAS ATRIBUCIONES
 
-*REFORMADO PARRAFO PRIMERO, 28 DE FEBRERO DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO PARRAFO PRIMERO, 28 DE FEBRERO DE 2020*
 
 Para el cumplimiento de su objeto, el Consejo tendrá las atribuciones siguientes:
 
@@ -747,9 +747,9 @@ VIII. Solicitar a las instituciones públicas o a particulares, la información 
 
 IX. Aplicar las medidas administrativas establecidas en esta Ley.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo difundirá periódicamente los avances, resultados e impactos de las políticas, programas y acciones en materia de prevención y eliminación de la discriminación, a fin de mantener informada a la sociedad.
 
@@ -757,15 +757,15 @@ El Consejo será el encargado de promover las acciones encaminadas a la prevenci
 
 #### CAPITULO III · PREVENCIONES GENERALES
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Articulo 24.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo se regirá en esta materia por lo dispuesto en esta Ley y las que le son propias.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Articulo 25.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 Queda reservado a los Tribunales Estatales el conocimiento y resolución de todas las controversias en que sea parte El Consejo.
 
@@ -773,33 +773,33 @@ Queda reservado a los Tribunales Estatales el conocimiento y resolución de toda
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 Toda persona podrá denunciar presuntas conductas discriminatorias por medio de reclamaciones o quejas respecto a dichas conductas ante el Consejo, las organizaciones de la sociedad civil podrán presentar reclamaciones o quejas en los términos de esta Ley, designando un representante, a falta de regulación suficiente en la presente ley, se aplicarán las disposiciones de la Ley de Justicia y procedimientos Administrativos y el Código de Procedimientos Civiles.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo conocerá de las denuncias por los hechos, acciones y omisiones discriminatorias a que se refiere esta ley, con el objeto de tramitar quejas y reclamaciones de las personas, grupos o comunidades que así lo soliciten, además de orientar y canalizar, ante las instancias civiles, penales y administrativas que en su caso correspondan.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Articulo 28.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo proporcionará a las personas que presuntamente hayan sido discriminadas, asesoría respecto a los derechos que les asisten y los medios para hacerlos valer, cuya intención no sea presentar una reclamación o queja.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 Las partes en el procedimiento tendrán derecho de conocer en cualquier momento el estado de su tramitación, recabando la oportuna información en el área que conozca del asunto. También podrán solicitar les sea expedida copia de los documentos contenidos en el expediente correspondiente salvo que a juicio del Consejo, atendiendo a la naturaleza del caso, algún documento deba guardar el carácter de confidencial.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
 El Consejo por conducto de la persona que ejerza su presidencia, solicitará a personas físicas o morales, así como a los entes públicos, información relacionada con la tramitación de las quejas y reclamaciones.
 
@@ -809,9 +809,9 @@ El Consejo estará facultado para realizar visitas para conocer y verificar la a
 
 Las personas servidoras públicas del Consejo tendrán en sus actuaciones fe pública para certificar la veracidad de los hechos de los que tomen conocimiento en relación con las quejas o reclamaciones formuladas por la ciudadanía, de las declaraciones y hechos.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 En caso de que la reclamación o queja presentada ante el Consejo involucre tanto a servidores públicos como a particulares, se procederá a efectuar la separación correspondiente, de manera que las conductas presuntamente discriminatorias cometidas por los primeros, se sigan, a través del procedimiento de reclamación. Las cometidas por los particulares serán atendidas conforme al procedimiento de queja.
 
@@ -819,13 +819,13 @@ En caso de que la reclamación o queja presentada ante el Consejo involucre tant
 
 Cuando de los hechos narrados en el escrito de queja o reclamación, se desprenda que el presunto agente discriminador es un servidor público, pero durante la investigación resulte que se trata de un particular, o a la inversa, quien conozca del procedimiento, mediante acuerdo debidamente fundado y motivado, remitirá el expediente al área competente, notificando su resolución a ambas partes involucradas en el procedimiento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
-
 ##### SECCIÓN SEGUNDA · DE LA PRESENTACIÓN DE LA RECLAMACIÓN O DE LA QUEJA
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
 
 ###### Artículo 33.
+
+*REFORMADO, P.O. 28 DE FEBRERO DE 2020*
 
 La queja o reclamación podrá iniciarse de oficio o a petición de parte de forma escrita, personal, o mediante persona de su confianza o representante legal, la cual deberá contener como mínimo los siguientes datos de identificación:
 
@@ -835,81 +835,81 @@ II. Domicilio para recibir notificaciones, y
 
 III. Descripción clara y sucinta de los hechos, precisando el lugar, tiempo y circunstancias de ejecución del presunto acontecimiento discriminatorio.
 
-*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
-
 ###### Artículo 34.
+
+*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
 
 El Consejo en coordinación con las áreas técnicas investigará los hechos, acciones, omisiones o prácticas presuntamente de discriminación imputadas a los sujetos vinculados por la presente Ley, e impondrá en su caso, las sanciones y medidas administrativas que esta Ley previene.
 
-*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
-
 ###### Artículo 35.
+
+*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
 
 El procedimiento se regirá por los principios pro persona, igualdad de género, confidencialidad, respeto, protección y garantía de la dignidad e intimidad, legalidad, imparcialidad, inmediatez, concentración, eficacia, profesionalismo, buena fe, y el de suplencia de la deficiencia de la queja; procurando la conciliación entre las partes.
 
-*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
-
 ###### Artículo 36.
+
+*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
 
 Cuando del contenido de la controversia no puedan deducirse los motivos que la funden, el Consejo emitirá acuerdo de prevención, dentro del plazo de cinco días hábiles siguientes al de su presentación, debiendo brindar asesoría y orientación a quien la promueve para su corrección, ampliación o complementación.
 
 De no subsanarse, dictará acuerdo ordenando el archivo del expediente por falta de interés.
 
-*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
-
 ###### Artículo 37.
+
+*REFORMADO [REUBICADO], P.O 28 DE FEBRERO DE 2020*
 
 Dentro de los tres días hábiles siguientes al de su presentación el Consejo resolverá respecto a su admisión, en cuyo caso el acuerdo de admisión contendrá los mandatos para notificarlos a quien corresponda el contenido de la imputación, para que se conteste dentro del plazo de cinco días hábiles siguientes al de la fecha de su notificación, con el apercibimiento que de no hacerlo, se tendrán por ciertos los hechos, las acciones u omisiones atribuidas, salvo prueba en contrario.
 
-*REFORMADO [REUBICADO, P.O 28 DE FEBRERO DE 2020*
-
 ###### Artículo 38.
+
+*REFORMADO [REUBICADO, P.O 28 DE FEBRERO DE 2020*
 
 En la contestación se afirmarán, refutarán o negarán todos y cada uno de los hechos, acciones u omisiones, además de incluir un informe detallado de los antecedentes del asunto, sus fundamentos y motivaciones y, en su caso, los elementos jurídicos o de otra naturaleza que las sustentan.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
-
 ##### SECCIÓN TERCERA · DE LA RECLAMACIÓN Y DEL PROCESO DE CONCILIACIÓN
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
 
 ###### Artículo 39.
 
-La Reclamación es el procedimiento que se sigue ante el Consejo por hechos, acciones y omisiones presuntamente discriminatorias cometidas por las personas servidoras públicas estatales en el ejercicio de sus funciones o con motivo de ellas.
+*REFORMADO, P.O. 22 DE MAYO DE 2026*
 
-*REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
+La Reclamación es el procedimiento que se sigue ante el Consejo por hechos, acciones y omisiones presuntamente discriminatorias cometidas por las personas servidoras públicas estatales en el ejercicio de sus funciones o con motivo de ellas.
 
 ###### Artículo 40.
 
-La conciliación es la etapa por medio de la cual el Consejo buscará avenir a las partes involucradas a resolverla, a través de alguna de las soluciones que les presente.
+*REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
 
-*REFORMADO ([REUBICADO], P.O. 28 DE FEBRERO DE 2020*
+La conciliación es la etapa por medio de la cual el Consejo buscará avenir a las partes involucradas a resolverla, a través de alguna de las soluciones que les presente.
 
 ###### Artículo 41.
 
-Una vez admitida la Reclamación, se iniciará la etapa de conciliación, desarrollada en una audiencia de, en la cual se expondrá a las partes un resumen de la reclamación y de los elementos de razón que se hayan integrado y los exhortará a resolver sus diferencias, para cuyo efecto propondrá opciones de solución.
+*REFORMADO ([REUBICADO], P.O. 28 DE FEBRERO DE 2020*
 
-*REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
+Una vez admitida la Reclamación, se iniciará la etapa de conciliación, desarrollada en una audiencia de, en la cual se expondrá a las partes un resumen de la reclamación y de los elementos de razón que se hayan integrado y los exhortará a resolver sus diferencias, para cuyo efecto propondrá opciones de solución.
 
 ###### Artículo 42.
 
-La audiencia de conciliación que se celebre, podrá ser suspendida por el conciliador o por las partes de común acuerdo hasta en una ocasión, debiéndose reanudar, en su caso, dentro de los cinco días hábiles siguientes.
-
 *REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
+
+La audiencia de conciliación que se celebre, podrá ser suspendida por el conciliador o por las partes de común acuerdo hasta en una ocasión, debiéndose reanudar, en su caso, dentro de los cinco días hábiles siguientes.
 
 ###### Artículo 43.
 
-Cuando las partes lleguen a un acuerdo, se celebrará el convenio respectivo, que será revisado por el área competente del Consejo; si está apegado a derecho, lo aprobará y dictará el acuerdo correspondiente sin que sea admisible recurso alguno.
-
 *REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
+
+Cuando las partes lleguen a un acuerdo, se celebrará el convenio respectivo, que será revisado por el área competente del Consejo; si está apegado a derecho, lo aprobará y dictará el acuerdo correspondiente sin que sea admisible recurso alguno.
 
 ###### Artículo 44.
 
-El convenio suscrito por las partes ante el Consejo, deja a salvo los derechos de los particulares para promover lo que a su interés legal convenga ante los tribunales competentes.
-
 *REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
 
+El convenio suscrito por las partes ante el Consejo, deja a salvo los derechos de los particulares para promover lo que a su interés legal convenga ante los tribunales competentes.
+
 ###### Artículo 45.
+
+*REFORMADO [REUBICADO], P.O. 28 DE FEBRERO DE 2020*
 
 En caso de que el servidor público no acepte la conciliación, o de que las partes no lleguen a acuerdo alguno, el Consejo hará de su conocimiento que investigará los hechos motivo de la reclamación.
 
@@ -919,57 +919,57 @@ En caso de que la parte reclamante no comparezca a la audiencia y justifique su 
 
 ENTRE PARTICULARES
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 La Queja es el procedimiento que se sigue ante el Consejo por hechos, acciones y omisiones presuntamente discriminatorias cometidas por particulares.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 47.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Una vez admitida la Queja, se iniciará la etapa de conciliación por medio de la cual el Consejo a fin de avenir a las partes involucradas a resolverla, a través de alguna de las soluciones que les presente.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 48.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El conciliador, en la audiencia de conciliación, expondrá a las partes un resumen de la Queja y de los elementos de razón que se hayan integrado y los exhortará a resolver sus diferencias, para cuyo efecto propondrá opciones de solución.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 49.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 La audiencia de conciliación que se celebre, podrá ser suspendida por el conciliador o por las partes de común acuerdo hasta en una ocasión, debiéndose reanudar, en su caso, dentro de los cinco días hábiles siguientes.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 50.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Cuando las partes lleguen a un acuerdo, se celebrará el convenio respectivo, que será revisado por el área competente del Consejo; si está apegado a derecho, a criterios en materia de Derechos Humanos y perspectiva de género lo aprobará y dictará el acuerdo correspondiente sin que sea admisible recurso alguno.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 51.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El convenio suscrito por las partes ante el Consejo, deja a salvo los derechos de los particulares para promover lo que a su interés legal convenga ante los tribunales competentes.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 52.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 En caso de que el particular no acepte la conciliación, o de que las partes no lleguen a acuerdo alguno, el Consejo hará de su conocimiento que investigará los hechos motivo de la Queja.
 
 En caso de que la parte accionante no comparezca a la audiencia y justifique su inasistencia dentro del plazo de los tres días hábiles siguientes, se señalará por única ocasión nuevo día y hora para su celebración. De no acudir, se le tendrá por no interpuesta la Queja, archivándose el expediente como asunto concluido.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
-
 ##### SECCIÓN QUINTA · DE LA INVESTIGACIÓN
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE FEBRERO DE 2020*
 
 ###### Artículo 53.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo en coordinación con las áreas técnicas, una vez agotada la etapa de Conciliación, iniciará la investigación de la controversia, ejerciendo las siguientes facultades:
 
@@ -981,47 +981,47 @@ II. Practicará inspecciones oculares en el o los lugares en que se presume ocur
 
 III. Citará a las personas que en su caso deben comparecer como testigos o peritos.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 54.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Asimismo, el Consejo emitirá acuerdos para mejor proveer, sean de trámite o para la recepción y desahogo de las pruebas, los cuales serán imperativos para los sujetos obligados por la presente Ley; su desacato dará lugar a la aplicación de las medidas administrativas y responsabilidades señaladas en las leyes correspondientes.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 55.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 No quedando probanza pendiente de recepción, se otorgará a las partes un plazo común de cinco días para que expresen sus alegatos.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 56.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Desahogada la vista o finalizado el plazo, se les citará para oír resolución, la que se pronunciará dentro de los quince días siguientes a la fecha de la notificación del acuerdo de citación.
 
 ##### SECCIÓN SEXTA · RESOLUCIÓN
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 57.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Los proyectos de resolución serán aprobados por el Consejo.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 58.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Presidente deberá invocar además de lo dispuesto en la presente Ley, los criterios e instrumentos jurídicos nacionales e internacionales en materia de Derecho a la Igualdad y no discriminación.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 59.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Para efecto de las pruebas, tendrán el valor que les concede el Código de Procedimientos Civiles del Estado de Nayarit.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 60.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 La resolución contendrá una síntesis de los antecedentes, los puntos controvertidos, las consideraciones en los que consta su fundamentación y motivación, y los resolutivos; en los que con toda claridad se precisará su alcance.
 
@@ -1029,9 +1029,9 @@ En su caso, se impondrán las sanciones y medidas administrativas que lo merezca
 
 ##### SECCIÓN SÉPTIMA · DE LAS SANCIONES
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 61.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Las sanciones y medidas administrativas que se establezcan en la resolución deberán ser una o más de las siguientes:
 
@@ -1049,9 +1049,9 @@ En caso de decretarse la sanción mencionada, el Sector Salud otorgará la ayuda
 
 ##### SECCIÓN OCTAVA · DE LAS MEDIDAS ADMINISTRATIVAS
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 62.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo, dispondrá en suma de las sanciones, la adopción de las siguientes medidas administrativas para prevenir y erradicar la discriminación:
 
@@ -1067,9 +1067,9 @@ V. La fijación de carteles en los que se promueva la modificación de conductas
 
 VI. Acciones de reparación integral del daño acorde a los principios internacionales de derechos humanos.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 63.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 Para determinar el alcance y la forma de adopción de las sanciones y las medidas administrativas dispuestas por esta Ley, se tendrán en consideración:
 
@@ -1081,9 +1081,9 @@ III. La reincidencia.
 
 Se entiende que existe reincidencia cuando la misma persona incurra en dos o más actos discriminatorios en el transcurso de un año. El plazo se contará a partir del día de la publicación de la resolución correspondiente en la página oficial.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 64.
+
+*ADICIONADO, P.O. 28 DE FEBRERO DE 2020*
 
 El Consejo, podrá otorgar un reconocimiento a las instituciones públicas o privadas, así como a los particulares que se distingan por llevar a cabo programas y medidas para prevenir la discriminación en sus prácticas, instrumentos organizativos y presupuestos.
 

@@ -17,9 +17,9 @@ congress_last_reform: '2026-12-07'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 1º.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
 
 La presente Ley es de orden público, interés social y de observancia general en todo el Estado de Aguascalientes, en materia de protección del derecho de las mujeres, adolescentes y niñas a una vida libre de violencias y los deberes reforzados del Estado, y tiene por objeto establecer la coordinación entre el Gobierno del Estado y los gobiernos municipales, para prevenir, atender, sancionar y erradicar las violencias contra las mujeres, adolescentes y niñas, así como establecer las políticas y acciones gubernamentales para garantizar el acceso de las mujeres a una vida libre de violencias que favorezca su desarrollo y bienestar conforme a los principios de igualdad y de no discriminación, que garanticen el desarrollo integral de las mujeres.
 
@@ -75,9 +75,9 @@ XI. Garantizar la comunicación y difusión de los derechos de las mujeres y ni�
 
 XII. Impulsar un cambio cultural a partir de la adopción de medidas progresivas, específicas para modificar patrones culturales y fomentar la educación y capacitación en perspectiva de género y la administración de justicia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 2° bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Los principios rectores para el acceso de todas las mujeres a una vida libre de violencias que deberán ser observados en la elaboración y ejecución de las políticas públicas estatales y municipales son:
 
@@ -133,9 +133,9 @@ XII. La interculturalidad; y
 
 XIII. El enfoque diferencial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Las violencias contra las mujeres, de manera enunciativa, no limitativa, comprende las siguientes formas:
 
@@ -319,33 +319,33 @@ II. A la persona titular de la Secretaría General de Gobierno; y
 
 III. A las personas titulares de las Presidencias Municipales.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Todas las medidas que se deriven de la presente Ley, garantizarán la prevención, la atención, la sanción y la erradicación de todos los tipos de violencias contra las mujeres durante su ciclo de vida y para promover su desarrollo integral y su plena participación en todas las esferas de la vida.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 El Poder Ejecutivo, Legislativo y Judicial, entidades municipales, desconcentradas y paraestatales, organismos constitucionales autónomos y en general todas las entidades públicas, en el ámbito de sus respectivas competencias, expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, para garantizar el derecho de las mujeres a una vida libre de violencias, de conformidad con los Tratados Internacionales en materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
 
-*ADICIONADA, P.O. 7 DE DICIEMBRE DE 2026*
-
 ###### Artículo 7º bis.
+
+*ADICIONADA, P.O. 7 DE DICIEMBRE DE 2026*
 
 Para el cumplimiento del objeto de esta Ley y como parte de las medidas a que se refiere el artículo anterior, las autoridades competentes, en el ámbito de sus atribuciones, deberán diseñar, implementar y evaluar acciones afirmativas encaminadas a eliminar los obstáculos que impiden la igualdad sustantiva y dan origen a la violencia contra las mujeres.
 
 Dichas acciones afirmativas se entenderán en los términos definidos por la Ley para la Igualdad entre Mujeres y Hombres del Estado de Aguascalientes y tendrán como fin último atacar las causas estructurales de la violencia para prevenirla, atenderla y erradicarla.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO II · De los Tipos de Violencias de Género Contra las Mujeres y de los Ámbitos en que se Presenta
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE JUNIO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
 
 ###### Artículo 8°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE JUNIO DE 2026*
 
 Los tipos de violencias de género contra las mujeres son:
 
@@ -465,9 +465,9 @@ XIII. Violencia por acecho: Aquellas conductas reiteradas de vigilancia, seguimi
 
 XIV. Cualesquiera otras formas análogas que, por acción u omisión, lesionen o sean susceptibles de lesionar la dignidad, integridad o libertad de las mujeres.
 
-*ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2026*
 
 Ninguna mujer podrá ser discriminada, hostigada, intimidada, excluida o sujeta a cualquier forma de violencia por amamantar a su hija o hijo en espacios públicos, centros de trabajo, establecimientos abiertos al público o espacios privados de acceso colectivo.
 
@@ -475,9 +475,9 @@ La lactancia materna forma parte del ejercicio libre de la maternidad y se vincu
 
 Las personas físicas o jurídicas responsables de centros de trabajo, establecimientos comerciales, educativos, sanitarios, recreativos o de prestación de servicios deberán abstenerse de impedir o restringir injustificadamente el ejercicio de la lactancia, de conformidad con esta Ley y demás disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Las violencias de género contra las mujeres se presenta (sic) en los siguientes ámbitos:
 
@@ -503,9 +503,9 @@ V. En el de las instituciones y servicio público; y
 
 VI. En espacios públicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 La violencia familiar contra las mujeres es el acto abusivo de poder u omisión intencional dirigido a dominar, someter, controlar o agredir de manera física, verbal, psicológica, patrimonial, económica y sexual a las mujeres, dentro o fuera del domicilio familiar o unidad doméstica, cuya persona agresora tenga o haya tenido relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato o mantengan o hayan mantenido una relación de hecho. También se considera violencia familiar cuando la persona agresora tenga responsabilidades de cuidado o de apoyo, aunque no tenga una relación de parentesco.
 
@@ -517,9 +517,9 @@ Se equiparará a violencia familiar, la que se ejerce en el noviazgo, con las ex
 
 (DEROGADA, P.O. 12 DE ENERO DE 2026)
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 10 TER.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Violencia en el noviazgo: Es el acto abusivo de poder u omisión intencional, dirigido a humillar, dominar, someter, controlar o agredir a las mujeres de cualquier edad, mediante la realización de uno o varios tipos de violencias, durante o después de una relación de noviazgo.
 
@@ -529,15 +529,15 @@ La violencia de género contra las mujeres en el ámbito laboral y docente, es l
 
 Puede consistir en un solo evento dañino o en una serie de eventos, cuya suma produce el daño.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2012*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 5 DE MARZO DE 2012*
 
 Constituye violencia de género contra las mujeres en el ámbito laboral, la negativa ilegal a contratar a la víctima o a respetar su permanencia o condiciones generales de trabajo, la descalificación del trabajo realizado, las amenazas, la intimidación, las humillaciones, la explotación, el impedimento a las mujeres de llevar a cabo el período de lactancia previsto en las leyes y todo tipo de discriminación por razón de género.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2018*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2018*
 
 Constituye violencia de género contra las mujeres en el ámbito académico, aquellas conductas que se lleven a cabo dentro de las instituciones educacionales y que dañen la autoestima de las alumnas o docentes con actos de discriminación por su sexo, edad, condición social, académica, limitaciones y/o características físicas, las cuales son infligidas por personal académico, administrativo o el alumnado dentro de un plantel educacional.
 
@@ -545,17 +545,17 @@ Constituye violencia de género contra las mujeres en el ámbito académico, aqu
 
 La violencia de género contra las mujeres en el ámbito social, comprende los actos individuales o colectivos que transgreden sus derechos fundamentales y propician su denigración, discriminación, marginación o exclusión en el ámbito público.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 La violencia de género contra las mujeres en el ámbito institucional, comprende los actos y omisiones de las y los servidores públicos del Estado, sus Municipios y Órganos Constitucionales Autónomos que discriminen, utilicen estereotipos de género o tengan como fin dilatar, obstaculizar o impedir el goce y ejercicio de los derechos humanos de las mujeres, así como su acceso al disfrute de las políticas públicas destinadas a prevenir, atender, investigar, sancionar y erradicar los diferentes tipos de violencias.
 
 En los órdenes de gobierno estatal y municipal, los Poderes Ejecutivo, Legislativo y Judicial, así como los Órganos Constitucionales Autónomos, a través de los cuales se manifiesta el ejercicio del poder público, tienen la obligación de organizar la estructura gubernamental de tal manera que sean capaces de asegurar, en el ejercicio de sus funciones, el derecho de las mujeres a una vida libre de violencias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2026*
 
 El Estado debe garantizar a las mujeres la erradicación de la violencia social e institucional a través de:
 
@@ -573,25 +573,25 @@ III. El establecimiento de un banco de datos sobre las órdenes de protección y
 
 IV. El diseño de políticas públicas encaminadas a la prevención, sanción y erradicación de todo tipo de violencia contra las mujeres, las adolescentes y las niñas.
 
-*REFORMADO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 16 bis.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
 
 Las conductas, acciones y omisiones que constituyan violencia política en contra de las mujeres en razón de género conforme a las disposiciones del Código Electoral para el Estado de Aguascalientes, se sancionarán en los términos establecidos en el mismo, y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, según corresponda.
 
 #### CAPÍTULO III · De la Prevención, Atención y Sanción
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 La prevención que en el Estado se realice tendrá como objetivo lograr que la sociedad visualice todo tipo de violencias de género contra las mujeres como evento antisocial, un problema de derechos humanos, de salud pública y de seguridad ciudadana. La prevención se llevará a cabo mediante acciones educativas en los ámbitos sociocultural, familiar e individual.
 
 Tratándose de violencias de género se deberá generar el apoyo interinstitucional del Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes; Secretaría General de Gobierno, a través del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes del Estado de Aguascalientes; Instituto Aguascalentense de la Mujer; Fiscalía General del Estado, a través del Centro de Justicia para las Mujeres y en su caso Poder Judicial del Estado de Aguascalientes; con el objetivo de implementar un sistema de protección y acompañamiento integral para las mujeres y sus hijas o hijos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 La atención que se proporcione a las mujeres víctimas de violencias de género en el Estado tendrá como fin salvaguardar su integridad, identidad y derechos, procurará su recuperación y la construcción de un nuevo proyecto de vida. Será gratuita, expedita y se proporcionará desde la perspectiva de género. La atención se realizará a través de Núcleos de Atención Integral y Refugios.
 
@@ -599,15 +599,15 @@ La atención que se proporcione a las mujeres víctimas de violencias de género
 
 En los casos de violencia vicaria se proporcionará atención y tratamiento psicológico especializado y gratuito a las víctimas y víctimas indirectas, que favorezcan la reunificación familiar entre las hijas y/o los hijos menores con la madre, con el objetivo de reparar el daño causado, derivado de dicha modalidad de violencia.
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 18 BIS.
+
+*ADICIONADO [N. DE E. REFORMADO], P.O. 23 DE JUNIO DE 2026*
 
 Los modelos de atención, prevención y sanción son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar y violencia vicaria como parte de los deberes reforzados de protección a las mujeres, adolescentes, niñas y niños, considerando la perspectiva de género, respeto a los derechos humanos, interés superior de la niñez, la interseccionalidad, la interculturalidad y el enfoque diferenciado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Los Núcleos de Atención Integral podrán proporcionar los siguientes servicios:
 
@@ -629,9 +629,9 @@ VIII. Canalización de personas violentas para modificar conductas; y
 
 IX. Ludoteca.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Los Refugios son espacios terapéuticos, secretos y temporales, en donde se podrá brindar a las mujeres víctimas de violencias de género y a sus hijas e hijos, seguridad, servicios de hospedaje y alimentación, y en su caso, los señalados en el Artículo anterior.
 
@@ -639,37 +639,37 @@ Los Refugios son espacios terapéuticos, secretos y temporales, en donde se podr
 
 La permanencia de las víctimas en los refugios no podrá ser mayor a tres meses, a menos que persista su inestabilidad física, psicológica o su situación de riesgo. El personal médico, psicológico y jurídico evaluará, para tales efectos, su condición. En ningún caso se podrá mantener a las víctimas en los refugios en contra de su voluntad.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Los Núcleos de Atención Integral y los Refugios contarán con una persona responsable de su conducción y con el personal necesario para el cumplimiento de sus fines. El personal deberá contar con el perfil y aptitudes adecuadas para tratamiento de los casos de violencias de género contra las mujeres.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 La atención a personas que ejercen violencias de género contra las mujeres se proporcionará a través de Centros Reeducativos, será gratuita especializada, y tenderá a transformar la práctica de la violencia en las relaciones de género.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 La atención que reciba la víctima de violencia de género y la persona que la ejerce no será proporcionada por la misma persona ni en el mismo lugar. No se obligará a las personas involucradas a que se les proporcione terapia de pareja y en ningún caso podrán brindar atención aquellas personas que hayan sido sancionadas por ejercer algún tipo de violencias.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Los casos de violencias de género contra las mujeres y las causas que tengan relación o que se originen de ella, no serán sometidos a procedimientos de mediación y conciliación, ni a ningún otro mecanismo alternativo de solución de controversias.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE FEBRERO DE 2016*
-
 #### CAPÍTULO III BIS · De la Violencia Feminicida y de la Alerta de Violencia de Género Contra las Mujeres
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE FEBRERO DE 2016*
 
 ###### Artículo 25 bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
 
 Por Violencia Feminicida se entiende la forma extrema de violencia de género contra las mujeres, las adolescentes y las niñas, producto de la violación de sus derechos humanos, y del ejercicio abusivo del poder, tanto en los ámbitos público y privado, que puede conllevar impunidad social y del Estado. Se manifiesta a través de conductas de odio y discriminación que ponen en riesgo sus vidas o culminan en muertes violentas como el feminicidio, el suicidio y el homicidio, u otras formas de muertes evitables y en conductas que afectan gravemente la integridad, la seguridad, la libertad personal y el libre desarrollo de las mujeres, las adolescentes y las niñas.
 
@@ -677,9 +677,9 @@ Por Violencia Feminicida se entiende la forma extrema de violencia de género co
 
 En los casos de feminicidio cometidos en la entidad, se aplicarán las sanciones previstas en el Código Penal del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 25 ter.
+
+*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
 
 Por Alerta de Violencia de Género contra las mujeres se entiende, el conjunto de acciones gubernamentales, coordinadas, integrales, de emergencia y temporales realizadas entre las autoridades de los tres órdenes y niveles de gobierno para enfrentar y erradicar la violencia feminicida en un territorio determinado; así como para eliminar el agravio comparado, resultado de las desigualdades producidas por ordenamientos jurídicos o políticas públicas que impiden el reconocimiento o ejercicio de los derechos humanos de las mujeres, las adolescentes y las niñas, a fin de garantizar su pleno acceso al derecho a una vida libre de violencias.
 
@@ -687,27 +687,27 @@ El procedimiento para la emisión de la Alerta de Violencia de Género contra la
 
 La declaratoria de Alerta de Violencia de Genero se emitirá de conformidad con lo previsto en los artículos 24, 24 Bis, 24 Ter, 24 Quater, 24 Quinquies, 24 Sexies, 24 Septies, 25 y 25 Bis de la Ley General.
 
-*ADICIONADO, P.O. 22 DE FEBRERO DE 2016*
-
 ###### Artículo 25 quater.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2016*
 
 El Agravio Comparado, implica un trato desigual a las mujeres dentro del marco jurídico del Estado, incluso de procedimientos y trámites administrativos.
 
 En caso de existir Agravio Comparado, las autoridades competentes deberán realizar los ajustes normativos necesarios para subsanarlo.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 25 quinquies.
+
+*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
 
 Ante la Violencia Feminicida, el Estado de Aguascalientes y sus municipios, colaborarán con el Gobierno Federal, para el resarcimiento del daño, conforme a lo dispuesto por el artículo 26 de la Ley General y la Ley de Víctimas del Estado de Aguascalientes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 12 DE MAYO DE 2025*
-
 #### CAPÍTULO IV · De las Medidas u Órdenes de Protección
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE MAYO DE 2025*
 
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Las medidas u órdenes de protección, son actos de urgente aplicación, en función del interés superior de la víctima; son fundamentalmente precautorias y cautelares, deberán otorgarse de oficio o a petición de parte, por las autoridades administrativas, el Ministerio Público o por los órganos jurisdiccionales competentes, en el momento en que tengan conocimiento del hecho de violencia presuntamente constitutivo de un delito o infracción, que ponga en riesgo la integridad, la libertad o la vida de las mujeres, adolescentes, niñas y niños, evitando en todo momento que la persona agresora, directamente o a través de algún tercero, tenga contacto de cualquier tipo o medio con la víctima.
 
@@ -719,9 +719,9 @@ Tienen como propósito prevenir o hacer cesar un acto de violencia, o impedir la
 
 En materia de violencia política contra las mujeres en razón de género, el Tribunal Electoral del Estado, el Instituto Estatal Electoral, podrán solicitar a las autoridades competentes el otorgamiento de las medidas u órdenes de protección a que se refiere el presente Capítulo.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2025*
 
 Las medidas u órdenes de protección que consagra la presente Ley son personalísimas e intransferibles y podrán ser:
 
@@ -729,25 +729,25 @@ I. Administrativas: que son emitidas por el Ministerio Público y las autoridade
 
 II. De naturaleza jurisdiccional: que son las emitidas por los órganos encargados de la administración de justicia.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 27 bis.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2025*
 
 Las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional que emita las medidas u órdenes de protección, realizarán las gestiones necesarias para garantizar su cumplimiento, monitoreo y ejecución. Para lo anterior se allegará de los recursos materiales y humanos necesarios, asimismo podrá solicitar la colaboración de las autoridades competentes.
 
 Durante los primeros seis días posteriores a la implementación de las órdenes, la autoridad que la emitió mantendrá contacto directo con la mujer víctima de violencia cada 24 horas. A partir del séptimo día, se establecerá un plan de seguimiento personalizado, de acuerdo a las circunstancias, la valoración del riesgo y el avance en la carpeta de investigación.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 27 ter.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2025*
 
 Quien en ejercicio de funciones públicas tenga conocimiento de la probable existencia de un hecho que la ley señale como delito en contra de una mujer o una niña, está obligado a denunciarlo inmediatamente al Ministerio Público, proporcionándole todos los datos que tuviere, poniendo a su disposición a la persona imputada, si hubieren sido detenida en flagrancia.
 
 Quien tenga el deber jurídico de denunciar y no lo haga, será acreedor a las sanciones previstas en la Ley General de Responsabilidades Administrativas, en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes o en la Legislación correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Para la emisión de las medidas u órdenes de protección las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional competente tomará en consideración:
 
@@ -775,9 +775,9 @@ V. La persistencia del riesgo aún después de su salida de un refugio temporal;
 
 VI. La manifestación de actos o hechos previos de cualquier tipo de violencias que hubiese sufrido la víctima.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional competente, deberá ordenar la protección necesaria, considerando:
 
@@ -805,17 +805,17 @@ V. Las necesidades expresadas por la mujer o niña solicitante.
 
 Las autoridades administrativas, el Ministerio Público y los órganos jurisdiccionales determinarán las órdenes de protección para denunciantes anónimas de violencia, privilegiando la integridad y la seguridad de las víctimas.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 29 bis.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2025*
 
 Las medidas u órdenes de protección podrán solicitarse en cualquier municipio del Estado distinto a donde ocurrieron los hechos, sin que la competencia en razón del territorio pueda ser usada como excusa para no recibir la solicitud.
 
 Para efectos del párrafo anterior, las autoridades administrativas, la Fiscalía General del Estado y el Poder Judicial celebrarán convenios de colaboración con las entidades públicas para garantizar la efectiva protección de las mujeres, adolescentes, niñas y niños conforme a los principios rectores de las medidas u órdenes de protección.
 
-*REFORMADO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 29 ter.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
 
 Las medidas u órdenes de protección administrativas, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes:
 
@@ -881,9 +881,9 @@ XXIII. Además de las anteriores, aquellas y cuantas sean necesarias para salvag
 
 Las órdenes de protección señaladas en este artículo podrán ser ampliadas o modificadas por la autoridad administrativa, el Ministerio Público o el órgano jurisdiccional competente, siempre procurando la mayor protección para la víctima.
 
-*REFORMADO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 29 quáter.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
 
 Las medidas u órdenes de naturaleza jurisdiccional, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
 
@@ -919,17 +919,17 @@ XV. Ordenar la suspensión temporal a la persona agresora del régimen de visita
 
 XVI. Las demás que se requieran para brindar una protección integral a la víctima.
 
-*ADICIONADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 29 quinquies.
+
+*ADICIONADO, P.O. 12 DE MAYO DE 2025*
 
 En caso de que la persona agresora incumpla la medida u orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable.
 
 Asimismo, se reforzarán las acciones que se contemplaron en un primer momento con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Las medidas u órdenes de protección, atendiendo a la naturaleza de cada una de ellas, se otorgarán de oficio o a petición de las víctimas, de los hijos o las hijas, de las personas que convivan con ellas o se encuentren sujetas a su guarda o custodia, de las o de los responsables de los Núcleos de Atención Integral, y de los Refugios, o cualquier persona que tenga conocimiento del riesgo en que se encuentra la integridad física o psicológica, la libertad o seguridad de la víctima o víctimas indirectas.
 
@@ -941,9 +941,9 @@ La Procuraduría de Protección de los Derechos de Niñas, Niños y Adolescentes
 
 En toda orden de protección que se expida deberán ponerse a disposición de la autoridad, las personas que ejercen Violencia de Género
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 30 bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 La medida u orden de protección surtirá sus efectos al momento de ser notificada y en la misma se citará a la persona agresora para comparecer ante el juez que emite la orden al día siguiente en que la reciba para celebrar audiencia de pruebas y alegatos; cuando la medida u orden de protección sea otorgada por el Ministerio Público, éste remitirá el expediente al juez competente para que realice la notificación de referencia y dé el trámite previsto en el presente Artículo.
 
@@ -963,9 +963,9 @@ Las ordenes de protección tendrán una duración mínima de treinta días y una
 
 El juez durante el desahogo de la audiencia deberá evitar cualquier circunstancia que propicie la revictimización de la mujer en situación de violencia.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
-
 ###### Artículo 30 ter.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
 
 Las órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
 
@@ -983,9 +983,9 @@ VI.- Principio de integralidad: El otorgamiento de la medida a favor de la víct
 
 VII.- Principio pro persona: Para interpretar lo referente al otorgamiento de las órdenes de protección, en caso de duda, con relación a la situación de violencia, se estará a lo más favorable para la víctima, tratándose de niñas siempre se garantizará que se cumpla en todas las decisiones que se tome respecto de las órdenes de protección. De igual forma, cuando las determinaciones que se tomen respecto de una mujer víctima de violencia pudieran impactar en los derechos de las hijas o hijos menores de 18 años de edad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 30 quáter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Cuando una mujer o una niña víctima de violencia soliciten una medida u orden de protección a la autoridad administrativa, ministerial y/o judicial, se le deberá brindar toda la información disponible sobre el procedimiento relacionado con la propia orden.
 
@@ -1001,15 +1001,15 @@ La autoridad en el ámbito de su competencia deberá de realizar la medición y 
 
 La autoridad en el ámbito de su competencia, que reciban denuncias anónimas de mujeres y niñas víctimas de violencia, decretarán las órdenes de protección correspondientes.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
-
 ###### Artículo 30 quinquies.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
 
 La tramitación y otorgamiento de una orden de protección podrá contener una o varias medidas, atendiendo al principio de integralidad. No se necesita una orden para cada medida, una sola orden de protección podrá concentrar el número de medidas necesarias para garantizar la seguridad y bienestar de la mujer en situación de violencia y en su caso de las víctimas indirectas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 30 sexies.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MAYO DE 2025*
 
 Las medidas u órdenes de protección deberán ser evaluadas para modificarse o adecuarse, en caso de que al momento de evaluar la efectividad de la medida orden se detecten irregularidades o incumplimiento, se sustanciará la comunicación correspondiente a los órganos internos de control de las dependencias involucradas.
 
@@ -1017,9 +1017,9 @@ Las medidas u órdenes de protección deberán ser evaluadas para modificarse o 
 
 Previo a la suspensión de las órdenes de protección decretadas, las autoridades administrativas, el Ministerio Público o por los órganos jurisdiccionales competentes, deberán asegurarse bajo su más estricta responsabilidad que la situación de riesgo o peligro de la víctima ha cesado, realizando una nueva evaluación del riesgo y analizando los informes de implementación por parte de las autoridades responsables de su cumplimiento.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
-
 ###### Artículo 30 septies.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
 
 Al momento de dictarse sentencia, las autoridades judiciales competentes determinarán las órdenes de protección y medidas similares que deban dictarse de manera temporal o durante el tiempo que dure la sentencia.
 
@@ -1027,37 +1027,37 @@ Al momento de dictarse sentencia, las autoridades judiciales competentes determi
 
 Las órdenes de protección podrán ser dictadas de oficio o a solicitud de la mujer, niña o adolescente en situación de violencia, de su representante legal o del Ministerio Público, tratándose de niñas o adolescentes víctimas de un delito, la autoridad judicial se encuentra obligada a hacer la determinación del interés superior de la niñez y la adolescencia, a fin de dictar órdenes de protección, aun cuando no exista una solicitud.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2025*
-
 ###### Artículo 30 octies.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2025*
 
 Por ninguna circunstancia las autoridades administrativas, el Ministerio Público o por los órganos jurisdiccionales competentes notificarán de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad. Las autoridades que intervengan en el cumplimiento de una orden, también serán las responsables de informar a la autoridad ordenadora sobre su implementación de forma periódica.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
-
 ###### Artículo 30 nonies.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2021*
 
 A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 30 decies.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 Tratándose de violencia mediática o digital, para garantizar la integridad de la víctima, la o el Ministerio Público, la jueza o el juez, ordenaran de manera inmediata, las medidas de protección necesarias, atendiendo a lo dispuesto en el Artículo 20 Sexies de la Ley General.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 30 undecies.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Las autoridades administrativas, la Fiscalía General del Estado y el Poder Judicial del Estado, darán cumplimiento al Capítulo VII del Título I de la Ley General, en relación con el Registro Nacional de Medidas u Órdenes de Protección de las Mujeres, Adolescentes, Niñas y Niños, para garantizar la continuidad, efectividad y no interrupción de las medidas u órdenes de protección con independencia del lugar en que hayan sido ordenadas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO V · Del Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar las Violencias Contra las Mujeres
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
 
 ###### Artículo 31.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 El Estado y los Municipios se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de las violencias contra las mujeres.
 
@@ -1083,9 +1083,9 @@ V. Acciones conjuntas para la protección de las mujeres, adolescentes, niñas y
 
 VI. Las relacionadas con las anteriores que sean necesarias para incrementar eficacia de las medidas y acciones tendientes a la prevención y erradicación de las violencias contra las mujeres.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Son instancias de coordinación en materia de prevención, atención, sanción y erradicación de las violencias contra las mujeres:
 
@@ -1103,13 +1103,13 @@ Las políticas, lineamientos y acciones de coordinación, se llevarán a cabo me
 
 El Gobierno del Estado integrará los instrumentos de información del Sistema Estatal, para cuyo efecto se establecerá la base de datos correspondiente. El Reglamento de la Ley determinará los indicadores que permitan el monitoreo de las tendencias socio-jurídicas del fenómeno y de la aplicación de la Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO VI · De los Consejos Estatal y Municipales para la Prevención, Atención, Sanción Erradicación de las Violencias contra las Mujeres
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
 
 ###### Artículo 35.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 El Consejo Estatal para la Prevención, Atención, Sanción y Erradicación de las Violencias contra las Mujeres es la instancia normativa y de evaluación de las políticas públicas en la materia.
 
@@ -1227,15 +1227,15 @@ VII. Emitir lineamientos generales, criterios técnicos y estándares mínimos p
 
 VIII. Las demás que le señale la presente Ley y ordenamientos aplicables.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 La persona titular del Poder Ejecutivo como Presidencia Honoraria del Consejo expedirá el Programa Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia Contra las Mujeres y propondrá en el Proyecto de Presupuesto de Egresos del Estado una partida presupuestaria para garantizar su cumplimiento. Dicho Programa se publicará en el Periódico Oficial del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MAYO DE 2026*
 
 Son atribuciones de la Presidencia Ejecutiva del Consejo:
 
@@ -1317,19 +1317,19 @@ XV. Las demás que le señale la presente Ley y otros ordenamientos aplicables.
 
 La Coordinadora General podrá invitar a cualquier persona que por sus conocimientos, prestigio o experiencia, sea conveniente que asista a las sesiones del Consejo.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 Para la debida coordinación y desarrollo de las actividades para la prevención, atención, sanción y erradicación de las violencias contra las mujeres en el Estado, podrán formar consejos municipales, mismos que se organizarán atendiendo las características de cada lugar.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO VII · Del Programa Estatal para Prevenir, Atender, Sancionar y Erradicar las Violencias Contra las Mujeres.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
 
 ###### Artículo 46.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2026*
 
 El Programa Estatal para Prevenir, Atender, Sancionar y Erradicar las Violencias Contra las Mujeres es el instrumento que contiene las acciones que, en forma planeada y coordinada, deberán realizar las dependencias y entidades de la administración pública del Estado, en el corto, mediano y largo plazo. Dicho Programa tendrá el carácter de prioritario y su ejecución se ajustará a la disponibilidad presupuestaria anual, así como a las disposiciones y lineamientos que sobre el particular dicte el Consejo.
 
@@ -1411,13 +1411,13 @@ XIV. Educar, capacitar e informar a las Dependencias integrantes del Consejo, as
 
 XV. Diseñar programas de atención, reeducación y capacitación para las personas agresoras, que les permitan reincorporarse y participar plenamente en todos los ámbitos de la vida.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
-
 #### CAPÍTULO VIII · De la Distribución de Competencias en Materia de Prevención, Atención y Sanción de las Violencias Contra las Mujeres
 
-*REFORMADO, P.O. 30 DE MAYO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE JUNIO DE 2026*
 
 ###### Artículo 49.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2022*
 
 Los poderes públicos del Estado y los Municipios, así como los organismos constitucionalmente autónomos, coadyuvarán para el cumplimiento de los objetivos de esta Ley, de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
 
@@ -1595,9 +1595,9 @@ X. Impulsar mecanismos de promoción, protección y respeto de los derechos pol�
 
 XI. Las demás que le asigne el Programa.
 
-*REFORMADO, P.O. 25 DE MAYO DE 2026*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
 
 Forma parte del Sector Salud, el Instituto de Servicios de Salud del Estado de Aguascalientes.
 
@@ -1715,9 +1715,9 @@ XIV. Integrar el banco estatal de datos e información sobre casos de violencias
 
 XV. Las demás previstas para el cumplimiento de la presente ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JULIO DE 2015*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE JULIO DE 2015*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -1803,9 +1803,9 @@ XV. Investigar con perspectiva de género y debida diligencia las muertes violen
 
 XVI. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Corresponde a la Procuraduría de Protección de los Derechos de Niñas, Niños y Adolescentes de Aguascalientes;
 
@@ -1841,9 +1841,9 @@ II. La Secretaría de Desarrollo Económico, Ciencia y Tecnología; y
 
 III. La Secretaria de Turismo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
-
 ###### Articulo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
 
 Corresponde a la Secretaría de Desarrollo Social:
 
@@ -1871,9 +1871,9 @@ VIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 IX. Las demás previstas para el cumplimiento de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
 
 Corresponde a la Secretaría de Desarrollo Económico, Ciencia y Tecnología:
 
@@ -1971,9 +1971,9 @@ VI. Rendir un informe bimensual a la Coordinación General del Consejo de las ac
 
 VII. Las demás que le asigne el Programa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 69.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Corresponde al Instituto Aguascalentense de la Juventud:
 
@@ -2039,9 +2039,9 @@ V. Rendir un informe bimensual a la Coordinación General del Consejo de las act
 
 VI. Las demás que le asigne el Programa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 73.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Corresponde a La Secretaría de Comunicación y Vocería del Gobierno del Estado de Aguascalientes:
 
@@ -2065,9 +2065,9 @@ IV. Las demás que le asigne el Programa.
 
 ##### SECCIÓN SEGUNDA · Del Poder Judicial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JUNIO DE 2026*
 
 Corresponde al Poder Judicial del Estado:
 
@@ -2161,13 +2161,13 @@ IV. Instalar módulos de información sobre las causas y consecuencias de las vi
 
 V. Los demás asuntos que en materia de las violencias contra las mujeres les confiera esta Ley u otros ordenamientos legales.
 
-*ADICIONADA CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE JUNIO DE 2017*
-
 ##### SECCIÓN SEXTA · Del Instituto Estatal Electoral
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
+*ADICIONADA CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE JUNIO DE 2017*
 
 ###### Artículo 79.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2017*
 
 Corresponde al Instituto Estatal Electoral, en el ámbito de su competencia:
 

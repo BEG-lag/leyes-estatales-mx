@@ -1049,9 +1049,9 @@ Las declaratorias de reservas contendrán la delimitación de las áreas de expa
 
 #### CAPITULO VII · PUBLICACIÓN Y REGISTRO DE LOS PROGRAMAS
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 57.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 Aprobados los Programas materia de esta Ley por el Gobernador del Estado, por conducto de la Secretaría, por el Ayuntamiento o en su caso, Concejo Municipal, se hará una publicación completa en el Periódico Oficial del Estado. Posteriormente se inscribirán en un plazo de diez días hábiles contados a partir de la fecha de su publicación, en el Instituto Registral del Estado de Tabasco, para que surta los efectos previstos por esta Ley.
 
@@ -1813,9 +1813,9 @@ VI. Las medidas que propicien el aprovechamiento de áreas y predios baldíos qu
 
 VII. Los mecanismos e instrumentos financieros para la dotación de infraestructura, equipamiento y servicios urbanos, así como la edificación o mejoramiento de vivienda.
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 136.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 El Programa de Constitución de Reservas Territoriales se publicará en el Periódico Oficial del Estado; asimismo se inscribirá en el Registro Agrario Nacional, en el Registro Público de la Propiedad Federal, en el Instituto Registral del Estado de Tabasco, según corresponda y en la oficina del Catastro respectiva; debiéndose insertar en el Programa Estatal de Ordenamiento Territorial y en los Programas Estatales y Municipales de Desarrollo Urbano.
 
@@ -2281,9 +2281,9 @@ Cuando el Ayuntamiento o Concejo Municipal lo considere necesario, requerirá de
 
 El Ayuntamiento o Concejo Municipal podrá negar la autorización de relotificaciones, fusiones y subdivisiones de áreas y predios, cuando en el fraccionamiento o zonas en que se pretendan realizar, no se cuente con la suficiente y adecuada cobertura de equipamiento, infraestructura y servicios urbanos.
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 192.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 Los derechos y demás gravámenes fiscales que deban cubrirse por las solicitudes de relotificación, fusión, subdivisión y alineamiento, serán fijados de acuerdo a lo previsto en las leyes fiscales correspondientes.
 
@@ -2737,151 +2737,151 @@ El Ayuntamiento o Concejo Municipal respectivo recibirá el fraccionamiento medi
 
 El Ayuntamiento o Concejo Municipal tramitará la publicación de la constancia de municipalización y del acta de entrega–recepción del fraccionamiento en el Periódico Oficial del Estado.
 
-*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
-
 #### CAPITULO XIX · DEROGADA
+
+*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
 Derogada Derogada
 
-*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
-
 ###### Artículo 242.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 243.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 244.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 245.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 246.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 247.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 248.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 249.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 250.
 
+*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
 Se deroga.
 
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero Se deroga Se deroga*
-
-*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
 ###### Artículo 251.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 252.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 253.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 254.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 255.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 256.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 257.
 
-Se deroga
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga
 
 ###### Artículo 258.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 259.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 260.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
+Se deroga.
+
 ###### Artículo 261.
+
+*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
 Se deroga.
 
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero Se deroga Se deroga*
 
-*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
-
 ###### Artículo 262.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
+
+Se deroga.
 
 ###### Artículo 263.
 
-Se deroga.
-
 *Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
+Se deroga.
+
 ###### Artículo 264.
+
+*Derogado P.O. 7206 Spto. B 28-Septiembre-2011, Transitorio Tercero*
 
 Se deroga.
 
@@ -2959,9 +2959,9 @@ El Gobierno del Estado y los gobiernos municipales se coordinarán para ejercer 
 
 #### CAPITULO XX · SISTEMA DE VENTANILLA UNICA
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 272.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 Los Ayuntamientos o Concejos Municipales y la Secretaría deberán promover la suscripción de convenios de coordinación, con las dependencias y entidades federales competentes, para la autorización de solicitudes, licencias, permisos, autorizaciones o concesiones, a través del Sistema de Ventanilla Única, cuando así resulte pertinente.
 
@@ -2973,9 +2973,9 @@ El sistema de ventanilla única, deberá comprender el conjunto de actos y proce
 
 Las licencias, permisos, autorizaciones o concesiones que se expidan en contravención de esta Ley, sus reglamentos o los Programas de Desarrollo Urbano, serán nulas.
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 274.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 No serán inscritos en el Instituto Registral del Estado de Tabasco, los instrumentos en los que no se cumpla con lo dispuesto por los artículos 4 y 5 de la presente Ley.
 
@@ -3037,17 +3037,17 @@ X. Los demás datos, elementos, criterios o lineamientos que se deriven de la pr
 
 Las licencias y autorizaciones tendrán la vigencia que determine la disposición legal o reglamento correspondiente y podrán ser prorrogadas por determinación de los mismos.
 
-*Adicionado en su totalidad P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 280 BIS.
+
+*Adicionado en su totalidad P.O. 7606 Spto. B 29-Julio-2015*
 
 Mediante el Sistema de Ventanilla Única se podrán realizar todos los trámites estatales involucrados con la autorización de construcción.
 
 El Reglamento de esta Ley señalará los trámites en que aplicará el Sistema de Ventanilla Única y los requisitos a cumplir en cada uno de ellos, así como las normas aplicables.
 
-*Adicionado en su totalidad P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 280 BIS 1.
+
+*Adicionado en su totalidad P.O. 7606 Spto. B 29-Julio-2015*
 
 Conforme a lo dispuesto en el artículo anterior, la Ventanilla Única tendrá las funciones siguientes:
 
@@ -3067,9 +3067,9 @@ VII. Difundir y actualizar el Manual de Operación de la Ventanilla Única Estat
 
 VIII. Las demás que le sean encomendadas.
 
-*Adicionado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 280 BIS 2.
+
+*Adicionado P.O. 7606 Spto. B 29-Julio-2015*
 
 El procedimiento interno que lleva cada dependencia para resolver los trámites ingresados mediante la Ventanilla Única se modificará exclusivamente al presentarse por este medio, y se apegará a lo establecido en los artículos 164 al 172 del Reglamento de la presente Ley. Para los demás casos, el procedimiento se aplicará conforme a lo dispuesto en la presente Ley y su Reglamento, la Ley de Protección Ambiental del Estado de Tabasco y su Reglamento, en materia de evaluación del impacto y riesgo ambiental; la Ley de Protección Civil del Estado de Tabasco, la Ley General de Tránsito y Vialidad del Estado de Tabasco y su Reglamento y demás ordenamientos aplicables.
 
@@ -3159,9 +3159,9 @@ Las edificaciones de cualquier tipo, público o privado, deberán contar con los
 
 Los proyectos para la instalación, construcción o modificación de la infraestructura, equipamiento y servicios urbanos, serán sometidos a la aprobación o autorización de la Secretaría y el Ayuntamiento o Concejo Municipal correspondiente, cumpliendo con los demás requisitos que señale el Reglamento de la presente Ley.
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 292.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 A la solicitud para autorizar los proyectos a que se refiere el artículo anterior, se deberán acompañar:
 
@@ -3321,9 +3321,9 @@ Los propietarios o poseedores de predios además del pago señalado en el párra
 
 #### CAPITULO XXV · DE LAS NOTIFICACIONES, TERMINOS E INSPECCIONES
 
-*Reformado P.O. 7606 Spto. B 29-Julio-2015*
-
 ###### Artículo 302.
+
+*Reformado P.O. 7606 Spto. B 29-Julio-2015*
 
 Todas las resoluciones emitidas por la Secretaría, o los Ayuntamientos o Concejos Municipales, deberán ser notificadas al interesado, entregándole copia de las mismas, de acuerdo a los medios de tramitación estipulados en la presente Ley, su Reglamento y demás ordenamientos aplicables.
 
@@ -3419,9 +3419,9 @@ VI. El plazo de prescripción de las sanciones será de cinco años y empezará 
 
 Para el cumplimiento de las infracciones impuestas, la Secretaría y los Ayuntamientos o Concejos Municipales podrán solicitar el auxilio de la fuerza Pública.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 314.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 La Secretaría o los Ayuntamientos o Concejo Municipal sancionarán con multa equivalente a la cantidad de quinientas hasta dos mil quinientas veces el valor diario de la Unidad de Medida y Actualización, a las personas físicas y jurídicas colectivas que cometan las siguientes infracciones:
 

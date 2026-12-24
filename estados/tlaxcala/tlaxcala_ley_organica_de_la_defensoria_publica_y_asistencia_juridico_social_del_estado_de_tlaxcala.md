@@ -19,9 +19,9 @@ congress_last_reform: '2014-11-28'
 
 #### CAPÍTULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La presente Ley es de orden público e interés social, tiene su fundamento en los artículos 17 párrafo séptimo y 20 apartado B fracción VIII de la Constitución Política de los Estados Unidos Mexicanos y tiene por objeto regular la institución de la Defensoría Pública y proveer las normas de su organización y funcionamiento, así como garantizar el acceso equitativo a los servicios de asistencia jurídico social, para la adecuada defensa y protección de los derechos humanos y las garantías en el Estado de Tlaxcala.
 
@@ -369,9 +369,9 @@ V. No haber sido condenado por delito doloso.
 
 Para efectos de la fracción III de este artículo, se podrá tomar en cuenta el tiempo de servicio social que el aspirante a defensor público hubiere cumplido como pasante en la propia Dirección de la Defensoría Pública y de Asistencia Jurídico Social o dependencias afines.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 El examen de oposición se aplicará en el lugar, día y hora señalados por la convocatoria, la cual deberá publicarse por lo menos con treinta días hábiles de anticipación a la fecha señalada para el examen de oposición.
 
@@ -389,9 +389,9 @@ Concluidas las pruebas práctica y teórica de cada aspirante conforme a la conv
 
 Los defensores públicos de reciente ingreso, deberán cumplir con los cursos y periodos de práctica en la adscripción que determine el Director, así como con los lineamientos del servicio profesional de carrera de los defensores.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La dispensa del procedimiento de ingreso a que se refiere este Capítulo, solamente podrá efectuarse en los casos autorizados por el Secretario de Gobierno, siempre y cuando el interinato no exceda de noventa días y el Director exprese su conformidad.
 
@@ -555,9 +555,9 @@ XIII. Practicar cuando menos una vez cada quince días y cuando sea necesario la
 
 XIV. Las demás que coadyuven a realizar una defensa conforme a derecho, que propicie la impartición de justicia pronta, completa e imparcial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los defensores públicos asignados al área de Sala Penal y Sala de Administración de Justicia para Adolescentes del Tribunal Superior de Justicia del Estado, tendrán las siguientes funciones prioritarias:
 
@@ -631,9 +631,9 @@ V. Patrocinar asuntos que correspondan o no estén expresamente autorizados.
 
 La remuneración de los Defensores Públicos, quienes serán considerados personal de confianza de la Administración Pública del Estado, será equivalente, a la categoría básica que corresponda a Agentes del Ministerio Público de la Procuraduría General de Justicia del Estado de Tlaxcala adscritos a Juzgados del Fuero común, sin perjuicio de que la Dirección se estructure con los niveles necesarios que, atendiendo a las materias de la propia defensoría, responsabilidades asignadas y otros elementos, ubiquen las percepciones de los defensores acorde con ellos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La Dirección establecerá un sistema de promoción y servicio profesional de carrera de los Defensores Públicos, mediante los exámenes o mecanismos de evaluación del desempeño que se establezcan con el fin de promover la especialización y profesionalización, así como la calidad del servicio a la población conforme a lo previsto en el párrafo séptimo del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -853,9 +853,9 @@ La Dirección procurará que cada Defensor Público tenga a su cargo el número 
 
 Los Defensores Públicos podrán solicitar a las instancias públicas del Estado de Tlaxcala informes, dictámenes, documentos u opiniones, cuando los requieran para el cumplimiento de sus funciones y para la mejor asesoría y defensa jurídica de sus representados.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 La Dirección prestará sus servicios profesionales en materia penal a que tiene derecho todo ciudadano en los términos de los artículos 17 y 20 de la Constitución Política de los Estados Unidos Mexicanos y 77 de la Constitución Política para el Estado Libre y Soberano de Tlaxcala, consistente en una defensa integral, ininterrumpida, oportuna, técnica, profesional, eficiente y competente, así como la que corresponda a los adolescentes.
 

@@ -736,9 +736,9 @@ A partir de la anotación de reconocimiento, el Oficial del Registro Civil corre
 
 La anotación correspondiente al reconocimiento quedará reservada y no se publicará ni expedirá constancia alguna que haga mención al reconocimiento, salvo a solicitud de la persona titular del acta, de quien ejerza la patria potestad, de quien haya efectuado el reconocimiento u otorgado su consentimiento para la realización del acto, o autoridad ministerial o judicial.
 
-*CAPITULO ADICIONADO CON SU ARTÍCULO 87-B, P.O. 27 DE DICIEMBRE DE 2024*
-
 #### Capítulo III Bis · De las anotaciones de reconocimiento de la identidad de género
+
+*CAPITULO ADICIONADO CON SU ARTÍCULO 87-B, P.O. 27 DE DICIEMBRE DE 2024*
 
 ###### Artículo 87-B.
 
@@ -844,9 +844,9 @@ La solicitud deberá ser firmada por los solicitantes, si alguno no pudiere o no
 
 A la solicitud a que se refiere el artículo anterior, se acompañarán los requisitos que establezca el Reglamento del Registro Civil.
 
-*PÁRRAFO REFORMADO, P.O. 08 DICIEMBRER 2022*
-
 ###### Artículo 103.
+
+*PÁRRAFO REFORMADO, P.O. 08 DICIEMBRER 2022*
 
 Recibida la solicitud y cumplidos los requisitos, el Registro Civil, previamente a la celebración del matrimonio, deberá informar de manera gratuita a los pretendientes, en la que se les hará saber los derechos y obligaciones que nacen del matrimonio, y los efectos que produce éste respecto a los bienes y con relación a los hijos, además se les dará información sobre salud reproductiva y planificación familiar, así como de prevención, detección, atención, sanción y erradicación de violencia familiar y de violencia de género. De la información proporcionada deberá levantarse constancia que firmarán los pretendientes.
 
@@ -2536,11 +2536,11 @@ Se exceptúan de los bienes establecidos en este artículo, los que se adquieran
 
 En virtud del divorcio, los cónyuges recobran su entera capacidad para contraer nuevo matrimonio.
 
+###### Artículo 344.
+
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 *DEROGADO TERCER PÁRRAFO, P.O. 24 DE SEPTIEMBRE DE 2018*
-
-###### Artículo 344.
 
 La muerte de uno de los cónyuges pone fin al juicio de divorcio, y los herederos del muerto tienen los mismos derechos y obligaciones que tendrían si no hubiere existido dicho juicio.
 
@@ -6442,9 +6442,9 @@ Los derechos y obligaciones de los copropietarios a que se refiere este precepto
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
-
 ## Parte Cuarta · Del Reglamento de Funcionamiento y Administración del Condominio o del Conjunto Condominal
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
 ###### Artículo 1007.
 
@@ -15744,9 +15744,9 @@ IV. Los legatarios podrán reclamar directamente la entrega del inmueble y no le
 
 V. Fallecido el autor de la sucesión, la titulación notarial de la adquisición por los legatarios, se hará en los términos del Código de Procedimientos Civiles para el Estado de Guanajuato.
 
-*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
-
 #### Capítulo V · Del testamento ológrafo
+
+*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
 
 ###### Artículo 2805.
 

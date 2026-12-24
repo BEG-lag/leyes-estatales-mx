@@ -79,9 +79,9 @@ II.-A la Ley Orgánica del Poder Ejecutivo; y
 
 III.-A las normas legales de carácter general, de Policía y de Asentamientos Humanos vigentes, y a los reglamentos respectivos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
-
 ###### ARTICULO 7°.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
 
 Todos los bienes muebles o inmuebles que son propiedad del Estado son inembargables, con excepción de los enumerados en el artículo 4° de esta Ley. En consecuencia, no podrá emplearse la vía de apremio ni dictarse acto de ejecución para hacer efectivas las sentencias dictadas a favor de particulares en contra del Estado o de su Hacienda. En este caso, la sentencia o laudo se comunicará al Ejecutivo del Estado para que de acuerdo con la Ley autorice la erogación que se imponga.
 

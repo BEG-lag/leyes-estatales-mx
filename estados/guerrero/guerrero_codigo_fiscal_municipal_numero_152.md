@@ -80,9 +80,9 @@ IV.- Los Tesoreros Municipales.
 
 Las normas del derecho tributario que establezcan cargos a los particulares y las que señalen excepciones a las mismas, serán de aplicación estricta.
 
-*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
 
 Son impuestos, las prestaciones en dinero o en especie que el H. Congreso del Estado establezca a favor del Municipio para que cobre unilateralmente y con carácter general y obligatorio, a todos aquellos sujetos cuya situación coincida con la que la Ley señala como hecho generador del crédito fiscal para cubrir los gastos públicos.
 
@@ -316,9 +316,9 @@ La determinación de los créditos fiscales y de las bases para su liquidación,
 
 En el caso del impuesto predial, para su cobro, la determinación y declaración del valor catastral, estará a cargo del contribuyente; caso contrario se estará conforme a lo establecido en el artículo 7 de la Ley de Hacienda Municipal.
 
-*ADICIONADO, P.O. No. 104, DE FECHA MARTES 21 DE DICIEMBRE DE 1999*
-
 ###### ARTICULO 31-Bis.
+
+*ADICIONADO, P.O. No. 104, DE FECHA MARTES 21 DE DICIEMBRE DE 1999*
 
 Para determinar las contribuciones se considerarán, inclusive las fracciones del peso. No obstante lo anterior, los contribuyentes al efectuar su pago, el monto se ajustará para que las que contengan cantidad que incluya de 1 hasta 50 centavos se ajusten a la unidad inmediata anterior, y a las que contengan cantidades de 51 a 99 centavos, se ajusten a la unidad inmediata superior.
 
@@ -336,9 +336,9 @@ En estos casos el contribuyente deberá cubrir el crédito o créditos determina
 
 Las autoridades fiscales rectificarán en cualquier momento, de oficio o a instancia del interesado los errores materiales o de hecho y los aritméticos, siempre que no hubieren transcurrido cinco años desde que se practicó la determinación o liquidación, según sea el caso, cuya rectificación se pretenda.
 
-*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 35o.
+
+*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
 
 Sólo podrán exentarse o reducir los Créditos Fiscales Municipales, cuando por causa de fuerza mayor o por calamidades públicas se afecte la situación económica de alguna región del Territorio Municipal. Al efecto, el Ayuntamiento declarará, mediante disposiciones casuísticas, los impuestos, los derechos, productos o aprovechamientos, materia de la exención o reducción en las regiones del Municipio en las que se beneficiará de la misma.
 
@@ -470,9 +470,9 @@ b). A partir del día siguiente a aquel en que haya causado estado la resolució
 
 II. Si no fueren notificadas al infractor o presunto infractor, a partir del día siguiente a aquel en que se dictaron por la autoridad competente.
 
-*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 51o.
+
+*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
 
 La acción del Fisco Municipal para exigir el pago de los recargos, los gastos de ejecución y en su caso intereses, prescriben en 5 años contados a partir del día siguiente en que fueran exigibles. Sin embargo, la prescripción del crédito fiscal implica la de sus recargos y demás accesorios legales.
 
@@ -580,9 +580,9 @@ Por los incapacitados, los concursados, los ausentes y las sucesiones, comparece
 
 Los poderes se sujetarán a los requisitos y forma establecidos por las Leyes Civiles del Estado.
 
-*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 68 BIS.
+
+*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
 
 Toda promoción que se presente ante las autoridades fiscales deberá contener los siguientes requisitos:
 
@@ -1016,9 +1016,9 @@ XVIII. No conservar los libros, documentos, correspondencia que les sean dejados
 
 XIX. Infringir disposiciones fiscales en formas distintas de las previstas en las fracciones precedentes; de uno hasta ciento veinte días del salario mínimo vigente en el Municipio.
 
-*ADICIONADO, P.O. No. 103, DE FECHA VIERNES 26 DE DICIEMBRE DE 1997*
-
 ###### ARTICULO 88 BIS.
+
+*ADICIONADO, P.O. No. 103, DE FECHA VIERNES 26 DE DICIEMBRE DE 1997*
 
 Son infracciones cuya responsabilidad recae sobre los jueces encargados de los registros, notarios, corredores y en general funcionarios que se encuentran revestidos de fé pública, las que a continuación se indican:
 
@@ -1048,9 +1048,9 @@ XII. Traficar ilegalmente con los documentos o comprobantes de pago de prestacio
 
 XIII. Infringir otras disposiciones fiscales en forma no prevista en las precedentes; multa de 1 a 160 días del salario mínimo vigente en la zona económica que le corresponda.
 
-*DEROGADO, P.O. No. 106 ALCANCE III, DE FECHA 29 DE DICIEMBRE DEL 2000*
-
 ###### ARTICULO 88 BIS I.
+
+*DEROGADO, P.O. No. 106 ALCANCE III, DE FECHA 29 DE DICIEMBRE DEL 2000*
 
 Derogado.
 
@@ -1060,9 +1060,9 @@ Derogado.
 
 Para proceder penalmente por los delitos previstos en este Código será necesario que el Ayuntamiento declare previamente que el fisco municipal ha sufrido o pudo sufrir un perjuicio.
 
-*REFORMADO PRIMER PARRAFO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 90o.
+
+*REFORMADO PRIMER PARRAFO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
 
 En cuanto a los delitos tipificados en los artículos 94, 100 y 106 se requerirá querella del Ayuntamiento:
 
@@ -1330,9 +1330,9 @@ Una vez determinado el crédito fiscal, el embargo precautorio se convertirá en
 
 Si el crédito fiscal se cubre dentro de los plazos legales, el deudor no estará obligado a cubrir recargos ni gastos de ejecución.
 
-*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 121o.
+
+*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA 30 DE DICIEMBRE DE 1988*
 
 Las autoridades fiscales, una vez que haya transcurrido el término de cinco días de la notificación del crédito fiscal sin que se haya realizado el pago, procederán a requerir al deudor, y en caso de no efectuar el pago en el acto, procederán como sigue:
 
@@ -1460,9 +1460,9 @@ En caso de omisión del acreedor embargante, transcurrido el plazo indicado, el 
 
 Cuando se aseguren dinero, metales, alhajas, objetos de arte, valores o mobiliarios, el depositario lo entregará inmediatamente, previo inventario, en la caja de la Tesorería Municipal.
 
-*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 132o.
+
+*REFORMADO, P.O. No. 103, DE FECHA MARTES 26 DE DICIEMBRE DE 1995*
 
 Las sumas del dinero objeto del secuestro así como el importe de los frutos y productos de los bienes secuestrados, o los resultados netos de las negociaciones embargadas, se aplicarán en los términos del artículo 158 de este Código, inmediatamente que se reciban en Caja de la Tesorería Municipal. Si se embargare un inmueble, los frutos y productos se aplicarán de acuerdo con lo dispuesto en el mismo artículo con sus fracciones I, II, III y IV, en cada caso.
 
@@ -1646,9 +1646,9 @@ Fincado el remate de bienes muebles se aplicará el depósito constituido y el p
 
 Tan pronto como el postor hubiere cumplido con los requisitos a que se refiere el párrafo anterior y el remate sea aprobado por la Tesorería Municipal si este requisito fuere necesario conforme al artículo siguiente, la Tesorería Municipal procederá a entregar los bienes que le hubiere adjudicado.
 
-*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 154o.
+
+*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
 
 Si los bienes rematados fueran raíces o muebles cuyo valor exceda de cien días de salario mínimo vigente en el Municipio, la oficina ejecutora, dentro de un plazo de cinco días enviará el expediente al Tesorero Municipal para que previa revisión, apruebe el remate si se encuentra ajustado a las normas que lo rigen.
 
@@ -1728,9 +1728,9 @@ La base para el remate de la segunda almoneda, se determinará deduciendo un 20%
 
 Si tampoco se fincare el remate en la segunda almoneda, se considerará que el bien fue enajenado en un 50% del valor de avalúo, asentándose como dación en pago para el efecto de que la autoridad pueda adjudicárselo, enajenarlo o donarlo para obras o servicios públicos, o a instituciones asistenciales o de beneficencia autorizadas conforme a las leyes de la materia.
 
-*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 162o.
+
+*REFORMADO PARRAFO PRIMERO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
 
 Las Tesorerías Municipales podrán vender fuera de subasta cuando se trate de bienes de fácil descomposición o deterioro, de materias inflamables o de semovientes y, cuando después de celebrar una almoneda declarada desierta, se presente con posterioridad un comprador que satisfaga en efectivo el precio íntegro que no sea inferior a la base de la última almoneda.
 
@@ -1834,9 +1834,9 @@ V.- La nulidad de notificaciones.
 
 Estas defensas no podrán ser ejercitadas en contra de resoluciones o actos que sean consecuencia de recursos, establecidos en otras leyes fiscales.
 
-*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 171 BIS.
+
+*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
 
 Son improcedentes los recursos cuando se hagan valer contra actos administrativos:
 
@@ -1904,9 +1904,9 @@ VII.- La autoridad encargada de resolver el recurso, acordará lo que proceda so
 
 VIII.- La autoridad dictará resolución en un término que no excederá de treinta días. En caso contrario, se estará a lo que dispone al artículo 70 de este Código.
 
-*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
-
 ###### ARTICULO 174 BIS.
+
+*ADICIONADO, P.O. No. 109, DE FECHA VIERNES 30 DE DICIEMBRE DE 1988*
 
 Las resoluciones que pongan fin a los recursos podrán:
 

@@ -179,9 +179,9 @@ Se procurará que el día de descanso semanal sea el domingo.
 
 Los trabajadores que presten sus servicios durante el día domingo, tendrán derecho a una prima dominical de por lo menos el veinticinco por ciento, sobre el monto de su sueldo o salario de los días ordinarios de trabajo.
 
-*ADICIONADO, P. O. 28 DE OCTUBRE DE 2022*
-
 ###### Artículo 22 BIS.
+
+*ADICIONADO, P. O. 28 DE OCTUBRE DE 2022*
 
 Los trabajadores del estado y de los municipios que hayan laborado noventa días consecutivos tendrán derecho a un día de licencia al año con goce integro de sueldo, para someterse a la realización de exámenes médicos preventivos. Se deberá presentar el certificado médico expedido por una institución pública o privada de salud.
 
@@ -211,9 +211,9 @@ V. Durante los periodos de descanso a que se refiere la fracción II de este art
 
 VI. Tendrán derecho a regresar al puesto que desempeñaban, computándose en su antigüedad los periodos de descanso y la prórroga si la hubo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 23 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2026*
 
 Los padres trabajadores tendrán derecho a disfrutar de una licencia con goce de sueldo, de veinte días hábiles, en los siguientes casos:
 
@@ -233,9 +233,9 @@ III.- (DEROGADA, P.O. 9 DE MAYO DE 2014)
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 9 DE MAYO DE 2014*
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 23 TER.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2026*
 
 El periodo de licencia con goce de sueldo será ampliado a treinta días hábiles, en los siguientes casos:
 
@@ -251,9 +251,9 @@ V. Por enfermedad o accidente que ponga en grave peligro la vida, o que cause la
 
 En el caso del derecho tutelado en la fracción II del artículo 23 bis y de la fracción V de este artículo, el mismo se extenderá a las madres trabajadoras.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2017*
-
 ###### Artículo 23 QUÁTER.
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2017*
 
 Las salas de lactancia son los espacios exclusivos, dignos, cómodos, higiénicos y seguros que ofrecen las condiciones adecuadas para la extracción, almacenamiento y conservación de leche materna bajo normas técnicas de seguridad, dentro de las instituciones y dependencias.
 
@@ -275,9 +275,9 @@ VI. Higiene: Deberá garantizar que las condiciones de limpieza se brinden en co
 
 VII. Equipamiento: Deberá contar con al menos los utensilios necesarios para esterilizar y almacenar la leche materna.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 23 QUINQUIES.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
 
 Las personas trabajadoras tendrán derecho a disfrutar de una licencia con goce sueldo, de cinco días hábiles, cuando fallezca el cónyuge o la persona con quien haya hecho vida conyugal, o bien alguno de sus padres, hermanas, hermanos e hijas e hijos.
 
@@ -285,9 +285,9 @@ Esta licencia se podrá ampliar por un máximo de diez días hábiles en razón 
 
 Las personas trabajadoras deberán solicitar el ejercicio de la licencia, debiendo presentar el acta de defunción del familiar fallecido, dentro de los quince días hábiles siguientes a su concesión.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 23 SEXIES.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
 
 Las mujeres trabajadoras diagnosticadas con endometriosis severa, miomatosis uterina, dismenorrea primaria o secundaria, o cualquier otro diagnóstico menstrual, en grado incapacitante tendrán derecho a disfrutar de una licencia con goce de sueldo, de dos días hábiles, ante la imposibilidad de llevar a cabo su jornada laboral, siempre y cuando lo justifiquen mediante certificado médico expedido por institución pública o privada de salud.
 
@@ -355,9 +355,9 @@ Los trabajadores tendrán derecho a una prima vacacional de por lo menos el trei
 
 Salario es la retribución que debe pagarse al trabajador a cambio de sus servicios. Se integra con las cantidades en efectivo que se cubran por las labores constantes y ordinarias.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2006*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2006*
 
 En igualdad de condiciones a trabajo igual, prestado a la misma dependencia, debe corresponder salario igual, sin distinción por razones de sexo o género.
 
@@ -423,9 +423,9 @@ El estado y los ayuntamientos pagaran en forma preferente a cualquier otro créd
 
 Los trabajadores tendrán derecho a un aguinaldo anual equivalente a, por lo menos, veinte días de salario, que será cubierto en la primera quincena del mes de diciembre.
 
-*ADICIONADO, P. O. 12 DE MAYO DE 2015*
-
 ###### Artículo 41 BIS.
+
+*ADICIONADO, P. O. 12 DE MAYO DE 2015*
 
 No podrán establecerse a favor de los trabajadores prestaciones adicionales de ninguna especie como consecuencia directa de la terminación del periodo de las administraciones publicas estatal (sic), las de los ayuntamientos, así como por la conclusión de una legislatura.
 
@@ -445,9 +445,9 @@ IV. Disfrutar de licencias en los términos de ley; y
 
 V. Asociarse para la defensa de sus intereses, y los demás derivados de la presente ley.
 
-*PÁRRAFO REFORMADO, P. O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 43.
+
+*PÁRRAFO REFORMADO, P. O. 29 DE JUNIO DE 2026*
 
 Son obligaciones de las personas trabajadoras del Estado y de los ayuntamientos:
 
@@ -493,9 +493,9 @@ Las horas de trabajo a que se refiere el artículo anterior, se retribuirán con
 
 #### Capitulo Quinto · De las obligaciones de los titulares de las dependencias.
 
-*PÁRRAFO REFORMADO, P. O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 46.
+
+*PÁRRAFO REFORMADO, P. O. 29 DE JUNIO DE 2026*
 
 Son obligaciones de las personas titulares de las dependencias a que se refiere el artículo 2 de esta ley:
 
@@ -709,9 +709,9 @@ VII. Las análogas a las establecidas en las fracciones anteriores, de igual man
 
 Cuando la persona trabajadora rescinda la relación de trabajo, deberá notificarlo por escrito a su superior inmediato o a la persona titular de la dependencia.
 
-*REFORMADO, P.O. 31 DE OCTUBRE DE 2014*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 31 DE OCTUBRE DE 2014*
 
 El trabajador que se retire justificadamente, por alguna de las causas señaladas en el artículo anterior, tendrá derecho a la indemnización de tres meses de salario, más veinte días por cada año de servicios o la proporción que corresponda; también tendrá derecho a la prima de antigüedad. En caso de laudo favorable al trabajador, se le cubrirán salarios caídos computados desde la fecha del despido hasta por un periodo máximo de doce meses.
 
@@ -741,9 +741,9 @@ Tratándose de trabajadoras en estado de gravidez, además del consentimiento ex
 
 Asimismo, en el caso de la fracción IV del propio precepto, si la incapacidad o inhabilidad proviene de un riesgo no profesional, el trabajador tendrá derecho a que se le pague un mes de salario y la prima de antigüedad correspondiente.
 
-*ADICIONADO, P.O. 27 DE MAYO DE 2020*
-
 ###### Artículo 56 bis.
+
+*ADICIONADO, P.O. 27 DE MAYO DE 2020*
 
 Queda prohibido solicitar por cualquier medio la presentación de certificados médicos de no embarazo para el ingreso, permanencia o ascenso en el empleo.
 
@@ -901,9 +901,9 @@ Los trabajadores tienen derecho a agruparse en sindicatos para la defensa de sus
 
 Cuando en alguna dependencia municipal no haya el número de trabajadores que la ley exige para constituir un sindicato, los trabajadores de dos o más dependencias del mismo municipio podrán formarlo, siempre que desempeñen trabajos afines.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
-
 ###### Artículo 76 BIS.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2026*
 
 Los sindicatos deberán gozar de adecuada protección contra todo acto de injerencia por parte de las personas servidoras públicas en su constitución, funcionamiento, administración y libre desarrollo de las elecciones sindicales, las condiciones de elegibilidad, la reelección o la destitución de las directivas de los sindicatos. Cualquier contravención a estas disposiciones será considerada falta administrativa grave y sancionada en los términos de la Ley de Responsabilidades Administrativas para el Estado de Guanajuato.
 
@@ -1419,9 +1419,9 @@ Todos los términos correrán a partir del día hábil siguiente a aquel en que 
 
 Cuando el domicilio del demandado se encuentre fuera del lugar en que radique el tribunal, se ampliara el termino en un día por cada cien kilómetros de distancia o fracción que exceda de la mitad.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 El tribunal, por conducto de su presidente, secretario general o secretario auxiliar, sancionara las faltas de respeto que se le cometan, ya sea por escrito o en cualquier otra forma. Las sanciones consistirán, en su orden, en amonestación, multa o expulsión del local. En caso de multa, esta no excederá de una unidad de medida y actualizacióndiaria (sic), tratándose de trabajadores, ni de diez veces la unidad de medida y actualización diaria, tratándose de cualquier otra persona.
 
@@ -1461,9 +1461,9 @@ Las resoluciones dictadas por el tribunal de conciliación y arbitraje son inape
 
 Queda a cargo del presidente del tribunal proveer la ejecución de los laudos. Los que condenen a alguna dependencia al cumplimiento de una obligación de dar, deberán cumplirse de inmediato una vez que el presidente las requiera para ello. Los bienes del estado y del ayuntamiento son inembargables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2014*
-
 ###### Artículo 149.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2014*
 
 Para cumplir con los laudos que conlleven el pago de salarios devengados o caídos, prestaciones e indemnizaciones, las dependencias deberán incluir en su presupuesto anual de egresos, una partida suficiente para cubrirlos. En caso de agotarse el recurso presupuestado en esta partida y para que haya suficiencia presupuestal, las dependencias y entidades deberán realizar los traspasos necesarios para cumplir con las obligaciones derivadas de los laudos firmes o convenios laborales autorizados por el tribunal.
 
@@ -1479,13 +1479,13 @@ En el supuesto de que se agote el recurso de la partida y a efecto de dar cumpli
 
 El servidor público que por la naturaleza de sus funciones omita prever o autorizar en el presupuesto del ejercicio fiscal siguiente los recursos económicos destinados para cumplir con las obligaciones derivadas del pago de laudos firmes o convenios laborales aprobados por el tribunal, será responsable de manera subsidiaria del pago de estos.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 1 DE ABRIL DE 1997*
-
 #### Capitulo Tercero · De los conflictos entre el poder judicial y sus servidores.
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 1997*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 1 DE ABRIL DE 1997*
 
 ###### Artículo 149.-a.
+
+*ADICIONADO, P.O. 1 DE ABRIL DE 1997*
 
 Los conflictos laborales, entre el poder judicial del estado de Guanajuato y sus servidores, serán resueltos en única instancia por el pleno del supremo tribunal de justicia, en los términos de la ley orgánica del poder judicial.
 
@@ -1493,9 +1493,9 @@ Las cuestiones laborales en donde haya interés del poder judicial y de sus serv
 
 Tratándose del registro y disolución del sindicato de trabajadores del poder judicial; así como de los conflictos entre este y los agremiados o entre trabajadores, se tramitarán ante el tribunal de conciliación y arbitraje, en los términos de esta ley.
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 1997*
-
 ###### Artículo 149.-b.
+
+*ADICIONADO, P.O. 1 DE ABRIL DE 1997*
 
 Para los efectos del artículo anterior, la ley orgánica del poder judicial establecerá las bases para la integración y funcionamiento de la comisión encargada de sustanciar los expedientes y emitir el dictamen, que pasará al pleno del supremo tribunal de justicia para su resolución.
 

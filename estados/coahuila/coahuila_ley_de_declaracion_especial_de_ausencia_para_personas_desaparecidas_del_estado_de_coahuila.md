@@ -152,9 +152,9 @@ Tratándose de las fracciones VI y VII del presente artículo, además de solici
 
 La declaración especial de ausencia podrá solicitarse a partir de los tres meses de que se haya hecho la denuncia o reporte por desaparición, la presentación de queja ante la Comisión Nacional de los Derechos Humanos o ante los organismos públicos autónomos de derechos humanos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 Cualquiera de las personas facultadas en términos del artículo 5, podrá solicitar a petición de los familiares u otras personas legitimadas por la ley, al Órgano jurisdiccional, que se inicie el procedimiento de declaración especial de ausencia y, en su caso, que ordene las medidas provisionales que resulten necesarias para proteger los derechos de la persona desaparecida y de sus familiares.
 
@@ -168,9 +168,9 @@ Los familiares y personas autorizadas por la ley que tengan abierta una investig
 
 Cuando así lo requieran los familiares o cualquier otra persona con derecho, la Comisión Ejecutiva asignará un asesor jurídico para realizar la solicitud de declaración especial de ausencia y llevar a cabo los trámites relacionados con esta, en términos de esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 El Órgano jurisdiccional, ministerio público de la Fiscalía de Personas Desaparecidas, la Comisión Ejecutiva, la Comisión de Búsqueda y el Instituto, tienen la obligación de informar acerca del procedimiento y los efectos de la declaración especial de ausencia a las personas señaladas en las fracciones I, II y III del artículo 5.
 
@@ -236,9 +236,9 @@ V. La relativa a la fracción VIII, con el documento original o copia, en el que
 
 Con la solicitud, deberán exhibirse los documentos con que cuente el solicitante, señalados en las fracciones previstas en el presente artículo, en caso de que la persona solicitante no cuente con dicha documentación, deberá hacerlo del conocimiento del órgano jurisdiccional para que sea solicitada por este, a las autoridades, dependencia, institución o persona que pudiera tenerla en su poder.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 Cuando alguna de las personas señaladas en las fracciones I, II y III del artículo 5 de la presente ley, pertenezca a una comunidad o pueblo indígena o afromexicana, sea extranjera y no hable el idioma español o cuente con alguna discapacidad que no permita su participación de manera adecuada, de oficio se proporcionarán los medios necesarios para garantizar su participación efectiva, así como una persona traductora o intérprete, según sea el caso, en todos los actos en que se requiera.
 
@@ -366,9 +366,9 @@ La búsqueda deberá realizarse bajo la presunción de que la persona desapareci
 
 Se dará vista de manera inmediata al órgano de control interno, jurisdiccional o cualquier otra autoridad competente, de las autoridades que incumplan con lo establecido en la presente ley, para que se inicie la investigación y en caso que proceda, se emita la sanción correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 El Órgano jurisdiccional dispondrá que la o el cónyuge o la concubina o concubinario, así como las personas ascendientes, descendientes, parientes colaterales hasta el cuarto grado, nombren de común acuerdo al representante legal. En caso de inconformidad respecto al nombramiento, o de no existir acuerdo unánime, el Órgano jurisdiccional elegirá entre estas, a la persona que le parezca más apta para desempeñar dicho cargo.
 
@@ -428,9 +428,9 @@ El órgano jurisdiccional deberá garantizar que la venta judicial se lleve a ca
 
 Cuando la solicitud de declaración especial de ausencia sea sobre una persona que tenga la calidad de ejidatario o comunero, el órgano jurisdiccional lo deberá tomar en cuenta en su resolución, a fin de que sus derechos ejidales o comuneros sean ejercidos por sus familiares en términos de la Ley Agraria.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
 Si la persona desaparecida de la cual se emitió una declaración especial de ausencia fuera localizada con vida o se prueba que sigue con vida, en caso de acreditarse que la persona simuló su desaparición deliberada para evadir responsabilidades, sin perjuicio de las acciones legales conducentes, recobrará sus bienes en el estado en el que se hallen y no podrá reclamar de estos frutos ni rentas y, en su caso, también recobrará los derechos y obligaciones que tenía al momento de su desaparición.
 

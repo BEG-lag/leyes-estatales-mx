@@ -1108,9 +1108,9 @@ XIX. Remitir al Consejo Consultivo Municipal, para su opinión, un informe sobre
 
 XX. Las demás que le señale el Presidente de la Junta de Gobierno Municipal, esta Ley y otras disposiciones normativas aplicables.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 5 DE JULIO DE 2023*
 
 Artículo 55. El Ayuntamiento designará a una Comisaria o Comisario del Organismo Operador del Agua Potable, Alcantarillado y Saneamiento del Municipio, de conformidad con la Ley Orgánica Municipal del Estado de Michoacán de Ocampo, quién tendrá las siguientes atribuciones:
 
@@ -1628,9 +1628,9 @@ V. El pago de los servicios ambientales; y,
 
 VI. La orientación del desarrollo urbano e industrial.
 
-*REFORMADO, P.O. 25 DE FEBRERO DE 2005*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 25 DE FEBRERO DE 2005*
 
 Las cuotas y tarifas que se propongan al Ayuntamiento, se determinarán y actualizarán por el prestador de los servicios con base en la aplicación de las fórmulas que defina la Comisión. Estas fórmulas establecerán los parámetros y su interrelación para el cálculo de las tarifas medias de equilibrio.
 
@@ -1664,9 +1664,9 @@ El prestador de los servicios podrá determinar una estructura tarifaria que tom
 
 La Comisión vigilará la correcta aplicación de las fórmulas y aprobará las tarifas medias calculadas conforme al procedimiento establecido en el artículo anterior, así como la congruencia entre las tarifas medias y la estructura tarifaria correspondiente.
 
-*REFORMADO, P.O. 23 DE JUNIO DE 2016*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 23 DE JUNIO DE 2016*
 
 Las fórmulas para la determinación de las tarifas medias de equilibrio y sus modificaciones, así como las cuotas o tarifas que con base en ellas los Ayuntamientos propongan al Congreso del Estado para su aprobación, se publicarán en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 
@@ -1892,9 +1892,9 @@ Si una vez vencido el plazo concedido para subsanar la o las infracciones, resul
 
 En el caso de reincidencia, el monto de la multa podrá ser hasta de dos veces el monto originalmente impuesto. En caso de segunda reincidencia se aplicará tres veces el monto originalmente impuesto, y así sucesivamente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 134.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 En caso de aquellos ayuntamientos que no cuenten con un organismo operador, será la Comisión quien asesorará y establecerá las diversas sanciones de acuerdo con éstos. Las infracciones a que se refiere el artículo anterior serán sancionadas administrativamente a juicio del organismo operador respectivo, o en su defecto por la Comisión, con multas equivalentes de diez a quinientas veces el valor diario de la Unidad de Medida y Actualización, vigente en el momento de la comisión de la infracción.
 

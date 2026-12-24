@@ -313,15 +313,15 @@ Los propietarios o poseedores de un predio tienen la obligación de proporcionar
 
 ##### SECCION SEGUNDA · OBLIGACIONES DE LOS TERCEROS
 
-*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
-
 ###### Artículo 19.
+
+*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
 
 Los notarios públicos, jueces o cualquier otro servidor público que tenga fe pública y que intervenga en el otorgamiento de contratos, disposiciones o resoluciones de las operaciones sobre la propiedad raíz, que modifiquen o transmitan el dominio directo de un predio, tienen la obligación de manifestarlo por escrito y en las formas oficiales a la autoridad catastral correspondiente, conforme al capítulo respectivo del Reglamento de la presente Ley, dentro de los quince días hábiles siguientes a la fecha de inscripción en el registro público, de tales actos.
 
-*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
-
 ###### Artículo 20.
+
+*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
 
 El Catastro Municipal no podrá asentar en sus registros ningún acto, contrato o instrumento notarial sin que se le acompañe la Manifestación Catastral debidamente requisitada y la nota de registro de la escritura, que ampare el predio de referencia.
 
@@ -485,9 +485,9 @@ Para la inscripción o actualización de los datos de los predios en el Padrón 
 
 Para la inscripción de un predio en el Padrón Catastral del Estado, la autoridad catastral deberá comprobar fehacientemente que dicho predio no se encuentra inscrito, y de estarlo sólo podrá inscribirse si existe resolución firme de la autoridad competente, para lo cual deberá exhibir el interesado copia debidamente certificada.
 
-*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
-
 ###### Artículo 45.
+
+*Reformada P.O. 8730, Spto “I” de fecha 6-Mayo-2026*
 
 En el supuesto de que los propietarios o poseedores de predios no presenten oportunamente la Manifestación Catastral, la autoridad catastral procederá de oficio a realizar la inscripción o actualización de que se trate siempre que esté inscrito en el registro público.
 

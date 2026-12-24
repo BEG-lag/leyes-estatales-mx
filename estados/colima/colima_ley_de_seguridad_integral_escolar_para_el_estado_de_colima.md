@@ -295,9 +295,9 @@ XIII. Las Unidades Municipales de Protección Civil; y
 
 XIV. La Persona Titular de la Procuraduría de Protección de Niñas, Niños y Adolescentes.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Corresponden a la persona Titular del Poder Ejecutivo del Estado, en materia de la presente Ley, las atribuciones siguientes:
 
@@ -413,15 +413,15 @@ III. Generar estadística precisa de las escuelas atendidas y difundirla para su
 
 IV. Las demás atribuciones que conforme a la presente Ley y demás disposiciones legales aplicables le competan.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La Secretaría de Bienestar, Inclusión Social y Mujeres en materia de Seguridad Integral Escolar, aplicará los programas que le correspondan en materia de bienestar social, a fin de mejorar el entorno social de las escuelas, en coordinación con las autoridades estatales y municipales competentes.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -453,9 +453,9 @@ X. Dar a conocer a la comunidad escolar las medidas preventivas para enfrentar s
 
 XI. Las demás atribuciones que conforme a esta Ley y demás disposiciones legales aplicables, le competan.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Corresponde a la Secretaría Ejecutiva del Consejo Estatal de Seguridad Pública:
 
@@ -781,9 +781,9 @@ VII. Por cada miembro de la brigada podrá haber un suplente que sustituirá al 
 
 VIII. La representación del cuerpo de estudiantes deberá estar integrada sólo por aquellos que cuenten con la autorización previa y por escrito de quienes ejerzan la patria potestad en los términos de la legislación aplicable.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 En relación con lo dispuesto en las fracciones XIV y XVI del Artículo 27 de esta Ley, la brigada promoverá:
 
@@ -891,9 +891,9 @@ La brigada deberá realizar de forma inmediata las denuncias correspondientes an
 
 La brigada deberá dar a conocer la información a los miembros de la comunidad escolar sobre cualquier peligro que pudiese poner en riesgo a los estudiantes.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La brigada en coordinación con la autoridad de Protección Civil Estatal o municipal que corresponda, apoyada en el Comité de Seguridad y Protección Civil y atendiendo a las características especiales propias de cada escuela, elaborará un programa interno de protección civil.
 
@@ -907,9 +907,9 @@ En dicha revisión preventiva se tratará con absoluto respeto la dignidad y der
 
 Se entiende por objeto prohibido aquél que, en sí mismo o por su uso, representa un riesgo para la comunidad escolar y la infraestructura educativa.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La brigada será la responsable de vigilar que los productos y alimentos que se expendan en las escuelas cumplan con lo dispuesto por los artículos 74 y 75 de la Ley de Educación del Estado de Colima.
 
@@ -927,9 +927,9 @@ En caso de presentarse alguna emergencia en la que se ponga en riesgo la vida de
 
 El Consejo Estatal de Seguridad Integral Escolar, diseñará la política de seguridad integral escolar en el Estado.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 El Consejo Estatal estará integrado por las personas titulares de:
 
@@ -1025,9 +1025,9 @@ IV. Establecer las políticas de seguridad integral escolar en el Estado y exhor
 
 V. Las demás funciones que sean necesarias para el adecuado ejercicio de las facultades señaladas.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La Presidencia Ejecutiva del Consejo Estatal, tendrá las atribuciones siguientes:
 
@@ -1043,9 +1043,9 @@ V. Proponer al Consejo Estatal, los programas específicos de trabajo; así como
 
 VI. Las demás que sean necesarias para el buen funcionamiento del Consejo Estatal.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Corresponde a la Vicepresidencia del Consejo Estatal, las atribuciones siguientes:
 
@@ -1055,9 +1055,9 @@ II. Proponer programas de seguridad integral escolar al Consejo Estatal para apl
 
 III. Las que le correspondan según lo disponga la legislación aplicable, así como las demás que se establezcan por el consejo estatal.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 A la Secretaría Técnica del Consejo Estatal, le corresponden las atribuciones siguientes:
 
@@ -1073,9 +1073,9 @@ III. Las demás facultades que le confieran el Consejo Estatal y las leyes aplic
 
 En cada Municipio se instalará un Consejo Municipal de Seguridad Integral Escolar, que será el encargado de coordinar la instrumentación de las actividades contempladas en los programas diseñados por el Consejo Estatal y aplicarlos en su demarcación territorial.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cada Consejo Municipal de Seguridad Integral Escolar, estará constituido de la forma siguiente:
 
@@ -1121,9 +1121,9 @@ V. Coordinarse permanentemente con los cuerpos de seguridad pública y la comuni
 
 VI. Las demás que deriven de esta Ley y su Reglamento.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 En cada escuela operará un Comité de Seguridad y Protección Civil perteneciente al Consejo Escolar, que será responsable de la elaboración y operación del Programa Interno de Protección Civil, con la guía y respaldo de la Secretaría y de la Unidad Estatal de Protección Civil, que finalmente será esta última quien valide el citado Programa. Las funciones del Comité de Seguridad y Protección Civil serán complementarias y no podrán retrasar la atención inmediata ni la canalización de casos urgentes.
 
@@ -1265,9 +1265,9 @@ IV. Cuando se suscite alguna emergencia relacionada con los Agentes Perturbadore
 
 V. Cualquier otra situación análoga a las anteriores que igualmente ponga en riesgo a la comunidad escolar.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 69.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cualquier persona que se percate de la situación de riesgo deberá notificarlo inmediatamente al personal directivo, personal docente, a la brigada o al Comité de Seguridad y Protección Civil Escolar y, en su caso, obtener la descripción física del sospechoso y las circunstancias de la situación de riesgo.
 
@@ -1379,9 +1379,9 @@ XII. Proferir o incitar a otro, a amenazar o coaccionar a algún integrante de l
 
 XIII. Crear o formar parte de pandillas o cualquier otra agrupación delictiva o contraria a la armonía social.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 76.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Dentro de las obligaciones de los padres, madres de familia o tutores, cuando menos deberán de establecerse las siguientes:
 
@@ -1415,9 +1415,9 @@ IX. Dar seguimiento a los programas de prevención, detección y atención de lo
 
 #### CAPÍTULO I · GENERALIDADES
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 En el Sistema Educativo del Estado está prohibida la violencia, el hostigamiento y el acoso escolar, en cualquiera de sus modalidades, en contra de las niñas, niños, adolescentes, jóvenes y el personal escolar.
 
@@ -1453,9 +1453,9 @@ IV. Se utilicen programas informáticos que sean procesados mediante una computa
 
 #### CAPÍTULO II · DE LAS MODALIDADES DEL ACOSO ESCOLAR
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 El acoso escolar queda prohibido. Puede presentarse contra todas las personas que integran la comunidad escolar en las modalidades siguientes:
 
@@ -1507,9 +1507,9 @@ Cuando lo solicite el padre o tutor de la víctima de acoso o violencia escolar 
 
 #### CAPÍTULO III · DE LAS DISPOSICIONES PARA LA CONVIVENCIA ESCOLAR
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La Secretaría diseñará las disposiciones para la Convivencia Escolar, las cuales tendrán por finalidad prevenir la violencia, el hostigamiento y el acoso escolar, en todas sus modalidades y serán de observancia general en todas las escuelas del Sistema Educativo del Estado.
 
@@ -1517,9 +1517,9 @@ Tales Disposiciones deberán estar contenidas en un documento normativo, el cual
 
 Cada escuela deberá proporcionar una copia impresa de las Disposiciones para la Convivencia Escolar a los padres de familia y a cada profesor al momento de la matrícula.
 
-*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Las Disposiciones no deberán de contravenir ninguna ley o reglamento, estarán armonizadas con los Acuerdos y demás disposiciones administrativas que emita la Secretaría de Educación Pública, serán diseñadas para que sean aplicadas en todos los grados escolares y deberán contener como mínimo, lo siguiente:
 
@@ -1575,9 +1575,9 @@ XIII. Las sanciones aplicables a las escuelas o al personal escolar responsable,
 
 XIV. Información sobre el tipo de servicios de apoyo para víctimas, agresores y terceros afectados.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 84.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La Secretaría diseñará e implementará en cada una de las escuelas de la Entidad, programas de prevención de actos de violencia, acoso, hostigamiento e intimidación dirigidos hacia estudiantes, personal escolar, voluntarios, padres, madres de familia y tutores.
 
@@ -1591,15 +1591,15 @@ Como incentivo al comportamiento respetuoso hacia los demás compañeros de la e
 
 #### CAPÍTULO IV · DE LA CAPACITACIÓN
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 87.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Las escuelas formarán grupos de prevención de acoso, hostigamiento, intimidación escolar y violencia, al igual que grupos de apoyo a víctimas de estas conductas, los cuales estarán conformados por el personal escolar, estudiantes, voluntarios, padres, madres de familia y tutores.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 88.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cada escuela, con el apoyo de la Secretaría y demás autoridades competentes deberá:
 
@@ -1619,9 +1619,9 @@ Los lineamientos serán incluidos en el programa de capacitación del personal e
 
 #### CAPÍTULO V · DEL REGISTRO ESTATAL PARA EL CONTROL DEL ACOSO ESCOLAR
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 90.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Se crea el Registro Estatal para el Control del Acoso Escolar y Violencia, que compilará con detalle las estadísticas de los casos de acoso escolar y violencia que tengan lugar en el Estado y que servirá como base para la elaboración de un informe anual sobre estas problemáticas.
 
@@ -1653,9 +1653,9 @@ Las escuelas deberán presentar un Informe Semestral a la Secretaría, con respe
 
 #### CAPÍTULO VI · DE LA PARTICIPACIÓN SOCIAL Y ACCESO A LA INFORMACIÓN
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 93.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cualquier persona tendrá acceso a la información obtenida a través del Registro Estatal para el Control del Acoso Escolar y Violencia de conformidad con las disposiciones de la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima, garantizando la confidencialidad y seguridad de la información y las personas.
 
@@ -1667,9 +1667,9 @@ La Secretaría garantizará el libre, pleno y permanente acceso a la informació
 
 #### CAPÍTULO I · DE LA DENUNCIA, SU SEGUIMIENTO, REVISIÓN Y DE LOS SERVICIOS DE APOYO
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 94.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Los casos de acoso, hostigamiento, intimidación o violencia podrán ser reportados por el estudiante afectado o por sus padres, madres o tutores o por quien tenga conocimiento de los mismos.
 
@@ -1681,15 +1681,15 @@ El personal escolar que tenga conocimiento de actos de acoso, hostigamiento, int
 
 Las denuncias deberán presentarse por cualquier medio ante la autoridad escolar correspondiente y una vez que estas tengan conocimiento y, en caso de no haberse realizado por escrito, será la autoridad escolar la encargada de llenar el formato con los datos que se requieran para dar seguimiento al reporte.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 96.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 En cada escuela del Estado, se designará un buzón para la recepción de denuncias de acoso, hostigamiento, intimidación o violencia, el cual deberá estar disponible durante toda la jordana escolar.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 97.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 En el área de recepción de la Dirección de la escuela correspondiente, deberán exhibirse los números telefónicos de emergencia del Estado en los cuales se podrán denunciar actos de acoso, hostigamiento, intimidación y violencia, debiendo la autoridad respectiva informar a la Secretaría sobre estos hechos.
 
@@ -1723,9 +1723,9 @@ La información contenida en la denuncia debe ser confidencial y no deberá afec
 
 Una vez presentada la denuncia, se citará a las partes involucradas e interesadas, garantizando su derecho de audiencia, pudiendo el trabajador docente o de la comunidad escolar, autorizar el acompañamiento en la audiencia de su Sindicato correspondiente. Dicho procedimiento deberá detallarse en las Disposiciones para la Convivencia Escolar.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 101.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 El grupo escolar de prevención de acoso, hostigamiento, intimidación y violencia que se conforme en cada plantel educativo, deberá dar seguimiento a todos los incidentes de esta naturaleza suscitados dentro de la institución correspondiente, con la finalidad de que se fortalezcan las tareas de prevención y la solución de los incidentes.
 
@@ -1761,21 +1761,21 @@ La Secretaría analizará permanentemente la información que reciba de cada esc
 
 La Secretaría realizará una evaluación anual a cada una de las escuelas.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 107.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La calidad de convivencia escolar se medirá según el cumplimiento de las obligaciones previstas en el presente ordenamiento y tomará en cuenta las denuncias debidamente demostradas que se hayan recibido en la Secretaría, su seguimiento y los logros obtenidos por la escuela en esta materia.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 108.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La Secretaría deberá publicar anualmente en el mes de octubre, las estadísticas relativas al acoso escolar y violencia registradas en las escuelas de la Entidad, las medidas emprendidas para su tratamiento y los resultados obtenidos.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 109.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cuando existan cambios en las disposiciones, la Secretaría deberá notificarlos de manera inmediata a las escuelas, las cuales deberán informarlos a la brevedad a su Consejo Escolar y a la brigada.
 
@@ -1789,9 +1789,9 @@ II. Adoptar planes de capacitación de profesores en la identificación, prevenc
 
 III. Producir videos didácticos de sensibilización del problema de violencia y acoso escolar, con utilización de casos reales que permitan la discusión sobre los mismos entre los estudiantes. Dicho material deberá ser distribuido entre las escuelas.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 111.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Las escuelas ofrecerán servicios de apoyo psicológico a aquellos estudiantes y personal escolar que lo soliciten o requieran a consecuencia de ser víctimas de acoso escolar o violencia. La Secretaría suscribirá con las instituciones que presten dichos servicios, los acuerdos de coordinación necesarios para el mejor cumplimiento de esta función.
 
@@ -1907,9 +1907,9 @@ II. La reincidencia en el incumplimiento de obligaciones.
 
 La Secretaría será la responsable de aplicar, previa investigación de la Comisión Mixta integrada por la Secretaría y el Sindicato Nacional de Trabajadores de la Educación, y bajo debido proceso, la sanción correspondiente.
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 117.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Cuando la gravedad de la conducta de violencia, maltrato o acoso escolar pudiera constituir un hecho con consecuencias penales, las autoridades escolares deberán proceder conforme a los protocolos aplicables, dando parte a la autoridad competente.
 
@@ -1929,9 +1929,9 @@ Las sanciones administrativas previstas en el presente capítulo se impondrán a
 
 #### CAPÍTULO I · DE LA OBSERVANCIA DE ESTA LEY
 
-*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 121.
+
+*REFORMADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 La omisión en la aplicación de las disposiciones a que se refiere el capítulo anterior, se sancionará de acuerdo a la Ley General de Responsabilidades Administrativas.
 
@@ -1941,9 +1941,9 @@ La omisión en la aplicación de las disposiciones a que se refiere el capítulo
 
 Contra las resoluciones emitidas por la autoridad, dictadas con fundamento en las disposiciones de esta Ley y de los Reglamentos que de éstas se deriven, podrán interponerse los medios de defensa previstos por la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios.
 
-*ADICIONADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
-
 ###### ARTÍCULO 123.
+
+*ADICIONADA DECRETO 368, P.O. 103, SUPL. 4, 10 OCTUBRE 2026*
 
 Las disposiciones relativas a la prevención, detección, atención, notificación, canalización, seguimiento y medidas de no repetición de casos de acoso escolar, maltrato y violencia sexual se aplicarán conforme a los protocolos específicos emitidos por la autoridad educativa competente.
 

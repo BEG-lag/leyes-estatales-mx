@@ -51,9 +51,9 @@ La autorización para oír y recibir notificaciones hecha a favor de un licencia
 
 Las acciones sobre honorarios profesionales deberán plantearse por los interesados ante el juez competente, en la vía civil, según corresponda.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Para los efectos de aplicación de esta ley, por UMA deberá entenderse el equivalente al valor diario de la Unidad de Medida y Actualización calculada en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -73,17 +73,17 @@ Si varias personas encomiendan un negocio, todas ellas serán solidariamente res
 
 #### Capítulo II · De la consultoría jurídica
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 La consulta jurídica es la pregunta o propuesta que se hace a un licenciado en derecho o abogado respecto de algún asunto pidiéndole su orientación, consejo u opinión profesional. Se cobrará dependiendo la importancia técnica y económica del asunto de 6 a 12 veces la UMA.
 
 Por cada consulta entregada por escrito, según la importancia del asunto, las dificultades técnicas del negocio y extensión de éste, podrá cobrarse un 30% adicional del costo que resulte de la cantidad estipulada según las tarifas del párrafo anterior.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Por la vista, lectura o examen de los demás documentos de expedientes para instruirse en el asunto, sólo para emitir opinión, se podrá cobrar de cuatro a cinco veces la UMA.
 
@@ -275,15 +275,15 @@ Cuando se patrocine respecto a asuntos relativos a la pequeña propiedad, se cob
 
 En los juicios de amparo en los que se patrocine al quejoso o al tercero perjudicado, se podrá cobrar con base en los capítulos III y IV de este ordenamiento.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 En los casos en que no sea posible cuantificar el negocio, o que éste no pueda estimarse pecuniariamente, se podrá cobrar de cuarenta a trescientas veces la UMA, atendiendo a la importancia del asunto, al trabajo requerido y a las posibilidades económicas del que recibe los servicios.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Tratándose de amparos laborales y agrarios, sean de cuantía determinada o indeterminada, los honorarios no podrán exceder de ciento cincuenta veces la UMA.
 

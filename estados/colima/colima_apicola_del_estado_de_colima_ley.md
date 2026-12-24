@@ -555,9 +555,9 @@ Las faltas se castigarán según su gravedad, con multas de diez a quinientas un
 
 Se sancionará con amonestación, el incumplimiento de los artículos 9 fracciones II, VI, VII, VIII, IX, y 50 de esta Ley.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
 
 Se sancionará con multa de diez a quinientas unidades de medida y actualización, al momento de cometer la infracción, a quienes:
 
@@ -575,9 +575,9 @@ V. Incumplan los artículos 9 fracción Xlll, 10, 13, 15, 17, 26, 30 y 49 de est
 
 VI. Incumplan las observaciones para la conservación de la flora natural que dicte la Secretaría de Desarrollo Urbano del Gobierno del Estado.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016*
 
 Se impondrá multa por el equivalente de diez a mil unidades de medida y actualización, independientemente de la responsabilidad penal en que pudieran incurrir, a quienes:
 

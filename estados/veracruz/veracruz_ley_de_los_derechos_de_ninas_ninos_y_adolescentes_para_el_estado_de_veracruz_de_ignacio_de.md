@@ -233,9 +233,9 @@ XVI. Mínima intervención cuando intervienen en procedimientos judiciales como 
 
 XVII. No revictimización cuando intervienen en procedimientos judiciales como víctimas o testigos.
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 Las autoridades estatales y municipales, así como los organismos autónomos del Estado, en el ámbito de sus respectivas competencias, impulsarán con perspectiva de la infancia y adolescencia, la cultura de respeto, promoción y protección de derechos de niñas, niños y adolescentes, basada en los principios rectores de esta Ley.
 
@@ -243,21 +243,21 @@ Las autoridades estatales y municipales, así como los organismos autónomos del
 
 A falta de disposición expresa en la Constitución Federal, la Constitución Local, los tratados internacionales, la Ley General, esta Ley o en las demás disposiciones aplicables, se estará a los principios generales que deriven de dichos ordenamientos y a falta de éstos, a los principios generales del derecho, privilegiando en todo momento los principios rectores de esta Ley.
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 En la aplicación de la presente Ley se tomarán en cuenta las condiciones particulares, los contextos de vida y las características de desarrollo de niñas, niños y adolescentes en los diferentes grupos de población, así como de las comunidades indígenas, a fin de proteger el ejercicio igualitario de todos sus derechos.
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 Es deber de la familia, de la comunidad a la que pertenecen, del Estado y, en general, de todos los integrantes de la sociedad, el respeto y el auxilio para la protección de derechos de niñas, niños y adolescentes y garantizarles un nivel adecuado de vida, así como exigir el cumplimiento de los principios y derechos reconocidos en la presente Ley a niñas, niños y adolescentes. Al efecto, la familia recibirá asistencia, capacitación, educación, asesoría y acompañamiento con perspectiva de la infancia y adolescencia en la tarea de procurar el desarrollo integral de la niñez, mediante acciones institucionales por parte de las autoridades estatales, municipales y organismos autónomos.
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 Es obligación de toda persona que tenga conocimiento de casos de niñas, niños y adolescentes que sufran o hayan sufrido, en cualquier forma, violación de sus derechos, hacerlo del conocimiento inmediato de las autoridades competentes, a efecto de que se lleve a cabo la investigación correspondiente con perspectiva de la infancia y adolescencia, bajo el principio de debida diligencia y con el uso de servicios especializados y, en su caso, instrumentar las medidas cautelares, de protección y de restitución integrales procedentes en términos de las disposiciones aplicables.
 
@@ -513,9 +513,9 @@ Las autoridades competentes en materia de desarrollo integral de la familia e in
 
 #### CAPÍTULO V · Del Derecho a la Igualdad Sustantiva
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 33.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 Niñas, niños y adolescentes tienen derecho a que el Estado adopte las medidas necesarias para el goce y ejercicio pleno, irrestricto, integral, cotidiano y en todos los ámbitos de la vida, de los derechos humanos y libertades fundamentales universalmente reconocidos a la persona, sin distinción alguna, recibiendo en todo momento, bajo el principio de igualdad, un trato incluyente, y libre de toda forma de discriminación.
 
@@ -541,9 +541,9 @@ VI. Establecer mecanismos institucionales orientados hacia el cumplimiento de la
 
 VII. Desarrollar campañas permanentes de sensibilización de los derechos de las niñas y las adolescentes.
 
-*REFORMADO, G.O. 9 DE JULIO DE 2020*
-
 ###### Artículo 34.
+
+*REFORMADO, G.O. 9 DE JULIO DE 2020*
 
 Las normas aplicables a niñas, niños y adolescentes deberán estar dirigidas a visibilizar, promover, respetar, proteger y garantizar, en todo momento, sus derechos en aras de alcanzar la igualdad sustantiva entre ellos; y, en general de niñas, niños y adolescentes con toda la sociedad.
 
@@ -591,9 +591,9 @@ Quienes ejerzan la patria potestad, tutela o guarda y custodia deberán, dentro 
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, coadyuvarán a dichos fines, mediante la adopción de las medidas apropiadas.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2024*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2024*
 
 La edad mínima para contraer matrimonio es de dieciocho años.
 
@@ -609,9 +609,9 @@ Niñas, niños y adolescentes tienen derecho a vivir una vida libre de toda form
 
 Ante cualquier caso de violencia vicaria, el gobierno estatal y los gobiernos municipales, la Fiscalía General del Estado, así como las autoridades jurisdiccionales, en el ámbito de sus respectivas atribuciones, gratuitamente y con el apoyo de especialistas, deberán proporcionar atención y tratamiento psicológico a las víctimas directas e indirectas, en aras de consolidar un vínculo familiar entre hijas e hijos con la madre o tutora, vínculos materno filiales y reparar el daño que se les haya causado.
 
-*ADICIONADO, G.O. 30 DE MARZO DE 2016*
-
 ###### Artículo 40 Bis.
+
+*ADICIONADO, G.O. 30 DE MARZO DE 2016*
 
 Queda prohibida la asistencia y entrada de menores de edad a las corridas de toros, procurando la seguridad de aquéllos y sus valores humanos, garantizando así el acceso a una vida libre de violencia, correspondiendo la observancia y acatamiento de este precepto al Sistema Estatal de Protección Integral al que se refiere la presente Ley.
 
@@ -1095,9 +1095,9 @@ El Sistema de Responsabilidad Juvenil para el Estado de Veracruz determinará lo
 
 El Sistema a que se refiere el párrafo anterior deberá garantizar los derechos fundamentales que reconoce la Constitución Federal para todo individuo, así como aquellos derechos específicos que por su condición de personas en desarrollo les han sido reconocidos.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 76 Bis.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Se contará con un Registro Estatal de Menores, mismo que será de carácter permanente y de interés público. Mismo que se regirá bajo los siguientes parámetros:
 
@@ -1911,9 +1911,9 @@ En las sesiones del Sistema Municipal de Protección Integral participarán de f
 
 Los Sistemas Municipales propiciarán espacios de consulta, participación y expresión libre, a niñas, niños y adolescentes, respecto del ejercicio de sus derechos, cuyo resultado, en su caso, será la base para el diseño y ejecución de sus políticas públicas y acciones en favor de la niñez.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 La coordinación operativa del Sistema Municipal de Protección Integral recaerá en el área administrativa que determine cada Ayuntamiento, conforme a su organización interior, con funciones de Secretaría Ejecutiva, la cual deberá contar con personal capacitado de manera sistémica y continua para el ejercicio integral de sus atribuciones, y garantizar la participación de los sectores social y privado, así como de niñas, niños y adolescentes.
 
@@ -2051,15 +2051,15 @@ Por su parte, los Ayuntamientos en el ámbito de su competencia, en forma conjun
 
 Los Programas Estatal y Municipales tendrán como base los respectivos diagnósticos, que realizarán las Secretarías Ejecutivas de los Sistemas Estatal y Municipales, en el ámbito de sus respectivas competencias, sobre la situación del cumplimiento y observancia de los derechos de niñas, niños y adolescentes señalados en el Titulo Segundo de esta Ley, mediante un proceso participativo e incluyente que recabe la información, propuestas y opinión de las autoridades estatales y municipales, respectivamente, de los sectores privado y social involucrados en la materia de la presente Ley, así como de niñas, niños y adolescentes, y que además orienten en la cuantificación y detección de los factores que incidan o tengan por objeto menoscabar, anular o vulnerar el reconocimiento, goce o ejercicio pleno de sus derechos, y donde se ponga especial énfasis en aquellos casos de violencia, maltrato físico o psicológico y situaciones de mayor riesgo o vulnerabilidad que requieren atención urgente.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 126.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Los Programas Estatal y Municipales preverán acciones de mediano y largo alcance, así como políticas, objetivos, estrategias y líneas de acción prioritarias en materia de ejercicio, respeto, promoción y protección integral de niñas, niños y adolescentes.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 127.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Los Programas Estatal y Municipales deberán incluir mecanismos transparentes que permitan su evaluación y seguimiento, así como de participación ciudadana y deberán ser publicados en la Gaceta Oficial del Estado.
 
@@ -2105,9 +2105,9 @@ II. Respecto de profesionales en trabajo social, psicología o cualquiera otra d
 
 III. Las demás contravenciones a lo dispuesto en esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 131.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 A quienes incurran en las infracciones previstas en el artículo anterior, se les impondrá multa del valor diario de ciento cincuenta hasta mil quinientas Unidades de Medida y Actualización vigente al momento de realizarse la conducta sancionada.
 

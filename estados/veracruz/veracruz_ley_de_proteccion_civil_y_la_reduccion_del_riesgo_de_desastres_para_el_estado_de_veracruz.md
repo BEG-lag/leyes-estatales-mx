@@ -35,9 +35,9 @@ IV. Establecer los principios, normas y criterios a que se sujetarán los progra
 
 Los Poderes Legislativo y Judicial, los Órganos Autónomos, las dependencias y entidades de las administraciones públicas estatal y municipales, así como cualquier persona que resida o transite en la Entidad, deberán coadyuvar, participar, auxiliar y cooperar de manera coordinada con las autoridades competentes en materia de protección civil. Para el cumplimiento de lo dispuesto en el párrafo anterior, la Secretaría, a través del Sistema Estatal, establecerá vínculos de coordinación con las dependencias y entidades del sector público y realizará campañas de difusión de la Ley, informativas y de orientación, y pondrá a disposición de la ciudadanía los medios de comunicación expedita que sean necesarios para el reporte de emergencias y situaciones de riesgo.
 
-*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 22 DE FEBRERO DE 2018*
 
 El Gobernador del Estado, en la iniciativa de Ley de Ingresos y en el Proyecto de Presupuesto de Egresos, incluirá lo concerniente a la protección civil y la reducción del riesgo de desastres; así mismo podrá considerar una partida específica que garantice, en el marco del Sistema Estatal de Protección Civil, la mejor operatividad de los Cuerpos de Bomberos. Será responsabilidad de cada presidente municipal incluir en el respectivo Proyecto de Presupuesto de Egresos los recursos destinados a estos propósitos.
 
@@ -445,15 +445,15 @@ III. Un Secretario Técnico, que será el Titular de la Dirección General de Ad
 
 IV. Los integrantes del Consejo Estatal que, en razón de sus competencias, deban participar en la atención de la emergencia.
 
-*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
 
 El Comité Estatal de Desastres es un organismo técnico del Consejo Estatal facultado para la gestión, atención, operación, seguimiento y evaluación de los daños desencadenados por fenómenos perturbadores en el Estado.
 
-*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 28 Ter.
+
+*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
 
 Compete al Comité Estatal de Desastres:
 
@@ -467,9 +467,9 @@ Cada uno de los integrantes del Comité deberá rendir un Reporte de Evaluación
 
 La persona titular de la Secretaría Ejecutiva del Comité Estatal integrará el informe final de las acciones que, en materia de protección civil se efectuaron, ante los riesgos y efectos desencadenados por fenómenos perturbadores en el Estado.
 
-*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 28 Quater.
+
+*ADICIONADO, G.O. 15 DE OCTUBRE DE 2025*
 
 El Comité Estatal de Desastres estará integrado por: I. Una Presidencia, que recaerá en la persona Titular de la Secretaría, quien podrá ser sustituida por la persona servidora pública que designe;
 
@@ -479,9 +479,9 @@ III. Los Integrantes del Consejo Estatal, que, en razón de sus competencias, de
 
 #### CAPÍTULO IV · De la Secretaría
 
-*REFORMADO, PRIMER PÁRRAFO; 15 DE AGOSTO DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, PRIMER PÁRRAFO; 15 DE AGOSTO DE 2017*
 
 La Secretaría tendrá a su cargo la organización y operación del Sistema Estatal, en su caso lo coordinará por instrucciones del Gobernador del Estado y garantizará su correcto funcionamiento.
 
@@ -921,9 +921,9 @@ Todos los inmuebles a que hace referencia el artículo anterior deberán contar 
 
 La señalización de protección civil, a que se refiere el párrafo anterior, deberá incluir placas en el sistema Braille para las personas con discapacidad visual o ceguera, conforme a las Normas Oficiales y Tratados Internacionales aplicables.
 
-*ADICIONADO, G.O. 28 DE FEBRERO DE 2020*
-
 ###### Artículo 63 Bis.
+
+*ADICIONADO, G.O. 28 DE FEBRERO DE 2020*
 
 La señalización vertical en el artículo anterior permitirá una zona de barrido ergonómico al alcance de la mano, deberá colocarse a una altura de entre 110 y 130 centímetros del piso base. La dimensión de la placa será en función de la información que contenga y máximo de 30 centímetros de ancho. Ésta se ubicará a una distancia máxima de 20 centímetros del vano de la puerta, del lado de la manija o botones, en su caso.
 
@@ -1277,25 +1277,25 @@ En el Reglamento de esta Ley se precisará la clasificación de las empresas y a
 
 Para la autorización de nuevos asentamientos humanos, la autoridad responsable deberá solicitar a la Secretaría el dictamen de riesgo por uso del suelo, sin perjuicio de lo que establece la Ley de Desarrollo Urbano, Ordenamiento Territorial y Vivienda para el Estado.
 
-*ADICIONDADO, G.O. 14 DE AGOSTO DE 2019*
-
 #### CAPÍTULO III · Salvamento y Rescate Acuático
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2019*
+*ADICIONDADO, G.O. 14 DE AGOSTO DE 2019*
 
 ###### Artículo 88 Bis.
 
-La Secretaría y los Ayuntamientos, conforme a sus atribuciones, son las instancias facultadas para prevenir, mantener y preservar el orden, la seguridad, el salvamento y el rescate, en su caso, de las personas que utilicen los cuerpos de agua, naturales y artificiales, dentro de la Entidad, sin menoscabo de la competencia federal en otros ámbitos.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2019*
+
+La Secretaría y los Ayuntamientos, conforme a sus atribuciones, son las instancias facultadas para prevenir, mantener y preservar el orden, la seguridad, el salvamento y el rescate, en su caso, de las personas que utilicen los cuerpos de agua, naturales y artificiales, dentro de la Entidad, sin menoscabo de la competencia federal en otros ámbitos.
 
 ###### Artículo 88 Ter.
 
-Los sujetos obligados que cuenten en sus instalaciones con cuerpos de agua artificiales y/o tengan acceso a cuerpos de agua naturales, deberán cumplir con las especificaciones contenidas en los Lineamientos para la Atención y Rescate Acuático emitidos por la Secretaría.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2019*
 
+Los sujetos obligados que cuenten en sus instalaciones con cuerpos de agua artificiales y/o tengan acceso a cuerpos de agua naturales, deberán cumplir con las especificaciones contenidas en los Lineamientos para la Atención y Rescate Acuático emitidos por la Secretaría.
+
 ###### Artículo 88 Quáter.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2019*
 
 La acreditación para realizar la función de guardavidas será expedida por la Secretaría en los términos previstos por los Lineamientos citados en el artículo que antecede.
 
@@ -1327,9 +1327,9 @@ El ingreso, formación, permanencia, promoción, evaluación y todos aquellos as
 
 Los integrantes del Sistema Estatal tienen derecho a recibir capacitación, entrenamiento y actualización, y están obligados a cumplir con los requisitos que para estos efectos les sean solicitados por la Secretaría, conforme al Reglamento de la Ley y a las disposiciones aplicables.
 
-*REFORMADO, G.O. 15 DE AGOSTO DE 2017*
-
 ###### Artículo 92.
+
+*REFORMADO, G.O. 15 DE AGOSTO DE 2017*
 
 Para ser titular de una Unidad Municipal deberá contarse preferentemente con una experiencia y capacitación en materia de protección civil, formación técnica o profesional en
 
@@ -1347,31 +1347,31 @@ La Secretaría podrá llevar a cabo las acciones de capacitación, enseñanza, p
 
 Del Acuerdo que Determina una Situación Estatal de Desastres u Otros Siniestros, y de las Declaratorias de Emergencia y Desastre
 
-*REFORMADO, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 94.
+
+*REFORMADO, G.O. 15 DE OCTUBRE DE 2025*
 
 En caso de emergencia, desastre u otros siniestros, o ante la inminencia de que ocurra alguno, la persona Titular del Poder Ejecutivo del Estado, o la persona Titular de la Secretaría, por instrucción delegada de aquella, podrá emitir el Acuerdo que Determina una Situación Estatal de Desastres u Otros Siniestros, según corresponda, en términos de esta ley, publicándose en la Gaceta Oficial, Órgano del Gobierno del Estado; así también, podrá solicitarse al Gobierno Federal, la Declaratoria de Emergencia o Declaratoria de Desastre para el Estado, según corresponda, conforme a lo establecido en la Ley General de Protección Civil.
 
-*REFORMADO, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 95.
+
+*REFORMADO, G.O. 15 DE OCTUBRE DE 2025*
 
 En caso de que la capacidad operativa y presupuestal de uno o más municipios se vea rebasada y luego de recibir la información a la que se refiere el artículo 45 de esta Ley, es responsabilidad de la Secretaría disponer de las medidas preventivas, de respuesta y de recuperación necesarias ante la inminencia, alta probabilidad o presencia de un desastre u otros siniestros, para brindar el apoyo que se requiera o, en su caso, proponer a la persona Titular del Poder Ejecutivo del Estado, su inclusión en el Acuerdo que Determina una Situación Estatal de Desastres u otros Siniestros, para efectos de poder acceder de forma inmediata a recursos del instrumento financiero de atención de desastres; lo anterior, con independencia de poder solicitar al Gobierno Federal la Declaratoria de Emergencia o Declaratoria de Desastre, según corresponda, bajo disposición de la Ley General de Protección Civil.
 
 #### CAPÍTULO II · De la Transferencia del Riesgo
 
-*REFORMADA, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 96.
+
+*REFORMADA, G.O. 15 DE OCTUBRE DE 2025*
 
 Corresponde a la persona Titular del Poder Ejecutivo del Estado promover, ante la eventualidad de desastre u otros siniestros, la realización de mecanismos o acciones dirigidas a una estrategia integral de transferencia de riesgos, a través de la identificación de la infraestructura por asegurar, entre otros, el análisis de los riesgos, las medidas para su reducción y la definición de los esquemas de retención y aseguramiento, y así proteger las finanzas públicas ante una emergencia o desastre.
 
 Para el cumplimiento de lo dispuesto en el párrafo anterior, las dependencias y entidades estatales responsables del sector deberán identificar el conjunto de obras y bienes públicos que formarán parte del Inventario Estatal de Infraestructura para su aseguramiento. Dicho inventario se integrará con base en los lineamientos que emita la Secretaría de Finanzas y Planeación del Estado.
 
-*REFORMADA, G.O. 15 DE OCTUBRE DE 2025*
-
 ###### Artículo 97.
+
+*REFORMADA, G.O. 15 DE OCTUBRE DE 2025*
 
 Es responsabilidad del Gobierno del Estado, conforme a su disponibilidad presupuestaria, financiar estrategias, herramientas y demás instrumentos de administración y transferencias de riesgos, que permitan cubrir daños causados por un desastre u otros siniestros, que puedan afectar los bienes y servicios fundamentales del Estado.
 
@@ -1451,9 +1451,9 @@ Para la imposición de sanciones, se deberá atender a la gravedad de la infracc
 
 La imposición de sanciones se hará independientemente de la obligación del infractor de corregir las irregularidades que la hubieren motivado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 106.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 Se considera como delito grave y se sancionará con prisión de tres a diez años y multa del valor diario de mil a cinco mil Unidades de Medida y Actualización vigente a quien:
 

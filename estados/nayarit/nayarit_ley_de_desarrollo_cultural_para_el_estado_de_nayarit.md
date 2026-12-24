@@ -44,23 +44,23 @@ VIII. Organizar y fomentar la participación ciudadana en la formulación de la 
 
 IX. Apoyar el desarrollo y profesionalización de los productores y promotores culturales en el Estado.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 La ejecución de esta ley corresponde al titular del Poder Ejecutivo del Estado y a los Ayuntamientos, los que ejercerán sus atribuciones de manera concurrente en el ámbito de sus respectivas competencias. En el caso de las que correspondan al titular del Poder Ejecutivo, se harán a través del CECAN.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Para los efectos de la presente ley se entenderá por CECAN al Consejo Estatal para la Cultura y las Artes de Nayarit.
 
 #### Capítulo II · Derechos Culturales
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Corresponde al titular del Poder Ejecutivo del Estado a través del CECAN, establecer las garantías para asegurar el derecho de acceso a la cultura, a los bienes y servicios culturales, así como hacer efectivos los derechos culturales a todos los habitantes del Estado de Nayarit.
 
@@ -116,9 +116,9 @@ Queda prohibida toda discriminación cultural motivada por origen étnico o naci
 
 Se confirma la coexistencia de las etnias y grupos que conforman la cultura nayarita: coras, huicholes, mexicaneros, tepehuanos, mestizos y otros grupos minoritarios que cohabitan el territorio estatal; cada uno con características culturales específicas.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El titular del Poder Ejecutivo del Estado a través del CECAN, en colaboración con los Ayuntamientos, emprenderán acciones para el desarrollo cultural, tomando en consideración las que propongan las comunidades, individuos, gestores y promotores culturales, mismas que se instrumentarán atendiendo a la diversidad y propiciarán el respetuoso intercambio cultural buscando desarrollar relaciones de convivencia interculturales.
 
@@ -136,15 +136,15 @@ Deberá difundirse la valoración y el fortalecimiento de la identidad cultural,
 
 La cultura, en sus expresiones diversas, materiales e inmateriales, sustenta la identidad de los individuos y de sus comunidades, conformando con ello la memoria cultural.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN promoverá entre las instituciones, organismos públicos privados e investigadores, los trabajos que aborden temas relacionados con el pluralismo lingüístico, las nuevas identidades y los productos culturales que de ellas emanen.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN llevará a cabo todo tipo de acciones que propicien el intercambio cultural entre los habitantes del Estado y los nayaritas radicados fuera de él y en el extranjero, con la finalidad de estimular y fortalecer los lazos de identidad cultural.
 
@@ -182,17 +182,17 @@ IV. Zonas naturales protegidas como manglares, humedales, entre otros.
 
 Es infraestructura cultural el espacio físico, bienes inmuebles, equipamientos técnicos y servicios que son puntos de enlace, transformaciones y distribución de productos y servicios culturales que favorecen el intercambio simbólico de un grupo social, donde los individuos se encuentran para difundir conocimiento, representar, interactuar o intercambiar ideas, prácticas culturales y artísticas, como: teatros, auditorios, cines, escuelas de formación artística, museos, casas de cultura, casas de barrio, centros y organismos culturales, o cualquier otro lugar, dedicado a la promoción, formación o difusión, que otorguen servicios culturales a la población; de igual manera se consideran los espacios públicos, como plazas, calles, parques, jardines, templos o cualquiera otro lugar que sirva para detonar procesos de desarrollo cultural.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN incentivará la creación de espacios públicos culturales, con la finalidad de propiciar la reconfiguración del tejido social.
 
 #### Capítulo II · Documentación Cultural
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
 
 El titular del Poder Ejecutivo del Estado, por conducto del CECAN, realizará el registro de mecanismos hemerográficos, audiovisuales y documentales de la memoria histórica y cultural del estado, comprendiendo lo arqueológico, artístico, histórico, político y religioso, mismo que será permanentemente actualizado y deberá incluir:
 
@@ -212,15 +212,15 @@ En cada Ayuntamiento se contará con un Cronista, que deberá estar inscrito en 
 
 #### Capítulo I · Investigación Cultural
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El titular del Poder Ejecutivo del Estado a través del CECAN, establecerá las acciones que permitan el desarrollo de estudios e investigaciones en la materia, utilizando las nuevas técnicas y tecnologías, así como los recursos bibliográficos de los que se dispone.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN impulsará la investigación de toda manifestación cultural popular que tenga relevancia en los usos y costumbres o importancia para el desarrollo cultural del Estado, tendiente a incrementar el acervo cultural en todas sus áreas.
 
@@ -228,23 +228,23 @@ El CECAN impulsará la investigación de toda manifestación cultural popular qu
 
 La investigación relacionada con el patrimonio inmaterial, que por su naturaleza es susceptible al cambio o perdida, deberá contará con el apoyo de políticas públicas que propicie su salvaguarda.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Corresponde al Titular del Ejecutivo del Estado a través del CECAN, establecer las relaciones de colaboración necesarias con las diferentes universidades, centros e institutos de investigación y documentación estatales, nacionales e internacionales a fin de garantizar el alcance de los objetivos que se plasman en la presente ley.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Para el cumplimiento de los fines de esta Ley y para la formación de investigadores en la cultura del estado, el CECAN podrá contar con un Centro de Investigaciones Culturales donde se vincule a las instituciones educativas de nivel medio superior y superior de la Entidad.
 
 #### Capítulo II · Productor Cultural
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Para los efectos de esta Ley, se considera productor cultural a toda persona o grupo de personas dedicadas a elaborar productos que recrean su identidad y entorno cultural, contribuyendo a conformar el patrimonio material e inmaterial del Estado. Para acreditar dicha condición, el productor deberá estar inscrito ante el CECAN.
 
@@ -294,27 +294,27 @@ XX. Promotores culturales, y
 
 XXI. Toda aquella persona o grupo de personas que contribuyan en la producción, rescate y difusión de tradiciones y actividades culturales que fortalezcan la identidad cultural del Estado.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN llevará el registro de productores culturales, a fin de dar atención especial a cada una de las áreas.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN gestionará los apoyos necesarios ante las instancias de los gobiernos federal y municipales, para establecer un programa de estímulos a los productores culturales, para lo cual se contará con el Reglamento correspondiente.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN en coordinación con las instancias correspondientes, dará apoyo para la organización de los productores culturales, brindándoles asistencia técnica, capacitación y búsqueda de estrategias para el establecimiento de relaciones comerciales eficaces de sus productos.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El Estado y los municipios, a través del CECAN, convocarán para que dentro de los festivales se otorguen estímulos y reconocimientos a productores culturales.
 
@@ -324,9 +324,9 @@ El Estado y los municipios, a través del CECAN, convocarán para que dentro de 
 
 La presente ley reconoce el valor cultural de los productos culturales, que son el resultado de la actividad artesanal, artística e intelectual.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Cuando se trate de la comercialización de bienes o servicios culturales que produzcan, presten o distribuyan las entidades públicas o privadas, el CECAN gestionará, ante las instancias o empresas correspondientes, mediante convenios, que se fijen los precios y cuotas de recuperación, los que como mínimo sean suficientes para cubrir los costos del material utilizado
 
@@ -340,9 +340,9 @@ La presente ley garantizará favorecer el acceso a todos los ciudadanos a los bi
 
 Se considera difusión cultural a las acciones de las instituciones públicas, privadas o independientes, tendientes a dar a conocer a los diversos sectores de la población, los productos y productores culturales, así como las distintas manifestaciones culturales.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN en coordinación con las autoridades federales y municipales, así como con las asociaciones civiles, realizará campañas permanentes de formación, difusión del conocimiento, respeto, conservación y enriquecimiento del patrimonio cultural de Nayarit.
 
@@ -384,15 +384,15 @@ XIII. Muestras, foros y encuentros de artes escénicas, musicales y cinematográ
 
 XIV. Todas aquellas actividades que contribuyan al fomento de la cultura.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Los municipios en coordinación con el CECAN, formularán un calendario oficial de eventos culturales de carácter permanente.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN promoverá la participación de organizaciones de la sociedad civil, independientes y organismos privados, en la realización de eventos culturales, en la que se incluya la participación de productores culturales del Estado.
 
@@ -416,15 +416,15 @@ Se reconoce como empresa cultural el turismo dedicado a la promoción y difusió
 
 #### Capítulo VII · Capacitación Cultural
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN promoverá acciones de capacitación constante y permanente para los productores culturales de las diferentes disciplinas para acrecentar sus conocimientos y habilidades.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN en coordinación con la Secretaría del Trabajo de Gobierno del Estado, realizará programas de capacitación cultural en el sector laboral, procurando el desarrollo de las capacidades artísticas de los trabajadores.
 
@@ -434,37 +434,37 @@ El CECAN en coordinación con la Secretaría del Trabajo de Gobierno del Estado,
 
 Son agentes culturales las personas de reconocido compromiso con la cultura que participan en la documentación, investigación, promoción, difusión o implementación de programas de intervención cultural.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN implementará los mecanismos que impulsen la participación de los agentes culturales en la elaboración de diagnósticos y la formulación de proyectos culturales, así como la evaluación y revisión permanente de las políticas, los instrumentos y las acciones que favorezcan el desarrollo cultural, sus resultados y su impacto en la población.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2013*
-
 ### Título Cuarto · Del Consejo Estatal para la Cultura y las Artes de Nayarit
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2013*
 
 ###### Artículo 56.
 
-El CECAN promoverá la corresponsabilidad de los promotores y gestores culturales, así como de las asociaciones y consejos ciudadanos, en la ejecución de los programas y acciones que incidan en el desarrollo cultural del Estado y sus municipios.
-
 *REFORMADO, P.O. 23 DE MARZO DE 2013*
+
+El CECAN promoverá la corresponsabilidad de los promotores y gestores culturales, así como de las asociaciones y consejos ciudadanos, en la ejecución de los programas y acciones que incidan en el desarrollo cultural del Estado y sus municipios.
 
 ###### Artículo 57.
 
-El CECAN será el organismo encargado de diseñar y normar las políticas, programas y acciones previstas en la presente ley.
-
 *REFORMADO, P.O. 23 DE MARZO DE 2013*
+
+El CECAN será el organismo encargado de diseñar y normar las políticas, programas y acciones previstas en la presente ley.
 
 ###### Artículo 58.
 
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
+
 El CECAN podrá acordar o convenir con la Federación, las demás Entidades Federativas y el Distrito Federal, el establecimiento de acciones específicas que permitan incrementar la participación de los órganos de apoyo e impulsar una mayor participación de la sociedad civil en el ámbito cultural.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN tendrá las siguientes atribuciones:
 
@@ -592,27 +592,27 @@ IV. Fijar acciones que permitan hacer crecer las industrias culturales, de confo
 
 Corresponde a las autoridades estatales y municipales que se vincules con el objeto de la presente ley, preservar, promover y difundir la cultura dentro y fuera del Estado.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Para efectos del artículo anterior, el CECAN suscribirá los acuerdos o convenios necesarios que definan las líneas de coordinación con el Consejo Nacional para la Cultura y las Artes, el Instituto Nacional de Bellas Artes y Literatura, con el Instituto Nacional de Antropología e Historia, con organismos, dependencias y entidades federales y estatales, así como de organismos internacionales, y la sociedad civil, a través de asociaciones, comités de acción ciudadana, y con particulares, todos como órganos de apoyo, para impulsar el Programa de Desarrollo Cultural en el Estado.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN incorporará a cronistas, gestores y promotores culturales en el diseño, implementación, ejecución y evaluación de programas y proyectos de intervención cultural, y colaborará de manera activa con las instituciones académicas, universidades y centros culturales a fin de incluirlos en los programas de desarrollo cultural.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Cuando el CECAN analice cuestiones culturales que por su relevancia requieran opiniones especializadas, podrá solicitar a través de su representante la opinión de las instituciones académicas de carácter público o privado, estatales, nacionales o internacionales.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN deberá estimular la participación de nuevas expresiones sociales que generen y difundan la creación cultural del Estado, propiciando los mecanismos adecuados que faciliten el acceso de la comunidad en las tareas y discusiones en materia del fomento y desarrollo cultural.
 
@@ -622,9 +622,9 @@ Los sectores público, y privado, en el ejercicio de sus respectivas funciones e
 
 #### Capítulo II · La Participación Social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
 
 Se considera indispensable la participación social para el fomento y desarrollo cultural, la cual se manifiesta a partir de la opinión, discusión, proposición, creación, organización y vinculación de las actividades culturales por parte de los habitantes del Estado, por lo que el CECAN establecerá relaciones de colaboración con:
 
@@ -642,9 +642,9 @@ VI. Juntas de protección y conservación del patrimonio cultural, y
 
 VII. Patronatos locales.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 El CECAN, a partir de la vinculación y con base en los mecanismos a los que se refiere esta ley, propiciará los espacios que faciliten la incorporación de las aportaciones que genere la participación social en el mejoramiento de las actividades institucionales y de desarrollo cultural.
 
@@ -652,9 +652,9 @@ El CECAN, a partir de la vinculación y con base en los mecanismos a los que se 
 
 La sociedad civil podrá apoyar las actividades de investigación, formación, capacitación y divulgación relativas a la cultura y vinculadas a los diversos sectores sociales que intervienen en su ejecución. Dicha participación deberá ser en todo momento de carácter voluntario y honorífico.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2013*
 
 Los Municipios y el Estado a través del CECAN, favorecerán la incorporación de los ciudadanos y vecinos a las tareas o actividades de desarrollo cultural a efecto de definir, promover, organizar, desarrollar y financiar actos y unidades culturales como: bibliotecas, museos, teatros, foros, y otros lugares o actividades análogas.
 
@@ -662,9 +662,9 @@ Los Municipios y el Estado a través del CECAN, favorecerán la incorporación d
 
 #### Capítulo I · Política Cultural
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
 
 El titular del Poder Ejecutivo del Estado a través del CECAN deberá implementar una política cultural que atienda a los siguientes principios:
 
@@ -700,9 +700,9 @@ Para la ejecución de la política cultural del Estado se diseñará e instrumen
 
 Se reconoce la importancia de propiciar en el sistema educativo la formación cultural, por lo que, a quienes participen en el proceso enseñanza-aprendizaje se les deberá otorgar las herramientas necesarias para un mejor conocimiento y comprensión de los fenómenos culturales y artísticos en la entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2013*
 
 El titular del Poder Ejecutivo Estatal a través del CECAN establecerá los mecanismos necesarios a fin de incorporar en los organismos e instituciones educativas los programas de desarrollo cultural, los cuales deberán atender a las siguientes prescripciones:
 

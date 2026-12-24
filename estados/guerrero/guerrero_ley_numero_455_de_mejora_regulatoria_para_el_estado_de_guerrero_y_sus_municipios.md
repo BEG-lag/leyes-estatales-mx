@@ -34,9 +34,9 @@ La conducción de la presente Ley corresponde al Consejo Estatal de Mejora Regul
 
 En el ámbito municipal, las comisiones municipales de mejora regulatoria, unidades administrativas o áreas responsables, dentro del ámbito de sus respectivas competencias, deberán cumplir con lo establecido en esta Ley y la regulación municipal de mejora regulatoria deberá tomarla como base para el diseño de sus propios reglamentos y demás normatividad.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Para los efectos de la presente Ley, se aplicará de manera supletoria la Ley General de Mejora Regulatoria.
 
@@ -208,9 +208,9 @@ La Administración Pública Estatal y las municipales, impulsarán el uso y apro
 
 mejora regulatoria
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Sujetos Obligados, en la expedición de las regulaciones, trámites y servicios, deberán respetar los derechos humanos, los principios de legalidad, reserva de ley, jerarquía normativa, máximo beneficio, accesibilidad, datos abiertos por defecto, digitalización, Igualdad de responsabilidades, privacidad desde el diseño, transparencia y confidencialidad, usabilidad, competitividad, máxima publicidad, participación ciudadana y todos aquellos principios que tiendan al cumplimiento de los objetivos de esta Ley.
 
@@ -264,9 +264,9 @@ XIV. Promoción de la competitividad de las empresas públicas, privadas y socia
 
 Los sujetos obligados deberán ponderar los valores jurídicos tutelados a que se refiere este precepto y explicitar los criterios de decisión que subyacen a la política de mejora regulatoria, atendiendo a los objetivos establecidos en esta Ley.
 
-*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La política de mejora regulatoria se fortalecerá con la implementación de los principios de la política de Gobernanza Digital siguientes:
 
@@ -348,9 +348,9 @@ Los gastos que los sujetos Obligados requieran para implementar acciones en mate
 
 #### Capítulo I · Integración
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El Sistema Estatal tiene por objeto coordinar a las autoridades de los órdenes de gobierno estatal y municipal, en su respectiva competencia, a través de normas, principios, objetivos, planes, directrices, órganos, instancias y procedimientos para la implementación de la Estrategia Nacional, la formulación, desarrollo e implementación de la Estrategia Estatal, la política en materia de mejora regulatoria y la política de gobernanza digital en el estado.
 
@@ -368,9 +368,9 @@ III. Los sistemas municipales y las comisiones municipales; y
 
 IV. Los sujetos obligados.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Son instrumentos y herramientas del Sistema Estatal:
 
@@ -392,9 +392,9 @@ VIII. Las encuestas, Información Estadística y Evaluación en Materia de Mejor
 
 #### Capítulo II · Consejo Estatal de Mejora Regulatoria
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El Consejo Estatal es el órgano responsable de coordinar la política estatal en materia de mejora regulatoria y tendrá facultades para establecer las bases, principios y mecanismos para la efectiva coordinación en el ámbito estatal, para promover el uso de metodologías, instrumentos, programas y las buenas prácticas nacionales e internacionales en la materia; asimismo, fungirá como órgano de vinculación con los Sujetos Obligados y con diversos sectores de la sociedad. Dicho Consejo estará integrado por las personas titulares y representantes siguientes:
 
@@ -554,9 +554,9 @@ XIX. Las directrices necesarias para la integración de los catálogos estatal y
 
 XX. Las demás que se deriven de esta Ley y otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 21 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Sujetos Obligados se sujetarán a las directrices establecidas en la Estrategia Estatal a efecto de garantizar la congruencia de acciones con sus Programas y los mecanismos de seguimiento y evaluación establecidos por la Comisión Estatal.
 
@@ -566,9 +566,9 @@ El Consejo Estatal aprobará la Estrategia Estatal, misma que será publicada en
 
 #### Capítulo IV · Comisión Estatal de Mejora Regulatoria
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La CEMER es un órgano administrativo desconcentrado de la Secretaría de Fomento y Desarrollo Económico, con autonomía técnica y operativa, la cual tiene como objetivo promover la mejora de las regulaciones y la simplificación de trámites y servicios de los Sujetos Obligados, así como, los principios y objetivos de esta Ley en la elaboración y aplicación de los mismos, procurando que éstos generen beneficios superiores a sus costos y el máximo beneficio para la sociedad.
 
@@ -664,17 +664,17 @@ XXXV. Establecer los parámetros para operar la Agenda Regulatoria del Ejecutivo
 
 XXXVI. Las demás facultades que establezcan esta Ley y otras disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La CEMER estará presidida por la Comisionada o Comisionado Estatal que determine la persona titular del Ejecutivo Estatal, a propuesta de la persona titular de la Secretaría de Fomento y Desarrollo Económico del Estado de Guerrero, quien tendrá nivel de subsecretario o su equivalente.
 
 La Comisionada o Comisionado Estatal deberá contar con título profesional en materias afines al objeto de la CEMER, tener al menos treinta años cumplidos y haberse desempeñado en forma destacada en cuestiones profesionales del sector empresarial, de servicio público o académicas relacionadas con el objeto de la CEMER.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 A la Comisionada o Comisionado Estatal le corresponde:
 
@@ -728,9 +728,9 @@ XXIV. Las demás que le confieran esta Ley y su reglamento, el Reglamento Interi
 
 #### Capítulo V · Sujetos obligados
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Las personas titulares de los Sujetos Obligados de la Administración Pública Estatal y sus equivalentes al del ámbito municipal, designarán a un enlace de mejora regulatoria, que deberá ser una persona servidora pública con nivel jerárquico inmediato inferior al de la persona titular, quien se apoyará de las Unidades Administrativas que resulten necesarias para la implementación de la política de mejora regulatoria y la. Estrategia Estatal al interior de cada Sujeto Obligado, conforme a lo dispuesto en la Ley General, en la Estrategia Nacional, en esta Ley, la Ley de Gobernanza Digital y en las disposiciones que de ellas deriven.
 
@@ -826,9 +826,9 @@ Los órganos constitucionales autónomos, los poderes legislativo y judicial, as
 
 Lo previsto en el párrafo anterior, no será aplicable para procesos jurisdiccionales.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Las iniciativas de leyes o decretos que se presenten en el Congreso del Estado, así como, las disposiciones de carácter general presentadas en los cabildos de los ayuntamientos, deberán acompañarse de un Análisis de Impacto Regulatorio, que considere como mínimo los elementos descritos en el artículo 73 de esta Ley.
 
@@ -840,29 +840,29 @@ El Congreso del Estado y los municipios realizarán revisiones periódicas de la
 
 #### Capítulo VII · Municipios
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Para el cumplimiento de los objetivos de la Ley, los municipios integrarán Consejos Municipales de Mejora Regulatoria y deberán expedir su normatividad en la materia de conformidad con las disposiciones jurídicas de mejora regulatoria. La persona titular de la Presidencia Municipal deberá nombrar una Comisionada o Comisionado Municipal de Mejora Regulatoria, con nivel de subsecretaría, oficial mayor o equivalente en la estructura orgánica municipal.
 
-*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 33. Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Para la incorporación e implementación de la mejora regulatoria, los municipios deberán instrumentar un Catálogo Municipal de Regulaciones, Tramites y Servicios, la Agenda Regulatoria Municipal y el Análisis de Impacto Regulatorio. Los municipios en el ámbito de sus atribuciones deberán reglamentar las herramientas a que se refiere el párrafo anterior en forma análoga a las previstas dentro de esta Ley, y en concordancia con la Estrategia Estatal.
 
 En el supuesto de que algún municipio no cuente con los recursos para implementar una plataforma electrónica, podrán acordar mediante convenio con el estado de Guerrero, el uso de su plataforma.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La coordinación y comunicación entre el Sujeto Obligado municipal y la Autoridad de Mejora Regulatoria Estatal, se llevará a cabo a través de la Comisionada o Comisionado Municipal de Mejora Regulatoria, para el cumplimiento de las disposiciones jurídicas de la materia.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Compete a los Municipios en materia de mejora regulatoria, lo siguiente:
 
@@ -876,9 +876,9 @@ IV. Adoptar la política de gobernanza digital en la elaboración e implementaci
 
 V. Las demás que le atribuyan otras disposiciones jurídicas para el cumplimiento de la mejora regulatoria. Las personas titulares de las dependencias deberán designar una servidora o servidor público con nivel jerárquico inmediato inferior, quien será el enlace de la materia y responsable de mejora regulatoria del Sujeto Obligado, el cual tendrá estrecha comunicación con la Comisionada o Comisionado Municipal de Mejora Regulatoria para dar cumplimiento a la presente Ley.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Consejos Municipales se conformarán, en su caso por:
 
@@ -898,9 +898,9 @@ VII. Las personas titulares de las dependencias que determine la persona titular
 
 Los Consejos Municipales sesionarán de forma ordinaria cuando menos dos veces al año, dentro de las tres semanas posteriores al inicio del semestre respectivo, y de forma extraordinaria cuando, por la naturaleza de los temas a tratar, sea necesario a juicio de la Presidencia del Consejo Municipal. La convocatoria se hará llegar a las personas del Consejo Municipal, por conducto de la secretaria o secretario técnico con una anticipación de diez días en el caso de las ordinarias y de tres días en el caso de las extraordinarias
 
-*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 36 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Serán invitados especiales de los Consejos Municipales y podrán participar con voz, pero sin voto:
 
@@ -940,9 +940,9 @@ IX. Las demás que le confiera esta Ley y demás disposiciones jurídicas aplica
 
 Al Consejo Municipal podrán concurrir como invitados las personas u organizaciones que considere pertinente su Presidente, cuando deban discutirse asuntos determinados, los que tendrán derecho a voz.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 38.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La Comisionada o Comisionado Municipal tendrá, en su ámbito de competencia, las facultades y responsabilidades siguientes:
 
@@ -1028,9 +1028,9 @@ V. La protesta ciudadana.
 
 ##### Sección Primera · Registros estatal y municipales de regulaciones
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El Registro Estatal y los municipales de regulaciones son herramientas tecnológicas que compilan las regulaciones de los Sujetos Obligados en sus respectivos ámbitos de competencia. Tendrá carácter público y contendrá la misma información que estará inscrita en el Registro Nacional de Regulaciones previsto en la Ley General.
 
@@ -1076,9 +1076,9 @@ La Secretaría General será la responsable de administrar y publicar la informa
 
 ##### Sección Segunda · Registro estatal y registros municipales de trámites y servicios
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los registros de trámites y servicios son herramientas tecnológicas que compilan los trámites y servicios de los Sujetos Obligados, con el objeto de otorgar seguridad jurídica a las personas, dar transparencia, facilitar el cumplimiento regulatorio, así como, fomentar el uso de tecnologías de la información. Tendrán carácter público y la información que contengan será vinculante para los Sujetos Obligados.
 
@@ -1194,17 +1194,17 @@ En caso de incumplimiento del primer párrafo del presente artículo, la autorid
 
 En el caso de los municipios que no cuenten con los recursos para tener una plataforma electrónica que contenga su registro de trámites y servicios, mediante convenio podrán acordar con el Estado el uso de su plataforma.
 
-*REFORMADA LA DENOMINACIÓN DE LA TERCERA SECCIÓN DE ESTE TÍTULO Y CAPÍTULO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ### Título Tercero · Herramientas del Sistema Estatal de Mejora Regulatoria
+
+*REFORMADA LA DENOMINACIÓN DE LA TERCERA SECCIÓN DE ESTE TÍTULO Y CAPÍTULO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 #### Capítulo I · Catálogo Estatal de Regulaciones, Trámites y Servicios
 
 ##### Sección Tercera · Módulo de Trámites y Servicios en Línea
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El módulo de trámites y servicios en línea es un componente del Catálogo Estatal, cuyo objeto es facilitar como un vínculo seguro la atención de trámites y servicios a través de la plataforma digital JAGUAR\_ID.
 
@@ -1212,23 +1212,23 @@ El módulo de trámites y servicios en línea emplea el Riel de Interoperabilida
 
 Por otro lado, para poder interoperar con el módulo de trámites y servicios en línea, los Sujetos Obligados deberán contar con autorización para el uso de la Plataforma Digital JAGUAR\_ID, del Identificador Digital Único y de la Firma Electrónica Avanzada, que otorga la Coordinación General de Gobernanza Digital, a excepción del Poder Ejecutivo, Notarias y Notarios, en términos de lo dispuesto por la Ley de Gobernanza Digital
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El módulo de trámites y servicios en línea incluye en las fichas de los trámites y servicios disponibles para su resolución a través de medios digitales, el botón “Comenzar trámite en línea”, que enlazará a las personas usuarias con el Inicio de Sesión Único de la plataforma digital JAGUAR\_ID, para su identificación y desahogo de los requisitos aplicables a través del Expediente Electrónico.
 
 Los Sujetos Obligados no podrán solicitar información que ya se encuentre en el Expediente Electrónico, ni podrán requerir documentación que tengan en su poder. Sólo podrán solicitar aquella información y documentación particular o adicional, que esté prevista en el Catálogo Estatal.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los documentos electrónicos que integren los Sujetos Obligados al Expediente Electrónico conforme a lo dispuesto por esta Ley, producirán los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a estos.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 55.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Sujetos Obligados integrarán al Expediente Electrónico, los documentos firmados autógrafamente cuando se encuentre en su poder el documento original y se cumpla con lo siguiente:
 
@@ -1242,9 +1242,9 @@ III. Que el documento electrónico permita conservar el formato del documento im
 
 IV. Que cuente con la Firma Electrónica Avanzada del servidor público al que se refiere la fracción I de este artículo.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Sujetos Obligados, en el ámbito de sus atribuciones y facultades podrán promocionar y aplicar trámites y servicios en línea a través de sus Canales Digitales, siempre y cuando la información a que hace referencia el artículo 48 de esta Ley, se encuentre publicada en el registro de trámites y servicios correspondiente.
 
@@ -1260,17 +1260,17 @@ II. El listado de inspecciones, verificaciones y visitas domiciliarias que pueda
 
 III. La información que se determine en los lineamientos que al efecto expidan el Consejo Nacional y el Consejo Estatal.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 58.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El Padrón contendrá la lista de las personas servidoras públicas autorizadas para realizar inspecciones, verificaciones y visitas domiciliarias en el ámbito administrativo. Los Sujetos Obligados serán los encargados de inscribir en el Padrón, a las personas servidoras públicas a que se refiere el presente artículo.
 
 Lo dispuesto en el párrafo anterior no será aplicable a aquellas inspecciones, verificaciones o visitas domiciliarias requeridas para atender situaciones de emergencia. Para tales efectos, dentro de un plazo de cinco días posteriores a la habilitación, el Sujeto Obligado deberá informar y justificar a la Autoridad de Mejora Regulatoria correspondiente las razones para habilitar a nuevos inspectores o verificadores requeridos para atender la situación de emergencia.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El Padrón contará con los datos que establezca la Estrategia, de las personas servidoras públicas a que se refiere el artículo 58, de conformidad con las disposiciones jurídicas aplicables en materia de protección de datos personales.
 
@@ -1300,9 +1300,9 @@ En caso de que la autoridad de mejora regulatoria identifique errores u omisione
 
 ##### Sección Quinta · Protesta Ciudadana
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 El solicitante podrá presentar una Protesta Ciudadana cuando con acciones u omisiones la persona servidora pública encargada del trámite o servicio niegue la gestión sin causa justificada, altere o incumpla con las fracciones III, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII y XIX del artículo 48 y artículo 50 de esta Ley.
 
@@ -1398,9 +1398,9 @@ VII. Se deroga
 
 Las Propuestas Regulatorias indicarán necesariamente la o las Regulaciones que pretenden abrogar, derogar o modificar, en términos del artículo 82 de esta Ley. Lo anterior deberá quedar asentado en el Análisis de Impacto Regulatorio.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Análisis de Impacto Regulatorio establecerán un marco de análisis estructurado para asistir a los Sujetos Obligados en el estudio de los efectos de las Regulaciones y Propuestas Regulatorias, y en la realización de los ejercicios de consulta pública correspondientes, los cuales deberán contener cuando menos los siguientes elementos:
 
@@ -1436,9 +1436,9 @@ Los sujetos obligados deberán manifestar por escrito su consideración respecto
 
 El Consejo Estatal aprobará, con base en las disposiciones generales que contenga la Estrategia Nacional, los lineamientos para la implementación del Análisis de Impacto Regulatorio ex post, mismos que la autoridad de mejora regulatoria que corresponda desarrollará para su implementación.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 75.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Cuando los Sujetos Obligados elaboren propuestas regulatorias, las presentarán a la autoridad de mejora regulatoria correspondiente, junto con un Análisis de Impacto Regulatorio que contenga los elementos que esta determine, atendiendo a lo dispuesto en el artículo 73 de esta Ley, cuando menos treinta días antes de la fecha en que pretendan publicarse en el medio de difusión o someterse a la consideración de la persona titular del Ejecutivo Estatal o Municipal según corresponda.
 
@@ -1462,15 +1462,15 @@ Para efectos de la exención del Análisis de Impacto Regulatorio a que hace ref
 
 Los Sujetos Obligados darán aviso a la Autoridad de Mejora Regulatoria correspondiente de la publicación de las regulaciones exentas de la elaboración del Análisis de Impacto Regulatorio, en un plazo que no excederá de tres días hábiles posteriores a su publicación en el Medio de Difusión.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Cuando la Autoridad de Mejora Regulatoria reciba un Análisis de Impacto Regulatorio que a su juicio no sea satisfactorio, podrá solicitar a los Sujetos Obligados, dentro de los diez días siguientes a que reciba dicho Análisis de Impacto Regulatorio, que realice las ampliaciones o correcciones a que haya lugar. Cuando, a criterio de la Autoridad de Mejora Regulatoria, el Análisis de Impacto Regulatorio siga sin ser satisfactorio y la Propuesta Regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá solicitar al Sujeto Obligado que con cargo a su presupuesto efectúe la designación de un experto, quien deberá ser aprobado por la Autoridad de Mejora Regulatoria. El experto deberá revisar el Análisis de Impacto Regulatorio y entregar comentarios a la Autoridad de Mejora Regulatoria y al propio Sujeto Obligado dentro de los cuarenta días siguientes a su contratación.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Las Autoridades de Mejora Regulatoria harán públicas, desde que las reciban, las Propuestas Regulatorias, el Análisis de Impacto Regulatorio, los dictámenes que emitan, las respuestas a éstos, las autorizaciones y exenciones previstas en el presente Capítulo y todas las opiniones y comentarios de los interesados que se recaben durante la consulta pública.
 
@@ -1480,9 +1480,9 @@ Para tal efecto, deberán establecerse plazos mínimos de consulta pública que 
 
 Los sujetos obligados podrán solicitar a la autoridad de mejora regulatoria correspondiente, la aplicación de plazos mínimos de consulta pública menores a los previstos en esta Ley, conforme a los lineamientos que para tal efecto emitan.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 78.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Cuando a solicitud de un sujeto obligado, la autoridad de mejora regulatoria determine que la publicidad a que se refiere el artículo anterior pudiera comprometer los efectos que se pretendan lograr con la propuesta de regulación, esta no consultará a otras autoridades, ni hará pública la información respectiva sino hasta el momento en que se publique la regulación en el medio de difusión. También se aplicará esta regla cuando lo determine la Consejería Jurídica del Poder Ejecutivo del Estado o autoridad equivalente, previa opinión de aquellas, respecto de las propuestas regulatorias que se pretendan someter a la consideración de la persona titular del Ejecutivo Estatal o Municipal segunda corresponda. Lo anterior se aplicará sin perjuicio de los tratados internacionales de los que los Estados Unidos Mexicanos sea parte.
 
@@ -1490,9 +1490,9 @@ Cuando la autoridad de mejora regulatoria determine que la publicidad de la prop
 
 La responsabilidad de considerar que la publicación pudiera comprometer los efectos que se pretendan lograr con la regulación, recae exclusivamente en el sujeto obligado que solicite dicho tratamiento, y su justificación será pública a partir del momento en que la regulación se publique en el medio de difusión.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 79.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La Autoridad de Mejora Regulatoria, deberá emitir y entregar al Sujeto Obligado un dictamen del Análisis de Impacto Regulatorio y de la Propuesta Regulatoria respectiva, dentro de los treinta días siguientes a la recepción del Análisis de Impacto Regulatorio, de las ampliaciones o correcciones al mismo, o de los comentarios de los expertos a que se refiere el artículo 76 de esta Ley, según corresponda.
 
@@ -1518,17 +1518,17 @@ Cuando el dictamen final contenga opiniones relacionadas con la creación, modif
 
 En caso de discrepancia entre el Sujeto Obligado y la Autoridad de Mejora Regulatoria, esta última resolverá, en definitiva.
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 La Secretaría General u homóloga en el ámbito municipal, únicamente publicará en el medio de difusión, las regulaciones que expidan los Sujetos Obligados cuando estos acrediten contar con una resolución definitiva de la Autoridad de Mejora Regulatoria respectiva. La versión que publiquen los Sujetos Obligados deberá coincidir íntegramente con la contenida en la resolución antes señalada, salvo en el caso de las disposiciones que emite la persona titular del Ejecutivo Estatal o Municipal segunda corresponda, en cuyo caso la Consejería Jurídica u homólogos resolverán el contenido definitivo.
 
 La Secretaría General u homóloga en el ámbito municipal publicará en el medio de difusión que corresponda, dentro de los siete primeros días de cada mes, la lista que le proporcionen las Autoridades de Mejora Regulatoria de los títulos de las regulaciones y los documentos a que se refiere el artículo 77 de esta Ley.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
-
 ###### Artículo 81.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 14 DE FEBRERO DE 2025*
 
 Los Sujetos Obligados deberán someter las regulaciones que generen costos de cumplimiento, identificadas en el procedimiento a la que se refiere el artículo 75 de esta Ley, a una revisión cada cinco años ante la autoridad de mejora regulatoria correspondiente, utilizando para tal efecto el Análisis de Impacto Regulatorio ex post. Lo anterior, con el propósito de evaluar los efectos de su aplicación y permitir que los Sujetos Obligados determinen la pertinencia de su abrogación, modificación o permanencia, para alcanzar sus objetivos originales y atender a la problemática vigente.
 

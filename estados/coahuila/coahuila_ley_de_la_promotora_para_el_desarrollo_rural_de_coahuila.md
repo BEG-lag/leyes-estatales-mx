@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O.10 DE FEBRERO DE 2009*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.10 DE FEBRERO DE 2009*
 
 Se crea la Promotora para el Desarrollo Rural de Coahuila (PRODERCO) como Organismo Público Descentralizado de la Administración Pública Estatal, con personalidad jurídica y patrimonio propio, que tendrá su domicilio en la ciudad de Saltillo, Coahuila, sin perjuicio de que establezca las representaciones que considere necesarias en las diversas regiones de la entidad.
 
@@ -326,9 +326,9 @@ XVII. Las demás que le confiera esta ley u otras disposiciones aplicables.
 
 #### CAPÍTULO IV · LA COMISARÍA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Fungirá como Comisario o Comisaria de la Promotora el o la funcionario (a) que sea designado (a), en los términos previstos por las disposiciones aplicables, por el o la titular de la Secretaría de Fiscalización y Rendición de Cuenta.
 
@@ -358,9 +358,9 @@ Las relaciones laborales entre la Promotora y sus trabajadores se regirán por e
 
 Se consideran trabajadores de confianza al Director General o a la Directora General y a quienes realicen funciones de dirección, fiscalización y administración.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Fiscalización y Rendición de Cuenta determinará los instrumentos de control de la Promotora, en los términos de las disposiciones aplicables.
 

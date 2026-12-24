@@ -35,9 +35,9 @@ III. Resolver sobre la imposición de sanciones a servidores públicos y particu
 
 2\. Las faltas, sanciones y procedimientos en materia de responsabilidades administrativas de los servidores públicos y particulares que sean competencia de este Tribunal se tramitarán y resolverán con arreglo a la Ley General de Responsabilidades Administrativas y en lo conducente conforme a esta Ley y la legislación local que en su caso resulte aplicable en la materia.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de Septiembre de 2022*
-
 ###### Artículo 2.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de Septiembre de 2022*
 
 Naturaleza del Tribunal y principios de actuación
 
@@ -51,9 +51,9 @@ Naturaleza del Tribunal y principios de actuación
 
 5\. Siempre que no se afecte la igualdad entre las partes, el debido proceso u otros derechos en los juicios o procedimientos seguidos en forma de juicio, el Tribunal deberá privilegiar la solución del conflicto sobre los formalismos procedimentales.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 3.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Autonomía presupuestaria
 
@@ -205,9 +205,9 @@ Competencia en materia de responsabilidades administrativas
 
 ##### SECCIÓN PRIMERA · DEL PLENO DEL TRIBUNAL
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 7.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Órgano jurisdiccional colegiado
 
@@ -325,9 +325,9 @@ Resoluciones del Pleno
 
 ##### SECCIÓN SEGUNDA · DE LA PRESIDENCIA DEL TRIBUNAL
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 11.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Presidencia del Tribunal
 
@@ -455,9 +455,9 @@ V. Haber residido en el país durante los dos años anteriores al día de su des
 
 2\. Adicionalmente, el nombramiento deberá recaer en personas que acrediten, en atención de sus antecedentes profesionales y curriculares, contar con experiencia en materia administrativa, fiscal, de fiscalización, responsabilidades administrativas, hechos de corrupción o rendición de cuentas.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 20.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Procedimiento de designación
 
@@ -719,21 +719,21 @@ III. Realizar las diligencias que les encomienden los magistrados; y
 
 IV. Las demás que les correspondan conforme a las disposiciones jurídicas aplicables.
 
-*Denominación reformada. Decreto 160. POE del 10 de septiembre de 2022*
-
 ##### SECCIÓN SEXTA · DEL ÓRGANO INTERNO DE CONTROL Y DEL COMITÉ DE ÉTICA
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
+*Denominación reformada. Decreto 160. POE del 10 de septiembre de 2022*
 
 ###### Artículo 35.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Órgano Interno de Control
 
 1\. El Tribunal contará con un Órgano Interno de Control dotado de autonomía técnica y de gestión a cargo de dirigir, coordinar, operar y supervisar el buen funcionamiento del control interno del Tribunal, con las funciones y atribuciones que en materia de desarrollo institucional, vigilancia de la función pública y responsabilidades administrativas le confieren la Constitución Federal, la Ley General, la Constitución del Estado, la Ley, el Reglamento Interior y el Código de Ética.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 36.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Designación y requisitos del titular del Órgano Interno de Control
 
@@ -789,9 +789,9 @@ EN MATERIA ADMINISTRATIVA Y FISCAL
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 38.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Competencia en materia contenciosa administrativa y fiscal
 
@@ -799,9 +799,9 @@ Competencia en materia contenciosa administrativa y fiscal
 
 1\. Los juicios que se promuevan ante el Tribunal en materia contenciosa administrativa, incluyendo la fiscal, se regirán por las disposiciones de esta Ley. A falta de disposición expresa se podrán aplicar supletoriamente y en lo conducente la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios y, en su caso, el Código Nacional de Procedimientos Civiles y Familiares, siempre que las disposiciones de estos ordenamientos no contravengan las que regulan los juicios que establece esta Ley.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 39.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Acceso a la justicia e instrumentos de solución directa
 
@@ -837,9 +837,9 @@ Recursos administrativos optativos
 
 1\. Cuando las normas del Estado o de los municipios establezcan algún recurso o medio de defensa, será optativo para el particular agotarlo o intentar directamente el juicio ante el Tribunal. Ejercitada la acción ante éste, se extinguirá el derecho para ocurrir a otro medio de defensa ordinario.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 43.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Medios de apremio y medidas disciplinarias
 
@@ -869,9 +869,9 @@ Prohibición de costas
 
 1\. En los juicios que se tramiten ante el Tribunal de conformidad al presente Título, no habrá lugar a la condenación en costas. Cada parte será responsable de sus gastos.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 45.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Audiencias, diligencias y comparecencias
 
@@ -881,9 +881,9 @@ Audiencias, diligencias y comparecencias
 
 3\. Las audiencias serán por regla general públicas, salvo en los casos en que el Magistrado instructor determine que deban ser privadas con apego a lo previsto en la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Colima, la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima, las leyes generales en la materia y los acuerdos que emita el Pleno.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 46.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Precedentes
 
@@ -923,9 +923,9 @@ Interés legitimo
 
 1\. Podrán intervenir en el juicio las personas que tengan un interés legítimo que funde su pretensión.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 49.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Abogados autorizados de las partes
 
@@ -945,9 +945,9 @@ Abogados autorizados de las partes
 
 4\. Las partes deberán señalar expresamente el alcance de la autorización que concedan. En caso contrario, la autorización se otorgará limitada a lo previsto en el artículo siguiente.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 50.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Personas autorizadas sólo para recibir notificaciones
 
@@ -985,9 +985,9 @@ Domicilio para recibir notificaciones
 
 3\. En tanto no se haga una nueva designación de domicilio para recibir notificaciones, éstas se seguirán practicando en el domicilio originalmente señalado. Cuando éste no exista, o la persona que se encuentre en el domicilio se niegue a recibir la notificación o no conozca a la persona que se deba notificar o bien se encuentre desocupado dicho domicilio, la resolución o acuerdo se notificará por lista, previa constancia que levante el Actuario.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 54.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Horas hábiles
 
@@ -995,9 +995,9 @@ Horas hábiles
 
 2\. Los actuarios estarán habilitados para practicar en cualquier tiempo, según se requiera, las notificaciones y diligencias que le ordenen el Pleno, el Magistrado Presidente, los magistrados, la Secretaría General de Acuerdos o los secretarios de acuerdos.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 55.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Tipos de notificaciones
 
@@ -1087,9 +1087,9 @@ Efectos de las notificaciones
 
 6\. En todos los casos, los plazos empezarán a correr a partir del día siguiente a aquel en que haya surtido efectos la notificación.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 58.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Constancia de las notificaciones
 
@@ -1305,9 +1305,9 @@ Declaración de rebeldía
 
 1\. Si la parte demandada no contestare dentro del término legal respectivo, el Magistrado instructor que conozca del asunto declarará de oficio la correspondiente rebeldía y tendrá por confesados los hechos que el actor impute de manera precisa al demandado, salvo prueba en contrario.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 73.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Resolución de causales de improcedencia y sobreseimiento
 
@@ -1335,9 +1335,9 @@ III. Cuando se advierta que han cesado los efectos del acto impugnado o éste no
 
 IV. Cuando se acredite la inactividad procesal, esto es, cuando transcurridos ciento ochenta días naturales contados a partir de la notificación de la última determinación jurisdiccional no hubiere promoción de cualquiera de las partes tendiente a la prosecución efectiva del juicio.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 74.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Allanamiento a la demanda
 
@@ -1345,9 +1345,9 @@ Allanamiento a la demanda
 
 2\. El allanamiento deberá formularse de manera expresa, inequívoca, concluyente y sin condiciones sobre todas las pretensiones.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 75.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Abreviación del juicio
 
@@ -1371,9 +1371,9 @@ El cumplimiento del convenio elevado a la categoría de sentencia ejecutoriada s
 
 #### CAPÍTULO VI · DE LA SUSPENSIÓN
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 76.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Suspensión como medida cautelar
 
@@ -1385,9 +1385,9 @@ Suspensión como medida cautelar
 
 4\. El Magistrado instructor podrá solicitar a cualquier autoridad, e inclusive a personas ajenas a la controversia, los informes, dictámenes, opiniones y documentos que se estimen necesarios para proveer una mejor decisión sobre la suspensión.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 77.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Solicitud de la suspensión
 
@@ -1399,9 +1399,9 @@ II. Que no se cause evidente perjuicio al interés social, ni se contravengan di
 
 2\. En ningún caso, el otorgamiento de la medida cautelar podrá tener por efecto modificar o restringir derechos ni constituir aquéllos que no haya tenido el actor antes de la presentación de la demanda
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 78.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Efectos de la suspensión
 
@@ -1415,9 +1415,9 @@ Efectos de la suspensión
 
 5\. Asimismo, podrá concederse la suspensión con efectos restitutorios en los casos en que los actos reclamados incidan sobre la prestación de servicios públicos básicos o de primera necesidad o se advierta, aún de manera indiciaria, un riesgo o potencial daño para la salud o seguridad del promovente o su familia, sin que por esto quede sin materia el juicio.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 79.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Garantía por intereses del fisco
 
@@ -1445,9 +1445,9 @@ Caución del tercero para dejar sin efecto la suspensión
 
 2\. Para que surta efectos la caución que exhiba el tercero, conforme al párrafo anterior, deberá comprender el importe de la garantía otorgada por el actor.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 83.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Resguardo y efectividad de las garantías
 
@@ -1549,9 +1549,9 @@ Punto adicionado. Decreto 160. POE del 10 de septiembre de 2022.
 
 #### CAPÍTULO VIII · DE LOS INCIDENTES
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 87.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Incidentes
 
@@ -1575,9 +1575,9 @@ V. El de incompetencia.
 
 2\. Las demás cuestiones incidentales que se promuevan no se considerarán de previo y especial pronunciamiento, y se sujetarán, en lo conducente, a las reglas de tramitación previstas en el artículo siguiente.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 88.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Trámite de los incidentes
 
@@ -1629,9 +1629,9 @@ Resolución de la acumulación
 
 1\. Una vez transcurrido el término anterior, el Magistrado instructor en el plazo de tres días, dictará la resolución que proceda. La acumulación podrá tramitarse de oficio.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 93.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Incidente de nulidad de notificaciones
 
@@ -1645,9 +1645,9 @@ Pruebas en el incidente de nulidad
 
 1\. Las pruebas ofrecidas respecto del incidente de nulidad, se desahogarán en una sola audiencia que deberá tener verificativo dentro de los cinco días siguientes al en que haya transcurrido el término concedido a las partes para desahogar la vista que se les dio, quedando en ese mismo acto citadas para resolución interlocutoria, la que deberá dictarse dentro de los cinco días siguientes.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 95.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Incidente de interrupción del juicio
 
@@ -1671,9 +1671,9 @@ III. Si transcurrido el plazo máximo de interrupción, no se presenta ninguno d
 
 2\. El trámite del juicio, incluyendo el procedimiento de ejecución de la sentencia, también se interrumpirá cuando exista una orden o mandamiento expreso emitido por una autoridad jurisdiccional competente. Una vez que cesen los efectos de dichas ordenes, el juicio se reanudará.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 96.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Incidentes de falta de personalidad e incompetencia
 
@@ -1681,9 +1681,9 @@ Incidentes de falta de personalidad e incompetencia
 
 #### CAPÍTULO IX · DE LAS PRUEBAS
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 97.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Pruebas admisibles
 
@@ -1739,9 +1739,9 @@ Prueba pericial
 
 2\. El Magistrado instructor, aunque no lo pidan las partes, podrá hacerse asistir por uno o más peritos cuando lo considere necesario para el esclarecimiento de puntos o cuestiones de litigio, o para el cumplimiento de actos que no esté en condiciones de apreciar por sí mismo.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 105.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Desarrollo de la prueba pericial
 
@@ -1859,9 +1859,9 @@ Prueba testimonial
 
 3\. La prueba testimonial también podrá ser ofrecida y admitida cuando consista en declaraciones que consten en un acta levantada ante fedatario público, siempre que el fedatario haya recibido directamente las declaraciones de los testigos, quienes deben estar debidamente identificados y haber asentado la razón de su dicho. En este caso, el acta del fedatario público deberá adjuntarse a la demanda o su ampliación, o, en su caso, a la contestación.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 110.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Recepción y desahogo de pruebas
 
@@ -1869,9 +1869,9 @@ Recepción y desahogo de pruebas
 
 1\. Las pruebas que requieran diligencia especial se recibirán y desahogarán en la audiencia de pruebas y alegatos conforme a lo dispuesto en la presente Ley y, en lo que sea conducente, podrán aplicarse las disposiciones previstas de la Ley del Procedimiento Administrativo del Estado de Colima y sus Municipios y, en su caso, del Código Nacional de Procedimientos Civiles y Familiares.
 
-*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 111.
+
+*Reformado, Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Valoración de las pruebas
 
@@ -1933,9 +1933,9 @@ Recepción de alegatos
 
 2\. Cuando los alegatos se formulen verbalmente el Magistrado instructor podrá fijar discrecionalmente el tiempo de intervención de las partes.
 
-*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 116.
+
+*Artículo reformado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Cierre de la instrucción
 
@@ -1969,9 +1969,9 @@ III. Los puntos resolutivos, en los que se expresarán los actos cuya validez se
 
 Concluido el plazo y, en su caso, desahogadas las pruebas admitidas, el Magistrado Instructor formulará el proyecto de resolución interlocutoria que fijará la cantidad líquida correspondiente, el cual será sometido al Pleno para su aprobación. La resolución que se emita tendrá el carácter de definitiva dentro del incidente y no será susceptible de recurso alguno.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 118.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Efectos de la sentencia
 
@@ -2041,9 +2041,9 @@ Punto adicionado. Decreto 160. POE del 10 de septiembre de 2022.
 
 #### CAPÍTULO XII · DE LA EJECUCIÓN DE LA SENTENCIA
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 121.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Ejecución de la sentencia
 
@@ -2061,9 +2061,9 @@ El convenio celebrado deberá ser presentado ante el Tribunal para su formalizac
 
 4\. No podrá archivarse ningún expediente sin que quede cumplida la sentencia o se hubiere extinguido la materia de la ejecución.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 122.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Incumplimiento de la sentencia
 
@@ -2075,9 +2075,9 @@ II. Si persistiere la renuencia de la autoridad, servidor público o sujeto obli
 
 2\. La amonestación que se emita acredita respecto del sujeto amonestado su falta de probidad, eficiencia y profesionalismo en el ejercicio de la función pública y constituye un elemento de prueba con relación a su fama pública.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
-
 ###### Artículo 123.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022*
 
 Destitución por incumplimiento
 
@@ -2239,9 +2239,9 @@ II. Contra las resoluciones que decreten o nieguen el sobreseimiento del procedi
 
 III. Contra las resoluciones que admitan o rechacen la intervención del tercero interesado.
 
-*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 136.
+
+*Artículo reformado y adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Procedimiento para la reclamación
 
@@ -2333,13 +2333,13 @@ Procedimiento para la revisión
 
 8\. Una vez cerrada la instrucción, el Magistrado instructor someterá a la consideración del Pleno del Tribunal el proyecto de resolución definitiva que corresponda. Acto seguido el Pleno resolverá lo conducente.
 
-*Título adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ### TÍTULO CUARTO · DE LA JURISDICCIÓN CONSULTIVA
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
+*Título adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 ###### Artículo 141.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Competencia
 
@@ -2347,9 +2347,9 @@ Competencia
 
 1\. El Tribunal tiene competencia para ejercer la función jurisdiccional consultiva y, en consecuencia, está facultado para resolver respecto a las consultas de interpretación que se presenten sobre el contenido y alcance de disposiciones establecidas en las leyes locales en materia administrativa, fiscal, de fiscalización, responsabilidades administrativas, transparencia, anticorrupción y rendición de cuentas, en los términos previstos en esta Ley y el Reglamento Interior.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 142.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Sujetos legitimados
 
@@ -2361,9 +2361,9 @@ Sujetos legitimados
 
 3\. Los Municipios del Estado de Colima también tendrán legitimación activa para promover consultas, las que formularán por conducto de la presidenta o presidente municipal o, en su caso, de la síndica o síndico municipal, previo acuerdo de los integrantes del Ayuntamiento respectivo.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 143.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Improcedencia
 
@@ -2381,9 +2381,9 @@ V. Cuando se busque obtener un pronunciamiento con carácter de condena; y
 
 VI. En los demás casos en que la improcedencia resulte de alguna disposición legal.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 144.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Requisitos
 
@@ -2401,9 +2401,9 @@ V. Expresar de manera clara y precisa en que consiste la oscuridad, ambigüedad 
 
 VI. Hacer constar la firma de quien promueve.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 145.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Trámite
 
@@ -2419,9 +2419,9 @@ IV. En el caso de que sea admitida la consulta, el Magistrado instructor realiza
 
 V. Una vez agotada la substanciación, el Magistrado instructor en su carácter de Ponente, formulará y someterá el proyecto de resolución al Pleno para que este decida lo que corresponda.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 146.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Opinión fundada
 
@@ -2433,9 +2433,9 @@ Opinión fundada
 
 2\. La resolución que se emita producirá efectos declarativos generales, fijando un criterio orientador para autoridades y terceros, y se constituirá en una directriz esclarecedora para los destinatarios de la norma.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 147.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Publicidad
 
@@ -2443,9 +2443,9 @@ Publicidad
 
 1\. La resolución que se emita se notificará al promovente y se publicará en el periódico oficial del Estado.
 
-*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
-
 ###### Artículo 148.
+
+*Artículo adicionado. Decreto 160. POE del 10 de septiembre de 2022.*
 
 Inimpugnabilidad
 

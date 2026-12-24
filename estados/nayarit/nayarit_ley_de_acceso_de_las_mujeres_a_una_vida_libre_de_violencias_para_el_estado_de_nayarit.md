@@ -18,17 +18,17 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 La presente Ley tiene por objeto establecer los principios, criterios y mecanismos que, desde la perspectiva de género, orienten las políticas públicas destinadas a reconocer, promover, proteger y garantizar el derecho de las mujeres, adolescentes y niñas a una vida libre de violencias. Asimismo, tiene como finalidad definir los deberes reforzados del Estado para prevenir, atender, sancionar y erradicar las violencias contra ellas, y asegurar el pleno goce y ejercicio de sus derechos humanos.
 
 Sus disposiciones son de orden público, interés social y de observancia general en el Estado.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 El Estado y los Municipios en el ámbito de sus respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, suficientes y eficaces para dar cumplimiento a la Alerta de Violencia de Género contra las Mujeres y garantizar el derecho de las mujeres a una vida libre de violencias, a través de acciones reforzadas de protección de conformidad con los Tratados Internacionales en Materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
 
@@ -38,9 +38,9 @@ El Estado deberá contar con una fiscalía especializada para la atención de de
 
 Con el fin de garantizar el derecho a una vida libre de violencia, las autoridades administrativas estatales y municipales según sea el caso, la Fiscalía General del Estado y el Poder Judicial Estatal deberán integrar, procesar y actualizar la información para el Registro Nacional de Medidas u Órdenes de Protección para Mujeres, Adolescentes, Niñas y Niños, en términos de lo previsto en la Ley General.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 Todos los mecanismos, medidas, disposiciones y protocolos que se deriven o implementen en virtud de la presente Ley deberán garantizar la prevención, atención, sanción y erradicación de todos los tipos y modalidades de violencias contra las mujeres, durante su ciclo de vida para promover su desarrollo integral y su plena participación en todas las esferas de la vida.
 
@@ -208,9 +208,9 @@ La Administración Pública Estatal y Municipal, los Órganos de Procuración y 
 
 Estos derechos comprenden, entre otros, el derecho a la vida, a la seguridad, a la salud, a la educación, a la alimentación, a la cultura, a la vivienda, al acceso a la justicia, al trabajo, al deporte, al esparcimiento, a la libertad, a la dignidad, al respeto, así como el derecho a la igualdad sustantiva entre mujeres y hombres, a una vida libre de violencia, a la paridad en la participación política y en la toma de decisiones, a la no discriminación salarial por razón de género, y al reconocimiento del trabajo de cuidados como un eje fundamental del bienestar social.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ### TÍTULO SEGUNDO · DE LAS MODALIDADES Y TIPOS DE VIOLENCIAS DE GÉNERO
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 #### CAPÍTULO PRIMERO · DE LA VIOLENCIA EN EL ÁMBITO FAMILIAR
 
@@ -248,9 +248,9 @@ IV. La imposición de decisiones sobre su desarrollo académico o profesional, i
 
 V. La creación, mantenimiento o favorecimiento de situaciones que expongan a las mujeres a un estado de riesgo, vulnerabilidad o dependencia dentro del ámbito familiar.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 En el diseño e implementación de políticas públicas para la atención, prevención y sanción de la violencia familiar, el Estado y sus Municipios deberán tener como finalidad la protección integral de las víctimas, incluyendo los casos de violencias ejercidas a través de interpósita persona como parte de los deberes reforzados de protección hacia las mujeres, adolescentes, niñas y niños, considerando la perspectiva de género, respeto a los derechos humanos, interés superior de la niñez, la interseccionalidad, la interculturalidad y el enfoque diferenciado. Para ello, el Estado y sus Municipios deberán:
 
@@ -406,9 +406,9 @@ IV. Desarrollar e impartir programas de formación, sensibilización y capacitac
 
 V. Celebrar convenios y acuerdos de coordinación entre los poderes del Estado y los Municipios, con el fin de promover cambios conductuales, institucionales y en la interpretación de la norma jurídica, que erradiquen prácticas patriarcales o misóginas entre quienes laboran en el servicio público.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 Para cumplir con la obligación de garantizar el derecho de las mujeres a una vida libre de violencias, el Estado y sus Municipios deben reforzar las acciones de prevención, atención, investigación, sanción y reparación del daño respecto a mujeres, adolescentes, niñas y niños.
 
@@ -530,13 +530,13 @@ Las plataformas digitales, medios de comunicación, redes sociales o páginas el
 
 Dentro de los cinco días siguientes a la imposición de las medidas de protección previstas en este artículo, deberá celebrarse la audiencia en la que la o el juez de control podrá cancelarlas, ratificarlas o modificarlas considerando la información disponible, así como la irreparabilidad del daño.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 #### CAPÍTULO SÉPTIMO · DE LOS TIPOS DE VIOLENCIAS
 
 *REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 ###### Artículo 29.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 Los tipos de violencias contra las mujeres son:
 
@@ -1122,15 +1122,15 @@ III. La armonización normativa y judicial con perspectiva de género de éstas.
 
 ### TÍTULO CUARTO · DE LOS MECANISMOS ESTATALES
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 #### CAPÍTULO PRIMERO · DEL SISTEMA ESTATAL, PROGRAMA ESTATAL Y PROTOCOLOS ESPECIALIZADOS EN MATERIA DE DISCRIMINACIÓN Y VIOLENCIAS DE GÉNERO
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 ##### SECCIÓN PRIMERA · DEL SISTEMA ESTATAL
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 El Sistema Estatal es el conjunto de Dependencias y Entidades de la Administración Pública Estatal y del Poder Judicial en interacción y vinculación permanente entre sí, con las Dependencias Municipales, con Organismos Autónomos competentes en la materia y entes públicos federales para el desarrollo de los ejes de acción de prevención, atención, sanción y erradicación de las violencias contra las mujeres.
 
@@ -1160,9 +1160,9 @@ II. Subsistema Municipal. Conformado por un representante de cada Municipio, que
 
 III. Subsistema de Armonización. Conformado por la Mesa de Armonización Legislativa y Judicial de Discriminación y Violencias de Género.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 El Sistema Estatal estará integrado por las personas titulares de las dependencias y entidades siguientes:
 
@@ -1190,9 +1190,9 @@ XI. Titular del Instituto Estatal Electoral de Nayarit, y
 
 XII. Titular de la Presidencia de la Comisión Especial de Investigación, en Materia de Feminicidios del Congreso del Estado.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 Para los efectos anticipados de cualquier agravio comparado, la Secretaría General de Gobierno conformará, integrará y presidirá la Mesa de Armonización Legislativa y Judicial de Discriminación y Violencias de Género, conjuntamente con el Instituto para la Mujer Nayarita, las Comisiones de Igualdad de Género y Familias, y de Justicia y Derechos Humanos del Congreso del Estado y el Tribunal Superior de Justicia del Estado, con el objeto de revisar los avances legislativos y judiciales en el país en la materia, a fin de evitar cualquier declaratoria de alerta de género, con motivo del agravio comparado.
 
@@ -1212,9 +1212,9 @@ La Secretaría Ejecutiva del Sistema elaborará el proyecto de reglamento para e
 
 ##### SECCIÓN SEGUNDA · DEL PROGRAMA ESTATAL
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 El Programa Estatal de Prevención, Atención, Sanción y Erradicación de las Violencias contra las mujeres del Estado de Nayarit, se diseñará con base a la perspectiva de género y los principios, que se señalan en la presente Ley.
 
@@ -1396,9 +1396,9 @@ VI. Los demás que puedan favorecer la atención pronta, eficiente y eficaz a la
 
 ##### SECCIÓN PRIMERA · DEL GOBIERNO DEL ESTADO
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 El Gobierno del Estado en cumplimiento de los ejes de acción de prevención, atención, sanción y erradicación de las violencias contra las mujeres, adolescentes y niñas, deberá:
 
@@ -1880,9 +1880,9 @@ Los servicios se proporcionarán con independencia de que exista o no una denunc
 
 Los servicios que brinden los Centros de Justicia para la Mujer deberán ejecutarse bajo los principios previstos en el artículo 5 de esta Ley.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2026*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2026*
 
 La atención brindada por el Centro de Justicia para la Mujer, en el ámbito estatal, se realizará a través de la participación coordinada de las dependencias y entidades estatales cuya competencia incida en la atención integral a mujeres víctimas de violencias, y previa firma de los convenios correspondientes, con otras secretarías y dependencias del sector público federal y municipal.
 

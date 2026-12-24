@@ -767,9 +767,9 @@ De esta desición no habrá recurso alguno.
 
 En trámite incidental y dentro del mismo juicio, los abogados patronos, podrán reclamar a su cliente el cobro de sus honorarios.
 
-*REFORMADA SU DENOMINACIÓN P.O. 14 DE ENERO DE 2005*
-
 ### TITULO SEGUNDO · De las competencias y excepciones procesales
+
+*REFORMADA SU DENOMINACIÓN P.O. 14 DE ENERO DE 2005*
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
@@ -2225,9 +2225,9 @@ DEROGADO, P.O. 14 DE ENERO DE 2005
 
 DEROGADO, P.O. 14 DE ENERO DE 2005
 
-*REFORMADA SU DENOMINACIÓN P.O. 14 DE ENERO DE 2005*
-
 #### CAPITULO III · DE LA CONFESIÓN Y LA DECLARACIÓN DE PARTE
+
+*REFORMADA SU DENOMINACIÓN P.O. 14 DE ENERO DE 2005*
 
 ###### Artículo 260.
 
@@ -2739,9 +2739,9 @@ XIV.- El tahúr de profesión; y
 
 XV. El facilitador de los mecanismos alternativos para la solución de controversias, que hubiere conocido o resuelto algún conflicto relacionado con el asunto materia del juicio.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2005*
-
 ###### Artículo 326.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2005*
 
 La prueba testimonial deberá ofrecerse en la demanda, en la contestación, en la réplica o en la dúplica, así como en su caso, en la reconvención, en la contestación, en la réplica o en la dúplica, designándose el nombre, apellidos y domicilio de los testigos; en caso de no cumplirse con los mencionados requisitos no se admitirá la prueba. El examen de los testigos se hará con sujeción a los interrogatorios que presenten las partes, pero el Juez podrá ampliar las preguntas en los términos del artículo 341 de este Código.
 
@@ -3531,9 +3531,9 @@ Y POR LOS JUECES DEL ESTADO.
 
 Debe ejecutar las sentencias el juzgado que haya conocido del negocio en primera o única instancia, salvo los casos expresamente determinados en la Ley.
 
-*REFORMADO, P.O. 1º. DE FEBRERO DE 1975*
-
 ###### Artículo 460.
+
+*REFORMADO, P.O. 1º. DE FEBRERO DE 1975*
 
 La Sala que haya pronunciado la sentencia, devolverá los autos al inferior, dentro de los tres días siguientes a la notificación, acompañándole testimonio, de la sentencia y de las notificaciones. Dicho testimonio se llamará ejecutoria debiendo hacerse constar ese carácter en el mismo, tomándose nota de su expedición en los autos.
 
@@ -6921,9 +6921,9 @@ En las sentencias que resuelvan las controversias familiares, además de las con
 
 En las sentencias definitivas que condenen conductas de violencia familiar, el juez podrá declarar, dejando a salvo los derechos de terceros, que el derecho de habitar el domicilio corresponde a quien sufrió la agresión, debiendo el agresor desocupar dicho domicilio cuando éste sea el padre o la madre del menor de edad o incapaz sujeto de violencia.
 
-*ADICIONADO, P.O. 1o. DE ENERO DE 1982*
-
 ###### Artículo 956.
+
+*ADICIONADO, P.O. 1o. DE ENERO DE 1982*
 
 En el caso del primer párrafo del Artículo 135 del Código Civil, el procedimiento a seguir será el Ordinario Civil ante los Jueces competentes.
 
@@ -8605,9 +8605,9 @@ II.- El lugar en que trabaje o en cualquier otro lugar en que se encuentre; pero
 
 III.- (DEROGADA, P.O. 14 DE ENERO DE 2005)
 
-*REFORMADO, P.O. 14 DE ENERO DE 2005*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2005*
 
 El actuario o el Secretario que lleve la cita se cerciorará de que el demandado se encuentre en el lugar designado y entregarán la cita personalmente. Si no lo encontrare y el lugar fuere el señalado en la fracción I del artículo anterior, cerciorándose de este hecho, dejará la cita con la persona capaz que se encuentre en el domicilio. Si no se encontrare al demandado y el lugar fuere el precisado en la fracción II del artículo anterior, no se le dejará cita, debiéndose expedir de nuevo cuando la promueva el actor.
 
@@ -8695,9 +8695,9 @@ Las sentencias se dictarán a verdad sabida sin necesidad de sujetarse a las reg
 
 En los negocios de justicia de paz no se causarán costas cualquiera que sea la naturaleza del juicio, no imponiéndose tampoco multas por temeridad. Los gastos de ejecución serán a cargo del condenado.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2005*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2005*
 
 Contra las resoluciones dictadas en la justicia de paz no se dará más recurso que el de responsabilidad.
 
@@ -8785,9 +8785,9 @@ En los negocios de justicia de paz únicamente se aplicarán las disposiciones d
 
 En los negocios de justicia de paz no será necesaria la intervención de abogados ni se exigirá ritualidad alguna, ni forma determinada en las promociones o alegaciones que se hagan.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2005*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2005*
 
 El despacho de los asuntos deberá efectuarse en días y horas hábiles, entendiéndose por estas últimas las que medien entre las siete y las diecinueve horas. Principiada una diligencia en horas hábiles deberá concluirse y será válida, aun cuando se actúe en horas inhábiles, sin necesidad de determinación especial del juez.
 
@@ -8901,9 +8901,9 @@ Replicación: Momento en el cual el sistema actualiza la información diaria par
 
 Generación de resoluciones: Es la producción de los proyectos de decretos, autos o sentencias, a través de los módulos internos del sistema para la revisión y firma del titular del tribunal correspondiente.
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 49.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 El Tribunal Virtual es un sistema integral de información que permite la substanciación de asuntos jurisdiccionales ante el Poder Judicial del Estado, conforme al presente título especial y a los acuerdos especiales que dicte el Tribunal Superior de Justicia.
 
@@ -9127,9 +9127,9 @@ La nulidad de las notificaciones personales hechas por Tribunal Virtual, se tram
 
 DE LOS MEDIOS DE COMUNICACIÓN EN EL PROCESO
 
-*ADICIONADO P.O. 07 DE JULIO DE 2008*
-
 ###### Artículo 79.
+
+*ADICIONADO P.O. 07 DE JULIO DE 2008*
 
 Cuando se ordenen medios de comunicación en procesos llevados ante tribunales del Estado, podrán enviarse a través del sistema Tribunal Virtual. Estos documentos serán generados con la información contenida en la base de datos. Cuando se trate de exhortos o despachos se generará un expediente electrónico independiente al juicio de donde se derive.
 

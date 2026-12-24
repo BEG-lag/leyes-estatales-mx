@@ -19,9 +19,9 @@ congress_last_reform: '2026-12-02'
 
 #### Capítulo Primero · De las Generalidades
 
-*REFORMADA, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADA, P.O. 16 DE MARZO DE 2021*
 
 Esta ley es de interés público, tiene como objeto garantizar a través del Poder Judicial la supremacía y el control de la Constitución Política del Estado y estará expedito para impartir justicia de manera pronta, gratuita, completa e imparcial, en los asuntos de orden civil, familiar, penal, ejecución de sanciones, administración de justicia para adolescentes, mercantil, laboral y en los del orden federal en los casos en que las leyes de la materia le confieran jurisdicción.
 
@@ -113,9 +113,9 @@ XIX. Juzgados de Oralidad en materia Civil y Familiar, y
 
 XX. Juzgados Orales Especializados en Niñas, Niños y Adolescentes.
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 2 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Son auxiliares de la impartición de justicia:
 
@@ -155,23 +155,23 @@ XIII. Los demás a quienes las leyes les confieran este carácter.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 2 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los auxiliares de la Impartición de Justicia se regirán por las leyes respectivas en cuanto a los requisitos y condiciones para el ejercicio de sus funciones, con exclusión de lo establecido en esta Ley.
 
 Los auxiliares están obligados a cumplir las órdenes de las autoridades y funcionarios de la impartición de justicia. El Ejecutivo del Estado facilitará el ejercicio de las funciones a que se refiere este artículo.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Todos los servidores públicos del Poder Judicial en el desempeño de sus actividades, se ajustarán a los principios de excelencia, objetividad, imparcialidad, profesionalismo, independencia, honestidad y eficiencia.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 3 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los servidores públicos del Poder Judicial deberán someterse y aprobar los exámenes de conocimientos o aptitudes, y en general de control y confianza según sea el caso, para el ingreso y permanencia en sus cargos. Asimismo, se sujetarán a un programa de evaluación permanente, establecido por el Instituto de Especialización Judicial.
 
@@ -183,29 +183,29 @@ Los servidores públicos del Poder Judicial, en funciones, durante su encargo ma
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Queda prohibido a los funcionarios y empleados judiciales recibir cualquier ministración en dinero, aunque sea por concepto de gastos, así como gratificaciones, obsequios o contraprestación alguna por las diligencias que practiquen con motivo del ejercicio de su encargo, dentro o fuera de las horas de despacho.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 4 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Las actuaciones practicadas por los funcionarios del Poder Judicial tendrán validez desde el momento en que tomen posesión de su cargo y surtirán plenos efectos aún cuando, posteriormente, su nombramiento se revoque o no sea aprobado.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 4 Quáter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los titulares de los distintos órganos del Poder Judicial y los encargados de las Dependencias Administrativas, tendrán bajo su cuidado el local donde se halle instalada la oficina su cargo, así como la conservación de los bienes que conformen el mobiliario del mismo, debiendo poner en inmediato conocimiento de la Secretaría Ejecutiva del Órgano de Administración Judicial cualquier deterioro que sufran.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 El Tribunal, las Salas, el Tribunal de Justicia Administrativa y los Juzgados funcionarán todos los días del año, a excepción de los sábados, domingos y días de descanso obligatorio. El horario normal de trabajo en las oficinas, será de las ocho a las quince horas. En casos necesarios, las y los Juzgadores podrán habilitar horas de oficina, conforme lo prevenga la Ley. En materia penal se estará a lo dispuesto en el Código Nacional de Procedimientos Penales.
 
@@ -215,15 +215,15 @@ El Tribunal, las Salas, el Tribunal de Justicia Administrativa y los Juzgados fu
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Las autoridades judiciales rechazarán la intervención de las personas que carezcan de título o cédula de Licenciado en Derecho debidamente registrado, cuando comparezcan en calidad de apoderados generales o especiales de otro, cualquiera que sea el nombre con el que se les designe.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 6 Ter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Todos los asuntos deberán resolverse en un plazo máximo de seis meses contados a partir del momento de su radicación, en los términos que señalen las disposiciones jurídicas aplicables.
 
@@ -233,17 +233,17 @@ En caso de cumplirse con el plazo señalado en los párrafos que anteceden y que
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 6 Quáter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Siempre que en el ejercicio de sus facultades las autoridades judiciales impongan multas como medidas disciplinarias, cuando recaigan sobre personas que perciban sueldo del Erario Público del Estado, se dará aviso de su imposición a la Oficina respectiva a efecto de que se haga el descuento correspondiente.
 
 #### Capítulo Segundo · De la Competencia Territorial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Sin perjuicio de la atribución del Órgano de Administración Judicial, en materia civil, familiar y mercantil, el territorio del Estado se dividirá en los Distritos Judiciales siguientes:
 
@@ -265,25 +265,25 @@ VII. XICOHTENCATL, con sede en la Villa Vicente Guerrero, que comprenderá los M
 
 VIII. ZARAGOZA, con sede en la Ciudad de Zacatelco, que comprenderá los Municipios de: Zacatelco, Acuamanala de Miguel Hidalgo, Nativitas, Teolocholco, Tepeyanco, Tetlatlahuca, Xicohtzinco, Santa Apolonia Teacalco, Santa Cruz Quilehtla, San Juan Huactzinco, Santa Catarina Ayometla, Santa Isabel Xiloxoxtla, San Damián Texóloc, San Jerónimo Zacualpan y San Lorenzo Axocomanitla.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 7 Bis.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 El Pleno del Órgano de Administración Judicial, mediante acuerdos generales y conforme a la disponibilidad presupuestaria, determinará la creación de los Juzgados Mercantiles, de Oralidad Mercantil, Laborales, de Oralidad en materia Civil y Familiar, así como de los Juzgados Orales Especializados en Niñas, Niños y Adolescentes, que deban funcionar en el Estado, y establecerá su residencia.
 
 La competencia territorial de los órganos jurisdiccionales señalados en el párrafo anterior, será determinada por el Pleno del Órgano de Administración Judicial mediante acuerdos generales.
 
-*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 7 Ter.
+
+*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 La oralidad es principio rector de la organización y funcionamiento de los órganos jurisdiccionales del Poder Judicial del Estado. Los Juzgados de Oralidad sustanciarán los procedimientos en audiencias públicas, bajo los principios de publicidad, contradicción, concentración, continuidad e inmediación, conforme a la legislación procesal aplicable.
 
 Los Juzgados de Oralidad contarán con salas de audiencia y con sistemas de registro audiovisual que garanticen la conservación, integridad y consulta de las actuaciones, en los términos que determine el Órgano de Administración Judicial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Sin perjuicio de la atribución del Órgano de Administración Judicial, en materia penal el territorio del Estado se dividirá en los Distritos Judiciales siguientes:
 
@@ -291,41 +291,41 @@ I. GURIDI y ALCOCER, con sede en la Ciudad de Tlaxcala de Xicohténcatl, que com
 
 II. SANCHEZ PIEDRAS, con sede en la Ciudad de Apizaco, que comprenderá los Municipios de: Atltzayanca, Apizaco, Atlangatepec, Benito Juárez, Calpulalpan, Cuapiaxtla, Cuaxomulco, El Carmen Tequexquitla, Emiliano Zapata, Españita, Huamantla, Hueyotlipan, Ixtenco, Muñoz de Domingo Arenas, Lázaro Cárdenas, Nanacamilpa de Mariano Arista, Sanctórum de Lázaro Cárdenas, San José Teacalco, San Lucas Tecopilco, Terrenate, Tetla de la Solidaridad, Tlaxco, Tocatlán, Tzompantépec, Xalóztoc, Xaltocan, Yauhquemehcan y Zitlaltépec de Trinidad Sánchez Santos.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2006*
-
 ###### Artículo 8 Bis.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2006*
 
 En materia de administración de justicia para adolescentes los juzgados ejercerán su competencia en todo el territorio del Estado.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 8 Ter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los procedimientos relacionados con mecanismos alternativos de solución de controversias estarán a cargo del Centro Estatal de Mecanismos Alternativos de Solución de Controversias, a través de los especialistas, mediadores y conciliadores adscritos a dicho centro, conforme a lo dispuesto en la Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Tlaxcala, y en la Ley de Mecanismos Alternativos de Solución de Controversias en materia penal aplicable.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2011*
-
 ###### Artículo 8 Quater.
+
+*ADICIONADO, P.O. 2 DE JUNIO DE 2011*
 
 En materia de Ejecución de Sanciones Penales, el Juez ejercerá su competencia en todo el territorio del Estado.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 En la materia constitucional, de Justicia Administrativa, de ejecución de sanciones y de administración de justicia para adolescentes, el Tribunal y sus Salas, ejercerán su competencia en todo el territorio del Estado.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 9 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial, mediante acuerdos generales determinará la creación o especialización de órganos jurisdiccionales para conocer de extinción de dominio, cuya residencia será en la Ciudad Judicial de la comunidad de Santa Anita Huiloac, Municipio de Apizaco. Tales órganos jurisdiccionales contaran con competencia en todo el territorio del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 02 DE DICIEMBRE DE 2026*
 
 El Órgano de Administración Judicial, determinará mediante acuerdos generales, el número de Juzgados de Primera Instancia y los de Oralidad, su residencia, especialidad por materia, competencia territorial, por turno, así como todo aquello necesario para su funcionamiento.
 
@@ -337,9 +337,9 @@ Los Acuerdos relativos se publicarán en el Periódico Oficial del Gobierno del 
 
 #### Capítulo Primero · De la Integración e Instalación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
 
 El Tribunal Superior de Justicia tendrá su residencia en la capital del Estado y se integrará por siete Magistrados. Sin perjuicio que, para el mejor desempeño de sus funciones y eficiencia en la prestación de servicios a la ciudadanía, por acuerdo del Pleno, se autorice también el desarrollo de sus funciones en el recinto denominado “Ciudad Judicial” ubicado en la comunidad de Santa Anita Huiloac del Municipio de Apizaco.
 
@@ -355,9 +355,9 @@ Para ser electo como Magistrada o Magistrado del Poder Judicial del Estado se ne
 
 No podrán fungir como magistrados quienes sean entre sí cónyuges, parientes consanguíneos dentro del cuarto grado y por afinidad en el segundo.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados durarán en el cargo nueve años, cumplido este periodo podrán ser reelectos hasta por un periodo más. Las Magistradas y Magistrados del Tribunal de Disciplina Judicial durarán en el cargo seis años y no podrán ser electos para un nuevo periodo.
 
@@ -369,9 +369,9 @@ Cuando la falta de Magistradas, Magistrados, juezas y jueces del Poder Judicial 
 
 Las licencias de las personas servidoras públicas señaladas en el párrafo anterior, cuando no excedan de un mes, podrán ser concedidas por el Pleno de Tribunal Superior de Justicia para el caso de sus Magistradas y Magistrados, por el Pleno del Tribunal de Disciplina Judicial del Estado para el caso de sus integrantes, y por el Órgano de Administración Judicial para el caso Juezas y Jueces del Poder Judicial del Estado. Las licencias que excedan de este tiempo deberán justificarse y podrán concederse sin goce de sueldo por la mayoría de los miembros presentes del Congreso del Estado o, en sus recesos, por la Comisión Permanente. Ninguna licencia podrá exceder del término de un año.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La persona titular de la Presidencia del Tribunal presidirá la sesión de instalación de los magistrados propietarios entrantes de las Salas del Tribunal Superior de Justicia.
 
@@ -381,9 +381,9 @@ La persona titular de la Presidencia del Tribunal presidirá la sesión de insta
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los Magistrados deberán cumplir con los requisitos a que se refiere el artículo 83 de la Constitución Política del Estado. Percibirán la remuneración asignada en el presupuesto de egresos del Poder Judicial, la cual no podrá ser disminuida durante su ejercicio.
 
@@ -407,15 +407,15 @@ La mecánica y el procedimiento para su entrega, se realizará de conformidad co
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 El Tribunal funcionará en Pleno y en las salas Civil-Familiar y Penal yEspecializada (sic) en Administración de Justicia para Adolescentes. El Presidente del Tribunal no integrará Sala.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para el desarrollo de sus funciones jurisdiccionales:
 
@@ -429,29 +429,29 @@ El Secretario General de Acuerdos del Tribunal, en sus faltas temporales será s
 
 Las ausencias temporales de los funcionarios de las Salas, se cubrirán mediante el procedimiento establecido para sus similares de los Juzgados.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Oficialía de Partes del Pleno funcionará permanentemente, para poder recibir promociones urgentes relativas a los procesos de control constitucional, así como las demás que sean de término fatal.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Poder Judicial del Estado tendrá y administrará su patrimonio por conducto del Órgano de Administración Judicial. Para el desempeño de sus funciones contará con las unidades, departamentos y secciones conforme a su presupuesto de egresos.
 
 #### Capítulo Tercero · Del Pleno
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Tribunal Superior de Justicia se integrará por siete integrantes, Magistradas y Magistrados, incluyendo a su Presidente y serán suplidos en los términos que dispongan la Constitución del Estado y la presente Ley.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para que el Pleno sesione válidamente bastará la concurrencia de cuatro Magistrados, con excepción de los casos previstos en los artículos 81 y 109 fracción VIII de la Constitución Política del Estado, en los que se requerirá la presencia de al menos cinco Magistrados.
 
@@ -465,9 +465,9 @@ Las sesiones se realizarán en el salón de plenos de la sede del Tribunal, salv
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Las sesiones del Pleno serán públicas, excepto cuando así lo disponga el propio Pleno o bien secretas en los casos en que así lo exija la moral y el interés público.
 
@@ -475,9 +475,9 @@ Los Magistrados asistentes a cada sesión deberán firmar las actas que se levan
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 Los Magistrados tendrán voz y voto en las sesiones. Las resoluciones del Pleno del Tribunal se tomarán por unanimidad o mayoría simple de votos, salvo los casos previstos en los artículos 81 fracción V, inciso d) y 109 fracción VIII de la Constitución del Estado, en los que se requerirá, como mínimo, una mayoría de cinco votos.
 
@@ -499,9 +499,9 @@ Los Magistrados no deberán retirarse del Pleno hasta que el Presidente dé por 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2008*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2008*
 
 Son facultades del Tribunal Superior de Justicia funcionando en Pleno:
 
@@ -599,9 +599,9 @@ XXVIII. Solicitar al Tribunal de Disciplina Judicial la imposición de amonestac
 
 XXIX. Las demás que determinen las leyes.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 En el ámbito legislativo material, el Pleno del Tribunal ejercerá las facultades siguientes:
 
@@ -669,9 +669,9 @@ XII. Emitir los acuerdos para determinar el lugar en que deban celebrarse las se
 
 XIII. Las demás que establezcan las leyes.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 27 Bis.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 En el ámbito laboral, el Pleno ejercerá las facultades siguientes:
 
@@ -681,25 +681,25 @@ II. Resolver la recusación a que se refiere el artículo 709-A de la Ley Federa
 
 III. Las demás que establezcan las leyes.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Cuarto · De la Presidencia del Tribunal Superior de Justicia
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 27 Ter.
 
-La Presidencia del Tribunal Superior de Justicia se renovará cada dos años de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la Presidencia a quien alcance mayor votación.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+La Presidencia del Tribunal Superior de Justicia se renovará cada dos años de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la Presidencia a quien alcance mayor votación.
 
 ###### Artículo 27 Quater.
 
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
 En caso de ausencia de la persona titular de la Presidencia del Tribunal Superior de Justicia que no requiera licencia, será suplido por la Magistrada o el Magistrado que haya obtenido el segundo lugar en la votación. Si la ausencia es menor a seis meses y requiere licencia, la Magistrada o el Magistrado en segundo lugar asumirá la Presidencia de manera interina. No obstante, si la ausencia de la Presidenta o el Presidente supera dicho plazo, la Magistrada o Magistrado que ocupó el segundo lugar en la votación ejercerá el cargo de Presidenta o Presidente del Tribunal Superior de Justicia, por un plazo de dos años.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 La persona titular de la Presidencia del Tribunal representará legalmente al Pleno y asumirá para los efectos legales procedentes la representación del Poder Judicial del Estado. Esta representación podrá delegarse a Magistradas o Magistrados, Juezas o Jueces para la celebración de actos administrativos de su competencia.
 
@@ -709,9 +709,9 @@ Cuando se promueva alguna acción conforme al artículo 105 de la Constitución 
 
 (DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Son facultades y obligaciones de la persona titular de la Presidencia del Tribunal Superior de Justicia:
 
@@ -781,9 +781,9 @@ XXIX. Las demás que le confieran las leyes, reglamentos interiores y acuerdos g
 
 #### Capítulo Quinto · De las Salas
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 El Tribunal Superior de Justicia, se integrará por las siguientes Salas:
 
@@ -799,17 +799,17 @@ Las Salas tendrán su residencia oficial en Ciudad Judicial en la comunidad de S
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 Las Salas se integrarán cada una por tres magistrados, quienes por cada ponencia y de manera sucesiva por el período de un año, ejercerán la Presidencia de la Sala de que se trate.
 
 Durante los primeros quince días del mes de enero de cada año, las Salas Colegiadas elegirán a su Presidente, salvo al inicio de su encargo, en que este procedimiento tendrá lugar al día siguiente al en que tenga verificativo la designación de magistrados para su integración. De lo anterior, se levantará acta circunstanciada enviándose de inmediato copia al Pleno del Tribunal Superior de Justicia para su conocimiento y efectos conducentes.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 32 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Recibidos los expedientes por la Secretaría de Acuerdos respectiva, éstos se registrarán en los libros de gobierno interno, anotándose su procedencia de origen, el número que le correspondió en el Juzgado de origen, el nombre de las partes del litigio o proceso, llenándose con esos datos y la nueva numeración que deba llevar el toca de queja o apelación, la carátula, bajo cuya presentación se inicia el trámite de ley de la segunda instancia con la anotación del Magistrado ponente en el asunto y Sala que conoce del mismo.
 
@@ -841,9 +841,9 @@ VI. Las resoluciones deberán ser firmadas por todos los Magistrados y por el Se
 
 (DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Presidencias de Sala tendrán las atribuciones siguientes:
 
@@ -887,9 +887,9 @@ IX. Enviar al Presidente del Tribunal Superior de Justicia los precedentes que s
 
 X. Las demás que resulten necesarias para el adecuado desahogo de los asuntos de la competencia de la Sala.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 36.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 La Sala Civil, Familiar y Mercantil, conocerá de los asuntos siguientes:
 
@@ -945,17 +945,17 @@ IX. Las demás que determinen las Leyes.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 39 Bis.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 En materia penal y en justicia especializada para adolescentes, para efectos del Sistema de Justicia Penal Acusatorio Oral, el recurso de apelación será conocido por la Sala Penal y Especializada en Administración de Justicia para Adolescentes, la cual actuará de forma colegiada para el conocimiento de recursos que provengan de tribunales colegiados y en el caso de aquellos que provengan de jueces unitarios será conocido por un magistrado de la propia Sala, según el tumo que corresponda.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 A la Sala Penal y Especializada en Administración de Justicia para Adolescentes, le corresponderá conocer de:
 
@@ -1013,15 +1013,15 @@ Las atribuciones señaladas en la fracción VIII de este artículo serán ejerci
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 40 Bis.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
 El magistrado que deba conocer de los asuntos en materia de justicia para adolescentes será designado, de manera anual, entre los integrantes de la Sala Penal y Especializada en Justicia para Adolescentes, para que se especialice en la materia y conozca de los asuntos previstos por la Ley de Justicia para Adolescentes, independientemente de sus facultades y funciones como miembro del Pleno y de la Sala Penal.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 40 Ter.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 En materia penal el recurso de apelación que se promueva en contra de la sentencia deberá ser conocido por magistrados que no hubieren intervenido como juzgadores en el mismo asunto en etapas anteriores.
 
@@ -1029,15 +1029,15 @@ El conocimiento de algún recurso de manera unitaria por parte de un magistrado 
 
 #### Capítulo Sexto · De los Magistrados
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Magistradas y los Magistrados serán electos de manera libre, directa y secreta por la ciudadanía el día de las elecciones locales ordinarias del año correspondiente, de conformidad con el procedimiento previsto en el artículo 84 de la Constitución del Estado y en los términos que establezca la Ley de la materia.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 42.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados tendrán las obligaciones siguientes:
 
@@ -1083,9 +1083,9 @@ IX. Las demás que señalen las Leyes.
 
 #### Capítulo Séptimo · De la Secretaría General de Acuerdos y de los Secretarios de Acuerdos de las Salas
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para ser Secretaria o Secretario General de Acuerdos, se requerirá cumplir los requisitos siguientes:
 
@@ -1103,9 +1103,9 @@ Las ausencias de la o el secretario que no excedan de un mes serán suplidas por
 
 La o el secretario durará en su encargo tres años con posibilidad de ser reelecto por un periodo adicional.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para ser Secretaria o Secretario de Acuerdos de las Salas, se requerirá cumplir los requisitos siguientes:
 
@@ -1127,9 +1127,9 @@ Las ausencias de la o el secretario que no excedan de un mes serán suplidas por
 
 La o el secretario durará en su encargo tres años con posibilidad de ser reelecto por un periodo adicional.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 La Secretaria o Secretario General de Acuerdos tendrá las atribuciones siguientes:
 
@@ -1171,9 +1171,9 @@ XIV. Las demás que determinen las Leyes.
 
 Los Secretarios de Acuerdos de la Salas tendrán, en lo conducente, las facultades previstas en el Artículo anterior respecto del procedimiento o trámite que se realice en sus Salas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Séptimo Bis · De la Dirección Jurídica
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 45 Bis.
 
@@ -1203,9 +1203,9 @@ En los Distritos Judiciales en que existan varios Juzgados de igual competencia 
 
 En los casos de excusas o recusaciones, el Juez que se inhiba del conocimiento del asunto lo remitirá al Juzgado del mismo Distrito que corresponda, conforme al turno. Si se tratare de Juzgado único o cuando los demás Jueces estuviesen impedidos, el asunto se remitirá al Distrito Judicial más próximo.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Juezas y los Jueces, independientemente de su competencia por razón de la materia, deberán:
 
@@ -1265,23 +1265,23 @@ XIII. (DEROGADA, P.O. 26 DE AGOSTO DE 2025)
 
 XIV. Ejercer las demás atribuciones que les señalen otras Leyes.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cuando una Jueza o un Juez falten por un término menor a quince días al despacho del juzgado, la secretaria o el secretario de acuerdos respectiva practicará las diligencias y dictará las providencias de mero trámite y resoluciones de carácter urgente, dando aviso de ello al Órgano de Administración Judicial y remitiendo copia de la resolución dictada.
 
 Cuando las ausencias temporales de una Jueza o un Juez fueren superiores a quince días, pero menores a un mes, el Órgano de Administración Judicial podrá autorizarlas y designará a quien deba suplirlo de entre la lista de personas servidoras públicas habilitadas para desempeñar funciones jurisdiccionales a que se refiere la fracción XLI del artículo 68, de esta Ley.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 47 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las ausencias accidentales de la secretaria o el secretario y las temporales que no excedan de un mes, serán cubiertas por otra secretaria o secretario, si hubiere dos o más en el mismo juzgado o, en su defecto, por la o el diligenciario o asistente de notificación que designe la o el Juez respectivo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 47 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las ausencias accidentales de las Diligenciarias y los Diligenciarios o asistentes de notificación, y las temporales que no excedan de un mes, serán cubiertas por otra Diligenciaria o Diligenciario o asistente de notificación del mismo juzgado o en su defecto, por una o un oficial de partes o asistente de atención al público que designe la o el Juez respectivo.
 
@@ -1313,9 +1313,9 @@ V. De la atención y trámite de los exhortos que les dirijan los Jueces del Est
 
 VI. Los demás asuntos que les encomienden las Leyes.
 
-*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 48 Bis.
+
+*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2016*
 
 Los Juzgados Mercantiles y de Oralidad Mercantil conocerán y resolverán:
 
@@ -1381,9 +1381,9 @@ IX. De la elaboración de los registros en que consten los discernimientos de lo
 
 X. De los demás asuntos que le encomienden las Leyes.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 49 Bis.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Los juzgados laborales serán competentes para conocer y resolver:
 
@@ -1395,9 +1395,9 @@ III. De la diligenciación de exhortos, requisitorias y despachos de naturaleza 
 
 IV. De los demás asuntos que les encomienden las leyes y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 49 Ter.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Los juzgados laborales se integrarán por:
 
@@ -1411,27 +1411,27 @@ II. Secretaria o Secretario Instructor, y
 
 III. Las y los servidores públicos que determine el Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 49 Quáter.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Para ser juez o jueza laboral se deberá reunir los requisitos establecidos en la Constitución Política del Estado Libre y Soberano de Tlaxcala.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 49 Quinquies.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Los jueces y juezas laborales tendrán las facultades y obligaciones que establecen la Constitución Política de los Estados Unidos Mexicanos, la Ley Federal del Trabajo y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 49 Sexies.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Los jueces y juezas laborales tienen fe pública en el ejercicio de sus funciones.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Juezas y los Jueces Penales conocerán y resolverán:
 
@@ -1457,9 +1457,9 @@ IV. Los demás asuntos que les encomienden las Leyes.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 50 Bis.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Corresponde a los Jueces de Control:
 
@@ -1501,9 +1501,9 @@ XVI. Llevar un registro fehaciente de todas las comunicaciones entre jueces y Mi
 
 XVII. Ejercer las atribuciones previstas en esta Ley, en el Código Nacional de Procedimientos Penales, así como en los demás ordenamientos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 50 Ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Corresponde a los Jueces del Juicio Oral Penal conocer del juicio oral penal en los casos que establezca el Código Nacional de Procedimientos Penales.
 
@@ -1513,9 +1513,9 @@ El Órgano de Administración Judicial, mediante acuerdos determinará la forma 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 50 Quáter.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Corresponde a los Jueces de Garantías de Adolescentes, en los términos de la Ley de la materia:
 
@@ -1535,9 +1535,9 @@ VII. Ejercer las demás atribuciones que esta Ley o las demás leyes le otorguen
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 50 Quinquies.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los Jueces de Administración de Justicia para Adolescentes conocerán y resolverán:
 
@@ -1547,9 +1547,9 @@ II. Los demás asuntos que les encomienden las leyes.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 50 Sexies.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Corresponde a los Jueces de Ejecución de Medidas aplicables a Adolescentes:
 
@@ -1565,17 +1565,17 @@ V. Visitar los centros de cumplimiento de las medidas impuestas del adolescente,
 
 VI. Las demás atribuciones que esta y otras leyes le asignen.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 50 Septies.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Centro Estatal de Mecanismos Alternativos de Solución de Controversias conocerá de los asuntos que la Ley de la materia le confiere y contará con el personal necesario para su funcionamiento.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 50 Octies.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los Jueces de Ejecución de Sanciones Penales conocerán y resolverán:
 
@@ -1593,9 +1593,9 @@ VI. Visitar los centros de reinserción social, con el fin de cumplir eficazment
 
 VII. Los demás asuntos que les encomienden las leyes.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 El personal de los juzgados se integrará por los Secretarios de Acuerdos, Asistentes de Audiencia, Asistentes de Causa, Proyectistas, Diligenciarios, Asistentes de Notificación, Oficiales de Partes, Asistentes de atención al público, así como los Administradores de Oficina y demás personal de apoyo necesario para su funcionamiento, en los términos que fije el presupuesto.
 
@@ -1611,9 +1611,9 @@ En cada juzgado que conozca de la materia civil, mercantil y familiar habrá un 
 
 En los juzgados laborales, habrá un mediador-conciliador que intervendrá, en apoyo del juez o jueza, sólo en los casos en que la Ley Federal del Trabajo prevea la conciliación ante este órgano Jurisdiccional.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 51 Bis.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los jueces y magistrados en materia penal, y especializados en justicia para adolescentes tienen fe pública en el ejercicio de sus funciones.
 
@@ -1657,9 +1657,9 @@ XVI. Las demás que le confiera la Ley.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 52 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los Juzgados de lo Penal, de Juicio Oral, de Garantías de Adolescentes, de Juicio de Adolescentes y Ejecución de Medidas impuestas a Adolescentes, tendrán además de las atribuciones a las que se refiere el artículo anterior, siempre que sean aplicables a la materia penal, las siguientes:
 
@@ -1699,31 +1699,31 @@ VIII. No ser miembro activo del Ejército y Fuerzas Armadas del País, y
 
 IX. Aprobar los exámenes públicos de oposición, que se efectúen conforme a la Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE MARZO DE 2021*
-
 #### Capítulo Segundo Bis · De los Secretarios Instructores
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE MARZO DE 2021*
 
 ###### Artículo 53 Bis.
 
-En cada uno de los juzgados laborales habrá las y los secretarios instructores autorizados y nombrados que el Órgano de Administración Judicial determine convenientes.
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
+En cada uno de los juzgados laborales habrá las y los secretarios instructores autorizados y nombrados que el Órgano de Administración Judicial determine convenientes.
 
 ###### Artículo 53 Ter.
 
-Las secretarias y secretarios instructores tendrán fe pública, en todo lo relativo al ejercicio de su cargo.
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+Las secretarias y secretarios instructores tendrán fe pública, en todo lo relativo al ejercicio de su cargo.
 
 ###### Artículo 53. Quáter.
 
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+
 Para ser Secretaria o Secretario instructor se requerirá cumplir los requisitos previstos en el artículo 53 de esta Ley, así como demostrar capacitaciones o experiencia en materia laboral.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 53 Quinquies.
+
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
 Las secretarias y secretarios instructores de los juzgados laborales, tendrán las facultades y obligaciones siguientes:
 
@@ -1825,9 +1825,9 @@ X. No retener bajo ningún motivo los expedientes pasado el término señalado p
 
 XI. Las demás que les fijen las leyes.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para ser designado Diligenciario o Diligenciaria se requerirá cumplir con los mismos requisitos que se enumeran en el artículo 53, con excepción de la edad que será de veintiséis años, así como los que al efecto determine el Órgano de Administración Judicial.
 
@@ -1855,9 +1855,9 @@ VIII. Suplir a los diligenciarios en sus ausencias, y
 
 IX. Las demás que determinen las Leyes.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para ser designado Oficial de Partes se requerirá cumplir los requisitos que al efecto determine el Órgano de Administración Judicial.
 
@@ -1865,35 +1865,35 @@ Las ausencias accidentales de la o el Oficial de Partes y las temporales que no 
 
 #### Capítulo Quinto · De los Proyectistas
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 En cada Juzgado, excepto en los del Sistema de Justicia Penal Acusatorio Oral, habrá un Proyectista, quien deberá reunir para su ingreso, los mismos requisitos que el Secretario de Acuerdos, así como los que al efecto determine el Órgano de Administración Judicial.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los proyectistas formularán los proyectos de resoluciones que les encomiende el Juez, excepto en aquéllos asuntos de la competencia de los Jueces del Sistema de Justicia Penal Acusatorio Oral.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los Proyectistas cubrirán las ausencias temporales de las y los Secretarios de Acuerdos de los Juzgados.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
-
 #### Capítulo Sexto · De los Administradores de Oficina
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 60 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 En los Juzgados con procedimiento oral podrá nombrarse un administrador de oficina, con las siguientes atribuciones:
 
@@ -1937,9 +1937,9 @@ XII. Las demás que determine la Ley, el Pleno del Tribunal o el Órgano de Admi
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 60 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Para ser administrador de oficina se requiere:
 
@@ -1955,41 +1955,41 @@ III. No haber sido condenado por delito doloso en los últimos seis años.
 
 ### TITULO CUARTO · ADMINISTRACION DEL PODER JUDICIAL
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Primero · Del Órgano de Administración Judicial
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ##### Sección Primera · Generalidades
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial contará con independencia técnica y de gestión, tendrá a su cargo la administración de todos los órganos del Poder Judicial del Estado, y velará por su buen funcionamiento, autonomía, independencia, imparcialidad y legitimidad.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 61 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Presidencia del Órgano de Administración Judicial será designada mediante sesión del Pleno del mismo. La persona titular de la Presidencia durará dos años en el encargo y ejercerá las atribuciones que le confiere el artículo 72 de esta Ley.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para el debido cumplimiento de sus funciones, el Órgano de Administración Judicial expedirá acuerdos generales, tomando en consideración lo dispuesto al respecto por la Constitución del Estado y esta Ley; mismo que se publicará en el Periódico Oficial del Gobierno del Estado, para los fines de su divulgación y observancia legal.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial estará integrado por cinco personas en los términos del artículo 85 de la Constitución del Estado, y funcionará en Pleno o a través de Comisiones.
 
 El Pleno estará conformado por la totalidad de sus integrantes, y sólo podrá funcionar con la presencia de al menos cuatro de sus miembros.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las personas integrantes del Órgano de Administración Judicial cumplir con los requisitos siguientes:
 
@@ -1999,9 +1999,9 @@ II. Contar con experiencia profesional mínima de cinco años;
 
 III. Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del Órgano de Administración Judicial, con antigüedad mínima de cinco años, y IV. No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 64 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 En caso de defunción, renuncia o ausencia definitiva de alguna de las personas integrantes, la autoridad que le designó hará un nuevo nombramiento por el tiempo que reste al periodo de designación respectivo.
 
@@ -2019,9 +2019,9 @@ Cuando la licencia fuere por un periodo superior a quince días naturales, será
 
 (DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2008*
-
 ###### Artículo 65 Ter.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2008*
 
 Las resoluciones del Pleno del Órgano de Administración Judicial se tomarán por el voto de la mayoría de las y los integrantes presentes, y por mayoría calificada de cuatro votos en los casos que así se requiera por el artículo 68 de esta Ley.
 
@@ -2039,35 +2039,35 @@ La o el integrante que disintiere de la mayoría podrá formular voto particular
 
 DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 ##### Sección Segunda · Del Funcionamiento del Órgano de Administración Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 67.
 
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+
 El Órgano de Administración Judicial tendrá cada año dos períodos de sesiones. El primero comenzará el primer día hábil del mes de enero y terminará el último día hábil de la primera quincena del mes de julio, y el segundo comenzará el primer día hábil del mes de agosto y terminará el último día hábil de la primera quincena del mes de diciembre.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 67 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Al clausurar sus períodos ordinarios de sesiones, el Pleno del Órgano de Administración Judicial designará a las y los integrantes que deban proveer los trámites y resolver los asuntos de notoria urgencia que se presenten durante los recesos, así como a las y los secretarios y personas empleadas que sean necesarias para apoyar sus funciones.
 
 Al reanudarse el correspondiente período ordinario de sesiones, las y los integrantes darán cuenta al Pleno del Órgano de Administración Judicial de las medidas que hayan tomado, a fin de que éste acuerde lo que proceda.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 67 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las sesiones ordinarias del Pleno del Órgano de Administración Judicial serán privadas y se celebrarán en los días y horas que el mismo determine mediante acuerdos.
 
 El Pleno del Órgano de Administración Judicial podrá sesionar de manera extraordinaria a solicitud de cualquiera de sus integrantes. Dicha solicitud deberá presentarse a la persona titular de la Presidencia del propio Órgano de Administración Judicial a fin de que emita la convocatoria correspondiente.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Son atribuciones del Órgano de Administración Judicial las siguientes:
 
@@ -2175,27 +2175,27 @@ XLIX. Generar y coordinar una Política de Difusión de la Cultura Jurídica y e
 
 L. Desempeñar cualquier otra función que las normas constitucionales o legales encomienden al Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial observará la perspectiva de género, de forma transversal, progresiva, y equitativa en el desempeño de sus atribuciones, programas y acciones, con el objeto de garantizar a las mujeres y hombres, el ejercicio y goce de sus derechos humanos, en igualdad de condiciones y velará por que los órganos a su cargo así lo hagan.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Órgano de Administración Judicial deberá establecer mediante acuerdo general las áreas especializadas en la Periódico Oficial No. Extraordinario, Agosto 26 delprevención y erradicación de la violencia sexual y de género en el Poder Judicial del Estado, y velará porque las mismas cuenten con las atribuciones y recursos suficientes para implementar estrategias de prevención, brindar atención y proponer los mecanismos de sanción en casos de acoso sexual y cualquier otra forma de violencia sexual y de género a las personas trabajadoras del Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial será responsable de la administración de la Carrera Judicial del Poder Judicial, en los términos que establecen la Constitución del Estado y esta Ley.
 
-*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 68 Quáter 1.
+
+*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2026*
 
 Para la designación de personas juzgadoras interinas se sujetará a lo siguiente:
 
@@ -2213,39 +2213,39 @@ VI. La designación deberá realizarse en un plazo breve que evite la suspensió
 
 VII. El Tribunal de Disciplina Judicial vigilará el desempeño de las personas juzgadoras interinas y podrá proponer su remoción por causa justificada.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial podrá crear, mediante acuerdo, órganos jurisdiccionales especializados en el Sistema Integral de Justicia Penal para Adolescentes, o bien, habilitar órganos jurisdiccionales especializados en el sistema penal acusatorio para que ejerzan dicha función, siempre que cuenten con la formación, capacitación y especialización necesarias para tal efecto.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial contará con una Junta de Coordinación que dependerá administrativamente de éste, pero fungirá como agencia permanente de coordinación y comunicación institucional entre el Órgano de Administración Judicial y el Tribunal de Disciplina Judicial. La Junta de Coordinación estará encabezada por la o el Secretario Ejecutivo del Pleno del Órgano de Administración Judicial y por la persona titular de la Secretaría de Acuerdos del Tribunal de Disciplina Judicial. La Junta de Coordinación tendrá las atribuciones contenidas en esta Ley y las que determine el Órgano de Administración Judicial mediante acuerdo general.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Órgano de Administración Judicial podrá ordenar la creación mediante acuerdo general, las direcciones, unidades y áreas administrativas que conformen la estructura orgánica administrativa del propio Órgano necesarias para su buen funcionamiento. 2025 Página 19
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Con excepción de los casos a que se refiere el Artículo 68 de esta Ley, el Pleno del Órgano de Administración Judicial podrá establecer mediante acuerdos, cuáles de las atribuciones previstas en el propio artículo podrán ejercitarse por las Comisiones creadas por el Pleno. Las Comisiones tendrán facultades decisorias o consultivas según determine el reglamento expedido por el Pleno del propio Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 68 Nonies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Órgano de Administración Judicial contará con las personas servidoras públicas que establece esta Ley, las personas secretarias técnicas y el personal subalterno que determine el presupuesto, las cuales podrán ser nombradas y removidas de conformidad con lo previsto en las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las resoluciones del Pleno del Órgano de Administración Judicial constarán en acta y deberán firmarse por la persona titular de la Presidencia y la o el Secretario Ejecutivo, y notificarse personalmente a las partes interesadas a más tardar al día siguiente de su aprobación.
 
@@ -2253,45 +2253,45 @@ La notificación y, en su caso, la ejecución de las mismas deberá realizarse p
 
 El Pleno del Órgano de Administración Judicial deberá ordenar la publicación de sus reglamentos, acuerdos o resoluciones en el Periódico Oficial del Gobierno del Estado de Tlaxcala, cuando pudieran resultar de interés general.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial establecerá las Comisiones permanentes o transitorias que estime pertinentes para el adecuado desempeño de sus funciones, cuyo número y atribuciones se determinará mediante acuerdos generales del Pleno. Las Comisiones deberán estar conformadas cuando menos por tres integrantes.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Órgano de Administración Judicial determinará las Página 20 Periódicoatribuciones y que asuntos serán dictaminados por las Comisiones, pero votados en Pleno.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Comisiones serán competentes para substanciar y resolver en primera instancia los procedimientos de responsabilidad administrativa por faltas no graves, seguidos contra las personas que desempeñan funciones administrativas en el Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Comisiones creadas elegirán a la persona titular de la Presidencia, y determinarán el tiempo que deba permanecer en el cargo y las funciones que deba ejercer, previa autorización del Pleno del Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las resoluciones de las Comisiones se tomarán por mayoría de votos de sus integrantes, quienes no podrán abstenerse de votar, salvo que exista algún impedimento. Las Comisiones calificarán las excusas e impedimentos de sus miembros.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 En todos aquellos casos en los que no fuere posible la resolución de un asunto en Comisiones, su conocimiento y resolución pasará al Pleno del Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 69 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Comisiones contarán con las secretarías ejecutivas de Comisiones necesarias para su adecuado funcionamiento, cuyas atribuciones determinará el Pleno del Órgano de Administración Judicial mediante acuerdos. Las y los secretarios ejecutivos deberán cumplir con los requisitos siguientes:
 
@@ -2309,13 +2309,13 @@ III. No haber sido condenado por delito doloso con sanción privativa de liberta
 
 (DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 ##### Sección Tercera · De la Presidencia del Órgano de Administración Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 72.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Son atribuciones de la persona titular de la Presidencia del Órgano de Administración Judicial, las siguientes:
 
@@ -2355,21 +2355,21 @@ XV. Las demás que determinen las leyes, el Pleno, los reglamentos y acuerdos ge
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE SECCIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE DICIEMBRE DE 2008*
-
 ##### Sección Primera · Secretaría Ejecutiva
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE DICIEMBRE DE 2008*
 
 ###### Artículo 72 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial contará con una Secretaria o Secretario Ejecutivo del Pleno, cuya estructura y atribuciones serán determinadas por el Pleno del Órgano de Administración Judicial mediante acuerdos.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
-
 ###### Artículo 73.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
 Son requisitos para ser Secretario Ejecutivo:
 
@@ -2393,23 +2393,23 @@ V. No haber sido condenado por delito intencional o por cualquier otra conducta 
 
 VI. Las demás que al efecto determine el Órgano de Administración Judicial
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 73 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Secretaria o Secretario Ejecutivo del Pleno, a través de la Junta de Coordinación, auxiliará al Tribunal de Disciplina Judicial en la sustanciación de procedimientos disciplinarios y de responsabilidad que se lleven a cabo contra servidores públicos adscritos a los órganos auxiliares a cargo del Órgano de Administración Judicial, conforme a lo que dispongan la presente Ley y los respectivos acuerdos que para tal efecto se expidan.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Secretaria o Secretario Ejecutivo del Pleno del Órgano de Administración Judicial deberá presentar quejas o denuncias ante el Tribunal de Disciplina Judicial, así como proporcionar al Tribunal de Disciplina Judicial, la información y documentación que pueda constituir indicio o medios de prueba en la investigación y determinación de responsabilidades administrativas de las personas trabajadoras del Poder Judicial del Estado.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
 Para el despacho de los asuntos a su cargo, el Secretario Ejecutivo contará con los siguientes departamentos:
 
@@ -2417,13 +2417,13 @@ a) De Recursos Humanos.
 
 b) De Recursos Materiales.
 
-*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
-
 ##### Sección Primera Bis · De los Órganos Auxiliares
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 75 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para su adecuado funcionamiento, el Órgano de Administración Judicial contará con los órganos auxiliares siguientes:
 
@@ -2449,9 +2449,9 @@ X. El Instituto de Especialización Judicial, y
 
 XI. El Centro Estatal de Mecanismos Alternativos de Solución de Controversias del Poder Judicial del Estado de Tlaxcala en los términos que establece la Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Tlaxcala.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 75 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La estructura orgánica y el personal adscrito a los órganos auxiliares se determinarán conforme a lo dispuesto en la presente Ley, disposiciones jurídicas aplicables y en los acuerdos que para tal efecto emita el Órgano de Administración Judicial, considerando la disponibilidad presupuestaria.
 
@@ -2461,9 +2461,9 @@ La estructura orgánica y el personal adscrito a los órganos auxiliares se dete
 
 Para ser Tesorero se requerirá cumplir con los requisitos previstos en el Artículo 73 de esta Ley, con excepción de la profesión, que deberá ser de licenciado en cualquier rama de las ciencias económico administrativas.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tesorero tendrá las funciones siguientes:
 
@@ -2475,31 +2475,31 @@ III. Elaborar el Presupuesto Anual de Egresos del Poder Judicial, el cual remiti
 
 IV. Las demás que le encomienden el Pleno del Órgano de Administración Judicial y demás disposiciones legales.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Tesorería contará con el Departamento de Contabilidad y el personal de apoyo que le asigne el Órgano de Administración Judicial.
 
 ##### Sección Tercera · Contraloría
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 78 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Contraloría es un órgano auxiliar del Órgano de Administración Judicial con independencia técnica y de gestión, competente para realizar las auditorías, revisiones e inspecciones con el propósito de verificar el cumplimiento a la normativa aplicable; promover, evaluar y fortalecer el buen funcionamiento del control interno, así como para investigar hechos relacionados con los procedimientos de responsabilidad administrativa cometidos por los servidores públicos que desempeñen funciones administrativas, en los términos establecidos en las disposiciones jurídicas aplicables.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Para ser Contralor se requiere cumplir con los requisitos previstos en el artículo 73 de esta Ley, con excepción de la edad que será de treinta y cinco años como mínimo.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Contraloría tendrá las atribuciones siguientes:
 
@@ -2521,9 +2521,9 @@ VIII. Coadyuvar con el Órgano de Evaluación de Desempeño adscrito al Tribunal
 
 IX. Investigar hechos que puedan constituir faltas administrativas cometidas por el personal administrativo del Poder Judicial del Estado, y X. Las demás que determinen los reglamentos y acuerdos generales correspondientes.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Contraloría, para el ejercicio de sus funciones, contará con las unidades administrativas siguientes:
 
@@ -2533,9 +2533,9 @@ II. Dirección de Investigación, y
 
 III. Las demás que determine el Pleno del Órgano de Administración Judicial.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Ter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Dirección de Auditoría de la Contraloría tendrá como propósito inspeccionar y verificar el cumplimiento de las normas de funcionamiento administrativo y operativo de los órganos del Poder Judicial del Estado que confiere la ley al Órgano de Administración Judicial.
 
@@ -2543,15 +2543,15 @@ La realización de auditorías tendrá como finalidad facilitar al Órgano de Ad
 
 Las funciones, atribuciones y lineamientos de actuación de la Dirección de Auditoría se determinarán por el Pleno del Órgano mediante reglamentos y acuerdos, sin perjuicio de las facultades conferidas al Tribunal de Disciplina Judicial en materia de vigilancia y disciplina.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Quater.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Dirección de Investigación será competente para investigar la presunta comisión de faltas administrativas no graves por parte del personal que desempeña labores administrativas en el Poder Judicial del Estado y será considerada autoridad investigadora en términos de la Ley General de Responsabilidades Administrativas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las funciones que en esta Ley y mediante reglamentos y acuerdos se confieran a la Dirección de Auditoría serán ejercitadas por las y los auditores, quienes tendrán el carácter de personas representantes del Órgano de Administración Judicial para esos efectos.
 
@@ -2559,9 +2559,9 @@ Las personas auditoras serán designadas por el propio Órgano de Administració
 
 El Órgano de Administración Judicial establecerá, mediante acuerdos, los sistemas que permitan evaluar de manera periódica el desempeño y la honorabilidad de las y los auditores y, en caso de identificar irregularidades, notificará al Tribunal de Disciplina Judicial para los efectos correspondientes.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las personas auditoras, de acuerdo con los sorteos periódicos que realice la Contraloría, deberán inspeccionar de manera ordinaria los órganos auxiliares y jurisdiccionales estatales a cargo del Órgano de Administración Judicial cuando menos una vez por año, de conformidad con las disposiciones generales que emita el propio Órgano de Administración Judicial en esta materia.
 
@@ -2571,23 +2571,23 @@ Las personas auditoras deberán informar con la debida oportunidad a las y los t
 
 La Contraloría podrá ordenar de oficio o a petición del Órgano de Administración Judicial la celebración de auditorías extraordinarias para verificar el cumplimiento de cualquier cuestión que resulte de trascendencia para el cumplimiento de las atribuciones y competencia del Órgano, siempre que a su juicio existan elementos que hagan necesaria la inspección.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cuando del resultado de las auditorías ordinarias o extraordinarias de inspección que realicen las personas auditoras se adviertan posibles faltas administrativas o irregularidades, se deberá dar vista de manera inmediata a la Dirección General de Investigación para que proceda conforme a sus atribuciones.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El procedimiento de responsabilidad administrativa se regirá en todo lo que resulte aplicable por lo previsto en la presente Ley, y por los acuerdos generales que dicte para tal efecto el Pleno del Órgano de Administración Judicial.
 
 ##### Sección Cuarta · Servicios Periciales
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 80 Nonies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Departamento de Servicios Periciales es un área técnica del Órgano de Administración Judicial de naturaleza y finalidad exclusivamente periciales. Su objeto es el auxilio específico a los tribunales en los casos que determine la Ley.
 
@@ -2627,31 +2627,31 @@ III. Suscribir convenios de colaboración con las diversas Dependencias de la Ad
 
 IV. Las demás que fijen las Leyes.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 84 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los peritos de las diferentes especialidades que prestan sus servicios como auxiliares de la administración de justicia, cobrarán conforme al arancel que determine el Pleno del Órgano de Administración Judicial en forma anual.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE MARZO DE 2021*
-
 ##### Sección Cuarta Bis · Unidad de Peritos Judiciales en Materia Laboral
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2021*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE MARZO DE 2021*
 
 ###### Artículo 84 Ter.
 
-La Unidad de Peritos Judiciales es un área técnica cuyo objeto es el auxilio exclusivo a los Juzgados Laborales, en los casos que así lo determine la Ley, mediante la emisión de dictámenes periciales.
-
 *ADICIONADO, P.O. 16 DE MARZO DE 2021*
+
+La Unidad de Peritos Judiciales es un área técnica cuyo objeto es el auxilio exclusivo a los Juzgados Laborales, en los casos que así lo determine la Ley, mediante la emisión de dictámenes periciales.
 
 ###### Artículo 84 Quáter.
 
+*ADICIONADO, P.O. 16 DE MARZO DE 2021*
+
 El peritaje en los asuntos judiciales que se sustancien ante los Juzgados Laborales, es una función pública. Los profesionales, técnicos o prácticos en cualquier ciencia, materia, arte u oficio que funjan como peritos y que presten sus servicios a la administración pública, están obligados a cooperar con dichas autoridades en los asuntos que les sean encomendados.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 84 Quinquies.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Además de los requisitos establecidos en el artículo 83 de esta Ley, quien funja como perito en auxilio de los Juzgados Laborales deberá acreditar su pericia mediante examen que presentará ante un jurado que designe el Órgano de Administración Judicial; la decisión del jurado será irrecurrible.
 
@@ -2673,15 +2673,15 @@ IV. Facilitar a los interesados dentro del local que ocupe el archivo, los exped
 
 V. Las demás que fijen otras disposiciones legales.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial del Poder Judicial reglamentará la organización del archivo, la conservación de los expedientes y la debida prestación del servicio de consulta de los mismos, y determinará la forma de los asientos, índices y libros que en la misma oficina deben llevarse, y en su defecto, la persona titular de la Presidencia del Órgano de Administración Judicial podrá acordar, en todo caso, las medidas que considere convenientes.
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 86 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Se depositarán en el Archivo Judicial:
 
@@ -2703,53 +2703,53 @@ El Consejo de la Judicatura emitirá un acuerdo en el que se establezcan las bas
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 86 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Tribunal remitirá al archivo los expedientes respectivos. Para su resguardo se llevará un libro en el que se hará constar, en forma de inventario, los expedientes que contenga cada remisión y al pie de este inventario pondrá su recibo correspondiente, el titular del archivo.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 86 Quáter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 La extracción de expedientes o documentos del Archivo Judicial, sólo podrá realizarse mediante orden escrita de la autoridad que lo haya remitido al archivo o de quien legalmente la sustituya. La orden se colocará en el lugar que ocupó el expediente extraído y el documento respectivo de salida será suscrito por persona autorizada.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 86 Quinquies.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 El examen de libros, documentos o expedientes del Archivo Judicial solo podrá hacerse dentro de la oficina y en presencia de personal de la misma, por los interesados o sus procuradores, o por cualquier abogado debidamente acreditado, previo oficio del titular del órgano jurisdiccional que los remitió, el que deberá entregarse para su debido registro en el Archivo.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 86 Sexies.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cualquier defecto, irregularidad o infracción que advierta el titular del Archivo en relación con los expedientes o documentos que se le remitan para su depósito lo comunicará a la persona titular de la Presidencia del Órgano de Administración Judicial, quien procederá conforme a la Ley.
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 86 Septies.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los archivos de las Salas y Juzgados estarán a cargo de sus respectivos Secretarios de Acuerdos y en los Juzgados del Sistema de Justicia Penal Acusatorio Oral, estarán a cargo del Administrador de Oficina.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ##### Sección Sexta · Unidad de Igualdad de Género
 
-*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2015*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 27 DE NOVIEMBRE DE 2015*
 
 ###### Artículo 86 Octies.
 
-La Unidad de Igualdad de Género es el órgano responsable de promover e implantar, en el interior del Poder Judicial del Estado, una cultura con enfoque de género y sin discriminación, incorporándola permanente al diseño, programación, presupuestación, ejecución y evaluación de las políticas públicas institucionales, a fin de eliminar toda clase de diferencias arbitrarias, injustas o desproporcionadas, en razón de su sexo o género, tanto en el interior de la Institución como en los procesos y las resoluciones judiciales.
-
 *ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
+La Unidad de Igualdad de Género es el órgano responsable de promover e implantar, en el interior del Poder Judicial del Estado, una cultura con enfoque de género y sin discriminación, incorporándola permanente al diseño, programación, presupuestación, ejecución y evaluación de las políticas públicas institucionales, a fin de eliminar toda clase de diferencias arbitrarias, injustas o desproporcionadas, en razón de su sexo o género, tanto en el interior de la Institución como en los procesos y las resoluciones judiciales.
+
 ###### Artículo 86 Nonies.
+
+*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 La Unidad de Igualdad de Género tendrá las funciones siguientes:
 
@@ -2763,15 +2763,15 @@ IV. Diseñar e implementar una política laboral libre de violencia, sin acoso l
 
 V. Atender, asesorar, orientar y canalizar a la instancia correspondiente, las quejas que se presenten por violaciones al derecho de igualdad de las y los que laboran en esta Institución.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 86 Decies.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Unidad de Igualdad de Género se integrará por un titular y por el personal administrativo requerido que determine el Órgano de Administración Judicial y permita el presupuesto del Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2015*
-
 ###### Artículo 86 Undecies.
+
+*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2015*
 
 El Titular de la Unidad de Igualdad de Género, tendrá las atribuciones siguientes:
 
@@ -2803,13 +2803,13 @@ V. Hacer entrega en cualquier momento al órgano de control interno y al Órgano
 
 VI. Las demás que establezca el Reglamento de la Ley Orgánica, así como el Pleno y el Órgano de Administración Judicial.
 
-*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
-
 ##### Sección Séptima · De la Unidad de Administración Judicial
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 86 Duodecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Unidad de Administración Judicial tendrá las atribuciones siguientes:
 
@@ -2849,19 +2849,19 @@ XVII. Suscribir, en términos de la normativa aplicable, los contratos y conveni
 
 XVIII. Aportar al Tribunal Superior de Justicia todos los elementos necesarios para elaborar el anteproyecto de Presupuesto Anual de Egresos del Tribunal Superior de Justicia a efecto de que sea incluido en el proyecto de Presupuesto del Poder Judicial del Estado.
 
-*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
-
 ##### Sección Octava · De la Unidad de Administración del Tribunal de Disciplina Judicial
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADA, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 86 Terdecies.
 
-La Unidad de Administración del Tribunal de Disciplina Judicial es un órgano auxiliar del Órgano de Administración Judicial encargado de administrar los recursos humanos, materiales y tecnológicos del Tribunal de Disciplina Judicial, conforme a los reglamentos, presupuesto y acuerdos que expida el Órgano de Administración Judicial.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
+La Unidad de Administración del Tribunal de Disciplina Judicial es un órgano auxiliar del Órgano de Administración Judicial encargado de administrar los recursos humanos, materiales y tecnológicos del Tribunal de Disciplina Judicial, conforme a los reglamentos, presupuesto y acuerdos que expida el Órgano de Administración Judicial.
+
 ###### Artículo 86 Quaterdecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La Unidad de Administración del Tribunal de Disciplina Judicial tendrá las atribuciones siguientes:
 
@@ -2905,9 +2905,9 @@ XVIII. Aportar al Tribunal de Disciplina Judicial todos los elementos necesarios
 
 #### Capítulo Primero · Del Instituto de Especialización Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Instituto de Especialización Judicial es el órgano auxiliar del Órgano de Administración Judicial con autonomía técnica y de gestión, responsable de diseñar e implementar los procesos de formación, capacitación, evaluación, certificación y actualización del personal de carrera judicial y administrativo del Poder Judicial y de sus órganos auxiliares. Estará a cargo de una Directora o Director que será nombrado por el Pleno del Órgano de Administración Judicial, su organización, funcionamiento y atribuciones se regirán por el reglamento que al efecto expida el Órgano de Administración Judicial de conformidad al presupuesto que le sea aprobado.
 
@@ -2917,21 +2917,21 @@ Para ser Director del Instituto de Especialización Judicial se requerirá cumpl
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Instituto de Especialización Judicial, podrá celebrar convenios con las diferentes instituciones de educación superior del país y del extranjero, así como con cualquier persona física o moral, para el cumplimiento de sus objetivos.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Instituto contará con un Comité Académico designado por el Órgano de Administración Judicial y tendrá como función participar de manera conjunta con la Directora o el Director, en la formulación de los programas de investigación, preparación y capacitación de los alumnos del Instituto, los mecanismos de evaluación y en todo lo relacionado con los concursos de oposición y exámenes de aptitud, los que deberán ser autorizados por el Órgano de Administración Judicial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 02 DE DICIEMBRE DE 2026*
-
 ###### Artículo 91.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 02 DE DICIEMBRE DE 2026*
 
 El Instituto de Especialización Judicial tendrá las atribuciones siguientes:
 
@@ -2969,23 +2969,23 @@ VII. Diseñar e impartir programas de formación en destrezas de litigación y r
 
 Los servidores públicos del Poder Judicial estarán obligados a asistir a los cursos de capacitación y actualización que el Instituto brinde para cada nivel de la carrera judicial. La inasistencia injustificada será motivo de rescisión de la relación laboral, sin responsabilidad para el Poder Judicial.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 92 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial determinará los casos en los que el Instituto de Especialización Judicial llevará a cabo cursos de preparación, previos a la aplicación de los exámenes correspondientes a las distintas categorías que conforman la carrera judicial.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 92 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Instituto promoverá la realización de los estudios necesarios para el mejoramiento de las actividades del Poder Judicial del Estado.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 92 Quáter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial regulará lo no previsto mediante acuerdos y disposiciones generales.
 
@@ -2995,9 +2995,9 @@ El Órgano de Administración Judicial regulará lo no previsto mediante acuerdo
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 El ingreso, formación, permanencia, promoción, especialización, evaluación y reconocimiento de los servidores públicos de carácter jurisdiccional del Poder Judicial del Estado, se hará mediante el sistema de Carrera Judicial, la cual se regirá por los principios de legalidad, profesionalismo, objetividad, imparcialidad, independencia, excelencia y antigüedad.
 
@@ -3031,9 +3031,9 @@ e) Oficial de Partes.
 
 f) Los asistentes jurídicos de los Juzgados del Sistema de Justicia Penal Acusatorio y Oral que determine el Órgano de Administración Judicial mediante acuerdos generales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 95.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial, designará a los servidores públicos del Poder Judicial, a que se refieren el artículo anterior, a través de exámenes públicos de oposición, que se llevarán a cabo bajo las bases siguientes:
 
@@ -3065,25 +3065,25 @@ III. Deberá dirigirse a todos los abogados del Estado y preferentemente a los s
 
 IV. La decisión del Jurado será inapelable y se tomará por mayoría simple de votos, se dará a conocer en el mismo día de la evaluación y se preferirá en igualdad de circunstancias a las personas que formen parte de la carrera judicial.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los miembros del jurado podrán ser recusados con causa debidamente probada, con quince días de anticipación a la celebración del examen. El Pleno del Órgano de Administración Judicial calificará el impedimento y en su caso, ordenará la sustitución del sinodal. A los miembros del jurado les serán aplicables las causas de impedimentos que al respecto señala el Código Nacional de Procedimientos Civiles y Familiares.
 
 ##### Sección Segunda · Examen de Oposición
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El examen de oposición es el procedimiento cuyo objetivo será comprobar la idoneidad de los servidores públicos del Poder Judicial o quienes aspiren a ingresar a la Carrera Judicial. Será abierto a todos los abogados de la entidad sin discriminación alguna.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 97 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 La organización y celebración de los exámenes de aptitud para las categorías a que se refieren los incisos b) a e) de la fracción II del artículo 94 de esta ley, estarán a cargo del Instituto de Especialización Judicial con la participación del Comité Académico en los términos de las bases que para ese efecto se dicten.
 
@@ -3111,13 +3111,11 @@ III. Oral, y
 
 IV. Psicológica.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 99.
 
-Dentro de los ocho días siguientes al examen, el Pleno del Órgano de Administración Judicial designará como servidor público, a quien haya obtenido las calificaciones más altas y expedirá el nombramiento correspondiente para el inicio de las funciones.
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
+Dentro de los ocho días siguientes al examen, el Pleno del Órgano de Administración Judicial designará como servidor público, a quien haya obtenido las calificaciones más altas y expedirá el nombramiento correspondiente para el inicio de las funciones.
 
 ### TÍTULO SEXTO · DEL TRIBUNAL DE DISCIPLINA JUDICIAL
 
@@ -3125,9 +3123,11 @@ Dentro de los ocho días siguientes al examen, el Pleno del Órgano de Administr
 
 #### Capitulo Primero · Disposiciones Generales
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 100.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial es un órgano del Poder Judicial del Estado con independencia técnica, de gestión y para emitir resoluciones, que tiene por objeto la investigación, substanciación y resolución de los procedimientos de responsabilidades administrativas de las y los servidores públicos que desempeñan funciones jurisdiccionales en el Poder Judicial del Estado, así como la resolución de los recursos de revisión en los procedimientos administrativos del personal administrativo tratándose de faltas graves.
 
@@ -3135,47 +3135,47 @@ El Tribunal de Disciplina Judicial se encargará de la evaluación y seguimiento
 
 Funcionará en Pleno y en Comisiones y contará con los órganos auxiliares que resulten necesarios para el desempeño de sus atribuciones.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial se integrará por tres personas electas por la ciudadanía a nivel estatal conforme al procedimiento establecido en el artículo 84 de la Constitución del Estado y en las leyes de la materia.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Bis.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Tribunal de Disciplina Judicial determinará mediante acuerdos el número y los periodos de sesiones tanto del propio Pleno, como de sus Comisiones, así como la periodicidad con la que se celebrarán y las condiciones en las que se desarrollarán.
 
 El Pleno y las Comisiones del Tribunal de Disciplina Judicial podrán sesionar de manera extraordinaria a solicitud de cualquiera de sus integrantes. Dicha solicitud deberá presentarse a la Presidencia del propio Tribunal de Disciplina Judicial a fin de que emita la convocatoria correspondiente.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Ter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Para ser electo Magistrado o Magistrada del Tribunal de Disciplina Judicial, se deberán cumplir los requisitos establecidos en el artículo 83 de la Constitución del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Tribunal de Disciplina Judicial determinará mediante acuerdos el número y especialidad de las Comisiones. En el ejercicio de esa facultad, el Pleno establecerá cuando menos una comisión para substanciar y resolver el procedimiento administrativo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial contará con el Órgano de Investigación de Responsabilidades Administrativas y el Órgano de Evaluación del Desempeño Judicial, como auxiliares, con autonomía de gestión, a efecto de dar cumplimiento a las obligaciones derivadas del ejercicio de su competencia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Investigación tendrá a su cargo la investigación de los hechos u omisiones que puedan constituir responsabilidades administrativas de las personas que ejercen funciones jurisdiccionales en el Poder Judicial del Estado, en los términos establecidos en esta Ley, en los acuerdos que emita el Tribunal de Disciplina Judicial, así como en la Ley General de Responsabilidad Administrativas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 101 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Evaluación de Desempeño Judicial será el competente de la evaluación y seguimiento del desempeño de los órganos jurisdiccionales del Poder Judicial del Estado, en los términos previstos en esta Ley y en los acuerdos generales que emita el Tribunal de Disciplina Judicial.
 
@@ -3183,79 +3183,79 @@ La evaluación deberá considerar los elementos cualitativos y cuantitativos rel
 
 La función judicial comprenderá tanto la actividad jurisdiccional como la administrativa relacionada directamente con la impartición de justicia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Segundo · De sus resoluciones
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 102.
 
-Las resoluciones deberán estar debidamente fundadas y motivadas, exponiendo la valoración de las pruebas, la calificación de la conducta probada, la individualización de la sanción y, de ser el caso, la posible reparación del daño.
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+Las resoluciones deberán estar debidamente fundadas y motivadas, exponiendo la valoración de las pruebas, la calificación de la conducta probada, la individualización de la sanción y, de ser el caso, la posible reparación del daño.
 
 ###### Artículo 102 Bis.
 
-Las razones que justifiquen las resoluciones que emita el Pleno del Tribunal de Disciplina Judicial por mayoría de votos constituirán precedentes vinculantes para las Comisiones del propio Tribunal, en los casos en los que se actualicen hechos relevantes similares.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las razones que justifiquen las resoluciones que emita el Pleno del Tribunal de Disciplina Judicial por mayoría de votos constituirán precedentes vinculantes para las Comisiones del propio Tribunal, en los casos en los que se actualicen hechos relevantes similares.
 
 ###### Artículo 102 Ter.
 
-Al emitir sus resoluciones, el Pleno y las Comisiones del Tribunal de Disciplina Judicial, siempre deberán atender los precedentes que les resulten vinculantes. A partir de éstos, deberán construir una doctrina de precedentes coherente que dote de certeza jurídica al sistema disciplinario.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Al emitir sus resoluciones, el Pleno y las Comisiones del Tribunal de Disciplina Judicial, siempre deberán atender los precedentes que les resulten vinculantes. A partir de éstos, deberán construir una doctrina de precedentes coherente que dote de certeza jurídica al sistema disciplinario.
 
 ###### Artículo 102 Quater.
 
-El Pleno podrá cambiar o separarse de sus propios precedentes vinculantes siempre que, a partir de la resolución de casos concretos, expongan expresamente, junto al nuevo criterio, una motivación reforzada que justifique el cambio o separación.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+El Pleno podrá cambiar o separarse de sus propios precedentes vinculantes siempre que, a partir de la resolución de casos concretos, expongan expresamente, junto al nuevo criterio, una motivación reforzada que justifique el cambio o separación.
 
 ###### Artículo 102 Quinquies.
 
-En los casos a los que alude el artículo anterior, las resoluciones que emita el Pleno al respecto deberán ser aprobadas por mayoría de votos. Las razones que justifiquen las resoluciones donde se establezca un cambio de criterio constituirán los nuevos precedentes vinculantes.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+En los casos a los que alude el artículo anterior, las resoluciones que emita el Pleno al respecto deberán ser aprobadas por mayoría de votos. Las razones que justifiquen las resoluciones donde se establezca un cambio de criterio constituirán los nuevos precedentes vinculantes.
 
 ###### Artículo 102 Sexies.
 
-El Pleno del Tribunal resolverá las contradicciones que se susciten entre los precedentes vinculantes que emitan las Comisiones. Para tal efecto, serán aplicables, en la parte conducente, las disposiciones del Título Séptimo de la presente Ley que regulan las contradicciones de criterios.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+El Pleno del Tribunal resolverá las contradicciones que se susciten entre los precedentes vinculantes que emitan las Comisiones. Para tal efecto, serán aplicables, en la parte conducente, las disposiciones del Título Séptimo de la presente Ley que regulan las contradicciones de criterios.
 
 ###### Artículo 102 Septies.
 
-La vinculatoriedad de los precedentes del Tribunal se actualizará desde el momento en el que se engrose la resolución que lo contenga, existiendo la obligación de difundir los criterios vinculantes dentro de un plazo razonable en el sistema de difusión respectivo. El Pleno determinará mediante acuerdo general el sistema electrónico de difusión de los precedentes vinculantes y el formato de su publicación, el cual deberá, como mínimo, exponer de forma clara los hechos relevantes, el criterio jurídico y las razones que lo justifican.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+La vinculatoriedad de los precedentes del Tribunal se actualizará desde el momento en el que se engrose la resolución que lo contenga, existiendo la obligación de difundir los criterios vinculantes dentro de un plazo razonable en el sistema de difusión respectivo. El Pleno determinará mediante acuerdo general el sistema electrónico de difusión de los precedentes vinculantes y el formato de su publicación, el cual deberá, como mínimo, exponer de forma clara los hechos relevantes, el criterio jurídico y las razones que lo justifican.
 
 ###### Artículo 102 Octies.
 
-El sistema electrónico de precedentes de difusión será gratuito, público, accesible y deberá garantizar la publicación actualizada y ordenada de los precedentes, de tal manera que sea clara la doctrina de precedentes que se construye a partir de estos.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+El sistema electrónico de precedentes de difusión será gratuito, público, accesible y deberá garantizar la publicación actualizada y ordenada de los precedentes, de tal manera que sea clara la doctrina de precedentes que se construye a partir de estos.
 
 #### Capítulo Tercero · Del Pleno del Tribunal de Disciplina Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 103.
 
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+
 El Pleno se conformará por tres personas Magistradas pero podrá sesionar con la presencia de dos.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 103 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno nombrará, a propuesta de la persona titular de la Presidencia, a una Secretaria o Secretario general de acuerdos.
 
 La Secretaria o Secretario general de acuerdos del Pleno formará parte de la Junta de Coordinación adscrita al Órgano de Administración Judicial en los términos y para los efectos previstos en esta Ley.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 103 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno será competente para lo siguiente:
 
@@ -3305,17 +3305,17 @@ XVI. Proponer al Órgano de Administración Judicial la creación, transformaci�
 
 XVII. Las demás que determinen las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Articulo 103 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 En ningún caso los recursos de revisión serán turnados para su substanciación y elaboración del proyecto de resolución respectivo a los Magistrados o Magistradas que integran la Comisión recurrida.
 
 En todos los casos, las resoluciones del Pleno del Tribunal de Disciplina Judicial se tomarán por mayoría de votos, por lo que si no se alcanza tal votación deberán desestimarse las sanciones impuestas en primera instancia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 103 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Son atribuciones de la persona titular de la Presidencia del Pleno Tribunal de Disciplina Judicial:
 
@@ -3363,9 +3363,9 @@ XXI. Proponer al Órgano de Administración Judicial el nombramiento del persona
 
 XXII. Las demás que le confieran las Leyes, reglamentos interiores y acuerdos generales.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 103 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las ponencias de las y los Magistrados se podrán integrar por:
 
@@ -3379,49 +3379,49 @@ IV. Oficiales de partes, y
 
 V. Personal operativo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Cuarto · De las Comisiones del Tribunal de Disciplina Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 104.
 
-Las Comisiones se integrarán por tres servidores públicos del Tribunal de Disciplina Judicial, pero podrán sesionar con la presencia de dos. En caso de empate, y cuando la resolución de los asuntos no pueda aplazarse, la Comisión respectiva se integrará con un integrante de una Comisión diversa.
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+Las Comisiones se integrarán por tres servidores públicos del Tribunal de Disciplina Judicial, pero podrán sesionar con la presencia de dos. En caso de empate, y cuando la resolución de los asuntos no pueda aplazarse, la Comisión respectiva se integrará con un integrante de una Comisión diversa.
 
 ###### Artículo 104 Bis.
 
-Las Comisiones serán competentes para substanciar y resolver en primera instancia los procedimientos de responsabilidad administrativa seguidos contra las personas que desempeñan funciones jurisdiccionales en el Poder Judicial del Estado, de los integrantes del Órgano de Administración Judicial, los recursos de inconformidad, las impugnaciones de la evaluación del desempeño de la función judicial, de acuerdo con su especialización, y los demás asuntos que decida el Pleno del Tribunal de Disciplina Judicial mediante acuerdo general.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
+Las Comisiones serán competentes para substanciar y resolver en primera instancia los procedimientos de responsabilidad administrativa seguidos contra las personas que desempeñan funciones jurisdiccionales en el Poder Judicial del Estado, de los integrantes del Órgano de Administración Judicial, los recursos de inconformidad, las impugnaciones de la evaluación del desempeño de la función judicial, de acuerdo con su especialización, y los demás asuntos que decida el Pleno del Tribunal de Disciplina Judicial mediante acuerdo general.
+
 ###### Artículo 104 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Pleno del Tribunal de Disciplina Judicial nombrará a las presidencias de las Comisiones, y a los servidores públicos que las integren, asimismo, determinará el tiempo que deban permanecer en el cargo y las funciones a ejercer mediante acuerdo general.
 
 Los asuntos de su competencia serán turnados de acuerdo con el sistema respectivo al integrante correspondiente para su substanciación y emisión del proyecto de resolución, de conformidad con las etapas y formalidades establecidas en esta Ley.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Quinto · Del Órgano de Evaluación de Desempeño Judicial
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 105.
 
-El Órgano de Evaluación de Desempeño Judicial es un órgano auxiliar del Tribunal de Disciplina Judicial, competente para evaluar y dar seguimiento al desempeño de los órganos jurisdiccionales a fin de consolidar un ejercicio responsable, profesional, independiente, honesto y eficaz de la función jurisdiccional, así como evitar actos que la demeriten.
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+El Órgano de Evaluación de Desempeño Judicial es un órgano auxiliar del Tribunal de Disciplina Judicial, competente para evaluar y dar seguimiento al desempeño de los órganos jurisdiccionales a fin de consolidar un ejercicio responsable, profesional, independiente, honesto y eficaz de la función jurisdiccional, así como evitar actos que la demeriten.
 
 ###### Artículo 105 Bis.
 
-La persona titular del Órgano de Evaluación de Desempeño Judicial será designada por el Pleno del Tribunal de Disciplina Judicial a propuesta de su presidencia, y deberá tener título profesional en derecho legalmente expedido.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
+La persona titular del Órgano de Evaluación de Desempeño Judicial será designada por el Pleno del Tribunal de Disciplina Judicial a propuesta de su presidencia, y deberá tener título profesional en derecho legalmente expedido.
+
 ###### Artículo 105 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las funciones de evaluación y seguimiento del desempeño que se confieren al Órgano de Evaluación serán ejercitadas por las y los visitadores judiciales bajo el mando y coordinación del titular referido en el artículo anterior, quienes tendrán el carácter de personas representantes del Tribunal de Disciplina Judicial.
 
@@ -3441,21 +3441,21 @@ Su designación se hará por el Pleno del Tribunal de Disciplina Judicial a prop
 
 Las y los visitadores judiciales deberán conducirse con imparcialidad y objetividad en el ejercicio de sus funciones. El Pleno del Tribunal de Disciplina Judicial establecerá, mediante acuerdos generales, los sistemas que permitan evaluar de manera periódica el desempeño y la honorabilidad de las y los visitadores a fin de garantizar su imparcialidad y objetividad.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Evaluación contará con el personal operativo que requiera para el adecuado ejercicio de sus funciones. La persona titular del Órgano de Evaluación propondrá al Pleno del Tribunal de Disciplina Judicial la aprobación de la plantilla operativa que se requiera para el desahogo de las funciones de evaluación y seguimiento a su cargo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los procesos de evaluación del desempeño serán una garantía del derecho al acceso a la justicia, así como de los derechos a la información y la participación pública. Sus resultados serán públicos, accesibles y transparentes. El Órgano de Evaluación garantizará el ejercicio de los derechos a la información y participación pública en relación con los resultados de los procesos de evaluación, particularmente en el contexto de la elección judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los procesos de evaluación del desempeño deberán evaluar, al menos los criterios e indicadores siguientes:
 
@@ -3471,29 +3471,29 @@ V. La capacitación y desarrollo de la persona servidora pública, y
 
 VI. La satisfacción de las personas usuarias del sistema de justicia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Evaluación podrá aplicar los métodos de evaluación que estime pertinentes para la examinación integral, exhaustiva, imparcial y objetiva del desempeño judicial, incluyendo visitas presenciales o digitales, auditorías, evaluación por objetivos, análisis de indicadores clave de rendimiento, evaluación por pares, encuestas de satisfacción a las personas usuarias del sistema de justicia, requerimientos de información, análisis de datos, entre otros, siempre que estén previstos en los acuerdos que dicte el Pleno del Tribunal de Disciplina Judicial para tal efecto.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los procesos de evaluación del desempeño serán la evaluación ordinaria, la evaluación extraordinaria y la evaluación de seguimiento.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Nonies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Evaluación podrá realizar el procedimiento de evaluación ordinaria al desempeño de las Magistradas y Magistrados y las Juezas y Jueces en cualquier tiempo.
 
 Por lo que refiere al primer año de ejercicio, podrá realizarlo con posterioridad a los primeros noventa días naturales desde su toma de protesta, y con anterioridad a que concluya el primer año del ejercicio del cargo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Decies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cuando la evaluación ordinaria resulte insatisfactoria y el Órgano de Evaluación lo estime pertinente, podrá dictar las medidas que considere necesarias para el fortalecimiento de la función judicial.
 
@@ -3501,25 +3501,25 @@ Las medidas correctivas podrán consistir en actividades de capacitación y otra
 
 El Órgano de Evaluación establecerá el plazo para el cumplimiento de tales medidas, dentro de los parámetros que defina el Pleno del Tribunal de Disciplina Judicial mediante acuerdo general.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Undecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Al vencimiento del plazo referido en el precepto anterior, el Órgano de Evaluación fijará un plazo para la acreditación de la evaluación extraordinaria, dentro de los parámetros que defina el Pleno del Tribunal de Disciplina Judicial mediante acuerdo general.
 
 En el caso de que la persona servidora pública no acredite favorablemente la evaluación extraordinaria dentro del plazo establecido por el Órgano de Evaluación o se niegue a realizarla, el Órgano dará vista al Pleno del Tribunal de Disciplina Judicial para los efectos legales a que haya lugar.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Duodecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 En caso de que se actualice el supuesto previsto en el último párrafo del precepto anterior, el Tribunal de Disciplina Judicial podrá ordenar la suspensión de la magistrada, magistrado, jueza o juez de hasta un año, y determinará las acciones y condiciones para su restitución.
 
 Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Terdecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Con la finalidad de dar seguimiento al desempeño judicial y garantizar el derecho a la información y participación pública, el Órgano de Evaluación podrá realizar evaluaciones de seguimiento al desempeño judicial.
 
@@ -3529,47 +3529,47 @@ Sin prejuicio de lo previsto en el párrafo anterior, el Órgano de Evaluación 
 
 El Pleno del Tribunal de Disciplina Judicial reglamentará, mediante la emisión de acuerdos generales, el procedimiento para la realización de las evaluaciones de seguimiento debiendo garantizar la transparencia y el acceso a la información y la participación pública.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Quaterdecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los titulares de los órganos jurisdiccionales durante el periodo evaluado serán responsables de los resultados que arrojen los procedimientos de evaluación y seguimiento de desempeño a los que se refiere el párrafo anterior. En consecuencia, solamente las y los titulares referidos serán objeto de las medidas correctivas o sancionadoras previstas en esta Ley, aun cuando dichas medidas supongan la implementación de acciones que involucren a las y los servidores públicos a su cargo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Quindecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Evaluación judicial deberá publicar oportunamente la realización de las evaluaciones de desempeño judicial para garantizar el derecho a la información y la participación pública. El Pleno del Tribunal de Disciplina Judicial reglamentará los procedimientos, medios y mecanismos para la difusión oportuna y adecuada de los procesos de evaluación a la sociedad.
 
 Las y los visitadores deberán informar con la debida oportunidad a las y los titulares de los órganos jurisdiccionales de la evaluación de desempeño que vayan a practicar, a fin de que procedan a fijar el correspondiente aviso en los estrados del órgano con una anticipación mínima de quince días, para el efecto de que las personas interesadas puedan manifestar sus quejas o denuncias.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 105 Sexdecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cuando la evaluación de desempeño resulte insatisfactoria, o bien se impongan medidas correctivas o sancionadoras, la determinación del Órgano de Evaluación o de la Comisión del Tribunal de Disciplina Judicial podrá ser impugnada mediante el procedimiento que determine el Pleno del Tribunal de Disciplina Judicial para tal efecto mediante acuerdos generales.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Sexto · Del Órgano de Investigación de Responsabilidades Administrativas
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 106.
 
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+
 El Órgano de Investigación de Responsabilidades Administrativas fungirá como autoridad investigadora en términos de la Ley General de Responsabilidades Administrativas y tendrá la carga de la prueba para demostrar la veracidad sobre los hechos que demuestren la existencia de faltas administrativas cometidas por el personal jurisdiccional del Poder Judicial del Estado, así como la responsabilidad de aquellos a quienes se imputen las mismas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 106 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La persona titular del Órgano será designada por el Pleno del Tribunal de Disciplina Judicial, a propuesta de su presidencia, y deberá contar con título profesional afín a sus funciones y experiencia mínima de tres años preferentemente en la materia de responsabilidades administrativas.
 
 El Pleno del Tribunal de Disciplina Judicial, mediante acuerdos generales, designará la estructura orgánica a través de la cual la persona titular del Órgano de Investigación se apoyará para ejercer sus funciones. En dichos acuerdos se debe prever la existencia de agentes investigadores, quienes serán funcionarios que cuenten con las facultades para realizar las investigaciones y demás actuaciones que resulten necesarias.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Investigación de Responsabilidades Administrativas tendrá las funciones siguientes:
 
@@ -3603,9 +3603,9 @@ XI. Las demás que determinen las leyes, los reglamentos y acuerdos generales co
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE AGOSTO DE 2013*
 
 Los precedentes obligatorios que establezcan el Pleno y las Salas colegiadas del Tribunal Superior de Justicia, serán fuentes de interpretación vinculatoria para el propio Pleno, las Salas, los Juzgados y para todas las autoridades del Estado, y se sujetarán a las siguientes reglas:
 
@@ -3619,9 +3619,9 @@ IV. El Pleno del Tribunal Superior de Justicia resolverá las contradicciones ex
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Tribunal Superior de Justicia realizará la compilación, sistematización y publicación de las resoluciones y precedentes obligatorios que dicten el Pleno y las Salas que lo integran, a fin de garantizar su adecuada difusión.
 
@@ -3631,17 +3631,17 @@ El Tribunal Superior de Justicia realizará la compilación, sistematización y 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Boletín Judicial es el órgano oficial de publicación de los acuerdos y resoluciones del día, edictos, convocatorias, avisos judiciales, precedentes obligatorios y las resoluciones del Tribunal de Control Constitucional que prevé la Ley, así como las demás disposiciones de interés general.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
 Los titulares de los órganos jurisdiccionales remitirán los documentos respectivos al Boletín para su publicación. El Boletín Judicial se publicará diariamente en los días hábiles o cuando menos dos veces por semana, numerándose progresivamente y sin que puedan existir números extraordinarios.
 
@@ -3655,23 +3655,23 @@ Los servidores públicos adscritos a dicho órgano serán nombrados y removidos 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE SECCIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
-
 ##### Sección Segunda · Dirección de Información y Comunicación Social
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 112 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 La Dirección de Información y Comunicación Social es el órgano encargado de la difusión y comunicación de las actividades del Poder Judicial del Estado de Tlaxcala.
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 112 Ter.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 El titular de la Dirección de Información y Comunicación Social, tendrá las funciones y obligaciones siguientes:
 
@@ -3685,17 +3685,17 @@ III. Proporcionar a los medios de comunicación acreditados ante el Poder Judici
 
 IV. Las demás que le sean encomendadas por la persona titular de la Presidencia del Tribunal Superior de Justicia y el Órgano de Administración Judicial.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 112 Quáter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 La persona titular de la Dirección de información y comunicación social deberá contar con título y cedula profesional en la licenciatura de Ciencias de la comunicación y será nombrado y removido por el Órgano de Administración Judicial.
 
 ##### Sección Tercera · Revista Judicial
 
-*REFORMADO, P.O. 16 DE MARZO DE 2021*
-
 ###### Artículo 113.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2021*
 
 El Tribunal Superior de Justicia publicará una revista en la que se den a conocer los precedentes más importantes que en materia civil, familiar, laboral, penal, administrativa, electoral, de adolescentes, constitucional local y de jurisdicción concurrente, sustenten los diversos órganos jurisdiccionales de la Entidad, los estudios jurídicos y las resoluciones más trascendentes del ámbito local, en el ámbito federal las ejecutorias importantes que sustenten autoridades que conocen del Juicio de Amparo, Acciones de Inconstitucionalidad y Controversias Constitucionales, en relación a la legislación de Tlaxcala, con la periodicidad que el mismo establezca. Esta publicación deberá hacerse por lo menos cada seis meses.
 
@@ -3705,15 +3705,15 @@ El Instituto de Especialización se encargará de todos los trabajos concernient
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
-
 ###### Artículo 114 Bis.
+
+*ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 La revista estará a disposición de los interesados previo el pago correspondiente y para su consulta habrá suficientes ejemplares en la Biblioteca del Poder Judicial, además de las que se fijen en las puertas del Tribunal, de las Salas y los Juzgados.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 114 Ter.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial mediante reglamento o acuerdos generales proveerá lo no establecido en la presente Ley en todo lo concerniente a la Revista Judicial y establecerá todas aquellas disposiciones para la adecuada distribución y difusión de la misma.
 
@@ -3729,27 +3729,27 @@ Con excepción de los Magistrados, las relaciones de trabajo de los servidores p
 
 Los servidores públicos a que se refiere el Artículo 94 de esta Ley, así como el Secretario General de Acuerdos del Tribunal, los titulares de las unidades administrativas mencionadas en este ordenamiento y los que se encuentren adscritos a la Presidencia del Tribunal, serán considerados de confianza para efectos de la relación laboral.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Segundo · De las Responsabilidades Administrativas
 
-*REFORMADO, P.O. 16 DE MARZO DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 117.
 
+*REFORMADO, P.O. 16 DE MARZO DE 2021*
+
 Los servidores públicos del Poder Judicial son responsables de las faltas que cometan en el ejercicio de sus respectivos cargos y quedan sujetos a las sanciones que determinen la Constitución local, la presente Ley, la Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala, la Ley General de Responsabilidades Administrativas y demás Leyes aplicables, independientemente de la responsabilidad penal o patrimonial que les pudiera resultar.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 117 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial tendrá a su cargo la investigación, substanciación y resolución de los procedimientos de responsabilidad administrativa del personal jurisdiccional del Poder Judicial del Estado, así como la resolución del recurso de revisión en tales procedimientos y en los que involucren presuntas faltas graves cometidas por el personal administrativo del Poder Judicial del Estado, de conformidad con lo previsto en la Constitución del Estado, en la Ley General de Responsabilidades Administrativas, en este título y en las demás disposiciones que resulten aplicables.
 
 Por su parte, el Órgano de Administración Judicial tendrá a su cargo la investigación, substanciación y resolución de los procedimientos de responsabilidad administrativa del personal administrativo del Poder Judicial del Estado, así como la resolución del recurso de revisión en los casos que involucren presuntas faltas no graves, de conformidad con lo previsto en la Constitución del Estado, en la Ley General de Responsabilidades Administrativas, en este título y en las demás disposiciones que resulten aplicables.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 117 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los Magistrados del Pleno del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y las y los integrantes del Órgano de Administración Judicial, sólo podrán ser separados de sus puestos en la forma y términos que determina el Título XI de la Constitución del Estado.
 
@@ -3757,9 +3757,9 @@ También se procederá en los términos del párrafo anterior cuando los propios
 
 Las y los particulares podrán incurrir en responsabilidad si cometen las conductas previstas en los Capítulos III y IV del Título Tercero, del Libro Primero de la Ley General de Responsabilidades Administrativas, siempre que se encuentren vinculadas con las funciones del Poder Judicial del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 117 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las personas juzgadoras serán objeto de disciplina cuando cometan algunas de las siguientes conductas que atentan contra la administración de justicia:
 
@@ -3777,21 +3777,21 @@ VI. Contravengan las leyes que rigen la substanciación de los juicios o los pro
 
 VII. Cuando de manera intencional o por omisión en su deber de debida diligencia retarden o demoren la emisión de la sentencia o resolución a los asuntos sometidos a su estudio.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 117 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 A efecto de preservar los principios de independencia, objetividad e imparcialidad, en ningún caso se podrán inicar las investigaciones o procesos administrativos de responsabilidad por los supuestos anteriores cuando los procesos jurisdiccionales no hayan concluido en forma definitiva.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 117 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 En los casos anteriores, se podrá presentar la denuncia en cualquier momento, lo que dará lugar al análisis de su admisión y, en su caso, se suspenderá el inicio del procedimiento hasta que el proceso jurisdiccional esté concluido en forma definitiva.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Son causas de responsabilidad de las personas servidoras públicas y personas juzgadoras del Poder Judicial del Estado, las siguientes:
 
@@ -3835,9 +3835,9 @@ XIX. Las demás que señalen las leyes.
 
 Además de la imposición de la responsabilidad administrativa que corresponda, los nombramientos dados en contravención a las fracciones XVI y XVII de este artículo quedarán sin efectos.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Incurrirá en falta administrativa no grave la persona servidora pública cuyos actos u omisiones incumplan o transgredan lo contenido en las obligaciones siguientes:
 
@@ -3861,9 +3861,9 @@ VIII. Colaborar en los procedimientos judiciales y administrativos en los que se
 
 IX. Las demás que establezca la Ley General de Responsabilidades Administrativas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Cuando en un mismo acto u omisión concurran personas que desempeñan funciones jurisdiccionales y personas que realizan labores administrativas, la investigación, substanciación y resolución del procedimiento de responsabilidad administrativa será competencia del Tribunal de Disciplina Judicial. El Órgano de Administración Judicial hará del conocimiento del Tribunal de Disciplina Judicial la existencia de alguna investigación en la que se advierta la posible participación de una persona con funciones jurisdiccionales, para que el Órgano de Investigación de dicho Tribunal ejerza sus atribuciones.
 
@@ -3871,19 +3871,19 @@ Cuando en un mismo acto u omisión concurran presuntas faltas cometidas por el p
 
 En todo caso, el Pleno del Tribunal de Disciplina Judicial resolverá los conflictos competenciales que surjan frente a las atribuciones del Órgano de Administración Judicial con base en lo dispuesto por la Constitución Política del Estado, la Ley General de Responsabilidades Administrativas, esta Ley y demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Quater.
 
-Las personas servidoras públicas del Poder Judicial del Estado están obligadas a presentar su declaración de situación patrimonial y de intereses en los casos y conforme a lo previsto en la Ley General de Responsabilidades Administrativas y los acuerdos generales respectivos.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las personas servidoras públicas del Poder Judicial del Estado están obligadas a presentar su declaración de situación patrimonial y de intereses en los casos y conforme a lo previsto en la Ley General de Responsabilidades Administrativas y los acuerdos generales respectivos.
 
 #### Capítulo Tercero · Del Procedimiento de Responsabilidad Administrativa.
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 118 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El procedimiento de responsabilidad administrativa, desde la investigación hasta el cumplimiento y ejecución de la sanción, se instaurará conforme a los principios y reglas previstas en la Ley General de Responsabilidades Administrativas y en esta Ley.
 
@@ -3927,9 +3927,9 @@ VI. Los medios de impugnación se regirán por lo previsto en el artículo 118 D
 
 Podrán intervenir en el procedimiento de responsabilidad administrativa las autoridades que se faculten en los acuerdos generales respectivos, siempre conforme a lo previsto en las bases antes desarrolladas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial es el órgano competente para investigar, substanciar y resolver los procedimientos de responsabilidades administrativas por presuntas faltas cometidas por el personal jurisdiccional del Poder Judicial del Estado, así como aplicar las sanciones que correspondan, de acuerdo con las atribuciones siguientes:
 
@@ -3941,9 +3941,9 @@ En ningún caso los recursos de revisión podrán ser turnados para su substanci
 
 Las resoluciones que emita en segunda instancia el Pleno de Tribunal de Disciplina Judicial serán definitivas e inatacables. Dichas resoluciones se tomarán por mayoría de votos; en caso de no alcanzarse la mayoría deberán desestimarse las sanciones impuestas en primera instancia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial es el órgano competente para investigar, substanciar y resolver los procedimientos de responsabilidades administrativas por faltas cometidas por el personal administrativo del Poder Judicial del Estado, así como aplicar las sanciones que correspondan, de acuerdo con las atribuciones siguientes:
 
@@ -3957,9 +3957,9 @@ En ningún caso los recursos de revisión podrán ser turnados para su substanci
 
 Las resoluciones que emita en segunda instancia el Pleno del Órgano de Administración Judicial serán definitivas e inatacables. Dichas resoluciones se tomarán por mayoría de cuatro votos; en caso de no alcanzarse tal votación deberán desestimarse las sanciones impuestas en primera instancia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las personas servidoras públicas del Tribunal de Disciplina Judicial y del Órgano de Administración Judicial son responsables de la investigación, substanciación y resolución de las faltas administrativas incurrirán en obstrucción de la justicia cuando:
 
@@ -3969,9 +3969,9 @@ II. No inicien el procedimiento correspondiente ante la autoridad competente, de
 
 III. Revelen la identidad de un denunciante anónimo protegido bajo los preceptos establecidos en la Ley General de Responsabilidades Administrativas.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Nonies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tribunal de Disciplina Judicial podrá atraer procedimientos relacionados con hechos que las leyes señalen como delitos. Para estos efectos, se considerarán faltas administrativas graves las conductas previstas en los tipos penales de los delitos contra la administración de justicia cuando dichas conductas sean realizadas por las personas juzgadoras.
 
@@ -3979,15 +3979,15 @@ Las sanciones correspondientes serán las que establezca esta Ley para las falta
 
 Dichas conductas podrán juzgarse simultánea o sucesivamente, mediante los procedimientos penales y en los procedimientos administrativos instruidos por el Tribunal de Disciplina Judicial. En este segundo caso, para establecer la existencia de la falta administrativa grave y la responsabilidad de la persona juzgadora bastará con que, en atención a las pruebas admitidas y desahogadas, tanto de cargo como de descargo, sea más probable la hipótesis de culpabilidad que la hipótesis de inocencia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Decies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El principio de independencia judicial garantiza a las personas juzgadoras la posibilidad de ejercer sin interferencias de ningún tipo su criterio jurisdiccional para resolver las controversias de las que conozcan con respeto al marco normativo aplicable y, en su caso, valorando racionalmente las pruebas que obren en la causa.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Undecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los procedimientos administrativos de responsabilidad se clasificarán por su materia de la manera siguiente:
 
@@ -3995,9 +3995,9 @@ l. Faltas en contra de la administración de justicia, los cuales comprenden los
 
 II. Faltas por infracción a deberes establecidos en la Ley que no están relacionadas directamente con el ejercicio de la función judicial el momento de dictar resoluciones.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 118 Duodecies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los medios de impugnación en los procedimientos de responsabilidad administrativa estarán previstos en los acuerdos generales que al efecto emita el Pleno del Tribunal de Disciplina Judicial o el Pleno del Órgano de Administración Judicial, según corresponda, de conformidad con lo que dispone la Constitución del Estado, la Ley General de Responsabilidades Administrativas y demás disposiciones aplicables.
 
@@ -4007,9 +4007,9 @@ I. Las decisiones disciplinarias emitidas por las Comisiones del Tribunal de Dis
 
 II. La admisión y el desechamiento de quejas por parte de la Presidencia del Tribunal de Disciplina Judicial, así como los dictámenes conclusivos y la inactividad procesal superior a seis meses por parte del Órgano de Investigación serán impugnables mediante recurso de inconformidad. Su resolución corresponderá a una Comisión del Tribunal de Disciplina Judicial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 119.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2025*
 
 Son faltas de las Magistradas y los Magistrados, además de las expresadas:
 
@@ -4017,13 +4017,13 @@ I. No asistir o ausentarse de las sesiones del Pleno o de la Sala a que pertenez
 
 II. Abstenerse de votar en los acuerdos del Pleno o de la Sala a que pertenezcan, sin motivo fundado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Cuarto · De las Sanciones
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 120.
+
+*REFORMADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las sanciones por las faltas administrativas contempladas en el presente Título y en la Ley General de Responsabilidades Administrativas serán las siguientes:
 
@@ -4097,33 +4097,33 @@ Podrán imponerse a la o al particular una o más de las sanciones señaladas si
 
 Para la imposición de sanciones a las personas morales se considerará como agravante, el hecho de que los órganos de administración, representación, vigilancia, sus socios o sus socias conozcan presuntos actos de corrupción de personas físicas que pertenecen a aquellas y no los denuncien.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Bis.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Magistradas y los Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y los integrantes del Órgano de Administración Judicial solo podrán ser removidos en los términos del Título XI de la Constitución del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Ter.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El plazo de prescripción de faltas graves de las y los servidores públicos o de faltas de particulares, será de siete años, contados a partir del día siguiente al que se hubieren cometido las infracciones, o a partir del momento en que hubieren cesado. La prescripción se interrumpirá con la notificación del inicio del procedimiento de responsabilidad administrativa. Si se dejare de actuar en los procedimientos de responsabilidad administrativa y, como consecuencia de ello, se produjera la caducidad de la instancia, la prescripción se reanudará desde el día en que se admitió el Informe de Presunta Responsabilidad Administrativa. En ningún caso, en los procedimientos de responsabilidad administrativa podrá dejar de actuarse por más de seis meses sin causa justificada; en caso de actualizarse dicha inactividad, se decretará, a solicitud del presunto responsable, la caducidad de la instancia. Para efectos de lo previsto en el párrafo anterior, se considera causa justificada el hecho de que la o el servidor público se encuentre de vacaciones o gozando de una licencia para efectos del emplazamiento, por lo que no procederá la caducidad de la instancia. Los plazos a los que se refiere este artículo se computarán en días naturales.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Quater.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las faltas no graves prescribirán en tres años, contados a partir del día siguiente al que se hubieren cometido las faltas, o a partir del momento en que hubieren cesado. Si se dejare de actuar en los procedimientos de responsabilidad administrativa y, como consecuencia de ello, se produjera la caducidad de la instancia, la prescripción se reanudará desde el día en que se ordenó su inicio. En ningún caso, en los procedimientos de responsabilidad administrativa podrá dejar de actuarse por más de seis meses sin causa justificada; en caso de actualizarse dicha inactividad, se decretará, a solicitud del presunto responsable, la caducidad de la instancia. Para efectos de lo previsto en el párrafo anterior, se considera causa justificada el hecho de que la o el servidor público se encuentre de vacaciones o gozando de una licencia para efectos del emplazamiento, por lo que no procederá la caducidad de la instancia. Los plazos a los que se refiere este artículo se computarán en días naturales.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Quinquies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las faltas serán valoradas y, en su caso sancionadas, de conformidad con los criterios establecidos en los artículos 75 a 80 de la Ley General de Responsabilidades Administrativas. En todo caso, se considerarán como faltas graves, además de las así calificadas por la Ley General de Responsabilidades Administrativas, las contempladas en las fracciones I a VIII, XV, XVI y XVII del artículo 118 de esta Ley, y las señaladas en el artículo 79 de la Constitución del Estado.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Sexies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Tratándose de Juezas y Jueces, la destitución sólo procederá en los casos siguientes:
 
@@ -4131,15 +4131,15 @@ l. Cuando incurran en una causa de responsabilidad grave en el desempeño de sus
 
 II. Cuando reincidan en una causa de responsabilidad sin haber atendido a las observaciones o amonestaciones que se les hagan Página 46 Periódicopor faltas a la moral o a la disciplina que deben guardar conforme a la Ley y a los reglamentos respectivos.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Septies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Con independencia de si el motivo de la queja da o no lugar a responsabilidad, el Tribunal de Disciplina Judicial, a través del órgano que resulte competente, dictará las providencias oportunas para su corrección o remedio inmediato, y si de la propia queja se desprende la realización de una conducta que pudiera dar lugar a responsabilidad, dará cuenta al Pleno del órgano que corresponda para que proceda en los términos previstos en este título.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 120 Octies.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las quejas notoriamente improcedentes o temerarias serán desechadas de plano, y el Tribunal de Disciplina Judicial impondrá al promovente una multa de diez a ciento veinte veces el valor diario de la Unidad de Medida y Actualización vigente al momento de interponerse la queja.
 
@@ -4223,8 +4223,6 @@ Las quejas notoriamente improcedentes o temerarias serán desechadas de plano, y
 
 (DEROGADO, P.O. 26 DE AGOSTO DE 2025)
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ### TÍTULO DÉCIMO · DE LAS DISPOSICIONES COMPLEMENTARIAS
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
@@ -4234,6 +4232,8 @@ Las quejas notoriamente improcedentes o temerarias serán desechadas de plano, y
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 135.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, las Juezas y Jueces y las y los integrantes del Órgano de Administración Judicial están impedidos para conocer de los asuntos, por alguna de las causas siguientes:
 
@@ -4277,19 +4277,17 @@ XVIII. Cualquier otra análoga a las anteriores.
 
 Para los efectos del artículo anterior, en los asuntos del orden penal se considerarán como interesadas a la persona imputada, la víctima, ofendida u ofendido.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 137.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los auditores y las y los peritos estarán impedidos para actuar cuando se encuentren en una de las causales de impedimento previstas por las fracciones I, II, IX, XIII, XIV y XV del artículo 135 de esta Ley o en las leyes de la materia, siempre que pudieran comprometer la prestación imparcial de sus servicios. La calificación del impedimento corresponderá, en todo caso, al órgano administrativo o jurisdiccional ante el cual deberían ejercer sus atribuciones y cumplir sus obligaciones.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 138.
 
-Además de las y los servidores públicos previstos en el artículo 79 de la Constitución del Estado, las y los oficiales de partes, las y los diligenciarios, las y los secretarios proyectistas, las y los auditores, no podrán aceptar o desempeñar empleo o encargo de los Estados, de la Ciudad de México o de particulares, salvo los cargos en asociaciones científicas, docentes, literarias o de beneficencia.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Además de las y los servidores públicos previstos en el artículo 79 de la Constitución del Estado, las y los oficiales de partes, las y los diligenciarios, las y los secretarios proyectistas, las y los auditores, no podrán aceptar o desempeñar empleo o encargo de los Estados, de la Ciudad de México o de particulares, salvo los cargos en asociaciones científicas, docentes, literarias o de beneficencia.
 
 #### Capítulo Segundo · De la Protesta Constitucional
 
@@ -4297,35 +4295,35 @@ Además de las y los servidores públicos previstos en el artículo 79 de la Con
 
 ###### Artículo 139.
 
-Las y los integrantes del Pleno del Órgano de Administración Judicial que fueren designados por el Poder Legislativo o por la persona titular del Poder Ejecutivo, rendirán ante ellos la protesta constitucional, y las y los integrantes que fueren designados por el Pleno del Tribunal Superior de Justicia lo harán ante la persona titular de la Presidencia.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las y los integrantes del Pleno del Órgano de Administración Judicial que fueren designados por el Poder Legislativo o por la persona titular del Poder Ejecutivo, rendirán ante ellos la protesta constitucional, y las y los integrantes que fueren designados por el Pleno del Tribunal Superior de Justicia lo harán ante la persona titular de la Presidencia.
 
 ###### Artículo 140.
 
-Las Magistradas y los Magistrados, las Juezas y Jueces, rendirán la protesta constitucional ante el Congreso del Estado.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las Magistradas y los Magistrados, las Juezas y Jueces, rendirán la protesta constitucional ante el Congreso del Estado.
 
 ###### Artículo 141.
 
-Las secretarias, los secretarios y las personas empleadas de los Plenos del Tribunal Superior de Justicia, del Órgano de Administración Judicial y del Tribunal de Disciplina Judicial rendirán la protesta de Ley ante la persona titular de la Presidencia del Pleno del Órgano de Administración Judicial.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las secretarias, los secretarios y las personas empleadas de los Plenos del Tribunal Superior de Justicia, del Órgano de Administración Judicial y del Tribunal de Disciplina Judicial rendirán la protesta de Ley ante la persona titular de la Presidencia del Pleno del Órgano de Administración Judicial.
 
 ###### Artículo 142.
 
-Las secretarias, los secretarios, asistentes y personas empleadas del Tribunal Superior de Justicia y de los juzgados protestarán ante la o el Magistrado o la o el Juez al que se le deban estar adscritos.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
+Las secretarias, los secretarios, asistentes y personas empleadas del Tribunal Superior de Justicia y de los juzgados protestarán ante la o el Magistrado o la o el Juez al que se le deban estar adscritos.
+
 ###### Artículo 143.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La protesta a que se refiere este capítulo se prestará en los términos siguientes:
 
 ¿Protestan desempeñar leal y patrióticamente el cargo de (el que se confiera al interesado) que se les haya conferido; guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos; la Constitución Política del Estado Libre y Soberano de Tlaxcala; y las leyes que de ellas emanen, mirando en todo por el bien y prosperidad de la Unión? El o la interesada responderá: Sí protesto. La autoridad que tome la protesta añadirá: Si no lo hicieren así, el Estado y la Nación se los demande.
-
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 #### Capítulo Tercero · De las Vacaciones y Días Inhábiles
 
@@ -4333,35 +4331,35 @@ La protesta a que se refiere este capítulo se prestará en los términos siguie
 
 ###### Artículo 144.
 
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
 Las y los servidores públicos y personas empleadas del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y del Órgano de Administración Judicial, disfrutarán de dos periodos vacacionales al año entre los periodos de sesiones a que se refiere esta Ley.
 
 Las y los funcionarios designados para cubrir los recesos disfrutarán de las correspondientes Oficial No. Extraordinario, Agosto 26 del 2025 vacaciones dentro de los dos primeros meses siguientes al del periodo inmediato de sesiones.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 145.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los Magistrados y las y los Jueces disfrutarán anualmente de dos periodos vacacionales de quince días cada uno, en los periodos que fije el Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 146.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Durante los periodos vacacionales a que se refiere el artículo anterior, el Órgano de Administración Judicial nombrará a las personas que deban sustituir a las y los Magistrados o las y los Jueces, se estará a lo previsto en la presente Ley con relación al régimen de sustituciones. Los actos de las y los servidores públicos sustitutos en el Tribunal Superior de Justicia y de los juzgados, serán autorizados por otro secretario o secretaria si lo hubiere, y en su defecto, por la o el diligenciario respectivo o por testigos de asistencia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 147.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las y los Magistrados y las y los Jueces otorgarán a las y los secretarios, secretarias, diligenciarias, diligenciarios y demás personas empleadas, dos periodos de vacaciones durante el año, que no excederán de quince días cada uno, procurándose que no sean concedidas simultáneamente a todos los empleados de la misma oficina.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 148.
 
-En los órganos del Poder Judicial del Estado, se considerarán como días inhábiles los sábados y domingos, el 1o de enero, 5 de febrero, 21 de marzo, 1o de mayo, 14 y 16 de septiembre y 20 de noviembre, durante los cuales no se practicarán actuaciones judiciales, salvo en los casos expresamente consignados en la Ley.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+En los órganos del Poder Judicial del Estado, se considerarán como días inhábiles los sábados y domingos, el 1o de enero, 5 de febrero, 21 de marzo, 1o de mayo, 14 y 16 de septiembre y 20 de noviembre, durante los cuales no se practicarán actuaciones judiciales, salvo en los casos expresamente consignados en la Ley.
 
 #### Capítulo Cuarto · De las Licencias, Ausencias y Renuncias
 
@@ -4369,77 +4367,77 @@ En los órganos del Poder Judicial del Estado, se considerarán como días inhá
 
 ###### Artículo 149.
 
-Toda persona servidora pública o empleada del Poder Judicial del Estado que se ausente del ejercicio de sus funciones, deberá contar con la licencia otorgada en los términos de este capítulo.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Toda persona servidora pública o empleada del Poder Judicial del Estado que se ausente del ejercicio de sus funciones, deberá contar con la licencia otorgada en los términos de este capítulo.
 
 ###### Artículo 150.
 
-Cuando la falta de una Magistrada o Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y Jueza o Juez excediere de un mes sin licencia o dicha falta se deba a su defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo; en caso de declinación o imposibilidad, seguirá en orden de prelación la persona que haya obtenido mayor votación. El Congreso del Estado tomará protesta a la persona sustituta para desempeñarse por el periodo que reste al encargo, en términos del artículo 79 de la Constitución del Estado.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Cuando la falta de una Magistrada o Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y Jueza o Juez excediere de un mes sin licencia o dicha falta se deba a su defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo; en caso de declinación o imposibilidad, seguirá en orden de prelación la persona que haya obtenido mayor votación. El Congreso del Estado tomará protesta a la persona sustituta para desempeñarse por el periodo que reste al encargo, en términos del artículo 79 de la Constitución del Estado.
 
 ###### Artículo 151.
 
-Las renuncias de las Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, solamente procederán por causas graves; serán aprobadas por la mayoría de los miembros del Congreso del Estado o, en sus recesos, por la Comisión Permanente.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las renuncias de las Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, solamente procederán por causas graves; serán aprobadas por la mayoría de los miembros del Congreso del Estado o, en sus recesos, por la Comisión Permanente.
 
 ###### Artículo 152.
 
-Las licencias de las Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, cuando no excedan de un mes, podrán ser concedidas por sus respectivos Plenos, y por el Órgano de Administración Judicial para el caso de Juezas y Jueces. Las licencias que excedan de este tiempo deberán justificarse y podrán concederse sin goce de sueldo por la mayoría de los miembros del Congreso del Estado o, en sus recesos, por la Comisión Permanente.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las licencias de las Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, cuando no excedan de un mes, podrán ser concedidas por sus respectivos Plenos, y por el Órgano de Administración Judicial para el caso de Juezas y Jueces. Las licencias que excedan de este tiempo deberán justificarse y podrán concederse sin goce de sueldo por la mayoría de los miembros del Congreso del Estado o, en sus recesos, por la Comisión Permanente.
 
 ###### Artículo 153.
 
-Para el resto de las personas trabajadoras del Poder Judicial del Estado, las licencias serán otorgadas con o sin goce de sueldo hasta por seis meses, y sin goce de sueldo cuando excedan de ese término, y comprenderán siempre el cargo y la adscripción.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Para el resto de las personas trabajadoras del Poder Judicial del Estado, las licencias serán otorgadas con o sin goce de sueldo hasta por seis meses, y sin goce de sueldo cuando excedan de ese término, y comprenderán siempre el cargo y la adscripción.
 
 ###### Artículo 154.
 
-Cuando se hubiere otorgado una licencia mayor de seis meses, no podrá concederse otra en el transcurso de un año, y si hubiere gozado de una menor a seis meses, no podrá solicitarse otra en el transcurso de cuatro meses.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Cuando se hubiere otorgado una licencia mayor de seis meses, no podrá concederse otra en el transcurso de un año, y si hubiere gozado de una menor a seis meses, no podrá solicitarse otra en el transcurso de cuatro meses.
 
 ###### Artículo 155.
 
-Las licencias mayores a seis meses se otorgarán de manera extraordinaria y por causa del servicio público.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Las licencias mayores a seis meses se otorgarán de manera extraordinaria y por causa del servicio público.
 
 ###### Artículo 156.
 
-Toda licencia deberá concederse a través de un escrito en el que se hará constar la calificación de las razones aducidas en la solicitud de la licencia respectiva.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Toda licencia deberá concederse a través de un escrito en el que se hará constar la calificación de las razones aducidas en la solicitud de la licencia respectiva.
 
 ###### Artículo 157.
 
-Las licencias que no excedan de treinta días de la o del secretario general de acuerdos, las y los secretarios de estudio y cuenta, las y los diligenciarios y demás personal subalterno del Pleno del Tribunal Superior de Justicia, serán concedidas por la persona titular de la Presidencia; las que excedan de ese plazo, serán concedidas por el Órgano de Administración Judicial.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
+Las licencias que no excedan de treinta días de la o del secretario general de acuerdos, las y los secretarios de estudio y cuenta, las y los diligenciarios y demás personal subalterno del Pleno del Tribunal Superior de Justicia, serán concedidas por la persona titular de la Presidencia; las que excedan de ese plazo, serán concedidas por el Órgano de Administración Judicial.
+
 ###### Artículo 158.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las licencias a las y los secretarios, las y los secretarios proyectistas, a las y los diligenciarios y a las y los oficiales de partes de los juzgados que no excedan de seis meses, serán concedidas por la o el Juez respectivo. Las licencias que excedan de dicho plazo serán concedidas por el Órgano de Administración Judicial.
 
 Las licencias de las demás personas empleadas de los juzgados serán concedidas por la persona titular del juzgado o Tribunal al cual estén adscritos.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 159.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Las licencias de las y los servidores públicos y personas empleadas no contemplados en los artículos anteriores, serán concedidas por el órgano facultado para ello en los términos de los reglamentos y acuerdos generales correspondientes y a falta de disposición expresa por quien haya conocido de su nombramiento.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 160.
 
-Cuando las ausencias temporales de la misma servidora o servidor público fueren superiores a quince días, el Órgano de Administración Judicial nombrará a la persona que deba suplirlo interinamente, de entre la lista de servidores y servidoras públicos habilitados para desempeñar funciones jurisdiccionales en los términos del artículo 68 de esta Ley y de los acuerdos generales correspondientes. Entretanto se efectúa la designación o autorización, el Secretario o Secretaria actuará en términos del precepto anterior.
-
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
+Cuando las ausencias temporales de la misma servidora o servidor público fueren superiores a quince días, el Órgano de Administración Judicial nombrará a la persona que deba suplirlo interinamente, de entre la lista de servidores y servidoras públicos habilitados para desempeñar funciones jurisdiccionales en los términos del artículo 68 de esta Ley y de los acuerdos generales correspondientes. Entretanto se efectúa la designación o autorización, el Secretario o Secretaria actuará en términos del precepto anterior.
 
 ### TÍTULO DÉCIMO PRIMERO · DEL FONDO AUXILIAR PARA LA IMPARTICIÓN DE JUSTICIA
 
@@ -4451,13 +4449,15 @@ Cuando las ausencias temporales de la misma servidora o servidor público fueren
 
 ###### Artículo 161.
 
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
 El Poder Judicial del Estado se auxiliará para el mejor desempeño de sus funciones de un fondo económico para el mejoramiento de la administración e impartición de justicia y administrar los recursos financieros que integren el mismo.
 
 En el ámbito del Poder Judicial del Estado, no podrán ser creados ni mantenerse en operación otros fondos o fideicomisos adicionales a lo dispuesto en este título.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 162.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Fondo Auxiliar para la lmpartición de Justicia se constituye con:
 
@@ -4485,21 +4485,21 @@ III. El monto de los depósitos hechos a favor de terceros, cuando transcurran t
 
 IV. Los demás que señalen las Leyes y reglamentos.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 163.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los recursos con los que se integre y opere el Fondo serán diferentes de aquellos que comprenda el presupuesto anual aprobado a favor del Poder Judicial, y no afectarán las partidas que sean autorizadas mediante dicho presupuesto.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 164.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial se encargará de la administración del Fondo Auxiliar para la Impartición de Justicia, el que se ejercerá bajo criterios de estricta racionalidad, disciplina fiscal, contabilidad, evaluación, información periódica, auditoría y control de gestión que dispongan las leyes de la materia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 165.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Corresponde al Órgano de Administración Judicial:
 
@@ -4517,9 +4517,9 @@ VI. Ordenar una auditoría contable anual y cuando lo estime pertinente, para co
 
 VII. Ejercer las facultades que le confiera la Ley en todo lo relativo al manejo del Fondo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 166.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Corresponde a la persona titular de la Presidencia del Órgano de Administración Judicial:
 
@@ -4537,9 +4537,9 @@ VI. Proponer al Pleno del Órgano de Administración Judicial los nombramientos 
 
 VII. Las demás facultades que sean necesarias para la adecuada organización y funcionamiento del Fondo y las que le conceda la ley.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 167.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los depósitos se harán en la cuenta bancaria del Fondo Auxiliar para la Impartición de Justicia. Para tal efecto en todas las oficinas del Poder Judicial se colocarán los avisos respectivos.
 
@@ -4553,27 +4553,27 @@ Los depósitos en consignación, cuando fueren en numerario, se harán directame
 
 Para que surta sus efectos la suspensión que se otorgue bajo condición de exhibir cantidad determinada, se estará al párrafo anterior.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 #### Capítulo Segundo · De la Administración, Operación y Destino
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 ###### Artículo 168.
 
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
+
 El fondo auxiliar será operado a través de la Tesorería, bajo la supervisión del Órgano de Administración Judicial, a quien se deberá rendir mensualmente un informe de sus actividades.
 
 La Controlaría ejercerá las funciones de control y vigilancia del manejo del fondo y, contará con el personal subalterno, contadores o escribientes, que designe el Órgano de Administración Judicial.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 169.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Órgano de Administración Judicial determinará la forma y términos de administración y disposición de los recursos obtenidos a través del Fondo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 170.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 El Tesorero, como responsable directo del Fondo, tendrá las siguientes obligaciones:
 
@@ -4595,9 +4595,9 @@ VIII. Informar a la persona titular del Órgano de Administración Judicial de l
 
 IX. Ejercitar las facultades que le confiera el Órgano de Administración Judicial en todo lo relativo al manejo del Fondo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 171.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los recursos del Fondo se destinarán a:
 
@@ -4613,15 +4613,15 @@ V. La adquisición de bienes inmuebles e inversión en obra pública necesarios 
 
 VI. Sufragar los gastos de los servicios y estudios técnicos que se vinculen con los conceptos a que se refieren las fracciones anteriores y, en general, las erogaciones que el Pleno del Órgano de Administración judicial estime necesarias y convenientes para la correcta administración de justicia.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 172.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 Los recursos disponibles serán exclusivamente los provenientes del rendimiento que genere el Fondo.
 
-*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
-
 ###### Artículo 173.
+
+*ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
 La administración del Fondo se regirá por todas las disposiciones aplicables en esta Ley.
 

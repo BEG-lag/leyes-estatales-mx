@@ -23,13 +23,13 @@ congress_last_reform: '2026-04-16'
 
 Esta Ley es de orden público y tiene por objeto reglamentar los artículos, 53, 57 fracciones X y XI, 80 fracción VII, 92, 114, y 133, de la Constitución Política del Estado Libre y Soberano de San Luis Potosí, en materia de programación, presupuestación, aprobación, ejercicio, control, y evaluación de los ingresos y egresos públicos estatales y municipales.
 
+###### ARTÍCULO 2º.
+
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2020*
 
 *REFORMADO, P.O. 09 DE SEPTIEMBRE DE 2022*
-
-###### ARTÍCULO 2º.
 
 Los sujetos obligados a cumplir las disposiciones de este Ordenamiento, deberán observar que la administración de los recursos públicos se realice con base en criterios de, interés público, legalidad, honestidad, eficiencia, eficacia, economía, racionalidad, austeridad, transparencia, control, rendición de cuentas y transversalidad de la perspectiva de género y derechos humanos.
 
@@ -225,9 +225,9 @@ III.. Para la elaboración del Presupuesto de Egresos, los municipios, sus organ
 
 IV. Para la formulación del Presupuesto de Egresos, los municipios, deberán prever las partidas necesarias para garantizar que los elementos de seguridad pública municipal perciban, como mínimo, una remuneración mensual neta equivalente al monto de \$14,000.00 pesos (Catorce Mil Pesos 00/100 M.N.), expresados en su equivalente en UMA vigente, sin que la actualización anual pueda implicar una disminución del monto percibido.
 
-*ADICIONADO P.O. DEL 16 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 6° BIS.
+
+*ADICIONADO P.O. DEL 16 DE ABRIL DE 2026*
 
 El incumplimiento injustificado de la obligación de garantizar la remuneración mínima prevista para los elementos de seguridad pública municipal será considerado una omisión en la administración de recursos públicos.
 
@@ -309,9 +309,9 @@ A petición del interesado, la Secretaría podrá expedir dentro de los quince d
 
 #### CAPÍTULO II · Del Equilibrio Presupuestario; y de los Principios de Responsabilidad Hacendaria
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 La Ley de Ingresos; y el Presupuesto de Egresos de los ejecutores del gasto, se elaborarán con base en objetivos y parámetros cuantificables, acompañados de sus correspondientes indicadores del desempeño, los cuales deberán incluir estrategias y metas anuales, congruentes con el Plan Estatal o los planes municipales de desarrollo, y los programas que derivan de éstos, así como indicadores desagregados por sexo, que valoren la transversalización del gasto con perspectiva de género.
 
@@ -341,9 +341,9 @@ Las iniciativas de ley o de Decreto que se presenten a la consideración del Con
 
 La aprobación y ejecución de nuevas obligaciones financieras derivadas de la normatividad estatal, se realizará en el marco del principio de balance presupuestario sostenible, por lo cual se sujetarán a la capacidad financiera de la Entidad.
 
-*REFORMADO, P.O. 30 DE MARZO DE 2017*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2017*
 
 El Ejecutivo Estatal, por conducto de la Secretaría, podrá autorizar erogaciones
 
@@ -419,23 +419,23 @@ La Secretaría deberá establecer plazos para que las dependencias y entidades s
 
 Tratándose de municipios, las unidades de administración deberán elaborar los respectivos calendarios de gasto y someterlos a la consideración del cabildo, dentro de los primeros quince días del ejercicio.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 #### CAPÍTULO III · Del Balance Presupuestario Sostenible del
+
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 Estado y los Municipios
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 23 Bis.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 El Gasto total propuesto por el Ejecutivo del Estado en el proyecto de Presupuesto de Egresos, aquél que apruebe el Congreso del Estado, y el que se ejerza en el año fiscal, deberá contribuir a un Balance Presupuestario Sostenible.
 
 El Estado deberá generar Balances presupuestarios sostenibles. Se cumple con esta premisa, cuando al final del ejercicio fiscal y bajo el momento contable devengado, dicho balance sea mayor o igual a cero. De igual forma, el balance presupuestario de recursos disponibles se considera sostenible, cuando al final del ejercicio fiscal y bajo el momento contable devengado, dicho balance sea mayor o igual a cero. El Financiamiento Neto que, en su caso se contrate por parte del gobierno estatal y se utilice para el cálculo del Balance presupuestario de recursos disponibles sostenible, deberá estar dentro del Techo de Financiamiento Neto que resulte de la aplicación del Sistema de Alertas, en cumplimiento con el artículo 46 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 23 Ter.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 Debido a razones excepcionales, las iniciativas de Ley de Ingresos y de Presupuesto de Egresos del Estado, podrán prever un Balance presupuestario de recursos disponibles negativo. En ese supuesto, el Poder Ejecutivo del Estado, deberá informar al Congreso del Estado de los siguientes aspectos:
 
@@ -449,9 +449,9 @@ El Ejecutivo del Estado, a través de la Secretaría de Finanzas, reportará en 
 
 En caso de que el Congreso del Estado modifique la Ley de Ingresos y el Presupuesto de Egresos de tal manera que genere un Balance presupuestario de recursos disponibles negativo, deberá motivar su decisión sujetándose a las fracciones I y II de este artículo. A partir de la aprobación del Balance presupuestario de recursos disponibles negativo a que se refiere este párrafo, el Ejecutivo del Estado deberá dar cumplimiento a lo previsto en la fracción III y el párrafo anterior de este artículo.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 23 Quáter.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 Se podrá incurrir en un Balance presupuestario de recursos disponibles negativo cuando:
 
@@ -461,9 +461,9 @@ II. Sea necesario cubrir los costos de la reconstrucción provocada por los desa
 
 III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del gasto no etiquetado observado en el Presupuesto de egresos del ejercicio fiscal inmediato anterior, derivado de la implementación de ordenamientos jurídicos o medidas de política fiscal que, en ejercicios fiscales posteriores, contribuyan a mejorar ampliamente el Balance presupuestario de recursos disponibles negativo, ya sea porque generen mayores ingresos o menores gastos permanentes; es decir, que el valor presente neto de dicha medida supere ampliamente el costo de la misma en el ejercicio fiscal que se implemente.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 23 Quinque.
+
+*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
 El Gasto total propuesto por los municipios de la Entidad, en sus respectivos Presupuestos de Egresos, el aprobado, y el que se ejerza en el año fiscal, deberán contribuir al Balance presupuestario sostenible.
 
@@ -551,9 +551,9 @@ Las dependencias y entidades deberán remitir a la Secretaría sus respectivos a
 
 La Secretaría queda facultada para formular el anteproyecto de presupuesto de las dependencias y entidades, cuando las mismas no lo presenten en los plazos establecidos, o no cumplan con las disposiciones a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 07 DE MARZO DE 2022*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 07 DE MARZO DE 2022*
 
 Los poderes, Legislativo; y Judicial, y los entes autónomos, enviarán a la Secretaría sus proyectos de presupuesto a efecto de integrarlos al proyecto de Presupuesto de Egresos, a más tardar el quince de octubre del año que se trate.
 
@@ -611,9 +611,9 @@ d) Concurrencia con otros programas y proyectos de inversión.
 
 Los ejecutores del gasto sólo podrán realizar los trámites necesarios para llevar a cabo, contrataciones de adquisiciones, arrendamientos, servicios y obra pública, cuando tengan garantizada la disponibilidad de recursos financieros.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2021*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2021*
 
 La programación y el ejercicio de recursos destinados a comunicación social se autorizarán por la Secretaría, en los términos de las leyes aplicables. Los gastos que en los mismos rubros efectúen los demás ejecutores del gasto, se incluirán dentro de su presupuesto y se autorizarán por sus unidades de administración.
 
@@ -1141,9 +1141,9 @@ IX. En el caso que involucren recursos públicos federales que no pierden su nat
 
 X. El Instituto de Fiscalización, en los términos de la Ley de Fiscalización Superior del Estado de San Luis Potosí, podrá acordar con las contralorías internas de los municipios, reglas y procedimientos para fiscalizar el ejercicio de estos recursos.
 
-*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Los recursos que transfieren las dependencias o entidades, a través de convenios con municipios, para el cumplimiento de sus programas, se comprobarán con gastos en los términos de las disposiciones aplicables; para ello se sujetarán en lo conducente, a lo dispuesto en el artículo anterior y deberán verificar que en los convenios se establezca el compromiso de los municipios de entregar los documentos comprobatorios del gasto. La Contraloría emitirá los lineamientos que permitan un ejercicio transparente, ágil y eficiente de los recursos. El Instituto de Fiscalización proporcionará a las contralorías internas de los municipios, las guías para la fiscalización de estos recursos.
 
@@ -1235,17 +1235,17 @@ Los resultados a los que se refiere este artículo deberán ser considerados par
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 80.
 
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
+
 Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente Ley y demás disposiciones generales en la materia, serán sancionados de conformidad con lo previsto en la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí, y demás disposiciones aplicables en términos del Título Décimo Segundo de la Constitución Política del Estado Libre y Soberano de San Luis Potosí.
+
+###### ARTÍCULO 81.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2019*
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2023*
-
-###### ARTÍCULO 81.
 
 El Instituto de Fiscalización ejercerá las atribuciones que, conforme a la Ley de Fiscalización Superior del Estado de San Luis Potosí, y las demás disposiciones aplicables, le correspondan en materia de responsabilidades.
 

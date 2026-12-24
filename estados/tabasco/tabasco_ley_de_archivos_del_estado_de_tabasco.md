@@ -495,9 +495,9 @@ Los documentos que contengan datos personales sensibles, de acuerdo con la norma
 
 El sujeto obligado deberá asegurar que se cumplan los plazos de conservación establecidos en el catálogo de disposición documental y que los mismos no excedan el tiempo que la normatividad específica que rija las funciones y atribuciones del sujeto obligado disponga, o en su caso, del uso, consulta y utilidad que tenga su información. En ningún caso el plazo podrá exceder de 25 años.
 
-*Reformada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 37.
+
+*Reformada P.O. 8673 18-Oct-2025*
 
 El Instituto de Transparencia para el Pueblo del Estado de Tabasco, de acuerdo con la legislación en la materia, determinará el procedimiento para permitir el acceso a la información de un documento con valores históricos, que no haya sido transferido a un archivo histórico y que contenga datos personales sensibles, de manera excepcional en los siguientes casos:
 
@@ -817,9 +817,9 @@ Los consejeros, en sus ausencias, podrán nombrar un suplente, actuando con voz 
 
 Los miembros del Consejo Local no recibirán remuneración alguna por participar en el mismo.
 
-*Reformada en su totalidad P.O. 8673 18-Oct-2025*
-
 ###### Artículo 64.
+
+*Reformada en su totalidad P.O. 8673 18-Oct-2025*
 
 El Consejo Local realizará sesiones ordinarias y extraordinarias. Las sesiones ordinarias se realizarán al menos dos veces al año, en la sede del Archivo General del Estado o en algún otro recinto que acuerden los miembros; para ello, serán convocados por el Presidente, a través del Secretario Técnico.
 
@@ -865,9 +865,9 @@ Se deroga.
 
 Se deroga.
 
-*Adicionada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 65 Bis.
+
+*Adicionada P.O. 8673 18-Oct-2025*
 
 El Presidente tiene las atribuciones siguientes:
 
@@ -885,9 +885,9 @@ VI. Publicar en su portal electrónico las determinaciones y resoluciones genera
 
 VII. Las demás que le otorga esta Ley y otras disposiciones aplicables.
 
-*Adicionada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 65 Ter.
+
+*Adicionada P.O. 8673 18-Oct-2025*
 
 El Consejo Local, para el cumplimiento de sus atribuciones, podrá crear comisiones de carácter permanente o temporal, que se organizarán de conformidad con lo dispuesto en las disposiciones jurídicas que al efecto emita.
 
@@ -897,9 +897,9 @@ Los miembros de las comisiones no recibirán emolumento, ni remuneración alguna
 
 #### CAPÍTULO III · DEL ARCHIVO GENERAL DEL ESTADO DE TABASCO
 
-*Reformada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 66.
+
+*Reformada P.O. 8673 18-Oct-2025*
 
 El Archivo General del Estado de Tabasco es un organismo descentralizado no sectorizado, con personalidad jurídica y patrimonio propio, con autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objeto y fines. Su domicilio legal es en la ciudad de Villahermosa, Tabasco.
 
@@ -959,9 +959,9 @@ XXI. Organizar y participar en eventos estatales y nacionales en la materia; y
 
 XXII. Las demás establecidas en esta ley y en otras disposiciones jurídicas aplicables.
 
-*Reformada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 70.
+
+*Reformada P.O. 8673 18-Oct-2025*
 
 Para el cumplimiento de su objeto, el Archivo General del Estado contará con los siguientes órganos:
 
@@ -977,9 +977,9 @@ V. Las estructuras administrativas y órganos técnicos establecidos en su Estat
 
 El Consejo Técnico operará conforme a los lineamientos emitidos por el Órgano de Gobierno para tal efecto.
 
-*Adicionada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 70 Bis.
+
+*Adicionada P.O. 8673 18-Oct-2025*
 
 El Órgano de Gobierno es el cuerpo colegiado de administración del Archivo General del Estado, que tendrá las siguientes atribuciones:
 
@@ -1007,9 +1007,9 @@ El Presidente o a propuesta de alguno de los integrantes del Órgano de Gobierno
 
 Los integrantes del Órgano de Gobierno no obtendrán remuneración, compensación o emolumento por su participación.
 
-*Reformada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 71.
+
+*Reformada P.O. 8673 18-Oct-2025*
 
 El titular del Archivo General del Estado será nombrado por el titular del Poder Ejecutivo del Estado, a propuesta del titular de la Secretaría y deberá cubrir los siguientes requisitos:
 
@@ -1057,15 +1057,15 @@ V. Suscribir, convenios en materia archivística, en coordinación con las autor
 
 VI. Las demás previstas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-*Adicionada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 72 Bis.
+
+*Adicionada P.O. 8673 18-Oct-2025*
 
 El Archivo General del Estado contará con un Órgano Interno de Control, nombrado de conformidad con lo dispuesto por la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco, y ejercerá las facultades previstas en la Ley General de Responsabilidades Administrativas y las demás disposiciones que resulten aplicables.
 
-*Adicionada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 72 Ter.
+
+*Adicionada P.O. 8673 18-Oct-2025*
 
 El Archivo General del Estado contará con un Consejo Técnico que lo asesorará en las materias históricas, jurídicas, de tecnologías de la información y las disciplinas afines al quehacer archivístico.
 
@@ -1091,31 +1091,31 @@ En caso que el Archivo General del Estado lo considere necesario por la importan
 
 Los sujetos obligados que tengan conocimiento de la enajenación por venta de un acervo o archivos privados de interés público, propiedad de un particular y en general cuando se trate de documentos acordes con lo previsto en el artículo 36 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, deberán establecer mecanismos de coordinación tendientes a mantener informado al Archivo General sobre tal situación.
 
-*Derogada P.O. 8673 18-Oct-2025*
-
 #### CAPÍTULO V · DEL REGISTRO ESTATAL DE ARCHIVOS
 
 *Derogada P.O. 8673 18-Oct-2025*
 
 ###### Artículo 77.
 
-Se deroga.
-
 *Derogada P.O. 8673 18-Oct-2025*
+
+Se deroga.
 
 ###### Artículo 78.
 
-Se deroga.
-
 *Derogada P.O. 8673 18-Oct-2025*
+
+Se deroga.
 
 ###### Artículo 79.
 
-Se deroga.
-
 *Derogada P.O. 8673 18-Oct-2025*
 
+Se deroga.
+
 ###### Artículo 80.
+
+*Derogada P.O. 8673 18-Oct-2025*
 
 Se deroga
 
@@ -1181,9 +1181,9 @@ Las autoridades estatales y municipales del Estado, deberán coordinarse con el 
 
 Los particulares en posesión de documentos de archivo que constituyan patrimonio documental del Estado, podrán custodiarlos, siempre y cuando apliquen las medidas técnicas, administrativas, ambientales o tecnológicas para la conservación y divulgación de los archivos, conforme los criterios que emita el Archivo General del Estado, el Consejo Local y, en su caso, el Archivo General y el Consejo Nacional, en términos de la Ley General, esta ley y la demás normativa aplicable.
 
-*Derogada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 92.
+
+*Derogada P.O. 8673 18-Oct-2025*
 
 Se deroga.
 
@@ -1271,9 +1271,9 @@ Se considera grave el incumplimiento a las fracciones I, II, III, IV y V del art
 
 Las restantes infracciones se consideran no graves.
 
-*Reformada P.O. 8673 18-Oct-2025*
-
 ###### Artículo 102.
+
+*Reformada P.O. 8673 18-Oct-2025*
 
 Las sanciones administrativas señaladas en esta ley son aplicables sin perjuicio de la responsabilidad civil o penal de quienes incurran en ellas. En caso de que existan hechos que pudieran ser constitutivos de algún delito, las autoridades estarán obligadas a realizar la denuncia correspondiente ante la Fiscalía General del Estado, coadyuvando en la investigación y aportando todos los elementos probatorios con los que cuente.
 

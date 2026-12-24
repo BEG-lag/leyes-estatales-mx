@@ -25,9 +25,9 @@ La presente Ley tiene por objeto regular los casos, términos y condiciones para
 
 Los premios se otorgarán en el Segundo Año de Ejercicio Constitucional de la Legislatura correspondiente, en Sesión Solemne que será convocada para el mes de septiembre de la respectiva Legislatura.
 
-*REFORMADO, P.O. 18 DE AGOSTO DE 2008*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 18 DE AGOSTO DE 2008*
 
 Los acreedores a los premios previstos por esta Ley, serán personas físicas o morales vecinas de la Entidad o de cualquier Estado, aún del extranjero para el caso de la Medalla "César E. Chávez".
 
@@ -115,9 +115,9 @@ III. A propuesta de la Comisión de Postulaciones y siempre que exista disponibi
 
 ##### Sección I · Medalla "Benito Juárez García"
 
-*REFORMADO, P.O. 1 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO, P.O. 1 DE ABRIL DE 2019*
 
 La Medalla "Benito Juárez García" se concederá para premiar relevantes servicios prestados a la Humanidad, a la Patria, al Estado o a la comunidad; actos heroicos; méritos eminentes y conducta o trayectoria vital ejemplares en los diversos ámbitos del desarrollo humano, como el económico, político y social del Estado.
 
@@ -135,9 +135,9 @@ La Medalla "José María Bocanegra", se otorgará a quienes por sus acciones, po
 
 ##### Sección IV · Medalla "José Guadalupe Posada"
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2023*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2023*
 
 La Medalla “José Guadalupe Posada”, se otorgará a quienes por sus acciones, producciones o trabajos se destaquen en la disciplina de las artes visuales, teatrales y de danza.
 
@@ -159,99 +159,97 @@ Esta Medalla será entregada, a quienes por su trabajo, labor cotidiana, sus pro
 
 Esta Medalla se otorgará a quienes por sus méritos, se destaquen en el arte de la música o la opera, a un valor de rango estatal, nacional y/o internacional.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE AGOSTO DE 2008*
-
 ##### Sección VIII · Medalla "César E. Chávez"
 
-*REFORMADO [N. DE E. ANTES ARTÍCULO 12 BIS], P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE AGOSTO DE 2008*
 
 ###### ARTÍCULO 12 A.
 
-Esta Medalla se otorgará a.(SIC) la persona física o moral que se distinga por su labor, trabajo y aportaciones realizadas en México o en el extranjero, en beneficio de los aguascalentenses y sus familias radicados en otros países; por actividades y trabajos que fomenten y mejoren las relaciones de nuestro país con personas y gobiernos de otros países; por trabajos y actividades que mejoren la presencia y percepción de México y los mexicanos en el extranjero, así como aquellos que permitan disminuir la migración de mexicanos.
+*REFORMADO [N. DE E. ANTES ARTÍCULO 12 BIS], P.O. 1 DE ABRIL DE 2019*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 12 DE MARZO DE 2012*
+Esta Medalla se otorgará a.(SIC) la persona física o moral que se distinga por su labor, trabajo y aportaciones realizadas en México o en el extranjero, en beneficio de los aguascalentenses y sus familias radicados en otros países; por actividades y trabajos que fomenten y mejoren las relaciones de nuestro país con personas y gobiernos de otros países; por trabajos y actividades que mejoren la presencia y percepción de México y los mexicanos en el extranjero, así como aquellos que permitan disminuir la migración de mexicanos.
 
 ##### Sección IX · Medalla "Saturnino Herrán"
 
-*REFORMADO [N. DE E. ANTES ARTÍCULO 12 TER], P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 12 DE MARZO DE 2012*
 
 ###### ARTÍCULO 12 B.
 
-Esta medalla se otorgará a la persona física o moral que se distinga por su labor, trabajo, aportaciones, apoyos, investigaciones o acciones realizadas en el Estado en beneficio de los jóvenes de Aguascalientes, o bien por actividades y trabajos que fomenten y mejoren el desarrollo y la calidad de vida de la juventud del Estado y que les permitan allegarse de mejores herramientas de vida, desarrollo y superación; así como en su caso a aquel menor de 25 años que por sus logros académicos, sociales, deportivos, intelectuales o de investigación, ponga en alto, a nivel nacional o internacional a la juventud de Aguascalientes.
+*REFORMADO [N. DE E. ANTES ARTÍCULO 12 TER], P.O. 1 DE ABRIL DE 2019*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 12 DE MARZO DE 2012*
+Esta medalla se otorgará a la persona física o moral que se distinga por su labor, trabajo, aportaciones, apoyos, investigaciones o acciones realizadas en el Estado en beneficio de los jóvenes de Aguascalientes, o bien por actividades y trabajos que fomenten y mejoren el desarrollo y la calidad de vida de la juventud del Estado y que les permitan allegarse de mejores herramientas de vida, desarrollo y superación; así como en su caso a aquel menor de 25 años que por sus logros académicos, sociales, deportivos, intelectuales o de investigación, ponga en alto, a nivel nacional o internacional a la juventud de Aguascalientes.
 
 ##### Sección X · Medalla "Jesús Terán Peredo"
 
-*REFORMADO [N. DE E. ANTES ARTÍCULO 12 QUATER], P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 12 DE MARZO DE 2012*
 
 ###### ARTÍCULO 12 C.
+
+*REFORMADO [N. DE E. ANTES ARTÍCULO 12 QUATER], P.O. 1 DE ABRIL DE 2019*
 
 Esta Medalla se otorgará a la persona física o moral que basando sus principios en la honestidad, la transparencia y la calidad, además de conducirse por políticas, programas y estrategias que favorecen el pleno desarrollo humano, busque la excelencia en el seno de la empresa, atendiendo con especial atención a las personas y sus condiciones de trabajo, así como a la calidad de sus procesos productivos, en el mismo sentido, promueva e impulse una cultura de competitividad responsable.
 
 Indistintamente se podrá otorgar esta presea a la persona física o moral que se haya dedicado a crear, desarrollar o consolidar una empresa a partir de una idea emprendedora, incluso con insuficiente experiencia empresarial, tecnológica y de financiamiento; además de tener como finalidad la generación de empleos en el Estado.
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 25 DE MARZO DE 2013*
-
 ##### SECCIÓN XI · Medalla "Al Mérito Deportivo"
 
-*REFORMADO [N. DE E. ANTES ARTÍCULO 12 QUINQUIES], P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 25 DE MARZO DE 2013*
 
 ###### ARTÍCULO 12 D.
 
-Esta medalla se otorgará a la persona física o moral que se distinga por su trayectoria, labor o aportaciones realizadas en México o en el extranjero, en materia deportiva y sea ejemplo para la niñez y la juventud de Aguascalientes.
+*REFORMADO [N. DE E. ANTES ARTÍCULO 12 QUINQUIES], P.O. 1 DE ABRIL DE 2019*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 1 DE ABRIL DE 2019*
+Esta medalla se otorgará a la persona física o moral que se distinga por su trayectoria, labor o aportaciones realizadas en México o en el extranjero, en materia deportiva y sea ejemplo para la niñez y la juventud de Aguascalientes.
 
 ##### Sección XII · Medalla "María del Carmen Martín del Campo Ramírez"
 
-*REFORMADO [N. DE E. ANTES ARTÍCULO 12 SEXIES], P.O. 1 DE ABRIL DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 1 DE ABRIL DE 2019*
 
 ###### ARTÍCULO 12 E.
 
-La medalla "Mujer Aguascalentense" se otorgará a la mujer que se destaque por su trayectoria en el ámbito cultural, económico, académico, político y social, en el Estado de Aguascalientes.
+*REFORMADO [N. DE E. ANTES ARTÍCULO 12 SEXIES], P.O. 1 DE ABRIL DE 2019*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 1 DE ABRIL DE 2019*
+La medalla "Mujer Aguascalentense" se otorgará a la mujer que se destaque por su trayectoria en el ámbito cultural, económico, académico, político y social, en el Estado de Aguascalientes.
 
 ##### Sección XIII · Medalla “3 de Diciembre, Día Internacional de las Personas con Discapacidad”
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 1 DE ABRIL DE 2019*
 
 ###### ARTÍCULO 12 G.
 
-Esta medalla se otorgará a la Persona con alguna Discapacidad que destaque por su contribución a la integración social y productiva de personas con discapacidad dentro del Estado de Aguascalientes.
+*ADICIONADO, P.O. 1 DE ABRIL DE 2019*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 1 DE ABRIL DE 2019*
+Esta medalla se otorgará a la Persona con alguna Discapacidad que destaque por su contribución a la integración social y productiva de personas con discapacidad dentro del Estado de Aguascalientes.
 
 ##### Sección XIV · Medalla “Antonio Acevedo Escobedo”
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 2019*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 1 DE ABRIL DE 2019*
 
 ###### ARTÍCULO 12 H.
 
-Esta medalla se entregará a quienes se distingan, en el uso eficiente, ético y responsable de los medios de comunicación, por la veracidad y objetividad de la información que manejan y de los artículos, así como el interés que susciten y el efecto socialmente benéfico que produzcan. El otorgamiento de este premio no está condicionado por la amplitud de la cobertura del órgano de difusión; así mismo sólo serán beneficiarias las personas físicas, individualmente o en grupo.
+*ADICIONADO, P.O. 1 DE ABRIL DE 2019*
 
-*ADICIONADA CON EL ARTÍCULO QUE LO INTEGRA, P.O. 26 DE DICIEMBRE DE 2022*
+Esta medalla se entregará a quienes se distingan, en el uso eficiente, ético y responsable de los medios de comunicación, por la veracidad y objetividad de la información que manejan y de los artículos, así como el interés que susciten y el efecto socialmente benéfico que produzcan. El otorgamiento de este premio no está condicionado por la amplitud de la cobertura del órgano de difusión; así mismo sólo serán beneficiarias las personas físicas, individualmente o en grupo.
 
 ##### Sección XV · Medalla “Carolina Villanueva de García”
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
+*ADICIONADA CON EL ARTÍCULO QUE LO INTEGRA, P.O. 26 DE DICIEMBRE DE 2022*
 
 ###### ARTÍCULO 12 I.
 
-Esta medalla se otorgará a las Personas Morales con Fines No Lucrativos que estén legalmente constituidas, con presencia en el Estado, que hayan presentado y demostrado hechos altruistas de alto impacto en beneficio de personas vulnerables.
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 25 DE DICIEMBRE DE 2023*
+Esta medalla se otorgará a las Personas Morales con Fines No Lucrativos que estén legalmente constituidas, con presencia en el Estado, que hayan presentado y demostrado hechos altruistas de alto impacto en beneficio de personas vulnerables.
 
 ##### Sección XVI · Medalla “Dolores Castro Varela”
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 25 DE DICIEMBRE DE 2023*
 
 ###### ARTÍCULO 12 J.
 
-La Medalla “Dolores Castro Varela”, se otorgará a quienes por sus acciones, producciones o trabajos se destaquen en la disciplina de la literatura.
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2026*
+La Medalla “Dolores Castro Varela”, se otorgará a quienes por sus acciones, producciones o trabajos se destaquen en la disciplina de la literatura.
 
 #### CAPÍTULO II
 
@@ -261,11 +259,13 @@ La Medalla “Dolores Castro Varela”, se otorgará a quienes por sus acciones,
 
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2026*
 
-Medalla “Por los Derechos y la Protección de Niñas, Niños y Adolescentes”.
-
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2026*
 
+Medalla “Por los Derechos y la Protección de Niñas, Niños y Adolescentes”.
+
 ###### ARTÍCULO 12 K.
+
+*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2026*
 
 Esta medalla se otorgará a la persona física o moral que se distinga de manera sobresaliente por su trayectoria, labores, aportaciones, investigaciones, obras o proyectos cuyas acciones, realizadas en el Estado de Aguascalientes, hayan contribuido a la promoción, respeto, protección, garantía, defensa o restitución integral de los derechos de niñas, niños y adolescentes, así como al fomento de su desarrollo integral, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado mexicano sea parte, la Constitución Política del Estado de Aguascalientes, la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de las Niñas, Niños y Adolescentes para el Estado de Aguascalientes.
 
@@ -321,9 +321,9 @@ IV. La Comisión de Postulaciones, al evaluar los méritos y trayectoria de los 
 
 Los expedientes de las candidaturas se integrarán por la Secretaría General, quien llevará un registro de los mismos.
 
-*REFORMADO, P.O. 6 DE MARZO DE 2017*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 6 DE MARZO DE 2017*
 
 Las sesiones de la Comisión de Postulaciones serán secretas. Las sesiones del Pleno del Congreso en la que se discutan y voten los dictámenes de la Comisión, se celebrarán en el mes de junio del año de la premiación.
 
@@ -335,25 +335,25 @@ Una vez aprobados los dictámenes por el Pleno, los acuerdos respectivos serán 
 
 El Congreso del Estado, por sí o a propuesta de la Comisión de Postulaciones, podrá declarar desierto uno o varios de los premios.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2022*
-
 #### CAPÍTULO V · Del Reconocimiento a las Legisladoras
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2022*
 
 ###### ARTÍCULO 21.
 
-El Congreso reconocerá la entrega, oficio, trayectoria y dedicación de todas aquellas Diputadas integrantes del Poder Legislativo del Estado.
-
 *ADICIONADO, P.O. 23 DE MAYO DE 2022*
+
+El Congreso reconocerá la entrega, oficio, trayectoria y dedicación de todas aquellas Diputadas integrantes del Poder Legislativo del Estado.
 
 ###### ARTÍCULO 22.
 
+*ADICIONADO, P.O. 23 DE MAYO DE 2022*
+
 El reconocimiento a las Legisladoras, consistirá en colocar su fotografía y nombre en el salón ubicado en el lado poniente del Vestíbulo del inmueble sede del Poder Legislativo, al cual, se le denomina "SALON LEGISLADORAS".
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2026*
 
 El reconocimiento mencionado en el artículo anterior se realizará únicamente en el segundo año de ejercicio constitucional de la Legislatura correspondiente, en un evento que será convocado durante el mes de marzo, en el marco de la conmemoración del Día Internacional de la Mujer.
 

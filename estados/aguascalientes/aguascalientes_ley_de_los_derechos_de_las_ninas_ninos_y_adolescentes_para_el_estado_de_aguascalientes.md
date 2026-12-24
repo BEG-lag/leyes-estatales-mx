@@ -60,9 +60,9 @@ Cuando se tome una decisión que afecte a niñas, niños y adolescentes, en lo i
 
 Las autoridades del Estado de Aguascalientes y de sus de sus Municipios, en el ámbito de sus competencias, deberán incorporar en sus presupuestos la asignación de recursos que permita dar cumplimiento a las acciones establecidas por la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 Las autoridades del Estado y de los Municipios de Aguascalientes, concurrirán en el ámbito de sus respectivas facultades y competencias y se coordinarán, con las autoridades de la Federación, de las demás entidades federativas y sus municipios; así como con los Poderes Legislativo y Judicial, y de los organismos públicos autónomos, en el cumplimiento del objeto de esta Ley, así como para el diseño, ejecución, seguimiento y evaluación de políticas públicas en materia de ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes, así como para garantizar su máximo bienestar posible privilegiando su interés superior a través de medidas estructurales, legales, administrativas y presupuestales.
 
@@ -250,9 +250,9 @@ XL. No revictimización: el que cuando niñas, niños y adolescentes participen 
 
 XLI. Violencia: Todo acto u omisión, que genere daño o sufrimiento psicológico, físico, sexual, mental y/o patrimonial en contra de niñas, niños y/o adolescentes. Lo cual comprende enunciativamente: insultos, humillaciones, rechazo, descuido, abandono, trato negligente o explotación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. Para efectos de los tratados internacionales y la mayoría de edad, son niños los menores de dieciocho años de edad.
 
@@ -324,9 +324,9 @@ La familia y la sociedad asegurarán el cumplimiento de este principio de manera
 
 Las leyes del Estado de Aguascalientes deberán garantizar el ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes; así como prever, primordialmente, las acciones y mecanismos que les permitan un crecimiento y desarrollo integral pleno.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2024*
-
 ###### Artículo 8°.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2024*
 
 Las autoridades del Estado de Aguascalientes y las de sus Municipios, en el ámbito de sus respectivas competencias, impulsarán la cultura de respeto, promoción y protección de los derechos de niñas, niños y adolescentes, basada en los principios rectores de esta Ley, pudiendo hacer uso de las tecnologías de la información y de la comunicación para lograr mayor alcance en la difusión de estos derechos.
 
@@ -474,9 +474,9 @@ III. Se les considere para el diseño y ejecución de las políticas públicas n
 
 IV. En caso de encontrarse en situación de orfandad, se les dé acceso prioritario a los programas de desarrollo social con los que cuente el Estado.
 
-*REFORMADO, P.O. 11 DE FEBRERO DE 2019*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 11 DE FEBRERO DE 2019*
 
 En todas las medidas concernientes a niñas, niños y adolescentes que tomen los órganos jurisdiccionales, las autoridades administrativas del Estado y de sus Municipios, los órganos legislativos, los organismos descentralizados y Constitucionalmente Autónomos, se tomará en cuenta, como consideración primordial, el interés superior. Además de que dichas autoridades construirán los mecanismos necesarios para garantizar este principio.
 
@@ -556,9 +556,9 @@ Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en
 
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 19 DE JUNIO DE 2023, PÁGINAS DE LA 3 A LA 4.]*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 El Sistema DIF Estatal, deberá otorgar medidas especiales de protección de niñas, niños y adolescentes que se encuentren en desamparo familiar.
 
@@ -616,9 +616,9 @@ III. Se tomará en consideración el grado de parentesco; la relación de afinid
 
 IV. Se procurará no separar a hermanas y hermanos, pero si hubiere necesidad de ello, se establecerán medidas para que mantengan vínculos de convivencia, contacto y comunicación permanente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2024*
 
 El acogimiento pre-adoptivo podrá renovarse las veces que sean necesarias hasta en tanto sea resuelta la situación jurídica de la niña, niño o adolescente, siempre y cuando se hayan consolidado las condiciones adecuadas para la niña, niño o adolescente en la familia de acogimiento pre-adoptivo.
 
@@ -630,9 +630,9 @@ Cuando se verifique cualquier tipo de violación a los derechos de niñas, niño
 
 Los procedimientos de adopción se desahogarán de conformidad con la legislación civil aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 Corresponde al Sistema DIF Estatal y a los Sistemas DIF Municipales, en el ámbito de sus respectivas competencias:
 
@@ -652,9 +652,9 @@ También se llevará un registro de las familias de acogida y de las niñas, ni�
 
 IV. Emitir una constancia mediante la cual autorice a los padres y madres de familias de acogida y de acogimiento pre-adoptivo, para realizar trámites de toda índole que busquen salvaguardar el derecho a la salud, cuidados y acceso a la educación de las niñas, niños y adolescentes bajo su cuidado y resguardo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 
 En materia de adopción, todas las autoridades deberán observar lo siguiente:
 
@@ -682,15 +682,15 @@ VI. Establecer medidas de protección a fin de evitar presiones indebidas y coac
 
 El Poder Judicial del Estado, garantizará que los procedimientos de adopción se lleven de conformidad con las disposiciones de esta ley.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Toda persona que encontrare una niña, niño o adolescente en estado de indefensión o que hubiere sido puesto en situación de desamparo familiar, deberá presentarlo ante la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes del Sistema DIF Estatal, o de los Sistemas DIF Municipales con las prendas, valores o cualesquiera otros objetos encontrados en su persona, y declarará el día, lugar y circunstancias en que lo hubiere hallado.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 1.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar sólo podrán recibir niñas, niños y adolescentes por disposición de la Procuraduría de Protección Local correspondiente o de autoridad competente.
 
@@ -710,9 +710,9 @@ Lo anterior, en coordinación con los centros de asistencia social y con el auxi
 
 Una vez transcurrido dicho término sin obtener información respecto del origen de niñas, niños o adolescentes, o no habiendo logrado su reintegración al seno familiar, la Procuraduría de Protección Local levantará un acta circunstanciada publicando la certificación referida en el presente artículo y a partir de ese momento las niñas, niños o adolescentes serán susceptibles de adopción.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 2.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Para los fines de esta ley se prohíbe:
 
@@ -742,9 +742,9 @@ Las autoridades vigilarán el desarrollo del proceso de adaptación a través de
 
 Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección Local o el Sistema DIF Estatal, tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la ley para los hijos consanguíneos.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 3.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -758,39 +758,39 @@ IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrit
 
 En todo caso se deberá contar con el informe de adoptabilidad.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 4.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Los solicitantes deberán acudir al Sistema DIF Estatal, para realizar sus trámites de adopción, atendiendo a lo previsto en la reglamentación correspondiente.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 5.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Una vez reunidos los requisitos e integrado el expediente, la autoridad competente emitirá su opinión respecto a la expedición del certificado de idoneidad en un término que no excederá de cuarenta y cinco días naturales, salvo que no tenga certeza respecto de la documentación que integra el expediente o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 6.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 El procedimiento para llevar a cabo la adopción se hará conforme a lo dispuesto por el artículo 422 del Código Civil del Estado de Aguascalientes.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 7.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 En igualdad de circunstancias se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 8.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Los Centros de Asistencia Social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad deberán garantizarles los servicios de atención que les permitan una óptima inclusión del entorno social.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 9.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el juez que conozca del procedimiento, la Procuraduría de Protección Local, el solicitante y, en su caso, el adolescente sujeto de adopción.
 
@@ -800,41 +800,41 @@ En el caso de adolescentes con discapacidad, será necesario su consentimiento, 
 
 Si la Procuraduría de Protección Local no consiente la adopción, deberá expresar la causa, misma que el juez calificará tomando en cuenta el interés superior de la niñez.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 10.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 La Procuraduría de Protección Local y el Sistema DIF Local, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 11.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 En su ámbito de competencia, el Sistema DIF Local, en coordinación con la Procuraduría de Protección Local, dispondrá lo necesario a efecto de homologar los requisitos y procedimientos administrativos de adopción a nivel nacional y estatal.
 
 En ningún caso se solicitará certificado médico de infertilidad como requisito para adoptar.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 12.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva familia y entorno, así como conocer la evolución de su desarrollo, los sistemas DIF, en coordinación con la procuraduría de Protección Local, realizarán su seguimiento al menos cada seis meses durante los dos años posteriores a la adopción.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 13.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 En caso de que el adoptante sea extranjero con residencia permanente en el territorio nacional, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 14.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 La adopción en todo caso será plena e irrevocable.
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
-
 ###### Artículo 30 Bis 15.
+
+*ADICIONADO, P.O. 19 DE JUNIO DE 2023*
 
 El Sistema DIF Local y la Procuraduría de Protección Local celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares locales o con las autoridades que se requiera.
 
@@ -968,9 +968,9 @@ Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito 
 
 Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, tanto físico como mental, material, espiritual, ético, cultural y social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE MAYO DE 2025*
 
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, así como a quienes los tengan bajo su atención y cuidado, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo. Las autoridades del Estado y municipios, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
 
@@ -982,9 +982,9 @@ Asimismo, los sujetos obligados en el párrafo anterior tendrán la responsabili
 
 Las autoridades estatales y municipales estarán obligadas, en el ámbito de sus respectivas competencias, a establecer políticas públicas, programas y acciones integrales y transversales que ayuden a generar las condiciones para que la familia pueda desempeñar sus derechos y obligaciones de manera adecuada y con ello asegurar los derechos de niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 7 DE MARZO DE 2016*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 7 DE MARZO DE 2016*
 
 La legislación Civil del Estado establecerá como edad mínima para contraer matrimonio los 18 años.
 
@@ -1014,9 +1014,9 @@ Las niñas, niños y adolescentes tienen derecho a recibir orientación, educaci
 
 Las niñas, niños y adolescentes, tienen derecho a no sufrir violencia física o psicoemocional; a consecuencia, de ser utilizados como un medio, para ejercer violencia vicaria contra alguno de los progenitores de las niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, están obligadas a tomar las medidas necesarias para prevenir, atender, sancionar y reparar los casos en que niñas, niños o adolescentes se vean afectados por:
 
@@ -1090,9 +1090,9 @@ Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito 
 
 La recuperación y restitución de derechos a que se refiere el párrafo anterior se llevarán a cabo en un ambiente que fomente la salud física y psicológica, el respeto y la dignidad de niñas, niños y adolescentes.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 2 DE JULIO DE 2018*
-
 ###### Artículo 49.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 2 DE JULIO DE 2018*
 
 En los casos en que niñas, niños y adolescentes sean víctimas y/u ofendidos de delitos se aplicarán las disposiciones de la Ley General de Víctimas y demás disposiciones que resulten aplicables. En todo caso, los protocolos de atención deberán considerar su edad, desarrollo evolutivo, cognoscitivo y madurez para la implementación de las acciones de asistencia y protección respectivas, así como la reparación integral del daño.
 
@@ -1212,9 +1212,9 @@ Son niñas, niños o adolescentes con discapacidad los que por razón congénita
 
 Las niñas, niños y adolescentes con discapacidad tienen derecho a vivir incluidos en la comunidad, en igualdad de condiciones que las demás niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2025*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, están obligadas a implementar medidas de nivelación, de inclusión y acciones afirmativas en términos de las disposiciones aplicables considerando la perspectiva de género, los principios de participación e inclusión plenas y efectivas en la sociedad, respeto por la diferencia y la aceptación de las personas con discapacidad como parte de la diversidad y la condición humanas, respeto a la evolución de las facultades de niñas, niños y adolescentes con discapacidad y de su derecho a preservar su identidad.
 
@@ -1228,9 +1228,9 @@ No se podrá negar o restringir la inclusión de niñas, niños y adolescentes c
 
 No se considerarán discriminatorias las medidas específicas que sean necesarias para acelerar o lograr la igualdad sustantiva de las niñas, niños y adolescentes con discapacidad.
 
-*REFORMAR, P.O 8 DE JUNIO DE 2026*
-
 ###### Artículo 55.
+
+*REFORMAR, P.O 8 DE JUNIO DE 2026*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, implementarán acciones afirmativas y realizarán acciones a fin de sensibilizar a la sociedad, incluso a nivel familiar, para que tome mayor conciencia respecto de las niñas, niños y adolescentes con discapacidad y fomentar el respeto a sus derechos y dignidad, así como combatir los estereotipos y prejuicios respecto de su discapacidad.
 
@@ -1402,9 +1402,9 @@ Quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, están obligadas a garantizar el derecho de niñas, niños y adolescentes al descanso y el esparcimiento y a fomentar oportunidades apropiadas, en condiciones de igualdad, para su participación en actividades culturales, artísticas y deportivas dentro de su comunidad.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2018*
-
 #### CAPÍTULO XIV · Del Derecho a la Libertad de Convicciones Éticas, Pensamiento, Conciencia, Religión y Cultura
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2018*
 
 ###### Artículo 62.
 
@@ -1424,9 +1424,9 @@ Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito 
 
 Lo dispuesto en este artículo no será limitativo del ejercicio del derecho a la educación, según lo dispuesto en el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, ni de los principios rectores de esta Ley.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 63 Bis.
+
+*ADICIONADO, P.O. 3 DE JUNIO DE 2024*
 
 Las autoridades del estado de Aguascalientes y de sus municipios, en el ámbito de sus respectivas competencias, estarán obligadas a brindarles a las niñas, niños y adolescentes las condiciones necesarias para la recreación y participación en las actividades culturales de su interés. Así como fomentar la participación en la vida cultural y en las artes, la creatividad y producción artística, de niñas, niños y adolescentes.
 
@@ -1442,17 +1442,17 @@ En poblaciones predominantemente indígenas, las autoridades a que se refiere es
 
 Asimismo, las autoridades a que se refiere este artículo dispondrán lo necesario para garantizar que niñas, niños y adolescentes con discapacidad cuenten con los sistemas de apoyo para ejercer su derecho a la libertad de expresión, acceso a la información y sistema de apoyo para la expresión de su voluntad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JULIO DE 2023*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JULIO DE 2023*
 
 Niñas, niños y adolescentes tienen derecho al libre acceso a la información. Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias promoverán la difusión de información y material que tengan por finalidad asegurar su bienestar social y ético, así como su desarrollo cultural y salud física y mental; incluyendo, en su caso, formatos de fácil lectura y comprensión para niñas, niños y adolescentes con perspectiva de Derechos Humanos. Los padres o quienes ejerzan la patria potestad, tutela o guarda y custodia como primeros responsables, orientarán y supervisarán a niñas, niños y adolescentes en el ejercicio de este derecho, a fin de que contribuya a su desarrollo integral.
 
 El Sistema Nacional de Protección acordará lineamientos generales sobre la información y materiales para difusión entre niñas, niños y adolescentes, conforme a lo dispuesto en esta Ley.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2018*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, promoverán mecanismos para la protección de los intereses de niñas, niños y adolescentes respecto de los riesgos derivados del acceso y uso de medios de comunicación, recursos tecnológicos y sistemas de información que afecten o impidan su desarrollo integral.
 
@@ -1480,9 +1480,9 @@ Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito 
 
 La familia, sociedad y comunidad promoverán las acciones tendientes al ejercicio del derecho de participación en sus respectivos ámbitos.
 
-*REFORMADO, P.O. 17 DE JULIO DE 2023*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 17 DE JULIO DE 2023*
 
 Niñas, niños y adolescentes tienen derecho a participar, a ser escuchados y tomados en cuenta conforme a su edad, desarrollo evolutivo, cognoscitivo y madurez, en todos los procesos judiciales y de procuración de justicia donde se diriman controversias que les afectan; incluyendo, en su caso, formatos de fácil lectura y comprensión para niñas, niños y adolescentes con perspectiva de Derechos Humanos.
 
@@ -1510,9 +1510,9 @@ Niñas, niños y adolescentes no podrán ser objeto de injerencias arbitrarias o
 
 Quienes ejerzan la patria potestad, tutela o guarda y custodia, deberán orientar, supervisar y, en su caso, restringir, las conductas y hábitos de niñas, niños y adolescentes, siempre que atiendan al interés superior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ABRIL DE 2021*
 
 Se considerará violación a la intimidad de niñas, niños o adolescentes cualquier manejo directo de su imagen, nombre, datos personales o referencias que permitan su identificación en los medios de comunicación locales, o en redes sociales y en general en medios digitales que menoscabe su honra o reputación, sea contrario a sus derechos o que los ponga en riesgo, conforme al principio de interés superior.
 
@@ -1540,9 +1540,9 @@ No se requerirá el consentimiento de quienes ejerzan la patria potestad o tutel
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, garantizarán la protección de la identidad e intimidad de niñas, niños y adolescentes que sean víctimas, ofendidos, testigos o que estén relacionados de cualquier manera en la comisión de un delito, a fin de evitar su identificación pública. La misma protección se otorgará a adolescentes a quienes se les atribuya la realización o participación en un delito, conforme a la legislación aplicable en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Los medios de comunicación locales deberán asegurarse que las imágenes, voz o datos a difundir, no pongan en peligro, de forma individual o colectiva, la vida, integridad, dignidad o vulneren el ejercicio de derechos de niñas, niños y adolescentes, aun cuando se modifiquen, se difuminen o no se especifiquen sus identidades, y evitarán la difusión de imágenes o noticias que propicien o sean tendientes a su discriminación, criminalización o estigmatización, o que puedan causarles una afectación psicológica negativa o sea contrario a su desarrollo integral e interés superior.
 
@@ -1558,9 +1558,9 @@ En los procedimientos ante órganos jurisdiccionales, la Procuraduría de Protec
 
 El órgano jurisdiccional federal competente, con base en este artículo y en las disposiciones aplicables, podrá requerir a las empresas de prestación de servicios en materia de medios electrónicos que realicen las acciones necesarias para el cumplimiento de las medidas cautelares que ordene.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 24 DE JUNIO DE 2024*
-
 #### CAPÍTULO XIX · Del Derecho a la Seguridad Jurídica, al Debido Proceso y a Conocer y ser Informado sobre las Resoluciones Jurisdiccionales
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE JUNIO DE 2024*
 
 ###### Artículo 79.
 
@@ -1596,17 +1596,17 @@ XII. Ajustarse al tiempo de participación máximo para la intervención de niñ
 
 XIII. Implementar medidas para proteger a niñas, niños o adolescentes de sufrimientos durante su participación y garantizar el resguardo de su intimidad y datos personales.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE JUNIO DE 2018*
-
 ###### Artículo 81.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE JUNIO DE 2018*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus respectivas competencias, garantizarán que niñas y niños a quienes se atribuya la comisión o participación en un hecho que la ley señale como delito se les reconozca que están exentos de responsabilidad penal y garantizarán que no serán privados de la libertad ni sujetos a procedimiento alguno, sino que serán únicamente sujetos a la asistencia social con el fin de restituirles, en su caso, en el ejercicio de sus derechos. De igual manera, deberá reconocerse tal excepción a los niños y niñas, a quienes se atribuya la comisión de conductas que infringen la normatividad administrativa, por lo que no podrán ser privados de su libertad, ni sujetos a procedimiento alguno.
 
 Lo anterior, sin perjuicio de las responsabilidades civiles que correspondan a quienes ejerzan la patria potestad, tutela o guarda y custodia, conforme a las disposiciones legales aplicables.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE JUNIO DE 2018*
-
 ###### Artículo 82.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE JUNIO DE 2018*
 
 En aquellos casos en que el Ministerio Público o cualquier otra autoridad, tenga conocimiento de la presunta comisión o participación de una niña o niño en un hecho que la ley señale como delito o alguna norma establezca como infracción administrativa, de manera inmediata dará aviso a la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes y lo notificará a quienes ejerzan la patria potestad o tutela.
 
@@ -1634,9 +1634,9 @@ V. Tener acceso gratuito a asistencia jurídica, psicológica y cualquier otra n
 
 VI. Adoptar las medidas necesarias para evitar la re victimización de niñas, niños y adolescentes que presuntamente son víctimas de la comisión de un delito o violación a sus derechos humanos.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2018*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2018*
 
 Siempre que se encuentre una niña, niño o adolescente involucrado de cualquier modo, en hechos relacionados con la comisión de un delito o una infracción administrativa, se notificará de inmediato a quienes ejerzan la patria potestad, tutela o guarda y custodia, así como a la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes.
 
@@ -1688,9 +1688,9 @@ XVIII. Derecho a impugnar cualquier decisión definitiva o provisional que le ca
 
 #### CAPÍTULO XX · Niñas, Niños y Adolescentes Migrantes
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Las autoridades del Estado de Aguascalientes y de sus Municipios, en el ámbito de sus competencias, deberán garantizar los derechos de niñas, niños y adolescentes migrantes, acompañados, no acompañados, separados, nacionales, extranjeros y repatriados en el contexto de movilidad humana, independientemente de su nacionalidad o su situación migratoria, en términos de la Ley de Migración y su Reglamento, la Ley General, esta Ley y las demás disposiciones jurídicas aplicables debiendo observar en todo momento el principio del interés superior y los estándares internacionales en la materia.
 
@@ -1756,13 +1756,13 @@ El Sistema DIF Estatal, enviará al Sistema Nacional DIF la información sobre n
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, pre configurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE JULIO DE 2024*
-
 #### CAPÍTULO XXI · Derecho a la Movilidad
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE JULIO DE 2024*
 
 ###### Artículo 94 Bis.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2024*
 
 Las Niñas, niños y adolescentes gozarán del derecho a la movilidad, de conformidad a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos, por esta Ley, así como la legislación en la materia.
 
@@ -1772,9 +1772,9 @@ I. Que los proyectos de infraestructura vial se hagan con enfoque de prevención
 
 II. El uso y disfrute del espacio público en condiciones de seguridad.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2024*
-
 ###### Artículo 94 Ter.
+
+*ADICIONADO, P.O. 22 DE JULIO DE 2024*
 
 Las autoridades Estatal y Municipal, en el ámbito de sus respectivas competencias, llevarán a cabo acciones para promover:
 
@@ -1800,33 +1800,33 @@ III. La consideración de criterios en el diseño del espacio público e infraes
 
 IV. La promoción de espacios y zonas de juego, deportivas y recreativas públicas seguras, accesibles y suficientes, en función de la edad, la diversidad funcional o situación de discapacidad u otras circunstancias, que garanticen su derecho al deporte, al juego, al esparcimiento y el sano desarrollo.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO XXII · Derecho de Acceso a las Tecnologías de la Información y Comunicación
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE DICIEMBRE DE 2025*
 
 ###### Artículo 94 Quater.
 
-Niñas, niños y adolescentes gozan del derecho de acceso universal a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, establecido en la Constitución Política de los Estados Unidos Mexicanos y en la Ley Federal de Telecomunicaciones y Radiodifusión. Se garantizará el acceso y uso seguro del Internet, como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
-
 *ADICIONADO, P.O. 15 DE DICIEMBRE DE 2025*
+
+Niñas, niños y adolescentes gozan del derecho de acceso universal a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, establecido en la Constitución Política de los Estados Unidos Mexicanos y en la Ley Federal de Telecomunicaciones y Radiodifusión. Se garantizará el acceso y uso seguro del Internet, como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
 
 ###### Artículo 94 Quinquies.
 
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2025*
+
 El Estado garantizará a niñas, niños y adolescentes su integración a la sociedad de la información y el conocimiento, acorde a los fines establecidos en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado de Aguascalientes, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad.
 
-*REFORMADO, P.O. 8 DE JUNIO DE 2026*
-
 ###### Artículo 94 Sexies.
+
+*REFORMADO, P.O. 8 DE JUNIO DE 2026*
 
 Las madres, padres y quienes tengan a su cargo el cuidado de niñas, niños y adolescentes, instruirán el conocimiento y uso responsable de las tecnologías de la información y comunicación, promoviendo el uso de herramientas de control parental y configuración de privacidad, y deberán velar para que los riesgos derivados del acceso a tal derecho, no afecten o impidan objetivamente su desarrollo integral, por lo que, en caso de que se vulneren sus derechos, ejercerán las acciones legales y medidas pertinentes para garantizar el interés superior de la niñez.
 
 Las autoridades estatales, en coordinación con el Sistema Local de Protección, diseñarán e implementarán campañas y guías informativas permanentes dirigidas a las familias para fortalecer el conocimiento y enseñanza de estas herramientas de protección digital.
 
-*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
-
 ###### Artículo 94 Septies.
+
+*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
 
 Las autoridades del Estado de Aguascalientes y sus Municipios, en el ámbito de sus respectivas competencias, establecerán políticas, programas y medidas de protección especial para garantizar el ejercicio pleno y seguro del entorno digital, mediante:
 
@@ -1836,15 +1836,15 @@ II. La promoción de la educación digital y la alfabetización mediática para 
 
 III. La implementación de mecanismos efectivos para evitar la difusión, exposición o uso de imágenes, videos, audios, o datos personales a través de plataformas digitales, cuando dicha difusión no cuente con el consentimiento expreso e informado de quienes ejerzan la patria potestad o tutela.
 
-*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
-
 ###### Artículo 94 Octies.
+
+*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
 
 Las niñas, niños y adolescentes que sean víctimas de actos de violencia digital cometidos en su contra, tienen derecho a recibir atención, investigación y persecución del delito por parte de las autoridades competentes en materia de procuración de justicia, garantizando una perspectiva de infancia, personal especializado y mecanismos de denuncia digital que sean accesibles, seguros y confidenciales.
 
-*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
-
 ###### Artículo 94 Nonies.
+
+*ADICIONADO, P.O. 8 DE JUNIO DE 2026*
 
 La Autoridad Educativa Estatal podrá solicitar a la Autoridad Educativa Federal las actualizaciones y modificaciones pertinentes a los planes y programas de estudio, con el propósito de incorporar contenidos de alfabetización y ciudadanía digital crítica que respondan al carácter regional, local y situacional del proceso educativo en el Estado.
 
@@ -1972,15 +1972,15 @@ No podrá declararse la caducidad ni la prescripción en perjuicio de niñas, ni
 
 #### CAPÍTULO ÚNICO · De los Centros de Asistencia Social
 
-*REFORMADO, P.O. 20 DE JUNIO DE 2022*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 20 DE JUNIO DE 2022*
 
 El Sistema DIF Estatal, establecerá los requisitos para autorizar, registrar, certificar y supervisar los centros de asistencia social en el Estado, a fin de garantizar el cumplimiento de los derechos de niñas, niños y adolescentes privados de cuidado parental o familiar, atendidos en dichos centros, así como el cumplimiento de la normatividad aplicable, en términos de la Ley General, esta Ley, Normas Oficiales en la materia y demás disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JUNIO DE 2022*
-
 ###### Artículo 101.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JUNIO DE 2022*
 
 Las instalaciones de los centros de asistencia social observarán los requisitos que señale la normatividad aplicable y deberán cumplir al menos, con lo siguiente:
 
@@ -2238,15 +2238,15 @@ XV. Las demás que establezcan los ordenamientos locales y aquellas que deriven 
 
 #### CAPÍTULO III · Del Sistema Local de Protección
 
-*REFORMADO, P.O. 25 DE MAYO DE 2020*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2020*
 
 Para asegurar una adecuada protección de los derechos de niñas, niños y adolescentes en el Estado de Aguascalientes, se crea el Sistema Local de Protección, como instancia encargada de establecer instrumentos, políticas, procedimientos, servicios, programas y acciones de protección de los derechos de niñas, niños y adolescentes. Garantizará además, la participación de los sectores social y privado, así como de niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JUNIO DE 2021*
-
 ###### Artículo 112.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JUNIO DE 2021*
 
 El Sistema Local de Protección tendrá, cuando menos, las siguientes atribuciones y obligaciones:
 
@@ -2416,9 +2416,9 @@ Para el mejor cumplimiento de sus funciones, el Sistema Local de Protección con
 
 #### CAPÍTULO IV · De la Secretaría Ejecutiva
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE FEBRERO DE 2018*
-
 ###### Artículo 116.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE FEBRERO DE 2018*
 
 La coordinación operativa del Sistema Local de Protección recaerá en una Secretaría Ejecutiva, que dependerá de la Secretaría General de Gobierno.
 
@@ -2498,9 +2498,9 @@ Para la debida determinación, coordinación de la ejecución y seguimiento de l
 
 La Procuraduría de Protección Local remitirá a la Procuraduría de Protección Municipal respectiva, la Información relativa a los expedientes en los que se ordenen medidas de protección de niñas, niños y adolescentes, a fin de que se dé el seguimiento y auxilio correspondientes dentro de sus Municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JUNIO DE 2021*
-
 ###### Artículo 119.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JUNIO DE 2021*
 
 La Procuraduría de Protección Local, tendrá las atribuciones y obligaciones siguientes:
 
@@ -2646,9 +2646,9 @@ Los Sistemas Municipales se reunirán por lo menos cuatro veces al año, para se
 
 Corresponde a los municipios, de conformidad con la Ley General y esta Ley, las atribuciones contenidas en el artículo 110 de la presente Ley.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2021*
-
 ###### Artículo 123 A.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2021*
 
 Las Procuradurías de Protección Municipal, tendrán las atribuciones siguientes:
 
@@ -2706,45 +2706,45 @@ Los Programas Locales y Municipales, preverán acciones de mediano plazo y largo
 
 Los Sistemas Local y Municipales contarán con órganos consultivos de apoyo, en los que participarán las autoridades competentes y representantes de los sectores social y privado, para la implementación y aplicación de los programas.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE NOVIEMBRE DE 2023*
-
 #### CAPÍTULO IX · Niñas y Niños que Viven con sus Madres en los Centros Penitenciarios
 
-*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2023*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 126 Bis.
+
+*ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2023*
 
 La ley reconoce a las niñas y niños que viven con sus madres en centros penitenciarios como un sector infantil en condiciones especiales de vulnerabilidad, por lo que las autoridades estatales y municipales, deberán garantizar el ejercicio, respeto, protección y promoción de sus derechos; así como prever las acciones, programas y mecanismos que les permitan un crecimiento y desarrollo pleno, en concordancia con el principio de protección integral, el derecho de igualdad sustantiva y la tutela de los derechos contenidos en la presente ley, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales y demás normas aplicables.
 
 Para los efectos a que se refiere este artículo, se considerará a las niñas y niños que viven con sus madres en centros penitenciarios, desde que nacen y viven su primera infancia en dichos centros, por el hecho de que su madre se encontrare en estado de gravidez al momento de estar privada de su libertad, con motivo de la compurgación de una pena o de estar sometida a prisión preventiva, así como por los casos previstos en la Ley Nacional de Ejecución Penal.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE MAYO DE 2025*
-
 #### CAPÍTULO X · Del Registro Nacional de Obligaciones Alimentarias
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE MAYO DE 2025*
 
 ###### Artículo 126 Ter.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 El Registro Nacional de Obligaciones Alimentarias, previsto por la Ley General, es la herramienta electrónica a cargo del Sistema Nacional DIF cuyo objeto es concentrar la información de deudores y acreedores de obligaciones alimentarias que suministren, intercambien, sistematicen, consulten, analicen y actualicen los Juzgados Familiares del Estado de Aguascalientes, con el fin de ocuparse como un instrumento para la efectiva protección y restitución de los derechos de niñas, niños y adolescentes.
 
 El Registro es público, gratuito y digital, en términos de lo dispuesto en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Aguascalientes y sus Municipios.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Quáter.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 Los Juzgados Familiares en el Estado de Aguascalientes tienen la obligación de suministrar y actualizar la información al Registro sobre el incumplimiento de las obligaciones alimentarias en el ámbito de su competencia y jurisdicción, durante los primeros cinco días hábiles de cada mes.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Quinquies.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 La inscripción en el Registro tiene efectos declarativos, por lo tanto, no protege ni prejuzga sobre derechos de las partes o terceros.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Sexies.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 Para realizar la inscripción en el Registro, los Juzgados Familiares del Estado de Aguascalientes deberán suministrar los datos que se soliciten mediante el formato que para el efecto proporcione el Sistema Nacional DIF.
 
@@ -2778,21 +2778,21 @@ XIII. Nombre completo de los acreedores alimentarios, y
 
 XIV. Parentesco.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Septies.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 La cancelación en el Registro será responsabilidad de los Juzgados Familiares del Estado de Aguascalientes, debiendo efectuarla de manera inmediata, con independencia de la temporalidad de actualización referida en el artículo 126 Quáter.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Octies.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 La Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Aguascalientes, tendrán (sic) acceso total a la información de la Plataforma.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 126 Nonies.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2025*
 
 El Estado y los municipios, en el ámbito de sus competencias, dispondrán lo necesario a fin de establecer como requisito la presentación del certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias.
 
@@ -2816,9 +2816,9 @@ VII. En las solicitudes de matrimonio, el juez del Registro Civil hará del cono
 
 #### CAPÍTULO ÚNICO · De las Infracciones y Sanciones Administrativas
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los servidores públicos estatales o municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de las autoridades estatales o municipales, los centros de asistencia social, las instituciones asistenciales de naturaleza privada y el personal o los profesionales al servicio de éstas que intervengan en procedimientos de adopción y así como aquellos quienes ejercen la patria potestad, tutela o guardia o custodia de niñas o acogimiento de niños o adolescentes, por el incumplimiento de las obligaciones establecidas en esta Ley y la comisión de infracciones establecidas en la misma, serán sujetos a las sanciones administrativas que se establecen en este Título, sin perjuicio de las responsabilidades en que incurran conforme a lo dispuesto en la Ley General de Responsabilidades Administrativas y en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, la legislación civil y penal del Estado de Aguascalientes o cualquier otra disposición legal que resulte aplicable.
 
@@ -2896,9 +2896,9 @@ Las sanciones a las que se refiere el artículo anterior serán impuestas por la
 
 En el caso de que la transgresión constituya un hecho punible penalmente, se hará del conocimiento del Ministerio Público, a efecto de que se proceda en los términos de su competencia.
 
-*REFORMADO, P.O. 14 DE JUNIO DE 2021*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 14 DE JUNIO DE 2021*
 
 Tratándose de servidores públicos de la Administración Pública, del Poder Judicial del Estado de Aguascalientes, del Congreso del Estado de Aguascalientes, de órganos constitucionales autónomos o de los Municipios, las sanciones administrativas serán impuestas por los órganos que establezcan sus respectivos ordenamientos legales.
 

@@ -18,15 +18,15 @@ audit_note: 'El congreso aprobó el 10-12-2026 el decreto 736, que la reforma. N
 
 #### CAPITULO PRIMERO · Disposiciones Generales
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 1º.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 La presente Ley es de orden e interés público y observancia general en el Estado de Aguascalientes, reglamenta el derecho a la cultura física y el deporte, consagrado en el artículo 4° de la Constitución Política del Estado de Aguascalientes, corresponde su aplicación e interpretación en el ámbito administrativo, al Ejecutivo del Estado, por conducto del IDEA, en los términos en que se prevén.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 2º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 Esta Ley tiene por objeto establecer las bases generales para la distribución de competencias, la coordinación y colaboración entre la Federación, el Estado y los Municipios, en materia de cultura física y deporte, bajo el principio de concurrencia, así como de la concertación para la participación de los sectores social y privado, teniendo las siguientes finalidades generales:
 
@@ -68,9 +68,9 @@ X. Garantizar que los deportistas con algún tipo de discapacidad no sean objeto
 
 XI. Promover el desarrollo del deporte adaptado y los apoyos para el fomento de la cultura física y el deporte para personas con discapacidad, a través de su integración, la equidad y la no discriminación.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 2º bis.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 El ejercicio y desarrollo del derecho a la cultura física y el deporte tienen como base los siguientes principios:
 
@@ -128,9 +128,9 @@ XIII. En el desarrollo del deporte debe protegerse la dignidad, integridad, salu
 
 XIV. La existencia de una adecuada cooperación a nivel nacional es necesaria para el desarrollo equilibrado y universal de la cultura física y deporte.
 
-*ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 2º Ter.
+
+*ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2026*
 
 El deporte tiene como finalidad fundamental:
 
@@ -198,9 +198,9 @@ XVIII. COPAME: El Comité Paralímpico Mexicano; y
 
 XIX. COEVED: Consejo Estatal de Vigilancia Electoral Deportiva.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 4º.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Para efecto de la aplicación de la presente Ley, se considerarán como definiciones básicas las siguientes:
 
@@ -256,41 +256,41 @@ XVI. Evento Deportivo Masivo: Sin importar el número de personas que se encuent
 
 XVII. Evento Deportivo con fines de espectáculo: Cualquier evento deportivo en el que se condicione el acceso de los aficionados o espectadores al pago de una tarifa para presenciarlo.
 
-*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2025*
-
 ###### Artículo 4° Bis.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2025*
 
 El deporte y la educación física tendrán una función social que será la de fortalecer la interacción de la sociedad, para desarrollar de manera armónica las aptitudes físicas e intelectuales de las personas que contribuyan a fomentar la solidaridad como valor social; además de promover y estimular el autocuidado, la actividad y recreación física como medios. importantes para la preservación de la salud física y mental, así como la prevención de enfermedades.
 
-*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2025*
-
 ###### Artículo 4° Ter.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2025*
 
 La función educativa del deporte debe implicar además de la enseñanza de técnicas y desarrollo de cualidades físicas de los alumnos, la adopción de hábitos, valores y actitudes, que promuevan el autocuidado.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 5º.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
 
 El Gobierno del Estado y los Municipios en el ámbito de sus respectivas competencias promoverán el adecuado ejercicio del derecho de todas y todos los aguascalentenses a la cultura física y la práctica del deporte.
 
-*REFORMADO, P.O. 8 DE JUNIO DE 2026*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 8 DE JUNIO DE 2026*
 
 Toda persona tiene derecho a la cultura física y a la práctica del deporte. Corresponde al Gobierno del Estado y los Ayuntamientos en el ámbito de sus respectivas competencias su promoción, fomento y estímulo conforme a las leyes en la materia, reconociendo a niñas, niños y adolescentes como grupo de atención prioritaria para la práctica deportiva.
 
-*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE MAYO DE 2026*
-
 #### CAPITULO PRIMERO BIS
 
-*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE MAYO DE 2026*
+*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE MAYO DE 2026*
 
 ##### SECCION PRIMERA · Derechos de las Personas para Asegurar la Práctica del Deporte, la Actividad Física y la Educación Física.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE MAYO DE 2026*
 
 ###### Artículo 6° Bis.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Son derechos que aseguran la práctica del deporte, la actividad física y la educación física de todas las personas:
 
@@ -306,13 +306,13 @@ V. El derecho de las personas estudiantes a que sean reprogramadas sus evaluacio
 
 VI. El goce y disfrute de las instalaciones y establecimientos deportivos públicos o privados abiertos al público, en óptimas condiciones, con sujeción a sus normas de ingreso y uso.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 18 DE MAYO DE 2026*
-
 ##### SECCION SEGUNDA · De los Derechos y Obligaciones de las Personas Atletas.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 18 DE MAYO DE 2026*
 
 ###### Artículo 6° Ter.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Son derechos de las personas atletas, los siguientes:
 
@@ -328,9 +328,9 @@ V. El acceso y permanencia al Sistema Educativo Estatal, bajo planes especiales 
 
 VI. Las demás que establezca la normatividad de la materia.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2026*
-
 ###### Artículo 6° Quater.
+
+*ADICIONADO, P.O. 18 DE MAYO DE 2026*
 
 Son obligaciones de las personas atletas, las siguientes:
 
@@ -342,9 +342,9 @@ III. Apoyar y participar en las políticas públicas sobre deportes, actividades
 
 IV. Las demás que establezcan en la materia las leyes y reglamentos.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 7º.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 En el Plan Sexenal de Gobierno del Estado, se deberá incorporar el desarrollo de la cultura física y el deporte, considerando las disposiciones previstas en la presente Ley y su Reglamento.
 
@@ -390,9 +390,9 @@ VII. Las Asociaciones y Sociedades que estén reconocidas en términos de esta L
 
 VIII. Las demás que a juicio del Consejo Directivo del Deporte deban de formar parte.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2010*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2010*
 
 El SIEDE deberá sesionar cuando menos una vez al año, a efecto de fijar la política operativa y de instrumentación en materia de cultura física y deporte así como para dar cumplimiento al Programa. En cada sesión se elaborará un informe detallado en el qué constarán tanto las resoluciones y acuerdos referidos a las acciones, financiamientos y programas necesarios para la coordinación, fomento, ejecución, apoyo, promoción, difusión y desarrollo de la cultura física y deporte. El IDEA tendrá la responsabilidad de integrar a dicho programa los acuerdos del SIEDE.
 
@@ -424,15 +424,15 @@ El funcionamiento y requisitos de integración del SIEDE estarán regulados en t
 
 ##### SECCION PRIMERA · Del Instituto
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA es un organismo público descentralizado con personalidad jurídica y patrimonio propios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, tiene las siguientes atribuciones:
 
@@ -514,9 +514,9 @@ XXVII. Promover programas o acciones en coadyuvancia con las Asociaciones Deport
 
 XXVIII. Las demás que esta Ley u otras disposiciones legales determinen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 El patrimonio del IDEA se integrará con:
 
@@ -536,9 +536,9 @@ VI. Los demás recursos, bienes y derechos que se adquieran o reciban por cualqu
 
 ##### SECCION SEGUNDA · De la Junta Directiva
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 La administración del IDEA, y de las estructuras administrativas que se establezcan en el estatuto orgánico correspondiente estará a cargo de un órgano de gobierno denominado Junta Directiva. Tendrá un Director General designado por el titular del Poder Ejecutivo del Estado.
 
@@ -584,9 +584,9 @@ k) Secretaría de la Defensa Nacional del Gobierno Federal; y
 
 I) Los Ayuntamientos de los Municipios del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2007*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2007*
 
 La Junta Directiva será presidida por el Gobernador del Estado o por la persona que él designe.
 
@@ -596,9 +596,9 @@ Podrán ser invitados a participar con voz pero sin voto, personalidades disting
 
 La determinación de quienes deben de participar en los casos señalados en el párrafo anterior serán acordados previamente por el Presidente de la Junta Directiva, a propuesta de los integrantes de la misma.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 La Junta Directiva tendrá las siguientes facultades:
 
@@ -682,9 +682,9 @@ XXXV. Ejercer las facultades que la Ley Orgánica de la Administración Pública
 
 ##### SECCION TERCERA · Del Director General
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2024*
 
 La Persona Titular de la Dirección General del IDEA será nombrada y removida por la Persona titular del Poder Ejecutivo del Estado, debiendo recaer tal nombramiento en la persona que reúna los requisitos que a continuación se señalan:
 
@@ -702,9 +702,9 @@ IV. (DEROGADA, P.O. 2 DE FEBRERO DE 2015)
 
 La persona titular del Poder Ejecutivo del Estado para los efectos del nombramiento anteriormente citado, podrá considerar que dicha persona, además de tener conocimientos y experiencia en materia de cultura física y deporte, haya desempeñado cargos de alto nivel decisorio en actividades relacionadas con la materia deportiva.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El Director General tendrá las siguientes atribuciones y obligaciones:
 
@@ -792,17 +792,17 @@ XL. Sustituir y revocar poderes generales o especiales, en los términos aprobad
 
 XLI. Las demás que le señale ésta y otras Leyes, Reglamentos, Decretos, Acuerdos y demás ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El Director General tendrá además, las facultades que le delegue y confiera la Junta Directiva para administrar y representar legalmente al IDEA como mandatario del mismo.
 
 ##### SECCION CUARTA · Del Órgano de Vigilancia
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El órgano de vigilancia del IDEA estará integrado por un Comisario Público Propietario y un Suplente, designados por la Contraloría del Estado.
 
@@ -874,9 +874,9 @@ La actuación del Comisario Público se ajustará en todo caso a lo dispuesto po
 
 ##### SECCION QUINTA · Del Órgano de Control Interno
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El órgano de control interno del IDEA está a cargo de un Contralor Interno, designado por el Director General.
 
@@ -888,9 +888,9 @@ El Contralor Interno, podrá asistir a las sesiones ordinarias y extraordinarias
 
 Para la atención de los asuntos y la substanciación de los procedimientos a su cargo, el Contralor Interno, se auxiliará del personal adscrito al propio órgano de control interno.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El Contralor Interno del IDEA, tendrá las siguientes atribuciones:
 
@@ -928,15 +928,15 @@ XVI. Las demás que les atribuya expresamente el titular de la Secretaría de Fi
 
 ##### SECCION SEXTA · Del Consejo Técnico
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, se auxiliará de un Consejo Técnico del Deporte, encargado de resolver sobre las solicitudes de apoyos y estímulos extraordinarios que no se encuentren contemplados en esta Ley, y que realicen personas físicas o morales, asociaciones y sociedades deportivas.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El Consejo Técnico del Deporte se integrará de la siguiente manera:
 
@@ -962,9 +962,9 @@ III. Las demás que le señale la Junta Directiva y el IDEA por conducto de su D
 
 #### CAPITULO CUARTO · De los Órganos Municipales de Cultura Física y Deporte
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 Cada Municipio podrá contar, de conformidad con sus ordenamientos, con un órgano que en coordinación y colaboración con el IDEA promueva, estimule y fomente el derecho a la práctica de la cultura física y deporte, estableciendo para ello, sistemas de cultura física y deporte en sus respectivos ámbitos de competencia.
 
@@ -972,9 +972,9 @@ Los Sistemas Municipales de Cultura Física y Deporte serán los encargados de p
 
 Los Sistemas Municipales de Cultura Física y Deporte, se integrarán por las autoridades municipales, organismos e instituciones públicas y privadas, sociedades y asociaciones que en el ámbito de su competencia tengan como objeto, generar las acciones, financiamientos y programas necesarios para la coordinación, fomento, apoyo, promoción, difusión y desarrollo de la cultura física y deporte, así como el óptimo aprovechamiento de los recursos humanos, financieros y materiales.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 33 bis.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 Los Municipios, en el ámbito de sus respectivas competencias y de conformidad con lo dispuesto en esta Ley y su Reglamento en la materia, tendrán las siguientes atribuciones:
 
@@ -1010,9 +1010,9 @@ El registro a que se refiere el párrafo anterior, será requisito indispensable
 
 Los órganos responsables en los municipios de la cultura física y deporte, se regirán por sus propios ordenamientos, sin contravenir lo dispuesto por la presente Ley y la Ley General de Cultura Física y Deporte, cumpliendo en todo momento con cada una de las obligaciones que como miembros del SIEDE les corresponde.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2010*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2010*
 
 Los Sistemas Municipales coordinarán sus actividades para aplicar las políticas, planes y programas que en materia de cultura física y deporte se adopten por el SIEDE, cumpliendo con los siguientes objetivos:
 
@@ -1044,15 +1044,15 @@ VIII. Las demás que le otorgue esta Ley u otros ordenamientos legales.
 
 El IDEA y los Órganos Municipales de Cultura Física y Deporte publicarán su presupuesto, programas determinados y sistemas de evaluación, en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 La Administración Pública Estatal, a través del IDEA, ejercerá las competencias que le son atribuidas por esta Ley, para ello, se coordinará con los municipios y, en su caso, concertará acciones con el sector social y privado que puedan afectar directa y manifiestamente los intereses generales de la cultura física y deporte en el ámbito estatal.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 2 DE FEBRERO DE 2015*
-
 #### CAPÍTULO QUINTO · De la Concurrencia, Coordinación, Colaboración y Concertación
+
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE FEBRERO DE 2015*
 
 ###### Artículo 38.
 
@@ -1088,15 +1088,15 @@ VIII. Promover los mecanismos y acciones encaminados a prevenir la violencia en 
 
 IX. Promover, formular y ejecutar políticas para garantizar la participación en igualdad de condiciones entre mujeres y hombres que fomenten actividades físicas y deportivas.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 La coordinación a que se refiere el artículo anterior, se realizará conforme a las facultades concurrentes en los tres ámbitos de gobierno, a través de convenios de coordinación, colaboración y concertación que celebren las autoridades competentes del Estado con la Federación y los Municipios entre sí o con instituciones del sector social y privado, de conformidad con los procedimientos y requisitos que estén determinados en el Reglamento de la presente Ley.
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 39 bis.
+
+*ADICIONADO, P.O. 8 DE MAYO DE 2023*
 
 El IDEA podrá suscribir convenios con las instituciones educativas de nivel básico, medio y superior privadas y públicas, con el fin de que los deportistas de alto rendimiento puedan gozar de condiciones especiales en relación al acceso y permanencia en las mismas, respetando, en todo caso, los requisitos académicos generales previstos para el acceso, de conformidad con las fracciones IV y XXIV del artículo 14 de la presente Ley.
 
@@ -1158,29 +1158,29 @@ El titular del Poder Ejecutivo del Estado expedirá las normas reglamentarias ne
 
 ##### SECCION PRIMERA · Del Registro de las Asociaciones y Sociedades Deportivas Estatales
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, contará con un registro público de asociaciones y sociedades deportivas, que en coordinación a los lineamientos establecidos por el RENADE, en el que se consignará, el nombre o razón social de la asociación o sociedad de que se trate, disciplina deportiva que promueve, nombre de quienes la integran, así como toda la información que establezca la normatividad que sobre el registro establezca el IDEA.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Serán registradas por el IDEA como asociaciones deportivas, las personas morales, cualquiera que sea su estructura, denominación y naturaleza jurídica, que conforme a su objeto social promuevan, practiquen o contribuyan al desarrollo del deporte sin fines preponderantemente económicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, reconocerá y estimulará las acciones de organización y promoción desarrolladas por las asociaciones y sociedades deportivas, a fin de asegurar el acceso de la población a la práctica de la cultura física y deporte.
 
 En el ejercicio de sus respectivas funciones en materia de cultura física y deporte, el sector público, social y privado se sujetará en todo momento en los principios de colaboración responsable entre todos los interesados.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Serán registradas por el IDEA como sociedades deportivas las personas morales, cualquiera que sea su naturaleza jurídica, estructura o denominación, que conforme a su objeto social promuevan, practiquen o contribuyan al desarrollo del deporte con fines preponderantemente económicos.
 
@@ -1204,9 +1204,9 @@ Los CONDE son Asociaciones Civiles, constituidas por Universidades Públicas o P
 
 La presente Ley y para los efectos de este artículo, se reconoce al deporte en todas sus modalidades y categorías, incluyendo al desarrollado por el sector estudiantil, al deporte para personas con discapacidad y al deporte para personas adultas mayores en plenitud.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 Para efecto de que el IDEA otorgue el registro correspondiente como asociaciones o sociedades deportivas, éstas deberán cumplir además de los requisitos establecidos en otros apartados de la presente Ley, los siguientes:
 
@@ -1320,33 +1320,33 @@ g) El reconocimiento de la facultad del IDEA de fiscalizar la correcta aplicaci�
 
 Quedarán exentos del cumplimiento de lo dispuesto por la fracción VI de este Artículo, las Asociaciones Estatales de Charrería y Juegos y Deportes Autóctonos.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las Asociaciones Deportivas Estatales, para ser sujetos de los apoyos y estímulos que en su caso acuerde el Ejecutivo Estatal, deberán estar registradas como tales por el IDEA, cumplir con lo previsto en la presente Ley, el Programa Estatal de Cultura Física y Deporte, con las obligaciones que se les imponga como integrantes del SIEDE y demás disposiciones aplicables en materia presupuestaria, incluyendo el de Presupuesto de Egresos del Estado.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las Asociaciones Deportivas Estatales serán las únicas facultadas para convocar a competiciones realizadas bajo la denominación de "Campeonato Estatal" con estricto apego a los estatutos y reglamentos aplicables, y de acuerdo a los criterios que fije el IDEA.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Para la realización de competiciones deportivas oficiales nacionales dentro del territorio estatal, las asociaciones deportivas estatales, tienen la obligación de registrarlas ante el IDEA, respetando en todo momento el procedimiento y requisitos que para tal efecto prevea el reglamento de la presente Ley, asimismo, deberá cumplir y apegarse a lo dispuesto por los lineamientos expedidos en la presente Ley.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Con el fin de garantizar el cumplimiento efectivo de las funciones que como colaboradoras de la administración pública estatal les son delegadas a las asociaciones deportivas estatales en términos de la presente Ley, el IDEA, con absoluto y estricto respeto a los principios de auto organización que resultan compatibles con la vigilancia y protección de los intereses públicos, podrá llevar a cabo acciones de fiscalización, supervisión, evaluación y vigilancia de los recursos públicos.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 62 bis.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 Los procesos electorales de los órganos de gobierno y representación de las Asociaciones Deportivas Estatales serán vigilados por el IDEA a través del COEVED.
 
@@ -1358,9 +1358,9 @@ Las resoluciones definitivas dictadas por el COEVED en relación con la solució
 
 El COEVED, terminado el proceso electoral respectivo, expedirá la constancia que corresponda.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 62 ter.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 El COEVED se integrará por un Consejero Presidente y dos Consejeros Titulares con sus respectivos suplentes designados por la Junta Directiva del IDEA.
 
@@ -1372,33 +1372,33 @@ El funcionamiento, integración y operación del COEVED estarán regulados en t�
 
 ##### SECCION TERCERA · De Otras Asociaciones y Sociedades
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las personas morales, cualquiera que sea su naturaleza jurídica, estructura y denominación que conforme a su objeto social promuevan, practiquen o contribuyan al desarrollo de la activación física y la recreación deportiva, serán registradas por el IDEA como Asociaciones Recreativo-Deportivas, cuando no persigan fines preponderantemente económicos o como sociedades recreativo-deportivas cuando su actividad se realice con fines de lucro.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las personas morales, cualquiera que sea su naturaleza jurídica, estructura y denominación que conforme a su objeto social desarrollen, promuevan o contribuyan a la rehabilitación en el campo de la cultura física-deportiva y deporte, serán registradas por el IDEA como asociaciones de deporte en la rehabilitación, cuando no persigan fines preponderantemente económicos o como sociedades de deporte en la rehabilitación cuando su actividad se realice con fines de lucro.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las personas morales, cualquiera que sea su naturaleza jurídica, estructura y denominación que conforme a su objeto social promuevan o contribuyan a la investigación, estudio, análisis, enseñanza, difusión y fomento de la cultura física y deporte en el Estado, serán registradas por el IDEA como asociaciones de cultura física-deportiva, cuando no persigan fines preponderantemente económicos o como sociedades de cultura física-deportiva, cuando su actividad se realice con fines de lucro.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Para efecto de que el IDEA otorgue el registro correspondiente como asociaciones o sociedades éstas deberán cumplir con el trámite previsto por el reglamento de esta Ley.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 En el caso de que desaparecieran las condiciones o motivaciones que dieron lugar al registro de una asociación o sociedad de las reconocidas por esta Ley, o que el IDEA estime que existe incumplimiento de los objetivos para los cuales fue creada, se seguirá el trámite que prevé el reglamento de la presente Ley, para la revocación del registro inicial.
 
@@ -1406,9 +1406,9 @@ En el caso de que desaparecieran las condiciones o motivaciones que dieron lugar
 
 Cualquier órgano ya sea público o privado que reciba recursos del erario público, deberá de presentar al SIEDE, a más tardar en el mes de julio de cada año fiscal correspondiente, un programa de actividades a desarrollar de enero a diciembre, del siguiente año fiscal, conteniendo el presupuesto correspondiente e indicando los recursos propios y los del Estado que se aplicarán.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 Cualquier órgano ya sea público o privado de los reconocidos en este título que reciba recursos del erario público, deberá comprobar los gastos y presentar un informe semestral o cada que las autoridades del IDEA le requieran un informe financiero, técnico y deportivo, por el cual haya recibido el recurso, quedando sujetos a las auditorias financieras y evaluaciones que determine el IDEA.
 
@@ -1426,9 +1426,9 @@ Los deportistas que participen dentro del deporte profesional, se regirán por l
 
 Los deportistas profesionales mexicanos que integren preselecciones y selecciones nacionales, que involucren oficialmente la representación del Estado en competiciones nacionales, gozarán de los mismos derechos e incentivos establecidos dentro de esta Ley, para los deportistas de alto rendimiento.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA coordinará y promoverá la constitución de Comisiones Estatales de Deporte Profesional por rama deportiva, quienes se integrarán al SIEDE de acuerdo a lo establecido en el reglamento de esta Ley.
 
@@ -1442,9 +1442,9 @@ Para efectos de poder acceder a lo señalado en el párrafo anterior, el SIEDE d
 
 #### CAPITULO NOVENO · Del Deporte Social o Masivo
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, en coordinación con los organismos municipales correspondientes, promoverá programas de activación física y deportiva organizadas, dirigidas a la población abierta, aprovechando de la infraestructura deportiva con que cuenta el Estado.
 
@@ -1468,17 +1468,17 @@ IV. Costo aproximado de su realización.
 
 Una vez recibida la solicitud, el órgano estatal o municipal lo turnará al Consejo Técnico del Deporte, con objeto de ser evaluada su pertinencia y en un plazo no mayor de 15 días resolverá fundando y motivando debidamente, la aceptación o negativa de los apoyos para dicha actividad.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA destinará como mínimo el 25% de su presupuesto para la realización de actividades sociales masivas.
 
 #### CAPITULO DECIMO · Del Deporte Adaptado
 
-*REFORMADO, P.O. 11 DE JUNIO DE 2018*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 11 DE JUNIO DE 2018*
 
 El IDEA apoyará, promoverá y facilitará la participación de personas con discapacidad en las distintas disciplinas deportivas y procurará contar con personal calificado para brindar la atención que requiera este sector de la población; asimismo garantizará la inclusión en igualdad de oportunidades, mediante la participación de este sector a través de la formulación de torneos locales para su sano desarrollo.
 
@@ -1486,15 +1486,15 @@ El IDEA apoyará, promoverá y facilitará la participación de personas con dis
 
 El deporte adaptado y paralímpico gozará de igualdad sustantiva, equidad, inclusión, accesibilidad y no discriminación en el otorgamiento de apoyos respecto del deporte convencional. Para tales efectos, la igualdad sustantiva se traducirá en la implementación de medidas concretas de accesibilidad, equipamiento, preparación especializada, detección y seguimiento de talentos, formación de personal técnico y eliminación de barreras.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Los clubes, asociaciones o deportistas que practiquen deporte adaptado deberán de registrar sus organizaciones ante el IDEA, presentando su programación de actividades anuales del siguiente año, a más tardar en el mes de julio, a fin de ser considerados dentro del programa anual del deporte, así como en el presupuesto de egresos del IDEA correspondiente al año fiscal próximo siguiente.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2015*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2015*
 
 El IDEA, contará dentro de sus instalaciones deportivas con las facilidades de acceso, desplazamiento y orientación para personas con discapacidad, asimismo, procurará contar dentro de sus servicios médicos, con personal calificado para la atención de personas con discapacidad.
 
@@ -1504,79 +1504,79 @@ Las personas deportistas con discapacidad gozarán de los mismos derechos, estí
 
 #### CAPITULO DECIMO PRIMERO · De la Activación Física y el Deporte de los Adultos Mayores
 
-*REFORMADO, P.O. 22 DE JULIO DE 2024*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 22 DE JULIO DE 2024*
 
 El IDEA, apoyará, promoverá y facilitará la participación de los adultos mayores en las distintas disciplinas deportivas. De igual forma, el IDEA les dará a las personas adultas mayores un descuento respecto del acceso a sus instalaciones deportivas de conformidad con lo previsto en la Ley de Ingresos del Estado en el ejercicio fiscal correspondiente, salvo en los casos de la celebración de competiciones, eventos deportivos o espectáculos públicos o privados.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Los clubes, asociaciones o deportistas que sean adultos mayores deberán de registrar sus organizaciones ante el IDEA, presentando su programación de actividades anuales del siguiente año, a más tardar en el mes de julio, a fin de ser considerados dentro del programa anual del deporte, así como en el presupuesto de egresos del IDEA, correspondiente al año fiscal próximo siguiente.
 
 #### CAPITULO DECIMO SEGUNDO · Del Deporte Estudiantil
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2026*
 
 El IDEA, coordinadamente con el IEA, elaborará el programa anual de actividades deportivas escolares e impulsará programas de detección temprana de talentos deportivos en los niveles de educación básica y media superior.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IEA proporcionará al IDEA, la información para crear y actualizar el registro de deportistas estudiantiles, con objeto de dar seguimiento a los niños y jóvenes con potencial deportivo.
 
 #### CAPITULO DECIMO TERCERO · De la Charrería
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Se considera a la Charrería como el deporte nacional por excelencia y por ello, el IDEA, coadyuvará para su promoción, difusión y práctica.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Los practicantes de la Charrería del Estado adoptarán las formas de organización que a ellos convenga, y deberán de registrar las mismas ante el IDEA.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las Asociaciones de Charros debidamente registradas ante el IDEA deberán de presentar su programa anual de trabajo del año próximo siguiente, a más tardar en el mes de julio a efectos de ser considerados en el programa anual de actividades deportivas del Estado, así como dentro del presupuesto de egresos del IDEA.
 
 #### CAPITULO DECIMO CUARTO · De la Activación Física y el Deporte en las Empresas
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 El IDEA, en coordinación con la Secretaría de Desarrollo Económico, Ciencia y Tecnología, y la Secretaría de Salud promoverán programas de activación física en las empresas establecidas en el Estado de Aguascalientes, procurando que éstas, dediquen por lo menos 20 minutos de la jornada laboral a estas actividades.
 
 #### CAPITULO DECIMO QUINTO · Deporte Penitencia río
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Como parte de la rehabilitación de los internos de los centros penitenciarios del Estado, el IDEA, propondrá los programas a desarrollar y facilitará la asesoría en materia de capacitación a instructores deportivos.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA en coordinación con la Secretaría de Seguridad Pública del Estado, realizarán actividades tendientes a procurar la activación física y el deporte dentro de las instalaciones de los centros penitenciarios.
 
 #### CAPITULO DECIMO SEXTO · De la Certificación y Supervisión de Clínicas y Gimnasios Deportivos
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2026*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2026*
 
 Independientemente de los requisitos que establezcan los Municipios, el Estado y otras autoridades para la apertura y funcionamiento de clínicas, gimnasios o escuelas deportivas, el IDEA supervisará que los entrenadores deportivos o instructores que impartan actividades de cultura física y deporte de manera remunerada cuenten con los conocimientos necesarios y posean, al menos, la certificación o acreditación mínima que avale su capacidad técnica y pedagógica en la materia.
 
@@ -1586,9 +1586,9 @@ Para tal efecto, el IDEA impartirá y validará cursos, talleres, diplomados, co
 
 #### CAPITULO DECIMO SEPTIMO · De la Cultura Taurina
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, apoyará las actividades en materia de cultura taurina, disponiendo los recursos que su presupuesto prevea, para la preservación de escuelas que la promuevan.
 
@@ -1600,19 +1600,19 @@ Los titulares de las dependencias de la Administración Pública Estatal, tendr�
 
 Igualmente, impulsarán la adopción de disposiciones y acuerdos tendientes a facilitar las condiciones de empleo compatibles con su entrenamiento y participación en competiciones oficiales.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE ENERO DE 2010*
-
 #### CAPITULO DECIMO OCTAVO BIS · De los Deportes Extremos o de Aventura
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2010*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE ENERO DE 2010*
 
 ###### Artículo 93 bis.
 
+*ADICIONADO, P.O. 25 DE ENERO DE 2010*
+
 Se entiende por deportes extremos o de aventura aquellos donde existe una real o aparente peligrosidad por las condiciones, difíciles en las que se practican.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 93 ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA deberá contar con un registro de todas las empresas e instructores que ofrezcan el servicio de deportes extremos o de aventura que se presten en el Estado a fin de vigilar su desarrollo e involucramiento con la sociedad y el turismo.
 
@@ -1624,9 +1624,9 @@ Es obligación de quienes presten el servicio de instrucción o guía de deporte
 
 El reglamento de esta ley, establecerá las normas de seguridad con las que deberán contar quienes se dediquen a la explotación comercial o práctica de los deportes de extremos o de aventura, así como los requisitos que deberán cumplir para prestar el servicio de instrucción o guía.
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2010*
-
 ###### Artículo 93 quater.
+
+*ADICIONADO, P.O. 25 DE ENERO DE 2010*
 
 Para efectos de la presente ley, se considerarán deportes extremos o de aventura:
 
@@ -1658,9 +1658,9 @@ XI. Los demás que se establezcan en el reglamento o representen peligro directo
 
 Es de interés público la construcción, remodelación, ampliación, adecuación, mantenimiento y conservación de las instalaciones que permitan atender adecuadamente las demandas que requiera el desarrollo de la cultura física y deporte, promoviendo para este fin, la participación de los sectores social y privado en el territorio estatal.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 La planificación y construcción de instalaciones de cultura física y deporte financiadas con recursos provenientes del erario público podrá complementarse con capital privado, deberá realizarse tomando en cuenta las especificaciones técnicas de los deportes y actividades que se proyecta (sic) para desarrollar, así como los requerimientos de construcción y seguridad determinados en la Norma Oficial Mexicana correspondiente, que para tal efecto expida la dependencia en la materia, para el uso normal de las mismas por parte de personas con alguna discapacidad física, garantizando en todo momento que se favorezca su utilización multifuncional, teniendo en cuenta las diferentes disciplinas deportivas, la máxima disponibilidad de horario y los distintos niveles de practica de los ciudadanos. Estas instalaciones deberán ser puestas a disposición de la comunidad para su uso público.
 
@@ -1668,15 +1668,15 @@ La planificación y construcción de instalaciones de cultura física y deporte 
 
 Los integrantes del SIEDE promoverán acciones para el uso óptimo de las instalaciones públicas.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA coordinará con los Municipios y los Sectores Social y Privado el adecuado mantenimiento, conservación y uso óptimo de las instalaciones de cultura física y deporte y emitirá para ello los lineamientos correspondientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 98.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA formulará las normas y criterios requeridos en materia de instalaciones deportivo-recreativas, deportivas, del deporte en la rehabilitación y activación física deportiva.
 
@@ -1684,9 +1684,9 @@ El IDEA formulará las normas y criterios requeridos en materia de instalaciones
 
 Para tal efecto, constituirá los fondos, fideicomisos, aportaciones privadas en esquemas de patrocinios o cualquier otro instrumento financiero que permita el transparente manejo de los recursos estatales que para este objeto se destinen y que del uso de las instalaciones se obtengan.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 En los términos de los convenios de coordinación y colaboración respectivos, los Municipios inscribirán sus instalaciones destinadas a la cultura física y deporte al RESIEDE, previa solicitud de los responsables o administradores de cualquier instalación de cultura física y deporte, con la finalidad de contar con la información actualizada que permita la planeación estatal.
 
@@ -1694,29 +1694,29 @@ En los términos de los convenios de coordinación y colaboración respectivos, 
 
 El IDEA podrá solicitar a las autoridades correspondientes que se suspenda total o parcialmente el uso de cualquier instalación que no cumpla con la señalización vial correspondiente, señales preventivas específicas para la protección de ciclistas y/o corredores en dichas instalaciones, así como los requisitos mínimos de operación señalados en las Normas Oficiales Mexicanas, cumpliendo el procedimiento que para ese propósito prevea el reglamento de esta Ley.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2010*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2010*
 
 Las instalaciones destinadas a la cultura física y al deporte y aquellas en las que se celebren espectáculos deportivos deberán proyectarse, construirse, operarse y administrarse en el marco de la normatividad aplicable a fin de procurar la integridad y seguridad de los asistentes y participantes, privilegiando la sana y pacífica convivencia de manera que impidan o limiten al máximo las posibles manifestaciones de violencia, xenofobia, racismo, intolerancia y cualquier otra conducta antisocial.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 El IDEA promoverá ante las diversas instancias de los tres niveles de gobierno, el rescate, utilización y acondicionamiento de laboratorios, centros de salud, parques, plazas y demás espacios públicos en donde sea factible la instalación de equipos y accesorios especiales destinados a la práctica de la cultura física. Para ello, el Instituto promoverá entre la administración pública local y los sectores social y privado, convenios de colaboración que permitan la adecuación, equipamiento y uso de dichos espacios públicos con la finalidad de propiciar su rescate e incentivar el desarrollo de la cultura física de la comunidad.
 
-*REFORMADO, P.O. 25 DE ENERO DE 2010*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2010*
 
 En el uso de las instalaciones a que se refiere este Capítulo, con fines de espectáculo, deberán tomarse las providencias necesarias que determine la presente Ley y la Comisión. Asimismo, deberán respetarse los programas y calendarios previamente establecidos, así como acreditar por parte de los organizadores, ante la Comisión, que se cuenta con póliza de seguro vigente que cubra la reparación de los daños a personas y bienes que pudieran ocasionarse, cuando así se acredite su responsabilidad.
 
 #### CAPITULO VIGESIMO · De la Enseñanza, Investigación y Difusión
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA promoverá, coordinará e impulsará en coordinación con el IEA la enseñanza, investigación, difusión del desarrollo tecnológico, la aplicación de los conocimientos científicos en materia de cultura física y deporte, así como la construcción de centros de enseñanza y capacitación de estas actividades.
 
@@ -1724,35 +1724,35 @@ El IDEA promoverá, coordinará e impulsará en coordinación con el IEA la ense
 
 En el desarrollo de la investigación y conocimientos científicos, deberán participar los integrantes del SIEDE, quienes podrán asesorarse de universidades públicas o privadas e instituciones de educación superior del Estado de acuerdo a los lineamientos que para este fin se establezcan en el reglamento de la presente Ley.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2024*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2024*
 
 El IDEA participará en la elaboración de programas de capacitación en actividades de cultura física y deporte con las dependencias y entidades de la administración pública estatal y municipal, organismos públicos, sociales y privados, estatales y nacionales para el establecimiento de escuelas y centros de educación y capacitación para la formación de profesionales y técnicos en ramas de la cultura física y deporte. En los citados programas, se deberá contemplar la capacitación y especialización con respecto al deporte adaptado y las modalidades que practican las personas con algún tipo de discapacidad, pudiendo emplear para tales efectos las tecnologías de la información y las comunicaciones que resulten pertinentes.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA promoverá y gestionará conjuntamente con las asociaciones deportivas estatales, la formación, capacitación, actualización y certificación de recursos humanos para la enseñanza y práctica de actividades de cultura física y deporte. Para tal efecto, emitirá los lineamientos necesarios en los que se determine el procedimiento de acreditación considerando lo dispuesto por la Ley de Educación del Estado de Aguascalientes.
 
 #### CAPITULO VIGESIMO PRIMERO · De las Ciencias Aplicadas
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, promoverá en coordinación con el IEA, el desarrollo e investigación en las áreas de medicina deportiva, biomecánica, control del dopaje, psicología del deporte, nutrición y demás ciencias aplicadas al deporte y las que se requieran para la práctica óptima de la cultura física y deporte.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, coordinará las acciones necesarias a fin de que los integrantes del SIEDE obtengan los beneficios que por el desarrollo e investigación en estas ciencias se adquieran.
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2026*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2026*
 
 Las personas deportistas integrantes del SIEDE tendrán derecho a recibir atención médica y psicológica del deporte. Para tal efecto, las autoridades estatales y municipales promoverán mecanismos de coordinación con las instituciones públicas o privadas del sector salud, a fin de garantizar servicios oportunos y especializados en beneficio de los deportistas.
 
@@ -1762,15 +1762,15 @@ En el caso, los deportistas, los entrenadores e instructores que integren el pad
 
 Las instituciones y organizaciones de los sectores social y privado están obligadas a prestar el servicio médico que se requiera durante las prácticas y competiciones oficiales que promuevan y organicen.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2025*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2025*
 
 Las instituciones del sector salud y educativo promoverán en su respectivo ámbito de competencia, programas de atención médica y psicológica para las personas deportistas, formación y actualización de especialistas en medicina y psicología del deporte en ciencias aplicadas, así como para la investigación científica.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2025*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2025*
 
 La Secretaría de Salud y el IDEA procurarán la existencia y aplicación de programas preventivos relacionados con enfermedades y lesiones y afecciones psicológicas derivadas de la práctica deportiva, así como proporcionar servicios especializados y de alta calidad en medicina, psicología del deporte y demás ciencias aplicadas al deporte.
 
@@ -1780,15 +1780,15 @@ Las instancias correspondientes, verificarán y certificarán que los laboratori
 
 #### CAPITULO VIGESIMO SEGUNDO · Del Estímulo a la Cultura Física y al Deporte
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Corresponde al IDEA y a los organismos de los sectores públicos otorgar y promover en el ámbito de sus respectivas competencias, ayudas, subvenciones y reconocimientos a los deportistas, técnicos y organismos de cultura física y deporte ajustándose a lo dispuesto en la presente Ley, su reglamento y en su caso, en la convocatoria correspondiente.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 114 bis.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 La cultura física deberá ser promovida, fomentada y estimulada en todos los niveles y grados de educación y enseñanza del estado como factor fundamental del desarrollo armónico e integral del ser humano.
 
@@ -1810,9 +1810,9 @@ VII. Las demás que dispongan otras leyes u ordenamientos aplicables.
 
 La Charrería y Los Juegos Tradicionales y Autóctonos serán considerados como parte del patrimonio cultural deportivo del país y el Estados (sic) y los Municipios en el ámbito de sus respectivas competencias deberán preservarlos, apoyarlos, promoverlos, fomentarlos y estimularlos, celebrando convenios de coordinación y colaboración entre ellos y con las Asociaciones Deportivas Nacionales y Asociaciones Deportivas Estatales respectivas.
 
-*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 114 ter.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 2015*
 
 En coordinación con el IEA y los Municipios, el IDEA planificará y promocionará el uso óptimo de las instalaciones deportivas de carácter público, para promover y fomentar entre la población en general la práctica de actividades físicas y deportivas.
 
@@ -1820,9 +1820,9 @@ Los titulares de las dependencias de la Administración Pública Estatal, tendr�
 
 Asimismo, impulsarán la adopción de disposiciones y acuerdos tendientes a facilitar las condiciones de empleo compatibles con la activación física su entrenamiento y participación en competiciones oficiales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE FEBRERO DE 2015*
 
 Los estímulos a que se refiere el presente Capítulo, que se otorguen con cargo al presupuesto del IDEA, tendrán por finalidad el cumplimiento de alguno de los siguientes objetivos:
 
@@ -1874,9 +1874,9 @@ IV. Asistencia; y
 
 V. Gestoría.
 
-*ADICIONADO, P.O. 11 DE JUNIO DE 2018*
-
 ###### Artículo 117 bis.
+
+*ADICIONADO, P.O. 11 DE JUNIO DE 2018*
 
 Serán derechos de los beneficiarios de los estímulos antes señalados:
 
@@ -1900,9 +1900,9 @@ III. El sometimiento a las actuaciones de comprobación y a las de control finan
 
 IV. Facilitar cuanta información le sea requerida por las autoridades de la administración pública estatal.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Las personas físicas y morales, así como las agrupaciones que hubieren contribuido al desarrollo de la cultura física y deporte estatal o nacional, podrán obtener reconocimiento por parte del IDEA, así como en su caso, estímulos en dinero o especie con previo cumplimiento de los requisitos que para tal efecto se establezcan.
 
@@ -1914,9 +1914,9 @@ Para el cumplimiento del párrafo anterior, el IDEA además podrá promocionar l
 
 Se declara de interés público, la prohibición del consumo, uso y distribución de sustancias farmacológicas potencialmente peligrosas para la salud y métodos no reglamentarios destinados a aumentar artificialmente las capacidades físicas de los deportistas o modificar el resultado de las competiciones.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 121.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Se entenderá por dopaje en el deporte la administración a los deportistas o a los animales que estos utilicen en su disciplina, así como su uso deliberado o inadvertido de una sustancia prohibida o de un método no reglamentario; enunciado en la lista vigente de la Agencia Mundial Antidopaje, misma que será publicada por la CONADE anualmente para efectos del conocimiento público.
 
@@ -1924,9 +1924,9 @@ Se sancionará como infracción, por dopaje, lo establecido en el artículo 145 
 
 El Estado y los Municipios, en el ámbito de sus respectivas competencias, con la participación de los sectores social y privado velarán por la aplicación de la Convención Internacional contra el Dopaje en el Deporte y los demás ordenamientos que resulten aplicables.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 122.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA promoverá la creación de un Comité Estatal Antidopaje, involucrando para el efecto, a todas aquellas instancias públicas o privadas que a través de sus respectivas competencias puedan formar parte de dicho comité.
 
@@ -1934,21 +1934,21 @@ El IDEA promoverá la creación de un Comité Estatal Antidopaje, involucrando p
 
 El Comité Estatal Antidopaje será junto con las asociaciones deportivas estatales, la instancia responsable de conocer de los resultados, controversias e irregularidades en las normas y procedimientos que surjan de los controles dentro y fuera de competición a que sean sometidos los deportistas en el territorio estatal.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Cuando se determinen casos de dopaje dentro o fuera de la competición, las asociaciones deportivas estatales cuyos atletas hayan resultado positivos, tendrán la obligación de hacer del conocimiento del IDEA dicha situación.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 125.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 El IDEA, conjuntamente con las Autoridades Estatales y Municipales, del Sector Salud y los integrantes del SIEDE, promoverá e impulsará las medidas de prevención y control del uso de sustancias y de la práctica de los métodos no reglamentarios.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Se establece la obligación de contar con la cartilla oficial de control de sustancias prohibidas y métodos no reglamentarios que expedirá el IDEA, a los deportistas que integren el padrón de alto rendimiento y talentos deportivos dentro del REEDE. Los requisitos para el otorgamiento de la cartilla mencionada en el presente artículo, se establecerán en el reglamento de la presente Ley.
 
@@ -1956,9 +1956,9 @@ Se establece la obligación de contar con la cartilla oficial de control de sust
 
 Todos los deportistas que integren las preselecciones y selecciones estatales, deberán someterse a los controles para la detección del uso de sustancias prohibidas y métodos no reglamentarios para participar en competiciones nacionales e internacionales o por lo menos en tres ocasiones al año, pudiendo ser éstas dentro o fuera de competición y de acuerdo a lo que se establezca en el reglamento de la presente Ley.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 2015*
 
 Para los efectos de la presente Ley y su reglamento, se considera infracción administrativa el resultado positivo del análisis antidopaje practicado al deportista y/o animales destinados a la práctica deportiva. Lo anterior sin menoscabo de las sanciones que procedan en el ámbito deportivo y que al efecto se establezcan en el reglamento de la presente Ley.
 
@@ -1978,13 +1978,13 @@ Los métodos, prácticas y análisis para determinar el uso de sustancias y/o m�
 
 Los Poderes Públicos en el ámbito de sus respectivas competencias, adoptarán medidas normativas para controlar la circulación, disponibilidad, tenencia, importación, distribución, venta y utilización en el deporte de agentes dopantes y de métodos de dopaje prohibidos o no reglamentarios.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ENERO DE 2010*
-
 #### CAPITULO VIGESIMO CUARTO · De la Prevención de la Violencia en la Celebración de Espectáculos Deportivos
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE ENERO DE 2010*
 
 ###### Artículo 133.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Las disposiciones previstas en este Capítulo serán aplicables a todos los eventos deportivos sin perjuicio de dar cumplimiento a otros ordenamientos, que en la materia dicten la Federación, el Estado y los Municipios.
 
@@ -1994,9 +1994,9 @@ El IDEA, podrá asesorar en la materia, dentro del ámbito de su competencia, a 
 
 (DEROGADO, P.O. 21 DE MARZO DE 2016)
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Para los efectos de esta Ley, de manera enunciativa y no limitativa, por actos o conductas violentas, o las que incitan a la violencia en el deporte se entiende lo siguiente:
 
@@ -2018,9 +2018,9 @@ VII. Las que establezca la presente Ley, su Reglamento, el Código de conducta d
 
 (DEROGADO, P.O. 21 DE MARZO DE 2016)
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 135.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Se crea la Comisión Especial Estatal contra la Violencia en el Deporte, que será la encargada de elaborar y conducir las políticas contra la violencia en esta área. Dicha Comisión será un órgano colegiado integrado por representantes del IDEA, de los órganos Municipales de Cultura Física y Deporte, de las Asociaciones Deportivas Estatales, de los CONDE y de las Ligas Profesionales.
 
@@ -2030,9 +2030,9 @@ En la Comisión podrán participar dependencias o entidades de la Administració
 
 La coordinación y operación de los trabajos de la Comisión, estarán a cargo del IDEA.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 136.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Las atribuciones de la Comisión además de las que se establezcan en el Reglamento de ésta Ley, son:
 
@@ -2062,9 +2062,9 @@ IX. Prevenir, atender y establecer marcos de actuación en casos de acoso y host
 
 X. Las demás que se establezcan en esta Ley, su Reglamento y demás ordenamientos aplicables.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 137.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Dentro de los lineamientos que emita la Comisión a que se refiere el artículo anterior deberán regularse, en lo concerniente al acceso a los eventos deportivos, entre otras medidas:
 
@@ -2086,9 +2086,9 @@ V. El ingreso de bebidas alcohólicas, estupefacientes, psicotrópicos, estimula
 
 VI. La vigilancia y protección de la integridad física y personal de todas las personas poniendo especial atención en aquellas que estén en situación de discapacidad, adultas mayores, mujeres, niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Quienes en su carácter de asistente o espectador acudan a la celebración de un evento deportivo deberán:
 
@@ -2112,15 +2112,15 @@ Con estricto respeto a las disposiciones y procedimientos previstos en las leyes
 
 La Comisión Especial Estatal contra la Violencia en el Deporte, será la encargada de elaborar y conducir las políticas contra la violencia para salvaguardar la integridad física y personal de las personas en situación de discapacidad, adultas mayores, mujeres, niñas, niños y adolescentes en los eventos deportivos que se realicen en la entidad.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 138 bis.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2016*
 
 Los deportistas, entrenadores, técnicos, directivos y demás personas, en el ámbito de la disciplina deportiva, deberán actuar conforme a las disposiciones y lineamientos que para prevenir y erradicar la violencia en el deporte emita la Comisión, asi como los establecidos en las disposiciones reglamentarias y estatutarias emitidas por las Asociaciones Deportivas respectivas.
 
-*ADICIONADO, P.O. 21 DE MARZO DE 2016*
-
 ###### Artículo 138 ter.
+
+*ADICIONADO, P.O. 21 DE MARZO DE 2016*
 
 Los integrantes del SIEDE, podrán revisar continuamente sus disposiciones reglamentarias y estatutarias a fin de promover y contribuir a controlar los factores que puedan provocar estallidos de violencia por parte de deportistas y espectadores.
 
@@ -2128,15 +2128,15 @@ Asimismo, brindarán las facilidades y ayuda necesarias a las autoridades respon
 
 #### CAPITULO VIGESIMO QUINTO · De las Infracciones y Sanciones
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2026*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2026*
 
 La aplicación de medidas correctivas y sanciones administrativas por infracciones a esta Ley, a su Reglamento y a las demás disposiciones que de ella deriven corresponde al IDEA, por conducto de la autoridad administrativa deportiva que resulte competente.
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2026*
-
 ###### Artículo 140.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2026*
 
 Las sanciones administrativas a que se refiere el artículo anterior se impondrán con apego a la garantía de audiencia y al debido proceso, de acuerdo con lo establecido en la Ley del Procedimiento Administrativo del Estado de Aguascalientes y demás ordenamientos aplicables. En todo caso, antes de sancionar se podrán dictar apercibimientos, requerimientos o acudir a mecanismos alternos de solución de controversias para que el infractor subsane voluntariamente la falta en un plazo razonable, cuando la naturaleza de la infracción lo permita.
 
@@ -2236,9 +2236,9 @@ a) Amonestación privada o pública; y
 
 b) Suspensión temporal o definitiva de su inscripción al SIEDE.
 
-*REFORMADO, P.O. 6 DE ABRIL DE 2026*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 6 DE ABRIL DE 2026*
 
 El trámite para la imposición de sanciones por infracciones previstas en el presente Capítulo se llevará a cabo con estricto apego a los principios de legalidad, objetividad, proporcionalidad y respeto al debido proceso, garantizando en todo momento el derecho de audiencia y defensa del presunto infractor.
 

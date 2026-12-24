@@ -166,9 +166,9 @@ Los facilitadores deberán de excusarse de intervenir en la tramitación o resol
 
 ### TITULO SEGUNDO · Del Instituto de Mecanismos Alternativos para la Solución de Controversias del Poder Judicial del Estado de Nuevo León
 
-*REFORMADA SU DENOMINACIÓN, PO. 28 DE JUNIO DE 2017*
-
 #### Capítulo Único · Objetivos Generales
+
+*REFORMADA SU DENOMINACIÓN, PO. 28 DE JUNIO DE 2017*
 
 ###### Artículo 8.
 
@@ -248,9 +248,9 @@ Las partes que hayan acordado abordar la controversia respectiva a través de un
 
 La cláusula compromisoria, así como el acuerdo o compromiso para someterse a un mecanismo alternativo, pueden determinar el sujetar todas o algunas de las diferencias que se susciten en relación con un asunto o contrato determinado; si éstas no se especifican, se presume que el mecanismo alternativo elegido será aplicable en todas las diferencias que puedan surgir de los mismos.
 
-*REFORMADO, PO. 28 DE JUNIO DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO, PO. 28 DE JUNIO DE 2017*
 
 Los interesados en solucionar una controversia mediante un mecanismo alternativo, deberán comparecer personalmente a las sesiones; no obstante, tratándose de asuntos de naturaleza civil, y administrativa, podrán hacerlo por conducto de apoderado, siempre y cuando se acredite que materialmente es imposible su comparecencia; y, tratándose de personas morales, lo harán por conducto de apoderado que cuente con poder general para pleitos y cobranzas o especial para someter la solución de controversias a través del mecanismo alternativo elegido.
 
@@ -322,9 +322,9 @@ VIII. Previa lectura que en voz alta haga el facilitador, suscribir el convenio 
 
 IX. Las demás que se deriven de las disposiciones legales.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Los intervinientes que soliciten y reciban servicios de mecanismos alternativos están obligados a:
 
@@ -418,15 +418,15 @@ VIII. Contener el nombre, la firma o huella dactilares, según sea el caso y nú
 
 IX. El convenio se suscribirá por tantos números de originales como intervinientes hayan participado; entregándose un ejemplar a cada una de ellos. Cuando el convenio se presente para su ratificación o registro, se deberán acompañar en original junto con los documentos a los que se refiere la fracción III del presente artículo.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 El convenio del mecanismo alternativo, en el supuesto de que derive de un procedimiento jurisdiccional, deberá ser presentado ante la autoridad que conozca sobre dicho procedimiento, para el efecto de que constate que el mismo no sea contrario al orden público, ni se afecten derechos de terceros. Hecho lo anterior será sancionado, surtiendo los efectos de cosa juzgada o, en su caso, de sentencia ejecutoriada, en los supuestos que proceda.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 El convenio de mecanismo alternativo celebrado ante los facilitadores del Instituto ratificado por los intervinientes y sancionado por el Director, tiene igual eficacia y autoridad que la cosa juzgada o que la sentencia ejecutoriada, una vez cumplidas las disposiciones legales aplicables. En caso de incumplimiento, y ante la inejecución voluntaria de lo pactado, la ejecución forzosa procederá por la vía de apremio en la forma y términos que señala la legislación procesal para las sentencias dictadas por los jueces del Estado.
 
@@ -440,17 +440,17 @@ Con excepción de la materia familiar, los convenios celebrados por facilitadore
 
 El facilitador privado presentará ante el Instituto, para su registro, un ejemplar del convenio producto del mecanismo alternativo, junto con los documentos a que se refiere la fracción III del artículo 26 de la Ley, y entregará a los intervinientes un original a cada uno de ellos, debiendo conservar otro para sus archivos.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Tratándose de convenios producto de un mecanismo alternativo, cuando dicho mecanismo se haya tramitado antes del inicio de cualquier procedimiento jurisdiccional, satisfaciéndose los requisitos de esta Ley, podrán ser ratificados ante el Director del Instituto, el Instituto de la Defensoría Pública o el Notario que los participantes de común acuerdo designen quienes extenderán la certificación de ratificación correspondiente. En caso, de no existir un representante de las autoridades antes señaladas, la ratificación podrá hacerse ante el Síndico o Síndico segundo del Municipio donde se haya celebrado el convenio. Tratándose de ratificaciones ante el Instituto, el convenio del mecanismo alternativo deberá haber sido tramitado ante un facilitador certificado en los términos de la presente Ley.
 
 Una vez ratificado el convenio ante las autoridades antes señaladas, y sancionado por el Director del Instituto o por la Autoridad Judicial competente, adquirirá el carácter de cosa juzgada o sentencia ejecutoriada en los términos de esta Ley y del Código de Procedimientos Civiles del Estado de Nuevo León, dándole vista al Ministerio Público para sus consideraciones tratándose de menores o incapaces.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Para que sean elevados a la categoría de cosa juzgada o, en su caso de sentencia ejecutoriada, los convenios resultantes de los mecanismos alternativos realizados antes del inicio de un procedimiento jurisdiccional para la solución de la controversia, deberán atenderse las siguientes reglas:
 
@@ -462,9 +462,9 @@ III. En caso de que el convenio cumpla los requisitos anteriormente señalados, 
 
 IV. Si el convenio fuere oscuro, irregular o incompleto, el Director señalará en concreto sus defectos y prevendrá tanto a las partes como al facilitador, para que dentro de un plazo máximo de treinta días hábiles, la aclaren, corrijan o completen; hecho lo cual le dará curso, y en caso contrario, denegará su trámite.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Los participantes conservarán sus derechos para resolver la controversia ante los Tribunales y podrán ejercerlos en caso de que no se llegue a un convenio para la solución total o parcial de la controversia.
 
@@ -484,9 +484,9 @@ DE SOLUCIÓN DE CONTROVERSIAS.
 
 #### Capítulo I · De los Facilitadores en Mecanismos Alternativos de Solución de Controversias
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Los facilitadores serán personas físicas y podrán ejercer esta función, en la modalidad respectiva, dentro del Instituto, en los Centros de Mecanismos Alternativos acreditados, o desarrollar su actividad en forma independiente, debiendo acreditar que cuentan con estudios en mecanismos alternativos aprobados por el Instituto, además de cumplir con los demás requisitos determinados en la presente Ley y su Reglamento.
 
@@ -584,9 +584,9 @@ En las etapas del proceso el facilitador deberá conducirse de manera asertiva p
 
 Las partes podrán asistir por sí solas a las sesiones o hacerse acompañar por persona de su confianza, quienes podrán intervenir en el procedimiento siempre que lo hagan con respeto a las expresiones de las partes y con el consentimiento de éstas.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 En los procesos contenciosos del orden familiar, preferentemente deberán agotarse los mecanismos alternativos de conciliación y mediación que garanticen los derechos de los menores, incapacitados así como los derechos inherentes que derivan del matrimonio.
 
@@ -620,9 +620,9 @@ El facilitador podrá proponer la alternativa que considere más viable para la 
 
 ### TÍTULO SEXTO · DEL RÉGIMEN DE SANCIONES
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE JUNIO DE 2017*
-
 #### Capítulo I · Del Procedimiento de Inconformidad
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE JUNIO DE 2017*
 
 ###### Artículo 47.
 
@@ -632,9 +632,9 @@ El incumplimiento de las disposiciones establecidas en la presente ley por los f
 
 Para determinar la procedencia de una sanción por responsabilidad de los facilitadores que dependan directamente del Instituto, se estará a las disposiciones de la Ley de Responsabilidad de los Servidores Públicos.
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Para determinar la procedencia de una sanción por responsabilidad de los facilitadores privados, cualquiera de las partes deberá presentar inconformidad por escrito ante el Instituto dentro de los diez días hábiles siguientes a aquel en que hubiere ocurrido el hecho u omisión que se impute a uno o más facilitadores, con independencia de los supuestos previstos en otros ordenamientos jurídicos aplicables.
 
@@ -708,13 +708,13 @@ V. Cancelación definitiva de la autorización para ofrecer servicios como centr
 
 Las multas que se impongan como sanción se considerarán créditos fiscales a favor del Estado y podrán hacerse efectivas mediante el procedimiento administrativo de ejecución que establece el Código Fiscal del Estado de Nuevo León.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE JUNIO DE 2017*
-
 #### Capitulo II · Del Procedimiento de Queja
 
-*REFORMADO, P.O. 28 DE JUNIO DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE JUNIO DE 2017*
 
 ###### Artículo 55.
+
+*REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
 Las resoluciones del Instituto podrán ser sustanciadas a través del procedimiento de queja, el cual será resuelto por el Consejo de Judicatura.
 

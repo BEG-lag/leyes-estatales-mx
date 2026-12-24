@@ -43,9 +43,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Sujetos protegidos
 
-*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 3.
+
+*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La presente Ley reconoce y protege a los siguientes pueblos y comunidades indígenas originarios del Estado como sujetos de derecho público con personalidad jurídica y patrimonio propio, en los términos de la Constitución Política de los Estados Unidos Mexicanos:
 
@@ -57,9 +57,9 @@ III. Pame.
 
 Así como a los migrantes de los pueblos Nahua, Mazahua, Purépecha, Zapotecos, Wixárika, Mixtecos, Mixes y Mayas, y demás pueblos y comunidades indígenas que transiten o residan de forma temporal o permanente en la entidad.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Reconocimiento y protección
 
@@ -67,17 +67,17 @@ La presente Ley reconoce y protege a los pueblos y comunidades afromexicanas ori
 
 Criterio de aplicación
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La conciencia de su identidad indígena y afromexicana, es el criterio fundamental para determinar a quiénes se les aplican las disposiciones contenidas en la presente Ley.
 
 Solución de conflictos
 
-*PÁRRAFO ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 5.
+
+*PÁRRAFO ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 La Jurisdicción Indígena se ejercerá por las autoridades comunitarias de acuerdo con sus sistemas normativos internos, dentro del marco del orden jurídico vigente, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos, respetando las garantías individuales, los derechos humanos y, de manera relevante, la dignidad e integridad de las mujeres.
 
@@ -159,9 +159,9 @@ XX. Usos y costumbres: es el conjunto de instituciones, procedimientos y normas 
 
 Padrón de Pueblos y Comunidades Indígenas Y Afromexicanas
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Registro de pueblos y comunidades indígenas y afromexicanas
 
@@ -173,9 +173,9 @@ La autoridad ante la cual se acredite la calidad de pueblo o comunidad indígena
 
 Apoyo para el registro
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los pueblos y las comunidades indígenas y afromexicanas podrán solicitar a la Secretaría el registro al Padrón de Pueblos y Comunidades Indígenas y Afromexicanas.
 
@@ -183,9 +183,9 @@ Durante el registro, los pueblos y las comunidades indígenas y afromexicanas es
 
 Procedencia de la solicitud de registro
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 De resultar procedente la solicitud de registro, se asentará la misma en el Padrón de Pueblos y Comunidades Indígenas y Afromexicanas; firmarán las partes que intervinieron en dicho acto y se otorgará una constancia del registro al pueblo o comunidad indígena o afromexicana.
 
@@ -219,9 +219,9 @@ Quienes integren los sistemas de seguridad comunitaria indígena, se conducirán
 
 Designación de representantes
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 En los municipios con población indígena y afromexicana, los pueblos y las comunidades indígenas y afromexicanas tendrán la facultad de elegir representantes ante el Ayuntamiento respectivo, de acuerdo con los principios de paridad de género y pluriculturalidad.
 
@@ -239,17 +239,17 @@ Derechos de las personas indígenas y afromexicanas
 
 Derecho a la no discriminación
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los pueblos y las comunidades indígenas y afromexicanas tienen derecho a vivir dentro de sus tradiciones culturales, en libertad, paz, seguridad y justicia, con identidad propia, quedando prohibida toda clase de discriminación que atente contra la dignidad humana o contra los derechos y libertades de la persona, con motivo de su origen étnico, nacionalidad, género, edad, discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias, estado civil o cualquier otra circunstancia, calidad o condición que tenga por objeto anular o menoscabar sus derechos y libertades o que implique deshonra, descrédito o perjuicio por la pertenencia a un pueblo o comunidad indígena o afromexicana.
 
 Promoción de la igualdad de oportunidades
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los sujetos obligados, en el ámbito de sus respectivas competencias, implementarán acciones encaminadas a promover la igualdad de oportunidades de los indígenas y afromexicanos y eliminar cualquier práctica discriminatoria, a fin de garantizar la vigencia de sus derechos y el desarrollo integral de sus pueblos y comunidades.
 
@@ -265,9 +265,9 @@ El Estado reconoce el derecho de los pueblos y las comunidades indígenas a ejer
 
 Derecho de asociación
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los pueblos y las comunidades indígenas y afromexicanas podrán formar libremente asociaciones para los fines que consideren convenientes, siempre y cuando sean lícitos.
 
@@ -411,9 +411,9 @@ El Estado y los municipios garantizarán la dotación de servicios públicos bá
 
 Derecho a ser consultados
 
-*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 35.
+
+*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Es derecho de todo pueblo y comunidad indígena y afromexicana ser consultado mediante procedimientos apropiados y, en particular, a través de sus instituciones representativas, cada vez que se prevean medidas legislativas o administrativas susceptibles de afectarles directamente. El Estado garantizará el acceso a este derecho y adoptará las medidas necesarias para hacerlo efectivo.
 
@@ -471,9 +471,9 @@ Igualmente, los pueblos y las comunidades indígenas tienen el derecho al uso y 
 
 Protección al patrimonio cultural
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los pueblos y las comunidades indígenas y afromexicanas tienen derecho a la protección de su patrimonio cultural. Para la eficaz protección del patrimonio cultural tangible e intangible, se atenderá a los programas de protección, conservación y restauración, expedidos por la persona titular del Poder Ejecutivo.
 
@@ -491,9 +491,9 @@ Protección de las lenguas indígenas
 
 Las lenguas indígenas son parte integrante del patrimonio cultural del Estado, como una de las principales expresiones de su composición pluricultural.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Promoción de las lenguas indígenas
 
@@ -509,9 +509,9 @@ Para garantizar el ejercicio del derecho de petición, toda promoción que se pr
 
 Acceso al sistema de justicia
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 El Estado garantizará el efectivo acceso de los integrantes de los pueblos y comunidades indígenas y afromexicanas al sistema de impartición de justicia del Estado, en el que deberán tomarse en cuenta sus derechos, usos y costumbres, como miembros de la población indígena y afromexicana, respetando en todo momento la Constitución Política de los Estados Unidos Mexicanos y las leyes que de ella emanen.
 
@@ -531,9 +531,9 @@ El Estado implementará programas de difusión dirigidos a las poblaciones indí
 
 Capacitación a las autoridades
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 El Poder Judicial del Estado, la Fiscalía General del Estado, la Defensoría Pública en materia penal y la Representación Gratuita en materia civil, capacitarán a sus servidores públicos cuyas funciones sean desempeñadas en territorios de municipios del Estado con presencia indígena, sobre la lengua, usos, costumbres y tradiciones.
 
@@ -543,9 +543,9 @@ Las agencias del Ministerio Público cuyo ámbito de competencia incida en los t
 
 Promoción de derechos y obligaciones
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los sujetos obligados promoverán los derechos y las obligaciones reconocidos en la Constitución Política de los Estados Unidos Mexicanos, Tratados Internacionales, Constitución Política para el Estado de Guanajuato y esta Ley, en materia de derechos humanos en general y en particular de derechos de niñas, niños y adolescentes, mujeres y adultos mayores indígenas y afromexicanos.
 
@@ -575,17 +575,17 @@ Los sujetos obligados coadyuvarán para garantizar el derecho de las niñas, ni�
 
 #### Capítulo X · Atención a los indígenas migrantes
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Respeto a los derechos de los indígenas y afromexicanos migrantes
 
 El Estado y los municipios procurarán, a través de las instancias competentes, la atención específica y el respeto a los derechos de los pueblos y las comunidades indígenas y afromexicanas provenientes de otras entidades, que residen temporal o permanentemente en el territorio del Estado. En conjunto con la sociedad respetarán su trabajo, su permanencia y sus derechos.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Promoción del desarrollo humano integral de los indígenas y afromexicanos migrantes
 
@@ -593,9 +593,9 @@ El Estado apoyará a los gobiernos municipales para implementar acciones y progr
 
 #### Capítulo XI · Desarrollo integral y sustentable de los pueblos y las comunidades indígenas
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Desarrollo integral y sustentable de los pueblos y las comunidades indígenas y afromexicanas
 
@@ -615,9 +615,9 @@ A fin de garantizar el incremento de las capacidades de los individuos de los pu
 
 #### Capítulo XII · Consulta para los planes de desarrollo
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Participación de los pueblos y las comunidades indígenas y afromexicanas
 
@@ -625,17 +625,17 @@ El Estado y los municipios garantizarán la participación de los pueblos y las 
 
 Coadyuvancia en la elaboración de planes y programas
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Los pueblos y las comunidades indígenas y afromexicanas coadyuvarán en la elaboración de los planes y programas de desarrollo del Estado y de los municipios, debiendo integrar un diagnóstico que contenga la situación que prevalezca en su pueblo o comunidad.
 
 Implementación de planes y programas
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 El Estado y los municipios implementarán planes y programas, con una visión estratégica que permita el desarrollo endógeno, equilibrado, sustentable e intercultural de las diferentes regiones con presencia indígena y afromexicana.
 
@@ -647,25 +647,25 @@ Sistema para el Desarrollo Integral y Sustentable de los Pueblos
 
 y Comunidades Indígenas y Afromexicanas de Guanajuato
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Integración de SEDESIAG
 
 El SIDESIAG es el conjunto de estructuras coordinadas por el Gobierno del Estado y los municipios, que tiene por objeto la vinculación y coordinación de políticas, programas y acciones interinstitucionales orientadas a los pueblos y las comunidades indígenas y afromexicanas en el Estado.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Regulación del SIDESIAG
 
 El SIDESIAG se regirá en lo que hace a su organización, estructura y funcionamiento, además de lo dispuesto por esta Ley, por lo que establezca el reglamento que se expida para tal efecto.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 Naturaleza del Comité estatal de los pueblos y las comunidades indígenas y afromexicanas
 
@@ -679,9 +679,9 @@ Comité estatal de los pueblos y las comunidades indígenas y afromexicanas
 
 Integración del Comité
 
-*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
-
 ###### Artículo 64.
+
+*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DEL 2025*
 
 El Comité estatal de los Pueblos y las comunidades indígenas y afromexicanas, estará integrado por:
 
@@ -761,9 +761,9 @@ El reglamento determinará los criterios conforme a los cuales se designará a l
 
 Los representantes de las organizaciones no gubernamentales durarán en sus funciones dos años, quienes podrán ser ratificados hasta por un segundo periodo. Los representantes de la población indígena y afromexicana determinarán conforme a sus usos y costumbres la sustitución.
 
-*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 65.
+
+*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 El Comité estatal de los pueblos y las comunidades indígenas y afromexicanas tendrá las siguientes atribuciones:
 
@@ -811,9 +811,9 @@ XII. Las demás que le otorguen esta Ley y su reglamento.
 
 Invitación a las sesiones del Comité
 
-*REFORMADA, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 66.
+
+*REFORMADA, P.O. 30 DE OCTUBRE DE 2025*
 
 El presidente del Comité estatal de los pueblos y las comunidades indígenas y afromexicanas podrá invitar a las sesiones del Comité a representantes de los sectores público, social y privado, atendiendo al tema que se tratará en las mismas, quienes tendrán derecho a voz, pero no a voto.
 

@@ -44,9 +44,9 @@ Son juntas de socorro o de asistencia las que se constituyan de manera transitor
 
 El Gobierno del Estado tendrá la facultad de vigilar e inspeccionar la admisión de las instituciones de asistencia privada para impedir la distracción de sus bienes o su inversión en fines ajenos a su objeto o el incumplimiento de la voluntad del fundador.
 
-*ADICIONADO (sic), P.O. No. 8 DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 7o.
+
+*ADICIONADO (sic), P.O. No. 8 DE FECHA MARTES 28 DE ENERO DE 1997*
 
 Las instituciones de asistencia privada se consideran de utilidad pública y están exceptuadas del pago de los impuestos, derechos y aprovechamientos que establezcan las Leyes del Estado siempre que éstas así lo determinen, salvo lo dispuesto en el primer párrafo del artículo 59 de la presente Ley.
 
@@ -58,9 +58,9 @@ Las instituciones de asistencia privada se consideran de utilidad pública y est
 
 Se crea la Junta de Asistencia Privada del Estado de Guerrero, como órgano administrativo desconcentrado jerárquicamente subordinado al Gobierno del Estado, sin personalidad jurídica ni patrimonio propio, cuyo objeto será la vigilancia de las Instituciones de Asistencia Privada.
 
-*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
 
 La Junta de Asistencia Privada, se integrará por el Secretario de Desarrollo Social, quién la presidirá, el Secretario de Educación, quién fungirá como Secretario de Actas y Acuerdos, y como Vocales, la Secretaría General de Gobierno, el Presidente Ejecutivo de los Servicios Estatales de Salud, la Secretaría de Finanzas y Administración, la Contraloría General del Estado, un Representante de la Federación y dos Representantes de las Instituciones de Asistencia Social Privada, personas que se dediquen a actividades altruistas, o que cuenten con amplia solvencia moral.
 
@@ -158,15 +158,15 @@ Los Notarios deberán remitir a la Junta, dentro de los ocho días siguientes a 
 
 Los Notarios que autoricen algún testamento público abierto que contenga disposiciones para constituir una institución de asistencia privada, están obligadas a dar aviso a la Junta de la existencia de esas disposiciones y remitirle copia simple de ellas dentro del término de ocho días, contados de la fecha en que lo hayan autorizado.
 
-*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
 
 Los Jueces de Primera Instancia del Ramo, ante quienes se promuevan diligencias para la apertura de un testamento cerrado, o cualquier otro tipo de testamento, que contenga disposiciones que interesen a la Asistencia Privada, dará aviso a la Junta, de la existencia de esa disposición, dentro de los 8 días siguientes a la fecha en que ordene la protocolización del testamento.
 
-*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
 
 Los Jueces de Primera Instancia del ramo, tienen así mismo, obligación de dar aviso a la Junta de la radicación de los juicios sucesorios, siempre que los testamentos contengan disposiciones relacionadas con la Asistencia Privada.
 
@@ -404,9 +404,9 @@ En vista de esos informes, la Junta determinará los casos en que ella deberá i
 
 #### CAPITULO II · CONTABILIDAD DE LAS INSTITUCIONES DE ASISTENCIA PRIVADA
 
-*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. No. 8, DE FECHA MARTES 28 DE ENERO DE 1997*
 
 Las instituciones de asistencia social privada, deberán llevar libros de contabilidad en los que consten todas las operaciones que realicen.
 
@@ -460,9 +460,9 @@ Cuando las instituciones adquieran valores negociables de renta fija, ellos debe
 
 Las instituciones podrán hacer inversiones en la construcción de casas, sometiendo previamente a la Junta, los planos, proyectos, estudios y demás datos que sean necesarios para que pueda juzgarse la operación. La venta de dichas casas deberá hacerse dentro de un plazo que no exceda de dos años contados desde la terminación de la obra; pero en los contratos de venta podrán pactarse los plazos y garantías para el pago que acuerde la Junta.
 
-*ADICIONADO (sic), P.O. No. 8 DE FECHA MARTES 28 DE ENERO DE 1997*
-
 ###### ARTICULO 59.
+
+*ADICIONADO (sic), P.O. No. 8 DE FECHA MARTES 28 DE ENERO DE 1997*
 
 Los patronatos de las instituciones podrán solicitar donativos y organizar colectas, rifas, tómbolas o loterías y en general, toda clase de festivales o de diversiones, a condición de que destinen íntegramente los productos que obtengan por esos medios a la ejecución de actos propios de sus fines. Esas actividades quedarán sujetas a la Legislación Federal, cuando ello proceda, caso contrario, y previa comprobación del incumplimiento a esta disposición, dichas instituciones, serán objeto del pago de los impuestos, derechos y aprovechamientos que señale la legislación fiscal en vigor, sin perjuicio de las sanciones penales a que se hagan acreedores.
 
@@ -612,9 +612,9 @@ II.- Demorar indebidamente, por más de quince días, la presentación de los di
 
 III.- Faltar al cumplimiento de las demás obligaciones que les imponga esta Ley.
 
-*FE DE ERRATAS, P.O. NUMERO 32, DE FECHA 12 DE AGOSTO DE 1981*
-
 ###### ARTICULO 78.
+
+*FE DE ERRATAS, P.O. NUMERO 32, DE FECHA 12 DE AGOSTO DE 1981*
 
 Las responsabilidades que se mencionan en al artículo anterior se castigarán según su gravedad en la vía administrativa, con amonestación, y en su caso destitución.
 

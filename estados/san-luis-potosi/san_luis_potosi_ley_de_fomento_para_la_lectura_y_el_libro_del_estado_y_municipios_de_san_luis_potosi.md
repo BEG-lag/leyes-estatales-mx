@@ -35,9 +35,9 @@ IV. Coordinar y concertar a los sectores social y privado en esta materia, y
 
 V. Establecer criterios que permitan generar políticas públicas para todas las regiones del Estado de San Luis Potosí, en materia de fomento y promoción de la lectura, así como la comprensión de textos; con especial atención en las zonas rurales e indígenas.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 2º.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Dado que el derecho a la educación y a la cultura son garantías que consagra nuestra Constitución, esta Ley pretende elevar el fomento y promoción de la lectura, así como la comprensión de textos en San Luis Potosí, como método eficaz para el enriquecimiento cultural del pueblo potosino.
 
@@ -105,17 +105,17 @@ XIV. Salas de lectura: Espacios alternos a las escuelas y bibliotecas, coordinad
 
 XV. Sistema educativo estatal: Constituido por los educandos y educadores, las autoridades educativas, los planes, programas, métodos y materiales educativos; las instituciones educativas del Estado y de sus organismos descentralizados; las instituciones de los particulares con autorización o con reconocimiento de validez oficial de estudios; y las instituciones de educación superior a las que la ley otorga reconocimiento o autonomía, en su caso.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2019*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2019*
 
 Consagrada por la Constitución Política de los Estados Unidos Mexicanos, la autonomía de imprenta garantiza que es inviolable la libertad de escribir, editar y publicar libros sobre cualquier materia. Ninguna autoridad estatal o municipal puede por vías o medios directos o indirectos, prohibir, restringir, ni obstaculizar, la promoción, creación, edición, producción, distribución o difusión de libros.
 
 #### Capítulo II · Actividades Relacionadas de Fomento a la Lectura y al Libro
 
-*REFORMADO P.O. 09 DE OCTUBRE DE 2026*
-
 ###### ARTICULO 5°.
+
+*REFORMADO P.O. 09 DE OCTUBRE DE 2026*
 
 Corresponde a la Secretaría de Educación de Gobierno del Estado, en coordinación con los organismos competentes de los ayuntamientos de la Entidad, realizar el Programa Estatal de Fomento a la Lectura y al Libro, considerando el acceso a la lectura y al libro en formatos físicos, digitales y accesibles, a través de los siguientes medios:
 

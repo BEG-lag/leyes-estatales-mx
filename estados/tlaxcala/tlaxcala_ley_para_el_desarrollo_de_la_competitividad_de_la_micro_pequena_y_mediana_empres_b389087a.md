@@ -21,17 +21,17 @@ congress_last_reform: '2023-10-03'
 
 Las disposiciones de esta ley tienen por objeto apoyar la viabilidad, productividad, competitividad y sustentabilidad de las micro, pequeñas y medianas empresas del Estado; así como incrementar su participación en los mercados nacional e internacional, en un marco de crecientes encadenamientos productivos que generen mayor valor agregado, con la finalidad de fomentar y preservar el empleo y el bienestar social y económico de los tlaxcaltecas.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2016*
 
 La autoridad encargada de la aplicación de esta Ley es la Secretaría Turismo y de Desarrollo Económico quien, en el ámbito de su competencia, celebrará convenios para establecer los procedimientos de coordinación en materia de apoyo a la micro, pequeña y mediana empresa, entre las autoridades federales y municipales, para propiciar el desarrollo integral del Estado y de los municipios, en congruencia con el Plan Estatal de Desarrollo y los instrumentos jurídicos conducentes.
 
 La Secretaría de Turismo y Desarrollo Económico en el ámbito de su competencia, podrá convenir con particulares para concertar las acciones necesarias de coordinación en materia de apoyos a las micro, pequeñas y medianas empresas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2016*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -405,19 +405,19 @@ XI. Instituir los premios estatales que reconozcan la competitividad de las MIPY
 
 XII. Conocer y evaluar el comparativo anual del desempeño de la competitividad estatal con relación al entorno nacional e internacional.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2016*
-
 #### Capítulo V · Del Registro Estatal de MIPYMES
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2016*
 
 ###### Artículo 23.
 
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
+
 Toda empresa que solicite o reciba algún tipo de apoyo de los establecidos en la presente Ley, o de aquellas que deriven de los programas o acciones de fomento a las MIPYMES en el Estado de Tlaxcala, están obligadas a registrarse ante la Secretaría, por escrito, ya sea físicamente o por los medios electrónicos que al efecto se implementen, y en su caso, en el formato que está provea para tal efecto.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 24.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
 
 Ningún proyecto será entregado a empresa que no se encuentre debidamente registrada ante la Secretaría, bajo pena de quedar obligada a devolverlo y el funcionario que lo autorice quedará sujeto a lo que establezca la Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala y sus Municipios, sin perjuicio de la responsabilidad penal en que pudiese incurrir.
 
@@ -425,9 +425,9 @@ Ningún proyecto será entregado a empresa que no se encuentre debidamente regis
 
 La Secretaría deberá desarrollar un ecosistema informático para las empresas a fin de que estás puedan registrarse y gestionar sus trámites, servicios, apoyos y programas por medio de estos canales, de conformidad con los lineamientos que para tales efectos emita el Sistema Estatal de Gobernanza Digital.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 25.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
 
 El Registro Estatal de MIPYMES deberá contener, al menos, la siguiente información:
 
@@ -443,15 +443,15 @@ IV. Un reporte semestral del resultado del apoyo obtenido respecto a la instalac
 
 La Secretaría no podrá solicitar documentos que previamente hubiese requerido a las MIPYMES que ya cuenten con registro, salvo que se trate de información que hubiese sido actualizada.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 26.
+
+*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2016*
 
 A partir de la información generada del Registro Estatal de MIPYMES, la Secretaría deberá extraer información relacionada con las estadísticas sobre el aumento de producción y empleo generado por las MIPYMES, distinguiendo entre aquellos incrementos generados por los apoyos otorgados y los incrementos por cualquier otra circunstancia, así como las principales causales de mortandad de las MIPYMES.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
 Las empresas inscritas en el Registro Estatal de MIPYMES dispondrán de las herramientas tecnológicas establecidas en las leyes, que les permitan consultar a través del portal de internet de la Secretaría, los apoyos y programas que, de acuerdo a su giro y domicilio, les sean aplicables, así como el estado en que se encuentren las peticiones que hayan realizado.
 

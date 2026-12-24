@@ -306,9 +306,9 @@ V. Las demás que sean necesarias para el ejercicio de sus facultades.
 
 El Patronato celebrará dos sesiones ordinarias al año y las extraordinarias que se requieran, de conformidad con la normatividad aplicable.
 
-*FE DE ERRATAS, P.O. 23 DE JUNIO DE 2026*
-
 ###### Artículo 24.
+
+*FE DE ERRATAS, P.O. 23 DE JUNIO DE 2026*
 
 La Junta de Gobierno estará integrada por las personas titulares de las dependencias y entidades, así como de las unidades administrativas siguientes:
 

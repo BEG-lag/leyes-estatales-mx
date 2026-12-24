@@ -22,9 +22,9 @@ audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírma
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, G.O. 18 DE MARZO DE 2008*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 18 DE MARZO DE 2008*
 
 Las disposiciones de este Código son de orden público, interés general y observancia obligatoria en el Municipio de Veracruz del Estado de Veracruz de Ignacio de la Llave, y tienen por objeto regular:
 
@@ -114,9 +114,9 @@ XXVI. SCIAN: Sistema de Clasificación Industrial de América del Norte.
 
 La Hacienda Pública Municipal se formará por los bienes municipales del dominio público y privado, así como por los rendimientos de los bienes que le pertenezcan, de conformidad con la legislación aplicable; así como por las aportaciones voluntarias, los impuestos, derechos, productos, aprovechamientos, participaciones, tasas adicionales establecidas por el Congreso sobre la propiedad inmobiliaria, la de su fraccionamiento, división, consolidación, traslación y mejoras, las que tengan por base el cambio de valor de los inmuebles y todos los demás ingresos fiscales que aquél establezca a su favor, en términos de las disposiciones legales aplicables.
 
-*REFORMADO, G.O. 07 DE DICIEMBRE DE 2006*
-
 ###### Artículo 4.
+
+*REFORMADO, G.O. 07 DE DICIEMBRE DE 2006*
 
 Los recursos públicos pertenecientes al municipio ingresarán a la tesorería, con excepción de los casos expresamente señalados en el presente ordenamiento y demás disposiciones legales aplicables. El Ayuntamiento, previo convenio que al respecto celebre, podrá autorizar a instituciones bancarias, crediticias, comerciales, módulos u otros establecimientos, a recibir el pago de las contribuciones y otros ingresos fiscales previstos en este Código.
 
@@ -210,9 +210,9 @@ Las autoridades fiscales ejercerán sus facultades en la forma y los términos s
 
 Sólo las autoridades fiscales, facultadas al efecto, podrán aplicar el procedimiento administrativo de ejecución, con la finalidad de recuperar créditos fiscales insolutos, de conformidad con el Código de la materia.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 07 DE JULIO DE 2004*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 07 DE JULIO DE 2004*
 
 Las disposiciones tributarias que establezcan cargas fiscales y las que señalen excepciones a las mismas, así como las que fijen las infracciones, delitos y sanciones, son de aplicación estricta. Se considera que establecen cargas fiscales las normas que se refieren al sujeto, objeto, base, tasa, cuota o tarifa. La ignorancia de las disposiciones fiscales no excusa de su cumplimiento.
 
@@ -266,9 +266,9 @@ Los productos son contraprestaciones por los servicios que preste el Municipio e
 
 También se consideran productos los ingresos provenientes de la venta de primera mano que, por la explotación de sus bienes de dominio privado, haga el Ayuntamiento al realizar actividades agrícolas, ganaderas, pesqueras, silvícolas o cualesquiera otras de naturaleza similar.
 
-*ADICIONADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 Se exentará toda contribución, aprovechamiento o producto por el uso, goce o disfrute de los bienes que se encuentren dentro de las Zonas Económicas Especiales, así como por los servicios previstos en el Convenio de Coordinación.
 
@@ -464,9 +464,9 @@ IV. Si el crédito se determina mediante un convenio, en la fecha que éste señ
 
 V. Tratándose de actos de fiscalización, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 07 DE JULIO DE 2004*
-
 ###### Artículo 37.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 07 DE JULIO DE 2004*
 
 El pago de los créditos fiscales y cualquier ingreso en favor del municipio se hará en efectivo con moneda de curso legal, salvo en los casos previstos por este Código o cuando el Ayuntamiento autorice que se efectúen en especie.
 
@@ -862,9 +862,9 @@ XV. Las demás que con tal carácter le atribuyan expresamente las disposiciones
 
 Para los efectos de notificación de actos administrativos a los interesados, las autoridades fiscales deberán cubrir los requisitos previstos en el Código de Procedimientos Administrativos.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 68.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 El Ayuntamiento podrá, previa declaratoria de la autoridad competente, condonar o reducir los créditos fiscales municipales, cuando por causa de algún siniestro, salud pública, caso fortuito, fuerza mayor u otras circunstancias, se afecte la situación económica, se provoquen trastornos graves, pérdidas materiales o se generen gastos adicionales, en alguna región o sector del territorio municipal.
 
@@ -1490,9 +1490,9 @@ En los casos de predios que no hubieren tenido modificaciones físicas no proced
 
 Para efectos de este impuesto, en los predios objeto de fraccionamiento, el nuevo valor generado por la introducción de obras de urbanización se considerará a partir de la conclusión de éstas.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2008*
-
 ###### Artículo 117.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2008*
 
 El impuesto predial se causará anualmente y se liquidará y se pagará conforme a la tasa que sobre la base gravable autorice el Congreso en la Ley de Ingresos del municipio para el ejercicio fiscal de que se trate:
 
@@ -1504,9 +1504,9 @@ El pago del Impuesto Predial será semestral y se realizará dentro de los meses
 
 Los sujetos de este impuesto que opten por el pago anual podrán efectuarlo en el mes de enero, en una sola exhibición y, en este caso, obtendrán un descuento del veinte por ciento, incluidos quienes paguen la cuota mínima. Este plazo podrá prorrogarse hasta el día último del mes de marzo, por acuerdo del Cabildo, el que se comunicará al Congreso.
 
-*REFORMADO, G.O. 07 DE JULIO DE 2004*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 07 DE JULIO DE 2004*
 
 Están exentos del pago del Impuesto Predial los bienes de dominio público de la Federación, del Estado y del Municipio, salvo que estos bienes sean utilizado por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos de los de su objeto público.
 
@@ -1518,9 +1518,9 @@ Las instituciones que se rijan por la Ley de Instituciones de Beneficencia Priva
 
 Cuando la Tesorería advierta que un inmueble ha salido del dominio público de la Federación, del Estado o de los Municipios, ordenará el cobro de los impuestos cuyo pago se hubiese omitido, incluidos los recargos, multas y accesorios que procedan.
 
-*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2016*
-
 ###### Artículo 121.
+
+*REFORMADO, PRIMER PÁRRAFO; 30 DE DICIEMBRE DE 2016*
 
 Los contribuyentes del impuesto predial, que sean pensionados o jubilados y, en caso de fallecimiento de éstos, la viuda o concubina, con discapacidad, tendrán derecho a un descuento del cincuenta por ciento del importe anual a pagar, previa acreditación fehaciente de los supuestos respectivos y de encontrarse al corriente en el pago de este impuesto. Esta prerrogativa se aplicará únicamente a un inmueble, siempre que se trate de la casa habitación del contribuyente y el pago se realice durante los meses de enero o febrero del ejercicio correspondiente.
 
@@ -1626,9 +1626,9 @@ El Impuesto Sobre Traslación de Dominio de Bienes Inmuebles, se causará en tod
 
 Son sujetos de este impuesto, las personas físicas o morales que adquieran inmuebles ubicados dentro del territorio del Municipio, por alguna de las formas señaladas en el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 07 DE DICIEMBRE DE 2006*
-
 ###### Artículo 133.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 07 DE DICIEMBRE DE 2006*
 
 Será base gravable del Impuesto Sobre Traslación de Dominio de Bienes Inmuebles, el valor que resulte más alto entre el de operación y el valor catastral o catastral provisional, con base en las Tablas de Valores publicadas en la Gaceta Oficial, órgano del gobierno del estado, en términos de Catastro del estado de Veracruz de Ignacio de la Llave.
 
@@ -1640,9 +1640,9 @@ En los inmuebles adquiridos durante el período de tres años anteriores, contad
 
 En la adquisición por prescripción positiva, la base del impuesto se determinará con valores referidos a la fecha en que cause ejecutoria la resolución judicial; en la adquisición por herencia, a la fecha de la adjudicación; y en la información ad perpetuam, a la fecha de la resolución judicial.
 
-*REFORMADO, G.O. 07 DE DICIEMBRE DE 2006*
-
 ###### Artículo 134.
+
+*REFORMADO, G.O. 07 DE DICIEMBRE DE 2006*
 
 Para determinar la base del impuesto los contribuyentes o los fedatarios ante quienes se hagan constar los actos objeto del mismo deberán contar con el Certificado de Valor Catastral o Catastral Provisional, actualizado a la fecha en que se hubiere realizado el acto generador del impuesto, con base en las Tablas de Valores publicadas en la Gaceta Oficial, órgano del gobierno del estado, en términos de la Ley Catastro del estado de Veracruz de Ignacio de la Llave.
 
@@ -1656,9 +1656,9 @@ Las constancias de no adeudo que, en su caso, expida la Tesorería estarán vige
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 136.
+
+*REFORMADO G.O. 28 DE DICIEMBRE DE 2023*
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada, la tasa del (2.5%) dos punto cinco por ciento.
 
@@ -2118,15 +2118,15 @@ Cuando la ley establezca la obligación de pago de un refrendo de permisos, lice
 
 Es objeto de este derecho el otorgamiento de la licencia de funcionamiento, permiso o autorización, registro o refrendo a negociaciones, giros o actividades económicas, cuya reglamentación y vigilancia corresponda a la autoridad municipal.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 196.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Los propietarios de negociaciones comerciales, industriales, de prestación de servicios, de comisión y, en general, de toda actividad económica, deberán empadronarse en la Tesorería y obtener la cédula respectiva y, en su caso, la licencia o autorización de funcionamiento que corresponda ya sea que sus actividades las realicen en tiendas abiertas al público, en despachos, almacenes, bodegas, interior de casas o edificios o en cualquier otro lugar. Dicha cédula de empadronamiento se mantendrá vigente, hasta en tanto no se realice baja, cambio de giro o de domicilio, excepto los giros a que se refieren los artículos 199 bis y 202 del presente Código, en cuyo caso la vigencia de la cédula de empadronamiento de la licencia será de un año, debiendo ser refrendada anualmente.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 197.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
 
 El inicio de actividades, la ampliación o cambio de giro, cambio de domicilio, cambio de nombre de la negociación, reimpresión de originales, suspensión de actividades temporal o definitivas de los establecimientos o locales a los que se refiere el artículo anterior, serán autorizados por la Tesorería, de conformidad con los requisitos que establezca el reglamento municipal respectivo.
 
@@ -2158,9 +2158,9 @@ En términos de la normatividad aludida en el párrafo anterior, la licencia, pe
 
 Se exceptúan de la no causación los giros comerciales establecidos en los artículos 199 bis y 202 del presente Código, que en cuyo caso deberán cubrir la cuota o tarifa establecida en el presente Código por el otorgamiento o refrendo de cada cédula de empadronamiento o licencia de funcionamiento en su caso, pero la omisión a dicha obligación se sancionará con multa equivalente a la cuota o tarifa señalada para el refrendo, según el caso y, de persistir la omisión dentro del término de quince días, se procederá a la clausura.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 199 bis.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Por el Registro y/o Refrendo de las actividades económicas contenidas en el presente apartado de naturaleza especial, independientemente de la clasificación del catálogo CUICVER que les corresponda, deberán pagar las cuotas siguientes:
 
@@ -2364,17 +2364,17 @@ Los derechos por refrendos anuales se calcularán a razón del diez por ciento d
 
 El cobro de los derechos previstos en el presente capítulo deberá efectuarse de forma conjunta con los impuestos y derechos que sean relacionados al funcionamiento del giro.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 199 ter.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Por la expedición de permiso para el comercio en vía pública se pagara mensualmente, la tarifa autorizada por el Ayuntamiento.
 
 ##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 200.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral. Para los supuestos contemplados en el artículo 197, deberán solicitar el trámite de conformidad con los requisitos establecidos en el Reglamento Municipal respectivo.
 
@@ -2458,9 +2458,9 @@ Salas de cine y autocinemas 250
 
 Los derechos por refrendos anuales se calcularán a razón del diez por ciento del costo actualizado de la licencia de funcionamiento, durante los meses de enero y febrero del ejercicio fiscal siguiente en que se otorgó la licencia de funcionamiento.
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 202 bis.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 El pago de derechos por la extensión de horario, se pagará por cada hora o fracción, de conformidad con las siguientes tarifas:
 
@@ -2838,9 +2838,9 @@ La regularización por omisión de registros o licencias de construcción causar
 
 En el caso de la asignación de número oficial, una vez asignado éste y pagados los derechos, no se estará obligado a pagar nuevos derechos cuando se hagan cambios ordenados por el Ayuntamiento, en un plazo de cinco años, contado a partir de su otorgamiento.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 208.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 2018*
 
 Por lo que hace a las licencias de construcción o ampliación o remodelación extemporáneas, se tomará:
 
@@ -2864,61 +2864,61 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-*DEROGADO, G.O. 09 DE ENERO DE 2007*
-
 #### CAPÍTULO IV
 
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
 
 ###### Artículo 212.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 213.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 214.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 215.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 216.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 217.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 218.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
+
+Derogado.
 
 ###### Artículo 219.
 
-Derogado.
-
 *DEROGADO, G.O. 09 DE ENERO DE 2007*
 
+Derogado.
+
 ###### Artículo 220.
+
+*DEROGADO, G.O. 09 DE ENERO DE 2007*
 
 Derogado.
 
@@ -3336,9 +3336,9 @@ Son objeto de estos derechos los servicios de inscripción de actos del estado c
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 245.
+
+*REFORMADO, PRIMER PÁRRAFO; 28 DE DICIEMBRE DE 2023*
 
 Los derechos a que se refiere este Capítulo se causarán y pagarán, en UMA´s, de acuerdo a las cuotas siguientes:
 
@@ -3518,13 +3518,13 @@ c) Carreras deportivas de hasta 21 km: Cuatrocientas UMA´s; y
 
 d) Carreras deportivas de más de 21 km: Quinientas UMA´s.
 
-*ADICIONADO, G.O. 07 DE JULIO DE 2004*
-
 #### CAPÍTULO XIV · DE LOS DERECHOS EN MATERIA DE TRÁNSITO MUNICIPAL
 
-*REFORMADO, G.O.12 DE NOVIEMBRE DE 2018*
+*ADICIONADO, G.O. 07 DE JULIO DE 2004*
 
 ###### Artículo 247 Bis.
+
+*REFORMADO, G.O.12 DE NOVIEMBRE DE 2018*
 
 Por los servicios prestados por la Dirección de Tránsito Municipal, se causarán y cobrarán los derechos de conformidad con el Reglamento y/o normatividad expedida por el Municipio para tales fines.
 
@@ -3636,13 +3636,13 @@ remolque
 
 Para otro tipo de vehículos, las tarifas anteriores se homologarán de acuerdo a las dimensiones y peso de los vehículos relacionados.
 
-*ADICIONADO; G.O. 10 DE AGOSTO DE 2015*
-
 #### CAPÍTULO XV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
+*ADICIONADO; G.O. 10 DE AGOSTO DE 2015*
 
 ###### Artículo 247 Ter.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
 
 Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en UMA´s, los siguientes derechos:
 
@@ -3698,9 +3698,9 @@ G.O. 28 DE DIDICMBRE DE 2023)
 
 #### CAPÍTULO XVI · DE LOS DERECHOS POR LOS SERVICIOS PRESTADOS EN MATERIA DE MEDIO AMBIENTE Y PROTECCIÓN ANIMAL
 
-*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 247 quáter.
+
+*ADICIONADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Por los servicios prestados en materia de Medio Ambiente y Protección Animal, se causarán y cobrarán en Unidades de Medida y Actualización, los siguientes derechos:
 
@@ -3912,9 +3912,9 @@ VIII. Diversos.
 
 Los productos por conceptos diversos se cobrarán en términos de los contratos o de las concesiones correspondientes y de conformidad con las disposiciones legales aplicables.
 
-*ADICIONADO, G.O. 07 DE JULIO DE 2004*
-
 ###### Artículo 259 bis.
+
+*ADICIONADO, G.O. 07 DE JULIO DE 2004*
 
 Por la venta de artículos de la Dirección de Tránsito Municipal
 
@@ -3974,9 +3974,9 @@ Las participaciones que correspondan al Municipio en materia de ingresos federal
 
 ### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 267.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Las aportaciones federales son ingresos que percibe el Municipio, derivados de los fondos establecidos en el Capitulo V de la Ley de Coordinación Fiscal.
 
@@ -4122,9 +4122,9 @@ La Tesorería ejercerá los derechos patrimoniales de los valores que represente
 
 Tratándose de empresas de participación municipal y de aquellas en que el Municipio tenga una participación minoritaria, el Cabildo designará al representante del Ayuntamiento ante los órganos de gobierno o las asambleas generales de accionistas o de socios de la entidad.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 20108*
-
 ###### Artículo 285.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 20108*
 
 La Tesorería concentrará, revisará, integrará y custodiará la información contable del movimiento de los fondos y valores de la propiedad o al cuidado del Ayuntamiento y elaborará los estados contables, presupuestarios y programáticos para su integración en la cuenta pública municipal, excepto en las entidades paramunicipales, en cuyo caso se estará a lo dispuesto en el instrumento de su creación.
 
@@ -4560,23 +4560,23 @@ Si existen contratos por honorarios, no incrementarán sus percepciones ni obten
 
 ##### SECCIÓN I · DE LA CONTABILIDAD GUBERNAMENTAL
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 353.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 La Tesorería y cada entidad, en el ámbito de su competencia, llevarán su propia contabilidad, de conformidad con lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables, con el propósito de incluir las cuentas para registrar los activos, pasivos, hacienda pública o patrimonio, ingresos, gastos y otras pérdidas, cuentas de cierre o corte contable, cuentas de orden contables, cuentas de orden presupuestarias y cuentas de liquidación y cierre presupuestario.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 354.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 Los registros contables del Ayuntamiento y los correspondientes a las entidades se llevarán con base acumulativa, que se registrarán en los momentos contables correspondientes para determinar costos y facilitar la formulación, ejercicio y evaluación de los presupuestos y sus programas con objetivos, metas y unidades responsables de su ejecución, a efecto de integrar la información que coadyuve a la toma de decisiones; así como a la verificación y evaluación de las actividades realizadas.
 
 Los sistemas de contabilidad que establezcan los manuales e instructivos que el Congreso apruebe se operarán en forma que facilite la fiscalización de los activos, pasivos, ingresos, egresos, avances del ejercicio de los presupuestos, avances en la ejecución de programas y, en general, de manera que permitan medir la eficacia y eficiencia del gasto público municipal.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 355.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 Las dependencias y entidades suministrarán a la Tesorería, mensualmente, la información contable, presupuestal, programática y de otra índole que requiera la propia Tesorería. Será responsabilidad de cada entidad la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales de la misma, adoptando para ello las medidas de control y depuración correspondientes.
 
@@ -4612,17 +4612,17 @@ VII. Participar en la depuración de cuentas de balance; y
 
 VIII. Las demás que le indique el Presidente y las que se deriven de otros ordenamientos.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 358.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades, deberá llevarse a cabo de acuerdo con los postulados básicos de contabilidad gubernamental, así como con las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades o instancias competentes.
 
 ##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 359.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE NOVIEMBRE DE 2018*
 
 El Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
 
@@ -4656,9 +4656,9 @@ VIII. Cuentas presupuestarias; y
 
 IX. Cuentas de liquidación y cierre presupuestario
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 360.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 El registro presupuestal de las erogaciones del Ayuntamiento y sus entidades se efectuará en las cuentas que para tal efecto establezca el Congreso, las que deberán reflejar los momentos contables de los ingresos y de los egresos:
 
@@ -4680,9 +4680,9 @@ Será responsabilidad de las dependencias y entidades la desagregación de las s
 
 La contabilidad de las dependencias y entidades contendrá los registros auxiliares para los programas presupuestales que muestren de manera sistemática los avances financieros y de consecución de metas, con objeto de facilitar la evaluación en el ejercicio del gasto público.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 364.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 El Ayuntamiento y sus entidades llevarán registros auxiliares que permitan el control y conocimiento individual de los distintos saldos integrantes de cada cuenta de balance, ingresos, gastos, presupuestarias y de orden.
 
@@ -4694,17 +4694,17 @@ El Ayuntamiento y sus entidades están obligados a resguardar y conservar en su 
 
 El Ayuntamiento y sus entidades registrarán anualmente, como asiento de apertura en los libros principales y registros auxiliares de contabilidad, los saldos de las cuentas de balance del ejercicio inmediato anterior.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 367.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 El registro contable de los pagos correspondientes al pasivo a corto plazo, por operaciones de ejercicios anteriores de las dependencias y entidades, se efectuará de acuerdo a lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código, las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades competentes.
 
 ##### SECCIÓN III · DE LOS ESTADOS FINANCIEROS
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 368.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 Para efectos de su integración y remisión, los estados financieros mensuales que elabore la Tesorería deberán contener los rubros de información revistos para la cuenta pública en la Ley de Fiscalización Superior, correspondiente al lapso que se informa.
 
@@ -4730,9 +4730,9 @@ La Tesorería emitirá y dará a conocer a las dependencias y entidades, los lin
 
 Para efectos de la formulación de la cuenta pública, la información que proporcionen las dependencias y entidades estará debidamente clasificada, de conformidad con los lineamientos que para tal fin emita el Congreso.
 
-*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 374.
+
+*REFORMADO, G.O. 12 DE NOVIEMBRE DE 2018*
 
 Para la integración de la cuenta pública anual del municipio, las entidades, previa aprobación de su titular, proporcionarán oportunamente a la Tesorería, la información a que se refiere la Ley de Fiscalización Superior para el Estado.
 
@@ -5014,9 +5014,9 @@ XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conf
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 405.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
 
 Corresponde al H. Congreso del Estado:
 
@@ -5162,9 +5162,9 @@ Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación 
 
 DE LAS GARANTÍAS Y FUENTES DE PAGO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 420.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
 
 Se podrá otorgar como fuente de pago o garantía cualquier bien, derecho o ingreso que se encuentre dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimento para tales efectos.
 
@@ -5290,9 +5290,9 @@ La inscripción en el Registro de Deuda Pública Municipal de las obligaciones a
 
 Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismos requisitos y formalidades relativos a su autorización.
 
-*REFORMADA, SU DENOMINACIÓN; G.O. 25 DE JULIO DE 2008*
-
 #### CAPÍTULO VII · DE LA AFECTACIÓN DE LOS INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+*REFORMADA, SU DENOMINACIÓN; G.O. 25 DE JULIO DE 2008*
 
 ###### Artículo 434.
 
@@ -5438,9 +5438,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 445.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación el presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y el tesorero.
 

@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### Capítulo Único · Disposiciones Generales
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 La presente ley establece las bases para la organización, el funcionamiento y las atribuciones de la Fiscalía General del Estado, para el despacho de los asuntos que a la institución del Ministerio Público le atribuyen en materia de procuración de justicia, la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nayarit y demás normas aplicables.
 
@@ -86,15 +86,15 @@ XIV. Sub Fiscal General: El titular de la Sub Fiscalía General del Estado de Na
 
 #### Capítulo I · Bases de Organización
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 La Fiscalía General es un órgano público con autonomía técnica y de gestión, dotada de personalidad jurídica y de patrimonio propio, por lo que sus funciones no podrán ser influidas ni restringidas por ninguna otra autoridad. Será presidida por un Fiscal General designado conforme a lo dispuesto en la Constitución Local.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 Para el despacho de los asuntos que competen a la Fiscalía General, ésta contará de manera enunciativa con los órganos siguientes:
 
@@ -118,25 +118,25 @@ VIII. Los demás que se establezcan en el Reglamento Interior o acto administrat
 
 La estructura, organización interna y desarrollo de las atribuciones de los órganos enunciados y los que se establezcan, se determinarán en las disposiciones reglamentarias que al efecto se emitan, dichos órganos, unidades y demás áreas administrativas dentro de la Fiscalía General del Estado deberán respetar la naturaleza, las bases y principios del artículo 21 y demás porciones normativas establecidas en la Constitución General de la República y la particular del Estado para el Ministerio Público.
 
-*REFORMADO, P.O. 18 DE OCTUBRE DE 2022*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 18 DE OCTUBRE DE 2022*
 
 El Fiscal General, con base en las disposiciones presupuestales, y las necesidades del servicio, podrá crear y suprimir órganos o unidades, así como agencias ministeriales, áreas de inteligencia y demás, para el conocimiento, atención y persecución de los delitos que por su trascendencia, interés y características así lo ameriten.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 Para la mejor organización y funcionamiento de la Fiscalía General, el Fiscal General podrá delegar facultades en el servidor o servidores públicos, excepto aquellas que por disposición de la Constitución Local, la presente ley y demás ordenamientos aplicables, sean indelegables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 6 DE JULIO DE 2020*
-
 #### Capítulo II · Del Fiscal General y el Sub Fiscal General y sus Atribuciones
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE JULIO DE 2020*
 
 ###### Artículo 8.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 El Fiscal General ejercerá las atribuciones y funciones que para la institución del Ministerio Público se consagran en la Constitución Federal y la Constitución Local, así como las relacionadas con la organización y funcionamiento de la Fiscalía General previstas en la presente ley, su reglamento y demás ordenamientos aplicables.
 
@@ -334,9 +334,9 @@ XX. Determinar el auxilio del personal de la Fiscalía General a otras autoridad
 
 XXI. Las que prevea como tales esta ley, su reglamento interior y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 6 DE JULIO DE 2020*
-
 ###### Artículo 11 Bis.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2020*
 
 Para el ejercicio de sus funciones el Sub Fiscal General, tendrá jurisdicción en todo el Estado de Nayarit y tendrá las siguientes atribuciones:
 
@@ -362,9 +362,9 @@ X. Las demás que conforme a esta ley, el Reglamento Interior, los Manuales de O
 
 #### Capítulo III · De la Suplencia y Representación del Fiscal General
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 En ausencia definitiva del Fiscal General y en tanto se designa a quien deba sucederlo, se encargará del despacho de la institución con todas las facultades que establece la Constitución Política Local y la ley, la persona que determine el Congreso del Estado por la votación de las dos terceras partes de sus integrantes, previo dictamen que emita la Comisión de Gobernación y Puntos Constitucionales a propuesta de la Comisión de Gobierno.
 
@@ -380,9 +380,9 @@ En los casos en que el Fiscal General deba excusarse o bien sea recusado, se est
 
 DEROGADO, P.O. 3 DE MAYO DE 2017
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 El Fiscal General será representado ante los diversos órganos jurisdiccionales del fuero común y fuero federal, por los servidores públicos que se designen en los términos de esta ley y demás disposiciones aplicables.
 
@@ -390,9 +390,9 @@ El Fiscal General será representado ante los diversos órganos jurisdiccionales
 
 Públicos de la Fiscalía General
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 El Fiscal General podrá nombrar y remover libremente a los titulares de los órganos referidos en los artículos 5 y 6 y aquellos cuyo nombramiento derive de una designación especial en términos de esta ley.
 
@@ -472,9 +472,9 @@ No obstante lo anterior, la acción penal podrá ser ejercida por los particular
 
 Las funciones de Ministerio Público en el Estado las ejerce el Fiscal General por sí o por conducto de Agentes que al efecto designe conforme a las disposiciones de la presente ley.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 Los procedimientos seguidos por el Ministerio Público en la investigación de los delitos tendrán por objeto el esclarecimiento de los hechos, proteger al inocente, procurar que el culpable no quede impune y que los daños causados por el delito se reparen.
 
@@ -530,9 +530,9 @@ Una vez concluido el proceso establecido en la convocatoria que al efecto se hay
 
 Los Agentes designados formarán parte del Servicio de Carrera, por lo que quedarán sujetos a las disposiciones que al efecto se emitan conforme a esta ley y demás normas aplicables.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 Los Agentes del Ministerio Público Auxiliares, reuniendo los requisitos establecidos en esta ley, podrán ser promovidos al cargo de Agentes; en igualdad de circunstancias tendrán preferencia.
 
@@ -560,9 +560,9 @@ V. Contar con la certificación y registro actualizados, y
 
 VI. Cumplir con los requisitos y demás obligaciones que le impongan las disposiciones aplicables.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 Los Órganos y demás servidores públicos que tengan bajo su mando a Agentes del Ministerio Público, tendrán el carácter de Agente del Ministerio Público.
 
@@ -662,35 +662,35 @@ XXIV. Las demás que otras leyes y reglamentos establezcan.
 
 Además de las atribuciones y funciones a que se hace referencia en la presente ley, el Ministerio Público ejercerá aquellas que conforme a la Constitución Local y demás leyes se le confieran para el cumplimiento de su encargo.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 El Ministerio Público suplirá la ausencia o deficiencia de motivación y fundamentos que conduzcan a proteger los derechos que legítimamente puedan corresponderle a los menores de edad, incapaces, indígenas y personas que no sepan leer o escribir, relacionados con hechos ilícitos tipificados por las leyes penales, independientemente del carácter con el que participen en el proceso.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 El titular de la Fiscalía General designará y removerá libremente a los titulares de las Fiscalías Especializadas, Unidades de Investigación y Coordinaciones Regionales con base a sus méritos y capacidades para ejercer el cargo, satisfacer un perfil previamente establecido y cubrir los mismos requisitos que para ser Fiscal General del Estado, con excepción de los servidores públicos contemplados en el artículo 5 fracciones I y II, quienes se sujetarán a lo dispuesto por el artículo 100 de la Constitución para el Estado.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Ter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 Luego de verificar el cumplimiento de los requisitos de elegibilidad para la designación de Fiscales Especializados, titulares de Unidades de Investigación y Coordinaciones Regionales, los órganos competentes valorarán los antecedentes y trayectoria profesional de las personas candidatas, con el propósito de evaluar los elementos objetivos y subjetivos que se señalan en esta Ley. Dichos requisitos de elegibilidad deberán cumplir como mínimo con los requisitos señalados en el artículo 95 de la Constitución Local.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Quáter.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 Todo proceso de designación estará sujeto a los principios de máxima transparencia y publicidad. Las autoridades que intervengan en dichos procesos deberán hacer pública, de manera proactiva, oportuna, completa y accesible, toda la información y documentación que se reciba, solicite, obtenga o produzca con ocasión del procedimiento, con excepción de aquella que pueda afectar la vida privada e intimidad, de conformidad con la normatividad aplicable en materia de transparencia y acceso a la información pública.
 
 El incumplimiento de lo antes dispuesto será motivo de responsabilidad, en términos de la normatividad administrativa aplicable.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Quinquies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 Las Fiscalías Especializadas designadas por el Congreso del Estado adscritas a la Fiscalía General, gozarán de autonomía técnica y de gestión, en el ámbito de su competencia y tendrán las siguientes atribuciones:
 
@@ -726,9 +726,9 @@ IX. Las que establezcan tanto la Constitución General, la Constitución para el
 
 Para llevar a cabo la función de investigación y litigación penal, las y los Fiscales Especializados colaborarán con instancias de los tres órdenes de gobierno.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Sexies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 Las Funciones de la Fiscalía Especializada en Materia de Delitos Electorales, serán las siguientes:
 
@@ -752,9 +752,9 @@ VII. Contar con personal sustantivo, directivo, administrativo y auxiliar debida
 
 VIII. Las demás que otras leyes y reglamentos establezcan.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 34 Septies.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 Las Funciones de la Fiscalía Especializada en Materia de Combate a la Corrupción, serán las siguientes:
 
@@ -780,9 +780,9 @@ VII. Las demás que otras leyes y reglamentos establezcan.
 
 #### Capítulo I · Disposiciones Generales
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 35.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 De conformidad con lo previsto en el artículo 21 de la Constitución Federal, son órganos auxiliares del Ministerio Público en el ejercicio de su función investigadora, la Agencia de Investigación Criminal y los servicios periciales.
 
@@ -794,9 +794,9 @@ El Ministerio Público ordenará la actividad de los auxiliares en lo que corres
 
 Los órganos y autoridades auxiliares del Ministerio Público están obligados a cumplir con las órdenes o peticiones que éste les realice, a informarle de forma inmediata de los asuntos en que intervengan con ese carácter y a proporcionarle, sin dilación, la información que les requiera.
 
-*REFORMADO, 28 DE MAYO DE 2019*
-
 ###### Artículo 37.
+
+*REFORMADO, 28 DE MAYO DE 2019*
 
 Para el desempeño de su función el Ministerio Público contará con Agentes del Ministerio Público Auxiliares de adscripción directa, los cuales tendrán, entre otras, las siguientes atribuciones:
 
@@ -814,19 +814,19 @@ V. Trabajar de manera auxiliar con la Agencia de Investigación Criminal y Perit
 
 VI. Las demás que ordene el reglamento interior de la presente ley.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 #### Capítulo II · De la Agencia de Investigación Criminal
 
 *FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 ###### Artículo 38.
 
-La Agencia de Investigación Criminal es la institución policial cuya función principal es auxiliar al Ministerio Público en el ejercicio de sus funciones de investigación y persecución de los delitos. Adicionalmente, y en los términos previstos en el artículo 21 de la Constitución Federal, la Agencia de Investigación Criminal se coordinará con las demás instituciones policiales para cumplir los objetivos de la seguridad pública.
-
 *FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
+La Agencia de Investigación Criminal es la institución policial cuya función principal es auxiliar al Ministerio Público en el ejercicio de sus funciones de investigación y persecución de los delitos. Adicionalmente, y en los términos previstos en el artículo 21 de la Constitución Federal, la Agencia de Investigación Criminal se coordinará con las demás instituciones policiales para cumplir los objetivos de la seguridad pública.
+
 ###### Artículo 39.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Para ingresar como elemento de la Agencia de Investigación Criminal se requiere:
 
@@ -848,15 +848,15 @@ VIII. No hacer uso de sustancias psicotrópicas, estupefacientes u otras que pro
 
 IX. Cumplir satisfactoriamente los demás requisitos y procedimientos de ingreso y formación a que se refiere esta ley y demás disposiciones aplicables.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 40.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Previo al ingreso como elemento de la Agencia de Investigación Criminal se realizará la consulta del aspirante en los Registros del Sistema Nacional de Seguridad Pública y, en su caso, en el Sistema Estatal de Información sobre Seguridad Pública.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 41.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Para permanecer como elemento de la Agencia de Investigación Criminal se requiere:
 
@@ -878,9 +878,9 @@ VIII. No superar la edad máxima de retiro que establezcan las disposiciones apl
 
 IX. Cumplir con los demás requisitos de permanencia que establezcan las disposiciones aplicables.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 42.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Son atribuciones de la Agencia de Investigación Criminal:
 
@@ -902,9 +902,9 @@ VI. Coadyuvar en coordinación y auxilio de las policías preventivas, las accio
 
 VII. Las demás que le confieran las disposiciones aplicables.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 43.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Los elementos de la Agencia de Investigación Criminal tendrán las siguientes obligaciones:
 
@@ -944,9 +944,9 @@ e) Asegurar que puedan llevar a cabo la identificación del imputado sin ningún
 
 XIII. Las demás que le confieran las disposiciones aplicables.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 44.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Las relaciones jerárquicas en la Agencia de Investigación Criminal, su estructura normativa y operativa, su organización territorial, suplencias y las demás atribuciones de mando, dirección, disciplina y en general otros componentes de su régimen interno, serán determinados en las disposiciones reglamentarias que al efecto se emitan, las cuales deberán ser acordes al Modelo Nacional previsto en la Ley General del Sistema Nacional de Seguridad Pública, la Ley del Sistema Estatal de Seguridad Pública, esta ley y su reglamento interior.
 
@@ -954,9 +954,9 @@ Cuando algún elemento perteneciente a una corporación policial distinta a la A
 
 #### Capítulo III · De los Servicios Periciales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
 
 Los servicios periciales que se brinden en auxilio de la función investigadora del Ministerio Público estarán a cargo la Dirección General de Servicios Periciales.
 
@@ -982,9 +982,9 @@ Los Peritos designados conforme a este precepto no formarán parte del servicio 
 
 Para la rendición de los dictámenes periciales podrán considerarse todas las especialidades que resulten necesarias a efecto de cumplir con el objeto de la investigación, siempre y cuando estos se ajusten a los lineamientos o normas técnicas o científicas que resulten aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
 
 La Dirección General de Servicios Periciales, a través de los servicios periciales, ejercerá las siguientes funciones:
 
@@ -1014,15 +1014,15 @@ X. Promover la cooperación en la materia con las Fiscalías Generales o Procura
 
 #### Capítulo I · Disposiciones Generales
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 51.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Sólo se considerarán integrantes del servicio de carrera los Agentes del Ministerio Público, elementos de la Agencia de Investigación Criminal y Peritos que hayan ingresado al servicio en términos de los artículos 25, 40 y 46 respectivamente.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 52.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 El Servicio de Carrera de Procuración de Justicia para los Agentes del Ministerio Público, elementos de la Agencia de Investigación Criminal y Peritos, se sujetará enunciativamente a las siguientes bases:
 
@@ -1058,9 +1058,9 @@ IX. Contendrá las normas para el registro y el reconocimiento de los certificad
 
 X. Incluirá las normas para el registro de las incidencias del personal.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 53.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Para los integrantes de la Agencia de Investigación Criminal, el servicio de carrera comprenderá, además, el grado policial, la antigüedad, las insignias, condecoraciones, estímulos y reconocimientos obtenidos, el resultado de los procesos de promoción, así como el registro de las correcciones disciplinarias y sanciones que, en su caso, se hayan acumulado; se regirá por lo siguiente:
 
@@ -1074,9 +1074,9 @@ IV. Las sanciones que, en su caso, se llegaren a aplicar, se determinarán media
 
 La carrera policial es independiente de los nombramientos para desempeñar cargos administrativos o de dirección que el elemento llegue a desempeñar dentro de la corporación. En ningún caso los derechos adquiridos en la carrera policial implicarán inamovilidad en cargo o sede alguna.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 54.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Para los Agentes del Ministerio Público, elementos de la Agencia de Investigación Criminal y Peritos el servicio de carrera tendrá como objetivos:
 
@@ -1090,9 +1090,9 @@ IV. Instrumentar e impulsar la capacitación y profesionalización permanente de
 
 V. Los demás previstos en la Ley General del Sistema Nacional de Seguridad Pública y la Ley del Sistema Estatal de Seguridad Pública.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 54 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2019*
 
 El Servicio de Carrera en Procuración de Justicia, deberá permitir al personal desempeñar cargos de dirección dentro de la Fiscalía General, lo cual por ningún supuesto afectará su categoría o grado, por lo que una vez concluido el encargo, deberá ser reintegrado a su última adscripción; la vacante que se genere durante el desempeño del cargo, deberá permanecer con ese carácter hasta la reintegración del personal promovido. En ningún caso los derechos adquiridos en el Servicio de Carrera implicarán inamovilidad en cargo o sede alguna.
 
@@ -1164,9 +1164,9 @@ El Instituto de Capacitación Especializada en Procuración de Justicia, es un �
 
 El Instituto estará a cargo de un Director, el cual será designado y removido libremente por el Fiscal General.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 58.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 El Instituto tendrá por objeto la formación y profesionalización de servidores públicos de las áreas de procuración de justicia, la formación de investigadores, profesores, especialistas y técnicos en las diversas áreas relacionadas, así como la realización de investigaciones sobre problemas en el Estado relacionadas con estas áreas, y la respectiva información y difusión de los resultados obtenidos.
 
@@ -1260,9 +1260,9 @@ Los servidores públicos serán citados a la práctica de los exámenes respecti
 
 El personal administrativo de base comisionado o asignado a las áreas del ministerio público, pericial o de policía, deberán ser citados a la práctica de los exámenes de control y confianza, en caso de no acreditarlos o no presentarse sin mediar causa justificada habrá lugar a decretar la rescisión del nombramiento.
 
-*REFORMADO, P.O. 28 DE MAYO 2019*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 28 DE MAYO 2019*
 
 El Fiscal General y los órganos, podrán requerir que los servidores públicos se presenten a la práctica de evaluaciones de control de confianza, independientemente de la vigencia de su certificado. En caso de no presentarse sin mediar causa justificada, se les tendrá por no aptos y, en consecuencia, se decretará la cesación en el servicio.
 
@@ -1362,9 +1362,9 @@ XIX. Las demás que deriven de la presente ley y las disposiciones aplicables.
 
 Se considerarán como incumplimiento grave de obligaciones las previstas en las fracciones IV, VI, XII, XVI y XVII.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 73.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 Los elementos de la Agencia de Investigación Criminal, además de las obligaciones señaladas en el artículo anterior, tendrán las siguientes:
 
@@ -1570,9 +1570,9 @@ La amonestación es el acto mediante el cual se le llama la atención al servido
 
 La amonestación podrá ser pública o privada dependiendo de las circunstancias específicas de la falta y, en ambos casos, se comunicará por escrito al infractor, archivándose una copia de la misma en su expediente personal.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2019*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2019*
 
 La sanción económica que se podrá imponer al infractor será de entre diez hasta cien días de la UMA. La imposición de esta sanción no será obstáculo para que el servidor público desempeñe sus funciones ordinariamente.
 
@@ -1610,9 +1610,9 @@ III. Retención en el servicio.
 
 Los correctivos disciplinarios previstos en las fracciones II y III únicamente se podrán imponer a los elementos de la Agencia de Investigación Criminal.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 89.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 El arresto consiste en la internación del elemento de Agencia de Investigación en el lugar destinado para tales efectos, el cual deberá ser distinto al que corresponda a los imputados, con pleno respeto a sus derechos humanos.
 
@@ -1632,9 +1632,9 @@ El procedimiento para la imposición de sanciones se iniciará de oficio, por de
 
 Las quejas o denuncias que se formulen, deberán estar apoyadas en pruebas documentales o elementos probatorios suficientes para presumir la responsabilidad del servidor público denunciado.
 
-*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
-
 ###### Artículo 93.
+
+*FE DE ERRATAS, P.O. 28 DE JUNIO DE 2019*
 
 El Órgano Interno de Control será competente para iniciar de oficio, por queja, denuncia o solicitud, el procedimiento sancionador en contra de los servidores públicos de la Fiscalía General, excepto contra los elementos de la Agencia de Investigación Criminal; para el caso de estos últimos el ente encargado de sustanciar el procedimiento sancionador, será el Consejo Técnico de Carrera Policial.
 
@@ -1684,17 +1684,17 @@ VIII. Al concluir la audiencia o dentro de los cinco días hábiles siguientes s
 
 IX. La resolución que recaiga al procedimiento en cita, se notificará al servidor público cualquiera que sea el resultado de ésta, se archivará en su expediente personal una copia de la misma y se dará vista al área correspondiente para los efectos de su registro y trámite.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ### Título Octavo · Del Órgano Interno de Control
 
 *ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 #### Capítulo Único · De su estructura y funcionamiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 ###### Artículo 97.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2019*
 
 La Fiscalía General contará con un Órgano Interno de Control a cargo de promover, evaluar y fortalecer el buen funcionamiento del control interno, así como la investigación, substanciación y calificación de las faltas administrativas de su competencia.
 
@@ -1728,9 +1728,9 @@ El Órgano Interno de Control contará con los recursos presupuestales necesario
 
 Será un Órgano de la Fiscalía General y mantendrá la coordinación técnica para el cumplimiento de sus funciones con el Sistema Local Anticorrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 98.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Además de las atribuciones señaladas con anterioridad, el Órgano Interno de Control será competente para:
 
@@ -1740,9 +1740,9 @@ II. Revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públ
 
 III. Presentar denuncias por hechos que las leyes señalen como delitos de corrupción ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 99.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Para prevenir la comisión de faltas administrativas y hechos de corrupción, el Órgano Interno de Control, realizará las siguientes acciones:
 
@@ -1768,21 +1768,21 @@ VI. Recibir y resguardar las declaraciones patrimoniales que deban presentar los
 
 VII. Las demás que establezcan las leyes de la materia y los lineamientos emitidos por el Sistema Local Anticorrupción.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 100.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 El Órgano Interno de Control deberá valorar las recomendaciones que haga el Comité Coordinador del Sistema Local Anticorrupción a las autoridades, con el objeto de adoptar las medidas necesarias para el fortalecimiento institucional en su desempeño y control interno y con ello la prevención de faltas administrativas y hechos de corrupción. Asimismo, deberá informar a dicho Comité de la atención que se dé a éstas y, en su caso, sus avances y resultados.
 
-*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
-
 ###### Artículo 101.
+
+*ADICIONADO, P.O. 11 DE FEBRERO DE 2017*
 
 Los servidores públicos adscritos al Órgano Interno de Control y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO 2019*
-
 ###### Artículo 102.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO 2019*
 
 Las demás áreas sustantivas y administrativas y los servidores públicos de la Fiscalía General estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones legales.
 
@@ -1794,9 +1794,9 @@ El Órgano Interno de Control, además de imponer la sanción respectiva, requer
 
 Durante el desahogo de los procedimientos administrativos tendientes, en su caso, al fincamiento de responsabilidades, los servidores públicos tendrán asegurado el ejercicio de los derechos fundamentales establecidos en la Constitución Federal y la Local, y podrán interponer los recursos legales que señale la ley de la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO 2019*
-
 ###### Artículo 103.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO 2019*
 
 Los delitos en que incurran los servidores públicos del Órgano Interno de Control incluyendo a su titular serán investigados y perseguidos por el Fiscal General o por el servidor público en quien se delegue la facultad.
 

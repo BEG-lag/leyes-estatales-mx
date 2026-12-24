@@ -604,9 +604,9 @@ XXV. Revisar, evaluar y dictaminar la viabilidad de la constitución de urbaniza
 
 XXVI. Las demás que le confiera la persona titular del Poder Ejecutivo o le atribuyan otras disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 104 ALCANCE XIII, DE FECHA MARTES 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 28.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 104 ALCANCE XIII, DE FECHA MARTES 30 DE DICIEMBRE DE 2025*
 
 La Secretaría de Seguridad Pública, es el órgano encargado de la coordinación global del Sistema Estatal de Seguridad Pública, le corresponde la conducción y el ejercicio de las funciones y servicios de seguridad pública, así como las que determine el Sistema de Justicia Penal. Asimismo, tendrá a su cargo el diseño, la implementación y la evaluación de la Política Estatal para la Prevención y Combate a la Extorsión, conforme a la Ley del Sistema de Seguridad Pública del Estado Libre y Soberano de Guerrero y a la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la Fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos. Para el cumplimiento de estas funciones, ejercerá las atribuciones siguientes:
 

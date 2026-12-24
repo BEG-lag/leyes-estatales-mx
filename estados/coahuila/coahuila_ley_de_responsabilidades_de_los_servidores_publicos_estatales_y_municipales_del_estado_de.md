@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 ### TITULO PRIMERO
 
-*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
-
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
+
+*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
 ###### ARTICULO 1o.
 
@@ -46,9 +46,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO PRIMERO · SUJETOS, CAUSAS DE JUICIO POLITICO Y SANCIONES
 
-*REFORMADO, P.O. 23 DE OCTUBRE DE 2009*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 23 DE OCTUBRE DE 2009*
 
 Podrán ser sujetos de juicio político los Diputados del Congreso del Estado; el Auditor Superior del Estado; el Gobernador del Estado; los Secretarios del ramo; los subsecretarios; el Fiscal General del Estado; los Fiscales Especializados; los directores generales o su equivalente en las entidades y los directores de las dependencias del Poder Ejecutivo y de la Fiscalía General del Estado; los Magistrados del Tribunal Superior de Justicia; del Tribunal Electoral; del Tribunal de lo Contencioso-Administrativo; del Tribunal de Conciliación y Arbitraje; de los Tribunales Distritales; los Jueces de Primera Instancia; los presidentes, regidores y síndicos de los Ayuntamientos del Estado; los integrantes de los Concejos Municipales; los directores generales o sus equivalentes de las entidades paraestatales y paramunicipales; así como los titulares e integrantes de los consejos y asambleas generales de los organismos públicos autónomos, cualquiera que sea su denominación.
 
@@ -94,9 +94,9 @@ El juicio político sólo podrá iniciarse durante el tiempo en que el servidor 
 
 Las sanciones respectivas se aplicarán en un plazo no mayor de un año a partir de iniciado el procedimiento.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2007*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2007*
 
 Corresponde al Congreso del Estado, instruir el procedimiento relativo al juicio político en los términos de su Ley Orgánica y la presente Ley.
 
@@ -214,9 +214,9 @@ Conocida que sea la sentencia emitida por la Cámara de Senadores, el Congreso m
 
 Si la remisión del expediente a que se refiere el primer párrafo de este artículo, tuviere lugar una vez concluido el período ordinario de sesiones del Congreso, la Diputación Permanente convocará a un período extraordinario, para que sea el Congreso en pleno, quien acuerde lo procedente.
 
-*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
-
 #### CAPITULO TERCERO
+
+*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
 *DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
@@ -288,51 +288,51 @@ DE LA DECLARACION DE PROCEDENCIA EN MATERIA DE RESPONSABILIDAD PENAL
 
 #### CAPITULO CUARTO · DISPOSICIONES COMUNES PARA LOS CAPITULOS SEGUNDO Y TERCERO
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
 
 Las partes que intervengan en los procedimientos de juicio político podrán solicitar de las oficinas o autoridades correspondientes, las copias certificadas de documentos que pretendan ofrecer como prueba ante la Comisión Instructora o ante el Congreso.
 
 Las autoridades estarán obligadas a expedir dichas copias certificadas sin demora, y si no lo hicieren, la Comisión Instructora o el Congreso del Estado, a petición del interesado, señalará a la autoridad omisa un plazo razonable para que las expida bajo apercibimiento de imponerle una multa de diez a cien veces el valor diario de la unidad de medida y actualización, sanción que se hará efectiva si la autoridad no la expidiere. Si resultare falso que el interesado hubiere solicitado las constancias, la multa se hará efectiva en su contra.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2007*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2007*
 
 Las declaraciones o resoluciones aprobadas por el Congreso con apego a esta Ley, se comunicarán al propio Servidor Público, al Titular de la Dependencia donde éste preste sus servicios, al Ayuntamiento Municipal respectivo, al Secretario de Finanzas, para su conocimiento y efectos legales, y al Secretario de Gobierno, para su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
 
 La Comisión Instructora de Juicio Político podrá disponer las medidas de apercibimiento que fueren procedentes mediante acuerdo de la mayoría de sus miembros.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
 
 En ningún caso, podrá dispensarse un trámite de los establecidos para el procedimiento de juicio político.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
-
 ###### ARTICULO 49.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
 
 Los plazos a que se refieren los procedimientos de juicio político se entienden comprendidos dentro del período ordinario de sesiones del Congreso del Estado, o bien dentro del siguiente extraordinario a que se convoque.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
-
 ###### ARTICULO 50.
 
-En todas las cuestiones relativas a los procedimientos de juicio político no previstas en esta Ley, así como en la apreciación de las pruebas, se observarán las disposiciones del Código Procesal Civil vigente en el Estado.
+*REFORMADO, P.O. 11 DE AGOSTO DE 2017*
 
-*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
+En todas las cuestiones relativas a los procedimientos de juicio político no previstas en esta Ley, así como en la apreciación de las pruebas, se observarán las disposiciones del Código Procesal Civil vigente en el Estado.
 
 ### TITULO TERCERO · RESPONSABILIDADES ADMINISTRATIVAS
 
 *DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
 #### CAPITULO I · SUJETOS Y OBLIGACIONES DEL SERVIDOR PUBLICO
+
+*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
 ###### ARTICULO 51.
 
@@ -434,9 +434,9 @@ En todas las cuestiones relativas a los procedimientos de juicio político no pr
 
 ### TITULO CUARTO
 
-*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
-
 #### CAPITULO UNICO · DEL REGISTRO PATRIMONIAL DE LOS SERVIDORES PUBLICOS
+
+*DEROGADO, P.O. 11 DE AGOSTO DE 2017*
 
 ###### ARTÍCULO 74.
 

@@ -2384,9 +2384,9 @@ El Presidente, quien lo será también del Consejo Consultivo, será elegido en 
 
 El Presidente de la Comisión para la Defensa de los Derechos Humanos del Estado de Nayarit presentará anualmente al Congreso un informe de actividades. Al efecto comparecerá, ante la Cámara en los términos que disponga la ley.
 
-*REFORMADA SU NUMERACION, P.O. 17 DE MAYO DE 2004*
-
 #### CAPITULO IV · DE LAS DEFENSORÍAS DE OFICIO
+
+*REFORMADA SU NUMERACION, P.O. 17 DE MAYO DE 2004*
 
 ###### Artículo 102.
 
@@ -2414,9 +2414,9 @@ El Tribunal de Justicia Administrativa tendrá a su cargo dirimir las controvers
 
 Asimismo, será el órgano competente para imponer, en los términos que disponga la ley, las sanciones a los servidores públicos locales y municipales por responsabilidad administrativa grave, y a los particulares que incurran en actos vinculados con faltas administrativas graves; así como fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos locales o municipales.
 
-(REFORMADO PRIMER PÁRRAFO, P. O.1 DE DICIEMBRE DE 2022) NOTA DE EDITOR: PARA EFECTOS DE LA NUEVA INTEGRACIÓN DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, COBRARÁ VIGENCIA UNA VEZ QUE POR CUALQUIER CAUSA SE GENEREN AUSENCIAS O VACANTES DEFINITIVAS EN MAGISTRATURAS NUMERARIAS, ASÍ COMO UNA VEZ REALIZADOS LOS AJUSTES Y REFORMAS INDISPENSABLES EN LA LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, CONFORME A LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA PRESENTE ENMIENDA.
-
 ###### Artículo 104.
+
+(REFORMADO PRIMER PÁRRAFO, P. O.1 DE DICIEMBRE DE 2022) NOTA DE EDITOR: PARA EFECTOS DE LA NUEVA INTEGRACIÓN DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, COBRARÁ VIGENCIA UNA VEZ QUE POR CUALQUIER CAUSA SE GENEREN AUSENCIAS O VACANTES DEFINITIVAS EN MAGISTRATURAS NUMERARIAS, ASÍ COMO UNA VEZ REALIZADOS LOS AJUSTES Y REFORMAS INDISPENSABLES EN LA LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, CONFORME A LO DISPUESTO EN EL ARTÍCULO QUINTO TRANSITORIO DE LA PRESENTE ENMIENDA.
 
 El Tribunal de Justicia Administrativa se compondrá por cinco Magistradas o Magistrados Numerarios y funcionará en Pleno y en Salas. La Ley determinará el funcionamiento en Salas atendiendo a las necesidades del servicio. El Pleno estará facultado para expedir acuerdos generales, a fin de lograr una adecuada distribución entre Salas de los asuntos que le competa conocer al Tribunal, así como para lograr una mejor operatividad y el mejor despacho de los asuntos. Dichos acuerdos surtirán efectos después de publicados.
 
@@ -2768,9 +2768,9 @@ Todo servidor público que tuviere manejo de caudales del Estado, caucionará en
 
 El año fiscal queda comprendido del primero de enero al 31 de diciembre, inclusive.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2000*
-
 #### CAPITULO SEGUNDO · DE LA FISCALIZACIÓN SUPERIOR DEL ESTADO
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2000*
 
 ###### Artículo 121.
 

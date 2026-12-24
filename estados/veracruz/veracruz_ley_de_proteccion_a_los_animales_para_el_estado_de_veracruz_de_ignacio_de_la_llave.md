@@ -45,9 +45,9 @@ Quedan excluidos de la aplicación de la presente Ley, los espectáculos de taur
 
 Las autoridades del Estado deben auxiliar a las federales en la aplicación de las medidas necesarias para la regulación del comercio de animales silvestres, sus productos o subproductos, así como para evitar la posesión y exhibición ilegal de éstos, mediante la celebración de convenios o acuerdos de coordinación, conforme a la ley en la materia.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Están prohibidas la caza y captura de cualquier especie de fauna silvestre en el Estado, las peleas de animales y los circos con animales, así como los actos a que se refiere el artículo 28 de esta Ley.
 
@@ -67,9 +67,9 @@ IV. La extirpación de uñas y dientes.
 
 Sólo se permitirán las intervenciones con anestesia que tengan un fin médico o para impedir la reproducción.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 4.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -249,9 +249,9 @@ XIII. Implementar y administrar el registro de laboratorios, instituciones cient
 
 XIV. Las demás que esta Ley y otros ordenamientos aplicables le confieran.
 
-*ADICIONADO, G.O. 21 DE JULIO DE 2014*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, G.O. 21 DE JULIO DE 2014*
 
 Corresponde a la Procuraduría el ejercicio de las siguientes atribuciones:
 
@@ -261,9 +261,9 @@ II. Atender y recibir denuncias por actos, hechos u omisiones que pudieran const
 
 III. Las demás que esta Ley, su Reglamento y otros ordenamientos jurídicos aplicables le confieran.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Corresponde a la Secretaría de Salud el ejercicio de las atribuciones siguientes:
 
@@ -291,15 +291,15 @@ X. Establecer protocolos de atención psicológica a personas que maltraten anim
 
 XI. Las demás que esta ley y otros ordenamientos aplicables le confieran.
 
-*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 10 bis.
+
+*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Corresponde a la Secretaria de Educación: el desarrollo de programas de educación formal y capacitación en materia de protección y trato digno y respetuoso a los animales, en las instituciones de educación básica, media superior y superior del Estado, en coordinación con la Secretaría y autoridades competentes y, en su caso, de las asociaciones protectoras de animales y organizaciones no gubernamentales legalmente constituidas, así como el desarrollo de programas de educación formal e informal con los sectores gubernamentales, social, privado y académico.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Corresponde a la Secretaría de Seguridad Pública:
 
@@ -315,9 +315,9 @@ II. Brindar capacitación al personal y a los elementos de seguridad en materia 
 
 III. Auxiliar de manera inmediata al Ministerio Público y a las autoridades administrativas competentes en la ejecución de medidas de seguridad, aseguramientos precautorios y rescates, cuando exista riesgo grave o inminente para la vida, la integridad o el bienestar de uno o varios animales, así como apoyar a los centros de salud animal y a las asociaciones protectoras en la recepción, traslado, resguardo y cuidado de los animales rescatados.
 
-*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 11 bis.
+
+*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -327,9 +327,9 @@ II. Capacitar a su personal para la recepción y atención de denuncias por malt
 
 III. Contar con peritos especializados en el tema.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
 
 La brigada de vigilancia y bienestar animal tendrá las siguientes funciones, de conformidad con el Reglamento de la presente Ley:
 
@@ -381,9 +381,9 @@ IV. Las limitaciones razonables del tiempo e intensidad de trabajo que realizan 
 
 Las autoridades competentes para la aplicación de la presente Ley promoverán la capacitación y actualización del personal a su cargo en el manejo de animales, así como de quienes participen en actividades de verificación y vigilancia, a través de cursos, talleres, reuniones, publicaciones y demás proyectos y acciones que contribuyan a mejorar sus servicios.
 
-*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 15.
+
+*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
 
 Los ayuntamientos, en coordinación con la Secretaría, ejercerán las atribuciones siguientes:
 
@@ -419,9 +419,9 @@ XI. No destinarán para uso comercial ni de vivienda aquellos predios que result
 
 XII. Las demás que esta Ley y otros ordenamientos aplicables les confieran.
 
-*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 15 bis.
+
+*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Los ayuntamientos, en coordinación con la Secretaría de Salud, ejercerán las atribuciones siguientes:
 
@@ -433,9 +433,9 @@ II. Proporcionar la placa o collar plástico y el certificado oficial de vacunac
 
 III. Destinar un presupuesto anual para cubrir las necesidades de operación de los centros de salud animal.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE NOVIEMBRE DE 2016*
 
 Los centros de salud animal tendrán a su cargo:
 
@@ -449,9 +449,9 @@ III. Prestar los servicios de consulta veterinaria, captura y observación de an
 
 IV. Contar con personal capacitado las 24 horas del día para atención a la ciudadanía y a animales en riesgo.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 10 DE NOVIEMBRE DE 2016*
 
 Los centros de salud animal deberán contar con la infraestructura necesaria para brindar a los animales que resguarden una estancia digna, segura y saludable, por lo que deberán:
 
@@ -489,17 +489,17 @@ X. Contar con vehículos adecuados para el manejo de animales enfermos o reporta
 
 XI. Capacitar al personal en el manejo de animales.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 A los centros de salud animal les está prohibido hacer redadas de animales, teniendo sólo facultades para recoger animales que han sido reportados como agresores a fin de descartar posible contagio de rabia, así como el rescate de animales enfermos o atropellados, para ser entregados a una asociación protectora de animales o albergues que cuenten con los recursos suficientes para aceptarlos o, en su caso, rehabilitarlos y entregarlos en adopción.
 
 #### CAPÍTULO III · De los Consejos Ciudadanos para la Atención y Bienestar de los Animales
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Los particulares, las asociaciones protectoras de animales legalmente constituidas y los profesionales de la medicina veterinaria y zootecnia capacitados, titulados y con cédula profesional podrán colaborar en los programas correspondientes, para alcanzar los fines que persigue esta Ley.
 
@@ -515,9 +515,9 @@ La Secretaría y los municipios podrán celebrar convenios de colaboración con 
 
 El Reglamento establecerá los requisitos y las condiciones para la celebración de estos convenios, así como para su rescisión.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 La Secretaría de Salud autorizará la presencia como observadores de hasta dos representantes de las asociaciones protectoras de animales legalmente constituidas y registradas que así lo soliciten, al efectuar visitas de verificación o cuando se realicen actos de sacrificio humanitario de animales para abasto en las instalaciones públicas destinadas a dicho fin, podrán también participar como observadores en cualquier actividad que implique la utilización de animales, previa solicitud a la instancia correspondiente.
 
@@ -703,15 +703,15 @@ El propietario de cualquier animal, cuando sea posible según la especie, está 
 
 Toda persona que no pueda hacerse cargo de su animal podrá buscarle alojamiento y cuidado, pero bajo ninguna circunstancia podrá abandonarlo.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Los animales de compañía únicamente podrán ser vendidos por criadores certificados por la autoridad correspondiente en las tiendas legalmente establecidas, a cuyo efecto deberán ser esterilizados, vacunados y desparasitados, quedando estrictamente prohibida la venta de animales de compañía en vía pública, así como en criaderos domésticos.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 33.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Toda persona propietaria, poseedora o encargada de un perro está obligada a colocarle una correa al transitar con él en la vía pública. Queda prohibido que los perros con dueño deambulen libremente por la vía pública. Otros animales de compañía deberán transitar sujetados o transportados apropiadamente de acuerdo a su especie. Los propietarios de cualquier animal tienen la responsabilidad de los daños y perjuicios que éste ocasione a terceros. Los propietarios de perros están obligados a recoger las heces de éstos cuando transitan por la vía pública.
 
@@ -731,9 +731,9 @@ Toda persona física o moral que se dedique a la cría, venta o adiestramiento d
 
 La propiedad o posesión de cualquier animal obliga al propietario o poseedor a inmunizarlo contra enfermedades de riesgo zoonótico o epizoótico propias de la especie. Asimismo, deberá tomar las medidas necesarias con el fin de no causar molestias a sus vecinos por ruido y malos olores.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Toda persona física o moral que se dedique al adiestramiento de perros de seguridad y a la prestación de servicios de seguridad que manejen animales deberá contar con un certificado expedido por la Secretaría de Seguridad Pública, en los términos establecidos en el Reglamento y las técnicas empleadas no implicarán maltrato, golpes o castigos.
 
@@ -787,9 +787,9 @@ Ningún animal destinado al tiro o carga podrá ser golpeado, fustigado o espole
 
 Las hembras, en el período próximo al parto, entendiéndose por éste el último tercio de la gestación, no deberán ser forzadas a trabajos rudos ni cargadas con peso excesivo.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 48.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Para el otorgamiento de autorizaciones para el mantenimiento de animales de compañía, silvestres y el funcionamiento de establecimientos comerciales, ferias, exposiciones, espectáculos públicos, centros de enseñanza y de investigación y cualquier otro establecimiento donde se manejen animales, los solicitantes deberán contar con un programa de bienestar animal, de conformidad con lo establecido en el Reglamento, además de los requisitos establecidos en las leyes correspondientes, debiendo ser objeto de regulación específica en el Reglamento.
 
@@ -805,15 +805,15 @@ Para la celebración de espectáculos públicos fijos con mamíferos marinos, la
 
 En toda exhibición o espectáculo público o privado, filmación de películas, programas televisivos, anuncios publicitarios y durante la elaboración de cualquier material visual o auditivo, en el que participen animales vivos, debe garantizarse su trato digno y respetuoso durante todo el tiempo de su utilización, así como en su traslado y en los tiempos de espera, permitiendo la presencia de las autoridades competentes y de un representante de alguna asociación protectora de animales legalmente constituida y registrada previa solicitud y autorización, como observador de las actividades que se realicen, así como la presencia del personal capacitado para su cuidado y atención.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 50.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Las instalaciones deportivas para animales, centros para la práctica de la equitación y pensiones para animales deberán ser adecuadas, deben contar con personal capacitado, un programa de bienestar animal conforme a las características propias de cada especie, y serán objeto de regulación específica en el Reglamento.
 
-*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 51.
+
+*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
 
 Los refugios, asilos y albergues para animales, clínicas veterinarias, centros de control animal, instituciones de educación superior e investigación científica, laboratorios, escuelas de adiestramiento y demás instalaciones creadas para alojar temporal o permanentemente a los animales deben contar con personal capacitado, condiciones adecuadas, un programa de bienestar animal y serán objeto de regulación específica en el Reglamento.
 
@@ -875,9 +875,9 @@ XVIII. Las operaciones de embarque y desembarque deberán hacerse utilizando los
 
 XIX. Ninguna revisión sanitaria o de policía será motivo para ocasionar sufrimiento a los animales.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 56.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 El uso de animales de laboratorio se sujetará a lo establecido en las normas oficiales mexicanas en la materia. Es obligación de todas las instituciones y establecimientos que realicen experimentación contar con un comité de bioética integrado por expertos de acuerdo a lo establecido por las normas oficiales y el Reglamento.
 
@@ -911,9 +911,9 @@ V. Se realicen en animales criados para tal fin.
 
 La Secretaría de Salud podrá supervisar las condiciones y desarrollo de las intervenciones quirúrgicas experimentales en animales.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 58.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Ningún particular puede vender, alquilar, prestar o donar animales para que se realicen experimentos en ellos. Queda prohibido capturar animales abandonados, entregarlos voluntariamente o establecer programas de entrega voluntaria de animales para experimentar con ellos. Los centros de salud animal no podrán destinar animales para que se realicen experimentos con ellos.
 
@@ -963,13 +963,13 @@ Nadie puede sacrificar a un animal en la vía pública, salvo por motivos de pel
 
 En caso de tener conocimiento de que un animal se encuentre bajo sufrimiento irreversible causado por enfermedad o lesiones, las autoridades competentes deberán enviar sin demora personal al lugar de los hechos a efecto de practicar el sacrificio humanitario, en los términos dispuestos en las normas ambientales.
 
-*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO V BIS · De los Santuarios
 
 *ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 64 bis.
+
+*ADICIONADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 Se entenderá por santuarios públicos de animales, aquellas instalaciones donde son llevados para que vivan y estén protegidos por el resto de sus vidas, sin fines de reproducción.
 
@@ -977,9 +977,9 @@ Para la operación y funcionamiento de los santuarios públicos de animales, se 
 
 #### CAPÍTULO VI · De las Denuncias
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 19 DE OCTUBRE DE 2026*
 
 Cualquier persona podrá denunciar ante la Fiscalía General del Estado, la Secretaría, la Procuraduría o el ayuntamiento correspondiente todo hecho, acto u omisión que contravenga las disposiciones de esta Ley y demás ordenamientos jurídicos aplicables. La investigación y persecución de los hechos que puedan constituir delito corresponde a la Fiscalía General del Estado; la Secretaría, la Procuraduría y los ayuntamientos iniciarán, tramitarán y resolverán de oficio, en el ámbito de sus respectivas competencias y sin necesidad de denuncia previa, los procedimientos administrativos que resulten procedentes cuando tengan conocimiento, por cualquier medio, de hechos, actos u omisiones que constituyan crueldad, maltrato, abandono, desnutrición severa o cualquier otra conducta que ponga en riesgo grave la vida, la integridad o el bienestar de uno o varios animales.
 
@@ -995,9 +995,9 @@ Se procederá conforme a la Ley de Responsabilidades de los Servidores Públicos
 
 #### CAPÍTULO VII · De las Medidas de Seguridad
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 66.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE OCTUBRE DE 2026*
 
 De existir riesgo inminente para los animales debido a actos de crueldad o maltrato hacia ellos, incluidos la desnutrición severa, la deshidratación grave, el hacinamiento, el abandono o la privación de cuidados esenciales, o cuando la conducta se encuentre ejecutándose, las autoridades competentes, incluso de oficio y sin necesidad de denuncia previa, en forma fundada y motivada, podrán ordenar de inmediato alguna o algunas de las siguientes medidas de seguridad:
 
@@ -1015,9 +1015,9 @@ IV. Cualquier acción legal análoga que permita la protección a los animales.
 
 Cuando la medida de seguridad consista en aseguramiento precautorio o en rescate, los animales deberán recibir atención veterinaria inmediata y serán entregados conforme al orden de preferencia previsto en el artículo 67 de esta Ley; lo dispuesto en este artículo se entenderá sin perjuicio de las atribuciones que corresponden al Ministerio Público conforme al Código Nacional de Procedimientos Penales.
 
-*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 67.
+
+*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
 
 Las autoridades competentes asegurarán precautoriamente a los animales en términos del artículo anterior. La entrega y custodia de los animales asegurados se sujetará al siguiente orden de preferencia:
 
@@ -1075,9 +1075,9 @@ VII. Decretar la detención de los vehículos, remitiéndolos a los depósitos c
 
 La amonestación escrita, la multa y el arresto administrativo podrán ser conmutados por trabajo comunitario, a criterio de la autoridad sancionadora, en actividades de conservación de los animales.
 
-*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
-
 ###### Artículo 72.
+
+*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
 
 La violación de las disposiciones contenidas en el artículo 28, fracciones VII, VIII, XII, XV, XVI, XVII, XVIII y XIX, de esta Ley, se sancionará, en caso de infractores primarios, con amonestación y, en caso de reincidencia, atendiendo a la gravedad de la infracción y conforme a los criterios establecidos en el artículo 76 de esta Ley, con arresto administrativo hasta por treinta y seis horas o con multa de diez a doscientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de la comisión de la conducta.
 
@@ -1085,9 +1085,9 @@ La violación de las disposiciones contenidas en los artículos 3; 28, fraccione
 
 En caso de violación a lo dispuesto en el artículo 28, fracción VIII Bis, se impondrá multa de mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización vigente al momento de la comisión de la conducta, atendiendo a los criterios establecidos en el artículo 76 de esta Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 73.
+
+*REFORMADO, PRIMER PÁRRAFO; 10 DE NOVIEMBRE DE 2016*
 
 En el caso de que las infracciones hayan sido cometidas por personas que ejerzan cargos de dirección en instituciones científicas o directamente vinculadas con la explotación y cuidado de los animales víctimas de maltrato, o se trate de propietarios de vehículos exclusivamente destinados al transporte de éstos, la multa será de 150 a 400 unidades de medida y actualización.
 
@@ -1097,15 +1097,15 @@ De manera adicional a las sanciones por las infracciones señaladas en el artíc
 
 En los casos de violación a cualquier otra disposición contenida en esta Ley, que entrañe maltrato a un animal, se aplicará multa de cien a quinientas veces la Unidad de Medida y Actualización vigente; la Secretaría, de manera adicional, podrá aplicar las demás sanciones previstas en el artículo 71 de esta ley, atendiendo a la gravedad de la infracción.
 
-*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 74.
+
+*REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
 En los casos de animales víctimas de maltrato decomisados, animales sin dueño y aquellos que estando en observación por sospecha de rabia y una vez diagnosticados sanos no sean reclamados por sus dueños, la Secretaría de Salud los canalizará en su caso a santuarios públicos debidamente establecidos. En el caso de animales domésticos, serán enviados a los centros de salud animal o refugios administrados por asociaciones protectoras de animales que cuenten con los recursos suficientes, debidamente acreditadas, a fin de promover su adopción.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 75.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 En el caso de que las infracciones hayan sido cometidas por personas que ejerzan cargos de dirección en instituciones científicas o directamente vinculadas con la explotación y cuidado de los animales víctimas de maltrato, o se trate de propietarios de vehículos exclusivamente destinados al transporte de éstos, la multa será del valor diario de cinco mil a diez mil Unidades de Medida y Actualización vigente, sin perjuicio de las demás sanciones que procedan.
 

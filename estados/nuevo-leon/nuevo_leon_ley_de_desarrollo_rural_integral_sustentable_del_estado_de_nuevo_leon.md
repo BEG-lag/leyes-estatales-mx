@@ -408,9 +408,9 @@ X. Las demás que conforme a la presente Ley le correspondan.
 
 #### CAPÍTULO I · DE LA POLÍTICA ESTATAL PARA EL DESARROLLO RURAL INTEGRAL SUSTENTABLE
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Ejecutivo del Estado de Nuevo León propugnará por la creación, promoción y ejecución de una política, cuyos programas y acciones tengan como fin la contribución del campo nuevoleonés al abasto y seguridad alimentaria, y el desarrollo de las potencialidades rurales que eleven la calidad de vida de su población, asegurando el crecimiento social, económico y sustentable de la entidad, así como el pleno ejercicio de los derechos de las comunidades y las personas trabajadoras del medio rural.
 
@@ -442,9 +442,9 @@ Para agilizar y transparentar el impulso del desarrollo rural, se descentralizar
 
 #### CAPÍTULO II · DE LA PLANEACIÓN PARA EL DESARROLLO RURAL INTEGRAL SUSTENTABLE
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La planeación para el desarrollo rural tomará en cuenta las demandas y aspiraciones de los productores rurales, familias, núcleos sociales, organizaciones económicas y el ejercicio de sus derechos humanos, entre otros, como eje de la planeación del sector rural.
 
@@ -460,9 +460,9 @@ La rectoría de la planeación estatal corresponde al Ejecutivo del Estado y a l
 
 La base de la planeación del desarrollo rural, la constituye los Consejos Municipales de Desarrollo Rural, quienes participarán en la integración del plan de desarrollo rural municipal. La representación municipal presentará sus propuestas para ser incluidas en programas de desarrollo rural regional y éstos a su vez, deberán ser consideradas en el Programa Estatal de Desarrollo Rural.
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La planeación del desarrollo rural tomará en cuenta la tipología de los productores en el estado, conforme a los criterios aceptados actualmente a nivel federal y con aquellos criterios que establezca el consejo estatal, con el propósito de establecer políticas diferenciadas que atiendan prioritariamente a los habitantes en situación vulnerable y jóvenes que desean emprender proyectos agroalimentarios y de prestación de servicios en localidades rurales.
 
@@ -856,27 +856,27 @@ Los gobiernos estatal y municipales, fomentarán el uso racional de los recursos
 
 Se fomentará y fortalecerá en coadyuvancia con las autoridades competentes, la participación organizada de los productores en la planeación, operación y evaluación de programas y acciones, encaminadas a erradicar plagas y enfermedades agropecuarias, forestales y acuícolas.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ### TÍTULO IV BIS · MITIGACIÓN DEL ESTIAJE Y LA SEQUÍA
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 81 Bis.
 
-Se establecerán medidas preventivas, correctivas y de mitigación para reducir los impactos del estiaje y la sequía en el sector rural, garantizando la seguridad hídrica, la sostenibilidad ambiental y la productividad agropecuaria.
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
+Se establecerán medidas preventivas, correctivas y de mitigación para reducir los impactos del estiaje y la sequía en el sector rural, garantizando la seguridad hídrica, la sostenibilidad ambiental y la productividad agropecuaria.
 
 #### CAPÍTULO II · INSTRUMENTOS DE PLANEACIÓN
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 81 Bis 1.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 El Gobierno del Estado, a través de la Secretaría de Medio Ambiente, en coordinación con la Secretaría de Desarrollo Regional y Agropecuario y los municipios, elaborará un Programa Estatal de Prevención de Sequías, que incluya:
 
@@ -884,31 +884,31 @@ I. Diagnóstico de zonas vulnerables.
 
 II. Acciones para la recarga de acuíferos y conservación de suelos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO III · MEDIDAS DE ADAPTACIÓN Y MITIGACIÓN
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 81 Bis 2.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Secretaría de Desarrollo Regional y Agropecuario fomentará prácticas sostenibles, para la adopción de riego eficiente y cultivos resistentes a sequías.
 
 Además, realizara un análisis periódico sobre la viabilidad de las actividades rurales de alto consumo de agua en zonas con estrés hídrico.
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
-
 ###### Artículo 81 Bis 3.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 La Secretaría de Desarrollo Regional y Agropecuario, realizará campañas de concientización sobre el uso eficiente del agua en comunidades rurales, así como capacitación en técnicas de agricultura de conservación, manejo de agostaderos, pastoreo regenerativo y manejo sostenible de suelos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
-
 #### CAPÍTULO IV · MECANISMOS DE EMERGENCIA
 
-*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 07 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 81 Bis 4.
+
+*ADICIONADO, P.O. 07 DE OCTUBRE DE 2025*
 
 Cuando el Sistema Meteorológico Nacional registre una intensidad de sequía inusual por un periodo superior a seis meses consecutivos, con niveles de precipitación inferiores al 50% del promedio histórico, la Secretaría de Desarrollo Regional y Agropecuario, en coordinación con las autoridades competentes, activará los protocolos correspondientes para la distribución equitativa del agua, la implementación de subsidios temporales y el otorgamiento de apoyos a los pequeños productores agropecuarios.
 
@@ -1138,9 +1138,9 @@ Para fines de consolidar la formación rural, se crea la Comisión Estatal de Ca
 
 #### CAPÍTULO I · DEL DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 El Ejecutivo del Estado, a través de la Secretaría de Desarrollo Social y la Corporación, dará atención prioritaria, mediante acciones de política social, a las personas, comunidades y organizaciones que enfrenten menor desarrollo o capacidades diferentes y vulnerables, de conformidad con los estudios que elaboren para el efecto, la Federación y el Estado.
 

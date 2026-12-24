@@ -16,15 +16,15 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 Las disposiciones contenidas en la presente ley son de orden público e interés social, y tienen por objeto prevenir, atender, sancionar y erradicar la violencia contra las mujeres, así como establecer los principios, instrumentos y mecanismos, para garantizar su acceso a una vida libre de violencia, que favorezca su desarrollo y bienestar.
 
-*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 Las disposiciones contempladas en este ordenamiento deberán interpretarse de acuerdo a lo señalado en los principios consagrados en la Constitución Política de los Estados Unidos Mexicanos, en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, en la legislación federal y local respectiva y en los instrumentos internacionales que protegen las garantías y derechos humanos de las mujeres.
 
@@ -38,9 +38,9 @@ Todas las observaciones y medidas que se deriven de la presente Ley, garantizar�
 
 #### CAPÍTULO II · DE LAS DEFINICIONES
 
-*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -102,9 +102,9 @@ XXIV. Modalidades de violencia: los diversos ámbitos, formas o manifestaciones 
 
 #### CAPÍTULO I · PRINCIPIOS Y FINES FUNDAMENTALES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 102 ALCANCE I, 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 102 ALCANCE I, 21 DE DICIEMBRE DE 2010*
 
 Los principios fundamentales de esta Ley deberán ser adoptados en las diversas políticas públicas, que articule el Estado y los municipios, y se basarán en:
 
@@ -168,9 +168,9 @@ XVIII. Implementar estrategias de erradicación de todo tipo de estereotipo, tab
 
 #### CAPÍTULO II · RESPONSABILIDAD DEL ESTADO Y DE LOS GOBIERNOS MUNICIPALES
 
-*ARTÍCULO REFORMADO P.O. No. 95, DE FECHA MARTES 26 DE NOVIEMBRE DE 2013*
-
 ###### ARTÍCULO 8.
+
+*ARTÍCULO REFORMADO P.O. No. 95, DE FECHA MARTES 26 DE NOVIEMBRE DE 2013*
 
 Es responsabilidad del Estado, de los poderes legalmente constituidos y de los municipios, en los ámbitos de sus respectivas competencias, adoptar, por todos los medios apropiados y sin dilaciones, políticas orientadas a prevenir, sancionar y erradicar todas las formas de violencia contra la mujer; en consecuencia deberán:
 
@@ -252,9 +252,9 @@ ALCANCE II, MARTES 26 DE MAYO DE 2026)
 
 #### CAPÍTULO I · TIPOS Y MODALIDADES DE VIOLENCIA
 
-*REFORMADO, P.O. EDICIÓN No. 42 ALCANCE II, MARTES 26 DE MAYO DE 2026*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. EDICIÓN No. 42 ALCANCE II, MARTES 26 DE MAYO DE 2026*
 
 Los tipos y modalidades de violencia contra las mujeres, son:
 
@@ -370,9 +370,9 @@ IX. Violencia por acecho: aquellas conductas que se manifiestan mediante el cont
 
 X. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres.
 
-*ADICIONADO, P.O. EDICIÓN No. 43 ALCANCE V, MARTES 28 DE MAYO DE 2024*
-
 ###### ARTÍCULO 9 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 43 ALCANCE V, MARTES 28 DE MAYO DE 2024*
 
 Tratándose de violencia digital o mediática para garantizar la integridad de la víctima se ordenará a la autoridad competente las medidas de protección necesarias, ordenando vía electrónica o mediante escrito a las empresas de plataformas digitales, de medios de comunicación, redes sociales o páginas electrónicas, personas físicas o morales, la interrupción, bloqueo, destrucción, o eliminación de imágenes, audios o videos relacionados con la investigación previa satisfacción de los requisitos de Ley. En este caso se deberá identificar plenamente al proveedor de servicios en línea a cargo de la administración del sistema informático, sitio o plataforma de Internet en donde se encuentre alojado el contenido y la localización precisa del contenido en Internet, señalando el Localizador Uniforme de Recursos.
 
@@ -384,9 +384,9 @@ El Estado y los Municipios deberán, en cualquier momento, garantizar la protecc
 
 #### CAPÍTULO II · DE LA VIOLENCIA FAMILIAR
 
-*REFORMADO PRIMER PÁRRAFO P. O. No. 102 ALCANCE I, 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO PRIMER PÁRRAFO P. O. No. 102 ALCANCE I, 21 DE DICIEMBRE DE 2010*
 
 La violencia familiar es el acto abusivo de poder u omisión intencional, dirigido a dominar, someter, controlar, o agredir de manera física, verbal, psicológica, patrimonial, económica y sexual a las mujeres, dentro o fuera del domicilio familiar, cuyo Agresor tenga o haya tenido relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato o mantengan o hayan mantenido una relación de hecho.
 
@@ -582,9 +582,9 @@ El hostigamiento sexual es el ejercicio del poder, en una relación de subordina
 
 El acoso sexual es una forma de violencia en la que, si bien no existe la subordinación, hay un ejercicio abusivo de poder que conlleva a un estado de indefensión y de riesgo para la víctima.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 87 ALCANCE I, VIERNES 31 DE OCTUBRE DE 2025) D-274*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 87 ALCANCE I, VIERNES 31 DE OCTUBRE DE 2025) D-274*
 
 Para los efectos del acecho, hostigamiento y/o acoso sexual, el gobierno estatal y los gobiernos municipales, deberán:
 
@@ -952,9 +952,9 @@ La Secretaría Ejecutiva del Sistema elaborará el proyecto de reglamento para e
 
 #### CAPÍTULO II · DEL PROGRAMA INTEGRAL PARA PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES
 
-*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
 
 La formulación del programa estatal será coordinado por la Secretaria de la Mujer, dicho programa deberá ser congruente con el Programa Nacional Integral para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres, el Plan Nacional y el Plan Estatal de Desarrollo y contendrá las estrategias para que el gobierno del estado, los municipios y los ciudadanos en general, cumplan con las obligaciones señaladas en esta Ley.
 
@@ -1368,13 +1368,13 @@ I. Contar con asesores legales que puedan representar a las mujeres, ya sea en l
 
 II. Proporcionar atención psicoterapéutica, no sólo de intervención en crisis, sino tendiente a disminuir el impacto psicoemocional del delito en la víctima u ofendido, incorporando aspectos clínicos, somáticos y psicoemocionales, como la exteriorización de la culpa y la extensión del síndrome con motivo de la respuesta familiar y social al evento.
 
-*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA TERCERA · DEL CONGRESO DEL ESTADO
 
-*ADICIONADO, P.O. No. 93, DE FECHA MARTES 22 DE NOVIEMBRE DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 55 Bis.
+
+*ADICIONADO, P.O. No. 93, DE FECHA MARTES 22 DE NOVIEMBRE DE 2011*
 
 Corresponde al Congreso del Estado, por conducto de la Comisión Ordinaria de Equidad y Género:
 
@@ -1388,9 +1388,9 @@ IV. Celebrar convenios de cooperación, coordinación y concertación en la mate
 
 V. Tomar medidas y realizar las acciones necesarias en coordinación con las demás autoridades para alcanzar los objetivos de la presente ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA CUARTA · DEL TRIBUNAL SUPERIOR DE JUSTICIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 56.
 
@@ -1402,9 +1402,9 @@ II. Coadyuvar en la difusión del procedimiento Judicial en materia de Violencia
 
 III. Tomar medidas y realizar las acciones necesarias en coordinación con las demás autoridades para alcanzar los objetivos de la presente Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA QUINTA · DE LA PROCURADURÍA GENERAL DE JUSTICIA
+
+*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 57.
 
@@ -1440,9 +1440,9 @@ XI. Diseñar las políticas en materia de procuración de justicia en contra de 
 
 XII. Desarrollar campañas de difusión sobre los derechos que tienen las víctimas de delitos que atentan contra la libertad y la seguridad sexuales y de violencia intrafamiliar, así como de las agencias especializadas que atienden estos delitos; (sic)
 
-*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA SEXTA · DE LA COMISIÓN DE DEFENSA DE LOS DERECHOS HUMANOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 58.
 
@@ -1460,9 +1460,9 @@ V. Tomar medidas y realizar acciones necesarias, en coordinación con las demás
 
 VI. Solicitar al Ejecutivo del Estado, la declaratoria de Alerta de Violencia de Género, cuando la persistencia de delitos en contra de mujeres así lo demande.
 
-*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA SÉPTIMA · DE LOS MUNICIPIOS
+
+*REFORMADA SU DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 59.
 
@@ -1512,9 +1512,9 @@ XV. Brindar servicios de prevención y de atención a mujeres víctimas de
 
 cualquier tipo de violencia, protegiendo en todo momento los datos de las usuarias, sus hijas e hijos.
 
-*ADICIONADA DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
-
 ##### SECCIÓN DÉCIMA OCTAVA · DE LAS ORGANIZACIONES CIVILES
+
+*ADICIONADA DENOMINACIÓN, P.O. No. 93, MARTES 22 DE NOVIEMBRE DE 2011*
 
 ###### ARTÍCULO 60.
 

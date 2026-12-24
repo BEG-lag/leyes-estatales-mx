@@ -173,9 +173,9 @@ Los ayuntamientos podrán tomar como base las recomendaciones que emita la Comis
 
 La remuneración que perciban los servidores públicos del Estado, por concepto de viáticos, gastos de representación o cualquier otro de naturaleza similar, sólo será pagada una vez que se haya justificado plenamente la comisión y no podrán formar parte de la remuneración integrada mensual de los servidores públicos.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 22 DE AGOSTO DE 2019*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 22 DE AGOSTO DE 2019*
 
 Los sujetos de la Ley, en el ejercicio de sus presupuestos por concepto de servicios personales, deberán observar lo siguiente:
 

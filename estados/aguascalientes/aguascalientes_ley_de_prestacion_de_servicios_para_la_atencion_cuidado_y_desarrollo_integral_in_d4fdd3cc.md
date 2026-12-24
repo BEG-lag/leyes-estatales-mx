@@ -29,9 +29,9 @@ La presente Ley es de orden público, interés social y observancia general en e
 
 La aplicación de esta Ley corresponde al Poder Ejecutivo Estatal y a los Municipios por conducto de sus dependencias y entidades, así como los Poderes Legislativo y Judicial y órganos Constitucionales Autónomos, en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La interpretación y la aplicación de esta Ley corresponde al Poder Ejecutivo del Estado por conducto de la Secretaria General de Gobierno, al Instituto de Servicios de Salud del Estado, a la Secretaría de Desarrollo Social, al Sistema para el Desarrollo Integral de la Familia del Estado y al Instituto de Educación, así como a los Municipios, en el ámbito de sus respectivas competencias.
 
@@ -79,9 +79,9 @@ XII. Servicios de Atención: Medidas dirigidas a niñas y niños en los Centros 
 
 #### CAPÍTULO II · De los Sujetos de Servicios de Atención
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 8°.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las niñas y los niños tienen derecho a recibir los Servicios de Atención sin discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos y los instrumentos internacionales en la materia, en condiciones de calidad, calidez, seguridad, protección y respeto a sus derechos, identidad e individualidad con el fin de garantizar el interés superior de la niñez.
 
@@ -97,17 +97,17 @@ Con el fin de garantizar el cumplimiento de los servicios a que se refiere esta 
 
 En los casos de niñas y niños de la primera infancia, que van de los 0 a los 5 años de edad, recibirán servicios de estimulación temprana para el desarrollo integral físico y mental que les permita desarrollar al máximo sus capacidades cognoscitivas, emocionales, motrices, lingüistas y sociales.
 
-*DEROGADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 11.
+
+*DEROGADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 Se deroga.
 
 En el supuesto de que los padres, tutores o quienes tengan la responsabilidad del cuidado o crianza de la niña o niño con alguna discapacidad, por razones económicas no puedan tramitar la constancia referida en el párrafo anterior, previo estudio socioeconómico, será tramitada por los responsables del Centro de Atención ante instituciones facultadas para ello.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El ingreso de niñas y niños a los Servicios de Atención, se hará de conformidad con los requisitos previstos en el Reglamento de la Ley y en las disposiciones normativas aplicables a cada caso.
 
@@ -125,15 +125,15 @@ Cuando el Centro de Atención no tenga personal capacitado para brindar la atenc
 
 #### CAPÍTULO III · De la Política Estatal de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Para la observancia de los derechos contenidos en esta Ley, el Estado y los Municipios establecerán la Política Estatal, en materia de prestación de servicios de atención, cuidado y desarrollo integral infantil, que tendrá por objeto la coordinación de instrumentos, políticas, planes, programas y acciones interinstitucionales.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 La rectoría de los Servicios de Atención recae en el Estado, el cual tendrá la responsabilidad indeclinable de autorizar, monitorear, supervisar y evaluar el funcionamiento de dichos servicios, en términos del programa previsto en el Artículo 63 de la Ley General, el Artículo 60 de la presente Ley y demás disposiciones legales y administrativas aplicables.
 
@@ -163,9 +163,9 @@ VII. Garantizar criterios cuantitativos y cualitativos de los servicios, de conf
 
 VIII. Implementar mecanismos de participación de padres de familia y de quienes ejercen la tutela de niñas y niños, para el diseño, implementación, monitoreo y evaluación de los servicios que presten los Centros de Atención.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Para el diseño, implementación, monitoreo y evaluación de la Política Estatal a que se refiere el presente Capítulo, en la aplicación e interpretación de la presente Ley, así como en la prestación de los Servicios de Atención, según corresponda, se deberán observar los siguientes principios:
 
@@ -219,9 +219,9 @@ XIV. Hacer del conocimiento de la autoridad competente, toda aquella informació
 
 XV. Las demás que les señalen esta Ley y la normatividad aplicable.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 19 A.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 El Instituto de Educación del Estado tendrá las siguientes atribuciones:
 
@@ -235,9 +235,9 @@ IV.- Participar en la capacitación del personal docente de los Centros de Atenc
 
 V.- Las demás que le otorguen esta ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 19 B.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 La Secretaría de Salud tendrá las siguientes atribuciones:
 
@@ -253,9 +253,9 @@ IV.- Llevar a cabo, en los centros de atención, actividades de educación en ma
 
 V.- Las demás que le otorguen esta ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 19 C.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 La Secretaría de Desarrollo social, tendrá las siguientes atribuciones:
 
@@ -267,9 +267,9 @@ III.- Impulsar acciones encaminadas a que los usuarios de los Centros de Atenci�
 
 IV.- Las demás que le otorguen esta Ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 19 D.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 La Unidad Estatal de Protección Civil tendrá las siguientes atribuciones:
 
@@ -283,9 +283,9 @@ IV.- Celebrar convenios de concertación con los sectores social y privado que t
 
 V.- Las demás que le otorguen esta ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 19 E.
+
+*ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes, tendrá las siguientes atribuciones:
 
@@ -451,15 +451,15 @@ En el Registro Estatal se deberá proteger y garantizar la integridad y el buen 
 
 El Registro Estatal deberá orientarse por los principios de máxima publicidad, transparencia y legalidad, cumpliendo con la normatividad en la materia.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 Cuando las autoridades competentes emitan permisos, licencias o autorizaciones a que se refiere el capítulo IX, procederán a informar al Registro Estatal dicha emisión. El Registro Estatal deberá actualizarse cada seis meses.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 Las dependencias y entidades de la Administración Pública Estatal, el Poder Legislativo, el Poder Judicial y los Órganos Constitucionales Autónomos que brinden directamente servicios para la atención, cuidado y desarrollo integral infantil, deberán inscribir el Centro de Atención en el Registro Estatal, previa revisión del cumplimiento de requisitos conforme a la modalidad y tipo que se trate y conforme a las leyes locales aplicables.
 
@@ -519,9 +519,9 @@ Para salvaguardar la integridad física de niñas y niños, empleados y de las p
 
 El programa referido en el párrafo anterior, deberá contener, por lo menos, el ámbito de competencia y responsabilidad de los Prestadores de Servicio en cada una de las modalidades, el estado en el que se encuentra el inmueble, las instalaciones, el equipo y el mobiliario utilizado para la prestación del servicio. Este programa deberá ser aprobado por las Unidades de Protección Civil Estatal o municipales, según sea el caso, y será sujeto a evaluación de manera periódica, por las instancias correspondientes.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, contra incendios, de gas, intercomunicación y especiales, de acuerdo con los reglamentos establecidos por la Federación y el Estado.
 
@@ -551,9 +551,9 @@ Las zonas de paso, patios y zonas de recreo no se podrán utilizar en ningún ca
 
 El mobiliario y materiales que se utilicen en el inmueble deben mantenerse en buenas condiciones de uso, retirándose aquellos que puedan ser susceptibles de causar daños o lesiones debido a su mal estado. Los acabados interiores de los inmuebles serán adecuados a la edad de niñas y niños.
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 El inmueble deberá, como mínimo para su funcionamiento, a fin de prevenir y/o proteger de cualquier situación de riesgo o emergencia, contar con los requerimientos establecidos en la Ley de Protección Civil para el Estado de Aguascalientes u los siguientes:
 
@@ -619,9 +619,9 @@ Los Centros de Atención podrán hacer uso de equipos o sistemas tecnológicos p
 
 #### CAPÍTULO IX · De las Autorizaciones a Centros de Atención
 
-*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 02 DE NOVIEMBRE DE 2026*
 
 El Consejo Estatal y los Municipios, en el ámbito de sus respectivas competencias, otorgarán las autorizaciones respectivas a los Centros de Atención cuando los interesados cumplan las disposiciones de esta Ley, su Reglamento y los requisitos siguientes:
 
@@ -673,9 +673,9 @@ XI. Contar con información de los recursos financieros, mobiliario, equipo, mat
 
 XII. Cumplir con los requerimientos previstos para la Modalidad y Tipo correspondiente que establezca el Reglamento de esta Ley, las disposiciones normativas y técnicas de la Ley Federal de la materia.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Las autorizaciones referidas en el Artículo anterior, tendrán una vigencia de por lo menos un año, sin perjuicio de lo dispuesto en las disposiciones legales y administrativas aplicables. Ningún Centro de Atención podrá prestar servicios sin contar con la autorización del Consejo Estatal, ni sin las autorizaciones, permisos o licencias en materia de uso de suelo, funcionamiento, ocupación, seguridad, protección civil y operaciones, seguridad estructural del inmueble y aspectos de carácter sanitario que correspondan.
 
@@ -689,15 +689,15 @@ II. Por incumplimiento de algún requisito legal; y
 
 III. Por resolución que emane del procedimiento administrativo que esta Ley establece.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Para la terminación voluntaria de la autorización, el responsable del Centro de Atención, deberá avisar con treinta días de anticipación al Consejo y al Ayuntamiento. La falta del aviso dará lugar a las sanciones administrativas señaladas en esta Ley.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 Los Centros de Atención deberán contar con un reglamento interno en el que, por lo menos, se establecerán las disposiciones respecto de las características de los servicios, el uso y mantenimiento de las instalaciones, los aspectos de seguridad, higiene y protección civil, los cuidados de la salud, los horarios de la prestación del servicio, el procedimiento de admisión de niñas y niños y para designar a las personas autorizadas para recogerlos, la tolerancia de entrada y salida, los derechos y obligaciones de los usuarios, y, en su caso, la cuota mensual y las (sic) modalidad de pago de la misma.
 
@@ -727,9 +727,9 @@ IX.- La (sic) demás que establezca el Reglamento de esta Ley.
 
 Los Centros de Atención a través de las instancias competentes, están obligados a certificar la formación, capacitación y actualización del personal que labora en ellos.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 El Estado y los Municipios, en el ámbito de sus respectivas competencias, implementarán acciones dirigidas a certificar y capacitar permanentemente al personal que labora en los Centros de Atención, cuya certificación deberá ser actualizada, por lo menos, cada dos años.
 
@@ -777,9 +777,9 @@ El Instituto de Servicios de Salud del Estado, llevará a cabo la vigilancia san
 
 El Instituto de Educación así como el Sistema para el Desarrollo Integral de la Familia del Estado, podrán realizar visitas de verificación o inspección en relación a los aspectos relacionados con su competencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2020*
 
 El Consejo, en coordinación con la Federación, el Gobierno Estatal y los Ayuntamientos, implementará el Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación del funcionamiento, el cual tendrá los siguientes objetivos:
 
@@ -799,9 +799,9 @@ Cuando se aplique suspensión o revocación de la autorización y cancelación d
 
 #### CAPÍTULO XII · De la Evaluación de la Política Estatal
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 La evaluación de la Política Estatal estará a cargo del Consejo. El objetivo de la evaluación será conocer el grado de cumplimiento de los principios, resultados, criterios, lineamientos y directrices a seguir por las dependencias y entidades del Ejecutivo del Estado y de los municipios, competentes en la materia, así como medir el impacto de la prestación de los servicios de atención, cuidado y desarrollo integral infantil.
 
@@ -903,9 +903,9 @@ II. Las condiciones socioeconómicas del infractor; y
 
 III. La calidad de reincidente del infractor, en tal caso.
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2020*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 29 DE JUNIO DE 2020*
 
 En caso de que las violaciones a los preceptos de esta Ley, o a los reglamentos y disposiciones que de ella emanen, sean cometidas por servidores públicos del Estado o de los Municipios, se sujetarán a los términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 

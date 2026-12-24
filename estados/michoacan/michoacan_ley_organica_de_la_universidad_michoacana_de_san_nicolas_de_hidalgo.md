@@ -151,9 +151,9 @@ B. Resolver los conflictos que surjan entre el Consejo Universitario y el Rector
 
 C. Expedir su propio reglamento.
 
-*REFORMADO PRIMER PARRAFO, P.O. 18 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 9o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 18 DE SEPTIEMBRE DE 1986*
 
 El Consejo Universitario es la autoridad máxima del Gobierno de la Universidad, salvo las atribuciones que corresponden a la Comisión de Rectoría, y estará integrado por:
 
@@ -321,9 +321,9 @@ III. Integrar e instruir, a la brevedad posible, los expedientes sobre los casos
 
 IV. Rendir dictamen al Consejo Universitario sobre los casos planteados, previa comparecencia y audiencia concedida al inculpado.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 1986*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 1986*
 
 El Rector es el representante legal de la Universidad, quien durará en su cargo 4 años y no podrá ser reelecto. Un Rector Interino si puede ser electo Rector definitivo. Quien haya sido Rector definitivo tampoco puede ser Rector Interino. Será substituido en sus faltas temporales menores de 30 días, por el Secretario de la Universidad.
 

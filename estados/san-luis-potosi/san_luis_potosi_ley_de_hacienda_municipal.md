@@ -495,11 +495,11 @@ Los municipios podrán prestar algunos de estos servicios directamente, o bien, 
 
 #### CAPITULO II · DE LOS DERECHOS EN PARTICULAR
 
+###### Artículo 56.
+
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2003*
 
 *REFORMADO, P.O. 12 DE FEBREO DE 2011*
-
-###### Artículo 56.
 
 Los servicios por los cuales los municipios podrán establecer tarifas para el cobro de derechos, son: agua potable; aseo público; panteones; rastro; planeación; tránsito y seguridad; registro civil; salubridad; estacionamientos; reparación, conservación y mantenimiento de pavimentos; publicidad y anuncios; monitoreo vehicular; nomenclatura urbana; licencias para ventas de bebidas alcohólicas de baja graduación; expedición de copias, certificaciones y constancias diversas; servicios catastrales; supervisión de alumbrado público; y ocupación de la vía pública. Asimismo, cualquier otro servicio que lleve a cabo el municipio y por el cual no esté expresamente prohibido su cobro.
 
@@ -553,15 +553,15 @@ El registro de los nacimientos será totalmente gratuito y no podrá imponerse t
 
 El servicio de salubridad es el que, en términos de la legislación respectiva, proporcionen los municipios en materia de prevención y tratamiento de enfermedades y la difusión de medidas de higiene y sanidad.
 
-*ADICIONADO, P.O. 12 DE FEBREO DE 2011*
-
 ###### Artículo 64 BIS.
+
+*ADICIONADO, P.O. 12 DE FEBREO DE 2011*
 
 El servicio de ocupación de la vía pública consiste en la expedición de licencias o permisos para el uso, explotación u ocupación de la misma, mediante la instalación de objetos e infraestructura subterránea, aérea y terrestre, ajenos a la propiedad municipal.
 
-*REFORMADO, P.O. 12 DE FEBREO DE 2011*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 12 DE FEBREO DE 2011*
 
 Los municipios podrán cobrar derechos por la expedición de licencias o permisos para el uso, explotación u ocupación de espacios subterráneos, aéreos y terrestres de la vía pública; así como para estacionamiento de vehículos ya sea en forma esporádica o cotidiana, este cobro estará sujeto a la disponibilidad y de conformidad con la normatividad de tránsito y vialidad.
 

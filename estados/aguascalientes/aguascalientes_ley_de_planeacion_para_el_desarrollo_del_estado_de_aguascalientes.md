@@ -55,9 +55,9 @@ VI. Los instrumentos de planeación, información, concertación, programación 
 
 VII. Las bases para promover y fomentar la participación activa y responsable de la sociedad, a través de Consejos Sectoriales del Gobierno del Estado, en la elaboración, ejecución y evaluación de los planes y programas a que hace referencia esta Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Titular del Poder Ejecutivo del Estado, a través de la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes, es el responsable de la conducción del desarrollo de la planeación y de su ejercicio democrático, al efecto proveerá lo necesario para instituir canales de participación en el proceso de planeación y para establecer relaciones equitativas con la federación y con los municipios del Estado.
 
@@ -249,29 +249,29 @@ XLI. Zona Metropolitana: Al conjunto de dos o más municipios donde se localiza 
 
 XLII. Consejo Aguascalientes: Al Consejo para la Planeación y Evaluación Estratégica de Largo Plazo del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 8°.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Es responsabilidad de las autoridades, instancias y organismos mencionados en esta Ley, en sus respectivos ámbitos de competencia, conducir la planeación para el desarrollo, garantizando la participación de los sectores público, social y privado, instituyendo para ello el SIPDE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
-
 ###### Artículo 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2024*
 
 Las autoridades estatales y municipales, en el ámbito de su competencia, deberán programar y conducir sus actividades con perspectiva de género y con sujeción a los objetivos y prioridades de la planeación para el desarrollo estatal, mesoregional, intrarregional y municipal.
 
 En materia de planeación del desarrollo, el Poder Ejecutivo del Estado y los Ayuntamientos, aplicarán las disposiciones de la presente Ley, en el ámbito de sus respectivas competencias.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ### TÍTULO SEGUNDO · SISTEMA INTEGRAL DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SIPDE, Sistema Integral de Planeación para el Desarrollo del Estado, es el conjunto de normas, procedimientos e instrumentos que dan un carácter institucional al proceso de planeación y evaluación para el desarrollo sustentable a corto, mediano y largo plazo del Estado de Aguascalientes, conforme a sus atribuciones y funciones constitucionales, y se encuentra conformado por seis sistemas estatales:
 
@@ -287,43 +287,43 @@ V. SEPPPI: Sistema Estatal de Programación Presupuestal y Proyectos de Inversi�
 
 VI. SEESI: Sistema Estatal de Evaluación y Seguimiento Institucional.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SIPDE estará coordinado por la SEPLAPDE, en términos de lo dispuesto por la presente Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Dentro del SIPDE, tendrá lugar la participación y consulta de la sociedad, a través de los Consejos Sectoriales del Gobierno del Estado, con el propósito de que intervenga directamente en la elaboración, instrumentación, monitoreo, seguimiento y evaluación de los planes, programas y sus actualizaciones, en términos de esta Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para los efectos de la debida integración del SIPDE, la SEPLAPDE emitirá criterios de carácter general y vigilará su cumplimiento, a fin de generar unidad, coordinación y congruencia en los procesos de planeación.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SIPDE contará con una infraestructura de soporte, que estará conformada por el conjunto de herramientas necesarias para facilitar los procesos de diagnóstico y planeación a través de la integración, actualización, monitoreo, seguimiento y evaluación de los planes, programas y proyectos, en los diferentes ejes de planeación estratégica y programas sectoriales de desarrollo.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 En el Reglamento se precisarán las normas que regulen la organización y funcionamiento del SIPDE y de los Sistemas Estatales que lo integran, así como de los Consejos Sectoriales del Gobierno del Estado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 22 DE ENERO DE 2024*
-
 #### CAPÍTULO II · Consejo para la Planeación y Evaluación Estratégica de Largo Plazo del Estado de Aguascalientes
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE ENERO DE 2024*
 
 ###### Artículo 16.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Consejo Aguascalientes, será un órgano consultivo y propositivo del Ejecutivo del Estado en materia de planeación estratégica y su evaluación; y estará integrado por:
 
@@ -347,9 +347,9 @@ IX. Tres consejeros, Rectores de Universidades de renombre establecidas en la en
 
 X. Un representante del Gobierno Federal, a invitación la persona Titular del Poder Ejecutivo del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Todos los ciudadanos podrán participar con sus opiniones y propuestas en las distintas etapas de la planeación estatal, intrarregional y municipal, a través de las herramientas digitales, mesas de trabajo y foros de consulta que sean convocados para tal efecto.
 
@@ -361,31 +361,31 @@ Las organizaciones privadas y sociales legalmente constituidas podrán participa
 
 El Titular del Poder Ejecutivo del Estado definirá en las disposiciones reglamentarías de esta Ley, los mecanismos para hacer efectiva la participación de la sociedad en el Consejo Aguascalientes, sus órganos auxiliares o en los Consejos Sectoriales; dichas disposiciones garantizarán que las propuestas de la sociedad sean consideradas para la elaboración de los instrumentos de planeación del Estado y los municipios.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes podrá convocar, con el carácter de invitados, a servidores públicos de dependencias y entidades del gobierno federal, estatal y municipal, personas físicas o morales, profesionistas, académicos, representantes de organizaciones e instituciones civiles, y expertos nacionales e internacionales, que puedan coadyuvar con su experiencia y opinión al análisis de temas específicos, los cuales no podrán contar con voto.
 
 Todos los integrantes del Consejo Aguascalientes contarán con voz y voto, a excepción del Secretario Técnico, quien tendrá voz pero no voto.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Los consejeros ciudadanos permanecerán en su cargo por un período de seis años, y serán designados mediante el método de selección establecido en su Reglamento, tomando en cuenta su reputación y amplio prestigio social; su participación será a título de colaboración ciudadana y su desempeño tendrá carácter honorífico, rigiéndose por los principios de buena fe y de interés general.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes funcionará en términos de la presente Ley y de su Reglamento; sesionará cuando menos tres veces al año de manera ordinaria, y sus sesiones se podrán llevar a cabo con la asistencia del cincuenta por ciento más uno de los integrantes; sus decisiones se tomarán mediante acuerdo por el voto de la mayoría simple de los integrantes asistentes. En caso de empate, el Presidente del Consejo Aguascalientes tendrá voto de calidad.
 
 El Consejo Aguascalientes contará con una Oficina Ejecutiva.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes tendrá las siguientes responsabilidades y facultades:
 
@@ -421,9 +421,9 @@ XV. Promover la coordinación con los Consejos Sectoriales del Gobierno del Esta
 
 XVI. Promover la celebración de acuerdos de cooperación entre el sector público y los sectores social y privado que actúen a nivel estatal, tendientes a orientar sus esfuerzos al logro de los objetivos del desarrollo del Estado.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 21 Bis.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes creará las comisiones necesarias para la realización de estudios, formulación de propuestas y evaluación de Políticas Públicas conforme a los temas de interés que el mismo Consejo defina.
 
@@ -433,15 +433,15 @@ Cualquier propuesta, estudio, evaluación o conclusión elaborada por las comisi
 
 La conformación y funcionamiento de las comisiones estarán reguladas en el Reglamento del Consejo Aguascalientes.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 21 Ter.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes evaluará anualmente los resultados del Plan de Largo Plazo para el Desarrollo del Estado, con base en la evolución de los Proyectos Estratégicos y los Programas Prioritarios, y la medición de la actividad económica y social. Los indicadores deberán permitir evaluar el avance hacia el logro de los objetivos y metas planteados, así como las circunstancias que hayan influido positiva o negativamente en dicho avance. Estos indicadores deben ser precisos, oportunos, confiables y eficientes. Además, estarán disponibles en el portal de Internet que para tal efecto se designe.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 21 Quater.
+
+*ADICIONADO, P.O. 22 DE ENERO DE 2024*
 
 Los resultados de los análisis de estrategias y evaluaciones de desempeño realizados por el Consejo Aguascalientes serán presentados se presentarán al Titular del Ejecutivo, quien, tomando en cuenta las propuestas y opiniones de los consejeros y el marco jurídico aplicable, acordará la procedencia de su implementación.
 
@@ -483,9 +483,9 @@ VI. Monitoreo, seguimiento y evaluación: implementar y operar el SEESI mediante
 
 VII. Actualización: adecuar los diversos instrumentos de planeación, dentro de los plazos contemplados por la Ley.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los lineamientos para la formulación de los contenidos de los instrumentos de planeación serán establecidos por la SEPLAPDE y se considerarán al menos los siguientes apartados:
 
@@ -515,9 +515,9 @@ XI. Anexo de Mecanismos de Participación
 
 (DEROGADO, P.O. 30 DE SEPTIEMBRE DE 2022)
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SIPDE contará con los siguientes planes y programas:
 
@@ -529,29 +529,29 @@ c) Programas Sectoriales de Desarrollo y los proyectos que de éstos se deriven.
 
 Las propuestas de actualización o modificación de los planes y/o programas, que forman parte del SIPDE, se realizarán en términos de lo establecido en la presente Ley y al Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El PDE es el instrumento de planeación de la gestión del Poder Ejecutivo del Estado que deberá elaborarse a partir de una metodología de Planeación Estratégica y contendrá los objetivos, estrategias, acciones y metas que sirvan de base a sus actividades de forma que aseguren el cumplimiento del Plan de Largo Plazo para el Desarrollo del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El PDE deberá indicar los Programas Sectoriales que de él se deriven; cuya vigencia será a mediano plazo, para dar cumplimiento a éstos durante el mismo periodo gubernamental. Además, deberán publicarse durante los primeros siete meses del primer año del ejercicio constitucional del Titular del Poder Ejecutivo del Estado; y, en caso de que la actividad política pública así lo requiera, se podrán actualizar a más tardar durante el primer trimestre del cuarto año de cada gestión gubernamental; conforme al procedimiento señalado en la presente Ley.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Titular del Poder Ejecutivo del Estado, dentro de los treinta días siguientes a que haya sido publicado el PDE y su respectiva actualización, según corresponda, emitirá un Decreto de Sectorización, mediante el cual las dependencias y entidades de la Administración Pública Estatal se agruparán para trabajar por temas afines bajo la coordinación de una dependencia o entidad de la Administración Pública Estatal que se denominará dependencia o entidad coordinadora de sector. La sectorización deberá ser congruente con el PDE.
 
 Los Consejos Sectoriales del Gobierno del Estado se organizarán con los criterios de sectorización a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Titular del Poder Ejecutivo del Estado en la Iniciativa de Presupuesto de Egresos del Estado de Aguascalientes para el ejercicio fiscal correspondiente, señalará la relación que guarda con los objetivos, acciones, metas y estrategias contenidos en el PDE.
 
@@ -569,9 +569,9 @@ Además de las precisiones y lineamientos señalados en el párrafo anterior, el
 
 El Plan de Largo Plazo para el Desarrollo del Estado, será elaborado por el Consejo Aguascalientes en coordinación con la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes y los Consejos Sectoriales del Gobierno del Estado, para someterlo a la aprobación del Titular del Poder Ejecutivo del Estado, y remitido al Congreso del Estado para su análisis y opinión, para su posterior publicación en el Periódico Oficial del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los Programas Sectoriales de Desarrollo son los instrumentos de planeación estatal con una vigencia a mediano plazo, debiendo ser emitidos dentro de los sesenta días posteriores a la publicación del Decreto de Sectorización, orientados en forma específica al desarrollo de las diversas actividades de la sociedad del Estado; serán elaborados por la coordinación de la dependencia o entidad designada por el Titular del Poder Ejecutivo del Estado para coordinar las acciones de las demás dependencias y entidades integradas en un sector de desarrollo, con la intervención de la Secretaría de Planeación, Participación y Desarrollo del Estado de conformidad a sus competencias y atribuciones en materia de planeación.
 
@@ -583,45 +583,45 @@ Los Programas Sectoriales de Desarrollo podrán ser actualizados dentro de los t
 
 Los Programas Sectoriales de Desarrollo se elaborarán con la misma metodología establecida para el PDE y se sujetarán a los objetivos, directrices, políticas y prioridades contenidas en éste.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Programas Institucionales serán elaborados por los entes de la administración pública local; cuyo contenido deberá alinearse a las políticas, objetivos, estrategias y metas planteados en los programas sectoriales de desarrollo, con una vigencia correspondiente al período de cada administración pública estatal. Su revisión, modificación o actualización se realizará a los tres años de su expedición.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano es el instrumento primordial del Sistema Estatal de Ordenamiento Territorial y Planeación Urbana del Estado; este programa se elaborará con base en el análisis, caracterización y aptitud del suelo, bajo criterios de sustentabilidad y tomando en consideración los aspectos económicos, ambientales, sociales y urbanos como líneas generales de estrategia; tendrá un horizonte de planeación a veinticinco años y se publicará durante el primer año del ejercicio constitucional del Titular del Poder Ejecutivo del Estado, y se actualizará el primer semestre del cuarto año del ejercicio constitucional del Titular del Poder Ejecutivo del Estado; en su elaboración, los Municipios del Estado tendrán la intervención que les competa de conformidad a sus atribuciones en materia de planeación, especialmente en materia de suelo, autorizarán los usos del mismo, conforme a sus atribuciones constitucionales y de sus programas de desarrollo urbano.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los trabajos para la elaboración del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, serán coordinados por la Secretaría de Planeación, Participación y Desarrollo en conjunto con la Secretaría de Sustentabilidad, Medio Ambiente y Agua, utilizando para ello una metodología de planeación prospectiva en la que se garantice la participación ciudadana agrupada en los diferentes sectores.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Una vez elaborado el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, la Secretaría de Planeación, Participación y Desarrollo se estará al procedimiento señalado en la presente Ley, para su aprobación y publicación en el Periódico Oficial del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los instrumentos de planeación y programación estatal y municipales a que se refiere esta Ley en la parte que impliquen la utilización del espacio físico del territorio del Estado, deberán ser congruentes con las líneas generales de estrategia que se establezcan en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La zonificación secundaria de los usos y destinos del suelo en los centros de población y la delimitación de las áreas que integran los mismos, de acuerdo con la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Aguascalientes, la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano y el Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes, será determinada por los Ayuntamientos de los Municipios del Estado en los programas de ordenamiento territorial y desarrollo urbano de carácter municipal respectivos; tratándose de programas de ordenamiento territorial y desarrollo urbano de carácter regional, zona metropolitana, zona conurbana interestatal o intraestatal, dicha zonificación y delimitación será determinada por el Estado y los municipios que intervengan, tomando en cuenta los lineamientos generales de estrategia previstos en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Programa de Desarrollo de la Zona Metropolitana es el instrumento de planeación regional para los Municipios que conforman la Zona Metropolitana del Estado de Aguascalientes, en términos de los convenios de asociación y coordinación y de las determinaciones de los integrantes de la Zona Metropolitana del Estado de Aguascalientes, en coordinación con la SEPLAPDE.
 
@@ -647,27 +647,27 @@ La Planeación del Desarrollo Municipal deberá llevarse a cabo en términos de 
 
 Los Municipios, en el marco de las directrices de la planeación para el desarrollo del Estado, formularán sus planes y programas, de acuerdo con lo establecido por esta Ley y por la Ley Municipal para el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La SEPLAPDE, a solicitud de los Municipios, o en razón de las materias que se hubieren pactado en el convenio de desarrollo respectivo, proporcionará la asesoría en materia de planeación, programación, evaluación y control que requieran.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El PDE, el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano y sus respectivas actualizaciones deberán ser elaborados y coordinados por la SEPLAPDE con la participación de los sectores público, privado y social, así como de los Consejos Sectoriales del Gobierno del Estado, para luego remitirlos al Titular del Poder Ejecutivo del Estado para su consideración y aprobación, quien a su vez los turnará al Congreso del Estado para su análisis y opinión.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Programas Sectoriales de Desarrollo serán elaborados por cada sector, con apoyo técnico de la SEPLAPDE.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Plan de Largo Plazo para el Desarrollo del Estado, el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, los Programas Sectoriales de Desarrollo, el PDE y los programas derivados de éste, serán obligatorios para las dependencias y entidades de la Administración Pública Estatal.
 
@@ -685,23 +685,23 @@ El Titular del Poder Ejecutivo del Estado, al informar ante el Congreso del Esta
 
 Los titulares de todas las dependencias y entidades de la Administración Pública Estatal deberán remitir en tiempo y forma, al Titular del Poder Ejecutivo del Estado, la información y expedientes necesarios para que la rendición del informe anual sea presentado en términos de las disposiciones legales aplicables, de no hacerlo serán sancionados conforme a la ley de la materia.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Titular del Poder Ejecutivo del Estado se apoyará en la Secretaría de Planeación, Participación y Desarrollo del Estado para la realización del documento del informe anual para su presentación ante el Congreso del Estado y la ciudadanía.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los titulares de las dependencias y entidades de la Administración Pública Estatal, a solicitud del Congreso del Estado, darán cuenta de la situación que guardan sus respectivos ramos, informando del avance y grado de cumplimiento de los objetivos, directrices, políticas y prioridades fijados en el PDE; y los programas que de él se deriven y que por razón de su competencia les correspondan, dicho informe deberá hacerse conforme a los indicadores, metodologías y procedimientos del SEESI, en términos de lo dispuesto por esta Ley y el Reglamento de dicho Sistema.
 
 ##### Sección Primera · Participación Social
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Dentro del SIPDE tendrá lugar la participación y consulta de la sociedad, con el propósito de que intervenga directamente en la elaboración, instrumentación, monitoreo, seguimiento y evaluación de los planes, programas y sus actualizaciones a que se refiere esta Ley.
 
@@ -709,15 +709,15 @@ Dentro del SIPDE tendrá lugar la participación y consulta de la sociedad, con 
 
 La participación y consulta ciudadanas se llevarán a cabo a través del Consejo para la Planeación y Evaluación Estratégica de Largo Plazo del Estado de Aguascalientes; los Consejos Sectoriales del Gobierno del Estado; los ciudadanos; y los diversos grupos sociales y privados, mediante los distintos mecanismos que involucren a la sociedad en general en los procesos de planeación.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 La ejecución de los planes y programas podrá concertarse conforme a esta Ley, con las representaciones de los grupos sociales organizados o particulares interesados, a través de acuerdos y/o convenios de cumplimiento obligatorio para las partes que lo suscriban, los cuales se considerarán de derecho público. Igualmente serán de cumplimiento obligatorio y se considerarán de derecho público los acuerdos tomados por el Consejo Aguascalientes.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Mediante el ejercicio de las atribuciones que le confieran las leyes de la materia, la autoridad correspondiente, propondrá acciones a los particulares y, en general, al conjunto de la población, a fin de propiciar la consecución de los objetivos establecidos en el PDE, así como en los programas de gobierno que de él se deriven.
 
@@ -737,9 +737,9 @@ La participación ciudadana en los procesos de planeación municipal se realizar
 
 ##### Sección Segunda · Coordinación
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El Poder Ejecutivo del Estado asistido por la SEPLAPDE, y los Municipios podrán convenir entre ellos, así como con el Poder Ejecutivo Federal y con la sociedad organizada, la coordinación que se requiera, a efecto de que participen en la planeación para el desarrollo del Estado y sus Municipios, en el ámbito de sus respectivas jurisdicciones y competencias.
 
@@ -757,9 +757,9 @@ IV. Impulsar el Desarrollo Intrarregional; y
 
 V. Proporcionar a los Municipios, en el marco de la planeación democrática, la asesoría y el apoyo técnico en materia de programación y presupuestación, hacendaria, jurídica, administrativa y financiera.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2024*
 
 Los convenios de coordinación y participación que se firmen entre las diferentes instancias de gobierno y con la sociedad organizada serán congruentes con el Sistema Nacional de Planeación Democrática, el Plan de Largo Plazo para el Desarrollo del Estado, el PDE y el Plan Estatal de Ordenamiento Territorial y Desarrollo Urbano, y podrán trascender los períodos de gobierno previa aprobación del Congreso del Estado y del cumplimiento de los requisitos legales, ajustándose a los siguientes lineamientos generales:
 
@@ -777,15 +777,15 @@ IV. Las acciones objeto de coordinación tomarán en cuenta la opinión del Cons
 
 V. En materia de programación, los convenios establecerán las relaciones presupuestales con los objetivos y prioridades de los planes, programas y los límites de competencia de las instancias signatarias.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las acciones de inversión y gasto corriente de la Federación en el Estado, serán coordinadas y validadas por la SEPLAPDE y por la Secretaría de Finanzas del Estado, cada una en el ámbito de su competencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 A la Secretaría de Finanzas del Estado, en el marco del SIPDE, le corresponden las siguientes atribuciones:
 
@@ -801,21 +801,21 @@ IV. Cuidar que las operaciones en que se involucra el crédito público se apega
 
 V. Las demás que establezca esta Ley y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los convenios sobre planeación y desarrollo que firme el Poder Ejecutivo del Estado asistido por la SEPLAPDE con los Municipios, ayudarán a fortalecer la capacidad económica, administrativa y financiera de éstos y a impulsar la capacidad productiva y cultural de sus habitantes, de acuerdo con el equilibrio regional del desarrollo del Estado. Pudiéndose contemplar incentivos especiales para aquellos Municipios que firmen los convenios y participen en la estrategia de desarrollo intrarregional.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 El Consejo Aguascalientes propondrá a la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes los procedimientos conforme a los cuales se sujetarán las acciones de coordinación, escuchando la opinión de los Municipios con base en las facultades y obligaciones que a cada uno corresponda.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los convenios sobre planeación, desarrollo y cooperación que el Poder Ejecutivo del Estado asistido por la SEPLAPDE, firme con el Gobierno Federal, con los Municipios y con Organismos No Gubernamentales Nacionales e Internacionales y Organismos Multilaterales, serán publicados en el Periódico Oficial del Estado e inscritos en el Registro Público de la Propiedad y el Comercio del Estado.
 
@@ -881,9 +881,9 @@ XI. (DEROGADA, P.O. 22 DE ENERO DE 2024)
 
 El Poder Ejecutivo del Estado podrá convenir la coadyuvancia de los órganos o estructuras mesoregionales en los trabajos de los Subcomités Intrarregionales.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Los Municipios del Estado que por las características de los centros de población que los integran tiendan a conformar espacios de características metropolitanas, podrán integrar una región administrativa denominada Zona Metropolitana para fines de planeación, organización, coordinación, colaboración y ejecución, así como para conformar los instrumentos, órganos de operación y mecanismos de financiamiento para proyectos. En el marco de esta coordinación, los Municipios conurbados deberán participar en la conformación del Programa de Desarrollo de la Zona Metropolitana.
 
@@ -891,15 +891,15 @@ Los Municipios del Estado que por las características de los centros de poblaci
 
 Sistema Estatal de Seguimiento y Evaluación
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SEESI forma parte del SIPDE y será el mecanismo permanente de evaluación participativa en el que la sociedad organizada, los Consejos Sectoriales del Gobierno del Estado, los Poderes Ejecutivo, Legislativo y Judicial del Estado y los Municipios establecerán las relaciones conducentes para el monitoreo, seguimiento y evaluación de los logros y avances de los distintos planes y programas.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 El SEESI se conformará con las actividades de verificación, medición, así como de detección y corrección de desviaciones o insuficiencias de carácter cualitativo y cuantitativo, tanto en la instrumentación como en la ejecución de los planes y los programas, centrándose en los correspondientes objetivos, metas y acciones.
 
@@ -919,15 +919,15 @@ En la elaboración de la Programación Basada en Resultados, la Secretaría de F
 
 La Programación Basada en Resultados podrán contener previsiones presupuestales que rebasen el ejercicio presupuestal debido a la magnitud, complejidad, necesidad o conveniencia de los mismos, en términos de lo dispuesto por la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios; tratándose de los compromisos plurianuales contemplados en la Ley de Asociaciones Público-Privadas y Proyectos de Prestación de Servicios del Estado y Municipios de Aguascalientes, se deberá contar con la previa aprobación del Congreso del Estado.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 La SEPLAPDE, como autoridad ejecutiva en materia de planeación, validará la Programación Basada en Resultados, así como las acciones de inversión y gasto corriente de la Federación en el Estado, en forma conjunta con la Secretaría de Finanzas del Estado, emitiendo las recomendaciones necesarias para el cumplimiento de los objetivos planteados en el PDE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 79.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2022*
 
 Para el monitoreo, seguimiento y evaluación de los planes y programas dentro del SEESI, habrán de considerarse los siguientes instrumentos de evaluación:
 
@@ -985,9 +985,9 @@ d) Informes del Consejo Aguascalientes y sus órganos auxiliares; y
 
 e) Informes, relatorías o registros resultantes de los foros de consulta y participación social.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2024*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2024*
 
 Las metodologías y procedimientos para el monitoreo, seguimiento y evaluación de los resultados del Plan de Largo Plazo para el Desarrollo del Estado serán establecidas por el Consejo Aguascalientes con la participación de la SEPLADE.
 

@@ -125,9 +125,9 @@ IX. El fomento a la vida independiente; y
 
 X. El respeto a la evolución de las personas con discapacidad y a su derecho de preservar su identidad.
 
-*REFORMADO, PRIMER PÁRRAFO; 8 DE JUNIO DE 2023*
-
 ###### Artículo 4.
+
+*REFORMADO, PRIMER PÁRRAFO; 8 DE JUNIO DE 2023*
 
 Los derechos y libertades fundamentales que establece la presente Ley serán reconocidos a todas las personas con discapacidad, sin distinción por origen étnico o nacional, sexo, preferencia sexual, edad, talla baja o cualquiera otra alteración de talla, condición social, económica, de salud o jurídica, apariencia física, género, características genéticas, situación migratoria, embarazo, lengua, religión, opiniones, identidad o filiación política, estado civil o alguna otra condición. Al efecto, las autoridades responsables de la aplicación de esta Ley deberán:
 
@@ -361,9 +361,9 @@ La Secretaría de Trabajo, Previsión Social y Productividad del Gobierno del Es
 
 Las autoridades estatales y municipales competentes convocarán a organizaciones, empresarios, sectores social y educativo y Sistemas para el Desarrollo Integral de la Familia del Estado y de los Municipios, para que creen e impulsen programas de capacitación, certificación de competencias e inclusión laboral para personas con discapacidad que, por alguna razón, no tuvieran otra opción para integrarse o capacitarse para el trabajo.
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 A efecto de garantizar el acceso al empleo de las personas con discapacidad al servicio público estatal, los Poderes Ejecutivo, Legislativo y Judicial, así como los Organismos Autónomos y los Ayuntamientos destinarán por lo menos el tres por ciento de las vacantes disponibles, para emplear o contratar a personas con discapacidad, siempre que cumplan con los requisitos de ingreso y cuenten con las aptitudes para el desempeño de las funciones correspondientes, señaladas en el Reglamento de la presente Ley.
 
@@ -803,35 +803,35 @@ Para diagnosticar la condición de discapacidad, la Secretaría de Salud y los S
 
 #### CAPÍTULO ÚNICO · DE LAS RESPONSABILIDADES Y SANCIONES
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 55.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 Serán responsables del incumplimiento de las disposiciones de esta Ley los titulares de las entidades públicas y privadas. Si el infractor es una entidad pública, la sanción será determinada e impuesta por la autoridad administrativa competente, en los términos de las leyes aplicables.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 56.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 Respecto al cumplimiento del artículo 21 de esta ley, la Secretaría de Trabajo, Previsión Social y Productividad del Estado sancionará administrativamente a las empresas del sector privado que infrinjan esta Ley, de acuerdo con el reglamento correspondiente.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 57.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 Las multas relativas que refiere el artículo anterior se aplicarán de acuerdo a lo siguiente:
 
 I. De cien y hasta mil Unidades de Medida y Actualización diaria vigente, a quien incumpla con cualquiera de las obligaciones establecidas en el artículo 21 de esta Ley.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 58.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 La Secretaría de Trabajo y Previsión Social y Productividad del Estado se abstendrá de sancionar al infractor, por una sola vez, en caso de que se trate de la primera infracción en que incurra.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 59.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 Son causas de clausura temporal del establecimiento, además de las señaladas en las disposiciones jurídicas aplicables, la reincidencia en cualquiera de las conductas previstas en el artículo 57 de esta Ley.
 
@@ -839,9 +839,9 @@ La Secretaría de Trabajo, Previsión Social y Productividad informará de los h
 
 La imposición de las sanciones anteriores se llevará a cabo sin perjuicio de las demás multas o sanciones que resulten aplicables, en términos de otras disposiciones.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 60.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 Las autoridades competentes, para la determinación e imposición de sanciones de carácter administrativo a que se refiere el presente Capítulo, tomarán en cuenta, en su caso, lo siguiente:
 
@@ -851,9 +851,9 @@ Se considerará reincidente al que haya incurrido en una infracción que hubiere
 
 II. La intención de realizar la conducta.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 61.
+
+*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
 
 Las sanciones administrativas impuestas conforme a la presente Ley podrán ser impugnadas por los particulares, a través de los medios establecidos por la ley administrativa en la materia o por los medios de defensa establecidos en el Código Financiero para el Estado de Veracruz de Ignacio de la Llave.
 

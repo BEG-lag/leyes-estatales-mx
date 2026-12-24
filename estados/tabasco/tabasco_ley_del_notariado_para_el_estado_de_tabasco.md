@@ -203,9 +203,9 @@ Deberá llevar también el "Fíat" o nombramiento, el retrato, la filiación y l
 
 La expedición del "Fíat" o nombramiento, se hará saber al público por medio del Periódico Oficial del Estado, y se comunicará además por oficio al Tribunal Superior de Justicia, al Director del Archivo General de Notarías, al Presidente Municipal de la adscripción del Notario, a las Oficinas Hacendarias Federales y Locales de la residencia del Notario, al Director General del Registro Público de la Propiedad y el Comercio y al Colegio de Notarios.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 26.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Antes de iniciar el ejercicio de sus funciones, los notarios deberán rendir ante el Gobernador del Estado, la Protesta de Ley que se exige a los servidores públicos. El acta de protesta se formulará por duplicado, debiendo conservar un tanto el protestante y el otro agregarse al expediente respectivo que llevará la Secretaría de Gobierno. Igualmente, el Notario deberá otorgar garantía, a favor del Fisco del Estado, por la cantidad que resulte del importe de quinientas veces el valor diario de la Unidad de Medida y Actualización, a satisfacción del Poder Ejecutivo del Estado, para responder de las obligaciones que le impone esta Ley; siendo potestativo para el Notario constituir hipoteca, depósito numerario o fianza de compañía legalmente autorizada, por la cantidad antes señalada y sustituir ésta por otra, según le convenga, previa aprobación del Poder Ejecutivo.
 
@@ -235,9 +235,9 @@ VII. Patrocinar a los interesados en los procedimientos administrativos o judici
 
 Los Notarios para desempeñar un cargo incompatible con el ejercicio del notariado, deben obtener previamente licencia del Titular del Poder Ejecutivo del Estado, expidiéndose el acuerdo respectivo, que se publicará en el Periódico Oficial.
 
-*Reformada P.O. 7953, de fecha 24-Nov-2018*
-
 ###### ARTÍCULO 29.
+
+*Reformada P.O. 7953, de fecha 24-Nov-2018*
 
 No podrá concederse prórroga, licencia, o licencias consecutivas a un Fedatario para separarse del ejercicio de sus funciones por más de nueve años; transcurrido dicho término, el Notario debe volver inmediatamente a sus funciones y actuar durante un año consecutivo, por lo menos. Si el Notario en este caso no regresa a sus funciones o habiendo regresado no permanece en ellas un año consecutivo, previa audiencia y seguidas las formalidades del caso, perderá la patente y se procederá a designar nuevo Notario titular en los términos del artículo 16 de esta Ley. Se exceptúa de esta disposición, la licencia que se conceda a un Notario para desempeñar cargos de elección popular o de designación, nombramiento o elección realizada por el Congreso del Estado, en cuyo caso la licencia durará hasta que concluya el cargo de que se trate.
 
@@ -669,9 +669,9 @@ El Notario no podrá autorizar acto alguno, sino haciéndolo constar en el proto
 
 Antes de que se otorgue una escritura relativa a bienes inmuebles, el Notario examinará el título o los títulos respectivos, observando las reglas que sobre el particular se establecen tanto en la Ley de Catastro del Estado y su Reglamento, como en el Reglamento del Registro Público de la Propiedad y el Comercio.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 90.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Las enajenaciones de bienes inmuebles cuyo valor comercial sea mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización y la constitución o transmisión de derechos reales estén estimados en la misma cantidad o que garanticen un crédito por mayor cantidad que la mencionada, para su validez deberán constar en escritura otorgada ante Notario, excepto en los casos precisados por el segundo párrafo del artículo 2588 del Código Civil vigente en el Estado y tratándose de bienes inmuebles que en términos de las disposiciones legislativas sean enajenados por los poderes públicos, respecto al patrimonio hacendario y que así se determine, mediante el decreto correspondiente.
 
@@ -757,9 +757,9 @@ Los poderes otorgados fuera de la República, una vez legalizados y traducidos a
 
 #### CAPÍTULO VII · DE LOS TESTIMONIOS
 
-*Reformada P.O. 8730, Spto “I” 6-Mayo-2026*
-
 ###### ARTÍCULO 105.
+
+*Reformada P.O. 8730, Spto “I” 6-Mayo-2026*
 
 El Testimonio es la copia en la que se transcribe íntegramente una escritura o acta notarial; al cual se incluyen, mediante transcripción, reproducción o agregado, copia certificada o cotejada, total, parcial o en lo conducente, de los documentos anexos que obran en el apéndice, a excepción de los que estuvieren redactados en idioma extranjero o los que ya se hayan relacionado o insertado en el instrumento.
 

@@ -121,9 +121,9 @@ Asimismo, quedan impedidos para postular, salvo cuando se trate de causa propia.
 
 Ninguna persona podrá ser nombrada para desempeñar algún cargo en el Poder Judicial del Estado si se encuentra en cualquiera de los supuestos previstos en los artículos 38, fracción VII, de la Constitución Política Federal y 27, fracciones IV y VII, segundo párrafo, de la Constitución Política del Estado.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 7 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
 El Órgano de Administración Judicial y el Tribunal de Disciplina Judicial, en el ámbito de sus respectivas competencias, deberán prevenir, identificar y combatir la discriminación, el conflicto de interés y la formación de redes nepóticas y clientelares, mediante la emisión de acuerdos generales y demás medidas institucionales conducentes. Lo anterior sin perjuicio de lo dispuesto en la Ley de Responsabilidades Administrativas y demás legislación aplicable
 
@@ -235,9 +235,9 @@ XXVI. Las demás atribuciones que les confieran la Constitución Política Feder
 
 Sección 1ª De su funcionamiento
 
-*REFORMADO P.O DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO P.O DEL 29 DE JUNIO DE 2026*
 
 La Presidencia del Supremo Tribunal de Justicia la ocupará la Magistratura que se elija en la sesión de Pleno Extraordinario que al efecto se realice, de acuerdo con las formalidades señaladas en el Reglamento Interior. Durará en su encargo tres años, sin posibilidad de reelección.
 
@@ -373,9 +373,9 @@ VI. Cumplir con los demás requisitos que establezca la presente Ley Orgánica.
 
 La persona Secretaria General tendrá fe pública en el ejercicio de sus funciones. Son atribuciones de la persona Secretaria General autorizar las actas y resoluciones del Pleno, de la Presidencia, además elaborar y administrar el Padrón Estatal de Personas Deudoras Alimentarias Morosas, el cual se organizará y funcionará de acuerdo con lo que disponga la normatividad interna, así como sistematizar y actualizar la información al Registro Nacional de Obligaciones Alimentarias, y las que señale la normatividad interna.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 26 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
 La persona Secretaría General podrá separarse del cargo por renuncia o por destitución impuesta como sanción en un procedimiento de responsabilidad administrativa, en los términos de la Ley Orgánica y de la Ley de Responsabilidades Administrativas para el Estado y demás legislación aplicable.
 
@@ -531,9 +531,9 @@ Para ser persona Juzgadora de primera instancia se requiere cumplir los requisit
 
 #### Capítulo III · Del Ámbito de Competencia de los Juzgados y Tribunales
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Las personas juzgadoras del ramo civil conocerán, tramitarán y resolverán todos los negocios del orden civil, con exclusión de aquellos cuyo conocimiento corresponda específicamente a las personas juzgadoras del ramo familiar.
 
@@ -541,9 +541,9 @@ Asimismo, conocerán, en los casos de jurisdicción concurrente, de los juicios 
 
 Además de lo señalado en los párrafos anteriores, las personas juzgadoras del ramo civil conocerán, tramitarán y resolverán los procedimientos de extinción de dominio. En esta materia conocerán de las medidas cautelares; de la diligenciación de exhortos, rogatorias y despachos; así como de las demás diligencias, acuerdos, actuaciones y actividades que les encomiende la ley especial en la materia y demás disposiciones aplicables.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Las personas juzgadoras del ramo familiar conocerán, tramitarán y resolverán:
 
@@ -597,9 +597,9 @@ b) Divorcios; y disolución de concubinatos; las demás que le otorga la ley, y 
 
 VIII. Las demás que les encomienden la legislación aplicable, esta Ley Orgánica y la normatividad interna que al efecto se emita.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 36.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Las personas juzgadoras de oralidad civil y familiar conocerán, tramitarán y resolverán los procedimientos previstos en el Código Nacional de Procedimientos Civiles y Familiares, conforme a su competencia legal. La especialización, adscripción y asignación interna de asuntos se determinarán por el Órgano de Administración Judicial, en términos de esta Ley y de las demás disposiciones aplicables.
 
@@ -719,9 +719,9 @@ Las faltas absolutas o temporales de las personas Juzgadoras auxiliares se cubri
 
 #### Capítulo V · Centros de Justicia Penal
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 55.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 En el Poder Judicial del Estado habrá las Administraciones Judiciales de los Sistemas de Gestión Penal, Laboral, Mercantil, Civil y Familiar, así como de los demás sistemas de gestión que se creen conforme a la normatividad aplicable, adscritas al Supremo Tribunal de Justicia.
 
@@ -731,9 +731,9 @@ La organización, funcionamiento, atribuciones, ámbito de actuación, mecanismo
 
 Cuando se considere necesario, los órganos jurisdiccionales o centros que correspondan podrán contar con unidades de justicia alternativa u otras unidades de apoyo especializadas, en los términos de la normatividad interna que, en el ámbito de sus respectivas competencias, emitan el Supremo Tribunal de Justicia y el Órgano de Administración Judicial.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 56.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 La Administración Judicial del Sistema de Gestión, de los Centros de Justicia Penal y de la Unidad de Gestión de Segunda Instancia dentro del sistema penal acusatorio y oral del Poder Judicial del Estado, funcionará en términos de su normatividad interna que para tal efecto dicten el Pleno del Supremo Tribunal de Justicia y el Pleno del Órgano de Administración Judicial, en el ámbito de sus respectivas competencias.
 
@@ -847,33 +847,33 @@ Las disposiciones contenidas en el presente Capítulo podrán regularse a travé
 
 Las licencias a que se refiere este artículo son distintas de las licencias médicas reguladas en los artículos 67 Bis y 67 Ter de esta Ley, así como de las licencias de maternidad y paternidad reguladas en los artículos 67 Quáter y 67 Quinquies.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
-
 ###### Artículo 67 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
 
 Cuando las Magistraturas sufran enfermedades generales o profesionales, así como riesgos de trabajo, tendrán derecho a licencia médica con goce de sueldo, para lo cual se observarán, como un parámetro orientador, los términos, requisitos, control médico y límites previstos en la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí, debiendo acreditar su padecimiento o condición mediante certificado médico de incapacidad expedido por el Instituto Mexicano del Seguro Social, la Secretaría de Salud o cualquier otra institución médica o persona profesionista legalmente autorizada con cédula profesional.
 
 En los casos a que se refiere el párrafo anterior, la ausencia temporal dará lugar a la suplencia que corresponda conforme a esta Ley y a la normatividad aplicable, sin perjuicio de los derechos laborales y de seguridad social de la persona titular.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
-
 ###### Artículo 67 TER.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
 
 Cuando las personas Juzgadoras de Primera Instancia y de los tribunales laborales sufran enfermedades generales o profesionales, así como riesgos de trabajo, tendrán derecho a licencia médica con goce de sueldo, para lo cual se observarán, como un parámetro orientador, los términos, requisitos, control médico y límites previstos en la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí, debiendo acreditar su padecimiento o condición mediante certificado médico de incapacidad expedido por el Instituto Mexicano del Seguro Social, la Secretaría de Salud o cualquier otra institución médica o persona profesionista legalmente autorizada con cédula profesional.
 
 Corresponderá al Órgano de Administración Judicial reconocer, registrar y proveer lo conducente respecto de dichas licencias médicas, así como adoptar las medidas necesarias para garantizar la continuidad del servicio y la suplencia temporal que resulte procedente, en términos de esta Ley y de la normatividad interna aplicable.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
-
 ###### Artículo 67 QUÁTER.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
 
 El Pleno del Supremo Tribunal de Justicia o del Tribunal de Disciplina Judicial, según corresponda, otorgará a las personas Magistradas las licencias de maternidad y paternidad que correspondan, para lo cual se observarán, como un parámetro orientador, los términos, requisitos y límites previstos en la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí y demás legislación aplicable.
 
 En todos los casos se garantizará la protección de la maternidad y paternidad, la no discriminación y la continuidad del servicio, mediante la suplencia o sustitución temporal que proceda conforme a esta Ley y a la normatividad aplicable.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
-
 ###### Artículo 67 QUINQUIES.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2029*
 
 Corresponderá al Órgano de Administración Judicial otorgar a las personas Juzgadoras de Primera Instancia y de los tribunales laborales las licencias de maternidad y paternidad que correspondan, para lo cual se observarán, como un parámetro orientador, los términos, requisitos y límites previstos en la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí y demás legislación aplicable.
 
@@ -1075,9 +1075,9 @@ XV. Las demás que le señalen la presente Ley Orgánica, legislación aplicable
 
 En caso de que una persona Secretaria de Acuerdos sea designada para suplir la ausencia temporal de una persona Magistrada o persona Juzgadora de Primera Instancia, quedará facultada para realizar las atribuciones del cargo relativo a la suplencia, de conformidad con lo señalado por esta Ley Orgánica, legislación aplicable y demás normatividad interna.
 
-*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 83 BIS.
+
+*ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Las ausencias temporales de las personas Secretarias de Acuerdos de las Salas del Supremo Tribunal de Justicia y de los Juzgados de Primera Instancia se suplirán por la persona Secretaria de Estudio y Cuenta que determine el órgano jurisdiccional correspondiente.
 
@@ -1361,9 +1361,9 @@ El Órgano de Administración Judicial será responsable de la administración d
 
 El Pleno del Órgano de Administración Judicial podrá ordenar la creación mediante normatividad interna, de las Secretarías Ejecutivas, coordinaciones, direcciones, unidades, y, en general, cualquier área administrativa que conformen el diseño de la estructura orgánica administrativa del propio Órgano necesarias para su buen funcionamiento conforme a la disponibilidad presupuestal.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 112.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 Existirá una Junta de Coordinación como instancia permanente de coordinación, comunicación y enlace institucional entre el Supremo Tribunal de Justicia, el Órgano de Administración Judicial y el Tribunal de Disciplina Judicial, para la atención de asuntos de articulación operativa, intercambio de información institucional, seguimiento de acuerdos de colaboración interna, implementación de mecanismos de mejora institucional común y demás actividades de coordinación interna que no impliquen el ejercicio de atribuciones constitucionales o legales propias de los órganos que la integran.
 
@@ -1759,9 +1759,9 @@ VII. En su caso, las extensiones regionales.
 
 Le corresponde al Órgano de Administración Judicial expedir los nombramientos del personal, incluyendo los de la Dirección y Subdirección, así como los contratos de prestación de servicios que se requieran para la planta docente y administrativa.
 
-*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
-
 ###### Artículo 153.
+
+*REFORMADO P.O. DEL 29 DE JUNIO DE 2026*
 
 La persona titular de la Dirección de la Escuela Judicial será nombrada por el Órgano de Administración Judicial, a propuesta de la Presidencia del Supremo Tribunal de Justicia.
 

@@ -92,9 +92,9 @@ III. Situacional; y
 
 IV. Psicosocial.
 
-*ADICIONADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2021*
 
 La violencia autoinflingida se refiere a las acciones que una persona se provoque intencionalmente que pueda causarle lesiones, incluida la muerte.
 
@@ -182,9 +182,9 @@ V. La reparación integral del daño que incluye el reconocimiento público, la 
 
 ##### Sección Primera · Del Consejo Estatal de Seguridad Pública
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 El Consejo Estatal de Seguridad Pública, será la máxima instancia para la definición de la política pública en materia de prevención social de la violencia y la delincuencia.
 
@@ -204,9 +204,9 @@ III. Informar a la sociedad anualmente sobre sus actividades a través de los ó
 
 IV. Las demás establecidas en la Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 Para la elaboración, aprobación e implementación del Programa Estatal de Prevención Social de la Violencia y la Delincuencia, el Consejo Estatal a través del Secretariado Ejecutivo, en términos de lo dispuesto en la Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza, convocará para integrar el Subsistema de Prevención Social de la Violencia y la Delincuencia a las personas que sean titulares de:
 
@@ -238,9 +238,9 @@ XII. Las demás que el Consejo Estatal considere pertinente.
 
 ##### Sección Segunda · Del Secretariado Ejecutivo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 El Secretariado Ejecutivo y la Subsecretaría de Prevención y Participación Ciudadana de la Secretaría de Gobierno coordinarán la política de prevención social de la violencia y la delincuencia. El Secretariado Ejecutivo, en materia de prevención social de la violencia y la delincuencia, tendrá las siguientes atribuciones:
 
@@ -264,13 +264,13 @@ V. Promover la generación de indicadores estandarizados para los integrantes de
 
 VI. Todas aquellas atribuciones conferidas al Secretariado Ejecutivo en la Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza y demás disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ##### Sección Tercera · Del Centro Estatal de Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
+*REFORMADA SU DENOMINACIÓN, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 ###### Artículo 16.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 El Centro Estatal, es la unidad administrativa de la Subsecretaría de Prevención y Participación Ciudadana responsable de implementar, supervisar y evaluar la política estatal en materia de prevención social de la violencia y la delincuencia, en coordinación con el Secretariado Ejecutivo.
 
@@ -426,9 +426,9 @@ La participación ciudadana y comunitaria, organizada o no organizada, en materi
 
 La participación ciudadana y comunitaria, organizada o no organizada, se hace efectiva a través de la actuación de las personas en las comunidades, en las redes vecinales, las organizaciones para la prevención social de la violencia y la delincuencia, en los consejos de Participación Ciudadana, en el Centro Estatal o a través de cualquier otro mecanismo local o legal, creado en virtud de sus necesidades.
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 26 BIS.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 La Subsecretaría promoverá la creación de Comités y Consejos de Participación Ciudadana Municipales para la Prevención Social de la Violencia y la Delincuencia, conforme a lo siguiente:
 
@@ -468,9 +468,9 @@ VI. La Subsecretaría llevará un registro de los Comités y Consejos de Partici
 
 VII. La Subsecretaría se encargará en forma permanente de vigilar, evaluar y certificar la integración y el funcionamiento de los Comités y de los Consejos de Participación Ciudadana Municipales.
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2014*
-
 ###### Artículo 26 TER.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2014*
 
 Los Consejos de Participación Ciudadana Municipales elaborarán los proyectos de los Programas Municipales para la Prevención Social de la Violencia y la Delincuencia, y los presentarán oportunamente a sus Ayuntamientos para su aprobación dentro de los primeros dos meses del año de ejercicio. A más tardar en el tercer mes, los Ayuntamientos deberán discutir y votar los proyectos presentados.
 

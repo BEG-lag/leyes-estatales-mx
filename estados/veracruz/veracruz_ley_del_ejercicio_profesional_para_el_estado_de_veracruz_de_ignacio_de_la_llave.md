@@ -17,9 +17,9 @@ congress_last_reform: '2019-12-06'
 
 #### CAPITULO I · DE LAS PROFESIONES TECNICO-CIENTIFICAS QUE REQUIEREN TITULO PARA SU EJERCICIO
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 Esta Ley es de orden público e interés social y sus disposiciones tienen por objeto regular el ejercicio de la profesión en la Entidad Veracruzana.
 
@@ -27,9 +27,9 @@ Esta Ley es de orden público e interés social y sus disposiciones tienen por o
 
 Se entiende por título profesional el documento en formato impreso o electrónico expedido por las instituciones del Estado o descentralizadas, y por instituciones particulares cuyos estudios tengan reconocimiento de validez oficial, a favor de la persona que haya concluido los estudios correspondientes, o demostrado tener los conocimientos necesarios de conformidad con esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
-
 ###### Artículo 2.
+
+*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
 
 Las profesiones que necesitan título para su ejercicio son las siguientes:
 
@@ -99,21 +99,21 @@ XXXI. Las demás profesiones establecidas o que hayan sido comprendidas por Leye
 
 (DEROGADO, G.O. 8 DE JULIO DE 2002)
 
-*DEROGADO G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 3o BIS.
+
+*DEROGADO G.O. 6 DE DICIEMBRE DE 2019*
 
 Se deroga.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 4.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 1996*
 
 El Ejecutivo del Estado expedirá los acuerdos necesarios para deslindar el campo de acción de cada profesión y los límites para el ejercicio de éstas.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 Para el ejercicio de una o varias especialidades, se requiere autorización de la Coordinación de Profesiones, quien la expedirá al probársele previamente:
 
@@ -131,9 +131,9 @@ Las disposiciones de esta Ley regirán en el territorio del Estado en asuntos de
 
 #### CAPITULO II · CONDICIONES QUE DEBEN LLENARSE PARA OBTENER EL TITULO PROFESIONAL
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### ARTICULO 8.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 Para obtener un título profesional es indispensable acreditar que se han cumplido los requisitos previstos por esta Ley y demás leyes aplicables.
 
@@ -141,9 +141,9 @@ Para obtener un título profesional es indispensable acreditar que se han cumpli
 
 ##### SECCION I · TITULOS EXPEDIDOS EN EL ESTADO
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 9.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 La expedición de los títulos profesionales, diplomas de especialidad y grados académicos que emitan las instituciones que dependan del Gobierno del Estado o que se encuentren sectorizadas a éste, corresponde al Secretario de Educación, previa certificación de la Unidad de Planeación, Evaluación y Control Educativo de la Secretaría de Educación de Veracruz.
 
@@ -159,15 +159,15 @@ Las autoridades educativas en el ámbito de su competencia, podrán generar y di
 
 ##### SECCION II · TITULOS PROFESIONALES EXPEDIDOS POR LAS AUTORIDADES DE OTRO ESTADO CON SUJECION A SUS LEYES
 
-*DEROGADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 11.
+
+*DEROGADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 Se deroga.
 
-*DEROGADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 12.
+
+*DEROGADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 se deroga.
 
@@ -177,9 +177,9 @@ Por ningún concepto se registrarán títulos, ni se revalidarán estudios de aq
 
 ##### SECCION III · REGISTRO DE TITULOS EXPEDIDOS EN EL EXTRANJERO
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 14.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 Los extranjeros podrán ejercer en el Estado las profesiones que regula la presente Ley, siempre que lo autorice la Coordinación de Profesiones.
 
@@ -201,15 +201,15 @@ III.- Ser directores técnicos en la explotación de los recursos naturales del 
 
 DE LA COORDINACIÓN DE PROFESIONES
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 16.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 La Coordinación de Profesiones de la Secretaría de Educación de Veracruz se encargará de la vigilancia del ejercicio profesional y será el órgano de conexión entre el Estado y los Colegios de Profesionales.
 
-*REFORMADO, PRIMER PÁRAFO; G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 17.
+
+*REFORMADO, PRIMER PÁRAFO; G.O. 6 DE DICIEMBRE DE 2019*
 
 Son facultades y obligaciones de la Coordinación de Profesiones:
 
@@ -229,9 +229,9 @@ V. Las demás que fijen las leyes, el Reglamento Interior de la Secretaría de E
 
 #### CAPITULO V · DEL EJERCICIO PROFESIONAL
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### ARTICULO 18.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 Se entiende por ejercicio profesional para los efectos de esta Ley, la realización habitual o prestación, a título oneroso o gratuito, de un servicio propio de cada profesión.
 
@@ -263,9 +263,9 @@ Las autoridades judiciales y las que conozcan de asuntos contencioso- administra
 
 El mandato para asunto judicial o contencioso-administrativo determinado, sólo podrá ser otorgado en favor de profesionales con título debidamente registrado en los términos de esta Ley.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 21.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 En materia penal, el acusado podrá ser oído en defensa por un licenciado en derecho o abogado titulado, con cédula profesional. En caso de que no hiciera uso de este derecho, se le nombrará un defensor público que en todo caso deberá ser titulado.
 
@@ -273,9 +273,9 @@ En materia penal, el acusado podrá ser oído en defensa por un licenciado en de
 
 Las personas que sin tener título profesional legalmente expedido actúen como profesionales incurrirán en las sanciones que establece la Ley.
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 La calidad de pasante la adquiere el estudiante que habiendo cursado y aprobado la totalidad de asignaturas que para cada carrera señalen los planes de estudio vigentes de las instituciones de educación superior y demás escuelas, haya cumplido con los demás requisitos y pruebas que establezca la legislación aplicable.
 
@@ -341,25 +341,25 @@ Los profesionales que presten sus servicios al Gobierno Federal o del Estado, po
 
 El anuncio o la publicidad que un profesional haga de sus actividades no deberá rebasar las normas que establezca el Colegio respectivo. En todo caso el profesional deberá expresar la institución docente donde hubiere obtenido su título.
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 35.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 Para los efectos a que se contrae la fracción VII del artículo 17 de esta Ley, las autoridades judiciales deberán comunicar oportunamente a la Coordinación de Profesiones las resoluciones que dicten sobre inhabilitación o suspensión en el ejercicio profesional, cuando éstas hayan causado ejecutoria.
 
 #### CAPITULO VI · DE LOS COLEGIOS DE PROFESIONALES.
 
-*REFORMADO PRIMER PARRAFO, G.O. 8 DE JULIO DE 2002*
-
 ###### ARTICULO 36.
+
+*REFORMADO PRIMER PARRAFO, G.O. 8 DE JULIO DE 2002*
 
 Todos los profesionales de una misma rama podrán constituir en el Estado, uno o varios Colegios, gobernados por un Consejo compuesto cuando menos por un presidente, un vicepresidente, un secretario y un tesorero que durarán dos años en ejercicio de su encargo. El Consejo será electo por mayoría en Asamblea General o mediante voto individual escrito y público que cada profesional emitirá desde el lugar en que se encuentre, por envío postal certificado, con acuse de recibo, a la sede del Colegio.
 
 Dichas Asociaciones se denominarán "Colegio de ..." indicándose la rama profesional que corresponda. Todo profesional cumpliendo con los requisitos que exijan los Reglamentos respectivos, tendrá derecho a formar parte del Colegio correspondiente.
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 Para constituir y obtener el registro del Colegio Profesional respectivo, deberán reunirse los siguientes requisitos:
 
@@ -421,15 +421,15 @@ l).- Gestionar el registro de los títulos de sus componentes.
 
 #### CAPITULO VII · DEL SERVICIO SOCIAL OBLIGATORIO
 
-*REFORMADO, G.O.30 DE DICIEMBRE 2016*
-
 ###### Artículo 43.
+
+*REFORMADO, G.O.30 DE DICIEMBRE 2016*
 
 Para los efectos de esta Ley se entiende por Servicio Social la actividad de carácter temporal que en beneficio de la colectividad prestan los estudiantes y pasantes de las distintas profesiones a que la misma se refiere, podrá ser presencial o a distancia en línea, y será considerado como experiencia laboral.
 
-*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
 
 El servicio social tendrá como objetivos fundamentales:
 
@@ -441,9 +441,9 @@ II. Fomentar en los estudiantes una conciencia de responsabilidad social, así c
 
 III. Contribuir y auxiliar a los estudiantes que a través de las nuevas tecnologías cursan bachillerato o carrera universitaria en línea, bajo la coordinación del Instituto Consorcio Clavijero.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### Artículo 45.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE DICIEMBRE DE 2019*
 
 La prestación del servicio social dentro del territorio del Estado será por un término no menor de seis meses ni mayor de dos años. No se computará el tiempo en que por enfermedad u otra causa justificada, a juicio de la Coordinación de Profesiones, se permanezca fuera del lugar en donde deba prestarse.
 
@@ -481,9 +481,9 @@ Es requisito indispensable para obtener el título profesional, la prestación d
 
 (DEROGADO, G.O. 28 DE DICIEMBRE DE 1996) Los miembros de cada brigada siempre trabajarán coordinadamente en la investigación de la comunidad y en la ejecución del programa de trabajo.
 
-*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
-
 ###### Artículo 51.
+
+*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
 
 La prestación del Servicio Social se sujetará a las disposiciones de esta Ley, los planes y programas de estudio, la normatividad de la institución educativa correspondiente y demás disposiciones aplicables, procurando vincular la actividad con el entorno de la comunidad en la que se realice.
 
@@ -493,9 +493,9 @@ La prestación del Servicio Social se sujetará a las disposiciones de esta Ley,
 
 Los delitos que cometan los profesionales en el ejercicio de la profesión serán castigados por las autoridades competentes con arreglo al Código Penal y disposiciones legales respectivas.
 
-*REFORMADO, G.O. 8 DE JULIO DE 2002*
-
 ###### ARTICULO 53.
+
+*REFORMADO, G.O. 8 DE JULIO DE 2002*
 
 El hecho de que alguna persona se atribuya el carácter de profesional sin tener Título legal, ni cédula para ejercer su profesión, ni autorización para ejercer como pasante, y ejerza los actos propios de una profesión, dará lugar a sanciones penales y administrativas, sin perjuicio de las que establezcan las demás disposiciones aplicables.
 
@@ -511,9 +511,9 @@ El hecho de que alguna persona se atribuya el carácter de profesional sin tener
 
 (DEROGADO, G.O. 8 DE JULIO DE 2002)
 
-*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
-
 ###### ARTICULO 57.
+
+*REFORMADO, G.O. 6 DE DICIEMBRE DE 2019*
 
 La Coordinación de Profesiones, previa audiencia de parte interesada, cancelará las inscripciones de títulos profesionales, instituciones educativas, Colegios de Profesionales o demás actos que deban registrarse en los siguientes casos:
 

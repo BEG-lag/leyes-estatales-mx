@@ -28,9 +28,9 @@ La presente Ley es de orden público e interés general y tiene por objeto fijar
 
 La investigación científica y tecnológica, el desarrollo tecnológico y la transferencia y aplicación del conocimiento son actividades prioritarias del Gobierno del Estado y los Gobiernos Municipales, correspondiendo también a los centros e instituciones de educación superior, de investigación y desarrollo tecnológico no gubernamentales, así como a los sectores académico, social y privado, participar en el fomento a la generación y aplicación del conocimiento científico y tecnológico en beneficio de la sociedad veracruzana.
 
-*REFORMADO, G.O. 25 DE AGOSTO DE 2014*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 25 DE AGOSTO DE 2014*
 
 El Gobierno del Estado promoverá en la población, priorizando en la niñez y la juventud, la investigación, el desarrollo tecnológico y la innovación para asegurar, mediante el fortalecimiento y promoción de las capacidades científicas y tecnológicas en general, el efectivo desarrollo económico, social, educativo y cultural con el objeto de consolidar el progreso en la Entidad Veracruzana.
 
@@ -586,9 +586,9 @@ VI. Las demás acciones que se requieran, de conformidad con la legislación apl
 
 #### Capítulo VI · De la formación de recursos humanos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE JUNIO DE 2018*
-
 ###### Artículo 33.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE JUNIO DE 2018*
 
 El COVEICYDET formulará normas y criterios para la elaboración de programas, cuyo objeto sea la formación de recursos humanos de alto nivel académico en las diversas áreas de la ciencia y la tecnología, considerando la perspectiva de género para romper la brecha entre mujeres y hombres.
 
@@ -614,9 +614,9 @@ V. Apoyar la integración de las comunidades científica y tecnológica del Esta
 
 Se instituye el Programa Veracruzano de Investigación Científica y Desarrollo Tecnológico, como instrumento rector de la política del Gobierno del Estado en esta materia, el cual tendrá por objeto fijar las políticas estatales para impulsar y fortalecer la generación, difusión, divulgación y aplicación de la ciencia y tecnología en la Entidad.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 23 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 El Programa Veracruzano de Investigación Científica y Desarrollo Tecnológico será autorizado por el Gobernador del Estado, quien para su elaboración tomará en cuenta las propuestas que le presenten las dependencias y entidades que apoyen o realicen investigación científica y tecnológica, así como las que le formulen las comunidades científica y tecnológica, las Instituciones de Educación Superior y las que surjan de los órganos de gobierno y consultivos de participación ciudadana del propio COVEICYDET.
 

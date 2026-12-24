@@ -21,9 +21,9 @@ congress_last_reform: '2008-06-14'
 
 Las disposiciones de esta Ley son de orden público, interés social y observancia obligatoria en todo el territorio del Estado de Colima. El objeto de la misma es prevenir y eliminar toda forma de discriminación que se ejerza o se pretenda ejercer contra cualquier persona en el territorio del Estado, así como promover la igualdad de oportunidades y de trato.
 
-*ADICIONADO DECRETO 101, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### Artículo 1º BIS.
+
+*ADICIONADO DECRETO 101, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -51,25 +51,25 @@ IX. Resolución: Determinación emitida por el Consejo, con carácter vinculante
 
 X. Sistema Estatal: El Sistema Estatal Contra la Discriminación.
 
-*REFORMADO PRIMER PARRAFO DECRETO 102, P.O. 28, SUP. 2, 11 JUNIO 2016*
-
 ###### Artículo 2º.
+
+*REFORMADO PRIMER PARRAFO DECRETO 102, P.O. 28, SUP. 2, 11 JUNIO 2016*
 
 Queda prohibida toda práctica discriminatoria que tenga por objeto o efecto impedir o anular el reconocimiento o ejercicio de los derechos y la igualdad real de oportunidades en términos del artículo 1o. constitucional y la fracción III del el artículo 1º BIS de esta Ley.
 
 Toda discriminación o toda intolerancia constituyen un agravio a la dignidad humana y un retroceso a su propia condición, que deben combatirse.
 
-*REFORMADO PRIMER PARRAFO DECRETO 257, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 3°.
+
+*REFORMADO PRIMER PARRAFO DECRETO 257, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 Corresponde al Estado promover las condiciones para que la libertad y la igualdad de las personas sean reales y efectivas. Los poderes públicos Estatales y Municipales deberán eliminar aquellos obstáculos que limiten en los hechos su ejercicio e impidan el pleno desarrollo de las personas, así como su efectiva participación en la vida política, económica, laboral, cultural y social del país y promoverán la participación de las autoridades en la eliminación de dichos obstáculos.
 
 Se considera discriminatoria toda ley o acto que, siendo de aplicación igual para todas las personas, produzca consecuencias perjudiciales para las personas o grupos en situación de vulnerabilidad.
 
-*REFORMADO DECRETO 257, P.O. 22, SUP. 3, 01 ABRIL 2017*
-
 ###### Artículo 4°.
+
+*REFORMADO DECRETO 257, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
 Toda autoridad, órgano público estatal o municipal y servidor público que actúe o se desempeñe en el Estado, con independencia de la esfera pública a que pertenezca, deberá abstenerse de efectuar prácticas discriminatorias por acción u omisión y deberán eliminar aquellos obstáculos que limiten su ejercicio e impidan el pleno desarrollo de las personas, así como su efectiva participación en la vida política, económica, laboral, cultural y social del país.
 
@@ -79,9 +79,9 @@ Es obligación de las personas físicas que habiten transitoria, permanentemente
 
 Ninguna persona física o moral podrá establecer actos discriminatorios como estereotipos sexistas o rangos de edad, en las convocatorias de ofertas laborales.
 
-*REFORMADO PRIMER PARRAFO DECRETO 102, P.O. 28, SUP. 2, 11 JUNIO 2016*
-
 ###### Artículo 5º.
+
+*REFORMADO PRIMER PARRAFO DECRETO 102, P.O. 28, SUP. 2, 11 JUNIO 2016*
 
 No se considerarán discriminatorias las acciones afirmativas que tengan por efecto promover la igualdad real de oportunidades de las personas o grupos. Tampoco será juzgada como discriminatoria la distinción basada en criterios razonables, proporcionales y objetivos cuya finalidad no sea el menoscabo de derechos; así como las siguientes conductas:
 
@@ -787,9 +787,9 @@ VII. Cuatro personas consejeras ciudadanas representantes de la sociedad civil.
 
 Para los supuestos previstos en la fracción IV a la VI de este artículo, por cada consejero titular se nombrará un suplente, quien podrá participar en las sesiones del Consejo Estatal en caso de ausencia del primero.
 
-(REF. DEC. 306, P.O. 23, 10 MAYO 2014)
-
 ###### Artículo 35.
+
+(REF. DEC. 306, P.O. 23, 10 MAYO 2014)
 
 Los consejeros ciudadanos previstos en la fracción VII del artículo anterior deberán reunir, al menos, los siguientes requisitos:
 
@@ -809,15 +809,15 @@ IV. No ser funcionario público en cualquier nivel de gobierno;
 
 V. DEROGADA
 
-(REF. DEC. 306, P.O. 23, 10 MAYO 2014)
-
 ###### Artículo 36.
+
+(REF. DEC. 306, P.O. 23, 10 MAYO 2014)
 
 La designación de los miembros del Consejo Estatal a que se refieren las fracciones IV, V y VI del artículo 34 de esta Ley corresponderá a los propios órganos públicos a los que pertenezcan.
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 37.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 La designación de las personas consejeras ciudadanas a que se refiere la fracción VII del artículo 34 de esta Ley se hará por el Congreso del Estado con base en las propuestas que le hagan la ciudadanía y las organizaciones civiles de conformidad con las siguientes reglas:
 
@@ -873,9 +873,9 @@ X. Elaborar y suscribir convenios, acuerdos, bases de coordinación y demás ins
 
 XI. Las demás establecidas en esta Ley y su Reglamento Interior.
 
-*REFORMADO DECRETO 101, P.O. 33, SUP. 2, 11 JUNIO 2016*
-
 ###### Artículo 41.
+
+*REFORMADO DECRETO 101, P.O. 33, SUP. 2, 11 JUNIO 2016*
 
 El Consejo Estatal difundirá periódicamente los avances, resultados e impactos de las políticas, programas y acciones en materia de prevención y eliminación de la discriminación, a fin de mantener informada a la sociedad.
 
@@ -883,9 +883,9 @@ El Consejo Estatal difundirá periódicamente los avances, resultados e impactos
 
 En las sesiones del Consejo Estatal se podrá invitar a participar, a propuesta de sus miembros, a funcionarios de gobierno, así como a integrantes de organizaciones sociales, civiles, empresariales, sindicales y académicas, y en general a cualquier persona vinculada a los temas de derechos humanos.
 
-(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### Artículo 42 BIS.
+
+(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 El Consejo Estatal sesionará en forma ordinaria cuando menos dos veces en el año y en forma extraordinaria cuando el Presidente lo considere necesario o a petición de la mayoría de sus miembros. Para cada sesión ordinaria deberá establecerse el orden del día con anticipación, la cual habrá de darse a conocer a los miembros del Consejo Estatal al menos con cinco días naturales de anticipación, excepto las extraordinarias, que serán dentro de las 24 horas anteriores a su celebración.
 
@@ -903,9 +903,9 @@ Concluida la discusión, se procederá a la votación, asentándose el acta corr
 
 Los acuerdos del Consejo Estatal se tomarán por mayoría de votos y, en caso de empate, el Presidente tendrá voto de calidad. De cada sesión se levantará un acta circunstanciada.
 
-(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### Artículo 42 BIS 1.
+
+(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 El Consejero Presidente tendrá las siguientes atribuciones:
 
@@ -941,15 +941,15 @@ X. Realizar todos los actos que fuesen necesarios para el eficiente funcionamien
 
 XI. Las demás que le otorgue esta Ley, su Reglamento y otros ordenamientos legales.
 
-(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### Artículo 42 BIS 2.
+
+(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 El vicepresidente del Consejo Estatal tendrá las mismas facultades que el Presidente, quien sólo podrá ejercerlas cuando supla las ausencias de aquél.
 
-(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### Artículo 42 BIS 3.
+
+(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 El Secretario Ejecutivo tendrá las atribuciones siguientes:
 
@@ -977,9 +977,9 @@ IX. Citar a los Consejeros de conformidad con los acuerdos del Pleno del Consejo
 
 X. Las demás facultades que le otorgue la presente Ley, su Reglamento y el Presidente del Consejo Estatal.
 
-(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
-
 ###### Artículo 42 BIS 4.
+
+(ADIC. DEC. 306, P.O. 23, SUPL. 1, 10 MAYO 2014)
 
 Los Consejeros representantes de la Legislatura Estatal, de los Ayuntamientos, de la Universidad de Colima y de la Sociedad Civil tendrán las atribuciones siguientes:
 
@@ -1069,9 +1069,9 @@ Las organizaciones de la sociedad civil podrán presentar reclamaciones o quejas
 
 Las quejas y denuncias que se presenten no requerirán más formalidad que presentarse por escrito con firma o huella digital y datos de identificación del interesado, también podrán ser verbales, por vía telefónica o por cualquier otro medio electrónico, en casos urgentes, sin más señalamiento que el asunto que las motivó y los datos generales de quien las presente.
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 52.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 Corresponde a la Comisión y a las autoridades señaladas en el artículo 6 de esta ley realizar acciones para prevenir y erradicar toda forma de discriminación e intolerancia.
 
@@ -1093,9 +1093,9 @@ Los procedimientos para el cumplimiento de la presente Ley se ceñirán a los es
 
 Los servidores públicos y las autoridades estatales están obligados a auxiliar al personal de la Comisión en el desempeño de sus funciones y rendir los informes que se les soliciten.
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 55.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 La Comisión proporcionará a las personas que presuntamente hayan sido discriminadas, asesoría respecto de los derechos que les asisten y los medios para hacerlos valer, ya sea ante la propia Comisión o ante las autoridades estatales o municipales.
 
@@ -1111,17 +1111,17 @@ Cuando la queja no sea competencia de la Comisión, por pretenderse exclusivamen
 
 Cuando a juicio de la Comisión se haya demostrado la existencia de la conducta discriminatoria, se emitirá la recomendación correspondiente, de conformidad con la Ley de la materia, dando vista a las autoridades competentes para el efecto de que en caso de aceptar la misma, imponer de proceder y en uso de sus respectivas atribuciones las sanciones administrativas que correspondan contra los servidores públicos o particulares que hubiesen infringido esta ley.
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 58.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 La Comisión, independientemente de sus funciones, ejercerá las acciones necesarias en torno a la prevención y erradicación de toda forma de discriminación o intolerancia, debiendo integrar en forma sistemática la información sobre las quejas, casos, prácticas y actos discriminatorios que le sean presentados por la ciudadanía, por el Consejo Estatal contra la Discriminación o por los Consejos Municipales.
 
 ##### SECCIÓN TERCERA · DEL CONTROL POR PARTE DE LAS AUTORIDADES
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 59.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 En términos de las fracciones II, III, IV y V del artículo 6° de esta Ley, el Tribunal de Disciplina Judicial, el Congreso del Estado, la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado y los Ayuntamientos, en el ámbito de su competencia, conocerán de las quejas que presenten los particulares en contra de los servidores públicos que incurran en conductas o prácticas discriminatorias, a efecto de imponer las sanciones administrativas que correspondan de conformidad con la Ley General de Responsabilidades.
 
@@ -1173,9 +1173,9 @@ VI. La capacidad económica del infractor.
 
 El procedimiento para la imposición de sanciones se ajustará a las reglas previstas por la Ley del Procedimiento Administrativo del Estado y sus Municipios.
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 65.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 El cobro de las multas corresponderá a la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado y a las Tesorerías Municipales, según la autoridad que hubiese impuesto la sanción, mediante el procedimiento económico-coactivo previsto en leyes fiscales de la materia.
 
@@ -1189,9 +1189,9 @@ Será optativo para el particular sancionado, agotar los recursos impugnativos s
 
 #### CAPITULO VII · DE LAS MEDIDAS ADMINISTRATIVAS ADICIONALES
 
-*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
-
 ###### Artículo 67.
+
+*REFORMADO DECRETO 355, P.O. 89, SUPL. 2, 05 SEPTIEMBRE 2026*
 
 La Comisión, el Consejo Estatal contra la Discriminación y los Consejos Municipales dispondrán la adopción de las siguientes medidas administrativas para prevenir y erradicar la discriminación:
 

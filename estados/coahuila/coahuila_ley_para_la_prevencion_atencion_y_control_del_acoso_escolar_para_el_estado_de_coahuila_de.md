@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020) (REFORMADO, P.O. 06 DE DICIEMBRE DE 2019) (REFORMADO, P.O. 20 DE JUNIO DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020) (REFORMADO, P.O. 06 DE DICIEMBRE DE 2019) (REFORMADO, P.O. 20 DE JUNIO DE 2017*
 
 La presente Ley es de orden público e interés social y tiene por objeto prevenir y erradicar el acoso escolar en las instituciones educativas públicas y privadas del Estado de todos los niveles educativos, sobre la base de que un ambiente libre de violencia, con pleno respeto a los derechos humanos e igualdad sustantivita, a fin de generar una cultura de la paz.
 
@@ -58,9 +58,9 @@ VIII. Fomentar y, en su caso, implementar programas estatales de coordinación i
 
 La actuación de las autoridades ante los casos de acoso escolar se regirá por lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes y en la Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Los principios y ejes rectores de esta Ley, son:
 
@@ -172,9 +172,9 @@ II. El Titular de la Secretaría y la estructura educativa, así como la Coordin
 
 III. El Director, docentes y demás personal escolar designado por cada institución educativa;
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Para los fines de esta Ley y en plena observancia a la Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza, las autoridades establecidas en el artículo anterior podrán solicitar la colaboración en la atención de casos de acoso escolar, de manera enunciativa mas no limitativa, a las instancias siguientes:
 
@@ -270,9 +270,9 @@ XVII.- Preparar y presentar a la Secretaría un informe anual sobre acoso escola
 
 ### TÍTULO SEGUNDO · De la Política Estatal Contra el Acoso Escolar
 
-*REFORMADA SU DENOMINACIÓN, P.O. 31 DE ENERO DE 2020*
-
 #### CAPÍTULO I · De las Características, Modalidades y Prohibición del Acoso Escolar
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE ENERO DE 2020*
 
 ###### Artículo 9.
 
@@ -280,9 +280,9 @@ Se prohíbe el acoso escolar en las escuelas públicas y privadas del Estado dur
 
 Se prohíben también las represalias en contra de quien reporte casos de acoso escolar, en contra de quien proporcione información durante una investigación, o de quien sea testigo o poseedor de información fiable en algún caso de acoso escolar.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 EI acoso escolar se caracterizará por:
 
@@ -296,9 +296,9 @@ IV. Realización de dichas acciones por una o varias personas contra otro u otro
 
 V. Provocación de algún tipo de daño en el receptor.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 9 Ter.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 El acoso escolar será considerado como tal, cuando:
 
@@ -310,9 +310,9 @@ III. Suceda en el interior de un vehículo de transporte escolar;
 
 Las conductas de acoso y violencia escolar realizadas entre educandos en los casos no previstos en las fracciones anteriores serán sancionadas de conformidad con lo dispuesto por el derecho común.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Articulo 9 Quáter.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Las escuelas tienen la obligación fundamental de garantizar a los niños, niñas y adolescentes el pleno respeto a su vida, su integridad física y moral, y su dignidad, por lo que deberán:
 
@@ -352,9 +352,9 @@ VI. Exclusión social: Cuando el estudiante víctima es excluido y aislado, o am
 
 La Secretaría elaborará el Plan de Prevención del Acoso Escolar. Dicho Plan deberá elaborarse con una amplia consulta con autoridades, personal escolar directivo, personal especializado, padres de familia o tutores y educandos, en la que se establezca un período para recibir comentarios públicos.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 El Plan de Prevención del Acoso Escolar es el instrumento rector en la materia, de cumplimiento obligatorio, el cual se realizará con perspectiva de género y protección de los derechos humanos, y promoverá una cultura de paz y no violencia escolar, debiéndose revisar, evaluar y actualizar cada dos años.
 
@@ -460,9 +460,9 @@ La capacitación permanente y de manera anual del personal escolar de conformida
 
 Cada Director escolar será responsable de la ejecución y supervisión del Plan de Intervención en Casos de Acoso Escolar.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Cualquier miembro del personal escolar deberá informar inmediatamente a la persona titular de la Dirección de la escuela de cualquier caso de acoso escolar o represalia, del cual haya sido testigo o tenga noticia.
 
@@ -486,15 +486,15 @@ IV. Informar a los padres, madres o tutores del autor y cómplices; y
 
 V. Comunicar a los padres, madres o tutores de la víctima, las medidas adoptadas para prevenir o brindar atención especializada de cualquier acto de acoso escolar o represalia.
 
-*REFORMADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 31 DE ENERO DE 2020*
 
 Los padres y madres de familia podrán reportar supletoriamente ante la Secretaría, actos de acoso escolar cuando, a su juicio, los directivos de la escuela hayan sido omisos en atender la denuncia.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Se establecerán los mecanismos gratuitos de asesoría, orientación, reporte de casos y de protección para las niñas, niños, adolescentes y jóvenes que estén involucrados en casos de violencia, acoso o maltrato escolar en cualquier modalidad, así como los mecanismos remotos de recepción a través de una línea pública de atención telefónica y por medios electrónicos.
 
@@ -540,9 +540,9 @@ V. Concientizar a los educandos sobre la problemática en torno al acoso escolar
 
 VI. Promover la resolución pacífica de conflictos para una sana convivencia escolar.
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Corresponde a la Secretaría instalar el Observatorio sobre Convivencia Escolar, como un órgano plural especializado y multidisciplinario de carácter consultivo en temas de convivencia escolar, a cargo de realizar diagnósticos en materia de violencia en el entorno escolar y de maltrato escolar, elaborar estadísticas, indicadores e informes que formulen propuestas y recomendaciones de actuación que contribuyan a mejorar la eficacia de las acciones encaminadas a prevenir, atender y erradicar el fenómeno objeto de la presente Ley.
 
@@ -554,9 +554,9 @@ Además, participarán como integrantes estratégicos la Secretaría de Gobierno
 
 La integración, forma y términos de sesionar del Consejo Técnico, así como sus atribuciones, se determinarán en el reglamento interno. Los cargos al interior serán de carácter honorífico.
 
-*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 28 Ter.
+
+*ADICIONADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Corresponde al Observatorio las siguientes funciones:
 
@@ -606,9 +606,9 @@ IV. La implementación de sanciones;
 
 V. En todos los casos, el informe reservará los datos personales de los involucrados en el acoso, de conformidad con las leyes de la materia.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 #### CAPÍTULO VII · De los Derechos, Prohibiciones y Obligaciones de la Comunidad Escolar
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 ###### Artículo 30 Bis.
 

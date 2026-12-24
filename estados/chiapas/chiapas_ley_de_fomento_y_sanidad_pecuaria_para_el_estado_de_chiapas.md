@@ -73,11 +73,11 @@ VIII. Los usos y costumbres de cada lugar.
 
 Quedan sujetos a las disposiciones de la presente ley y su reglamento, toda persona física o jurídica colectiva, pública o privada que en forma temporal o permanente, directa o indirectamente, esté relacionada con la producción, movilización, transformación, industrialización y comercialización de especies pecuarias, productos y subproductos y todos aquellos que intervengan en la prestación de servicios relacionados con la actividad pecuaria.
 
+###### Artículo 5.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P. O. NO. 304, 3ª. SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 5.
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -297,9 +297,9 @@ VI. Las demás que determine la Secretaría.
 
 Las autoridades auxiliares y de organismos auxiliares de cooperación mencionadas en los apartados anteriores, apoyaran a la Secretaria, en las actividades que sean de su competencia, atribuciones que se señalan en el reglamento de la presente Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 10.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Las Organizaciones Ganaderas, así como las comisiones y los comités que se integren con éstas, funcionarán como órganos de consulta y asesoría respecto a la formulación de programas pecuarios y zoosanitarios.
 
@@ -501,9 +501,9 @@ IV. Procesar y clasificar los embriones que se obtengan de las hembras donadoras
 
 V. Mantener informado a los productores pecuarios sobre los avances genéticos.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 22.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los centros de monta directa, bancos de semen y trasplante de embriones, tendrán a su cargo las siguientes funciones:
 
@@ -515,9 +515,9 @@ III. Prestar servicios de medicina veterinaria, investigación y demostración y
 
 IV. Contar con los servicios de un Médico Veterinario Zootecnista.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 23.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 A los campos experimentales, les corresponden las siguientes funciones:
 
@@ -587,31 +587,31 @@ XVII. Promover, fortalecer y orientar a los productores pecuarios, en la realiza
 
 #### CAPÍTULO ÚNICO · DE LAS ORGANIZACIONES
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 26.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Para los efectos de la presente Ley, la Secretaría reconocerá a aquellas Organizaciones Ganaderas constituidas en términos de la Ley de Organizaciones Ganaderas.
 
 Todo productor que se dedique a la explotación pecuaria en el Estado, con apego a lo dispuesto en la presente Ley, podrá afiliarse a la asociación ganadera de su preferencia.
 
+###### Artículo 27.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023).*
 
-###### Artículo 27.
-
 La SADER y la Secretaría, en términos de lo dispuesto en la presente Ley, su Reglamento y demás disposiciones legales aplicables, ejercerán sus atribuciones para el desempeño de las actividades que realizan las Organizaciones Ganaderas.
-
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 28.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 Las Organizaciones Ganaderas que no cumplan con lo dispuesto por esta Ley, su Reglamento y demás ordenamientos legales, serán acreedoras a las sanciones respectivas en términos de la legislación aplicable, sin perjuicio de las demás responsabilidades en que incurran con motivo del incumplimiento.
 
-*DEROGADO MEDIANTE DECRETO 204, PUBLICADA EN EL P. O. NO. 304, 3ª. SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 29.
+
+*DEROGADO MEDIANTE DECRETO 204, PUBLICADA EN EL P. O. NO. 304, 3ª. SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Se Deroga
 
@@ -655,15 +655,15 @@ X. Las demás que le confiere esta ley y su reglamento, así como otros ordenami
 
 #### CAPÍTULO ÚNICO · DE LA ENSEÑANZA E INVESTIGACIÓN PECUARIAS
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 31.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría podrá establecer convenios de colaboración con las instituciones de educación superior, orientados a la capacitación, actualización y asistencia técnica de los productores pecuarios y de todo aquel personal involucrado en los programas de sanidad e inocuidad pecuaria, así como el fomento a la Ganadería.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 32.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 En beneficio de la actividad pecuaria del Estado, la Secretaría podrá establecer convenios de colaboración con las instituciones de educación superior, para el desarrollo de investigaciones tendientes a la generación de nuevas tecnologías, desarrollo de nuevos productos, soluciones para la atención de la problemática ganadera, diagnóstico sobre la condición zoosanitaria del Estado, análisis estadístico y epidemiológico de alto nivel, formación de recursos humanos, entre otros.
 
@@ -681,9 +681,9 @@ Se crea la Comisión de Movilización, con el objeto de revisar, controlar y ver
 
 La Comisión de Movilización, operará en los términos que se establezcan en sus Lineamientos Operativos de esta comisión.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 35.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 La Comisión de Movilización, para su debida instalación y funcionamiento, estará integrada de manera honorífica y sin retribución alguna, por miembros e invitados permanentes señalados en los Lineamientos Operativos de la Comisión.
 
@@ -759,21 +759,21 @@ VI. Las demás instituciones que considere necesaria la Comisión de Movilizaci�
 
 #### CAPÍTULO ÚNICO · DE SU INTEGRACION Y ATRIBUCIONES
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 43.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Se crea la Comisión Interinstitucional para la Regulación de los Centros de Sacrificio, que tendrá como objetivo analizar, revisar y verificar que los proyectos para la construcción, rehabilitación, equipamiento y operación de dichos centros, así como sus reglamentos, cumplan con las normas federales y estatales que correspondan, y en su caso validar y autorizar los mismos; vigilando el debido cumplimiento de las NOM´s y acuerdos.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 44.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La CIRCS, para su debida instalación y funcionamiento, estará integrada de manera honorífica por miembros e invitados permanentes, señalados en los lineamientos operativos de la comisión.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 45.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La CIRCS, tendrá las atribuciones siguientes:
 
@@ -809,15 +809,15 @@ Los integrantes de las vocalías en el ámbito de su competencia llevarán a cab
 
 #### CAPÍTULO ÚNICO · DE SU OBJETO, INTEGRACION Y ATRIBUCIONES
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 47.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 El Grupo Estatal de Emergencia de Sanidad Animal, es un órgano interinstitucional, que tiene como objeto reunirse cuando se presente alguna contingencia zoosanitaria dentro del Estado de Chiapas, el cual para su funcionamiento deberá cumplir con las disposiciones establecidas en la legislación Federal, Estatal y Municipal, en las NOM´s y acuerdos y otras disposiciones legales aplicables.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 48.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 El GEESA, para su debida instalación y funcionamiento, estará integrado de manera honorífica, por miembros e invitados permanentes, señalados en el Reglamento.
 
@@ -835,9 +835,9 @@ III. Evitar la propagación de las diversas enfermedades que pongan en grave rie
 
 IV. Las demás que señalen las Reglas de Operación del GEESA.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 50.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Para el cumplimiento de los objetivos del GEESA, el territorio estatal se divide en quince regiones de la siguiente manera:
 
@@ -871,15 +871,15 @@ XIV. Tulijá Tseltal Chol y
 
 XV. Meseta Comiteca Tojolabal.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 51.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las actividades que se desarrollen en estas regiones, serán normadas y dirigidas técnicamente por la Comisión del GEESA en coordinación con la Secretaría, a través de operativos de emergencia, debiendo las dependencias estatales, federales, municipales y productores pecuarios, colaborar en el ámbito de sus atribuciones y facultades.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 52.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Una vez confirmada la presencia de la enfermedad que ponga en riesgo la actividad pecuaria dentro del territorio estatal, previo análisis de riesgo, el titular de la Secretaría, hará la declaratoria de emergencia zoosanitaria en el Estado, convocando al GEESA, para incorporarse de inmediato a realizar las funciones que se le tienen preasignadas.
 
@@ -959,9 +959,9 @@ VII. Elaboración de obras de recuperación y captación de aguas pluviales, par
 
 VIII. Las demás que sean necesarias para el fortalecimiento de los productores pecuarios.
 
-(SE DEROGA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
-
 ###### Artículo 58.
+
+(SE DEROGA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
 
 Se Deroga.
 
@@ -969,9 +969,9 @@ Se Deroga.
 
 Los ganaderos, pequeños propietarios, ejidatarios y colonos que tengan en explotación pastizales naturales, deberán cumplir con los coeficientes de agostadero de conformidad con lo establecido en la Ley Agraria, así como con las disposiciones que para tal efecto emita la Secretaría.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 60.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Con el fin de incrementar la producción y la productividad pecuaria, se desarrollarán las siguientes actividades:
 
@@ -1045,37 +1045,37 @@ Incurrirá en responsabilidad, todo aquel productor que ocasione daños a semovi
 
 Toda persona que intencionalmente corte y/o destruya las cercas de alambre o las naturales, será sancionada conforme a lo establecido en el Código Penal para el Estado de Chiapas.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ### TÍTULO DÉCIMO · DE LA INOCUIDAD Y LAS BUENAS PRÁCTICAS PECUARIAS
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 #### CAPÍTULO ÚNICO · GENERALIDADES
 
+###### Artículo 71.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 71.
 
 La Secretaría coadyuvará, a petición de la SADER, en la verificación y supervisión que en materia de inocuidad y buenas prácticas pecuarias, se establezca en el Reglamento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 72.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría, en materia de inocuidad y buenas prácticas pecuarias, se apegará en todo momento a lo establecido en la Ley Federal de Sanidad Animal.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 73.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 Los Centros de Sacrificio deberán contar con instalaciones y equipos, que permitan realizar las buenas prácticas de higiene, proceso sanitario de la carne y buenas prácticas de manufactura; para elevar la calidad sanitaria de los productos cárnicos obtenidos.
+
+###### Artículo 74.
 
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 74.
 
 El Ejecutivo del Estado podrá crear, con la cooperación de las organizaciones ganaderas, un cuerpo de técnicos e inspectores, dependientes de la secretaría, para que coadyuven con las autoridades competentes y auxiliares en las labores de inspección a las UPP, PSG y PG, con el fin de promover la inocuidad y buenas prácticas pecuarias en apego a lo establecido en las Legislaciones Federales y Estatales.
 
@@ -1083,15 +1083,15 @@ El Ejecutivo del Estado podrá crear, con la cooperación de las organizaciones 
 
 Queda prohibido a los propietarios de granjas y establos, Centros de Sacrificio, plantas empacadoras, industrializadoras, Centros de Acopio, los transportadores e introductores, así como los expendios, y a la población en general, el uso de sustancias no autorizadas, contaminadas y/o procedentes de animales enfermos, para la elaboración, producción y comercialización de productos y subproductos pecuarios para la alimentación animal y consumo humano; en caso de incumplimiento del presente artículo se sujetaran a las sanciones que establece el artículo 252 de la presente Ley, sin perjuicio de la aplicación de otras sanciones previstas en diversos ordenamientos legales.
 
-(DEROGACION MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
-
 ###### Artículo 76.
+
+(DEROGACION MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
 
 Se Deroga.
 
-*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 77.
+
+*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Se Deroga.
 
@@ -1101,15 +1101,15 @@ El personal de la Secretaría en coadyuvancia con las autoridades de salud, real
 
 Cuando en ejercicio de sus funciones el personal observe anomalías que expongan a un riesgo la salud de la población o contravengan la legislación sanitaria, deberá dar aviso a las autoridades de salud.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ### TÍTULO DÉCIMO PRIMERO · DE LA CLASIFICACIÓN DE LAS ESPECIES PECUARIAS
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 #### CAPÍTULO I · DEL GANADO BOVINO
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 79.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 El ganado bovino se clasifica en:
 
@@ -1119,15 +1119,15 @@ b) Ganado bovino productor de leche.
 
 c) Ganado bovino de doble propósito.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 80.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Se entiende por ganado bovino productor de carne, a los semovientes de razas reconocidas y a las cruzas que permitan la producción de carne para su comercialización.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 81.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Se entiende por ganado bovino productor de leche, a los semovientes de razas reconocidas que permitan la producción de leche para su comercialización.
 
@@ -1135,87 +1135,87 @@ Se entiende por ganado bovino productor de leche, a los semovientes de razas rec
 
 Se entiende por ganado bovino de doble propósito a los semovientes de razas reconocidas por sus cruzas que permiten la producción de carne y leche para su comercialización.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 83.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 Es obligación de los productores de ganado bovino, estar debidamente registrados ante el PGN, así como también que la totalidad de los semovientes que integren su hato ganadero cuenten con Identificador Oficial.
+
+###### Artículo 84.
 
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 84.
 
 El personal de la Secretaría en coadyuvancia con las autoridades auxiliares y organismos auxiliares de cooperación, realizará verificaciones o inspecciones sanitarias generales, en establos, plantas industriales, Centros de Acopio y corrales de engorda.
 
 Cuando en ejercicio de sus funciones, el personal observe anomalías que representen un riesgo a la salud animal o pública o contravengan la legislación sanitaria, éstas deberán dar aviso a las autoridades competentes.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 85.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría fomentará en los productores de ganado, integrarse en un Sistema Producto Pecuario para la creación de regiones o cuencas productoras para garantizar el abasto, producción y comercialización de los productos en la entidad.
 
-*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 86.
 
-Se Deroga.
-
 *DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
+Se Deroga.
 
 ###### Artículo 87.
 
-Se Deroga.
+*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
-((DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
+Se Deroga.
 
 ###### Artículo 88.
 
-Se Deroga.
+((DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).
 
-*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+Se Deroga.
 
 ###### Artículo 89.
 
-Se Deroga.
-
 *DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
+Se Deroga.
 
 ###### Artículo 90.
 
-Se Deroga.
-
 *DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
+Se Deroga.
 
 ###### Artículo 91.
 
-Se Deroga.
-
 *DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
+Se Deroga.
 
 ###### Artículo 92.
 
-Se Deroga.
-
 *DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
+Se Deroga.
 
 ###### Artículo 93.
 
+*DEROGADA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 Se Deroga.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 #### CAPÍTULO II · DE LA AVICULTURA
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 94.
 
 Se entiende por avicultura a la práctica de cuidar y criar aves como animales domésticos con diferentes fines y la cultura que existe alrededor de esta actividad de crianza, centrándose no solamente en la crianza de aves, sino también a la producción de carne y huevo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 95.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las granjas avícolas deberán contar con las instalaciones, equipos higiénicos y medidas de bioseguridad de acuerdo con las NOM´s y Lineamientos vigentes aplicables en las materias de sanidad e impacto ambiental.
 
@@ -1243,9 +1243,9 @@ Para el control sanitario y la movilización de las aves, productos y subproduct
 
 Para la introducción o salida del Estado de aves, productos y subproductos en estado natural, refrigerados, congelados o industrializados, será aplicable lo establecido en el capítulo relativo a movilización de animales, en todo aquello que sea procedente.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 #### CAPÍTULO III · DE LA APICULTURA
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 102.
 
@@ -1287,9 +1287,9 @@ A petición de los propietarios de colmenas, la Secretaría colaborará con ello
 
 Se prohíbe el uso de fierros y marcas no registradas o no refrendadas, así como utilizar las marcas de otros apicultores registrados.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 112.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Toda persona que utilice fierros, marcas o señales de la cual no sea titular, se le aplicarán las sanciones establecidas en la presente Ley.
 
@@ -1309,9 +1309,9 @@ La inspección de los apiarios, colmenas, productos, subproductos, instalaciones
 
 La persona que movilice sus colmenas, según las épocas de cosecha, deberá cumplir con los requisitos establecidos en el reglamento de la presente ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 117.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Todo embarque de miel, productos o subproductos, se realizará conforme a lo establecido en el Reglamento que al efecto se expida.
 
@@ -1327,17 +1327,17 @@ La Secretaría, promoverá el mejoramiento genético de la especie abeja, median
 
 Los productores apícolas están obligados a cooperar en las campañas zoosanitarias y para el control de la abeja africana, conforme lo establezcan las autoridades correspondientes.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 #### CAPÍTULO IV · DE LA PORCICULTURA
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 121.
 
 Se entiende por porcicultura a toda persona que se dedique a la crianza de cerdos con fines industriales conociendo todos los principios científicos en los cuales se fundamenta la crianza. Saber la técnica o provecho que se puede obtener de la producción de cerdos.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 122.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las granjas porcinas, deberán contar con instalaciones, equipos higiénicos y medidas de bioseguridad de acuerdo con las NOM´s y demás normatividad aplicable en materia zoosanitaria y de impacto ambiental.
 
@@ -1349,9 +1349,9 @@ La Secretaría podrá asesorar a las personas que se dediquen o vayan a dedicars
 
 Las personas que se dediquen a la porcicultura están obligadas a registrarse ante la Secretaría, para que los acredite como porcicultor, previo cumplimiento de los trámites que se establecen en el reglamento de esta ley.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 125.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Se faculta a las autoridades competentes, auxiliares y de competencia, para que realicen verificaciones e inspecciones a las instalaciones de granjas porcinas o locales para efectos de verificar el cumplimiento de las NOM´s, la presente Ley y su Reglamento; en caso contrario notificará a la Secretaría de las irregularidades detectadas para que proceda como corresponda.
 
@@ -1359,13 +1359,13 @@ Se faculta a las autoridades competentes, auxiliares y de competencia, para que 
 
 Para el control sanitario y movilización de cerdos, productos y subproductos, se observará lo dispuesto en los capítulos de sanidad y movilización que contiene la presente ley, en todo aquello que les fuere aplicable.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 #### CAPÍTULO V · DE LA OVINOCULTURA Y CAPRINOCULTURA
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 127.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Se entiende por ovinocultura y caprinocultura a toda persona que se dedique a la cría, reproducción, mejoramiento genético y explotación de ganado ovino y caprino para varios fines, contando para ello con áreas designadas para esta actividad, instalaciones y equipos que resguarden la debida sanidad e higiene en términos de lo establecido en el Reglamento de esta Ley.
 
@@ -1397,9 +1397,9 @@ Para el control sanitario y movilización de Ovinos y Caprinos, productos y subp
 
 #### CAPÍTULO I · DE LA SANIDAD PECUARIA
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 134.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Se declara de interés público el diagnóstico, detención, prevención, control y erradicación de las enfermedades y plagas que afecten a las especies domésticas productivas, productos y subproductos, así como el control de la entrada, salida y movilización interna de los mismos en el Estado, sin perjuicio de lo que a este respecto establezcan la Ley Federal de Sanidad Animal y otros ordenamientos legales aplicables.
 
@@ -1421,55 +1421,55 @@ II. Arrojar a mares, ríos, arroyos, canales, presas, lagunas o cualquier depós
 
 III. Comprar, vender, trasladar o realizar cualquier operación con animales o sus despojos cuando éstos hayan sido contaminados por enfermedad infectocontagiosa o cualquier otro elemento dañino para la salud humana.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 137.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 La Secretaría, en coordinación con las autoridades auxiliares y de cooperación, promoverá la implementación de sistemas de desnaturalización y procesamiento de despojos de animales, productos y subproductos que representen un riesgo sanitario e implementará acciones para fomentar la sanidad e inocuidad de las especies domesticas productivas, apegándose a lo establecido por las NOM's.
 
 #### CAPÍTULO II · DE LAS CAMPAÑAS Y MEDIDAS ZOOSANITARIAS
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 138.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Se declaran de observancia obligatoria y de interés público, las campañas zoosanitarias para la prevención, control y erradicación de enfermedades que dicten las autoridades federales al respecto, por lo que es de carácter general la obligación de acatar las disposiciones y participar activamente en estas para la protección de la salud animal y pública.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 139.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría en coordinación con el SENASICA y los Ayuntamientos, implementará las estrategias que requieran las campañas zoosanitarias en el territorio del Estado, en caso de un diagnóstico o bajo sospecha de la presencia de alguna enfermedad o plaga que ponga en riesgo la salud animal o pública.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 140.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Con el objetivo de preservar la sanidad animal y la salud pública, toda UPP, así como todo PSG y PG, deberán participar anualmente en las campañas zoosanitarias oficiales, y en todas aquellas de vigilancia epidemiológica que determine la autoridad sanitaria en el Estado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 141.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Cuando se comprueben los avances obtenidos en una campaña zoosanitaria dentro del Estado y se cumplan los requisitos para obtener de la autoridad federal el reconocimiento oficial de un nuevo estatus zoosanitario, el Gobierno del Estado, a petición de las organizaciones de productores pecuarios, solicitara a la autoridad federal la certificación correspondiente.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 142.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 Para la implementación de las campañas zoosanitarias en el Estado, la Secretaría podrá auxiliarse de los organismos auxiliares de cooperación, conforme a las bases que establezca.
+
+###### Artículo 143.
 
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
-###### Artículo 143.
-
 El control, diagnóstico de enfermedades, vacunación y desinfección de las explotaciones pecuarias, serán efectuadas por personal oficial, personal de los organismos auxiliares o por Médicos Veterinarios Zootecnistas, afiliados al Colegio Estatal de Médicos Veterinarios Zootecnistas de Chiapas y autorizados por la SADER y la Secretaría.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 144.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría podrá dictar medidas zoosanitarias para prevenir, controlar y evitar la propagación de enfermedades o Plagas que afecten a las especies pecuarias, así como a la fauna silvestre, las cuales serán de observancia obligatoria, estableciendo el área de aplicación y la vigencia de dichas medidas, siendo obligatoria su observancia para todos los productores relacionados, y cumpliendo las disposiciones de la Ley Federal de Salud Animal y las que resulten aplicables.
 
@@ -1481,9 +1481,9 @@ Cuando algún Productor Pecuario se negare, sin causa justificada, a efectuar en
 
 Cuando la autoridad federal declare emergencias o contingencias zoosanitarias, el Gobierno del Estado, las autoridades municipales y los productores de las zonas afectadas tendrán la obligación de cooperar con los organismos federales, estatales y demás autoridades competentes, en las actividades de diagnóstico, detección, prevención, control, erradicación de la enfermedad que se trate y la desinfección y despoblación de la explotación pecuaria, según sea el caso.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 147.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los Ayuntamientos están obligados a colaborar con las autoridades competentes, así como con las autoridades auxiliares, a efecto de que se realicen las campañas y medidas zoosanitarias dentro del territorio del municipio.
 
@@ -1493,11 +1493,11 @@ Los ayuntamientos municipales, coadyuvarán con las autoridades competentes y de
 
 La inspección zoosanitaria se deberá realizar constantemente, así como dar a conocer a las autoridades competentes y auxiliares sobre el resultado que se obtenga.
 
+###### Artículo 149.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 149.
 
 Mientras se encuentre vigente la declaración de cuarentena de una región o de una explotación pecuaria, no se expedirán a los propietarios y/o comercializadores Guías de Tránsito y demás requisitos que establezca la SADER, para los animales de la zona o predios afectados, exceptuando a los Animales destinados al sacrificio inmediato, previa inspección zoosanitaria y orden de sacrificio otorgado por una autoridad competente.
 
@@ -1505,9 +1505,9 @@ Mientras se encuentre vigente la declaración de cuarentena de una región o de 
 
 La Secretaría Coadyuvará con las autoridades competentes y auxiliares en la emisión de la restricción de la movilización de animales de las UPP, que resulten sospechosos y/o positivos de alguna enfermedad infectocontagiosa.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 151.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Es obligatorio que los Productores Pecuarios envíen a sacrificio inmediato, con inspección veterinaria oficial, a los Animales que resulten reactores y/o positivos a alguna enfermedad infectocontagiosa, en un término no mayor a 10 días naturales previa orden de sacrificio otorgada por una autoridad competente.
 
@@ -1519,35 +1519,35 @@ Se prohíbe la entrada o salida del Estado, de animales infectados de enfermedad
 
 Serán de observancia obligatoria las medidas que en materia de sanidad animal, establezcan la SADER, la Secretaría y demás autoridades competentes.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 154.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Para el caso de medidas zoosanitarias no previstas en la Ley Federal de Sanidad Animal, la Secretaría las establecerá en el Estado, teniendo éstas el mismo carácter de obligatorio.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 155.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 El Reglamento establecerá las enfermedades que se considerarán exóticas, epizoóticas, zoonóticas, enzoóticas, infecciosas y parasitarias.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 156.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Los oficiales de inspectoría pecuaria y de los centros de sacrificio, así como los inspectores pecuarios, que detecten en el embarque, desembarque y/o en tránsito, ganado mayor y/o especies menores afectados por heridas, plagas o enfermedades riesgosas, deberán detenerlo y comunicarlo de inmediato a la Secretaría, a la SADER y al Ayuntamiento Municipal que corresponda, en término de lo establecido por la presente Ley.
 
+###### Artículo 157.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
-###### Artículo 157.
-
 Queda prohibido a los Médicos Veterinarios Zootecnistas, así como los acopiadores, engordadores, comercializadores y productores, y en general a cualquier persona, retirar el Identificador Oficial que posean los animales cuando se les realicen nuevas pruebas diagnósticas contra la tuberculosis bovina y brucelosis. En caso de que el animal de que se trate no cuente con Identificador Oficial, se le deberá colocar inmediatamente el correspondiente, lo anterior sin perjuicio de la aplicación de la sanción establecida en las fracciones XXXVI y XL del artículo 252 de la presente Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 158.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Toda persona que tenga conocimiento de la aparición de cualquier plaga o enfermedad que afecte a los animales deberá comunicarlo de inmediato a la Secretaría y/o autoridades auxiliares en materia sanitaria para que se tomen las medidas pertinentes.
 
@@ -1569,17 +1569,17 @@ Las disposiciones del presente capítulo serán aplicables en lo conducente a la
 
 #### CAPÍTULO III · DE LA INSPECCIÓN Y VERIFICACION PECUARIA
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 163.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La inspección y verificación pecuaria, tiene como objeto explorar, examinar, revisar físicamente en dinámica, estática y documentalmente los animales, productos y subproductos e instalaciones con la finalidad de dar cumplimiento con lo establecido en la presente Ley y demás aplicaciones vigentes para su desarrollo y aprovechamiento.
 
 En general en todo lo relacionado a la preservación, explotación racional de la especie, sanidad e inocuidad, la regulación de la movilización de los animales y el abigeato.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 164.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 La Secretaría llevará a cabo en el territorio estatal el servicio de inspección y verificación de animales, productos y subproductos, en estricto apego a la Ley de Procedimientos Administrativos para el Estado de Chiapas, a través de:
 
@@ -1631,9 +1631,9 @@ Los verificadores, para practicar visitas, deberán estar provistos de orden esc
 
 Al iniciar la visita, el verificador deberá exhibir credencial vigente con fotografía, expedida por la autoridad competente que lo acredite para desempeñar dicha función, así como la orden expresa a la que se refiere el artículo anterior de la presente Ley, de la que deberá dejar copia al propietario, responsable, encargado u ocupante del establecimiento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 169.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 De toda visita de verificación se levantará acta circunstanciada, en presencia de dos testigos propuestos por la persona con quien se hubiere entendido la diligencia o por el verificador si aquélla se hubiere negado a proponerlos.
 
@@ -1663,9 +1663,9 @@ VIII. Declaración del visitado, si quisiera hacerla; y
 
 IX. Nombre y firma de quienes intervinieron en la diligencia incluyendo los de quien la hubiere llevado a cabo. Si se negaren a firmar el visitado o su representante legal, ello no afectará la validez del acta, debiendo el verificador asentar la razón relativa.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 171.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los visitados podrán formular observaciones en el acto de la diligencia y ofrecer pruebas en relación a los hechos contenidos en ella, o bien, presentarlas por escrito, para su defensa dentro del término de cinco días hábiles siguientes a la fecha en que se realizó la visita de verificación.
 
@@ -1701,9 +1701,9 @@ Los laboratorios públicos y privados deberán obtener de la Federación a trav�
 
 Las funciones y condiciones mínimas de bioseguridad de los laboratorios de diagnóstico clínico veterinario, se desarrollarán en los términos establecidos en el Reglamento de esta Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 179.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría podrá suscribir convenios de colaboración y/o acuerdos de coordinación con la Federación, con el Colegio de Médicos Veterinarios Zootecnista de Chiapas, instituciones de investigación y académicas en materia de laboratorios de pruebas y/o diagnóstico clínico veterinario.
 
@@ -1711,9 +1711,9 @@ La Secretaría podrá suscribir convenios de colaboración y/o acuerdos de coord
 
 #### CAPÍTULO I · DE LA MOVILIZACIÓN
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 180.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría, tiene la facultad exclusiva del diseño, validación, impresión, distribución y control de las Guías de Tránsito, siendo el único documento oficial estatal para la movilización de Animales, productos y subproductos.
 
@@ -1729,11 +1729,11 @@ IV. Las demás que determine el Reglamento.
 
 Las Guías de Tránsito se expedirán por triplicado, pudiendo su obtención realizarse de manera electrónica de acuerdo a las disposiciones que para tal efecto prevea el Reglamento.
 
+###### Artículo 181.
+
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
-###### Artículo 181.
 
 La Secretaría, a solicitud de las Uniones Ganaderas y/o Asociaciones Ganaderas legalmente constituidas, otorgará formatos de Guías de Tránsito, bajo control y previo pago de los derechos correspondientes, verificando que para tal efecto se cumplan los requisitos establecidos en la presente Ley, las anteriormente citadas, deberán cumplir con el registro de funcionalidad expedido por la Secretaría.
 
@@ -1743,9 +1743,9 @@ Además del supuesto anterior, la Secretaría otorgará Guías de Tránsito a lo
 
 Para la expedición de las Guías de Tránsito, las Uniones Ganaderas y/o Asociaciones Ganaderas, deberán capturar la información relacionada al suministro de las Guías de Tránsito de manera correcta en el Sistema Informático para el control de los mismos, dentro de su demarcación territorial.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 183.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Toda movilización de animales, productos y subproductos, deberán ampararse con la guía de tránsito oficial, con vigencia de cinco días naturales a partir de su expedición, en los horarios establecidos dependiendo la especie, clasificándose de la siguiente manera:
 
@@ -1761,15 +1761,15 @@ Bajo ningún concepto, se permitirá la movilización de animales, productos y s
 
 Con el fin de autorizar la guía de tránsito, se deberá contar con la presencia obligatoria del inspector pecuario acreditado por la secretaria, para realizar la inspección y verificación física de animales, productos y subproductos a movilizar.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 185.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las Uniones Ganaderas y/o Asociaciones Ganaderas, sólo podrán expedir las Guías de Tránsito dentro de su demarcación territorial.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 186.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Para la movilización de las especies pecuarias dentro y fuera del territorio del Estado, serán de carácter obligatorio, además de las disposiciones de la presente Ley y su Reglamento, las establecidas en las NOM´s y acuerdos, atendiendo a las zonas de origen, destino, y motivos de movilización.
 
@@ -1777,9 +1777,9 @@ Para la movilización de las especies pecuarias dentro y fuera del territorio de
 
 Las guías de tránsito deberán ser autorizadas por el inspector pecuario del municipio al que se encuentre adscrito, así mismo, bajo ningún motivo, el inspector pecuario podrá firmar para otra organización ganadera y Municipio que no corresponda a su acreditación de acuerdo a las disposiciones emitidas por esta ley y su reglamento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 188.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Las Asociaciones Ganaderas que estando afiliadas a una Unión Ganadera decidan afiliarse a otra, deberán hacerlo del conocimiento inmediato de la Secretaría exhibiendo su baja y alta respectiva. Teniendo la obligación de hacer la devolución de las Guías de Tránsito que les fueron otorgadas a la Unión Ganadera de la cual se separan.
 
@@ -1799,21 +1799,21 @@ III. Que realice la movilización de manera ilegal sin documentación;
 
 IV. Y demás que señale la presente Ley y su reglamento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 191.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los conductores de vehículos que movilicen o trasladen Animales, productos y subproductos, tienen la obligación de detenerse en los PVI-I, identificarse y exhibir las Guías de Tránsito que amparen la movilización de las especies pecuarias, de no hacerlo así se estará a lo dispuesto por lo establecido para el caso por esta Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 192.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Si por causa de fuerza mayor o caso fortuito, Animales, productos y subproductos no llegan al lugar de su destino, el propietario o conductor deberá presentarse ante el inspector de la Secretaría de la zona donde se encuentre, para informar el motivo de su omisión, quien dará pauta para cancelar las guías, expresando las razones que lo justifiquen.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 193.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los oficiales de inspectoría pecuaria y los inspectores pecuarios, que detecten en el embarque, desembarque y/o en tránsito, ganado mayor y/o especies menores afectados por heridas, plagas o gusaneras, deberán aplicar el procedimiento establecido por el Reglamento.
 
@@ -1821,9 +1821,9 @@ Los oficiales de inspectoría pecuaria y los inspectores pecuarios, que detecten
 
 En los casos de la movilización de animales con destino al sacrificio, se deberá entregar al administrador del centro de sacrificio la documentación requerida en términos del reglamento de la presente Ley. Lo mismo se efectuará en caso de hatos cuarentenados o en caso de que exista evidencia de utilización de sustancias prohibidas.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 195.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los requisitos para la movilización en casos específicos de especies pecuarias, se establecerán en el Reglamento.
 
@@ -1935,9 +1935,9 @@ Queda estrictamente prohibido herrar con plancha llena, alambres, ganchos, argol
 
 Todo dueño de ganado mayor o de especies menores para su explotación, tienen la obligación de identificarlos conforme a lo que establece el reglamento de la presente Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 218.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Todo fierro o marca de herrar que sirva para acreditar la propiedad de los Animales y/o Semovientes, deberá ser registrado por su propietario ante la presidencia municipal de su domicilio, lo anterior atendiendo a lo que para tal efecto disponga el Reglamento.
 
@@ -1949,9 +1949,9 @@ Cada propietario de ganado, podrá tener un fierro, marca, señal o tatuaje, aun
 
 La periodicidad con la que debe revalidarse el registro de fierro, marcas y señales, será al inicio de cada administración municipal, de conformidad con lo establecido en el Reglamento de la presente Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 221.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los Ayuntamientos expedirán la constancia de registro de fierro marcador, el título de fierro y la credencial del registro respectivo, mediante el sistema de registro de fierro que determine la Secretaría, remitiendo las copias de los documentos a la Secretaría en la forma que establezca el Reglamento.
 
@@ -1977,9 +1977,9 @@ Las dependencias estatales correspondientes podrán constituir los fideicomisos 
 
 Las dependencias del Gobierno del Estado, en el ámbito de su competencia y con la cooperación de las asociaciones ganaderas y uniones ganaderas regionales, fomentarán la realización de concursos, tianguis y exposiciones pecuarias regionales, estatales, nacionales e internacionales, en el lugar y época que juzguen pertinentes, concediendo premios y reconocimientos que estimulen a los expositores participantes.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 226.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las ferias, tianguis, exposiciones y eventos similares pecuarios para su autorización deberán cumplir con las instalaciones adecuadas, apegarse a los lineamientos en materia de bioseguridad que emita la Secretaría en coordinación con la SADER y CFPP, las que serán publicadas en el Periódico Oficial del Estado, y cumplir con el marco legal vigente que corresponda.
 
@@ -1995,27 +1995,27 @@ TÍTULO DÉCIMO SÉPTIMO DE LOS CENTROS DE SACRIFICIO DE ANIMALES,
 
 COMERCIALIZACIÓN DE LOS PRODUCTOS PECUARIOS E INOCUIDAD Y BUENAS PRÁCTICAS
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 229.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 En los municipios se establecerán Centros de Sacrificio de Especies Pecuarias, atendiendo al crecimiento económico y a las necesidades del propio municipio, los cuales para su funcionamiento se regirán por lo establecido en la presente Ley, el Reglamento, las NOM´s y acuerdos, así como por la legislación municipal en la materia, estas disposiciones serán obligatorias para los usuarios eventuales y permanentes de dichos centros.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 230.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Es facultad de la CIRCS, señalar y autorizar el radio distante de los centros de población, para la instalación de los Centros de Sacrificio, de conformidad a lo que establece la presente Ley, la Ley Federal de Sanidad Animal, la Ley General de Salud, las NOM´s y acuerdos y el Reglamento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 231.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los Centros de Sacrificio serán objeto de visitas de verificación, en cuanto a su infraestructura, operatividad, funcionamiento y acatamiento a las disposiciones legales que deben observar, lo anterior en los términos que para tal efecto prevea el Reglamento y demás disposiciones legales aplicables.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 232.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Los Centros de Sacrificio se clasifican en:
 
@@ -2033,29 +2033,29 @@ La Secretaría fomentará con los Ayuntamientos y las Organizaciones Ganaderas, 
 
 Cada centro de sacrificio privado, concesionado o municipal en el ámbito de su competencia, coadyuvará con las autoridades competentes y autoridades auxiliares para la observancia de esta Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 234.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La autoridad municipal, representante legal o concesionario del Centro de Sacrificio, deberá contratar los servicios de un Médico Veterinario Zootecnista, acreditado por la Secretaría, quien será el responsable de vigilar el cumplimiento de las disposiciones previstas en la presente Ley y su Reglamento, haciéndose acreedores a las sanciones que los mismos ordenamientos jurídicos establecen para el caso de su incumplimiento.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 235.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Para la movilización de Animales con destino al sacrificio, se deberá entregar la Guía de Tránsito y demás documentos que exige la presente Ley al administrador del Centro de Sacrificio, esta documentación deberá permanecer en el Centro de Sacrificio a la disposición de las autoridades competentes, auxiliares y de cooperación. De no cumplir con lo establecido en este artículo se hará acreedor a las sanciones que la presente Ley, el Reglamento y demás disposiciones legales establezcan.
 
 Para el sacrificio de ganado bovino procedente de hatos cuarentenados, además de la documentación establecida en el primer párrafo de este artículo, se deberá presentar la orden de sacrificio expedida por el oficial del SENASICA.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 236.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La autoridad municipal podrá otorgar concesiones para el establecimiento de Centros de Sacrificio, por un periodo máximo de tres años a partir del inicio de su administración, en la cual en el ámbito de su competencia, coadyuvará con las autoridades competentes y autoridades auxiliares para la observancia de esta Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 237.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Queda Prohibido a todo productor, introductor, tablajero o comercializador retirar en pie Animales que hayan ingresado a los Centros de Sacrificio para su sacrificio, únicamente podrán retirarlos en canal.
 
@@ -2069,9 +2069,9 @@ La observancia de la presente Ley y su Reglamento, será obligatoria para los ta
 
 Cuando el propietario o productor pecuario tuviere la necesidad de sacrificar ganado para la subsistencia de los rancheros, vaqueros y pastores, o porque los animales fueran broncos, deberá apegarse a lo ordenado en el Reglamento de la presente Ley.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 240.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Únicamente podrán ser sacrificados Animales previa inspección ante- mortem, realizada por el oficial de inspectoría pecuaria en Centros de Sacrificio.
 
@@ -2089,21 +2089,21 @@ La Secretaría podrá celebrar convenios con las autoridades federales y municip
 
 #### CAPÍTULO ÚNICO · DE LOS CENTROS
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 243.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Son Centros de Acopio Pecuario, aquellos lugares que cuentan con infraestructura y equipo, con las características técnicas apropiadas, para conjuntar animales en pie para su comercialización.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 244.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 La Secretaría podrá coadyuvar con Productores Pecuarios, comercializadores e industriales, para establecer Centros de Acopio estratégicos, que faciliten la comercialización de Animales, así como para el fortalecimiento de los controles zoosanitarios en la entidad.
 
-*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
-
 ###### Artículo 245.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 Para efectos de conservar y mejorar los estatus zoosanitarios y la Trazabilidad, los propietarios, concesionarios que se dediquen al acopio de Animales y/o Semovientes, están obligados a registrarse ante la Secretaría, para formar parte del padrón estatal, debiendo informar sus actividades mediante el Sistema Informático, o en su caso llevar un libro de registro donde describirán las movilizaciones de ganado que realicen y demás operaciones que determine el Reglamento.
 
@@ -2119,9 +2119,9 @@ Toda persona que infrinja las disposiciones contenidas en esta Ley y su Reglamen
 
 La Secretaría a través de la Unidad de Apoyo Jurídico, podrá sancionar a los particulares por las infracciones cometidas, debiendo observar que el acto u omisión se encuentre dentro de los supuestos establecidos en la ley o su reglamento, fundando y motivando su resolución, tomando en cuenta la gravedad de la infracción, las circunstancias del caso o reincidencia del infractor, entendiéndose por reincidente al infractor que haya sido sancionado anteriormente, por el mismo hecho u omisión que prevé la presente Ley o su Reglamento.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 248.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Se consideran agravantes, las circunstancias de tiempo, modo, lugar o auxilio de otras personas que concurran en la infracción, que causen un perjuicio mayor a un tercero o a la sociedad, o faciliten la conducta dolosa del infractor; debiendo tomar en cuenta, además las siguientes consideraciones.
 
@@ -2201,9 +2201,9 @@ XV. No Proporcionar a la Secretaría, la información sobre los servicios zoosan
 
 XVI. Las análogas a las descritas con anterioridad.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 252.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Son infracciones administrativas, con multa de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización, las siguientes:
 
@@ -2315,9 +2315,9 @@ A toda persona que utilice clembuterol y demás sustancias prohibidas que se se�
 
 Cualquier productor pecuario que tenga conocimiento de la existencia de un centro de sacrificio que sea clandestino, deberá realizar la denuncia ante las autoridades competentes o auxiliares.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 255.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 A los servidores públicos y/o prestadores de servicios competentes en esta materia, que haciendo uso de sus atribuciones y facultades, promuevan, instruyan o ejecuten el otorgamiento de exenciones de revisión de documentación comprobatoria de propiedad en los pasos obligados de casetas de control zoosanitario y rutas establecidas para el tránsito de semovientes, se les aplicará una multa de cincuenta a cien días de salario mínimo general vigente en el Estado, dándose el aviso o denuncia correspondiente a la Secretaría de la Honestidad y Función Pública o Fiscalía General del Estado, para que procedan de acuerdo a sus facultades.
 
@@ -2367,9 +2367,9 @@ Las autoridades competentes harán uso de las medidas legales necesarias, incluy
 
 Cuando en una misma acta se hagan constar dos o más infracciones, en la resolución respectiva, las multas o sanciones se determinarán separadamente así como el monto total de todas ellas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
-
 ###### Artículo 261.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 Las oficinas recaudadoras de la Secretaría de Hacienda, serán las encargadas de recibir el pago de las sanciones y/o multas impuestas a los infractores.
 

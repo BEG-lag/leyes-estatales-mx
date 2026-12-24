@@ -25,9 +25,9 @@ El propósito fundamental será el de fomentar la participación ciudadana y de 
 
 Para efectos de cumplimentar las disposiciones contenidas en esta ley, se instaurará un Sistema Estatal de Protección Civil en los términos y condiciones establecidos en el presente ordenamiento.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La materia de protección civil comprende el conjunto de acciones encaminadas a salvaguardar la vida de las personas, sus bienes y su entorno, así como el funcionamiento de los servicios públicos y equipamiento estratégico, ante cualquier evento destructivo de origen natural o generado por la actividad humana, a través de la prevención, el auxilio, la recuperación y el apoyo para el restablecimiento de los servicios públicos vitales, en el marco de los objetivos nacionales y de acuerdo al interés general del Estado y sus municipios, por lo que se establecen como atribuciones legales en el ámbito de competencia a la Coordinación Estatal de Protección Civil todo lo que implique riesgos generales a la población en la materia.
 
@@ -37,9 +37,9 @@ En el Presupuesto de Egresos del Estado se asignará a la Coordinación Estatal 
 
 La prevención en situación normal, así como las acciones de auxilio a la población y restablecimiento de los servicios públicos vitales en condiciones de emergencia, son funciones de carácter público, que debe ejercer el Estado y los municipios a través de los organismos y dependencias que para ello se instituyan conforme las atribuciones que definen la presente ley, promoviendo la participación en la sociedad civil.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Para los efectos de esta ley, se entiende por:
 
@@ -173,9 +173,9 @@ LII. Zona de Riesgo: Espacio territorial determinado en el que existe la probabi
 
 LIII. Zona de Riesgo Grave: Asentamiento humano que se encuentra dentro de una zona de grave riesgo, originado por un posible fenómeno perturbador.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Las autoridades en materia de protección civil, deberán actuar con base en los siguientes principios:
 
@@ -195,9 +195,9 @@ VII. Corresponsabilidad entre sociedad y gobierno, y
 
 VIII. Honradez y de respeto a los derechos humanos.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los administradores, gerentes, poseedores, arrendatarios o propietarios de edificaciones que por su uso o destino, reciban una afluencia masiva de personas, están obligados a elaborar y cumplir un programa específico de protección civil, contando para ello con la asesoría técnica de la Coordinación Municipal y de la Coordinación Estatal de Protección Civil, en su caso.
 
@@ -211,27 +211,27 @@ En todas las edificaciones, excepto casas habitación unifamiliares, se deberán
 
 Esta disposición se regulará con base a las normas oficiales mexicanas y en los reglamentos correspondientes; y se hará efectiva por las autoridades municipales y por la Coordinación Estatal de Protección Civil al autorizar los proyectos de construcción y expedir las constancias de habitabilidad.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Es obligación de las empresas, ya sean industriales, comerciales o de servicios, la capacitación de su personal en materia de protección civil e implementar la unidad interna de protección civil en los casos que se determinen, para que atiendan las demandas propias en materia de prevención y atención de riesgos, debiendo existir autorización y acreditación por parte de la Coordinación Municipal y de la Coordinación Estatal de Protección Civil, en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los reglamentos que se expidan para regular las acciones de prevención, determinarán los casos en que las empresas deberán organizar su unidad interna, elaborar un programa específico de protección civil y obtener autorización de la Coordinación Municipal y de la Coordinación Estatal de Protección Civil, en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Por la naturaleza de las acciones de protección civil principalmente en casos de emergencia, los medios de comunicación social, conforme a las disposiciones que regulan sus actividades, deberán colaborar con las autoridades competentes, respecto a la divulgación de información veraz y oportuna dirigida a la población, apegándose en todo momento a las prioridades establecidas por la Coordinación Estatal de Protección Civil.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La gestión integral de riesgos comprende, entre otras, las siguientes fases previas a la ocurrencia de algún agente perturbador:
 
@@ -249,23 +249,23 @@ VI. Desarrollo de una mayor comprensión y concientización de los riesgos, y
 
 VII. Fortalecimiento de la resiliencia de la sociedad.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 9 Ter.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Para que los particulares o dependencias públicas puedan ejercer asesoría, capacitación, evaluación, elaboración de programas internos de protección civil, continuidad de operaciones y estudios de vulnerabilidad y riesgos en materia de protección civil, deberán contar con el registro expedido por la autoridad competente de protección civil, de acuerdo con los lineamientos establecidos en el Reglamento de esta Ley.
 
 El registro será obligatorio y permitirá a los particulares o dependencias públicas referidas en el párrafo anterior, emitir la carta de corresponsabilidad que se requiera para la aprobación de los programas internos y especiales de protección civil.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 9 Quáter.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El emblema distintivo de la protección civil en el país deberá contener el adoptado en el ámbito internacional, conforme a la imagen institucional que se defina en el Reglamento y solamente será utilizado por el personal y las instituciones autorizadas en los términos del propio Reglamento.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 9 Quintus.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los medios de comunicación masiva electrónicos y escritos, al formar parte del Sistema Nacional, colaborarán con las autoridades con arreglo a los convenios que se concreten sobre el particular, orientando y difundiendo oportuna y verazmente, información en materia de protección civil y de la gestión integral de riesgos.
 
@@ -737,9 +737,9 @@ h) Los grupos incorporados al Voluntariado Estatal de Protección Civil, que con
 
 i) Los que, mediante escrito, invite el Presidente del Consejo Estatal de Protección Civil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 Por cada Consejero propietario, previsto en el artículo anterior, se designará un suplente que lo sustituya en sus faltas temporales. El cargo de Consejero es de carácter honorario y tratándose de servidores públicos, sus funciones son inherentes al cargo que desempeñen:
 
@@ -837,9 +837,9 @@ VII. Proponer la celebración de convenios de coordinación con el Gobierno Fede
 
 VIII. Rendir al Consejo Estatal un informe anual sobre las trabajos realizados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 Corresponde al Secretario General, o en su caso en ausencia de éste, al Subsecretario General de Gobierno:
 
@@ -871,13 +871,13 @@ VII. Informar periódicamente al Secretario Ejecutivo del Consejo el cumplimient
 
 VIII. Las demás funciones que le confieran el reglamento interno, los acuerdos del Consejo, el Presidente o el Secretario Ejecutivo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 4 DE OCTUBRE DE 2013*
-
 #### CAPÍTULO V · DE LA COORDINACIÓN ESTATAL DE PROTECCIÓN CIVIL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 4 DE OCTUBRE DE 2013*
 
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal de Protección Civil es una dependencia con nivel de Dirección y será un órgano desconcentrado con autonomía administrativa, financiera, de operación y gestión, dependiente de la Secretaría General de Gobierno, a quien le compete ejecutar las funciones siguientes:
 
@@ -915,9 +915,9 @@ XIII. Elaborar los peritajes de causalidad que servirán de apoyo para programas
 
 XIV. Las demás que dispongan los reglamentos, programas y convenios que le asigne el Consejo Estatal de Protección Civil.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 El Titular de la Coordinación Estatal de Protección Civil, será nombrado por el Secretario General de Gobierno, debiendo reunir los requisitos siguientes:
 
@@ -931,9 +931,9 @@ IV. Contar con experiencia y conocimientos comprobados en materia de protección
 
 V. No desempeñar cargo de dirección en partido político;
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Corresponde al titular de la Coordinación Estatal de Protección Civil:
 
@@ -953,9 +953,9 @@ V. Ordenar la práctica de inspecciones en la forma y términos que establece es
 
 VI. Todas las demás que le confieran esta ley y otras disposiciones legales.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal de Protección Civil administrará las instalaciones, equipo y materiales necesarios para su eficaz funcionamiento.
 
@@ -969,9 +969,9 @@ En cada uno de los municipios del Estado, se establecerá el Sistema Municipal d
 
 Para efecto de establecer plena coordinación, tanto en el aspecto preventivo, como operativo, será obligatorio informar constantemente el desarrollo de las actividades de las Coordinaciones Municipales a la Coordinación Estatal de Protección Civil.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los reglamentos que establezcan las organizaciones y regulen la operación de los sistemas municipales, serán expedidos por cada Ayuntamiento, de acuerdo a la disponibilidad de recursos humanos, materiales y financieros y la probabilidad de riesgos y desastres, incorporando a su organización a los sectores representativos del Municipio, tomando como referencia las bases que establece esta ley para integrar el Consejo y la Coordinación Estatal de Protección Civil.
 
@@ -997,15 +997,15 @@ Las empresas industriales y de servicio, contarán con un sistema de prevención
 
 Estas empresas están obligadas a colaborar y cumplir con la Coordinación Estatal de Protección Civil, para integrar las normas propias de seguridad industrial a sus operaciones, con las normas generales de protección civil aplicables.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los particulares que concentren o reciban una afluencia masiva de personas, están obligadas a contar con una unidad interna de protección civil y elaborar un programa interno, en los términos que establece esta Ley.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal y las Coordinaciones municipales de protección civil, asesorarán gratuitamente a los particulares, empresas, asociaciones, organismos y entidades de los sectores privado y social, que integran sus unidades internas y organizar grupos voluntarios.
 
@@ -1021,9 +1021,9 @@ Los habitantes del Estado de Nayarit podrán organizarse de manera libre y volun
 
 Los grupos voluntarios se integrarán con personas que tengan interés en participar en acciones de prevención y auxilio a la población, ante condiciones de riesgo, siniestro o desastre.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Es obligación de los grupos voluntarios constituidos o que se integren en la entidad, registrarse en la Coordinación Estatal de Protección Civil.
 
@@ -1041,9 +1041,9 @@ II. Profesional o de oficio: constituidos de acuerdo a la profesión que tengan 
 
 III. Actividad específica. Atendiendo a la función de auxilio que desempeñen, constituidos por personas dedicadas a realizar acciones específicas de rescate de salvamento, de evacuación u otras;
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El registro de grupos voluntarios se verificará ante la Coordinación Estatal o Coordinación Municipal de Protección Civil que corresponda a las categorías descritas en el artículo anterior.
 
@@ -1097,17 +1097,17 @@ Los programas municipales integrarán las políticas, estrategias y lineamientos
 
 En la elaboración de los programas tanto estatales como municipales, se tomará en cuenta los efectos del cambio climático, en la intención de conocer los mismos y tomar las medidas necesarias para adaptarnos al mismo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal de Protección Civil formulará el proyecto de Programa Estatal y lo someterá a revisión y aprobación por el Consejo.
 
 Una vez aprobado, el Gobernador ordenará su publicación en el Periódico Oficial del Estado de Nayarit.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Municipal de Protección Civil elaborará los proyectos de los programas municipales, que se someterá a la aprobación del Consejo Municipal y del Ayuntamiento, sucesivamente.
 
@@ -1123,15 +1123,15 @@ III. De Restablecimiento; y
 
 IV. Los subprogramas de la fracción I, II y III deberán contemplar los fenómenos destructivos en el siguiente orden, grupo geológico, grupo hidrometeorológico, grupo químico, grupo sanitario y grupo socio organizativo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El Subprograma de Prevención agrupará las acciones de protección civil tendientes a evitar o mitigar los efectos o disminuir la ocurrencia de hechos de riesgo, siniestro o desastre; y promover el desarrollo de la cultura de protección civil en la comunidad.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El Subprograma de Prevención deberá establecer los siguientes elementos operativos del Sistema Estatal, para responder en condiciones de riesgo, siniestros o desastres:
 
@@ -1157,9 +1157,9 @@ IX. La política de comunicación social; y
 
 X. Los criterios y bases para la realización de simulacros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 El Subprograma de Auxilio, integrará las acciones previstas a fin de rescatar y salvaguardar, en caso de riesgo, siniestro o desastre, la integridad física de las personas, sus bienes y el medio ambiente.
 
@@ -1181,9 +1181,9 @@ IV. La Política de comunicación social.
 
 El Subprograma de Restablecimiento determinará las estrategias necesarias para la recuperación de la normalidad una vez ocurrido el siniestro o desastre.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Los programas operativos anuales precisarán las acciones a desarrollar por las unidades de protección civil para el período correspondiente, a fin de integrar el presupuesto de estas dependencias, conforme las disposiciones en materia de planeación y las bases de control presupuestal.
 
@@ -1211,9 +1211,9 @@ II. Las formas de conservación con las unidades internas de las dependencias y 
 
 III. Los medios de comunicación entre los órganos operativos, para coordinar acciones en caso de riesgo, siniestro o desastre.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Con el propósito de lograr una adecuada coordinación entre los sistemas nacional, estatal y municipales de protección civil, el Coordinador Estatal informará periódicamente a la Secretaría de Gobernación y a los Ayuntamientos, sobre el estado que guarda el sistema en su conjunto, en relación con los pronósticos de riesgo para la población y acciones específicas de prevención.
 
@@ -1221,9 +1221,9 @@ Con el propósito de lograr una adecuada coordinación entre los sistemas nacion
 
 Cuando la situación de emergencia lo amerite, el Consejo Estatal de Emergencia solicitará el auxilio de los gobiernos federal y municipal para que se activen los programas correspondientes de prevención, auxilio y restablecimiento.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal de Protección Civil, con base en los acuerdos que celebre con las dependencias federales competentes, llevará un control sobre las empresas que, dentro del territorio del Estado, realicen actividades con materiales de peligro, con el fin de verificar que operen las unidades internas, para coordinar las acciones de prevención y auxilio..
 
@@ -1231,17 +1231,17 @@ La Coordinación Estatal de Protección Civil, con base en los acuerdos que cele
 
 DE PROTECCIÓN CIVIL
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal y las Coordinaciones municipales de Protección Civil realizarán campañas de capacitación.
 
 La población vulnerable y expuesta a un peligro, tiene derecho a estar informada de ello y a contar con las vías adecuadas de opinión y participación en la gestión del riesgo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El (sic) Coordinación Estatal de Protección Civil promoverá ante las autoridades educativas, se proporcione información y capacitación en materia de protección civil y gestión integral de riesgos, en las instituciones de educación preescolar, primaria, secundaria y preparatoria. Asimismo, fomentará este tipo de acciones en las instituciones de educación superior y en organismos sociales y asociaciones de vecinos.
 
@@ -1261,9 +1261,9 @@ Los espacios oficiales en los medios de difusión, podrán ser utilizados median
 
 #### CAPÍTULO XII · DE LA DECLARATORIA DE EMERGENCIA
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 En caso de riesgo, siniestro o desastre, el Consejo Estatal o Municipal, expedirán la declaratoria de emergencia y ordenarán su publicación, conforme los siguientes lineamientos:
 
@@ -1311,15 +1311,15 @@ IV. Las suspensiones o restricciones de actividades públicas y privadas que se 
 
 V. Instrucciones dirigidas a la población de acuerdo al Programa Estatal.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 73 Bis.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 En caso de riesgo inminente, sin perjuicio de la emisión de una declaratoria de emergencia, las dependencias y entidades del Estado y los municipios, ejecutarán las medidas de seguridad que les competan, a fin de proteger la vida de la población y sus bienes, la planta productiva y su entorno, para garantizar el funcionamiento de los servicios esenciales de la comunidad, informando en forma inmediata al Consejo Estatal de Protección Civil sobre las acciones emprendidas.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 73 Ter.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La Coordinación Estatal de Protección Civil y las coordinaciones municipales de protección civil tendrán la facultad de aplicar las siguientes medidas de seguridad:
 
@@ -1341,17 +1341,17 @@ Cuando se apliquen las medidas de seguridad previstas en las fracciones anterior
 
 Asimismo, las coordinaciones municipales de protección civil y las Secretarías municipales, podrán promover ante las autoridades competentes, la ejecución de alguna o algunas de las medidas de seguridad que se establezcan en otros ordenamientos.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Cuando la gravedad del siniestro lo requiera, el titular de la Coordinación Municipal de Protección Civil solicitará al titular de la Coordinación Estatal de Protección Civil, el auxilio de las dependencias y entidades de la Administración Pública Estatal. En su caso, cuando la gravedad del desastre, lo requiera, el Presidente del Consejo Estatal de Emergencia solicitará al Ejecutivo Federal el auxilio de las dependencias federales y en particular, la participación de la Secretaría de la Defensa Nacional, mediante los programas de auxilio a la población civil.
 
 #### CAPÍTULO XIII · DE LAS INSPECCIONES
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 El Gobierno del Estado, a través de la Coordinación Estatal de Protección Civil y los Ayuntamientos por medio de las dependencias correspondientes, ejercerán las funciones de vigilancia e inspección y aplicarán las sanciones que en este ordenamiento se establecen, en los asuntos de su competencia.
 
@@ -1413,9 +1413,9 @@ Las sanciones pecuniarias antes previstas, se duplicarán en los casos de reinci
 
 Para la aplicación de las sanciones pecuniarias a que se hace referencia en este artículo, la autoridad que las impongan, tomarán en cuenta la gravedad de la infracción, la capacidad económica y otras condiciones del infractor.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2013*
 
 Las sanciones pecuniarias a que se refiere el artículo 79 de esta Ley, se considerarán créditos fiscales y serán hechos efectivos por la Secretaría de Administración y Finanzas o la Tesorería Municipal, a solicitud de la Coordinación Estatal o la Coordinación Municipal de Protección Civil, según corresponda.
 
@@ -1429,23 +1429,23 @@ Los responsables de actos que generen daños en el medio ambiente y provoquen ri
 
 La responsabilidad por daños o perjuicios causados por acciones u omisiones que deriven en siniestros o desastres, se determinarán y hará efectiva, conforme las disposiciones de la legislación penal, civil y demás aplicables al caso.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 82 Bis.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Será sancionado como delito por la legislación penal, la construcción, edificación, realización de obras de infraestructura; y los asentamientos humanos que se lleven a cabo en una zona determinada sin elaborar un análisis de riesgos y, en su caso, definir las medidas para su reducción, tomando en consideración la normatividad aplicable y el Atlas de Riesgo Municipal y Estatal, y no cuenten con la autorización de la autoridad correspondiente.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 82 Ter.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 En el atlas estatal y municipal de riesgos, deberán establecerse los diferentes niveles de peligro y riesgo, para todos los fenómenos que influyan en las distintas zonas. Dichos instrumentos deberán ser tomados en consideración por las autoridades competentes, para la autorización o no de cualquier tipo de construcciones, obras de infraestructura o asentamientos humanos.
 
 En el caso de asentamientos humanos ya establecidos en Zonas de Alto Riesgo, las autoridades competentes con base en estudios de riesgos específicos, determinarán la realización de las obras de infraestructura que sean necesarias para mitigar el riesgo a que están expuestas o, de ser el caso, deberán formular un plan a fin de determinar cuáles de ellos deben ser reubicados, proponiendo mecanismos financieros que permitan esta acción.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 82 Quáter.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2013*
 
 La autorización de permisos de uso de suelo o de utilización por parte de servidores públicos de cualquiera de los tres niveles de gobierno, que no cuenten con la aprobación correspondiente, se considerará una conducta grave, la cual se sancionará de acuerdo con la Ley de Responsabilidad de los Servidores Públicos del Estado de Nayarit, además de constituir un hecho delictivo en términos de la legislación penal.
 
@@ -1455,9 +1455,9 @@ La autorización de permisos de uso de suelo o de utilización por parte de serv
 
 La notificación de las resoluciones administrativas emitidas por las autoridades en términos de esta ley, será de carácter personal y se hará en día y hora hábiles.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2013*
 
 Cuando las personas a quien deba hacerse la notificación no se encuentren, se les dejará citatorio para que estén presentes a una hora determinada del día hábil siguiente, apercibiéndolas de que de no encontrarse se entenderá la diligencia con quien se encuentre presente.
 

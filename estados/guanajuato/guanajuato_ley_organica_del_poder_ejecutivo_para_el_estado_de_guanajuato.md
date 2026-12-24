@@ -23,17 +23,17 @@ congress_last_reform: '2026-11-03'
 
 La presente Ley tiene por objeto regular la organización y funcionamiento de la Administración Pública del Estado.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 2o.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El ejercicio del Poder Ejecutivo corresponde a la persona titular, quien tendrá las facultades y obligaciones que establecen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política para el Estado de Guanajuato, la presente Ley y las demás disposiciones jurídicas.
 
 La persona titular del Poder Ejecutivo podrá delegar atribuciones que no sean de su ejercicio exclusivo en las dependencias que de conformidad con esta Ley sean competentes, o en su caso, en los servidores públicos que estime pertinente.
 
-*ADICIONADO, P.O. 6 DE MARZO DE 2020*
-
 ###### Artículo 2 bis.
+
+*ADICIONADO, P.O. 6 DE MARZO DE 2020*
 
 El Poder Ejecutivo, en el ejercicio de sus funciones implementará el principio de Gobierno Abierto orientado en los principios de transparencia de la información, rendición de cuentas, evaluación de la gestión gubernamental, participación ciudadana y uso de tecnologías de la información.
 
@@ -53,9 +53,9 @@ La Administración Pública Centralizada estará integrada por las Secretarías 
 
 La Administración Pública Paraestatal estará integrada por los organismos descentralizados, las empresas de participación estatal mayoritaria, los fideicomisos públicos, los patronatos, las comisiones y los comités, regulados conforme a la Ley.
 
-*ADICIONADO, P.O. 04 DE JULIO DE 2023*
-
 ###### Artículo 3o Bis.
+
+*ADICIONADO, P.O. 04 DE JULIO DE 2023*
 
 En los nombramientos de quien ostente la titularidad de las dependencias y entidades que conforman la administración pública centralizada y paraestatal se atenderá al principio de paridad de género
 
@@ -85,9 +85,9 @@ V. Coordinadora de Eje: La dependencia de la Administración Pública Estatal qu
 
 VI. Persona titular del Poder Ejecutivo: La Gobernadora o Gobernador del Estado quien ejercerá el Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 5o.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo para auxiliarse en el desempeño de sus funciones, tendrá directamente adscritas las unidades de asesoría, de apoyo técnico y administrativo, de acceso a la información pública, y de coordinación para la conformación de estructuras organizacionales y de políticas públicas, así como en materia de tecnología de la información y de comunicación social. También podrá establecer oficinas de representación del Gobierno del Estado fuera del propio territorio, que determine de acuerdo a sus atribuciones, al presupuesto que se autorice y con apego a la Ley.
 
@@ -109,23 +109,23 @@ La representación de la persona titular del Poder Ejecutivo del Estado en los j
 
 La persona titular de la Consejería Jurídica del Ejecutivo deberá designar y remover a quienes sean titulares de las áreas responsables de los asuntos jurídicos de las dependencias y entidades del Poder Ejecutivo y se encargará de su coordinación y supervisión. Las personas titulares de las áreas responsables de los asuntos jurídicos estarán adscritos administrativa y presupuestalmente a las dependencias y entidades respectivas. En el decreto relativo se señalará su organización y funcionamiento
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 6o.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo expedirá los reglamentos, acuerdos, circulares y demás disposiciones que regulen la organización, estructura y funcionamiento de las dependencias y entidades del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 7o.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo podrá constituir por decreto o acuerdo según corresponda, comisiones intersecretariales, consejos, comités, núcleos o coordinaciones para el despacho de los asuntos en que deban intervenir varias dependencias o entidades del Poder Ejecutivo; serán transitorias o permanentes y presididas por la persona titular del Poder Ejecutivo o por quien esta o las leyes respectivas determinen.
 
 Para el cumplimiento de los asuntos de su competencia, se podrán celebrar, reuniones a distancia mediante el uso de herramientas tecnológicas, cuando así lo ameriten las circunstancias y lo determine la persona que presida, conforme a las formalidades previstas en la normatividad que regula su funcionamiento.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 8o.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo podrá celebrar convenios de coordinación y concertación para el mejor cumplimiento de sus fines.
 
@@ -137,21 +137,21 @@ La persona titular del Poder Ejecutivo, atendiendo a la materia del convenio, de
 
 Se publicarán en el Periódico Oficial del Gobierno del Estado, aquellos convenios que puedan tener efectos jurídicos para los particulares, los cuales tendrán vigencia a partir de su publicación.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 9o.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las leyes que el Poder Ejecutivo promulgue, deberán estar firmadas para su cumplimiento por la persona titular del Poder Ejecutivo, y contar con el refrendo de la persona titular de la Secretaría de Gobierno; tratándose de los decretos, reglamentos y demás disposiciones de carácter general que expida deberán contar con el refrendo de la persona titular de la Secretaría de Gobierno y de las personas titulares de las Secretarías del ramo al que el asunto corresponda.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DEL 2020*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DEL 2020*
 
 Forman parte de la Administración Pública el Tribunal de Conciliación y Arbitraje para los trabajadores al servicio del Estado y de los municipios y el Centro de Conciliación Laboral del Estado de Guanajuato, su organización, estructura y funcionamiento se sujetarán a la legislación correspondiente.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular de la Consejería Jurídica del Ejecutivo es el representante jurídico del Estado.
 
@@ -159,15 +159,15 @@ La persona titular de la Consejería Jurídica del Ejecutivo es el representante
 
 #### CAPÍTULO PRIMERO · DEPENDENCIAS DEL PODER EJECUTIVO
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las dependencias del Poder Ejecutivo deberán conducir sus actividades de forma programada y con base en las políticas y prioridades que establezca la persona titular del Poder Ejecutivo, para el logro de los objetivos y metas de los Planes Nacional y Estatal de Desarrollo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Administración Pública Centralizada del Poder Ejecutivo se constituye por:
 
@@ -211,27 +211,27 @@ XV. Secretaría de Derechos Humanos; y
 
 XVI. Autoridad Estatal de Simplificación y Digitalización.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las secretarías señaladas en el artículo anterior dependerán directamente de la persona titular del Poder Ejecutivo y tendrán entre ellas igual jerarquía.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2012*
 
 Las Secretarías del Poder Ejecutivo están obligadas a coordinar entre sí sus actividades y a proporcionarse la información necesaria, cuando el ejercicio de las funciones así lo requiera; así como a proporcionar la información y coordinarse con la Secretaría Coordinadora del Eje al que pertenezcan, igual obligación tendrán las entidades.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 .- Las dependencias del Poder Ejecutivo ejercerán las funciones de coordinadoras de sector de las entidades paraestatales que por acuerdo de la persona titular del Poder Ejecutivo y de conformidad a la naturaleza de sus funciones les correspondan.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las personas titulares de las secretarías serán nombradas por la persona titular del Poder Ejecutivo ejercerán sus funciones por acuerdo de la misma, de conformidad con lo que señala esta Ley y dictarán las resoluciones que les competan.
 
@@ -257,9 +257,9 @@ Las personas que sean designadas como encargadas de despacho o se les designe de
 
 Para el trámite de los asuntos de su competencia, las dependencias del Poder Ejecutivo se auxiliarán de las unidades administrativas que establezca el reglamento interior respectivo y que se requieran para el eficaz desempeño de sus atribuciones. Sólo podrán adicionar, transferir, fusionar o suprimir unidades administrativas que se encuentren referidas en sus reglamentos.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 18.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Corresponde a las personas titulares de las dependencias del Poder Ejecutivo o por quien haga sus veces, el trámite y resolución de los asuntos de su competencia. Para la mejor organización del trabajo, podrán delegar en sus colaboradores cualesquiera de las actividades que no estén expresamente señaladas en las leyes o reglamentos como exclusivas de las propias personas titulares.
 
@@ -269,15 +269,15 @@ Las personas titulares de las dependencias del Poder Ejecutivo podrán, previa a
 
 Asimismo, deberán instrumentar las acciones concernientes para que los servicios a su cargo se otorguen con calidad.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Para el despacho de los asuntos que les competen, las dependencias y entidades del Poder Ejecutivo podrán contar con órganos desconcentrados que les estarán jerárquicamente subordinados y tendrán facultades específicas para resolver sobre la materia y dentro del ámbito territorial que se determine en cada caso, de conformidad con las disposiciones legales aplicables. Los órganos desconcentrados podrán ser creados en los reglamentos o por Decreto o Acuerdo de la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Si para la ejecución de un programa o atención de un asunto existiera duda respecto a la injerencia o competencia de dos o más dependencias del Poder Ejecutivo, estas deberán coordinar sus actividades entre sí y será la persona titular del Poder Ejecutivo quien determine cuál de ellas lo conduzca.
 
@@ -289,9 +289,9 @@ Los titulares de las dependencias del Poder Ejecutivo, antes de iniciar el ejerc
 
 Al término de su gestión, los titulares de las dependencias deberán realizar la entrega-recepción con los servidores públicos que inician su función, en los términos que señala esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE SEPTIEMBRE DE 2012*
 
 Las Dependencias del Poder Ejecutivo tendrán las siguientes obligaciones:
 
@@ -325,9 +325,9 @@ Asimismo, deberán informar a las personas coordinadoras de Eje, y estos a la pe
 
 #### CAPÍTULO SEGUNDO · ATRIBUCIONES DE LAS DEPENDENCIAS DEL PODER EJECUTIVO
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 23.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Gobierno es la dependencia encargada de colaborar con la persona titular del Poder Ejecutivo en la conducción de la política interna del Estado y le competen las siguientes atribuciones:
 
@@ -483,9 +483,9 @@ n) Realizar en coordinación con la Secretaría del Nuevo Comienzo, así como co
 
 V. Las demás que le señalen las leyes y reglamentos en la Entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 23 bis.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de las Mujeres, es la dependencia encargada de diseñar, implementar, coordinar y evaluar las políticas públicas, programas y acciones encaminadas a impulsar el ejercicio pleno de los derechos humanos de las mujeres, su participación igualitaria en todos los ámbitos desde la perspectiva de género, la Igualdad sustantiva entre mujeres y hombres, así como prevenir, atender, y erradicar la violencia y la no discriminación en contra de las mujeres. A la Secretaría de las Mujeres le competen las siguientes atribuciones:
 
@@ -531,9 +531,9 @@ XX. Mantener un contacto permanente con las autoridades de los centros de reinse
 
 XXI. Las demás que le señalen las leyes y reglamentos en la Entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 24.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Finanzas, es la dependencia encargada de administrar la hacienda pública del Estado, y le competen las siguientes atribuciones:
 
@@ -731,9 +731,9 @@ i) Coadyuvar en los procesos de concertación de la propuesta de inversión regi
 
 IX. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
 
 La Secretaría de Educación es la dependencia encargada de garantizar el derecho a la educación, en los términos que consagra el artículo 3o de la Constitución Política de los Estados Unidos Mexicanos y de promover la educación integral, de calidad, con valores, durante y para toda la vida, y le competen las siguientes atribuciones:
 
@@ -815,9 +815,9 @@ VI. Promover en coordinación con la Secretaría de Educación la educación art
 
 VII. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 26.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Nuevo Comienzo es la dependencia encargada de procurar el desarrollo individual y comunitario de la población del estado, combatir la pobreza, así como de la implementación de políticas públicas relativas a la vivienda y a los asentamientos humanos y le competen las siguientes atribuciones:
 
@@ -971,9 +971,9 @@ a) Coordinar conjuntamente con la Secretaría de Finanzas, la elaboración y eje
 
 VI. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Economía es la dependencia encargada de coordinar, fomentar y regular el desarrollo industrial, comercial y de servicios del Estado, impulsando el aprovechamiento sustentable de los recursos naturales, y le competen las siguientes atribuciones:
 
@@ -1053,9 +1053,9 @@ II. (DEROGADA, P.O. 21 DE SEPTIEMBRE DE 2018)
 
 III. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 29.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Campo es la dependencia encargada de fomentar el desarrollo sustentable de las actividades agroalimentarias, pecuarias y pesqueras, así como de consolidar la ruralidad en el estado, a través de la conservación y preservación del espacio rural en el que se desarrollan las actividades productivas y le competen las siguientes atribuciones:
 
@@ -1143,9 +1143,9 @@ XXIV. Coordinar la planificación y construcción de infraestructura hídrica y 
 
 XXV. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Obra Pública es la dependencia encargada de la planeación, programación, presupuestación, contratación, adjudicación y ejecución de la obra pública estatal y de formular y conducir la política de movilidad y conectividad de acuerdo a las necesidades del estado, y le competen las siguientes atribuciones:
 
@@ -1233,9 +1233,9 @@ Para efecto de esta fracción deberá sujetarse a la planeación previamente est
 
 IV. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 31.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Seguridad y Paz será la autoridad en la materia encargada de velar por la protección de los habitantes del Estado, prevenir la comisión de delitos, hacer guardar el orden público y promover la paz en el estado y la tranquilidad de las personas guanajuatenses, y le competen las siguientes atribuciones:
 
@@ -1345,9 +1345,9 @@ h) Garantizar que todas las acciones de investigación, detención y aseguramien
 
 VI. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*PÁRRAFO REFORMADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 La Secretaría de la Honestidad es la dependencia encargada de llevar a cabo y evaluar el control interno de las dependencias y entidades, promover la participación ciudadana y el mejoramiento de la administración pública, así como prevenir y combatir la corrupción para garantizar la honestidad del gobierno; asimismo, le corresponde atender los asuntos en materia de transparencia, acceso a la información pública y protección de datos personales, y le competen las siguientes atribuciones:
 
@@ -1461,9 +1461,9 @@ Para efectos de la presente fracción, la Secretaría de la Honestidad actuará 
 
 VIII. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 32 bis.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Turismo e Identidad es la dependencia encargada de planear, programar, desarrollar, promover y vigilar la actividad turística así como de fomentar y preservar la identidad cultural y patrimonial del Estado y le competen las siguientes atribuciones:
 
@@ -1551,9 +1551,9 @@ XX. Las demás que le señalen las leyes y reglamentos aplicables en la Entidad 
 
 (DEROGADO, P.O. 22 DE JULIO DE 2020)
 
-*PÁRRAFO ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 32 Quáter.
+
+*PÁRRAFO ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría del Agua y Medio Ambiente es la dependencia encargada de propiciar el desarrollo sustentable, preservar y restaurar el equilibrio ecológico, así como regular las acciones destinadas a proteger el medio ambiente e implementar políticas públicas relativas a la ocupación y utilización del territorio. Además, esta Secretaría tiene la responsabilidad de planear, formular, conducir, coordinar, ejecutar, supervisar y evaluar las políticas, programas y acciones relacionadas con los recursos hídricos en el estado. A la Secretaría le competen las siguientes atribuciones:
 
@@ -1657,9 +1657,9 @@ n) Derogado (P.O. 23 DE NOVIEMBRE DE 2021);
 
 IV. Las demás que le señalen las leyes y reglamentos aplicables en la entidad o que le asigne legalmente el Gobernador del Estado.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 32 Quinquies.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Derechos Humanos es la dependencia responsable de diseñar, implementar y coordinar políticas públicas en materia de derechos humanos, así como coordinar los programas que promuevan la inclusión, la igualdad y no discriminación y el bienestar de personas y grupos en condiciones de vulnerabilidad y personas en contexto de movilidad humana de conformidad con las leyes en la materia. Entre estos grupos se incluyen personas con discapacidad, comunidades, pueblos y personas indígenas y afromexicanas, y personas de las diversidades sexual y de género. La Secretaría tiene como objetivo garantizar la igualdad de oportunidades y el acceso a servicios básicos, así como fomentar la participación activa de estos grupos en la sociedad y le competen las siguientes atribuciones:
 
@@ -1701,9 +1701,9 @@ XVII. Coordinar a las dependencias, entidades y unidades de apoyo y colaborar co
 
 XVIII. Las demás que le señalen las leyes y reglamentos en la entidad o que le asigne legalmente la persona titular del Poder Ejecutivo.
 
-*ADICIONADO, P.O. 03 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 32 Sexies.
+
+*ADICIONADO, P.O. 03 DE NOVIEMBRE DE 2026*
 
 La Autoridad Estatal de Simplificación y Digitalización es la dependencia encargada de colaborar con la persona titular del Poder Ejecutivo en las atribuciones, capacidades, agendas y estrategias vinculadas a la simplificación y digitalización, el desarrollo de capacidades tecnológicas públicas, buenas prácticas regulatorias y las demás que señale la ley de la materia y le competen las siguientes atribuciones:
 
@@ -1757,9 +1757,9 @@ XIX. Las demás que le señalen las leyes y reglamentos en la Entidad o que le a
 
 Las entidades paraestatales son órganos auxiliares de la Administración Pública Estatal, las cuales deberán coordinar sus acciones para lograr el desarrollo integral ofreciendo servicios de calidad.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo, previo decreto podrá crear, fusionar, suprimir o liquidar, según corresponda, organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos. En el decreto gubernativo de creación de las entidades se deberán señalar las atribuciones que ejercerán.
 
@@ -1771,9 +1771,9 @@ Las instituciones a las que la Ley les otorgue autonomía se regirán por sus pr
 
 Los organismos descentralizados creados por Ley, se regirán por ésta, pero deberán observar las disposiciones de la presente Ley en cuanto no se opongan a aquélla.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo designará a quien deba presidir los órganos de gobierno y de administración de las entidades estatales, sujetándose a las disposiciones previstas en esta Ley, así como a lo señalado en el ordenamiento jurídico que las crea.
 
@@ -1781,31 +1781,31 @@ El órgano de gobierno será presidido por la persona titular de la Secretaría 
 
 A falta de disposición expresa de a quién corresponde la remoción de la persona titular de la dirección general o su equivalente de la entidad estatal, ésta facultad corresponderá a la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El órgano de gobierno o administración de cada entidad paraestatal deberá aprobar el reglamento interior que establezca las bases de su organización y funcionamiento, remitiéndolo a la persona titular del Poder Ejecutivo para los efectos constitucionales de su competencia.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Finanzas deberá llevar el registro de las entidades paraestatales.
 
 #### CAPÍTULO SEGUNDO · COORDINACIÓN SECTORIAL
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 40.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo podrá agrupar a las entidades paraestatales en sectores definidos, que serán coordinados por la Secretaría que en cada caso y para cada grupo designe para tal efecto.
 
 El agrupamiento de entidades paraestatales a que se refiere este artículo se realizará considerando el objeto o fin de cada entidad, en relación con la competencia que ésta u otras leyes atribuyan a las dependencias del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Corresponde a la persona titular del Poder Ejecutivo establecer las políticas de desarrollo para la Secretaría coordinadora y entidades paraestatales del sector que corresponda.
 
@@ -1819,9 +1819,9 @@ Las entidades paraestatales deberán proporcionar a las demás entidades del sec
 
 Las entidades paraestatales gozarán de autonomía de gestión para el cabal cumplimiento de su objeto, así como de las metas y objetivos señalados en sus programas. Asimismo, podrán participar en los sectores a los que sean convocadas, independientemente del que pertenezcan.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Las áreas de planeación del Poder Ejecutivo deberán asegurar la alineación entre los programas presupuestarios de las dependencias y entidades con el Plan Estatal de Desarrollo, el Programa de Gobierno y sus programas derivados, y con los lineamientos y disposiciones generales para cada etapa del ciclo presupuestario, sin perjuicio de las atribuciones que corresponden a las coordinadoras de sector.
 
@@ -1831,9 +1831,9 @@ Las áreas de planeación del Poder Ejecutivo deberán asegurar la alineación e
 
 Los organismos descentralizados contarán con personalidad jurídica y patrimonio propios, tendrán por objeto la prestación de un servicio público o social, la protección, promoción, estudio o divulgación de asuntos de interés público o la aplicación de recursos para fines de asistencia o seguridad social.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 46.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 El decreto que expida la persona titular del Poder Ejecutivo para la creación de un organismo descentralizado deberá contener, entre otros, los siguientes elementos:
 
@@ -1855,9 +1855,9 @@ VIII. Los órganos de vigilancia y sus facultades; y
 
 IX. En su caso, la Secretaría coordinadora de sector.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 47.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La dirección y administración de los organismos descentralizados estará a cargo de un órgano de gobierno y una persona titular de la dirección general respectivamente. El control interno corresponderá al órgano de vigilancia.
 
@@ -1925,9 +1925,9 @@ El órgano de gobierno sesionará válidamente con la asistencia de la mitad má
 
 Las resoluciones del órgano de gobierno se tomarán por mayoría de votos de los integrantes presentes, la persona titular de la presidencia tendrá voto dirimente en caso de empate.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
 
 Las personas titulares de las direcciones generales de los organismos descentralizados serán designados por la persona titular del Poder Ejecutivo con la ratificación de sus órganos de gobierno, salvo lo dispuesto por el ordenamiento jurídico que los regule.
 
@@ -1939,9 +1939,9 @@ En caso de ausencias temporales mayores a quince días o falta absoluta de quien
 
 Las personas que sean designadas como encargadas de despacho o se le designe de manera temporal, tendrán las mismas facultades y atribuciones que la normativa otorga y confiere a la persona titular.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
-
 ###### Artículo 54.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
 
 Las personas titulares de las direcciones generales de los organismos descentralizados, sin perjuicio de las atribuciones que se les otorguen en otras disposiciones legales aplicables, tendrán las siguientes:
 
@@ -1965,9 +1965,9 @@ VIII. Las demás que le señale esta Ley y el ordenamiento jurídico que lo norm
 
 En los órganos consultivos se deberá contar con la participación de representantes de organizaciones sociales de la materia que corresponda al objeto del organismo descentralizado, designados en los términos del ordenamiento jurídico que lo norme.
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
-
 ###### Artículo 56.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
 
 Los organismos descentralizados deberán contar con un órgano de vigilancia en el que participará una persona representante de la Secretaría de la Honestidad. El órgano de vigilancia tendrá las siguientes atribuciones:
 
@@ -1985,9 +1985,9 @@ V. Observar los lineamientos que emita la Secretaría de la Honestidad;
 
 VI. Las demás que le señalen esta Ley o su decreto de creación.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBE DE 2024*
 
 Cuando algún organismo descentralizado creado por decreto gubernativo deje de cumplir sus fines u objeto, la Secretaría coordinadora de sector que corresponda propondrá a la persona titular del Poder Ejecutivo su modificación, liquidación o extinción. Tratándose de organismos descentralizados creados por Ley, la persona titular del Poder Ejecutivo presentará al Poder Legislativo la iniciativa para su abrogación.
 
@@ -2009,9 +2009,9 @@ III. Que el Gobierno del Estado o uno o más de sus organismos públicos descent
 
 Se equiparan a las empresas de participación estatal mayoritaria, las sociedades y asociaciones civiles en las que la mayoría de sus integrantes comparezcan con el carácter de servidores públicos del Poder Ejecutivo del Estado, o cuando más del cincuenta por ciento de las aportaciones económicas provengan de recursos públicos.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo nombrará a los servidores públicos que deban ejercer las atribuciones que impliquen la titularidad de las acciones o partes sociales que integren el capital social de las empresas de participación estatal mayoritaria.
 
@@ -2051,15 +2051,15 @@ El órgano de gobierno será presidido por la persona titular del Poder Ejecutiv
 
 Para sesionar válidamente se requiere la asistencia de la mitad más uno de sus miembros. Sus resoluciones se tomarán por mayoría de votos de los presentes, teniendo la persona quien presida voto dirimente para el caso de empate.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Cuando menos uno de los comisarios será designado por la Secretaría de la Honestidad.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2012*
 
 Los órganos de gobierno, de administración y comisarios de las empresas de participación estatal mayoritaria tendrán, en lo conducente, las facultades previstas en los artículos 49, 54 y 56 de esta Ley, sin perjuicio de las previstas en sus estatutos o en la legislación aplicable.
 
@@ -2069,35 +2069,35 @@ La fusión, liquidación o disolución de las empresas de participación estatal
 
 #### CAPÍTULO QUINTO · FIDEICOMISOS PÚBLICOS
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo podrá constituir fideicomisos públicos para impulsar el desarrollo del Estado cuando así lo determine el interés público y previo estudio que lo justifique.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los fideicomisos públicos a que se refiere esta Ley serán los que autorice la persona titular del Poder Ejecutivo y en los cuales la Secretaría de Finanzas fungirá como fideicomitente, o en su caso, los organismos públicos descentralizados y las empresas de participación estatal mayoritaria, a través de los representantes de sus órganos de gobierno o administración.
 
-*ADICIONADO, P.O. 11 DE JUNIO DE 2010*
-
 ###### Artículo 68 bis.
+
+*ADICIONADO, P.O. 11 DE JUNIO DE 2010*
 
 Los fideicomisos de garantía o fuente de pago alterna, constituidos para garantizar o cubrir obligaciones de pago con motivo de contratos de prestación de servicios celebrados al amparo de la Ley de Proyectos de Prestación de Servicios del Estado y los Municipios de Guanajuato, no serán considerados como fideicomisos públicos o entidades paraestatales, rigiéndose, en consecuencia, por lo previsto en las reglas establecidas en los propios contratos y fideicomisos de garantía o fuente de pago alterna, de conformidad con las disposiciones mercantiles, financieras y demás aplicables.
 
 Igualmente, los fideicomisos para el pago o garantía de deuda pública, incluyendo los fideicomisos bursátiles constituidos exclusivamente para emitir y colocar títulos de deuda en el mercado de valores no tendrán la categoría de fideicomisos públicos o paraestatales y su operación interna se sujetará a lo previsto en su contrato y en las disposiciones mercantiles y bursátiles correspondientes.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los fideicomisos públicos deberán constituirse exclusivamente para auxiliar a la persona titular del Poder Ejecutivo en la realización de actividades que le sean propias.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los fideicomisos públicos podrán contar con una estructura análoga a la de los organismos descentralizados o a las empresas de participación estatal mayoritaria y se regirán por comités técnicos que fungirán como órganos de gobierno y se integrarán con autorización de la persona titular del Poder Ejecutivo.
 
@@ -2107,23 +2107,23 @@ Asimismo, el fideicomiso podrá contar con una persona titular de la dirección 
 
 Cuando en el contrato constitutivo del fideicomiso público no se determine a quién corresponde la presidencia del comité técnico, se conferirá al representante de la dependencia coordinadora de sector.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Finanzas podrá autorizar el incremento de los fideicomisos públicos, previa opinión y consenso con los fideicomitentes de los mismos y sus comités técnicos.
 
 La modificación o extinción de los fideicomisos públicos cuando así convenga al interés general, corresponderá exclusivamente a la persona titular del Poder Ejecutivo con base en la propuesta de la dependencia coordinadora de sector al cual está adscrito el fideicomiso. La Secretaría de Finanzas en todo caso, deberá establecer el destino de los bienes fideicomitidos.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 En caso de que el fideicomitente sea un organismo descentralizado de la administración pública estatal, éste deberá solicitar por escrito a la Secretaría de Finanzas la afectación a su presupuesto para la aportación o incremento al fideicomiso público de que se trate.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los fideicomisos públicos a través de su comité técnico deberán rendir a la Secretaría de Finanzas un informe trimestral sobre la administración y aplicación de los recursos aportados al fideicomiso, sin perjuicio de que ésta pueda pedir dicha información cuando así lo considere pertinente.
 
@@ -2131,9 +2131,9 @@ Los fideicomisos públicos a través de su comité técnico deberán rendir a la
 
 Los fideicomitentes cuidarán que en los contratos respectivos queden debidamente precisados los derechos y obligaciones que correspondan al fiduciario sobre los bienes fideicomitidos, las limitaciones que establezca o que se deriven de derechos de terceros, así como los derechos que el fideicomitente se reserve y las facultades que fije en su caso al comité técnico.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 En los contratos constitutivos de fideicomisos de la administración pública estatal se deberá reservar a favor de la persona titular del Poder Ejecutivo la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios o a terceros, salvo que se trate de fideicomisos constituidos con el Gobierno Federal, por mandato de la Ley o que la naturaleza de sus fines no lo permita.
 
@@ -2175,15 +2175,15 @@ Por cada miembro propietario del comité técnico habrá un suplente que lo cubr
 
 La persona representante de la Secretaría de la Honestidad participará con voz y sin voto.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Los cargos de las personas integrantes del comité técnico serán honoríficos. El sueldo del personal que se contrate para el cumplimiento de los fines y objeto del fideicomiso se cubrirá con cargo al patrimonio fideicomitido.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las personas integrantes del comité técnico de los fideicomisos públicos serán nombradas y removidas por la persona titular del Poder Ejecutivo, quien además nombrará y removerá a la persona titular de la dirección general del fideicomiso a propuesta del comité técnico.
 
@@ -2195,9 +2195,9 @@ El comité técnico de los fideicomisos públicos tendrá las atribuciones estab
 
 El comité técnico de los fideicomisos públicos necesariamente deberá someter a consideración de su dependencia coordinadora de sector los proyectos de estructura administrativa o las modificaciones que se requieran para cada fideicomiso dentro de los 30 días siguientes a la constitución o modificación de los mismos.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las personas titulares de las direcciones generales de los fideicomisos públicos tendrán las atribuciones establecidas en el artículo 54 de esta Ley, sin perjuicio de las facultades que se les otorguen en el instrumento jurídico que lo norme.
 
@@ -2211,15 +2211,15 @@ El órgano de vigilancia estará integrado por un comisario propietario y un sup
 
 #### CAPÍTULO SEXTO · DESARROLLO, CONTROL Y EVALUACIÓN
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Las entidades paraestatales para su desarrollo y operación deberán sujetarse al Plan Estatal de Desarrollo, al Programa de Gobierno y a sus programas derivados, atendiendo a las disposiciones normativas aplicables al ciclo presupuestario, así como a las políticas que defina la Secretaría coordinadora de sector
 
-*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 88.
+
+*PÁRRAFO REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de la Honestidad podrá realizar visitas y auditorías a fin de supervisar el adecuado funcionamiento de las entidades paraestatales de la administración pública; y en su caso, promover lo necesario para corregir las deficiencias u omisiones en que hubieren incurrido
 
@@ -2227,9 +2227,9 @@ La Secretaría de la Honestidad podrá realizar visitas y auditorías a fin de s
 
 Tratándose de fideicomisos públicos para llevar a cabo su control y evaluación, se establecerá en su contrato constitutivo la facultad de la Secretaría de la Honestidad, de realizar visitas y auditorías, así como la obligación de permitir la realización de las mismas por parte de auditores externos que determine la persona titular del Poder Ejecutivo, sin perjuicio de las facultades de fiscalización del Congreso del Estado. Asimismo, en la cuenta pública se deberá informar y anexar el resultado de las auditorías practicadas.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular de la Secretaría coordinadora de sector, mediante su participación en los órganos de gobierno o administración de las entidades paraestatales, podrá recomendar las medidas adicionales que estime pertinentes sobre las acciones tomadas en materia de control y evaluación.
 
@@ -2241,9 +2241,9 @@ Los órganos de gobierno o administración de las entidades paraestatales deber�
 
 #### CAPÍTULO ÚNICO · NATURALEZA JURÍDICA DE LOS TRIBUNALES ADMINISTRATIVOS
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DEL 2020*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DEL 2020*
 
 Para el trámite y resolución de los conflictos que se presenten entre el Estado y sus trabajadores, se contará con un Tribunal de Conciliación y Arbitraje para los trabajadores al servicio del Estado y de los municipios.
 
@@ -2263,15 +2263,15 @@ En las dependencias y entidades del Poder Ejecutivo del Estado se establecerá e
 
 El servicio civil de carrera tendrá como finalidad fomentar la vocación en el servicio y promover la formación constante del personal. La permanencia en el servicio civil de carrera estará sujeta a la evaluación del desempeño de los servidores públicos, así como de sus resultados.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo emitirá el reglamento, en el cual determinará las normas, políticas y procedimientos administrativos, a efecto de definir qué servidores públicos participarán en el servicio civil de carrera, el estatuto del personal, un sistema de mérito para la selección, promoción, ascenso y estabilidad del personal y la clasificación de puestos a que se sujetará el servicio civil de carrera, observando lo dispuesto por la Ley del Trabajo de los Servidores Públicos al Servicio del Estado y los Municipios.
 
-*REFORMADO, P.O. . 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. . 17 DE SEPTIEMBRE DE 2024*
 
 La Secretaría de Finanzas será la encargada de conducir las políticas y procedimientos para institucionalizar el servicio civil de carrera en los servidores públicos del Poder Ejecutivo.
 
@@ -2279,9 +2279,9 @@ La Secretaría de Finanzas será la encargada de conducir las políticas y proce
 
 #### CAPÍTULO ÚNICO · PROCEDIMIENTO DE LA ENTREGA-RECEPCIÓN
 
-*PÁRRAFO REFORMADO, P.O. . 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 97.
+
+*PÁRRAFO REFORMADO, P.O. . 17 DE SEPTIEMBRE DE 2024*
 
 El año en que de conformidad con los períodos constitucionales se dé la transmisión del Poder Ejecutivo, la persona titular del Poder Ejecutivo determinará la fecha en que las personas titulares de las dependencias y entidades de la administración pública iniciarán el proceso para formular los expedientes relativos a la entrega de los asuntos que se les hayan encomendado; para ese efecto deberán:
 
@@ -2299,21 +2299,21 @@ IV. Vigilar que los trámites normales de las dependencias y entidades a su carg
 
 V. Formular las actas de entrega-recepción correspondientes.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 98.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las personas titulares de las dependencias y entidades del Poder Ejecutivo, por acuerdo de la persona titular del Poder Ejecutivo informarán a la persona titular del Poder Ejecutivo electa o a quienes éste designe, sobre el estado de los asuntos que tengan encomendados, realizando con ellos las reuniones de trabajo que se requieran.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 La persona titular del Poder Ejecutivo emitirá el reglamento que contendrá las normas y procedimientos a que se sujetará la entrega-recepción de las dependencias y entidades del Poder Ejecutivo.
 
-*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 17 DE SEPTIEMBRE DE 2024*
 
 Las personas servidoras públicas al momento de terminar con su encomienda, deberán entregar la dependencia a su cargo mediante acta de entrega recepción, en los términos de la Ley de Responsabilidades Administrativas para el Estado de Guanajuato.
 

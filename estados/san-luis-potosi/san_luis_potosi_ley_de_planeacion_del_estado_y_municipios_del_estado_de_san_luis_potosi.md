@@ -17,11 +17,11 @@ congress_last_reform: '2025-10-03'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
+###### ARTÍCULO 1º.
+
 *REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 1º.
 
 Las disposiciones de esta Ley son de orden público e interés social; tienen por objeto constituir el Sistema Estatal de Planeación Democrática y Deliberativa; así como determinar las bases y principios de la planeación en las administraciones públicas estatal y municipales; además, las normas de integración, coordinación y participación de autoridades, órganos y sectores sociales y privados que forman al sistema; así como establecer las bases y mecanismos que promuevan la participación democrática e igualitaria de las mujeres y hombres del Estado, en la elaboración del Plan y los programas a que se refiere esta Ley.
 
@@ -77,17 +77,17 @@ VI. La igualdad entre mujeres y hombres, a través del acotamiento de las brecha
 
 VII. La protección de la organización, fortalecimiento y desarrollo de la familia en cumplimiento al artículo 4º de la Constitución Política de los Estados Unidos Mexicanos y a los tratados internacionales de los que el Estado mexicano es parte; por medio de la orientación transversal de las políticas públicas para la protección y fortalecimiento de las familias mediante la construcción de una cultura de la complementariedad entre sus integrantes, eliminando todas las formas de violencia a su interior y exterior que atenten contra su unidad en los sectores público y privado, y encaminadas a mejorar las condiciones de vida familiar en los ámbitos económico, social y de cuidado en el hogar para quienes la conforman.
 
+###### ARTÍCULO 4º.
+
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
-###### ARTÍCULO 4º.
-
 El proceso de planeación ·normado por la presente Ley se sujetará a un instrumento rector denominado Plan Estatal de Desarrollo. Con base en él se elaborarán los demás instrumentos de la planeación del desarrollo estatal, tales como planes municipales, programas regionales, sectoriales, especiales e institucionales, incluyendo el Programa Estatal de Infraestructura contemplado en la Ley de Asociaciones Público-Privadas en Proyectos para la Prestación de Servicios del Estado y Municipios de San Luis Potosí, debiendo transversalizar el respeto a los derechos humanos y la perspectiva de género en todos aquellos en que por su naturaleza resulte procedente Los objetivos y prioridades de la planeación estatal serán congruentes con los establecidos en la planeación nacional.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 5º.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los planes y programas derivados del proceso de planeación estratégica serán obligatorios para las dependencias y entidades de la Administración Pública Estatal y Municipal; asimismo, serán la base para la coordinación de acciones entre los tres ámbitos de gobierno y servirán para inducir la participación democrática e igualitaria de las mujeres y hombres en los sectores social y privado. Estos planes y programas estarán sujetos a un procedimiento permanente de revisión y actualización que permita ajustarlos a la realidad cambiante del Estado y sus regiones.
 
@@ -97,11 +97,11 @@ Los planes y programas derivados del proceso de planeación estratégica serán 
 
 DEL SISTEMA ESTATAL DE PLANEACION DEMOCRATICA Y DELIBERATIVA
 
+###### ARTÍCULO 6º.
+
 *REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
-###### ARTÍCULO 6º.
 
 El Sistema Estatal de Planeación Democrática y Deliberativa se soportará en los esfuerzos de las administraciones públicas federal, estatal y municipales, de los sectores sociales y privado, y de la ciudadanía interesada en el proceso de desarrollo, y tendrá entre sus ejes rectores la transversalización del respeto a los derechos humanos y la perspectiva de género, conforme a las siguientes etapas:
 
@@ -125,9 +125,9 @@ V. En la etapa de evaluación se valorarán cualitativa y cuantitativamente los 
 
 VI. En la etapa de actualización se adecuarán los planes Estatal y municipales de Desarrollo, y los programas regionales, sectoriales, especiales e institucionales a las transformaciones del entorno político, económico, social y cultural del Estado, municipios y sus regiones.
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 7º.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 El Sistema Estatal de Planeación Democrática y Deliberativa de San Luis Potosí estará formado:
 
@@ -149,9 +149,9 @@ VII. Las organizaciones sociales y privadas cuyas actividades deben ser consider
 
 En el Sistema Estatal de Planeación Democrática y Deliberativa, se observará una integración igualitaria con perspectiva de género, de conformidad con lo que establezcan las respectivas leyes orgánicas de cada una de las instituciones que lo conforman.
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 8º.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 En el Sistema de Planeación Democrática y Deliberativa las atribuciones y funciones de planeación serán las siguientes:
 
@@ -311,9 +311,9 @@ Las dependencias y entidades federales tendrán la participación que les otorgu
 
 #### CAPITULO III · DE LA PLANEACION ESTATAL DEL DESARROLLO
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 10º.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 El Sistema Estatal de Planeación Democrática y Deliberativa se sustenta en los siguientes instrumentos:
 
@@ -383,15 +383,15 @@ g) Sistema de indicadores de la gestión gubernamental, e
 
 h) Información del Banco Estatal de Indicadores de Género
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 El Plan Estatal de Desarrollo es el documento orientador del Sistema Estatal de Planeación Democrática y Deliberativa. Deberá elaborarse, aprobarse y publicarse en un plazo no mayor a seis meses a partir de la fecha de toma de posesión del Gobernador del Estado, y su vigencia no excederá del período constitucional que le corresponda.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 En la formulación del Plan Estatal de Desarrollo intervendrán las dependencias y entidades de las administraciones públicas federal, estatal y municipales, los sectores social y privado, y la ciudadanía a través de una consulta abierta, incluyente y participativa organizada por el Gobierno del Estado.
 
@@ -415,9 +415,9 @@ Los programas derivados del Plan Estatal de Desarrollo deberán ser elaborados, 
 
 En la formulación de estos programas se observará su congruencia con el Plan Nacional de Desarrollo y con los planes municipales.
 
-*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
-
 ###### ARTICULO 15.
+
+*REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 Los ayuntamientos planearán sus actividades bajo un Plan Municipal de Desarrollo que deberá elaborarse, aprobarse y publicarse en un plazo no mayor a cuatro meses a partir de la toma de posesión del ayuntamiento; su vigencia no excederá del período constitucional que les corresponda y deberá ser congruente con el Plan Estatal de Desarrollo, así como con los principios que establece esta Ley.
 
@@ -425,15 +425,15 @@ Los ayuntamientos planearán sus actividades bajo un Plan Municipal de Desarroll
 
 Los ayuntamientos convocarán a la ciudadanía, para que en igualdad de condiciones acudan a los foros de consulta popular, y tomando en consideración sus resultados propondrán a través del COPLADEM, los objetivos y prioridades municipales que deban incorporarse al Plan Municipal de Desarrollo.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 En la formulación del Plan Municipal de Desarrollo intervendrán las comisiones del Cabildo, las dependencias y entidades de la Administración Pública Municipal, los grupos sociales y privados, y la ciudadanía del municipio respectivo, a través de una consulta abierta, incluyente y participativa, organizada por el ayuntamiento correspondiente, y contendrá las actividades y servicios públicos municipales.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los programas municipales se referirán exclusivamente al ámbito territorial del municipio de que se trate, serán elaborados por las dependencias y entidades municipales a las que corresponda la ejecución de las acciones, y se sujetarán a las previsiones contenidas tanto en el Plan Estatal como en el Plan Municipal respectivo, considerando la inclusión de la perspectiva de género.
 
@@ -459,29 +459,29 @@ d) De inducción, referida al manejo de instrumentos de política económica y s
 
 En la formulación de las iniciativas de leyes de ingresos, Estatal y de los municipios, se procurará asegurar que los recursos financieros disponibles y las necesidades de financiamiento para los proyectos de inversión y gasto corriente, sean congruentes con los planes y programas de desarrollo.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 En la formulación de los presupuestos de egresos del Estado y de los municipios, en los que se expresen financieramente los programas, metas y responsables de su ejecución, se tomarán en cuenta la descripción de los programas, la estimación propuesta de ingresos y de gastos del ejercicio, la situación de la deuda pública y de la Tesorería al fin del ejercicio, el análisis de las condiciones económicas y hacendarias actuales; la información relativa a los beneficiarios en forma desagregada en función del sexo, y las prioridades presupuestales definidas por la ley en la materia.
 
 En los presupuestos de egresos se comprenderán las erogaciones sobre programas convenidos, coordinados o concertados con los gobiernos federal, estatal y municipal, con los sectores social y privado, respectivamente, para la ejecución de los planes y programas de desarrollo.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Para la ejecución de los planes Estatal y municipal, así como los programas regionales, sectoriales, especiales e institucionales, las administraciones públicas Estatal y Municipal, elaborarán programas operativos anuales que incluirán los aspectos administrativos y de política económica y social correspondientes incorporando la perspectiva de género, además de indicadores estratégicos que permitan evaluar el ejercicio presupuestal. Estos programas deberán ser congruentes entre sí y servirán de base para la integración de los presupuestos anuales.
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 La definición de los lineamientos para la integración de los programas operativos de las dependencias y entidades de la Administración Pública Estatal, así como su revisión, serán responsabilidad de la Secretaría de finanzas.
 
-*REFORMADO, P.O. 07 DE ABRIL DE 2015*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 Cuando el desarrollo de una región dentro del Estado requiera que se realicen acciones de integración programática y presupuestal entre municipios y el Estado, ésta se llevará a cabo a través de la Secretaría de Finanzas.
 
@@ -515,9 +515,9 @@ En los convenios a que se refiere este Capítulo, el Ejecutivo del Estado determ
 
 El Ejecutivo Estatal ordenará la publicación en el Periódico Oficial del Estado, de los convenios que se suscriban con los gobiernos municipales.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 La evaluación es el medio para cotejar las metas establecidas y los resultados alcanzados en el proceso de ejecución de los planes y programas estatales y municipales, a través de un Sistema de Indicadores con perspectiva de género, que mide los logros de la gestión gubernamental en términos diferenciados para hombres y mujeres en la cobertura, efectividad, impacto y calidad de las políticas públicas.
 
@@ -549,9 +549,9 @@ El Plan Estatal de Desarrollo, los planes municipales y los programas regionales
 
 Para los efectos de esta Ley, la microregión es la unidad territorial compuesta por dos o más municipios que comparten recursos naturales similares, formas productivas, esquemas de funcionamiento económico, necesidades y patrones culturales.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 La planeación regional es un instrumento para impulsar el desarrollo integral de las diferentes regiones y municipios; para combatir los rezagos sociales; reducir los contrastes; promover la igualdad entre hombres y mujeres; convocar a la acción pública hacia fines comunes y a la participación organizada de la sociedad en unidades territoriales menores.
 
@@ -633,17 +633,17 @@ Los proyectos derivados de los Programas de Desarrollo Microregional, serán aqu
 
 Los proyectos microregionales serán la base para la promoción, coordinación y concertación de acciones y concurrencia de recursos entre los municipios y los sectores público, privado y social.
 
+###### ARTÍCULO 39.
+
 *REFORMADO, P.O. 07 DE ABRIL DE 2015*
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
-###### ARTÍCULO 39.
-
 En el ámbito del Sistema Estatal de Planeación Democrática y Deliberativa, se dará la participación y consulta de los diversos grupos sociales y privados, con el objeto de que la población, en igualdad de condiciones, exprese sus opiniones para la formulación, instrumentación, evaluación y ejecución del Plan Estatal, los planes municipales y los programas regionales, sectoriales, especiales e institucionales a que se refiere esta Ley
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Las organizaciones representativas de obreros, campesinos, mujeres, jóvenes, grupos populares, instituciones académicas, profesionales, de investigación, organismos empresariales y otras agrupaciones sociales y privadas, participarán como órganos de consulta permanente en el proceso de planeación democrática, a través del COPLADE, los COPLADEM, los consejos de Desarrollo Social Municipal y los ayuntamientos.
 
@@ -667,9 +667,9 @@ La concertación a que se refiere el artículo anterior se realizará mediante c
 
 Los contratos y convenios que celebren conforme a este Capítulo se considerarán de derecho público.
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Los programas y presupuestos de los consejos, empresas, juntas, comisiones, comités, fideicomisos y unidades económicas sujetas a control o subsidio del Estado, no integrado a los presupuestos de Egresos Estatal y municipales, así como las iniciativas de leyes de ingresos y los actos que las dependencias y entidades de la Administración Pública Estatal y Municipal realicen para inducir acciones de los sectores de la sociedad, deberán considerar la inclusión de la perspectiva de género y ser congruentes con los objetivos y prioridades del Plan Estatal, de los planes municipales y de los programas a que se refiere esta Ley
 
@@ -677,9 +677,9 @@ El Plan Estatal indicará el uso selectivo de los instrumentos de política econ
 
 #### CAPITULO V · RESPONSABILIDADES
 
-*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 A los servidores públicos que en el ejercicio de sus funciones contravengan las obligaciones de esta Ley o los objetivos y prioridades del Plan Estatal, los planes municipales o los programas respectivos, se les impondrán sanciones administrativas por sus actos u omisiones, de conformidad con la legislación de la materia.
 

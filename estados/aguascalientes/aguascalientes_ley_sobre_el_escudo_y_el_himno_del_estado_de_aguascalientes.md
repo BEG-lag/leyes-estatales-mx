@@ -167,17 +167,17 @@ La demostración civil de respeto al Himno del Estado de Aguascalientes se hará
 
 El Himno del Estado se ejecutará total o parcialmente en actos solemnes de carácter oficial, cívico, cultural, escolar o deportivo, respetando el orden de primacía del Himno Nacional.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2018*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2018*
 
 Es obligatoria la enseñanza e interpretación del Himno del Estado de Aguascalientes en los planteles de educación básica. Su interpretación se realizará en los actos solemnes a que se refiere el Artículo anterior y para rendir honores a la Bandera Nacional. El Instituto de Educación de Aguascalientes proporcionará los elementos necesarios para atender esta disposición.
 
 #### CAPÍTULO IV · De las Sanciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 Las contravenciones a la presente Ley que impliquen desacato o falta de respeto a los símbolos del Estado, se sancionarán, según la gravedad y la condición del infractor, a juicio de la Secretaría de Gobierno, con multa de uno (sic) a doscientas cincuenta veces el valor diario de la unidad de medida y actualización, o con arresto hasta por treinta y seis horas.
 

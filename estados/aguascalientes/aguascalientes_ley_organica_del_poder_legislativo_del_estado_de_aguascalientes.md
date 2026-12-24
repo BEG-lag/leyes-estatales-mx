@@ -33,9 +33,9 @@ El ejercicio del Poder Legislativo del Estado de Aguascalientes se deposita en u
 
 Este Poder se regirá bajo los principios del modelo de parlamento abierto, por lo que deberá implementar mecanismos que garanticen la transparencia, la máxima publicidad, el derecho de acceso a la información, la apertura gubernamental, la participación ciudadana y la rendición de cuentas.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Para efectos de la presente Ley se entiende por:
 
@@ -77,9 +77,9 @@ XVIII.- Secretaría General: Secretaría General del Poder Legislativo del Estad
 
 XIX.- Secretario General: Secretario General del Poder Legislativo del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 2 DE AGOSTO DE 2021*
 
 El Congreso del Estado se integra en la forma y términos establecidos en la Constitución del Estado y el Código Electoral para el Estado de Aguascalientes, garantizando la paridad y equidad entre mujeres y hombres.
 
@@ -209,9 +209,9 @@ Los Diputados en ejercicio percibirán dieta con cargo al presupuesto del Congre
 
 Tal percepción será establecida y determinada en el Presupuesto de Egresos del Estado, para el Ejercicio Fiscal respectivo.
 
-*REFORMADA, P.O. 30 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 16.
+
+*REFORMADA, P.O. 30 DE NOVIEMBRE DE 2026*
 
 Son derechos de las personas Diputadas, en los términos de la presente Ley:
 
@@ -685,9 +685,9 @@ V. Las demás que se deriven de esta Ley o que le sean conferidas por la propia 
 
 #### CAPÍTULO VI · LA CONFERENCIA PARA LA DIRECCIÓN Y PROGRAMACIÓN DE LOS TRABAJOS LEGISLATIVOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
 
 La programación general y consultiva de los trabajos legislativos, será formulada por períodos ordinarios, por parte de la Conferencia para la Dirección y Programación de los Trabajos Legislativos, la cual se integra por el Presidente de la Mesa Directiva o Diputación Permanente y los miembros de la Junta de Coordinación Política, para atender las propuestas de los Grupos Parlamentarios y de los Diputados, a efecto de dar cumplimiento a sus plataformas legislativas.
 
@@ -1061,9 +1061,9 @@ III. Los que fomenten la realización de estudios relacionados con el fenómeno 
 
 IV. Otros análogos que a juicio del Presidente del Congreso o de la Diputación Permanente, en su caso, sean materia de tratamiento por esta Comisión.
 
-*REFORMADA, P.O. 05 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 72.
+
+*REFORMADA, P.O. 05 DE OCTUBRE DE 2026*
 
 Corresponde a la Comisión del Medio Ambiente, Recursos Naturales, Cambio Climático y Bienestar Animal, el conocimiento, análisis, estudio, seguimiento, promoción y en su caso Dictaminación sobre los asuntos siguientes:
 
@@ -1153,9 +1153,9 @@ III. Aquellas relacionadas a la actividad y educación física y deporte, ya sea
 
 IV. Otros análogos, que a juicio del Presidente del Congreso o de la Diputación Permanente, en su caso, sean materia de tratamiento por esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JUNIO DE 2022*
 
 Corresponde a la Comisión de Reglamentos y Prácticas Parlamentarias el conocimiento, análisis, estudio, seguimiento, promoción y en su caso Dictaminación sobre los asuntos siguientes:
 
@@ -1201,9 +1201,9 @@ II. Las normas jurídicas relacionadas con la asistencia social; y
 
 III. Otros análogos, que a juicio del Presidente del Congreso o de la Diputación Permanente, en su caso, sean materia de tratamiento por esta Comisión.
 
-*REFORMADO, P.O. 3 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 3 DE ABRIL DE 2023*
 
 Corresponde a la Comisión de Seguridad Pública y Protección Civil, el conocimiento, análisis, estudio, seguimiento, promoción y en su caso dictaminación sobre los asuntos siguientes:
 
@@ -1257,9 +1257,9 @@ VII. La normatividad referente a la regulación de Archivos y la administración
 
 VIII. Otros análogos, que a juicio del Presidente del Congreso o de la Diputación Permanente, en su caso, sean materia de tratamiento por esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE ABRIL DE 2023*
-
 ###### ARTÍCULO 82.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE ABRIL DE 2023*
 
 Corresponde a la Comisión de Movilidad Sustentable y Transporte, el conocimiento, análisis, estudio, seguimiento, promoción y en su caso dictaminación, de los asuntos relacionados con:
 
@@ -1329,9 +1329,9 @@ XIII. Los señalados en la Ley de Fiscalización Superior del Estado de Aguascal
 
 XIV. Otros análogos, a rendición de cuentas, presupuesto, gasto, transparencia y aquellos que a juicio del Presidente del Congreso o de la Diputación Permanente, en su caso, sean materia de tratamiento por esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JUNIO DE 2024*
 
 El pleno podrá acordar la constitución de Comisiones Especiales cuando se estimen necesarias para hacerse cargo de un asunto específico. El acuerdo que las establezca señalará su objeto, el número de los integrantes que las conformaran y el plazo para efectuar las tareas que se les hayan encomendado, así como la periodicidad para la presentación de informes sobre el asunto correspondiente. Cumplido su objeto se extinguirán. Cuando se haya agotado el objeto de la Comisión Especial o al final de la legislatura, el Secretario General informará lo conducente a la Mesa Directiva, la cual hará la declaración de su extinción.
 
@@ -1623,9 +1623,9 @@ Cuando la iniciativa se haya suscrito por más de un legislador, se requiere que
 
 Las adhesiones a una iniciativa procederán a petición del solicitante con consulta a quien la exponga a través de la Mesa Directiva, una vez concluida su presentación ante el pleno. Las adhesiones deberán quedar asentadas en el acta de la Sesión del Pleno Legislativo respectiva.
 
-*REFORMADO PRIMER PÁRRAFO , P.O. 21 DE MARZO DE 2023*
-
 ###### ARTÍCULO 112.
+
+*REFORMADO PRIMER PÁRRAFO , P.O. 21 DE MARZO DE 2023*
 
 Toda iniciativa que presenten las Diputadas y los Diputados deberá contener lo siguiente:
 
@@ -1685,9 +1685,9 @@ Podrá dispensarse la lectura integral de una iniciativa, cuando así lo decida 
 
 Cuando la iniciativa sea presentada en el período de receso del Congreso del Estado, será leída por los Secretarios de la Mesa Directiva de la Diputación Permanente. La iniciativa será comunicada a todos los Diputados, y por acuerdo de la Mesa Directiva, se podrá dispensar la lectura de la iniciativa. En todo caso, se dará lectura a una síntesis de la misma.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 114.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 Las iniciativas promovidas por los Diputados, la persona Titular del Poder Ejecutivo, el Poder Judicial o los Ayuntamientos deberán formularse documentalmente por escrito, con firma autógrafa de su promovente o promoventes y estar acompañada de una electrónica, en la que se incluyan todos los documentos que en su caso sean presentados, misma que deberá ser remitida a la Dirección General de Servicios Parlamentarios
 
@@ -1723,9 +1723,9 @@ Cuando la materia de una iniciativa corresponda total o parcialmente a la compet
 
 Las demás promociones presentadas por los Titulares de los Poderes Ejecutivo y Judicial o por los Ayuntamientos, de asuntos sobre los que el Congreso del Estado tiene facultad de conocer y emitir resolución, conforme al Artículo 27 de la Constitución del Estado, seguirán el mismo trámite que las iniciativas de leyes.
 
-*ADICIONADO, P.O. 23 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 122 BIS.
+
+*ADICIONADO, P.O. 23 DE OCTUBRE DE 2023*
 
 Las iniciativas que propongan modificaciones a esta Ley, su reglamento o a alguna otra reglamentación interna, que sea exclusiva de este Poder Legislativo, sólo podrán referirse a la normatividad que sugieran reformar.
 
@@ -1817,9 +1817,9 @@ Queda prohibido que la papelería del Congreso del Estado y en toda impresión, 
 
 #### CAPÍTULO I · EL COLEGIO ELECTORAL
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2024*
-
 ###### ARTÍCULO 138.
+
+*REFORMADO, P.O. 29 DE ABRIL DE 2024*
 
 El Congreso del Estado, previa declaratoria, se erigirá en Colegio Electoral a efecto de nombrar a la persona Titular del Poder Ejecutivo Interina o Substituta, así como para convocar a elecciones, de conformidad con lo establecido en la Constitución del Estado.
 
@@ -1979,17 +1979,17 @@ En el ejercicio de sus funciones, dicha instancia deberá garantizar la separaci
 
 Cualquier persona, cuando presuma que los titulares de los Órganos Internos de Control de cualquiera de los organismos constitucionales autónomos, haya incurrido en los supuestos previstos en el Capítulo Décimo Séptimo de la Constitución del Estado, podrá presentar denuncias ante las autoridades correspondientes, acompañándola de los documentos y evidencias en las cuales se sustente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 17 DE OCTUBRE DE 2022*
-
 ### TÍTULO SEXTO · EL PARLAMENTO ABIERTO, TRANSPARENCIA Y EL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS ACTOS DEL CONGRESO DEL ESTADO Y LA EVALUACIÓN LEGISLATIVA
 
-*REFORMADA SU NUMERACIÓN, P.O. 17 DE OCTUBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE OCTUBRE DE 2022*
 
 #### CAPÍTULO PRIMERO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
+*REFORMADA SU NUMERACIÓN, P.O. 17 DE OCTUBRE DE 2022*
 
 ###### ARTÍCULO 148.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ABRIL DE 2024*
 
 El Congreso del Estado en respeto de los principios del modelo de parlamento abierto, deberá implementar mecanismos que garanticen la transparencia, la máxima publicidad, el derecho de acceso a la información, la apertura gubernamental, la participación ciudadana, la evaluación del desempeño legislativo y la rendición de cuentas; a través de mecanismos que garanticen la publicidad de Información oportuna, verificable, comprensible, actualizada y completa, atendiendo en todo momento las condiciones sociales, económicas y culturales del Estado de Aguascalientes.
 
@@ -2001,9 +2001,9 @@ Todas las Leyes, Decretos, Acuerdos o Reglamentos que expida el Congreso del Est
 
 Para lo cual, la Mesa Directiva remitirá la documentación respectiva al Titular del Poder Ejecutivo para su sanción, promulgación y publicación en el Periódico Oficial del Estado. Tratándose de esta Ley y sus Reglamentos, así como de los Decretos o Acuerdos en que no se requiera la sanción por parte del Titular del Poder Ejecutivo, dicha remisión será exclusivamente para los efectos de su publicación en el Periódico Oficial.
 
-*REFORMADO, P.O. 9 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO, P.O. 9 DE JUNIO DE 2025*
 
 La Secretaría General publicará la Gaceta Parlamentaria semanalmente, conteniendo los documentos establecidos en el artículo 188 del presente ordenamiento.
 
@@ -2029,21 +2029,21 @@ Para el desahogo de las sesiones virtuales deberá llevar a cabo la facilitació
 
 No podrá contener dicha página propaganda, publicidad o información comercial ni de proselitismo político.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2022*
-
 #### CAPÍTULO SEGUNDO · De la Evaluación Legislativa
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2022*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2022*
 
 ###### Artículo 152 BIS.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2022*
 
 En el ejercicio de su función los Diputados promoverán la participación e inclusión de la ciudadanía en la toma de decisiones relacionadas con el proceso legislativo.
 
 El Congreso del Estado conducirá bajo el principio de parlamento abierto la implementación de la evaluación legislativa y de los mecanismos mencionados por el párrafo anterior.
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### Artículo 152 TER.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2022*
 
 El Congreso del Estado establecerá el observatorio ciudadano legislativo como un mecanismo de evaluación objetiva del desempeño legislativo de los Diputados con base en los siguientes aspectos:
 
@@ -2059,9 +2059,9 @@ Lo anterior con el objetivo de integrar y coordinar un sistema de medición y ev
 
 #### CAPÍTULO I · LA SECRETARIA GENERAL
 
-*REFORMADA SU DENOMINACIÓN, P.O. 6 DE MAYO DE 2024*
-
 ##### Sección Primera · De la Persona Titular de la Secretaría General
+
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE MAYO DE 2024*
 
 ###### ARTÍCULO 153.
 
@@ -2103,9 +2103,9 @@ VI. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corr
 
 VII. No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTÍCULO 157.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE MAYO DE 2024*
 
 La Persona Titular de la Secretaria General del Congreso del Estado tiene las atribuciones siguientes:
 
@@ -2181,9 +2181,9 @@ I. La Coordinación de Comunicación Social; y
 
 II. La Contraloría Interna, como el Órgano Interno de Control y Autoridad garante en materia de transparencia, acceso a la información pública y protección de datos personales en posesión del Poder Legislativo del Estado
 
-*REFORMADA, P.O. 16 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 162.
+
+*REFORMADA, P.O. 16 DE NOVIEMBRE DE 2026*
 
 Su estructura, funcionamiento y facultades, estarán reguladas por lo dispuesto en el Reglamento Interior, incluyendo las atribuciones que en materia de transparencia, acceso a la información pública y protección de datos personales le correspondan conforme a la legislación general y estatal aplicable.
 
@@ -2213,9 +2213,9 @@ IX. Unidad de Transparencia y Protección de Datos Personales, adscrita a la Con
 
 X. Las demás que se establezcan de acuerdo al marco normativo aplicable.
 
-*ADICIONADA, P.O. 16 DE NOVIEMBRE DE 2026*
-
 ###### ARTÍCULO 163 Bis.
+
+*ADICIONADA, P.O. 16 DE NOVIEMBRE DE 2026*
 
 La Unidad de Transparencia y Protección de Datos Personales será la instancia técnica especializada encargada de:
 
@@ -2361,33 +2361,33 @@ En caso de que algún Diputado cometiera algún delito en el Recinto Oficial dur
 
 Si el delito se cometiera durante el receso o después de levantada la sesión, el Presidente de la Mesa Directiva lo comunicará al Pleno, al reanudarse la sesión o al comienzo de la siguiente y solicitará a la Junta de Coordinación Política que proponga los Diputados que integrarán la Comisión encargada de la instrucción del proceso de juicio de procedencia.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 6 DE MAYO DE 2024*
-
 ### TÍTULO NOVENO
+
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 6 DE MAYO DE 2024*
 
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 DE LA GACETA PARLAMENTARIA
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 6 DE MAYO DE 2024*
-
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 6 DE MAYO DE 2024*
 
 ###### ARTÍCULO 186.
 
-La Gaceta Parlamentaria es el órgano oficial de difusión de las actividades del Poder Legislativo del Estado.
-
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
+
+La Gaceta Parlamentaria es el órgano oficial de difusión de las actividades del Poder Legislativo del Estado.
 
 ###### ARTÍCULO 187.
 
-La Gaceta Parlamentaria se publicará exclusivamente en formato digital, según lo establecido en el artículo 150 del presente ordenamiento, la cual deberá estar disponible en la página de Internet oficial del Poder Legislativo del Estado.
-
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
+La Gaceta Parlamentaria se publicará exclusivamente en formato digital, según lo establecido en el artículo 150 del presente ordenamiento, la cual deberá estar disponible en la página de Internet oficial del Poder Legislativo del Estado.
+
 ###### ARTÍCULO 188.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
 Deberán publicarse íntegramente en la Gaceta Parlamentaria los siguientes documentos:
 
@@ -2429,9 +2429,9 @@ X. El registro de asistencia e inasistencia de las personas legisladoras a las s
 
 XI. Los demás que ordene la Junta de Coordinación Política.
 
-*ADICIONADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTÍCULO 189.
+
+*ADICIONADO, P.O. 6 DE MAYO DE 2024*
 
 Para la publicación de documentos en la Gaceta Parlamentaria, deberán presentarse los originales ante la Secretaria General, en modo impreso y firmado, en los plazos, términos y condiciones que señalen los lineamientos técnicos que para tal efecto expida la persona titular de la Secretaria General.
 
@@ -2439,9 +2439,9 @@ Para la publicación de documentos en la Gaceta Parlamentaria, deberán presenta
 
 En el Reglamento se establecerán las bases y procedimientos para dar cumplimiento a lo dispuesto por el presente artículo.
 
-*ADICIONADO, P.O. 6 DE MAYO DE 2024*
-
 ###### ARTÍCULO 190.
+
+*ADICIONADO, P.O. 6 DE MAYO DE 2024*
 
 Queda prohibido modificar las ediciones de la Gaceta Parlamentaria una vez que sean cerradas y publicadas.
 

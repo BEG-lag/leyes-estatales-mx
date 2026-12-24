@@ -82,9 +82,9 @@ Las y los jóvenes en conjunto con los demás sectores de la sociedad y el gobie
 
 Esta responsabilidad debe ejercitarse a través de actividades que incidan en el bienestar y la seguridad de la población, y en la sustentabilidad del desarrollo de la entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018*
 
 Las y los jóvenes coahuilenses tendrán a su disposición un Sistema Estatal para la Participación Social de la Juventud, mediante el cual podrán acceder a una red de coordinación, operada por el Instituto Coahuilense de la Juventud con la colaboración de las Instancias Municipales de Atención a la Juventud, que les ofrecerá opciones de tareas en materia de desarrollo y asistencia social; extensión educativa; organización comunitaria; emprendedurismo, apoyo a la salud, protección ambiental, promoción deportiva, difusión cultural y protección civil, y todas aquellas que por su naturaleza se consideren convenientes.
 
@@ -156,9 +156,9 @@ Debiendo sesionar por lo menos tres ocasiones al año, para aprobar, dar seguimi
 
 El Sistema Estatal para la Participación Social de la Juventud tendrá un registro voluntario para aquellas y aquellos jóvenes que no tengan residencia permanente en la entidad, o para aquellas y aquellos que por algún motivo no esté inscritos en ninguna institución educativa.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 Es facultad del Instituto Coahuilense de la Juventud efectuar los acuerdos de colaboración necesarios para el buen funcionamiento del Sistema Estatal para la Participación Social de la Juventud, considerando también, en los casos que en cuanto a su competencia corresponda, la participación de las Instancias Municipales de Juventud de la entidad, a efecto de lograr una mayor plataforma institucional en torno a las actividades que realicen las y los jóvenes coahuilenses.
 
@@ -172,9 +172,9 @@ Estas actividades podrán realizarse en el entorno del centro educativo correspo
 
 Las jornadas de participación social, que realicen los alumnos del sistema educativo estatal, deberán efectuarse fuera de su horario de clases, ó en un día inhábil, sin necesidad de ser dirigido por sus maestros.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ### TÍTULO SEGUNDO BIS · DE LAS OBLIGACIONES DE LOS JÓVENES.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 ###### Artículo 12 bis.
 
@@ -264,9 +264,9 @@ Las administraciones municipales en su caso, habrán de responsabilizar de la at
 
 Los organismos constitucionales autónomos del Estado de Coahuila, deberán definir el área de su estructura organizacional que será la responsable de atención a las y los jóvenes.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 El Instituto Coahuilense de la Juventud deberá promover ante las demás dependencias, el diseño de políticas públicas de participación y voluntariado juvenil para que a través del Sistema Estatal para la Participación Social de la Juventud, las y los jóvenes coahuilenses puedan organizar, definir y decidir, las tareas que desarrollarán a favor de su comunidad.
 
@@ -314,9 +314,9 @@ VIII.- La estimulación de la formación y capacitación de los estudiantes de N
 
 IX.- Coordinar esfuerzos con la Secretaría de Salud, para que los planteles educativos de nivel secundaria y bachillerato, cuenten con personal especializado, o bien que haya sido capacitado, en la detección de trastornos emocionales de las y los jóvenes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 La Secretaría de Economía, podrá proponer actividades como las que a continuación se mencionan:
 
@@ -370,9 +370,9 @@ IV.- El desarrollo en conjunto con los jóvenes de campañas de prevención, con
 
 V.- La difusión y la promoción de los programas y campañas de sexualidad responsable, que regularmente lleva a cabo, a través de grupos de jóvenes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 Corresponde a la Secretaría de Inclusión y Desarrollo Social, poder realizar las siguientes actividades:
 
@@ -384,9 +384,9 @@ III.- Captar de las y los jóvenes coahuilenses, propuestas e iniciativas para c
 
 IV.- Impulsar la participación permanente de las y los jóvenes en actividades de desarrollo comunitario en las poblaciones marginadas y/o aisladas de la entidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 El Instituto Coahuilense de las Mujeres, impulsará, entre otras, actividades para:
 
@@ -398,9 +398,9 @@ III.- Propiciar los principios de igualdad y equidad de género en la ideología
 
 IV.- Impulsar acciones para erradicar la violencia entre las mujeres jóvenes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 La Secretaría de Turismo y Desarrollo de Pueblos Mágicos, podrá proponer de acuerdo a la naturaleza de sus funciones, acciones como las siguientes:
 
@@ -410,9 +410,9 @@ II.- Participación de las y los jóvenes coahuilenses en la promoción de los i
 
 III.- Diseño de estrategias que fomenten entre la juventud el turismo educativo, deportivo y cultural a nuestro estado.
 
-*ADICIONADO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 26 bis.
+
+*ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 La Secretaría de Trabajo de acuerdo con sus atribuciones y competencia, le corresponderá realizar las siguientes acciones:
 
@@ -428,9 +428,9 @@ V.- Asegurar la no discriminación en el empleo y las mejores condiciones labora
 
 VI.- Promover el respeto y cumplimiento de todos los derechos laborales de seguridad social e industrial. El trabajo juvenil, en ningún caso podrá ser de aquellos que impidan una educación que les permita desarrollar al máximo sus potencialidades.
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2019*
 
 La Fiscalía General del Estado, tendrá la posibilidad de convocar a actividades como las siguientes:
 
@@ -452,9 +452,9 @@ II.- Auxiliar como colaboradores voluntarios en las competencias deportivas, mun
 
 III.- Participar en jornadas deportivas abiertas a toda la comunidad, como promotores de la participación de todos los sectores de la comunidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018*
 
 El Instituto Coahuilense de la Juventud deberá promover la amplitud y suficiencia de políticas públicas por parte de todo el ámbito del Poder Ejecutivo, a favor de la juventud, tales como:
 
@@ -492,9 +492,9 @@ XIV.- Las demás que en beneficio de la juventud puedan realizarse.
 
 ### TÍTULO CUARTO · DE LAS ACTIVIDADES FORMATIVAS Y DEL ESPARCIMIENTO.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 El Instituto Coahuilense de la Juventud deberá impulsar el conjunto de actividades que permitan a las y los jóvenes un desarrollo integral como individuo, y su correcta inserción en la sociedad. Para esto será necesario ofrecer a la juventud los elementos necesarios para su formación y maduración física, intelectual y social, para conformar y ejercer en plena libertad, su criterio ante la realidad, a partir de las reglas de convivencia propias de nuestra identidad, así como las opciones de nuestro tiempo para el esparcimiento y la recreación, que complementen su desarrollo.
 
@@ -528,15 +528,15 @@ La Juventud Coahuilense deberá contar siempre con todas las facilidades para cu
 
 ### TÍTULO QUINTO · DE LA COORDINACIÓN INSTITUCIONAL.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 El Instituto Coahuilense de la Juventud, como vocal ejecutivo del Sistema Estatal para la Participación Social de la Juventud, es la entidad en la que recae la responsabilidad de la coordinación institucional con el fin de orientar, en el sentido de esta ley, las políticas públicas que requieren las y los jóvenes coahuilenses para su desarrollo integral.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 El Instituto Coahuilense de la Juventud tendrá coordinación permanente con las instancias municipales de juventud en cada municipio de la entidad.
 

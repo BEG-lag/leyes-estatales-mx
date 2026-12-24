@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTICULO 1°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Tendrán derecho a percibir las prestaciones que esta Ley establece, los trabajadores de los Poderes Públicos del Estado de Coahuila de Zaragoza, sus Dependencias y Entidades, así como los pensionados, cuando se reúnan los requisitos que la misma determina.
 
@@ -32,9 +32,9 @@ Tendrán derecho, asimismo, a percibir los beneficios sociales que en su favor o
 
 No quedan comprendidos dentro de las disposiciones de este ordenamiento los trabajadores sujetos al Estatuto Jurídico para los Trabajadores de la Educación al Servicio del Estado y los Municipios, ni las personas que presten servicios al Estado mediante contrato civil o sujetos a pago de honorarios, gastos generales o análogos, y tampoco los que presten servicios eventuales o cubran interinatos sin ser titulares de plaza alguna.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -72,21 +72,21 @@ En el caso de los trabajadores sindicalizados que hayan aportado sus cuotas sobr
 
 X. Trabajador: El servidor público, de cualquier jerarquía, que preste sus servicios en cualquiera de las entidades patronales, por designación legal mediante nombramiento o consignación en la nómina de pago; de acuerdo con el estatuto jurídico para los trabajadores al servicio del estado de Coahuila, éste se clasificará en: trabajador de base, trabajador de base sindicalizado y trabajador de confianza.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las prestaciones que en esta Ley se establecen se otorgarán con cargo a las reservas correspondientes, que se constituya con las cuotas y aportaciones que realicen los trabajadores y las entidades patronales en los términos de esta Ley.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los trabajadores aportarán al Instituto, una cuota obligatoria del 12% del sueldo base de cotización, y las entidades patronales aportarán el 25% sobre el equivalente al sueldo base de cotización de los trabajadores.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las entidades patronales retendrán y enviarán quincenalmente al Instituto las cuotas descontadas a los trabajadores, así como las aportaciones que a las mismas corresponda efectuar al Instituto, conforme al Artículo 4° de esta Ley.
 
@@ -126,9 +126,9 @@ Para los efectos del otorgamiento de las prestaciones que esta Ley establece, la
 
 (DEROGADO, P.O. 14 DE ENERO DE 2022)
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTICULO 10°.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando por cualquier motivo imputable al trabajador, no se hubieren hecho a éste los descuentos
 
@@ -140,17 +140,17 @@ En caso de que el trabajador perciba un salario mínimo, se estará a lo que dis
 
 Cuando no sea responsable el trabajador de la situación mencionada en el primer párrafo, será éste quien determine la forma en que liquidará los descuentos de referencia.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022) (REFORMADO, P.O. 1 DE MAYO DE 2015*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022) (REFORMADO, P.O. 1 DE MAYO DE 2015*
 
 Los trabajadores que por causas atribuibles a estos, no perciban íntegramente su sueldo, podrán continuar disfrutando de las prestaciones que esta Ley otorga, si cubren oportunamente la totalidad de las cuotas que les correspondan, considerando el último sueldo base de cotización reportado, debiendo comunicar a la entidad patronal donde trabajan si se trata de una irregularidad, para que esta corrija lo necesario y expida la constancia que solicite el Instituto.
 
 Cuando la omisión exceda de un año, el Instituto deberá cuantificar el capital constitutivo correspondiente y exigirlo a la entidad patronal, conforme al Reglamento respectivo.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las licencias sin goce de sueldo que concedan los titulares de las entidades patronales, en los términos de las disposiciones legales aplicables, solamente podrán aplicarse como periodo cotizado, cuando estuvieren cubiertos por parte del trabajador íntegramente las cuotas y aportaciones, en los siguientes casos:
 
@@ -162,9 +162,9 @@ III. Cuando el trabajador se encuentre en proceso que amerite prisión preventiv
 
 IV. Cuando sea suspendido por resolución administrativa y sea reinstalado al término del juicio.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 12 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 Cada entidad patronal es responsable de los daños y perjuicios que se causaren a sus trabajadores o a los beneficiarios de éste, cuando por falta de cumplimiento de inscribirlos o de avisar de su sueldo base de cotización o los cambios que sufriera éste, o de cualquier otra obligación que le impone esta Ley, no pudieran otorgarse las prestaciones consignadas en este ordenamiento, o bien, dichas prestaciones se vieran disminuidas en su cuantía, el Instituto será responsable del pago de los derechos de los afiliados y les otorgará las prestaciones que les correspondan. En estos casos, la entidad patronal, está obligada a enterar o reintegrar al Instituto las cantidades que le correspondan, y será responsable del pago de los recargos y sanciones a los que haya lugar.
 
@@ -174,21 +174,21 @@ El reconocimiento de antigüedad cotizada se dará mediante el pago al Instituto
 
 Se entiende como capital constitutivo al valor presente actuarial de las erogaciones adicionales que por concepto de beneficios se espera reciba el trabajador por parte del Instituto por el hecho de reconocerle años de cotizaciones no enteradas.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 No se podrán hacer retenciones, descuentos o deducciones de las pensiones, por adeudos contraídos por quienes las perciban con las entidades patronales, salvo lo establecido en el siguiente artículo.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El Instituto podrá, previa autorización del interesado, deducir descuentos que en ningún caso podrán sobrepasar el 30% del monto mensual de las pensiones, a efecto de que aquél pueda cubrir los adeudos contraídos con las entidades patronales o con el Instituto.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Para el efecto de disfrutar de los beneficios que esta Ley establece, la antigüedad del trabajador solamente podrá computarse a partir de la fecha en que se hizo el primer descuento de su cuota en su nómina.
 
@@ -216,29 +216,29 @@ IV.- Por muerte.
 
 V. Por riesgo de trabajo.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El derecho a las pensiones a que se hace referencia en el artículo anterior se origina cuando el trabajador o sus beneficiarios se encuentren en los supuestos consignados en esta Ley y se satisfagan los requisitos que la misma señala.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las pensiones serán cobradas quincenalmente al Instituto, por los titulares de las mismas o por las personas autorizadas en los términos del Código Civil para el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Para los efectos del otorgamiento de las pensiones que esta Ley establece, el cómputo de la antigüedad se hará siempre basado en años naturales cotizados al Instituto.
 
 Toda fracción mayor de seis meses al computarse el último año de antigüedad, se considerará como año completo.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando un trabajador tenga derecho simultáneamente a dos o más pensiones de las establecidas en esta Ley, el Instituto le concederá la de mayor cuantía.
 
@@ -246,17 +246,17 @@ La percepción de una pensión propia, cualquiera que sea su modalidad es compat
 
 La percepción de una pensión por fallecimiento en caso de orfandad, es compatible con el disfrute de otra pensión proveniente de los derechos derivados del otro progenitor.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Desde el momento en que un trabajador se separe del servicio y comience a disfrutar de la pensión, quedará imposibilitado para desempeñar cualquier empleo o comisión oficial con sueldo en las entidades patronales, a no ser que renuncie provisionalmente a la pensión o se suspendan los efectos de la misma por acuerdo del Instituto, mientras desempeñe el empleo o comisión oficial en alguna entidad patronal.
 
 Las cuotas que realice el pensionado durante el periodo de renuncia provisional no serán consideradas como cotizaciones, por lo tanto, al momento de reintegrarse como pensionado, tendrá derecho a la devolución de las cuotas aportadas en los términos del artículo 49 de esta Ley. Al reincorporarse como pensionado lo hará en las mismas condiciones previas a su renuncia.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando el trabajador haya desempeñado empleos en forma discontinua, se sumarán los períodos en que haya laborado para obtener el término total que comprenda a los años de cotización, siempre y cuando no haya retirado sus cuotas.
 
@@ -264,9 +264,9 @@ Cuando el trabajador haya desempeñado empleos en forma discontinua, se sumarán
 
 Las pensiones se incrementarán en la misma proporción en que se incremento el sueldo básico promedio de la totalidad de los trabajadores en activo afiliados al Instituto. Así mismo, se incrementarán el bono de despensa, el aguinaldo, la ayuda de transporte, el pago de cuotas al ISSSTE, el bono de cena navideña, la aportación de ahorro y todas aquellas prestaciones a que tengan derecho los pensionados en la fecha en que entre en vigor esta Ley. El incremento a las prestaciones de pensionados se otorgará al mismo tiempo y en la misma proporción en que les sean incrementadas al trabajador activo.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los pensionados tendrán derecho a recibir las siguientes prestaciones: bono de despensa, recreación, deporte y cultura, ayuda de transporte y bono de cena navideña, en la misma proporción a lo que recibía como trabajador activo, con los incrementos anuales que reciban estos.
 
@@ -274,53 +274,53 @@ Asimismo, contarán con el derecho a recibir gastos de funeral, seguro de vida y
 
 Los pensionados podrán acceder a un sistema de ahorro que será administrado por el Instituto y será este último quien determinará las bases bajo las cuales se regirá este concepto.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 24 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 Los pensionados recibirán una gratificación de fin de año, equivalente a 60 días de la pensión que estén disfrutando.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 24 TER.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 Las pensiones por antigüedad en el servicio, por edad avanzada, por incapacidad por riesgo de trabajo, e invalidez por causas ajenas al trabajo serán vitalicias con las salvedades establecidas en esta Ley. Al fallecer el pensionado, los beneficiarios, de acuerdo a lo que establece el artículo 42 de este ordenamiento, tendrán derecho a recibir el 75% de la pensión que recibía el titular y su vigencia será de acuerdo a lo previsto en el artículo 45 de esta Ley. El pago será retroactivo a partir de la fecha del deceso del pensionado.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
-
 #### CAPITULO SEGUNDO · DE LAS PENSIONES POR ANTIGÜEDAD EN EL SERVICIO
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
 
 ###### ARTÍCULO 25.
 
-La pensión por antigüedad en el servicio se otorgará cuando el trabajador cuente con al menos 35 años de antigüedad cotizada en el caso de los hombres y 33 años de antigüedad cotizada en el caso de las mujeres, en ambos casos, además del requisito de antigüedad cotizada, también será necesario contar con al menos 65 años de edad para los hombres y 63 años de edad para las mujeres.
-
 *REFORMADO, P.O. 14 DE ENERO DE 2022*
+
+La pensión por antigüedad en el servicio se otorgará cuando el trabajador cuente con al menos 35 años de antigüedad cotizada en el caso de los hombres y 33 años de antigüedad cotizada en el caso de las mujeres, en ambos casos, además del requisito de antigüedad cotizada, también será necesario contar con al menos 65 años de edad para los hombres y 63 años de edad para las mujeres.
 
 ###### ARTÍCULO 26.
 
-La Pensión por antigüedad en el servicio, consistirá en el pago equivalente al 100% del sueldo regulador a que se refiere el artículo 2º fracción IX de esta Ley.
-
 *REFORMADO, P.O. 14 DE ENERO DE 2022*
+
+La Pensión por antigüedad en el servicio, consistirá en el pago equivalente al 100% del sueldo regulador a que se refiere el artículo 2º fracción IX de esta Ley.
 
 ###### ARTÍCULO 27.
 
-El derecho al pago de la pensión por antigüedad en el servicio comenzará a partir del día siguiente a aquél en que el trabajador hubiese percibido el último sueldo antes de causar baja.
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
+El derecho al pago de la pensión por antigüedad en el servicio comenzará a partir del día siguiente a aquél en que el trabajador hubiese percibido el último sueldo antes de causar baja.
 
 #### CAPITULO TERCERO · DE LAS PENSIONES POR EDAD AVANZADA
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
 
 ###### ARTÍCULO 28.
 
-Tendrán derecho a disfrutar de la pensión por edad avanzada, los trabajadores que se separen del servicio por haber cumplido cuando menos 65 años de edad para los hombres y 63 para las mujeres y un mínimo de 18 años de antigüedad cotizada.
-
 *REFORMADO, P.O. 14 DE ENERO DE 2022*
 
+Tendrán derecho a disfrutar de la pensión por edad avanzada, los trabajadores que se separen del servicio por haber cumplido cuando menos 65 años de edad para los hombres y 63 para las mujeres y un mínimo de 18 años de antigüedad cotizada.
+
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El monto de la pensión por edad avanzada será un porcentaje del sueldo regulador del trabajador, a que se refiere el artículo 2º fracción IX de esta Ley, descrito en la siguiente tabla:
 
@@ -338,29 +338,29 @@ Antigüedad | Porcentaje | Antigüedad | Porcentaje
 
 35 en adelante | 100.00% | |
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El derecho al pago de la pensión por edad avanzada se iniciará a partir del día siguiente en que el trabajador se separe voluntariamente del servicio o quede privado de trabajo remunerado.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Para hacer valido el pago de la pensión por edad avanzada, el trabajador deberá presentar su solicitud ante el Instituto.
 
 #### CAPITULO CUARTO · DE LAS PENSIONES POR INVALIDEZ
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Se otorgarán pensiones por invalidez por causas ajenas al trabajo, en los casos y con las condiciones que esta Ley establece, a los trabajadores que, por causas distintas a los accidentes de trabajo o enfermedades profesionales, se incapaciten física o mentalmente de manera total y permanente para desarrollar actividades habituales del cargo que hubieran venido desempeñado al momento de ocurrir las causas de invalidez, siempre que cuenten con, por lo menos, cinco años de antigüedad cotizada al momento de presentarse la invalidez.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El monto de la pensión por invalidez por causas ajenas al trabajo, a la que se refiere el artículo anterior, será un porcentaje del sueldo regulador del trabajador, a que se refiere el artículo 2 fracción IX de este ordenamiento, descrito en la siguiente tabla:
 
@@ -380,9 +380,9 @@ Antigüedad | Porcentaje
 
 35 en adelante | 100.00% | 100.00%
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 No se concederá pensión por invalidez, independiente de su causa:
 
@@ -390,9 +390,9 @@ I. Cuando el estado de invalidez sea consecuencia de un acto intencional del tra
 
 II. Cuando el estado de invalidez sea anterior al nombramiento del trabajador.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El otorgamiento de las pensiones por invalidez por causas ajenas al trabajo, queda sujeto al dictamen emitido por el perito médico que designe la Dirección del Instituto, quien determinará la procedencia de la invalidez física o mental, o indemnización en su caso. Si el afectado no estuviere de acuerdo con el dictamen, él o sus legítimos representantes podrán designar un perito médico, presentando ante el Instituto el dictamen que se le expida en un término de 15 días hábiles.
 
@@ -400,15 +400,15 @@ En caso de desacuerdo entre ambos dictámenes, el Instituto solicitará a la a C
 
 El dictamen definitivo, deberá ser notificado a la entidad patronal para los efectos administrativos correspondientes.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los trabajadores que soliciten pensión por invalidez por causas ajenas al trabajo, así como los pensionados por las mismas causas, están obligados a someterse a los reconocimientos y tratamientos que a petición del Instituto les ordene y proporcione en la institución u organismo que aquél designe, en caso de no hacerlo, no se tramitará su solicitud o se les suspenderá el goce de la pensión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
 
 La pensión por invalidez por causas ajenas al trabajo, así como la tramitación de la misma se suspenderá:
 
@@ -416,9 +416,9 @@ I.- Cuando el pensionado o solicitante esté desempeñando algún cargo o empleo
 
 II.- En el caso de que el pensionado o solicitante se niegue injustificadamente a someterse a las investigaciones que en cualquier tiempo ordene el Instituto que se practiquen, o se resista a las medidas preventivas o curativas a que deba sujetarse, salvo que se trate de una persona afectada de sus facultades mentales. El pago de la pensión o la tramitación de la solicitud se reanudará a partir de la fecha en que el pensionado se someta al tratamiento médico, sin que haya lugar, en el primer caso, al reintegro de las prestaciones que dejó de percibir durante el tiempo en que haya durado la suspensión.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 La pensión por invalidez por causas ajenas al trabajo será revocada cuando el trabajador recupere su capacidad para el servicio.
 
@@ -426,9 +426,9 @@ En tal caso la entidad patronal en que hubiere prestado sus servicios el trabaja
 
 Si el trabajador no fuese restituido en su empleo o no se le asignara otro en los términos del párrafo anterior por causa imputable a la entidad patronal en que hubiere prestado sus servicios, seguirá percibiendo el importe de la pensión, con cargo a la entidad patronal correspondiente.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 La pensión por invalidez por causas ajenas al trabajo cesará cuando desaparezca el motivo que la originó, para tal efecto el Instituto ordenará los reconocimientos médicos necesarios al pensionado.
 
@@ -436,9 +436,9 @@ El trabajador o pensionado está obligado a someterse a los reconocimientos méd
 
 En caso de que un pensionado por invalidez por causas ajenas al trabajo reingresara al servicio de acuerdo con lo establecido en el artículo 38 de esta Ley, lo hará considerando la antigüedad cotizada reconocida al momento en que accedió a la pensión correspondiente.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 39 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 Los riesgos de trabajo son los accidentes y enfermedades a que se encuentran expuestos los trabajadores en el ejercicio de sus funciones.
 
@@ -464,9 +464,9 @@ d) Los que sean resultado de un intento de suicidio o efecto de una riña en que
 
 e) Cuando la incapacidad tenga su origen en actividades ajenas a las encomendadas al trabajador por la entidad de su adscripción.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 39 TER.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 La calificación del accidente o enfermedad derivada por riesgo de trabajo se regirá conforme a lo dispuesto en el artículo 35 de esta Ley.
 
@@ -484,17 +484,17 @@ Tratándose del riesgo de trabajo la entidad patronal deberá informar al Instit
 
 #### CAPITULO QUINTO · DE LAS PENSIONES POR CAUSA DE MUERTE
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando un trabajador fallezca, por una causa que no se considere como riesgo de trabajo, sus beneficiarios, en el orden que establece el artículo 42 de esta Ley, tendrán derecho a una pensión por fallecimiento siempre y cuando el trabajador, al momento de su muerte, contara con al menos 3 años de antigüedad cotizada.
 
 El derecho al otorgamiento de esta pensión se adquirirá a partir de su solicitud; el pago retroactivo de pensiones no cobradas prescribe en dos años.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El monto de la pensión por fallecimiento por causas ajenas al trabajo, a la que se refiere el artículo anterior, será un porcentaje del sueldo regulador del trabajador, a que se refiere el artículo 2º fracción IX de esta Ley, descrito en la siguiente tabla:
 
@@ -518,15 +518,15 @@ Antigüedad | Porcentaje
 
 33 en adelante | 100.00% | 100.00%
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 41 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando el trabajador fallezca como consecuencia de un riesgo de trabajo independientemente de su antigüedad cotizada, sus beneficiarios, en el orden que establece el artículo 42 de esta Ley, gozarán de una pensión equivalente al 100% del sueldo base de cotización a que se refiere el artículo 2 fracción VIII de este ordenamiento.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El orden de prelación para gozar de la pensión por causa de muerte de un pensionado o trabajador será el siguiente:
 
@@ -542,9 +542,9 @@ La cantidad total a que tengan derecho los beneficiarios señalados en las fracc
 
 Cuando sean varios los beneficiarios de una pensión y alguno de ellos pierda el derecho, la parte que le corresponda será repartida proporcionalmente entre los restantes.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Si otorgada una pensión aparecen otros beneficiarios con derecho a la misma, se les hará extensiva, pero percibirán su parte a partir de la fecha en que sea recibida la solicitud en el Instituto, sin que puedan reclamar el pago de las cantidades cobradas por los primeros beneficiarios.
 
@@ -552,9 +552,9 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuge 
 
 Cuando un solicitante, ostentándose como cónyuge supérstite o compañero civil del trabajador o pensionado reclame un beneficio que ya se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio o término del pacto civil de solidaridad que sirvió de base para la concesión de la pensión. Si el segundo solicitante reúne los requisitos que esta Ley establece, se le concederá pensión, la cual percibirá a partir de la fecha en que haya presentado la solicitud al Instituto.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El hombre o la mujer divorciados o que no se encuentre vigente el pacto civil, no tendrán derecho a la pensión de quien haya sido su cónyuge o compañero civil, a menos de que a la muerte del trabajador o pensionado, éste estuviese pagándole pensión alimenticia por condena judicial y siempre que no exista viudo, hijos, concubino, compañero civil o ascendientes con derecho a la misma. Cuando se disfrute de la pensión en los términos de este artículo, se perderá dicho derecho si se contraen nuevas nupcias o celebra pacto civil, o si se viviese en concubinato.
 
@@ -572,9 +572,9 @@ II. Cuando los hijos del trabajador o pensionado cumplan la mayoría de edad, sa
 
 III.- Por fallecimiento del beneficiario.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
 
 Si un pensionado desaparece de su domicilio por más de un mes sin que se tengan noticias de su paradero, los beneficiarios con derecho a pensión disfrutarán de la misma en los términos del Artículo 42 con carácter provisional, previa la solicitud respectiva, bastando para ello que se compruebe el parentesco y la desaparición del pensionado, sin que sea necesario promover diligencias formales de ausencia.
 
@@ -604,9 +604,9 @@ IV.- Un Seguro de Vida, en los términos de esta Ley.
 
 El otorgamiento de estos beneficios, estarán sujetos a la disponibilidad de fondos de las reservas técnicas para pensiones, la cual será determinada mediante estudios actuariales.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los beneficiarios tendrán derecho a los beneficios sociales que a continuación se expresan, en los casos y con los requisitos que esta Ley establece:
 
@@ -618,9 +618,9 @@ Si el gasto anual del seguro de vida fuera superior a lo establecido en el párr
 
 Cuando el titular del seguro de vida, al momento de su fallecimiento tuviera algún adeudo con el Instituto, el monto del mismo será aplicado a cubrir dicho adeudo y el remanente, en su caso, se entregará a los beneficiarios.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 48 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 El monto mínimo que se destinará a los préstamos quirografarios a corto plazo será el equivalente a un porcentaje del ingreso anual por cuotas y aportaciones ordinarias que reciba el Instituto de acuerdo con la siguiente tabla:
 
@@ -636,9 +636,9 @@ Año | Porcentaje
 
 #### CAPITULO SEGUNDO · DE LA DEVOLUCION DE APORTACIONES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El trabajador que sin tener derecho a pensión se separe o sea separado del servicio, podrá solicitar la devolución del 80% de las cuotas que realizó, de acuerdo con el artículo 4° de esta Ley, sin incluir los intereses generados por las mismas ni las aportaciones patronales, las cuales seguirán formando parte del Fondo de Pensiones.
 
@@ -652,9 +652,9 @@ En caso de que el trabajador fallezca sin tener derecho a una pensión, los bene
 
 #### CAPITULO TERCERO · DE LOS PRESTAMOS QUIROGRAFARIOS A CORTO PLAZO
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los trabajadores y pensionados tendrán derecho a que se les otorguen préstamos quirografarios a corto plazo de conformidad con este título y en los términos de las siguientes disposiciones:
 
@@ -682,9 +682,9 @@ V. En relación a los pensionados se les otorga préstamo hasta por una cantidad
 
 En el caso de los préstamos a pensionados, las pensiones correspondientes garantizarán el adeudo, así como el seguro de vida en caso de fallecimiento.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El pago del capital e intereses se hará en amortizaciones quincenales. Los pagos se descontarán de las nóminas en la fecha de su vencimiento.
 
@@ -694,21 +694,21 @@ No se otorgará nuevo préstamo mientras permanezca insoluto el anterior.
 
 El plazo de amortización se fijará por acuerdo del solicitante y del Instituto, pero éste no podrá ser mayor de 24 meses ni menor de 2.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El monto del abono para reintegrar la cantidad recibida en préstamo y sus intereses, no deberá exceder del equivalente al 30% del sueldo neto del trabajador y, en su caso, de la pensión que perciba quien disfrute de esta prestación.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El monto del préstamo será documentado con títulos de crédito a favor del Instituto y a cargo del solicitante.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE ENERO DE 2022*
 
 Los adeudos por préstamos a corto plazo que por causas imputables al trabajador, después de tres meses de su vencimiento no fuesen cubiertos por este, el Instituto procederá a celebrar un convenio de pago atendiendo a las circunstancias económicas en que se encuentre el deudor, en caso de que no se cumpla con los pagos convenidos, transcurridos tres meses de su incumplimiento, el cobro se aplicará sobre las cuotas acumuladas por el trabajador, sin necesidad de autorización o trámite especial.
 
@@ -750,9 +750,9 @@ Para el cálculo del monto y plazo del préstamo hipotecario deberá tomarse en 
 
 El plazo para amortizar el préstamo hipotecario y sus intereses no será mayor de diez años ni menor de uno. Los préstamos de que se trata se cubrirán en abonos quincenales.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las amortizaciones quincenales de los créditos hipotecarios se calcularán como porcentaje del sueldo base de cotización de los trabajadores del Gobierno del Estado, dependiendo del monto y del plazo del crédito, de acuerdo con el siguiente procedimiento:
 
@@ -798,9 +798,9 @@ El préstamo o crédito con garantía hipotecaria, quedará sin efectos transcur
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las resoluciones por las que se concedan o nieguen cualquier tipo de pensiones, previstas en la presente Ley se expedirán por escrito y deberán ser notificadas a los interesados, en un plazo máximo de diez días hábiles.
 
@@ -808,9 +808,9 @@ Las resoluciones por las que se concedan o nieguen cualquier tipo de pensiones, 
 
 En contra de las resoluciones a que se refiere el Artículo anterior, procede el recurso de inconformidad ante el Consejo Directivo del Instituto.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El recurso de inconformidad de que se trata podrá promoverse por los trabajadores, pensionados, beneficiarios, o por sus representantes legales, en el término de 15 días hábiles contados a partir de la fecha en que haya causado efecto la notificación de la resolución que se va a recurrir.
 
@@ -820,29 +820,29 @@ El recurso de inconformidad será presentado por escrito y por duplicado ante el
 
 El Consejo Directivo del Instituto, dentro de los treinta días hábiles siguientes a la recepción del recurso de inconformidad, dictará el fallo correspondiente, revocando, modificando o confirmando la resolución impugnada.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las resoluciones por las que se ponga fin al recurso de inconformidad, serán definitivas.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 65 BIS.
+
+*ADICIONADO, P.O. 14 DE ENERO DE 2022*
 
 El derecho a disfrutar del otorgamiento de las pensiones reguladas por esta Ley, es imprescriptible.
 
 ## LIBRO SEGUNDO
 
-*REFORMADO SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
-
 ### TITULO PRIMERO · DE LAS RESERVAS
+
+*REFORMADO SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las reservas del Instituto se constituirán con las cantidades que resulten de las diferencias entre los ingresos por concepto de cuotas y aportaciones establecidas en el artículo 4º de esta Ley, así como cualquier otra cantidad que forme parte del patrimonio del Instituto y los egresos por pago de pensiones, beneficios sociales, así como los presupuestados anualmente.
 
@@ -884,21 +884,21 @@ Todos los actos o acuerdos del Consejo Directivo y del Director del Instituto qu
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los servidores públicos del Instituto, así como los de entidades patronales, que dejen de cumplir con alguna de las obligaciones que les impone esta Ley, serán sancionados con multa por el equivalente de hasta diez veces el salario mensual que perciban, según la gravedad del caso.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Los pagadores y encargados de cubrir sueldos o pensiones que no efectúen los descuentos o no transfieran los recursos al Instituto en los términos de esta Ley, serán sancionados con una multa equivalente al 5% de las cantidades no descontadas, independientemente de la responsabilidad civil o penal en que incurran.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Las sanciones pecuniarias previstas en los artículos anteriores, a que se hicieren acreedores los servidores públicos del Instituto, así como los de las entidades patronales, serán impuestas por el Director del Instituto, después de oír al interesado y son revisables por el Consejo Directivo si se hace valer la inconformidad por escrito dentro del plazo de 15 días hábiles, contados a partir de la notificación de la sanción.
 
@@ -912,9 +912,9 @@ Los servidores del Instituto estarán sujetos a las responsabilidades civiles, a
 
 Se reputará como fraude y se sancionará como tal, en los términos del Código Penal para el Estado de Coahuila, el obtener las prestaciones y servicios que esta Ley establece, sin tener el carácter de beneficiario de los mismos o derecho a ellos, mediante cualquier engaño, ya sea en virtud de simulaciones, substitución de personas o cualquier otro acto.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 Cuando se finque una responsabilidad pecuniaria a cargo de un trabajador o diversa persona, y a favor del Instituto con motivo de la imposición de las sanciones establecidas en este Capítulo o por haber recibido servicios o prestaciones indebidamente, las entidades patronales de la Administración Pública en donde preste sus servicios harán, a petición del Instituto, los descuentos correspondientes hasta por el importe de su responsabilidad.
 
@@ -924,17 +924,17 @@ El Instituto tomará las medidas pertinentes en contra de quienes indebidamente 
 
 ## LIBRO TERCERO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
-
 ### TITULO UNICO · DEL INSTITUTO DE PENSIONES PARA LOS TRABAJADORES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 14 DE ENERO DE 2022*
 
 AL SERVICIO DEL ESTADO DE COAHUILA DE ZARAGOZA
 
 #### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El Instituto es un organismo público descentralizado de la administración pública estatal, con personalidad jurídica y patrimonio propio, denominado Instituto de Pensiones y otros Beneficios Sociales para los Trabajadores al Servicio del Estado, con domicilio en la Ciudad de Saltillo, Capital del Estado de Coahuila de Zaragoza.
 
@@ -1004,9 +1004,9 @@ Por cada miembro propietario del Consejo se nombrará un suplente, el cual subst
 
 Los nombramientos de los miembros del Consejo designados por los trabajadores al Servicio del Estado, pueden ser revocados por los mismos en cualquier tiempo, pudiendo hacer libremente una nueva designación. Los miembros del Consejo Directivo en funciones, continuarán en el desempeño de su cargo hasta en tanto sean designados los nuevos representantes y entren en posesión de sus respectivos cargos.
 
-*REFORMADO, P.O. 14 DE ENERO DE 2022*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. 14 DE ENERO DE 2022*
 
 El Consejo Directivo del Instituto sesionará cuando menos una vez cada tres meses. Las sesiones serán válidas con la asistencia de su Presidente y tres de los miembros del Consejo, mismas que podrán llevarse a cabo de manera presencial o a través de medios digitales.
 

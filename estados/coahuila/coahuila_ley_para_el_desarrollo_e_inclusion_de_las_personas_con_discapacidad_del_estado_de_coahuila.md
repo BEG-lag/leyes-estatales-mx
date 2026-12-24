@@ -426,9 +426,9 @@ La Secretaría del Trabajo a través del Servicio Nacional del Empleo promoverá
 
 #### Capítulo IV · De la educación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE OCTUBRE DE 2017*
 
 La Secretaría de Educación promoverá el derecho a la educación de las personas con discapacidad, prohibiendo cualquier discriminación en planteles, centros educativos, guarderías o del personal docente o administrativo, contribuyendo al desarrollo integral de las personas con discapacidad y sus necesidades educativas especiales, para potenciar y ejercer plenamente sus capacidades, habilidades y aptitudes. Para tales efectos, realizara las siguientes acciones:
 
@@ -540,9 +540,9 @@ I. Vigilar la aplicación de la Norma Oficial Mexicana NOM-001-SSA2-1993, que es
 
 II. Lograr la accesibilidad universal en la vía pública, en base a las normas internacionales y nacionales en cuanto a su diseño y señalización.
 
-*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023) (REFORMADO, P.O. 29 DE MAYO DE 2018*
-
 ###### Artículo 31°.
+
+*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023) (REFORMADO, P.O. 29 DE MAYO DE 2018*
 
 Las empresas privadas y oficinas gubernamentales deberán contar con facilidades arquitectónicas, ayudas técnicas y ajustes razonables para sus trabajadores con alguna discapacidad.
 
@@ -574,9 +574,9 @@ II. Ampliaciones, reparaciones y reformas de edificios existentes; y,
 
 III. Sanciones por infringir dicha normatividad.
 
-*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023) (REFORMADO, P.O.01 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 36°.
+
+*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023) (REFORMADO, P.O.01 DE NOVIEMBRE DE 2016*
 
 Las instancias encargadas de autorizar los proyectos para la construcción, adaptación o remodelación, así como la apertura, expedición y renovación de licencias o permisos de funcionamiento y operación de espacios y/o establecimientos destinados a prestar servicios al público, especialmente clínicas, hospitales, hoteles, restaurantes, oficinas públicas, bancos, terminales de pasajeros, plazas comerciales y tiendas de autoservicio, plazas públicas, parques recreativos y unidades deportivas, deberán obligar a que se instalen, según corresponda a la magnitud y clase del proyecto, ventanillas, taquillas, asientos, sanitarios, baños, estacionamientos, elevadores, rampas y salidas de emergencia adaptados a las personas que se desplacen en silla con ruedas y para las personas de talla pequeña, para quienes se deberá contar además con escalones universales fijos y/o móviles, así como guías o surcos lineales para personas con discapacidad visual.
 
@@ -590,17 +590,17 @@ Los responsables de las dependencias o empresas que por su naturaleza deban inst
 
 De las barreras físicas como aires acondicionados, ventanas sobresalientes en el área peatonal, así como anuncios, no deberán instalarse de tal manera que las personas con discapacidades visuales u otras puedan impactarse con ellas.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2023*
-
 ###### Artículo 39°.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2023*
 
 Los restaurantes y cafeterías ofrecerán la comodidad requerida a los usuarios en silla de ruedas, así como permitir el acceso a personas con discapacidad visual acompañados de perro guía debidamente autorizado, además de contar en todo momento con cartas o menús escritos en sistema braille y con ilustraciones de los alimentos ofrecidos por el establecimiento.
 
 Lo anterior, con la finalidad de fomentar la individualidad, dignidad y el libre desarrollo de la personalidad, de aquellas que cuentan con discapacidad visual.
 
-*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023*
-
 ###### Artículo 40°.
+
+*REFORMADO, P.O. 08 DE DICIEMBRE DE 2023*
 
 Los auditorios, cines, teatros y salas de conciertos, de conferencias y, en general, cualquier recinto en el que se presenten espectáculos públicos deberán contar con espacios reservados y suficientes para personas con discapacidad imposibilitadas para hacer uso de las butacas o asientos con que cuente el recinto y su libre tránsito, así como con escalones universales fijos y/o móviles para las personas de talla pequeña. Tratándose de auditorios de personas con discapacidad auditiva se reservarán los espacios necesarios a fin de que tengan libre visualización al intérprete.
 
@@ -634,9 +634,9 @@ Para brindar un trato preferencial a personas con discapacidad, se dispondrá de
 
 #### Capítulo VI · Del transporte público, las comunicaciones y la tecnología
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
-
 ###### Artículo 47°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
 
 La Secretaría de Infraestructura y Transporte promoverá el derecho de las personas con discapacidad, sin discriminación de ningún tipo, al acceso al transporte, particularmente aquellas que contribuyan a su independencia y desarrollo integral. Para estos efectos, realizará las siguientes acciones:
 
@@ -670,17 +670,17 @@ II. Hacer accesibles las unidades de transporte fabricadas con anterioridad a la
 
 III. Diseñar y ejecutar programas de sensibilización dirigidos a todos los operadores de sus unidades, respecto de los derechos y libertades fundamentales de las personas con discapacidad, así como el respeto debido a los mismos, auxiliados en todo momento por la Comisión Interinstitucional.
 
-*ADICIONADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### Artículo 48 Bis.
+
+*ADICIONADO, P.O. 22 DE ABRIL DE 2016*
 
 El Sistema para el Desarrollo Integral de la Familia y Protección de Derechos del Estado de Coahuila de Zaragoza, brindará el servicio público de transporte especializado para personas con discapacidad en todo el Estado, de acuerdo con el número de personas que requieran este servicio por municipio o región, así como el presupuesto disponible, y lo hará a través de los programas correspondientes.
 
 Las personas físicas o morales que tengan interés en brindar este servicio se sujetarán a las disposiciones que para tal efecto se emitan.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 49°.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Las personas con discapacidad tienen derecho a la libertad de expresión y opinión; incluida la libertad de recabar, recibir y facilitar información mediante cualquier forma de comunicación que les facilite una participación e integración en igualdad de condiciones que el resto de la población. Para tales efectos, las autoridades competentes, facilitaran de manera oportuna y sin costo adicional, la información dirigida al público en general, accesibles, en formato de lectura fácil y con las tecnologías adecuadas a los diferentes tipos de discapacidad;
 
@@ -702,9 +702,9 @@ Del mismo modo, los medios de comunicación en el Estado procurarán el uso de t
 
 #### Capítulo VII · Del desarrollo social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 53°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Inclusión y Desarrollo Social promoverá el derecho de las personas con discapacidad a un mayor índice de desarrollo humano, así como el de sus familias, incluyendo alimentación, vestido y vivienda adecuados y a la mejora continua de sus condiciones de vida, sin discriminación por motivos de discapacidad. Para estos efectos, realizará las siguientes acciones:
 
@@ -756,9 +756,9 @@ II. Establecer condiciones de inclusión de personas con discapacidad para logra
 
 III. Promover la realización de las adecuaciones materiales necesarias para que las personas con discapacidad tengan acceso a todo recinto donde se desarrolle cualquier actividad cultural, así como a la difusión de las actividades culturales, el impulso a la capacitación de recursos humanos y el uso de materiales y tecnología, a fin de lograr la integración de las personas con discapacidad en las actividades culturales; y el fomento en la elaboración de materiales de lectura.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
-
 ###### Artículo 57°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MARZO DE 2017*
 
 La Secretaría de Desarrollo Económico, Competitividad y Turismo promoverá el derecho de las personas con discapacidad para acceder a los servicios turísticos, recreativos o de esparcimiento. Para tales efectos realizará las siguientes acciones:
 
@@ -794,9 +794,9 @@ Las personas con discapacidad tendrán derecho a recibir un trato digno y apropi
 
 El Estado, en coordinación con la Federación, promoverá al interior de la estructura orgánica de sus respectivas instituciones de administración e impartición de justicia, la disponibilidad de los recursos de comunicación, ayudas técnicas y humanas necesarias para el acceso equitativo de las personas con discapacidad a su jurisdicción.
 
-*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
-
 ###### Artículo 63°.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2023*
 
 Las instituciones de administración e impartición de justicia contarán con peritos especializados en las diversas discapacidades, apoyo de intérpretes de lengua de señas mexicana y lenguas indígenas, así como la emisión de documentos en sistema de escritura braille y formato de lectura fácil.
 
@@ -1016,9 +1016,9 @@ El Sistema contará además con un Consejo Consultivo que estará integrado por 
 
 ### Título Quinto · De las responsabilidades y sanciones
 
-*REFORMADO, P.O. 07 DE AGOSTO DE 2020*
-
 ###### Artículo 88°.
+
+*REFORMADO, P.O. 07 DE AGOSTO DE 2020*
 
 El incumplimiento a lo dispuesto en esta ley por parte de las autoridades estatales y municipales generará responsabilidad y será sancionado conforme a la Ley General de Responsabilidades Administrativas, y a la Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza, según corresponda.
 
@@ -1066,9 +1066,9 @@ III. El daño físico que le sea infligido en forma dolosa a un perro guía;
 
 IV. La comisión de tres faltas graves, sancionadas, en un período de dos años.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 94°.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Para los efectos de la presente ley, se aplicará, independientemente de lo dispuesto por otras disposiciones legales, las siguientes sanciones:
 

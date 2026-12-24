@@ -37,17 +37,17 @@ No quedan comprendidos en ellos, los fedatarios públicos, los concesionarios, p
 
 Por Municipio se entenderá, el Ayuntamiento, las dependencias y entidades de la Administración Pública Municipal, los Tribunales Administrativos Municipales y cualquier otro ente público de carácter Municipal.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 Para los efectos de esta Ley la actividad administrativa pública irregular es aquella que cause daño o perjuicio a los bienes y derechos de los particulares que no tengan la obligación jurídica de soportar, en virtud de no existir fundamento legal o causa jurídica de justificación para legitimar el daño o perjuicio de que se trate, habiéndose vulnerado una disposición legal o reglamentaria.
 
 No se considerarán actividades administrativas públicas irregulares, las realizadas por el ente público del Estado o Municipio en ejercicio de un derecho tutelado, siempre y cuando se realicen en los tiempos previstos formalmente para ellos, aún cuando con éstas se causare daño o perjuicio al particular.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 Se considera afectado con derecho a ser indemnizado, a la persona física o moral que sufra daños materiales o perjuicios derivados de actos administrativos públicos irregulares realizados por el Estado de Nuevo León o de cualquiera de sus Municipios, que afecten directamente su patrimonio.
 
@@ -57,9 +57,9 @@ No habrá obligación de indemnizar de acuerdo con esta Ley, por actos materialm
 
 Tampoco habrá obligación de indemnizar conforme a esta Ley por afectaciones causadas por servidores públicos que no actúen en ejercicio de funciones públicas; por hechos imputable a terceros que hayan producido la causa de responsabilidad; por hechos derivados del descuido o la negligencia del afectado; por hechos en los cuales el afectado sea el único causante del daño; por hechos que resulten de la concurrencia de culpas del afectado y del servidor público; por hechos acontecidos para evitar un daño grave e inminente; ni cuando el afectado hubiere consentido expresa o tácitamente la actuación administrativa pública.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 El daño o perjuicio que motive la responsabilidad patrimonial que se reclame, deberá ser directamente relacionado con una o varias personas, y desproporcional al que pudiera afectar ordinariamente al común de la población. Probar la excepción a lo previsto en este párrafo le corresponderá al sujeto obligado.
 
@@ -151,9 +151,9 @@ c) Los recursos que previsiblemente serán aprobados y asignados en el rubro cor
 
 El procedimiento de actualización a que se refieren las fracciones V y VI se efectuará de conformidad con lo dispuesto en el artículo 18 Bis del Código Fiscal del Estado.
 
-*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 29 DE NOVIEMBRE DE 2019*
 
 El derecho a la indemnización a la que se refiere esta Ley, prescribe en 1 año, que se computarán a partir del día siguiente a aquel en que se produzca el daño o perjuicio, salvo que se trate que actos de tracto sucesivo, en los cuales no se computará dicho plazo.
 
@@ -161,9 +161,9 @@ El plazo de la prescripción sólo se interrumpirá al iniciarse el procedimient
 
 El derecho al cobro de la indemnización determinada conforme a esta Ley, se extingue por el transcurso de un año contado a partir del día en que fue exigible. Este plazo sólo se interrumpirá por cada gestión de cobro que realice el particular ante el ente público del Estado o Municipio correspondiente.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
 
 Las Contralorías y Órganos Internos de Control de los entes públicos del Estado y Municipios deberán contar con registros de Indemnizaciones por Responsabilidad Patrimonial.
 
@@ -185,9 +185,9 @@ Las indemnizaciones fijadas por las Autoridades Administrativas o que resultaran
 
 #### CAPÍTULO CUARTO · DEL PROCEDIMIENTO
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 El procedimiento de reclamación se iniciará a petición de la parte directamente afectada o por sus causahabientes, ante la instancia Estatal o Municipal que corresponda.
 
@@ -207,9 +207,9 @@ No procederá la reclamación de indemnización por responsabilidad patrimonial 
 
 La relación causa-efecto entre la acción administrativa pública irregular y la afectación patrimonial ocasionada deberá probarse conforme a las reglas de valoración de la prueba del Código de Procedimientos Civiles del Estado.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
 
 Será competente para conocer y resolver las reclamaciones de indemnización por responsabilidad patrimonial que se presenten conforme a esta Ley las Contralorías, Órganos Internos de Control o su equivalente de los entes públicos del Estado y Municipios que correspondan.
 
@@ -257,15 +257,15 @@ IX. El lugar, fecha y firma o huella dactilar del interesado o, en su caso, la d
 
 La autoridad podrá ordenar a su costa otro peritaje y el reclamante deberá someterse a la práctica del mismo. En su caso, y con base en las conclusiones de uno o ambos peritajes, la autoridad determinará si procede o no el pago de la indemnización. Los peritajes deberán ser formulados por peritos de los autorizados por el Tribunal Superior de Justicia del Estado.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 La responsabilidad del Estado o Municipio deberá ser probada por el reclamante que considere afectado su patrimonio. Por su parte, al Estado o Municipio, corresponderá probar únicamente, la participación de terceros o del propio reclamante en la producción de los daños y perjuicios irrogados al mismo; que los daños y perjuicios no son consecuencia de la actividad administrativa pública irregular del Estado o Municipio; que los daños y perjuicios derivan de hechos o circunstancias imprevisibles o inevitables según los conocimientos de la ciencia o de la técnica de que efectivamente se disponga en el momento de su acaecimiento, o bien, la existencia de caso fortuito o fuerza mayor que lo exonera de responsabilidad patrimonial.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2015*
 
 El procedimiento de reclamación se sujetará a los siguientes términos:
 
@@ -283,9 +283,9 @@ Cuando el reclamante no presenta la estimación dentro del plazo señalado, se c
 
 De presentarla, se agotarán los pasos previstos en el artículo 23 de la presente Ley y en un plazo no mayor de quince días la autoridad emitirá una resolución en la que determine el monto de la indemnización que se pagará al reclamante.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2023*
 
 Las resoluciones que dicten las Contralorías y Órganos Internos de Control de los entes públicos del Estado y Municipios que correspondan, con motivo de las reclamaciones que prevé la presente Ley, deberán contener un análisis exhaustivo de la existencia de la relación de causalidad entre la actividad administrativa y la afectación producida; la valoración detallada de las pruebas ofrecidas; la modalidad y el monto de la indemnización, explicitando los criterios utilizados para su cuantificación. Igualmente, en los casos de concurrencia previstos en el Capítulo V de esta Ley, en dicha resolución se deberán razonar los criterios de imputación y la graduación correspondiente para su aplicación a cada caso en particular.
 

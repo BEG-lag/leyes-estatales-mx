@@ -165,9 +165,9 @@ III. Celebrar convenios de coordinación en materia de manejo de los residuos s�
 
 IV. Las demás que en la materia le otorguen esta Ley y otros ordenamientos jurídicos aplicables.
 
-*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 6°.
+
+*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 Corresponde a la Secretaría, el ejercicio de las siguientes atribuciones:
 
@@ -351,9 +351,9 @@ XX. Los demás que establezca el Reglamento y otros ordenamientos aplicables.
 
 La Secretaría y los Ayuntamientos ejecutarán, en el marco de su competencia, los contenidos del Programa.
 
-*ADICIONADO DECRETO 275, P.O. 07, 12 FEBRERO 2011*
-
 ###### Artículo 11 Bis.
+
+*ADICIONADO DECRETO 275, P.O. 07, 12 FEBRERO 2011*
 
 Además de las atribuciones establecidas en el artículo 6°, la Secretaría tendrá a su cargo la implementación de un programa adecuado de sustitución y alternativas viables para reemplazar las bolsas de polietileno por bolsas degradables y/o biodegradables, bajo el siguiente esquema de seguimiento:
 
@@ -425,9 +425,9 @@ Toda persona que genere residuos sólidos tiene la propiedad y responsabilidad d
 
 Para la prevención de la generación, valorización y manejo de los residuos sólidos, se incluirán en el Reglamento las disposiciones para formular planes de manejo, guías y lineamientos para generadores de alto volumen de los residuos sólidos.
 
-*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 23.
+
+*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 Las personas físicas o morales responsables de la producción, distribución o comercialización de bienes que, una vez terminada su vida útil, originen residuos sólidos en alto volumen o que produzcan desequilibrios significativos al medio ambiente, cumplirán, además de las obligaciones que se establezcan en el Reglamento, con las siguientes:
 
@@ -447,9 +447,9 @@ IV. Privilegiar el uso de envases y embalajes que una vez utilizados sean suscep
 
 El Reglamento determinará los bienes a los que se refiere este artículo.
 
-*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 Estarán obligadas a formular y ejecutar planes de manejo de residuos de manejo especial, las personas físicas o morales, quién realicen las siguientes actividades:
 
@@ -469,21 +469,21 @@ III. Recolecte y transporte residuos de manejo especial para su comercializació
 
 IV. Quién reciba o disponga en sus propiedades, residuos de la construcción en un volumen mayor a los 80 metros cúbicos;
 
-*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 23 Ter.
+
+*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 El procedimiento de evaluación se iniciará mediante la presentación del documento denominado formato para la presentación del plan de manejo de residuos, de manejo especial y sólidos urbanos ante la Secretaría y concluye con la resolución que esta emita.
 
-*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 23 Quáter.
+
+*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 Una vez evaluada la información presentada y dentro del plazo de 20 días hábiles contados a partir de la recepción de la misma, la Secretaría deberá emitir debidamente fundada y motivada la resolución correspondiente.
 
-*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 23 Quinquies.
+
+*ADICIONADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 La Secretaría podrá solicitar aclaraciones, rectificaciones o ampliaciones al contenido del formato o documento que se les haya presentado, suspendiéndose el término que restare para concluir el procedimiento. En ningún caso la suspensión podrá exceder el plazo de 30 días hábiles a partir de que ésta sea declarada por la Secretaría y siempre y cuando le sea entregada la información requerida.
 
@@ -505,9 +505,9 @@ VI. Poner en conocimiento de las autoridades competentes las infracciones que se
 
 VII. Las demás que establezcan los ordenamientos jurídicos aplicables.
 
-*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
-
 ###### Artículo 25.
+
+*REFORMADO DECRETO 602, P.O. 76, 20 OCTUBRE 2018*
 
 Queda prohibido por cualquier motivo:
 
@@ -557,9 +557,9 @@ El frente de las construcciones o inmuebles en demolición deberán mantenerse e
 
 Los responsables deberán transportar los escombros en vehículos adecuados que eviten su dispersión durante el transporte a los sitios que determine la normatividad aplicable.
 
-*REFORMADO DECRETO 114, P.O. 14 SEPTIEMBRE 2019*
-
 ###### Artículo 26 Bis.
+
+*REFORMADO DECRETO 114, P.O. 14 SEPTIEMBRE 2019*
 
 Se excluye de la prohibición prevista en la fracción XIV del artículo 25 de esta Ley, lo siguiente:
 

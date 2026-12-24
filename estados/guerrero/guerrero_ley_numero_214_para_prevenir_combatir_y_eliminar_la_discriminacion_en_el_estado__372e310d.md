@@ -64,9 +64,9 @@ XVI. Protocolo de actuación. Los lineamientos para la investigación de casos d
 
 XVII. Resolución por disposición. Resolución emitida por el Consejo, con carácter vinculante, por medio de la cual se declara que se acreditó un acto discriminatorio, y por tanto, de manera fundada y motivada se imponen medidas administrativas y de reparación a quien resulte responsable de dichas conductas.
 
-*REFORMADA DENOMINACIÓN, P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
-
 ###### Artículo 2. Bis.
+
+*REFORMADA DENOMINACIÓN, P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
 
 Es obligación de las autoridades estatales y municipales del Estado de Guerrero, en colaboración con los demás organismos públicos, garantizar que todas las personas gocen, sin discriminación alguna, de los derechos humanos contenidos en la Constitución Federal, en los tratados internacionales firmados y ratificados por el Estado Mexicano, en la Constitución Estatal, en la presente Ley y en las demás leyes.
 
@@ -82,9 +82,9 @@ Cada uno de los poderes públicos estatales, municipales, organismos autónomos 
 
 En el presupuesto de Egresos del Estado, municipios y organismos autónomos, para cada ejercicio fiscal se incluirán las asignaciones correspondientes para promover las medidas de nivelación, de inclusión y acciones afirmativas a que se refiere el Capítulo III de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO P. O. EDICIÓN No. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO P. O. EDICIÓN No. 21 ALCANCE I DE FECHA MARTES 12 DE MARZO DE 2024*
 
 En el Estado de Guerrero, la discriminación contra la mujer, las niñas y los niños, por cuanto niega o limita su igualdad de derechos con el hombre, es fundamentalmente injusta y constituye una ofensa a la dignidad humana. Por lo tanto, queda prohibida toda práctica discriminatoria que tenga por objeto impedir o anular el reconocimiento, goce o ejercicio de los derechos y la igualdad.
 
@@ -246,9 +246,9 @@ V. El llevar a cabo campañas de difusión al interior de los poderes públicos 
 
 VI. El establecimiento de mecanismos que permitan la participación paritaria de las mujeres y hombres en las diferentes instituciones gubernamentales, sean de designación directa o por elección.
 
-*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
 
 Las medidas de nivelación son aquellas que buscan hacer efectivo el acceso de todas las personas a la igualdad real de oportunidades eliminando las barreras físicas, comunicacionales, normativas o de otro tipo, que obstaculizan el ejercicio de derechos y libertades prioritariamente a las mujeres y a los grupos en situación de discriminación o vulnerabilidad, que incluyen, entre otras:
 
@@ -272,9 +272,9 @@ VIII. Implementar licencias de paternidad, homologación de condiciones de derec
 
 IX. El diseño y la aplicación de acciones interinstitucionales para facilitar el acceso a la denuncia en casos de violencia contra las mujeres y las niñas.
 
-*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
-
 ###### Artículo 15.
+
+*REFORMADO P.O. No. 37 DE FECHA MARTES 09 DE MAYO DE 2017*
 
 Las acciones afirmativas son las medidas especiales, específicas y de carácter temporal, a favor de personas o grupo en situación temporal a favor de personas o grupos en situación de discriminación, cuyo objetivo es corregir situaciones patentes de desigualdad en el disfrute o ejercicio de derechos y libertades, aplicables mientras subsistan dichas situaciones. Debiendo ser legítimas y respetar los principios de justicia y proporcionalidad en todas las situaciones que quiera remediarse.
 

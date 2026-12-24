@@ -126,9 +126,9 @@ Las licencias a las que se refiere el presente ordenamiento son instrumentos que
 
 Tratándose de la construcción de espacios urbanos para habitación, las licencias para su diseño, construcción y operación, así como uso y destino, deberán contemplar que se encuentren garantizados los servicios de agua potable, drenaje y electricidad, así como de infraestructura básica.
 
-*ADICIONADO, G.O. 18 DE DICIEMBRE DE 2017*
-
 ###### Artículo 7.
+
+*ADICIONADO, G.O. 18 DE DICIEMBRE DE 2017*
 
 Los ayuntamientos expedirán sus reglamentos de construcciones con apego a las disposiciones de esta Ley, o aplicarán supletoriamente el Reglamento Estatal de la materia, que expedirá al efecto el Ejecutivo del Estado, o en lo relativo a edificaciones habitacionales, la Ley de Desarrollo Urbano, Ordenamiento Territorial y Vivienda del Estado, y su Reglamento.
 
@@ -344,9 +344,9 @@ Los ayuntamientos podrán permitir diferencias en las obras ejecutadas con respe
 
 #### CAPÍTULO I · De los Requerimientos del Proyecto Arquitectónico
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
 
 Para garantizar las condiciones de habitabilidad, accesibilidad y movilidad de las personas con discapacidad, funcionamiento, higiene, acondicionamiento ambiental, comunicación, seguridad en emergencias, seguridad estructural e integración al contexto e imagen urbana en la entidad, los proyectos arquitectónicos deberán cumplir con los requerimientos establecidos en este título y las demás disposiciones legales aplicables.
 
@@ -364,15 +364,15 @@ Las edificaciones contarán con espacios para estacionamiento de vehículos, con
 
 #### CAPÍTULO II · De las Condiciones de Habitabilidad y Funcionamiento
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
 
 Los espacios de los que consten las edificaciones, según su uso o tipo, deberán tener las dimensiones y características que se establezcan en la Ley para la Integración de las Personas con Discapacidad para el Estado de Veracruz y el Reglamento de Construcción del ayuntamiento correspondiente.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
-
 ###### Artículo 41.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2018*
 
 Las edificaciones plurifamiliares y las de comercio y servicios deberán contar con espacios para la accesibilidad y movilidad de las personas con discapacidad, así como un sistema de almacenamiento y eliminación de basura.
 

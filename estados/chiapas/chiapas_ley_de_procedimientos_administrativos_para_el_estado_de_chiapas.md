@@ -603,9 +603,9 @@ V. Clausura temporal o permanente, parcial o total; y
 
 VI. Las demás que señalen las leyes o reglamentos.
 
-*reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 74.
+
+*reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Es causa de responsabilidad el incumplimiento de esta Ley y serán aplicables las sanciones previstas en la Ley de Responsabilidades Administrativas para el Estado de Chiapas.
 
@@ -819,13 +819,13 @@ No se tomarán en cuenta en la resolución del recurso, hechos, documentos o ale
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
+###### ARTÍCULO 101.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 101.
 
 Los juicios que se promuevan ante el Tribunal Administrativo del Poder Judicial del Estado de Chiapas, a los que alude este libro segundo, se regirán por las disposiciones de esta Ley. A falta de disposición expresa se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Chiapas en lo que no contravenga las disposiciones que regulan el juicio contencioso administrativo que establece esta Ley.
 
@@ -833,9 +833,9 @@ Cuando la resolución recaída a un recurso administrativo no satisfaga el inter
 
 Asimismo, cuando la resolución a un recurso administrativo declare por no interpuesto o lo deseche por improcedente, siempre que el Juzgado determine la procedencia del mismo, el juicio contencioso administrativo procederá en contra de la resolución objeto del recurso, pudiendo en todo caso hacer valer conceptos de impugnación no planteados en el recurso.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 102.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 El juicio contencioso administrativo procede contra las resoluciones administrativas definitivas siguientes:
 
@@ -869,13 +869,13 @@ Para los efectos del primer párrafo de este artículo, las resoluciones se cons
 
 *reformado p.o. num. 095-2da.sección de fecha 28 de Mayo*
 
+###### ARTÍCULO 103.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 103.
 
 Los Juzgados Especializados en Responsabilidad Administrativa conocerán de las resoluciones dictadas por la Secretaría de la Honestidad y Función Pública o los Órganos Internos de Control al resolver los recursos administrativos de revocación interpuestos por los servidores públicos que resulten responsables por la comisión de faltas administrativas no graves, en términos de la Ley de Responsabilidades Administrativas para el Estado de Chiapas.
 
@@ -905,11 +905,11 @@ Toda promoción deberá estar firmada por quien la formule y sin este requisito 
 
 Cuando la resolución afecte a dos o más personas, la demanda deberá ir firmada por cada una de ellas, quienes designarán a un representante común elegido de entre ellas mismas, si no lo hicieren, el Juez nombrará con tal carácter a cualquiera de los interesados, al admitir la demanda
 
+###### ARTÍCULO 106.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 106.
 
 Ante el Tribunal Administrativo del Poder Judicial del Estado de Chiapas, no procederá la gestión de negocios. Quien promueva a nombre de otra persona, deberá acreditar que la representación le fue otorgada a más tardar en la fecha de la presentación de la demanda o de la contestación, en su caso.
 
@@ -919,21 +919,21 @@ La representación de las autoridades corresponderá a las unidades administrati
 
 Los particulares o sus representantes podrán autorizar por escrito a licenciado en derecho para que a su nombre reciba notificaciones. La persona así autorizada podrá hacer promociones de trámite, rendir pruebas, presentar alegatos e interponer recursos. Las autoridades podrán nombrar delegados para los mismos fines; debiendo en ambos casos en su primera intervención, exhibir el original de la cédula profesional. Asimismo podrán autorizar únicamente a personas para oír y recibir notificaciones.
 
+###### ARTÍCULO 107.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011).*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
-###### ARTÍCULO 107.
-
 En los juicios que se tramiten ante el Tribunal Administrativo del Poder Judicial del Estado de Chiapas no habrá lugar a condenación en costas. Cada parte será responsable de sus propios gastos y los que originen las diligencias que promuevan.
+
+###### ARTÍCULO 108.
 
 *Reformado P.O. Núm. 299 de fecha 11 de Mayo 2011).*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 108.
 
 Los servidores públicos del Tribunal Administrativo del Poder Judicial del Estado de Chiapas incurren en responsabilidad si:
 
@@ -977,11 +977,11 @@ Las notificaciones que se realicen a las autoridades por conducto de su Oficial�
 
 En las notificaciones, el actuario deberá asentar razón del envío por correo o entrega de los oficios de notificación, así como de las notificaciones personales y por lista. Los acuses postales de recibo y las piezas certificadas devueltas se agregarán como constancia a dichas actuaciones.
 
+###### ARTÍCULO 112.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 112.
 
 Las notificaciones que deban hacerse a los particulares, se harán en los locales de los Juzgados y de la Sala de Revisión si las personas a quienes deba notificarse se presentan dentro de las veinticuatro horas siguientes a aquella en que se haya dictado la resolución. Cuando el particular no se presente, se harán por lista autorizada que se fijará en sitio visible de dichos locales, a fin de facilitar su consulta. La lista mencionada podrá ser incluida en la página electrónica del Tribunal Administrativo del Poder Judicial del Estado de Chiapas.
 
@@ -1009,9 +1009,9 @@ VII. Todos aquellos casos que el Juzgador así lo ordene.
 
 En caso de incumplimiento a lo señalado en el párrafo anterior, las notificaciones se harán a los particulares por medio de la lista a que se refiere este artículo, la cual contendrá el nombre de la persona, la clave del expediente y el tipo de acuerdo. En los autos se hará constar la fecha de la lista.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 113.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Las notificaciones que deban hacerse a las autoridades administrativas se harán por oficio y por vía telegráfica en casos urgentes.
 
@@ -1019,17 +1019,17 @@ Tratándose de las autoridades, las resoluciones que se dicten en los juicios qu
 
 Si el domicilio de la oficina principal de la autoridad se encuentra en el lugar de la sede del órgano jurisdiccional, un empleado hará la entrega, recabando la constancia de recibo correspondiente.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 114.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Una vez emplazada la autoridad demandada, deberá señalar domicilio en cualquier parte del territorio del Estado, salvo cuando tenga su domicilio dentro de la jurisdicción del juzgado competente, en cuyo caso, el señalado para tal efecto deberá estar ubicado dentro de la circunscripción territorial de dicha jurisdicción en el que se le harán las notificaciones de los autos y resoluciones posteriores y, para el caso de incumplimiento a lo anterior, las notificaciones se le harán por medio de lista autorizada.
 
 *reformado p.o. num. 095-2da.sección de fecha 28 de Mayo*
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 115.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Las notificaciones surtirán sus efectos, de la siguiente manera:
 
@@ -1041,9 +1041,9 @@ III. Las realizadas por lista, al día siguiente que se hubiere fijado.
 
 IV. Las demás, al día siguiente en que hubieren sido practicadas
 
-(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
-
 ###### ARTÍCULO 116.
+
+(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
 
 Derogado.
 
@@ -1053,11 +1053,11 @@ Una notificación omitida o irregular se entenderá legalmente hecha a partir de
 
 #### CAPÍTULO IV · DE LOS EXHORTOS
 
+###### ARTÍCULO 118.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 118.
 
 Las diligencias de notificación o, en su caso, de desahogo de alguna prueba, que deban practicarse en lugar distinto de la correspondiente a la sede del Tribunal Administrativo del Poder Judicial del Estado de Chiapas, deberán tramitarse vía exhorto o despacho.
 
@@ -1073,21 +1073,21 @@ Para diligenciar el exhorto o despacho, el Juez o el Magistrado ponente podrá s
 
 Los exhortos se proveerán dentro de los tres días siguientes a su recepción y se diligenciarán dentro de los cinco días siguientes, a no ser que, lo que haya de practicarse exija necesariamente mayor tiempo, caso en el cual, la Sala o el Juzgado del Tribunal Superior de Justicia requerido fijará el plazo que crea conveniente, que no podrá exceder de treinta días.
 
+###### ARTÍCULO 120.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 120.
 
 Una vez diligenciado el exhorto o despacho, la autoridad requerida, sin más trámite, deberá remitirlo con las constancias que acrediten el debido cumplimiento de la diligencia practicada en auxilio del requirente.
 
 #### CAPÍTULO V · DE LOS IMPEDIMENTOS Y EXCUSAS
 
+###### ARTÍCULO 121.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 121.
 
 Los jueces y magistrados del Tribunal Administrativo del Poder Judicial del Estado de Chiapas estarán impedidos para conocer, cuando:
 
@@ -1107,9 +1107,9 @@ VI. Figuren como parte en un juicio similar, pendiente de resolución.
 
 VII. Estén en una situación que pueda afectar su imparcialidad en forma análoga o más grave que las mencionadas.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 122.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Los jueces y magistrados tienen el deber de excusarse del conocimiento de los negocios en que ocurra alguno de los impedimentos señalados en el artículo anterior, expresando concretamente en qué consiste el impedimento.
 
@@ -1123,13 +1123,13 @@ Cuando en un mismo asunto se excusen dos magistrados, se dará cuenta al Consejo
 
 #### CAPÍTULO VI · DE LA IMPROCEDENCIA Y DEL SOBRESEIMIENTO
 
+###### ARTÍCULO 123.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 123.
 
 Es improcedente el juicio contencioso administrativo y de lesividad en los casos, por las causales y contra los actos siguientes:
 
@@ -1195,11 +1195,11 @@ El sobreseimiento del juicio podrá ser total o parcial.
 
 #### CAPÍTULO I · DE LA DEMANDA
 
+###### ARTÍCULO 125.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 125.
 
 La demanda se presentará por escrito directamente ante la oficialía de partes común del Tribunal Administrativo del Poder Judicial del Estado de Chiapas, dentro de los plazos que a continuación se indican:
 
@@ -1355,13 +1355,13 @@ Deberá adjuntar a su escrito, el documento en que se acredite su personalidad c
 
 #### CAPÍTULO II · DE LA SUSPENSIÓN
 
+###### ARTÍCULO 131.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 131.
 
 El demandante podrá solicitar en cualquier tiempo, desde el escrito de inicio y hasta antes de que se dicte sentencia, ante el Juzgado, la suspensión de la ejecución del acto administrativo impugnado, cumpliendo con los siguientes requisitos:
 
@@ -1531,9 +1531,9 @@ II. Siendo diferentes las partes e invocándose distintos agravios, el acto impu
 
 III. Independientemente de que las partes y los agravios sean o no diversos, se impugnen actos o resoluciones que sean unos antecedentes o consecuencia de los otros.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 140.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 La acumulación se solicitará ante el Juez que esté conociendo del juicio en el cual la demanda se presentó primero, para lo cual, en un término que no exceda de seis días solicitará el envío de los autos del juicio. El Juez que conozca de la acumulación, en el plazo de cinco días dictará la determinación que proceda. La acumulación podrá tramitarse de oficio.
 
@@ -1551,9 +1551,9 @@ Si se declara la nulidad, el Juzgado ordenará reponer la notificación anulada 
 
 *reformado p.o. num. 095-2da.sección de fecha 28 de Mayo*
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 142.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Las partes podrán recusar a los jueces y magistrados, cuando estén en alguno de los casos de impedimento a que se refiere el artículo 121 de esta Ley.
 
@@ -1577,9 +1577,9 @@ En los casos distintos de los señalados en el párrafo anterior, el incidentist
 
 El Juez resolverá sobre la autenticidad del documento exclusivamente para los efectos del juicio en el que se presente el incidente.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 144.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Las partes o el Juez, de oficio, solicitarán se substancie el incidente de reposición de autos, para lo cual se hará constar en el acta que para tal efecto se levante, la existencia anterior y la falta posterior del expediente o de las actuaciones faltantes. A partir de la fecha de esta acta, quedará suspendido el juicio y no correrán los términos.
 
@@ -1587,9 +1587,9 @@ Con el acta se dará vista a las partes para que en el término de diez días pr
 
 Cuando la pérdida ocurra encontrándose los autos a disposición de la Sala de Revisión del Tribunal Administrativo, se ordenará al Juzgado del conocimiento proceda a la reposición de autos y una vez integrado el expediente, se remitirá el mismo a la Sala de Revisión del Tribunal para la resolución del asunto.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 145.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 La interrupción del juicio por causa de muerte, disolución, incapacidad o declaratoria de ausencia durará como máximo un año y se sujetará a lo siguiente:
 
@@ -1611,13 +1611,13 @@ Si no está previsto algún trámite especial, los incidentes se substanciarán 
 
 *reformado p.o. num. 095-2da.sección de fecha 28 de Mayo*
 
+###### ARTÍCULO 147.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 147.
 
 El demandante que pretende se reconozca o se haga efectivo un derecho subjetivo, deberá probar los hechos de los que deriva su derecho y la violación del mismo, cuando ésta consista en hechos positivos. Misma suerte estará a cargo del demandado, en lo que hace a sus excepciones.
 
@@ -1629,9 +1629,9 @@ En los juicios serán admisibles toda clase de pruebas, excepto la de confesión
 
 Las pruebas supervenientes podrán presentarse siempre que no se haya dictado sentencia. En este caso, se ordenará dar vista a la contraparte para que en el plazo de cinco días exprese lo que a su derecho convenga.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 148.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 El juzgador, hasta antes de que se cierre la instrucción, para un mejor conocimiento de los hechos controvertidos, podrá acordar la exhibición de cualquier documento que tenga relación con los mismos, ordenar la práctica de cualquier diligencia o proveer la preparación y desahogo de la prueba pericial cuando se planteen cuestiones de carácter técnico y no hubiere sido ofrecida por las partes.
 
@@ -1645,9 +1645,9 @@ El Juez, en su caso, reabrirá la instrucción para los efectos señalados anter
 
 Las resoluciones y actos administrativos se presumirán legales. Sin embargo, las autoridades deberán probar los hechos que los motiven cuando el afectado los niegue lisa y llanamente, a menos que la negativa implique la afirmación de otro hecho.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 150.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 La prueba pericial se sujetará a lo siguiente:
 
@@ -1661,9 +1661,9 @@ IV. Por una sola vez y por causa que lo justifique, comunicada al Juzgador antes
 
 V. El perito tercero será designado por el Juzgado, debiendo cubrirse sus honorarios por las partes. En el auto en que se designe perito tercero, se le concederá un plazo de quince días para que rinda su dictamen.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 151.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Para desahogar la prueba testimonial se requerirá a la oferente para que presente a los testigos y cuando ésta manifieste no poder presentarlos, el Juez los citará para que comparezcan el día y hora que al efecto señale. De los testimonios se levantará acta pormenorizada y podrán serles formuladas por el Juez o por las partes aquellas preguntas que estén en relación directa con los hechos controvertidos o persigan la aclaración de cualquier respuesta. Las autoridades rendirán testimonio por escrito.
 
@@ -1695,13 +1695,13 @@ III. El valor de las pruebas, quedará a la prudente apreciación del Juzgador.
 
 Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, el Juzgador adquiera convicción distinta acerca de los hechos materia del litigio, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su sentencia.
 
-*Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
-
 #### Capítulo VI · De la Caducidad de la Instancia y del Cierre de Instrucción
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 ###### ARTÍCULO 154.
+
+*Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 La caducidad de la instancia es de orden público irrenunciable y no puede ser materia de convenios entre las partes; opera de pleno derecho, cualquiera que sea el estado del juicio, desde el primer auto, hasta antes de la citación para sentencia o cierre de instrucción, si transcurridos ciento veinte días hábiles contados a partir de la notificación de la última determinación judicial, no hubiere promoción tendiente a impulsar el procedimiento de cualquiera de las partes.
 
@@ -1709,11 +1709,11 @@ La caducidad de los incidentes, se causa por sesenta días hábiles contados a p
 
 El término de la caducidad, sólo se interrumpirá por promociones de las partes tendientes a impulsar el procedimiento o por actos procedimentales de las mismas realizados ante autoridad judicial diversa, siempre que tenga relación inmediata y directa con la instancia. La suspensión del procedimiento produce la interrupción del término de la caducidad.
 
+###### ARTÍCULO 154 BIS.
+
 (Adición mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.)
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 154 BIS.
 
 Los efectos y formas de su declaración se sujetarán a las siguientes normas:
 
@@ -1731,9 +1731,9 @@ d) Cuando se pruebe ante el Juez en incidente, que se consumó la caducidad por 
 
 III. Contra la declaración o negativa de caducidad procede el recurso de revisión.
 
-*Adiciona mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
-
 ###### ARTÍCULO 154 TER.
+
+*Adiciona mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 El Juez, después de que haya concluido la sustanciación del juicio y no existiere ninguna cuestión pendiente que impida su resolución, notificará por lista a las partes que tienen un término de tres días para formular alegatos por escrito. Los alegatos presentados en tiempo deberán ser considerados al dictar sentencia.
 
@@ -1741,19 +1741,19 @@ Al vencer el plazo de tres días a que se refiere el párrafo anterior, con aleg
 
 #### CAPÍTULO VII · DE LA SENTENCIA
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 155.
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 Las sentencias que dicte el Juez se pronunciarán dentro de los treinta días siguientes a aquél en que se dicte el acuerdo de cierre de instrucción en el juicio. Para dictar resolución en los casos de sobreseimiento por alguna de las causas previstas en el artículo 124 de esta Ley, no será necesario que se hubiese cerrado la instrucción.
+
+###### ARTÍCULO 156.
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 156.
 
 Las sentencias se fundarán en derecho y resolverán sobre la pretensión del demandante que se deduzca de su demanda, en relación con una resolución impugnada, teniendo la facultad de invocar hechos notorios.
 
@@ -1857,41 +1857,41 @@ III. Sea consentida expresamente por las partes o sus representantes legítimos.
 
 Cuando haya quedado firme una sentencia que deba cumplirse en el plazo establecido por el artículo 159 de esta Ley, el Secretario de Acuerdos que corresponda, hará la certificación de tal circunstancia y fecha de causación, el Juez o el Magistrado, ordenará se notifique a las partes la mencionada certificación.
 
+###### ARTÍCULO 161.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
-###### ARTÍCULO 161.
-
 La parte que estime contradictoria, ambigua u obscura una sentencia definitiva de los Juzgados o de la Sala de Revisión, podrá promover por una sola vez su aclaración dentro de los diez días siguientes a aquel en que surta efectos su notificación, o en su caso el Juez o Sala podrá hacerla de oficio dentro del mismo término previsto.
 
 La instancia deberá señalar la parte de la sentencia cuya aclaración se solicita e interponerse ante el Juzgado o la Sala de Revisión que dictó la sentencia, quien deberá resolver en un plazo de cinco días siguientes a la fecha en que fue interpuesto, sin que pueda variar la sustancia de la sentencia. La aclaración no admite recurso alguno y se reputará parte de la sentencia y su interposición interrumpe el término para su impugnación
 
+###### ARTÍCULO 162.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 (Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
-
-###### ARTÍCULO 162.
 
 Derogado.
 
+###### ARTÍCULO 163.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 (Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
-
-###### ARTÍCULO 163.
 
 Derogado
 
 #### CAPÍTULO VIII · DEL CUMPLIMIENTO DE LA SENTENCIA.
 
+###### ARTÍCULO 164.
+
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 164.
 
 Las autoridades demandadas y cualquier otra autoridad relacionada, están obligadas a cumplir las sentencias, conforme a lo siguiente:
 
@@ -1923,15 +1923,17 @@ Cuando se interponga el recurso de revisión, se suspenderá el efecto de la sen
 
 Los plazos para el cumplimiento de sentencia que establece este artículo, empezarán a correr a partir del día hábil siguiente a aquél en que aquélla cause estado.
 
+###### ARTÍCULO 165.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014) Reforma*
 
 *reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
-###### ARTÍCULO 165.
-
 A fin de asegurar el pleno cumplimiento de las resoluciones del Juez a que este precepto se refiere, una vez vencido el plazo previsto por el artículo 159 de esta Ley, podrán actuar a petición de parte, conforme a los artículos siguientes.
+
+###### ARTÍCULO 166.
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
@@ -1939,13 +1941,11 @@ A fin de asegurar el pleno cumplimiento de las resoluciones del Juez a que este 
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
-###### ARTÍCULO 166.
-
 El Juez, a petición de parte, podrá requerir a la autoridad demandada que informe dentro de los tres días siguientes, respecto al cumplimiento de la sentencia, vías de cumplimiento o su impedimento. Se exceptúan de lo dispuesto en este párrafo las sentencias que hubieran señalado efectos, cuando la resolución impugnada derive de un procedimiento oficioso.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 167.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Concluido el término señalado en el artículo anterior, con informe o sin él, el Juzgado a petición de parte decidirá si hubo incumplimiento injustificado de la sentencia, en cuyo caso procederá como sigue:
 
@@ -1975,13 +1975,13 @@ IV.- Si la autoridad no da cumplimiento a la orden de suspensión definitiva de 
 
 La queja sólo podrá hacerse valer por una sola vez, con excepción de los supuestos contemplados en la Fracción III, caso en el que se podrá interponer en contra de las resoluciones dictadas en cumplimiento a esta instancia.
 
+###### ARTÍCULO 169.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 169.
 
 La queja se interpondrá por escrito acompañada, si la hay, de la resolución que motivó la misma, así como de una copia para la autoridad responsable, y se presentará ante el Juzgado dentro de los cinco días siguientes a aquel en que surtió efectos la notificación del acto, resolución o manifestación que la provoca. En el supuesto previsto en la fracción III del artículo anterior, el quejoso podrá interponer su queja en cualquier tiempo, salvo que haya prescrito su derecho.
 
@@ -1989,9 +1989,9 @@ En dicho escrito se expresarán las razones por las que se considera que hubo ex
 
 El Juez ordenará a la autoridad a quien se impute el incumplimiento, que rinda informe dentro del plazo de cinco días, en el que justificará el acto que provocó la queja. Vencido el plazo mencionado, con informe o sin él, resolverá dentro de los cinco días siguientes.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 170.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 En caso de repetición de la resolución anulada, el Juzgador hará la declaratoria correspondiente, anulando la resolución repetida y la notificará a la autoridad responsable de la repetición, previniéndole se abstenga de incurrir en nuevas repeticiones.
 
@@ -2007,9 +2007,9 @@ Durante el trámite de la queja se suspenderá el procedimiento administrativo d
 
 *Reformado p.o. num. 095-2da.sección de fecha 28 de Mayo*
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 171.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 Tratándose del incumplimiento a la orden de suspensión definitiva de la ejecución del acto impugnado, procederá la queja mediante escrito interpuesto en cualquier momento ante el Juez.
 
@@ -2021,9 +2021,9 @@ Si se resuelve que hubo incumplimiento de la suspensión otorgada, se declarará
 
 La resolución a que se refiere esta fracción se notificará también al superior del funcionario responsable, entendiéndose por éste al que incumpla la suspensión decretada, para que proceda jerárquicamente y el Juzgador impondrá al funcionario responsable o autoridad renuente, una multa de quince a cuarenta y cinco veces el valor de la Unidad de Medida y Actualización.
 
-*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
 ###### ARTÍCULO 172.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 A quien promueva una queja notoriamente improcedente, entendiendo por ésta la que se interponga contra actos que no constituyan resolución administrativa definitiva, se le impondrá una multa de veinte a cien veces el valor de Unidad de Medida y Actualización; en caso de haberse suspendido la ejecución, se considerará este hecho como agravante para graduar la sanción que en definitiva se imponga.
 
@@ -2035,11 +2035,11 @@ Existiendo resolución administrativa definitiva, si el Juzgador considera que l
 
 ### TÍTULO III · DEL RECURSO DE REVISIÓN
 
+###### ARTÍCULO 173.
+
 *Reforma publicada en el P.O. No. 235 del 26 de Mayo 2010*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 173.
 
 El recurso de revisión en el juicio contencioso administrativo procederá:
 
@@ -2101,13 +2101,13 @@ b) Resuelvan los incidentes.
 
 La revisión se interpondrá ante los Juzgados que corresponda, dentro de los diez días siguientes a aquel en que surta efectos la notificación de que se trate
 
+###### ARTÍCULO 174.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 174.
 
 En el escrito con que se interpone el recurso se hará expresión de agravios, el recurrente deberá exhibir una copia del mismo para el expediente y una para cada una de las partes que intervienen en el juicio contencioso administrativo, a las que con las copias exhibidas se les deberá emplazar para que, dentro del término de diez días, comparezcan por escrito ante la Sala de Revisión del Tribunal Administrativo del Poder Judicial del Estado de Chiapas a defender sus derechos.
 
@@ -2121,13 +2121,13 @@ En todos los casos a que se refiere este artículo, la parte que obtuvo resoluci
 
 Cuando la revisión se interponga en contra del acuerdo que sobresea el juicio antes de que se hubiera cerrado la instrucción, en caso de desistimiento del demandante, no será necesario dar vista a la contraparte.
 
+###### ARTÍCULO 175.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 175.
 
 Interpuesta la revisión y recibidas en tiempo las copias del escrito de expresión de agravios, el Juzgador remitirá el expediente original a la Sala de Revisión, dentro del término de tres días, así como el original del propio escrito de agravios.
 
@@ -2137,13 +2137,13 @@ Tratándose del auto en que se haya concedido o negado la suspensión de plano, 
 
 La Sala de Revisión calificará la procedencia del recurso de revisión, admitiéndolo o desechándolo.
 
+###### ARTÍCULO 176.
+
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 *Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
-
-###### ARTÍCULO 176.
 
 La Sala de Revisión, al conocer de los asuntos en revisión, observará las siguientes reglas:
 
@@ -2173,6 +2173,8 @@ Tratándose de sentencias dictadas por la Sala de Revisión, y cuando la mayorí
 
 #### CAPÍTULO ÚNICO · (Derogado)
 
+###### ARTÍCULO 177.
+
 *Reforma publicada en el P.O. No. 235 del 26 de Mayo 2010*
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
@@ -2181,19 +2183,19 @@ Tratándose de sentencias dictadas por la Sala de Revisión, y cuando la mayorí
 
 (Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
 
-###### ARTÍCULO 177.
-
 Derogada.
-
-*Reforma publicada en el P.O. No. 235 del 26 de Mayo 2010*
-
-*Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
-
-(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
 
 ###### ARTÍCULO 178.
 
+*Reforma publicada en el P.O. No. 235 del 26 de Mayo 2010*
+
+*Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
+
+(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
+
 Derogada.
+
+###### ARTÍCULO 179.
 
 *Reforma publicada en el P.O. No. 235 del 26 de Mayo 2010*
 
@@ -2203,23 +2205,21 @@ Derogada.
 
 (Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
 
-###### ARTÍCULO 179.
-
 Derogada.
-
-(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
 
 ###### ARTÍCULO 180.
 
+(Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
+
 Derogada.
+
+###### ARTÍCULO 181.
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
 (Derogación publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260)
-
-###### ARTÍCULO 181.
 
 Derogada.
 

@@ -76,9 +76,9 @@ Todo acto, contrato o documento que implique obligación o derecho inmediato o e
 
 El balance anual del organismo deberá publicarse en el Periódico Oficial del Gobierno del Estado, dentro de los treinta días siguientes a la fecha de su aprobación.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Gobierno queda facultada para aplicar y vigilar el cumplimiento de esta Ley, así como para interpretarla administrativamente, por medio de disposiciones generales que deberán publicarse en el Periódico Oficial del Gobierno del Estado.
 

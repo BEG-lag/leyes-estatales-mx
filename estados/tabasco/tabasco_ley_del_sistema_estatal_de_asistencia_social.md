@@ -17,9 +17,9 @@ congress_last_reform: '2022-12-31'
 
 #### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 1.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 Las disposiciones de esta Ley son de orden público e interés social y tienen por objeto crear y establecer las bases y procedimientos de un Sistema Estatal de Asistencia Social que promueva la prestación de los servicios de asistencia social que establecen la Ley de Salud del Estado de Tabasco y otras leyes, y coordine el acceso a los mismos, garantizando la concurrencia y colaboración del Gobierno Federal, el Gobierno Estatal y el Municipal, así como la participación de los sectores social y privado, según la distribución de competencias que establecen la Ley General de Salud y la Ley sobre el Sistema Nacional de Asistencia Social.
 
@@ -31,9 +31,9 @@ El Gobierno del Estado proporcionará en forma prioritaria servicios de asistenc
 
 Para los efectos de esta Ley, se entiende por asistencia social el conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan al individuo su desarrollo integral, así como la protección física, mental y social de personas en estado de necesidad, desprotección o desventaja física o mental, hasta lograr su incorporación o una vida plena y productiva.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 4.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 En los términos del artículo anterior, son beneficiarios de los servicios de asistencia social, preferentemente los siguientes:
 
@@ -85,9 +85,9 @@ XIII. Migrantes y desplazados en situación vulnerable.
 
 Los servicios de asistencia social que se realicen a través de las dependencias y entidades de la Administración Pública Federal de acuerdo con sus atribuciones, tendrán la participación que se convenga con el Gobierno del Estado.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 6.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 De acuerdo con lo dispuesto en la Ley de Salud del Estado de Tabasco, corresponde al Gobierno de los Ayuntamientos del Estado, como autoridad local en materia de salubridad general, organizar, operar, supervisar y evaluar la prestación de los servicios de salud en materia de asistencia social, dentro de su jurisdicción territorial y con base a las normas técnicas que al efecto establezca la Secretaría de Salud.
 
@@ -113,9 +113,9 @@ II. Definir Criterios para la prestación de los servicios a usuarios, por regi�
 
 III. Establecer y llevar a cabo conjuntamente programas interinstitucionales que aseguren la atención integral de los grupos sociales necesitados.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 11.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 La Secretaría de Salud del Estado, en su carácter de autoridad sanitaria estatal, directamente o a través del Organismo Descentralizado Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco (DIF Tabasco), tendrá respecto de la asistencia social, como materia de salubridad general, las siguientes atribuciones:
 
@@ -141,9 +141,9 @@ X. Realizar investigaciones sobre las causas y efectos de los problemas priorita
 
 XI. Las demás que le otorgan las leyes aplicables.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 12.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 Para los efectos de esta Ley, se entienden como servicios básicos en materia de asistencia social, los siguientes:
 
@@ -173,19 +173,19 @@ X. Los análogos y conexos a los anteriores que tiendan a modificar y mejorar la
 
 La operación de los servicios básicos de salud de atención local en materia de asistencia social, se sujetará a la normatividad técnica que emitan la Secretaría de Salud y el Sistema Nacional para el Desarrollo Integral de la familia.
 
+###### Artículo 14.
+
 *Reformado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 *Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
-###### Artículo 14.
 
 Cuando en esta Ley se haga mención al Organismo, se entenderá hecha al Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco y cuando se refiera al Instituto, al Instituto de Beneficencia Pública del Estado de Tabasco. Igualmente, al mencionarse a la Secretaría de Salud, se refiere a la dependencia del Gobierno Federal encargada del despacho en materia de salud; y por Secretaría de Salud del Estado a la dependencia correspondiente en la instancia Estatal.
 
 #### CAPITULO SEGUNDO · EL SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO DE TABASCO
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 15.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El organismo a que se refiere el artículo 217 de la Ley de Salud del Estado de Tabasco se denomina Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco (DIF Tabasco), el cual será el organismo rector de la asistencia social, constituido como organismo público descentralizado del Poder Ejecutivo del Estado, con personalidad jurídica y patrimonio propios. Este vigilará el cumplimiento de la presente Ley, y promoverá la interrelación sistemática de acciones que en el campo de la asistencia social lleven a cabo las instituciones públicas y privadas.
 
@@ -201,11 +201,11 @@ El Sistema para el Desarrollo Integral de la Familia operará los establecimient
 
 Asimismo supervisará mediante los procedimientos que establece la Ley, que los establecimientos privados cuyo objeto primordial sea la prestación de servicios de asistencia social, operen conforme a lo establecido en el párrafo que antecede.
 
+###### Artículo 16.
+
 *Reformado P.O. 7856 Spto “F” 20-Diciembre-2017*
 
 *Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
-###### Artículo 16.
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco, tendrá las siguientes atribuciones:
 
@@ -407,9 +407,9 @@ El Organismo, a través de la Secretaria de Salud, promoverá el establecimiento
 
 El Organismo observará una vinculación sistemática entre los servicios de rehabilitación y asistencia social que preste y los que proporcionen otros establecimientos del sector salud y de los sectores social y privado.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 19.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El patrimonio del Organismo se integrará con:
 
@@ -429,9 +429,9 @@ V. Las concesiones, permisos, licencias y autorizaciones que se le otorguen conf
 
 VI. En general, los demás bienes, derechos e ingresos que obtengan por cualquier título.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 20.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 Para el estudio, planeación y despacho de los asuntos que le competen, el Organismo contará con los siguientes órganos superiores:
 
@@ -451,13 +451,13 @@ II. Coordinación General.
 
 Para promover, evaluar y fortalecer el buen funcionamiento del Organismo tendrá un Órgano Interno de Control.
 
+###### Artículo 21.
+
 *Reformado P.O. 7964 02-Enero-2019*
 
 *Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
 *Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
-###### Artículo 21.
 
 La Junta de Gobierno es la máxima autoridad del Organismo. Será presidida por el Gobernador del Estado, o por quien éste designe. Se integrará por los Titulares de la Secretaría de Salud, la Secretaría de Bienestar, Sustentabilidad y Cambio Climático; de Educación; de Cultura; de Administración e Innovación Gubernamental y de la Coordinación General Ejecutiva de la Gubernatura. Podrá ser invitado a las sesiones de la Junta de Gobierno para un tema específico, con voz pero sin voto, el Fiscal General del Estado.
 
@@ -485,9 +485,9 @@ El desempeño del cargo de integrante de la Junta de Gobierno será honorífico,
 
 La Junta de Gobierno sesionará por lo menos tres veces al año.
 
-*Adicionado en su totalidad P.O. 7964 02-Enero-2019*
-
 ###### Artículo 21 Bis.
+
+*Adicionado en su totalidad P.O. 7964 02-Enero-2019*
 
 Para fortalecer la autonomía del Organismo, la esposa o esposo de el o la Titular del Ejecutivo Estatal no se considerará servidora o servidor público y no recibirá honorario, salario o compensación económica alguna, por lo que estará desvinculada o desvinculado legal, presupuestal y administrativamente de las acciones que realicen las autoridades sobre la operación interna y la administración patrimonial del Organismo.
 
@@ -497,9 +497,9 @@ A los eventos, giras, actos protocolarios y reuniones del Organismo a las que se
 
 La esposa o esposo de el o la Titular del Ejecutivo Estatal no podrá ser Presidenta o Presidente de la Junta de Gobierno, Coordinadora o Coordinador General o Presidenta o Presidente del Consejo Ciudadano Consultivo del Organismo.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 22.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 La Junta de Gobierno tendrá las siguientes facultades:
 
@@ -577,9 +577,9 @@ XV. Ordenar la elaboración de programas de pedagogía de valores para su difusi
 
 XVI. Las demás que sean necesarias para el ejercicio de las facultades anteriores.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 23.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El Coordinador General será ciudadano mexicano, mayor de treinta años de edad y con experiencia en materias administrativa y de asistencia social.
 
@@ -587,9 +587,9 @@ El Coordinador General será ciudadano mexicano, mayor de treinta años de edad 
 
 El Gobernador del Estado designará y removerá libremente al Coordinador General.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 24.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El Coordinador General tendrá las siguientes facultades y obligaciones:
 
@@ -659,17 +659,17 @@ XIII. Elaborar anualmente el informe de actividades del DIF Tabasco y someterlo 
 
 XIV. Las demás que sean necesarias para el ejercicio de las facultades establecidas en éste u otros ordenamientos jurídicos.
 
-*Reformado P.O. 7964 02-Enero-2019*
-
 ###### Artículo 25.
 
+*Reformado P.O. 7964 02-Enero-2019*
+
 El Titular o la Titular del Órgano Interno de Control será designado o designada por el Gobernador del Estado a propuesta del Titular de la Secretaría de la Función Pública, en términos de lo dispuesto en la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco. Deberá ser ciudadano o ciudadana mexicana y con experiencia en la materia no menor a cinco años.
+
+###### Artículo 26.
 
 *Reformado P.O. 7964 02-Enero-2019*
 
 *Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
-###### Artículo 26.
 
 El Titular o la Titular del Órgano Interno de Control tendrá las atribuciones que establece la Ley General de Responsabilidades Administrativas. Adicionalmente tendrá las siguientes:
 
@@ -695,15 +695,15 @@ IV. Asistir a las sesiones de la Junta de Gobierno; y
 
 V. Las demás que otras leyes le atribuyan y las que sean necesarias para el ejercicio de las anteriores.
 
-*Adicionado P.O. 7964 02-Enero-2019*
-
 ###### Artículo 26 Bis.
+
+*Adicionado P.O. 7964 02-Enero-2019*
 
 El Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco se sujetará a los lineamientos y políticas de austeridad y eficiencia administrativa y financiera que emita la Secretaría de Administración e Innovación Gubernamental en su papel de dependencia consolidadora responsable de conducir y ejecutar la política general en materia de contrataciones públicas, de bienes y servicios; así como de la planeación y administración sobre recursos humanos.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 27.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El Organismo contará además con un Consejo Ciudadano Consultivo cuyos miembros no percibirán retribución, emolumento o compensación alguna, y se seleccionarán de entre los sectores público y privado, de acuerdo con el Reglamento que la Junta de Gobierno emita.
 
@@ -711,9 +711,9 @@ El Organismo contará además con un Consejo Ciudadano Consultivo cuyos miembros
 
 El Consejo presentará opiniones y recomendaciones sobre las políticas y programas estatales del Organismo, apoyará sus actividades y contribuirá a la obtención de recursos que permitan el incremento de su patrimonio. La Junta de Gobierno será representada ante el Consejo Ciudadano Consultivo por su Presidente.
 
-*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
-
 ###### Artículo 28.
+
+*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
 El Consejo Ciudadano Consultivo celebrará cuando menos dos sesiones ordinarias anuales y las extraordinarias que se requieran, de conformidad con el Reglamento respectivo.
 
@@ -721,9 +721,9 @@ El Consejo Ciudadano Consultivo celebrará cuando menos dos sesiones ordinarias 
 
 El Organismo contará con un Consejo Técnico de Adopciones para procurar y proteger el interés superior de los menores sujetos a adopción que se encuentren albergados en instituciones públicas o privadas autorizadas.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 30.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 El Consejo Técnico de Adopciones del DIF se integra de la siguiente manera:
 
@@ -763,9 +763,9 @@ VII. El titular de la Comisión Estatal de Derechos Humanos, o quien éste desig
 
 Para el mejor desempeño de sus funciones, el Consejo Técnico de Adopciones podrá solicitar la opinión de personas expertas en la materia del sector público o privado.
 
-*Derogado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 31.
+
+*Derogado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 Se deroga.
 
@@ -773,9 +773,9 @@ Se deroga.
 
 El Organismo se integrará con las unidades técnicas y administrativas que el desarrollo de sus programas requieran.
 
-*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
-
 ###### Artículo 33.
+
+*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
 Con el objeto de representar a los menores de edad ante las diversas autoridades, defendiendo sus derechos y protegiéndolos en todos los aspectos y velando por la integración familiar, funcionará como dependencia del Organismo, la Procuraduría Estatal de Protección de la Familia y de los Derechos de Niñas, Niños y Adolescentes.
 
@@ -839,9 +839,9 @@ El Gobierno del Estado y el Organismo conforme a las normas técnicas que dicte 
 
 El Organismo emitirá opinión sobre el otorgamiento de subsidios a instituciones públicas o privadas que actúen en el campo de la asistencia social.
 
-*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
-
 ###### Artículo 45.
+
+*Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
 Las relaciones laborales entre el Organismo y sus trabajadores se regirán por la Ley de los Trabajadores al Servicio del Estado de Tabasco.
 
@@ -849,25 +849,25 @@ Las relaciones laborales entre el Organismo y sus trabajadores se regirán por l
 
 Los trabajadores del Organismo Estatal estarán incorporados al régimen de la Ley del Instituto de Seguridad Social del Estado de Tabasco.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 #### CAPÍTULO SEGUNDO BIS · DEL INSTITUTO DE BENEFICENCIA PÚBLICA DEL ESTADO DE TABASCO
 
 *Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 ###### Artículo 46 Bis.
 
-El Instituto de Beneficencia Pública del Estado de Tabasco es un organismo descentralizado del Poder Ejecutivo del Estado, con personalidad jurídica y patrimonio propio, sectorizado a la Secretaría de Salud del Estado.
-
 *Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
+
+El Instituto de Beneficencia Pública del Estado de Tabasco es un organismo descentralizado del Poder Ejecutivo del Estado, con personalidad jurídica y patrimonio propio, sectorizado a la Secretaría de Salud del Estado.
 
 ###### Artículo 46 Ter.
 
-El Instituto tiene por objeto brindar asistencia social a los grupos en situación de vulnerabilidad, así como el apoyo para acceder a los servicios de salud estatales y en su caso prestar los que en el ámbito de su competencia le correspondan, para propiciar el bienestar de la sociedad.
-
 *Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
+El Instituto tiene por objeto brindar asistencia social a los grupos en situación de vulnerabilidad, así como el apoyo para acceder a los servicios de salud estatales y en su caso prestar los que en el ámbito de su competencia le correspondan, para propiciar el bienestar de la sociedad.
+
 ###### Artículo 46 Quáter.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Patrimonio del Instituto estará integrado por:
 
@@ -883,9 +883,9 @@ V.- Todos aquellos bienes que carezcan de herederos y que deban ser adjudicados 
 
 VI.- Los demás bienes que reciba por cualquier otro título.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Quinquies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Instituto tendrá las autoridades siguientes:
 
@@ -895,9 +895,9 @@ II.- El Director General; y
 
 III.- El Patronato.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Sexies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 La Junta de Gobierno es la máxima autoridad del Instituto. Estará integrada por:
 
@@ -923,9 +923,9 @@ La Junta de Gobierno contará con un Secretario Técnico, que será el Director 
 
 El desempeño del cargo de integrante de la Junta de Gobierno será honorífico, sin retribución de emolumento o compensación.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Septies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 La Junta de Gobierno sesionará de forma ordinaria cuando menos dos veces al año y de forma extraordinaria cuando por la naturaleza de los temas a tratar, sea necesario a juicio del presidente o de por lo menos tres integrantes de la Junta de Gobierno.
 
@@ -935,9 +935,9 @@ Para sesionar se requerirá la asistencia de por lo menos la mitad más uno de l
 
 La Junta de Gobierno, previo acuerdo de la mayoría de sus integrantes, podrá invitar a sus sesiones a las personas que considere necesarias, quienes contarán con voz, pero sin voto.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Octies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 A la Junta de Gobierno del Instituto le corresponden las siguientes atribuciones:
 
@@ -963,15 +963,15 @@ X. Establecer los mecanismos necesarios para el uso y destino de los recursos de
 
 XI. Las demás que sean necesarias para el ejercicio de sus atribuciones.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Nonies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Instituto contará con un Director General, el cual será designado y removido por el titular del Poder Ejecutivo del Estado.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Decies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 Para ser Director General del Instituto se requiere:
 
@@ -981,9 +981,9 @@ Para ser Director General del Instituto se requiere:
 
 3\. Contar preferentemente con estudios y experiencia profesional relacionadas con las funciones que le correspondan al Instituto.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Undecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 Al Director General del Instituto le corresponden las siguientes atribuciones:
 
@@ -1019,9 +1019,9 @@ XV. Elaborar anualmente el Informe de Actividades del Instituto y someterlo a la
 
 XVI. Las demás que se establezcan en el Estatuto Orgánico del Instituto y demás disposiciones legales aplicables.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Duodecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Patronato estará integrado por:
 
@@ -1035,9 +1035,9 @@ El desempeño del cargo de integrante del Patronato será honorífico, sin retri
 
 El Patronato, previo acuerdo de la mayoría de sus integrantes, podrá invitar a sus sesiones a representantes de la sociedad civil o cualquier persona que considere necesaria, quienes contarán con voz, pero sin voto.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Terdecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 Al Patronato le corresponden las siguientes atribuciones:
 
@@ -1047,21 +1047,21 @@ II. Participar y apoyar al Instituto en las actividades tendientes al cumplimien
 
 III. Las demás que señalen las disposiciones normativas aplicables.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Quaterdecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Estatuto Orgánico del Instituto normará las bases para la organización y funcionamiento de las unidades administrativas que integran la estructura orgánica del Instituto.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Quindecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 Las relaciones laborales entre el Instituto y su personal se regularán por la Ley de los Trabajadores al Servicio del Estado de Tabasco, por las condiciones generales de trabajo y demás disposiciones que expida la Junta de Gobierno.
 
-*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
-
 ###### Artículo 46 Sexdecies.
+
+*Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
 El Instituto contará con un Órgano Interno de Control, cuyo titular será designado y removido, previo acuerdo del Gobernador, por la Secretaría de la Función Pública y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción X del artículo 43 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
 
@@ -1087,15 +1087,15 @@ IV. Coordinar y proponer programas para el establecimiento y apoyo de la Benefic
 
 V. Fortalecer el patrimonio de los Sistemas Municipales para el Desarrollo Integral de la Familia.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 49.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 La Secretaría de Salud del Estado, a través del Organismo, promoverá ante los Gobiernos Municipales, el establecimiento de mecanismos idóneos que permitan una interrelación sistemática a fin de conocer las demandas de servicios básicos de salud en materia de asistencia social, para los grupos sociales vulnerables y coordinar su oportuna atención.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 50.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 La Secretaría de Salud del Estado, a través del Organismo, celebrará convenios o contratos para la concertación de acciones de asistencia social con los sectores social y privado con objeto de coordinar su participación en la realización de programas de asistencia social que coadyuven a la realización de los objetivos a que se refiere esta Ley.
 
@@ -1129,9 +1129,9 @@ El Gobierno del Estado, a través del Organismo mediante la inducción, promover
 
 La Secretaría de Salud del Estado y el Organismo pondrán especial atención en la promoción de acciones de la comunidad en beneficio de menores en estado de abandono, y personas con discapacidad.
 
-*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
-
 ###### Artículo 55.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 La Secretaría de Salud del Estado directamente o a través del Organismo, promoverá la organización y participación de la comunidad para que, en base al apoyo y la solidaridad social, coadyuve en la prestación de servicios asistenciales para el desarrollo integral de la familia.
 
@@ -1151,39 +1151,39 @@ IV. Formulación de sugerencias para mejorar los servicios de asistencia social;
 
 V. Otras actividades que coadyuven a la protección de la salud.
 
-*Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
-
 #### CAPÍTULO CUARTO · DE LOS ESTÍMULOS O APOYOS ECONÓMICOS A PARTICIPANTES EN PROGRAMAS SOCIALES
-
-*Derogado P.O. 7943 20-Oct-2018*
 
 *Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
 
 ###### Artículo 57.
 
-Se deroga.
-
 *Derogado P.O. 7943 20-Oct-2018*
 
 *Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
+
+Se deroga.
 
 ###### Artículo 58.
 
-Se deroga.
-
 *Derogado P.O. 7943 20-Oct-2018*
 
 *Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
+
+Se deroga.
 
 ###### Artículo 59.
 
-Se deroga.
-
 *Derogado P.O. 7943 20-Oct-2018*
 
 *Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
 
+Se deroga.
+
 ###### Artículo 60.
+
+*Derogado P.O. 7943 20-Oct-2018*
+
+*Adicionado P.O. 7856 Spto “F” 20-Diciembre-2017*
 
 Se deroga.
 

@@ -41,9 +41,9 @@ Los poderes Judicial y Legislativo, así como los Organismos Constitucionales Au
 
 Los actos, acuerdos, cláusulas compromisorias, contratos y convenios que los Sujetos de la Ley realicen en contravención a lo dispuesto por la misma, serán nulos de pleno derecho.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2025*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -301,9 +301,9 @@ El monto total de las obras señaladas en el párrafo anterior no deberá excede
 
 El ejecutivo y los municipios con Balance Presupuestario Sostenible que contraten bajo el esquema de Obra Pública Financiada, no aplicarán lo establecido en el segundo párrafo del presente artículo. En el caso de aquellas obras públicas o servicios relacionados con las mismas, incluida la Obra Pública Financiada que se contemple que requieran recursos por más de un ejercicio presupuestal, deberá determinarse el presupuesto total de la obra y los presupuestos que correspondan a cada uno de los ejercicios de que se trate. Para los presupuestos de los ejercicios subsecuentes, deberán tomarse en cuenta los costos que en su momento se encuentren vigentes, las medidas previsibles para los ajustes de costos y, en su caso, los convenios de ampliación que aseguren la continuidad y terminación de los trabajos, así como los importes correspondientes de las amortizaciones programadas, especificando los plazos, términos y condiciones en los que se efectuarán los pagos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 Los Sujetos de la Ley ejecutores, operativos o normativos, así como los entes requirentes de la obra pública, previo a la aprobación, visto bueno o informe de pertinencia del expediente técnico de obra correspondiente, deberán acreditar ante el Órgano de Planeación el registro del proyecto o programa de inversión en la cartera del SEPI con el estatus de “En Cartera”, así como sus proyectos ejecutivos autorizados, la propiedad o la tenencia legal del bien inmueble donde se realizará la obra pública, enviando copia de dicha acreditación al Sujeto de la Ley Ejecutor y al Órgano de Control o en su caso a la equivalente a nivel municipal.
 
@@ -345,9 +345,9 @@ Los procedimientos de contratación referidos en el párrafo anterior, estarán 
 
 Los servidores públicos que autoricen en contravención a lo dispuesto en este Artículo, se harán acreedores a las sanciones que resulten aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 Los Sujetos de la Ley ejecutores de la obra pública, atendiendo a lo establecido en el artículo 45 Bis de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, posterior a la presentación de la propuesta del Programa Anual de Obra Pública y servicios relacionados y antes del treinta y uno de diciembre del ejercicio presupuestal anterior a aquel en que se inicie a ejecutar los trabajos, podrán elaborar los expedientes técnicos de obra y remitirlos al Órgano de Planeación o a su equivalente a nivel municipal, para su análisis y, en su caso, emisión del informe de pertinencia, siempre que representen, de manera conjunta, hasta el veinticinco por ciento del presupuesto asignado para obra pública y servicios relacionados con la misma en el ejercicio presupuestal anterior al de la ejecución de los trabajos, de los cuales se podrá iniciar el procedimiento de contratación, debiendo emitir el fallo de adjudicación correspondiente una vez que entre en vigor el Presupuesto de Egresos del Estado para el ejercicio presupuestal siguiente, debiendo cumplir con la forma y plazos indicados en esta Ley.
 
@@ -443,9 +443,9 @@ La Secretaría dará publicidad al Padrón Estatal de Contratistas de Obra Públ
 
 Los Sujetos de la Ley podrán llevar un registro de calificaciones para procedimientos de selección y consideración para adjudicaciones directas o invitación restringida. Por lo cual se deberán incluir, en el Reglamento de esta Ley los criterios a seguir para la calificación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
 
 Las personas físicas o morales interesadas en inscribirse al Padrón Estatal de Contratistas de Obra Pública y participar como contratistas y/o como prestadores de servicios relacionados, deberán de proporcionar a la Secretaría, en forma presencial y/o por medios electrónicos conforme a las disposiciones administrativas y el sistema informático que para el efecto implemente la Secretaría lo que corresponda de la siguiente documentación:
 
@@ -523,9 +523,9 @@ Para contar con el Registro en el Padrón Estatal de Contratistas, cualquier per
 
 La Secretaría podrá verificar por cualquier medio y en cualquier tiempo la razonabilidad y la veracidad de la información que proporcione el interesado, de acuerdo a lo establecido para las visitas de verificación previstas en la Ley del Procedimiento Administrativo del Estado de Aguascalientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 El registro en el Padrón Estatal de Contratistas de Obra Pública tendrá vigencia durante el año en que haya sido solicitado y autorizado, contado a partir del día en que se entregue la constancia provisional de inscripción y hasta el treinta y uno de diciembre; a partir del primer día hábil del mes de enero de cada año, los interesados podrán solicitar la revalidación de su registro, debiendo entregar solamente lo indicado en las Fracciones IV, V, VII, IX, X y XI del Artículo anterior, actualizando la información a que se refiere cada uno; si del resto de las Fracciones hubieran existido modificaciones, deberá entregarse el documento respectivo al momento de la revalidación. De lo contrario, deberá manifestar por escrito que la documentación existente en el Padrón no tiene ningún cambio, así mismo si durante el año de vigencia se tiene alguna modificación en la situación legal de la empresa se podrá solicitar por escrito la modificación correspondiente, acompañada de la documentación que acredite, esta condición aplica para cualquier profesionista que sea asignado por el contratista para ocupar las funciones de representante técnico.
 
@@ -823,9 +823,9 @@ La convocante emitirá un dictamen fundado y motivado que servirá como base par
 
 Contra la resolución que contenga el fallo no procederá recurso alguno en el momento del acto de fallo, pero los licitantes podrán inconformarse en los términos del Capítulo Décimo Tercero de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
 
 Los Sujetos de la Ley no adjudicarán el contrato cuando las posturas presentadas no reúnan los requisitos indicados en esta Ley y en las bases de la licitación o sus precios no fueren aceptables o las propuestas rebasen el techo financiero aprobado declarándose desierta la licitación.
 
@@ -931,9 +931,9 @@ Los contratos a precio alzado o la parte de los mixtos de esta naturaleza, no po
 
 Lo anterior sin perjuicio de que los costos de los insumos de los trabajos se actualicen por una sola ocasión cuando, por causas no imputables al contratista, los trabajos inicien con posterioridad a ciento veinte días naturales contados a partir de la fecha de presentación de las proposiciones. Para tales efectos, se utilizará el promedio de los índices de precios al productor y comercio exterior-actualización de costos de obras públicas publicados por el Instituto Nacional de Estadística y Geografía, tomando como base para su cálculo el mes de presentación y apertura de las proposiciones y el mes que inicia la obra.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 50 Bis.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Los documentos que integran y son respaldo de la propuesta ganadora, no podrán ser modificados en su estructura; cualquier cambio en esta se deberá de realizar por los medios autorizados por la Ley, antes de la formulación del finiquito.
 
@@ -1099,19 +1099,19 @@ Las disposiciones a que se refieren las fracciones IX y X de este Artículo debe
 
 Los contratistas con quienes se celebren contratos de obra pública y de servicios relacionados con la misma, deberán cubrir el punto cinco por ciento sobre derechos de inspección de vigilancia para el Órgano de Control o en su caso a la equivalente a nivel municipal dependiendo el origen de los recursos públicos; el punto dos por ciento a favor del órgano de fiscalización del H. Congreso del Estado para ejercer sus facultades de fiscalización; el punto dos por ciento para la capacitación de los trabajadores del contratista; y el punto uno por ciento para la actualización profesional y capacitación de los agremiados a los colegios de profesionistas según corresponda conforme a lo que se establezca en el Reglamento de esta Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2025*
-
 #### CAPITULO OCTAVO BIS · Proyectos Integrales o Llave en Mano
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2025*
 
 ###### Artículo 57 Bis.
 
-Estos proyectos se realizarán cuando el Sujeto de la Ley Ejecutor considera conveniente, con el propósito de reducir los tiempos y determinar un precio fijo, adjudicar a un único contratista, salvo en el caso de que la propuesta que resulte ganadora haya sido presentada en los términos del párrafo sexto del artículo 39 de la Ley, tanto el desarrollo del anteproyecto, proyecto ejecutivo, consecución de licencias y permisos, así como la ejecución de la obra hasta su terminación y la transferencia tecnológica, en su caso.
-
 *ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
+Estos proyectos se realizarán cuando el Sujeto de la Ley Ejecutor considera conveniente, con el propósito de reducir los tiempos y determinar un precio fijo, adjudicar a un único contratista, salvo en el caso de que la propuesta que resulte ganadora haya sido presentada en los términos del párrafo sexto del artículo 39 de la Ley, tanto el desarrollo del anteproyecto, proyecto ejecutivo, consecución de licencias y permisos, así como la ejecución de la obra hasta su terminación y la transferencia tecnológica, en su caso.
+
 ###### Artículo 57 Ter.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Los proyectos integrales o llave en mano deberán estructurase en etapas claramente definidas, las cuales como mínimo deben ser:
 
@@ -1121,13 +1121,13 @@ b) Proyecto Ejecutivo que considere todo tipo de ingenierías.
 
 c) Ejecución de la obra, que deberá estar divida en partidas y subpartidas para el caso de precio unitario, o actividades y subactividades para precio alzado.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2025*
-
 #### CAPITULO OCTAVO TER · Obra Pública Financiada
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE JUNIO DE 2025*
 
 ###### Artículo 57 Quater.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 El objeto de la Obra Pública Financiada es fungir como un mecanismo para realizar inversiones públicas productivas para las cuales se requiere establecer una relación contractual que puede ser a largo plazo entre las entidades y dependencias del Estado y Municipios y un ente privado, para la construcción, mejora y/o el mantenimiento de la infraestructura pública en el Estado, con el fin de satisfacer las necesidades de la población, promover el bienestar social y económico, y contribuir al progreso sostenido del Estado.
 
@@ -1135,9 +1135,9 @@ Los avances de este tipo de obra serán reconocidos mediante certificados de ava
 
 En caso de que la Secretaría de Finanzas determine que existe la suficiencia presupuestaria derivada de ingresos excedentes en los términos del artículo 40 Bis de la Ley de Presupuesto Gasto Público y Responsabilidad Hacendaria, o de cualquier otra fuente de financiamiento para realizar adelantos en las amortizaciones programadas, y esto resultara financieramente conveniente para el Gobierno del Estado, el calendario de amortizaciones programadas podrá ser modificado, por lo que se deberá suscribir el convenio modificatorio respectivo.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Quinquies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Cualquier ente privado interesado en realizar un proyecto de Obra Pública Financiada podrá presentar su Proyecto de Inversión Promovido por Particulares al Órgano de Planeación Estatal o Municipal competente, el cual se deberá presentar acompañada con el estudio preliminar de factibilidad, que deberá incluir los aspectos siguientes:
 
@@ -1163,15 +1163,15 @@ Si el Proyecto de Inversión Promovido por Particulares incumple alguno de los r
 
 En los casos en que por cualquier circunstancia el proyecto no se lleve a cabo, el ente privado interesado, al presentar un Proyecto de Inversión Promovido por Particulares acepta ceder al Sujeto de la Ley Ejecutor a título gratuito los estudios y análisis realizados, junto con los derechos de autor y de propiedad industrial correspondientes.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Sexies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 El Proyecto de Inversión Promovido por Particulares que cumplan con los requisitos señalados en (sic) artículo anterior, serán analizadas y evaluadas (sic) por el Órgano de Planeación Estatal o Municipal, según corresponda, el cual, una vez que lo reciba, deberá confirmar si es competente y, caso contrario, lo remitirá a otro ente del sector público que si lo sea.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Septies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Según el sentido de la opinión emitida por el Órgano de Planeación, se estará a lo siguiente:
 
@@ -1183,9 +1183,9 @@ III. Si el Proyecto de Inversión Promovido por Particulares se considera proced
 
 La opinión por la cual un Proyecto de Inversión Promovido por Particulares se considere o no procedente y, en su caso, se decida o no impulsar su desarrollo, no representa un acto de autoridad y contra ella no procederá instancia ni medio de defensa alguno.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Octies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Adicional a las autorizaciones que deba emitir el Órgano de Planeación, para la autorización presupuestal y previo al inicio del procedimiento de la contratación de Obra Pública Financiada, deberá integrarse un expediente que cumpla con los siguientes requisitos:
 
@@ -1235,9 +1235,9 @@ i) Descripción de los inmuebles, infraestructura existente y bienes necesarios 
 
 Con respecto a los responsables de la elaboración de los documentos del expediente al que se refiere este artículo, se estará en lo dispuesto en el Reglamento de la Ley.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Nonies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Para la aprobación y autorización del expediente se atenderá a lo siguiente:
 
@@ -1327,9 +1327,9 @@ g) Solicitar la autorización del Congreso.
 
 La participación de las Comisiones con respecto a las modificaciones del proyecto se regulará conforme a lo dispuesto en el Reglamento de la Ley.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Decies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 En materia de presupuestación, se estará en los (sic) dispuesto en la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios.
 
@@ -1337,9 +1337,9 @@ Los pagos correspondientes a la Obra Pública Financiada se efectuarán conforme
 
 Cuando las amortizaciones programadas, asociadas a la Obra Pública Financiada, rebasen el período constitucional para el cual fue elegido el titular del Ejecutivo Estatal o Municipal según corresponda, se requerirá la autorización del Congreso del Estado. Para los efectos de esta fracción, la persona titular del Ejecutivo correspondiente deberá presentar la solicitud de autorización, conforme al artículo 55 de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 57 Undecies.
+
+*ADICIONADO, P.O. 16 DE JUNIO DE 2025*
 
 Los contratos que se celebren bajo este esquema, deberán señalar, además de lo establecido en el artículo 51 de la Ley, lo siguiente:
 
@@ -1383,9 +1383,9 @@ El residente de supervisión designado será el representante del Sujeto de la L
 
 Por su parte, de manera previa al inicio de los trabajos, los contratistas designarán al residente de construcción o de servicios, indicado en la propuesta, facultado para oír y recibir toda clase de notificaciones relacionadas con los trabajos, aún las de carácter personal, así como tomar las decisiones que se requieran en todo lo relativo al cumplimiento del contrato.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 16 DE JUNIO DE 2025*
 
 Las estimaciones de trabajos ejecutados se presentarán por el contratista al Sujeto de la Ley con una periodicidad no mayor de quince días, salvo en la Obra Pública Financiada, que se podrá presentar con una periodicidad no mayor a 30 días. En caso de incumplimiento de lo anterior, el residente de supervisión lo registrará en bitácora, y se aplicarán las penas convencionales que para tal efecto se establezcan en los contratos. El contratista deberá presentarlas a la residencia de obra dentro de los seis días naturales siguientes a la fecha de corte para el pago de las estimaciones que hubiere fijado la dependencia o entidad en el contrato, acompañadas de la documentación que acredite la procedencia de su pago; la residencia de obra para realizar la revisión y autorización de las estimaciones contará con un plazo no mayor de quince días naturales siguientes a su presentación. En el supuesto de que surjan diferencias técnicas o numéricas que no puedan ser autorizadas dentro de dicho plazo, éstas se resolverán e incorporarán en la siguiente estimación, aplicando aditivas o deductivas en la volumetría, según sea el caso, las cuales se aplicarán de común acuerdo y sin perjuicio de las partes.
 
@@ -1471,9 +1471,9 @@ c) Cuando proceda, importe de la obra pendiente de ejecutar reflejado en la expl
 
 VIII. Los demás lineamientos que para el efecto se emitan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2025*
 
 Los Sujetos de la Ley, podrán dentro del techo financiero autorizado, bajo su responsabilidad y por razones fundadas y explícitas, modificar los contratos de obra pública mediante convenios, siempre y cuando éstos, considerados conjunta o separadamente no rebasen el veinticinco por ciento del monto pactado originalmente en el contrato, ni impliquen variaciones substanciales al proyecto original. Igual tratamiento operará para efectos del plazo, cuya prórroga podrá exceder del ejercicio fiscal de que se trate; siempre y cuando se formalicen antes de 31 de diciembre del ejercicio fiscal en el cual se realizó la contratación y atendiendo lo establecido en la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, en ambos podrán formalizarse de manera conjunta o separada, independientemente del porcentaje de cada supuesto.
 
@@ -1985,9 +1985,9 @@ Resulta aplicable al procedimiento de intervención de oficio, en lo conducente,
 
 #### CAPITULO DÉCIMO CUARTO · El Procedimiento de Conciliación
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 105.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 19 DE MAYO DE 2025*
 
 Los contratistas podrán presentar quejas ante el Órgano de Control con motivo del incumplimiento de los términos y condiciones pactados en los contratos que tengan celebrados con los Sujetos de la Ley.
 
@@ -1997,9 +1997,9 @@ Una vez recibida la queja respectiva, el Órgano de Control señalará día y ho
 
 La asistencia a la audiencia de conciliación será obligatoria para ambas partes, por lo que la inasistencia por parte del contratista traerá como consecuencia el tenerlo por desistido de su queja.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 106.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 19 DE MAYO DE 2025*
 
 En la audiencia de conciliación, el Órgano de Control, tomando en cuenta los hechos manifestados en la queja y los argumentos que hiciere valer el Sujeto de la Ley, determinará los elementos comunes y los puntos de controversia y exhortará a las partes para conciliar sus intereses, conforme a las disposiciones de esta Ley, y en el Reglamento de la presente Ley, sin prejuzgar sobre el conflicto planteado.
 

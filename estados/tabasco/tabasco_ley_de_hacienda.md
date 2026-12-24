@@ -26,11 +26,11 @@ in_force: '2027-01-01'
 
 La presente Ley es de orden público y de interés social. Tiene por objeto regular los impuestos, derechos, productos, aprovechamientos, participaciones y demás ingresos tributarios y no tributarios que corresponden al Estado, que estén previstos en esta Ley y en las disposiciones fiscales aplicables, para cubrir el gasto público.
 
+###### Artículo 2.
+
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 2.
 
 La presente Ley será aplicada por el Ejecutivo del Estado a través de la Secretaría de Administración y Finanzas y demás autoridades fiscales. Asimismo, se complementa con los reglamentos, circulares, acuerdos, concesiones, convenios, contratos y demás actos jurídicos de carácter fiscal que se expidan, otorguen o celebren por las autoridades competentes.
 
@@ -74,9 +74,9 @@ En el caso de las entidades, deberán contar, previamente a la solicitud que rea
 
 Toda contribución deberá pagarse en términos del artículo 21 del Código Fiscal del Estado de Tabasco, salvo disposición en contrario prevista en la presente Ley.
 
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 7.
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Los montos establecidos se causan equivalentemente en en valor diario de la Unidad de Medida y Actualizacion y se referirán en esta Ley con las siglas "UMA", salvo las establecidas en moneda nacional.
 
@@ -108,9 +108,9 @@ Las infracciones y omisiones a la presente Ley, serán sancionadas de conformida
 
 ##### SECCIÓN PRIMERA · SUJETO, OBJETO, BASE Y TASA
 
-*Reformada en su totalidad P.O. 8065 “C” de fecha 21-Dic-2019*
-
 ###### Artículo 12.
+
+*Reformada en su totalidad P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Están obligados al pago del impuesto sobre traslado de dominio de bienes muebles usados, cualquiera que sea el uso, las personas físicas que transmitan bajo cualquier título la propiedad de los mismos.
 
@@ -242,9 +242,9 @@ d) Los organismos descentralizados y órganos desconcentrados de la Federación,
 
 En el caso de que las obligaciones estipuladas estén sujetas a alguna condición, se pagará el impuesto como si fueren puras y simples.
 
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 17.
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Por lo que se refiere a la fracción VI del artículo 23 de esta ley, al celebrarse el contrato definitivo deberá pagarse el derecho de inscripción en la Secretaría.
 
@@ -252,9 +252,9 @@ Por lo que se refiere a la fracción VI del artículo 23 de esta ley, al celebra
 
 Tratándose de documentos privados u otorgados fuera del Estado, los notarios, particulares o funcionarios judiciales, cuando sea potestativa la protocolización de sus resoluciones, darán aviso a la Secretaría, de los actos gravados en que intervengan por los impuestos a que se refiere este capítulo.
 
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 19.
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Los notarios, la Secretaría y demás autoridades, no expedirán testimonios ni darán trámites a actos o contratos, hasta que se paguen las contribuciones que se causen.
 
@@ -264,9 +264,9 @@ No se dará trámite, ni se registrará documento alguno, si no obra en él dich
 
 ##### SECCIÓN SEGUNDA · DEL OBJETO Y DEL SUJETO
 
-*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 ###### Artículo 20.
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Son objeto de este impuesto la celebración, realización o ejecución en el Estado de los actos o contratos descritos en el presente artículo, que consten en instrumentos públicos o privados, ya sea que representen o no interés pecuniario para los contratantes, y además de manera enunciativa y no limitativa los siguientes casos:
 
@@ -426,9 +426,9 @@ Para los efectos de este gravamen, se consideran erogaciones o remuneraciones al
 
 Son sujetos del impuesto sobre nómina, las personas físicas o jurídicas colectivas que realicen los pagos a que se refiere el artículo 26 de esta Ley, incluidas las personas físicas, jurídicas colectivas o las unidades económicas que bajo la dirección o dependencia de un patrón, contratista, intermediario o terceros, realicen dichos pagos.
 
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 ###### Artículo 27-A.
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 En caso de que los sujetos de este impuesto realicen pagos a trabajadores por concepto de construcciones, edificaciones de obra, acabados, modificaciones y/o remodelaciones, e incumplan con la obligación puntual de pago, deberán de proporcionar a las autoridades fiscales que corresponda al domicilio donde se realizaron las obras, la base para determinar la cantidad y los accesorios legales generados. Si después de requerido el contribuyente por las autoridades fiscales competentes, no aporta dentro del término de 10 días hábiles los datos y/o documentos necesarios para la determinación del impuesto, o cuando no sea posible establecer la base, se calculará considerando el número de metros cuadrados de construcción que declare el propio contribuyente o determinen las autoridades fiscales. La base sobre la cual se aplicará la tasa será el importe del resultado de multiplicar el número de metros cuadrados de construcción por el costo de mano de obra por metro cuadrado vigente al momento de la determinación de las autoridades fiscales.
 
@@ -436,11 +436,11 @@ Los propietarios que realicen la edificación de una sola vivienda de interés s
 
 Para los efectos de este impuesto la prestación del servicio personal debe realizarse en territorio del Estado, con independencia de la forma y lugar de pago.
 
+###### Artículo 27-B.
+
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 27-B.
 
 Están obligadas a retener y enterar este impuesto las personas físicas y jurídicas colectivas que contraten la prestación de servicios de personal con un tercero, intermediario laboral o cualquiera que sea su denominación y deberán presentar aviso, mediante las formas aprobadas por la Secretaría, donde informe:
 
@@ -462,9 +462,9 @@ Lo anterior con independencia de que el proveedor, preste o no, los servicios es
 
 Las personas físicas y jurídicas colectivas que contraten la prestación de servicios de personal con un tercero, intermediario laboral o cualquiera que sea su denominación que incumpla con el pago del Impuesto Sobre Nóminas que les corresponda de conformidad con el artículo 26 de esta Ley, serán responsables solidarios del impuesto omitido, de conformidad con el artículo 18, fracción XIV del Código Fiscal del Estado de Tabasco.
 
-*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
 ###### Artículo 27-C.
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Las personas físicas o jurídicas colectivas que obtengan la adjudicación de una obra pública Federal, Estatal o Municipal que se desarrolle en el territorio del Estado de Tabasco, deberán cumplir con las obligaciones de retener y enterar el Impuesto Sobre Nóminas que corresponda a las personas físicas o jurídicas colectivas, a las que le delegue mediante cualquier figura jurídica, la ejecución de esa obra pública, salvo que esta última figura entere el Impuesto Sobre Nómina.
 
@@ -492,9 +492,9 @@ No serán objeto de retribución aquellos montos que corresponden a periodos ent
 
 Es base de este impuesto, el monto total de los pagos a que se refiere el artículo 26 de esta Ley.
 
-*Reformada P.O. 7808 de fecha 05-Julio-2017*
-
 ###### Artículo 30.
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 Este impuesto se causará, liquidará y pagará en razón de las siguientes tasas, sobre el monto total de los pagos a que se refiere el artículo anterior, aun cuando no excedan del valor diario de la Unidad de Medida y Actualización:
 
@@ -508,9 +508,9 @@ I. Cuando se trate de los Poderes de la Federación y del Estado, sus dependenci
 
 II. Cuando se trate de los demás sujetos pasivos de la relación jurídico tributaria. 3.5%
 
-*Reformada P.O. 8793 de fecha 12-Dic-2026*
-
 ###### Artículo 31.
+
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
 El pago de este impuesto deberá efectuarse a más tardar el día 20 del mes siguiente a aquel en que efectuó los pagos o remuneraciones a que hace referencia el artículo 26 de esta Ley, mediante declaración que contenga los datos relativos al establecimiento.
 
@@ -590,9 +590,9 @@ II. Los contribuyentes que deseen aplicar el subsidio fiscal deberán anexar cop
 
 El subsidio fiscal que se otorga en el presente artículo no podrá ser acumulable con ningún otro beneficio, estímulo, o incentivo fiscal.
 
-*Adicionada P.O. 8793 de fecha 12-Dic-2026*
-
 ###### Artículo 36 Bis.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
 Se podrán otorgar descuentos o, en su caso, reducir el pago del impuesto establecido en el presente capítulo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado
 
@@ -618,17 +618,17 @@ Los obligados a retener el impuesto, al efectuar el entero de la retención, deb
 
 ##### SECCIÓN SEGUNDA · DEL OBJETO, SUJETO Y BASE
 
+###### Artículo 39.
+
 *Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
 
 *Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-###### Artículo 39.
-
 Son objeto de este impuesto, los ingresos que se perciban únicamente por los servicios profesionales de medicina, cuando su prestación requiera título de médico conforme a las leyes, siempre y cuando sean prestados por personas físicas, ya sea individualmente o por conducto de sociedades civiles, de conformidad con lo establecido en la fracción XIV del artículo 15 de la Ley del Impuesto al Valor Agregado.
 
-*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
-
 ###### Artículo 40.
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 Son sujetos de este impuesto, las personas físicas que perciban ingresos por los conceptos señalados en el artículo anterior, por actividades efectuadas dentro del Estado, mediante transferencia bancaria o tarjeta bancaria de débito o crédito, sin limitar a los usuarios que requieran sus servicios a recibir el pago exclusivamente en efectivo.
 
@@ -662,9 +662,9 @@ Las personas físicas o jurídicas colectivas que omitan presentar el aviso a qu
 
 Para efectos de calcular el impuesto omitido causado por los prestadores de servicio a que se refiere el tercer párrafo del presente artículo, la Autoridad Fiscal en el ejercicio de sus facultades de comprobación, podrá determinar presuntivamente la contribución omitida, utilizando para tal efecto el procedimiento establecido en los artículos 48 y 48 ter del Código Fiscal del Estado de Tabasco.
 
-*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
-
 ###### Artículo 41.
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 Las personas físicas o jurídicas colectivas que en sus establecimientos permitan la prestación de las actividades profesionales y ejercicios lucrativos no gravados por la Ley del Impuesto al Valor Agregado y que a su vez realicen el pago de los honorarios respectivos a los profesionales de medicina, deberán retener y enterar bimestralmente este impuesto en la Receptoría de Rentas que corresponda en forma, a más tardar el día 20 de los meses de: marzo, mayo, julio, septiembre, noviembre, así como, de enero del siguiente año; en todos los casos, posterior a la acusación del impuesto, siendo en todo caso solidariamente responsables de este impuesto.
 
@@ -676,15 +676,15 @@ artículo 39 de esta Ley.
 
 ##### SECCIÓN TERCERA · DE LAS TASAS Y PAGO DEL IMPUESTO
 
-*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
-
 ###### Artículo 43.
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 El impuesto se causará, liquidará y pagará conforme a la tasa del 3% sobre el importe total de los ingresos.
 
-*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
-
 ###### Artículo 44.
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 El pago del impuesto a que se refiere este capítulo, se efectuará bimestralmente, a más tardar el día 20 de los meses de: marzo, mayo, julio, septiembre, noviembre; así como, de enero del siguiente año.
 
@@ -844,9 +844,9 @@ V. Cuando los sujetos realicen eventos en varios establecimientos, acumularán l
 
 ##### SECCIÓN CUARTA · DE LAS EXENCIONES
 
-*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54.
+
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Estarán exentos de este impuesto, y únicamente por la organización, celebración o realización de loterías, rifas, sorteos, juegos con apuestas y concursos de toda clase:
 
@@ -866,15 +866,15 @@ Todos los sujetos exentos que se mencionan en este artículo deberán cumplir co
 
 En ningún caso se entenderán exentos del pago del impuesto los ingresos o premios obtenidos.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 #### CAPÍTULO QUINTO BIS · DEL IMPUESTO A LAS EROGACIONES EN JUEGOS CON APUESTAS
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54 Bis.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Para los efectos de este capítulo se entenderá por:
 
@@ -894,13 +894,11 @@ f) Todos aquellos que requieran permiso de conformidad con lo dispuesto en la Le
 
 II. Apuesta: el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto, sumado a la cantidad arriesgada deberá ser superior a esta.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54 Ter.
 
-El impuesto previsto en este capítulo se causará y pagará con independencia de los impuestos a que se refiere el capítulo anterior.
-
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+El impuesto previsto en este capítulo se causará y pagará con independencia de los impuestos a que se refiere el capítulo anterior.
 
 ##### SECCIÓN SEGUNDA · DEL OBJETO Y DEL SUJETO
 
@@ -908,19 +906,21 @@ El impuesto previsto en este capítulo se causará y pagará con independencia d
 
 ###### Artículo 54 Quater.
 
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
 Es objeto de este impuesto las erogaciones que realicen las personas dentro del territorio del estado de Tabasco para participar en juegos con apuestas.
 
 Se incluyen como erogaciones para participar en juegos con apuestas, las cantidades que entreguen a operadores de los establecimientos por concepto de acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas, cualquiera que sea el nombre que se les designe.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54 Quinquies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Son sujetos de este impuesto las personas que realicen erogaciones dentro del territorio del estado de Tabasco para participar en juegos con apuestas.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54 Sexies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o jurídicas colectivas, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
@@ -932,19 +932,19 @@ III. Las que reciban cantidades a fin de permitir a terceros la participación e
 
 IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este capítulo.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ##### SECCIÓN TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
 
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Septies.
 
-El impuesto se causará en el momento en que el sujeto pague al operador del establecimiento los montos o contraprestaciones que le permitan participar en juegos con apuestas y hasta por el monto de cada pago que se realice de manera directa o a través de otro usuario.
-
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
+El impuesto se causará en el momento en que el sujeto pague al operador del establecimiento los montos o contraprestaciones que le permitan participar en juegos con apuestas y hasta por el monto de cada pago que se realice de manera directa o a través de otro usuario.
+
 ###### Artículo 54 Octies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 El impuesto se calculará aplicando la tasa del 10 por ciento al monto de las erogaciones efectuadas por la persona que participe en juegos con apuestas, ya sean pagos en efectivo, en especie o cualquier otro medio que permita participar en los mismos.
 
@@ -954,21 +954,21 @@ Las erogaciones a que se refiere el párrafo anterior incluyen la carga y cualqu
 
 fichas, contraseñas, comprobantes o cualquier otro medio que permita participar en los juegos con apuestas o el uso o acceso a las maquinas a los que se refiere el artículo 54 bis, ya sea de dichos medios o dispositivos se usen en la fecha en que se efectue el pago o en una posterior.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 54 Nonies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 El operador del establecimiento en el que se realicen los juegos o en el que se encuentren instaladas las máquinas de juegos recaudará el impuesto para participar en juegos con apuestas al momento de recibir el pago o contraprestación correspondiente, y deberá enterarlo ante las oficinas autorizadas a más tardar el día 20 del mes calendario siguiente a la fecha de su recaudación o el día hábil siguiente si aquel no lo fuere.
 
 Cuando el pago o contraprestación a favor del operador del establecimiento se realice en especie, el contribuyente deberá proveer de recursos en efectivo al operador del establecimiento para que este pueda recaudar el impuesto. La omisión por parte del contribuyente, no libera al operador de la responsabilidad solidaria prevista en el artículo 54 Sexies.
-
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ##### SECCIÓN CUARTA · DE LAS OBLIGACIONES DE LOS OPERADORES DE LOS ESTABLECIMIENTOS
 
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Decies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Los operadores de los establecimientos en los que se realicen los juegos con apuestas o en los que se instalen las máquinas de juegos, en adición a la obligación de recaudar y enterar el impuesto a que se refiere el artículo anterior, están obligados a expedir comprobantes por cada contraprestación que cobren, incluyendo la carga y recarga que otorguen a quienes utilicen las máquinas de juegos, en los que conste expresamente y por separado el importe recaudado.
 
@@ -1006,9 +1006,9 @@ Tratándose de servicios de hospedaje contratados, ofertados o cuyo cobro se rea
 
 Los propietarios o poseedores de los inmuebles en los que se preste el servicio de hospedaje, así como los anfitriones que oferten dichos servicios a través de las plataformas, serán considerados obligados solidarios en el entero del impuesto.
 
-*Adicionada P.O. 8793 de fecha 12-Dic-2026*
-
 ###### Artículo 56 Bis.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
 Son sujetos obligados a retener y enterar este impuesto las personas físicas o jurídicas colectivas que, en su carácter de intermediarios, promotores, facilitadores o plataformas tecnológicas, aplicaciones informáticas o similares, intervengan en el cobro de las contraprestaciones por los servicios de hospedaje regulados en este Capítulo, cuando dicho cobro se realice por su conducto.
 
@@ -1030,9 +1030,9 @@ Se consideran ingresos gravados los pagos totales a que se refiere el artículo 
 
 ##### SECCIÓN SEGUNDA · TASA Y PAGO DEL IMPUESTO
 
-*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
-
 ###### Artículo 58.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 El impuesto se causará, liquidará y pagará a la tasa del 3.0 por ciento, sobre los ingresos a que se refiera el artículo anterior.
 
@@ -1050,9 +1050,9 @@ El pago del impuesto se efectuará mensualmente, a más tardar el día 20 del me
 
 Tratándose de las plataformas tecnológicas y demás retenedores a que se refiere el artículo 56 Bis, el impuesto retenido se enterará mediante declaración mensual, a más tardar el día 20 del mes inmediato siguiente a aquél en que se hubieren percibido las contraprestaciones, mediante una sola declaración por el total de las operaciones realizadas en territorio del Estado, en las formas y medios que establezca la Secretaría de Administración y Finanzas.
 
-*Adicionada P.O. 8793 de fecha 12-Dic-2026*
-
 ###### Artículo 59 Bis.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
 Las plataformas tecnológicas y demás retenedores a que se refiere el artículo 56 Bis estarán obligados a:
 
@@ -1110,8 +1110,6 @@ Cuando el servicio de hospedaje se preste a través de una persona física o jur
 
 No son sujetos de este impuesto, cuando se presten, los servicios de hospedaje proporcionados por los hospitales, clínicas, asilos, conventos, seminarios, internados, orfanatos y casas de beneficencia o asistencia social.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 #### CAPÍTULO SÉPTIMO · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS ALCOHÓLICAS
 
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
@@ -1121,6 +1119,8 @@ No son sujetos de este impuesto, cuando se presten, los servicios de hospedaje p
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Bis.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Para efectos de este capítulo se entenderá por:
 
@@ -1134,13 +1134,11 @@ a) La que se efectúa en el territorio del estado de Tabasco cuando en este se r
 
 b) El faltante de inventario o el consumo propio de las bebidas descritas en el presente capítulo.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 62 Ter.
 
-No se causará este impuesto por las ventas de bebidas alcohólicas cuando se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
-
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+No se causará este impuesto por las ventas de bebidas alcohólicas cuando se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
 
 ##### SECCIÓN SEGUNDA · DEL SUJETO Y DEL OBJETO
 
@@ -1148,9 +1146,9 @@ No se causará este impuesto por las ventas de bebidas alcohólicas cuando se re
 
 ###### Artículo 62 Quater.
 
-Son sujetos de este impuesto y se encuentran obligados al pago, las personas físicas y jurídicas colectivas que realicen en el territorio del estado de Tabasco la venta final de bebidas alcohólicas, con excepción de la cerveza, el aguamiel y productos derivados de su fermentación por encontrarse expresamente reservados a la Federación, así como los productos medicinales con graduación alcohólica que estén reconocidos por la autoridad competente y de conformidad con las disposiciones legales y administrativas aplicables.
-
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+Son sujetos de este impuesto y se encuentran obligados al pago, las personas físicas y jurídicas colectivas que realicen en el territorio del estado de Tabasco la venta final de bebidas alcohólicas, con excepción de la cerveza, el aguamiel y productos derivados de su fermentación por encontrarse expresamente reservados a la Federación, así como los productos medicinales con graduación alcohólica que estén reconocidos por la autoridad competente y de conformidad con las disposiciones legales y administrativas aplicables.
 
 ##### SECCIÓN TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
 
@@ -1158,31 +1156,33 @@ Son sujetos de este impuesto y se encuentran obligados al pago, las personas fí
 
 ###### Artículo 62 Quinquies.
 
-El impuesto se determinará aplicando la tasa del 4.5 por ciento sobre el precio de la venta final de las bebidas alcohólicas, sin incluir los impuestos al valor agregado, ni especial sobre producción y servicios.
-
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
+El impuesto se determinará aplicando la tasa del 4.5 por ciento sobre el precio de la venta final de las bebidas alcohólicas, sin incluir los impuestos al valor agregado, ni especial sobre producción y servicios.
+
 ###### Artículo 62 Sexies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 El impuesto se causará en el momento en que el enajenante perciba efectivamente el importe correspondiente al precio de venta final de las bebidas alcohólicas objeto del presente capítulo y cuando las contraprestaciones se paguen parcialmente el impuesto se calculará aplicando la tasa respectiva a la parte de la contraprestación pagada.
 
 Cuando la contraprestación percibida no sea en dinero, sino total o parcialmente en especie, se considerará como valor de estos el de mercado o, en su defecto, el de avalúo. Los mismos se tomarán en cuenta en caso de donación, cuando por ello deba pagar el impuesto establecido en este capítulo.
 
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
-
 ###### Artículo 62 Septies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 El impuesto materia del presente capítulo será enterado por el enajenante mediante declaración en la forma oficial aprobada por la Secretaría, a más tardar el día 20 del mes siguiente a aquel en que se cause.
 
 Este impuesto no será acreditable contra otros impuestos locales o federales.
-
-*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ##### SECCIÓN CUARTA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
 
 *Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Octies.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Los contribuyentes de este impuesto, además de las obligaciones establecidas en esta ley y en las demás disposiciones fiscales aplicables, tendrán las siguientes:
 
@@ -1194,21 +1194,19 @@ III. Expedir comprobante por cada una de las operaciones, sin que el impuesto es
 
 Los ayuntamientos tendrán la obligación de proporcionar a la Secretaría, de forma trimestral la información con la que cuenten sobre los establecimientos que realicen actividades relacionadas con este impuesto, a fin de mantener actualizado el padrón correspondiente y ejercer las facultades con que cuenta la autoridad fiscal.
 
-*Adicionada P.O. 8723 “N” 11-Abril-2026*
-
 #### CAPÍTULO OCTAVO · DE LOS IMPUESTOS AMBIENTALES
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ##### SECCIÓN PRIMERA · DEL IMPUESTO POR EXTRACCIÓN DE MATERIALES PÉTREOS
 
-*Adicionada P.O. 8723 “N” 11-Abril-2026*
-
 ###### Artículo 62 Nonies.
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 Para efectos de este capítulo, se entenderá por materiales pétreos aquellos de naturaleza no metálica, resultado de la desintegración, compactación o cementación de rocas sedimentarias y depósitos fluviales o lacustres, susceptibles de aprovechamiento para construcción, relleno, ornamento o usos afines, no reservados a la Federación.
 
 Para la interpretación y aplicación del presente capítulo, serán aplicables de manera supletoria la Ley de Protección Ambiental del Estado de Tabasco, la Ley de Cambio Climático y Sustentabilidad del Estado de Tabasco y demás disposiciones aplicables.
-
-*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ##### SECCIÓN SEGUNDA · DEL OBJETO Y DE LOS SUJETOS
 
@@ -1216,17 +1214,17 @@ Para la interpretación y aplicación del presente capítulo, serán aplicables 
 
 ###### Artículo 62 Decies.
 
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
+
 Es objeto de este impuesto la extracción del suelo y subsuelo de materiales pétreos de competencia estatal, de igual naturaleza a los componentes del terreno, incluyendo arena, grava, arcilla, caliza y otros agregados pétreos de origen sedimentario o aluvial en el territorio del Estado de Tabasco.
 
 No serán objeto de este impuesto los minerales o sustancias comprendidos en los párrafos cuarto y quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, ni aquellos a que se refiere el artículo 4 de la Ley de Minería.
 
-*Adicionada P.O. 8723 “N” 11-Abril-2026*
-
 ###### Artículo 62 Undecies.
 
-Son sujetos de este impuesto las personas físicas o jurídicas colectivas que, en el territorio del Estado de Tabasco e independientemente de su domicilio fiscal, realicen extracción de materiales pétreos del suelo y subsuelo, de competencia estatal, sin importar si el destino del material es para uso propio o para su comercialización.
-
 *Adicionada P.O. 8723 “N” 11-Abril-2026*
+
+Son sujetos de este impuesto las personas físicas o jurídicas colectivas que, en el territorio del Estado de Tabasco e independientemente de su domicilio fiscal, realicen extracción de materiales pétreos del suelo y subsuelo, de competencia estatal, sin importar si el destino del material es para uso propio o para su comercialización.
 
 ##### SECCIÓN TERCERA · DE LA BASE, CUOTAS Y PAGO
 
@@ -1234,11 +1232,13 @@ Son sujetos de este impuesto las personas físicas o jurídicas colectivas que, 
 
 ###### Artículo 62 Duodecies.
 
-La base del impuesto se calculará considerando el número de metros cúbicos (m³) extraídos que declara el propio contribuyente en bitácoras, reportes, pesajes convertidos a volumen o controles topográficos, o que determinen las autoridades fiscales.
-
 *Adicionada P.O. 8723 “N” 11-Abril-2026*
 
+La base del impuesto se calculará considerando el número de metros cúbicos (m³) extraídos que declara el propio contribuyente en bitácoras, reportes, pesajes convertidos a volumen o controles topográficos, o que determinen las autoridades fiscales.
+
 ###### Artículo 62 Terdecies.
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 El impuesto se causará por cada metro cúbico (m³) de material extraído, aplicando cuotas en UMA por tipo de material, conforme a lo siguiente:
 
@@ -1252,19 +1252,19 @@ IV. Caliza: 0.20 UMA/m³
 
 V. Otros: 0.16 UMA/m³
 
-*Adicionada P.O. 8723 “N” 11-Abril-2026*
-
 ###### Artículo 62 Quaterdecies.
 
-El pago de este impuesto deberá efectuarse mediante declaración mensual, que los contribuyentes presentarán ante la Secretaría, a más tardar el día 20 del mes inmediato siguiente a aquel en que se haya realizado la extracción de materiales pétreos del suelo o subsuelo, considerándose dicho pago como definitivo por el periodo correspondiente.
-
 *Adicionada P.O. 8723 “N” 11-Abril-2026*
+
+El pago de este impuesto deberá efectuarse mediante declaración mensual, que los contribuyentes presentarán ante la Secretaría, a más tardar el día 20 del mes inmediato siguiente a aquel en que se haya realizado la extracción de materiales pétreos del suelo o subsuelo, considerándose dicho pago como definitivo por el periodo correspondiente.
 
 ##### SECCIÓN CUARTA · DE LAS OBLIGACIONES
 
 *Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Quindecies.
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 Además de las obligaciones previstas en el Código Fiscal del Estado, los contribuyentes deberán:
 
@@ -1422,11 +1422,11 @@ Las mismas cuotas y tarifas serán aplicables por la expedición de los document
 
 ##### SECCIÓN PRIMERA · ASUNTOS JURÍDICOS
 
+###### Artículo 71.
+
 *Reformada P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
-###### Artículo 71.
 
 Por los servicios legales prestados por la Secretaría de Gobierno, se causarán y pagarán los derechos siguientes:
 
@@ -1530,19 +1530,19 @@ No obstante, cuando se trate de expedición de copia fiel (simple o certificada)
 
 La Secretaría podrá exentar o en su caso reducir el pago del derecho establecido en la fracción VI del presente artículo, a solicitud de la dependencia que preste el servicio de que se trate con motivo de programas colectivos y específicos de beneficio social que emprenda el Gobierno del Estado.
 
+##### SECCIÓN TERCERA · SERVICIOS NOTARIALES
+
 *Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-##### SECCIÓN TERCERA · SERVICIOS NOTARIALES
+###### Artículo 73.
 
 *Reformada P.O. 8793 de fecha 12-Dic-2026*
 
 *Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Derogada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
-###### Artículo 73.
 
 Por los servicios notariales prestados por la Secretaría de Gobierno, por conducto de las unidades administrativas competentes, se causarán y pagarán los derechos siguientes:
 
@@ -1672,11 +1672,7 @@ no sustituyen los requisitos de acceso.
 
 Las cuotas se calculan con base en el valor diario de la Unidad de Medida y Actualización aplicable al momento de causación. La vigencia del recibo oficial, las reducciones y, en su caso, las devoluciones, se sujetarán al Código Fiscal del Estado de Tabasco y a las disposiciones generales de esta Ley. El control de pago y beneficios previsto en este artículo se refiere a las prestaciones tarifadas no convierte los avisos obligatorios, ni las actuaciones de oficio en servicios sujetos a cobro.
 
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 ##### SECCIÓN PRIMERA · SERVICIOS LEGALES
-
-*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
@@ -1687,6 +1683,10 @@ Las cuotas se calculan con base en el valor diario de la Unidad de Medida y Actu
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-A.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por la Dirección General del Registro Público de la Propiedad y el Comercio, relacionados con la aplicación de la Ley Registral del Estado de Tabasco, se causarán y pagarán previamente a la prestación del servicio los derechos siguientes:
 
@@ -1992,11 +1992,11 @@ Se deroga.
 
 Se deroga.
 
+###### Artículo 73-B.
+
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 73-B.
 
 Los servidores públicos encargados de las oficinas de la Dirección General del Registro Público de la Propiedad y el Comercio, expedirán previo las formalidades de la ley, las copias certificadas de los documentos que se encuentren en sus archivos, así como de los testimonios librados en relación a lo siguiente:
 
@@ -2010,61 +2010,63 @@ III. De 51 en adelante. 11.0 UMA
 
 Se deroga.
 
+###### Artículo 73-C.
+
 *Derogada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-###### Artículo 73-C.
-
 Se deroga.
-
-*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
-
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-D.
 
-Los magistrados, jueces, notarios o corredores y demás funcionarios que expidan testimonios o actos que deban ser registrados en la Dirección General del Registro Público de la Propiedad y el Comercio, deberán cerciorarse de que previo a la prestación del servicio existe constancia de exención o pago de los derechos correspondientes, de lo contrario serán responsables solidarios en términos del Código Fiscal del Estado, y por ende estarán sujetos a las sanciones que correspondan.
-
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+Los magistrados, jueces, notarios o corredores y demás funcionarios que expidan testimonios o actos que deban ser registrados en la Dirección General del Registro Público de la Propiedad y el Comercio, deberán cerciorarse de que previo a la prestación del servicio existe constancia de exención o pago de los derechos correspondientes, de lo contrario serán responsables solidarios en términos del Código Fiscal del Estado, y por ende estarán sujetos a las sanciones que correspondan.
 
 ###### Artículo 73-E.
 
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
 La Dirección General del Registro Público de la Propiedad y el Comercio para efectos de acreditar los actos o trámites relacionados con viviendas de interés social o popular, podrá solicitar al interesado el avalúo correspondiente, cuando lo estime necesario.
+
+###### Artículo 73-F.
 
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-###### Artículo 73-F.
-
 Por cada escritura o documento hecho o elaborado en otras Entidades Federativas y que por su naturaleza deba inscribirse en la Dirección General el Registro Público de la Propiedad y el Comercio se deberá pagar un 25 por ciento más sobre el importe de los derechos que genera la inscripción en dicha Dirección General.
+
+#### CAPÍTULO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA Y SUS ÓRGANOS DESCONCENTRADOS
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-#### CAPÍTULO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA Y SUS ÓRGANOS DESCONCENTRADOS
+##### SECCIÓN PRIMERA · DIRECCIÓN GENERAL DEL SISTEMA PENITENCIARIO
 
 *Reformado P.O. 8793 de fecha 12-Dic-2026*
 
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-##### SECCIÓN PRIMERA · DIRECCIÓN GENERAL DEL SISTEMA PENITENCIARIO
+###### Artículo 74.
 
 *Reformado en su totalidad P.O. 8793 de fecha 12-Dic-2026*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-###### Artículo 74.
-
 Por los servicios prestados por la Dirección General del Sistema Penitenciario se causarán y pagarán los derechos siguientes:
 
 I. La consulta y/o expedición de la Constancia de Antecedentes no Penales. 3.0 UMA
 
+##### SECCIÓN SEGUNDA · DIRECCIÓN GENERAL DE LA GUARDIA ESTATAL DE CAMINOS
+
 *Reformado en su totalidad P.O. 8793 de fecha 12-Dic-2026*
 
-##### SECCIÓN SEGUNDA · DIRECCIÓN GENERAL DE LA GUARDIA ESTATAL DE CAMINOS
+###### Artículo 75.
 
 *Reformado P.O. 8793 de fecha 12-Dic-2026*
 
@@ -2073,8 +2075,6 @@ I. La consulta y/o expedición de la Constancia de Antecedentes no Penales. 3.0 
 *REFORMADA P.O. EXTRAORDINARIO 196 DE FECHA 18-DIC-2020*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 75.
 
 Por los servicios relacionados con el tránsito vehicular, prestados por la Guardia Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Dirección General de la Guardia Estatal de Caminos, se causarán y pagarán los derechos siguientes:
 
@@ -2264,9 +2264,9 @@ XV. Permiso para uso excepcional de polarizado por motivos de salud humana, con 
 
 XVI. Permiso para circulación de vehículos de micromovilidad motorizada, con vigencia anual. 5.0 UMA
 
-*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
 ###### Artículo 76.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Por el servicio de grúa que se preste como consecuencia de la comisión de infracciones, remoción de vehículo o movimiento de éste, el propietario del vehículo pagará el derecho de grúa conforme a lo siguiente:
 
@@ -2302,17 +2302,17 @@ VI. Tráiler. 23.0 UMA
 
 VII. Semirremolque. 46.0 UMA
 
+##### SECCIÓN TERCERA · GUARDIA AUXILIAR Y LA BANCARIA, INDUSTRIAL Y COMERCIAL
+
 *Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-##### SECCIÓN TERCERA · GUARDIA AUXILIAR Y LA BANCARIA, INDUSTRIAL Y COMERCIAL
+###### Artículo 77.
 
 *Reformado P.O. 8793 de fecha 12-Dic-2026*
 
 *REFORMADA P.O. EXTRAORDINARIO 196 DE FECHA 18-DIC-2020*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 77.
 
 Por los servicios prestados por la Guardia Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Guardia Auxiliar, Bancaria, Industrial y Comercial, se causarán y pagarán los derechos siguientes:
 
@@ -2570,13 +2570,13 @@ i) Costo del servicio solicitado.
 
 j) Firma del solicitante del servicio.
 
-*Adicionado P.O. 8793 de fecha 12-Dic-2026*
-
 ##### SECCIÓN CUARTA · SEGURIDAD PRIVADA
 
 *Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
 ###### Artículo 77 Bis.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
 Por los servicios prestados por la Secretaría de Seguridad y Protección Ciudadana, relacionados con la seguridad privada se causarán y pagarán los derechos siguientes:
 
@@ -2606,13 +2606,9 @@ XII. Por cada registro y verificación de caninos de seguridad. 2.0 UMA
 
 Las inscripciones al Registro de los Servicios de Seguridad Privada y de Personal a que se refiere las fracciones X, XI y XII, se cobrarán sólo la primera vez que sean asentadas.
 
-*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
-
-*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 #### CAPÍTULO CUARTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ADMINISTRACIÓN Y FINANZAS
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
@@ -2620,13 +2616,17 @@ Las inscripciones al Registro de los Servicios de Seguridad Privada y de Persona
 
 ##### SECCIÓN PRIMERA · CATASTRO
 
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+###### Artículo 78.
+
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 78.
 
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con la Dirección de Catastro, se causarán y pagarán los derechos siguientes:
 
@@ -2870,71 +2870,71 @@ XXVIII. Constancia de No propiedad. 3.0 UMA
 
 Cuando se trate de viviendas de interés social o popular, se cobrará en el primer caso el 25 por ciento; y en el segundo, el 50 por ciento del monto total de las contribuciones señaladas en las fracciones I y II del presente artículo.
 
-*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
-
-*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 78-A.
 
-Se deroga
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga
 
 ###### Artículo 78-B.
 
-S e d e r o g a
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+S e d e r o g a
 
 ###### Artículo 78-C.
 
-Se deroga
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga
 
 ###### Artículo 78-D.
 
-Se deroga.
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga.
 
 ###### Artículo 78-E.
 
-Se deroga.
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga.
 
 ###### Artículo 78-F.
 
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
 Se deroga.
+
+###### Artículo 78-G.
 
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 *Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
-###### Artículo 78-G.
-
 Se deroga
-
-*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
-*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 ##### SECCIÓN SEGUNDA · VENTA, DISTRIBUCIÓN, TRANSPORTACIÓN Y CONSUMO DE BEBIDAS ALCOHÓLICAS
 
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 ###### Artículo 79.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Por los servicios relacionados con la Ley en materia de bebidas alcohólicas en el estado, se causarán y pagarán los derechos siguientes:
 
@@ -3452,9 +3452,9 @@ VII. Por modificación de cada permiso de cada establecimiento. 100.0 UMA
 
 ##### SECCIÓN CUARTA · REGISTRO ESTATAL DE VEHÍCULOS
 
-*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
-
 ###### Artículo 81.
+
+*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
 
 La Secretaría establecerá un registro estatal de vehículos, con la finalidad de llevar un control de los contribuyentes tenedores, usuarios o propietarios de vehículos automotores, emisión de tarjetas de circulación físicas y digitales, y otorgamiento de juego de placas, calcomanías y demás comprobantes de pago de impuestos y derechos establecidos en las leyes estatales y federales.
 
@@ -3472,9 +3472,9 @@ Los conductores contarán con un comprobante de vigencia de la tarjeta de circul
 
 Conforme a lo establecido en esta sección, a fin de validar la información o datos que se encuentran en los documentos proporcionados y en la unidad automotriz, todos los contribuyentes tenedores, usuarios o propietarios de vehículos automotores, que realicen ante el Registro Estatal de Vehículos: altas, cambio de propietario, cambio de motor o color, deberán cumplir previamente con la verificación física y documental de dichas unidades ante la Secretaría, atendiendo el procedimiento que para tal efecto dicte la propia dependencia.
 
-*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019 (entra en vigor el 1 enero 2020*
-
 ###### Artículo 81-A.
+
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019 (entra en vigor el 1 enero 2020*
 
 La Secretaría proporcionará a los establecimientos que comercialicen motocicletas, motocarros o motonetas, los sistemas necesarios para iniciar la inscripción de la información correspondiente de dichos vehículos y de sus compradores en el Registro Estatal de Vehículos, mediante las disposiciones que para tal efecto establezca en Reglas de Carácter General.
 
@@ -3568,21 +3568,21 @@ g) Cuando el propietario, usuario o tenedor de un vehículo destinado al servici
 
 Cuando el propietario, usuario o tenedor de un vehículo destinado al servicio público, pretenda realizar el cambio a servicio particular deberá acreditarlo con la manifestación de baja expedida por la Secretaría de Movilidad.
 
-*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
-
 ###### Artículo 82-A.
+
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
 
 Las autoridades fiscales en términos del artículo 18 de la Ley del Registro Público Vehicular, exigirán como requisito previo para los trámites relacionados al pago de contribuciones estatales vehiculares, que estos se encuentren inscritos en el Registro Público Vehicular.
 
-*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
-
 ###### Artículo 82-B.
+
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
 
 Las autoridades de tránsito, vialidad y control vehicular verificarán que los vehículos que circulen en el Estado o pretendan inscribirse en el Registro Estatal de Vehículos, cuenten con el dispositivo electrónico a que se refiere el artículo 18 del Reglamento de la Ley del Registro Público Vehicular y este permita consultar de forma remota y a través de sistemas, los datos del Registro Público Vehicular.
 
-*Adicionado P.O. 8793 de fecha 12-Dic-2026*
-
 ###### Artículo 82-C.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
 La Secretaría de Administración y Finanzas expedirá el Certificado de posesión vehicular, previo pago del derecho correspondiente conforme a los siguientes supuestos:
 
@@ -3652,9 +3652,9 @@ Tratándose de periodo de canje general de placas de circulación, los derechos 
 
 Tratándose de refrendo anual de placa de circulación, los derechos a los que se refieren los artículos 85, fracción IV y 86, fracción IV, de esta Ley deberán pagarse a más tardar el último día del mes de abril de cada año para que se realice el refrendo.
 
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 84.
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Para efectos de la presente sección el vehiculo se clasificará conforme a lo siguiente:
 
@@ -4202,11 +4202,13 @@ e) Baja. 10.00 UMA
 
 II. Por el uso anual del sistema informático para la expedición de permisos para vehículos en traslado. 100.0 UMA
 
-*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ##### SECCIÓN QUINTA · CUMPLIMIENTO DE OBLIGACIONES FISCALES
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+###### Artículo 88.
 
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
@@ -4214,23 +4216,21 @@ II. Por el uso anual del sistema informático para la expedición de permisos pa
 
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
-###### Artículo 88.
-
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con la emisión de la constancia de cumplimiento de obligaciones fiscales, se causarán y pagarán los derechos siguientes:
 
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 I. Por la expedición de la constancia de cumplimiento de obligaciones. 5.00 UMA
 
-*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
-
 ##### SECCIÓN SEXTA · USO DE BIENES DE DOMINIO PÚBLICO
-
-*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
 *Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 88 Bis.
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el uso diario de los bienes de dominio público del Estado, se causarán y pagarán los derechos siguientes:
 
@@ -4348,9 +4348,9 @@ La Secretaría, con motivo de eventos de promoción turística o cultural que em
 
 ##### SECCIÓN SÉPTIMA · REGISTRO DE PROVEEDORES DE BIENES MUEBLES Y SERVICIOS
 
-*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
-
 ###### Artículo 88 Ter.
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco, se causarán y pagarán los derechos siguientes:
 
@@ -4360,21 +4360,21 @@ II. Revalidación por término de vigencia en el Registro de Proveedores de Bien
 
 III. Revalidación por modificación o actualización de datos en el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco. 6.0 UMA
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ##### SECCIÓN OCTAVA · REGISTRO ESTATAL DE GESTORES VEHICULARES
 
 *Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 ###### Artículo 88 Quáter.
 
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
+
 La Secretaría de Administración y Finanzas establecerá el Registro Estatal de Gestores Vehiculares. Las personas que pretendan realizar trámites vehiculares a nombre de terceros, en los términos previstos en el artículo 20, párrafo quinto, del Código Fiscal del Estado de Tabasco, deberán estar inscritas en el Registro.
 
 Para la operación de dicho Registro, la Secretaría de Administración y Finanzas emitirá los Lineamientos del Registro Estatal de Gestores Vehiculares.
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ###### Artículo 88 Quinquies.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 La inscripción al Registro tendrá vigencia sólo durante el ejercicio fiscal en que se tramite, debiendo cumplir con los siguientes requisitos:
 
@@ -4394,9 +4394,9 @@ f) Las demás que establezcan los Lineamientos del Registro Estatal de Gestores 
 
 La permanencia en el registro deberá ser renovada al inicio de cada ejercicio fiscal, debiendo cubrir el pago por concepto de refrendo anual en el Registro Estatal de Gestores Vehiculares, previsto en la fracción III del artículo 88 Nonies.
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ###### Artículo 88 Sexies.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Serán motivo de suspensión en el Registro Estatal de Gestores Vehiculares las siguientes causales:
 
@@ -4408,9 +4408,9 @@ amenazas en las receptorías de rentas o puntos de cobro de la Secretaría de
 
 Administración y Finanzas.
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ###### Artículo 88 Septies.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 El procedimiento para determinar la suspensión estará regulado en los Lineamientos del Registro Estatal de Gestores Vehiculares, en el cual se deberá observar por lo menos, lo siguiente:
 
@@ -4424,15 +4424,15 @@ c) Transcurrido el plazo señalado para desvirtuar los hechos, la persona titula
 
 La suspensión definitiva impedirá formar parte del Registro Estatal de Gestores Vehiculares de forma permanente.
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ###### Artículo 88 Octies.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Las resoluciones que emita la autoridad fiscal derivadas del procedimiento previsto en el artículo anterior tendrán carácter de definitivas, por lo que no podrán ser impugnadas por particulares.
 
-*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 ###### Artículo 88 Nonies.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el Registro Estatal de Gestores Vehiculares, se causarán y pagarán los derechos siguientes:
 
@@ -4442,15 +4442,9 @@ II. Por modificación o actualización de datos. 5.0 UMA
 
 III. Refrendo anual. 5.0 UMA
 
-*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
-
-*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 #### CAPÍTULO QUINTO · SE DEROGA
 
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
-
-*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
@@ -4458,11 +4452,19 @@ III. Refrendo anual. 5.0 UMA
 
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 89.
 
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
 Se deroga.
+
+##### SECCIÓN SEGUNDA · SE DEROGA
 
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
@@ -4470,15 +4472,13 @@ Se deroga.
 
 *Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-##### SECCIÓN SEGUNDA · SE DEROGA
+###### Artículo 90.
 
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 *Derogada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 90.
 
 Se deroga.
 
@@ -4488,11 +4488,13 @@ Se deroga.
 
 Por los servicios prestados por la Secretaría de Educación, sus órganos desconcentrados, así como los organismos descentralizados sectorizados a ésta, se causarán y pagarán los derechos conforme al Anexo Primero de la presente Ley.
 
+#### CAPÍTULO SEXTO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MEDIO AMBIENTE Y DE DESARROLLO SOSTENIBLE Y SU ÓRGANO DESCONCENTRADO
+
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-#### CAPÍTULO SEXTO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MEDIO AMBIENTE Y DE DESARROLLO SOSTENIBLE Y SU ÓRGANO DESCONCENTRADO
+##### SECCIÓN PRIMERA · PROTECCIÓN AMBIENTAL, CAMBIO CLIMÁTICO Y RECURSOS NATURALES
 
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
@@ -4500,15 +4502,13 @@ Por los servicios prestados por la Secretaría de Educación, sus órganos desco
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-##### SECCIÓN PRIMERA · PROTECCIÓN AMBIENTAL, CAMBIO CLIMÁTICO Y RECURSOS NATURALES
+###### Artículo 91-A.
 
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 91-A.
 
 Por los servicios prestados por la Secretaría de Medio Ambiente y Desarrollo Sostenible, se causarán y pagarán los derechos siguientes:
 
@@ -4718,13 +4718,15 @@ d) Plantas medicinales. 0.1704 UMA
 
 Se podrán otorgar descuentos en el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social, o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado.
 
-*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
-
 *Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+##### SECCIÓN SEGUNDA · COMISIÓN ESTATAL FORESTAL
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-##### SECCIÓN SEGUNDA · COMISIÓN ESTATAL FORESTAL
+###### Artículo 91-B.
 
 *Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
@@ -4733,8 +4735,6 @@ Se podrán otorgar descuentos en el pago de los derechos establecidos en el pres
 *Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
-###### Artículo 91-B.
 
 Por los servicios prestados por la Comisión Estatal Forestal en materia de desarrollo forestal, se causarán y pagarán los derechos siguientes:
 
@@ -4790,13 +4790,13 @@ Por los servicios prestados por la Secretaría de Salud, sus órganos desconcent
 
 El paciente cubrirá los derechos a que se refiere esta Ley, de acuerdo al resultado del estudio socioeconómico realizado por el personal autorizado de la Secretaría de Salud, de conformidad con la normatividad aplicable.
 
-*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
-
 #### CAPÍTULO OCTAVO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MOVILIDAD
 
 *Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
 
 ###### Artículo 93.
+
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
 
 Por los servicios prestados por la Secretaría de Movilidad, relacionados con el transporte público, se causarán y pagarán los derechos siguientes:
 
@@ -5094,10 +5094,6 @@ o) Otros. 10.0 UMA
 
 V. Corrección o cancelación de trámite. 5.0 UMA
 
-*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
-
-*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 #### CAPÍTULO NOVENO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE TURISMO Y DESARROLLO ECONÓMICO
 
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
@@ -5105,6 +5101,10 @@ V. Corrección o cancelación de trámite. 5.0 UMA
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 94.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por la Secretaría de Turismo y Desarrollo Económico, se causarán y pagarán los siguientes derechos:
 
@@ -5118,9 +5118,9 @@ I. Por concepto de inscripción o revalidación en el Registro Estatal de Agente
 
 ##### SECCIÓN PRIMERA · ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS
 
-*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
 ###### Artículo 95.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Por los Servicios prestados por la Secretaría de Ordenamiento Territorial y Obras Públicas, se causarán y pagarán los siguientes derechos:
 
@@ -5204,23 +5204,23 @@ d) Superficie de afectación mayor de 100,000 m2. 25,000 UMA
 
 e) Aquellos que al momento de la visita de inspección al sitio hayan iniciado trabajos relacionados com el mismo, prévio a la emisión del Dictamen. 50,000 UMA
 
-*Derogado P.O. 8793 de fecha 12-Dic-2026*
-
 ##### SECCIÓN SEGUNDA · SE DEROGA
 
 *Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
-
 ###### Artículo 96.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 Se deroga.
 
 ##### SECCIÓN TERCERA · COORDINACIÓN ESTATAL PARA LA REGULARIZACIÓN DE LA TENENCIA DE LA TIERRA
 
-*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
-
 ###### Artículo 97.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 Por los servicios prestados por la Coordinación Estatal para la Regularización de la Tenencia de la Tierra, se causará y pagará los derechos siguientes:
 
@@ -5348,9 +5348,11 @@ k) Mayor de 10 hectáreas a 15 hectáreas. 75.0 UMA
 
 l) Mayor a 15 hectáreas a 20 hectáreas. 83.0 UMA
 
+##### SECCIÓN CUARTA · SE DEROGA
+
 *Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-##### SECCIÓN CUARTA · SE DEROGA
+###### Artículo 98.
 
 *Derogado P.O. 8793 de fecha 12-Dic-2026*
 
@@ -5360,13 +5362,7 @@ l) Mayor a 15 hectáreas a 20 hectáreas. 83.0 UMA
 
 *Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-###### Artículo 98.
-
 Se deroga.
-
-*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
-
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 #### CAPÍTULO DÉCIMO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE DESARROLLO AGROPECUARIO Y PESCA
 
@@ -5381,6 +5377,10 @@ Se deroga.
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 98-A.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por la Secretaría de Desarrollo Agropecuario y Pesca, se causarán y pagarán los derechos siguientes:
 
@@ -5780,11 +5780,13 @@ c) Bolsa/costal fino de 5 kg. 0.30 UMA
 
 La Secretaría de Desarrollo Agropecuario y Pesca, podrá otorgar descuentos o, en su caso, reducir el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social que emprenda el Gobierno del Estado
 
+##### SECCIÓN SEGUNDA · SE DEROGA
+
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-##### SECCIÓN SEGUNDA · SE DEROGA
+###### Artículo 98-B.
 
 *Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
@@ -5792,17 +5794,15 @@ La Secretaría de Desarrollo Agropecuario y Pesca, podrá otorgar descuentos o, 
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-###### Artículo 98-B.
-
 Se deroga.
-
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 #### CAPITULO DÉCIMO TER · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE CULTURA
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 98-C.
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por la Secretaría de Cultura, se causarán y pagarán los siguientes derechos:
 
@@ -6426,10 +6426,6 @@ Para el caso en que existan daños, deterioros o detrimentos distintos a los cau
 
 Con motivo de programas de promoción cultural, que emprenda el Gobierno del Estado, la Secretaría podrá exentar o en su caso reducir el pago de los derechos establecidos en el presente numeral.
 
-*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
-
-*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 #### CAPÍTULO DÉCIMO PRIMERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA ANTICORRUPCIÓN Y BUEN GOBIERNO
 
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
@@ -6437,6 +6433,10 @@ Con motivo de programas de promoción cultural, que emprenda el Gobierno del Est
 *Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 99.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por la Secretaría Anticorrupción y Buen Gobierno, se causarán y pagarán los derechos siguientes:
 
@@ -6514,8 +6514,6 @@ a) Expedición. 5.0 UMA
 
 b) Por reimpresión de constancia, siempre que se solicite en el mismo año calendario en la que se haya expedido. 1.50 UMA
 
-*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
-
 #### CAPÍTULO DÉCIMO SEGUNDO · Se deroga
 
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
@@ -6526,9 +6524,9 @@ b) Por reimpresión de constancia, siempre que se solicite en el mismo año cale
 
 ###### Artículo 100.
 
-Se deroga
-
 *Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+Se deroga
 
 ##### SECCIÓN SEGUNDA · Se deroga
 
@@ -6536,9 +6534,9 @@ Se deroga
 
 ###### Artículo 101.
 
-Se deroga
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+Se deroga
 
 #### CAPÍTULO DÉCIMO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
 
@@ -6546,11 +6544,13 @@ Se deroga
 
 ##### SECCIÓN ÚNICA · CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
 
-*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
-
 *Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 102.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 Por los servicios prestados por la Consejería Jurídica del Poder Ejecutivo del Estado, se causará y pagará el derecho siguiente:
 
@@ -6572,15 +6572,15 @@ II. Se deroga.
 
 #### CAPÍTULO DÉCIMO CUARTO · ORGANISMOS DESCENTRALIZADOS
 
-*Reformado P.O. 7753 Spto. C 24-Dic-2016*
-
 ##### SECCIÓN PRIMERA · INSTITUTO DE SEGURIDAD SOCIAL DEL ESTADO DE TABASCO
-
-*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 *Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 103.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Por los servicios prestados por el Instituto de Seguridad Social del Estado de Tabasco, organismo descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
 
@@ -6706,49 +6706,49 @@ XVII. Servicio mensual Centro de Atención Infantil (CAI) lista de reya, contrat
 
 XVIII. Constancia de vigência de derechos (afiliación-no afiliación) 1.022 UMA
 
-*Derogado P.O. 7753 Spto. C 24-Dic-2016*
-
 ###### Artículo 104.
 
-Se deroga.
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga.
 
 ###### Artículo 105.
 
-Se deroga.
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga.
 
 ###### Artículo 106.
 
-Se deroga
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga
 
 ###### Artículo 107.
 
-Se deroga.
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
+
+Se deroga.
 
 ###### Artículo 108.
 
-Se deroga.
-
 *Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
+Se deroga.
+
 ###### Artículo 109.
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 Se deroga.
 
 ##### SECCIÓN SEGUNDA · INSTITUTO DE PROTECCIÓN CIVIL
 
+###### Artículo 110.
+
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 *Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
-
-###### Artículo 110.
 
 Por los servicios prestados por el Instituto de Protección Civil del Estado de Tabasco, se causarán y pagarán los derechos siguientes:
 
@@ -8100,11 +8100,11 @@ c) En zona rural:
 
 ##### SECCIÓN QUINTA · COMISIÓN ESTATAL DE AGUA Y SANEAMIENTO
 
+###### Artículo 113.
+
 *Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 *Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
-###### Artículo 113.
 
 Por los servicios prestados por la Comisión Estatal de Agua y Saneamiento, organismo público descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes abajo descritos.
 
@@ -9130,15 +9130,15 @@ f) Envío de 80 a 100 garrafones de agua purificada de 20 lts (no incluye garraf
 
 g) Envío de 80 a 100 garrafones de agua purificada de 20 lts (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 30 kilómetros a la redonda. 28.60 UMA
 
-*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
-
 ##### SECCIÓN SEXTA · SERVICIO ESTATAL DE ADMINISTRACIÓN DE BIENES ASEGURADOS, ABANDONADOS O DECOMISADOS
-
-*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 *Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 113 Bis.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Por los servicios prestados por el Servicio Estatal de Administración de Bienes Asegurados, Abandonados o Decomisados, organismo descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
 
@@ -9194,9 +9194,9 @@ VII. Por cada kilómetro o fracción siguiente en el servicio de arrastre. 0.28 
 
 Cuando la víctima sea quien solicite la devolución de un bien mueble o inmueble, se cobrará únicamente el servicio de devolución.
 
-*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
-
 ##### SECCIÓN SÉPTIMA · MUSEO INTERACTIVO PAPAGAYO
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 113 Ter.
 
@@ -9322,17 +9322,17 @@ Se otorgará un descuento del 40% a empresas, asociaciones, y demás institucion
 
 En ningún caso los descuentos a que se refiere este artículo podrán ser acumulables, ni darán lugar a devolución, compensación, acreditamiento o saldo a favor de persona alguna
 
+##### SECCIÓN OCTAVA · CENTRO DE INTERPRETACIÓN Y CONVIVENCIA CON LA NATURALEZA “YUMKA´”
+
 *Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-##### SECCIÓN OCTAVA · CENTRO DE INTERPRETACIÓN Y CONVIVENCIA CON LA NATURALEZA “YUMKA´”
+###### Artículo 113 Quater.
 
 *Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 *Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 *Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
-
-###### Artículo 113 Quater.
 
 Por los servicios prestados por el Centro de Interpretación y Convivencia con la Naturaleza “YUMKA’”, organismo público descentralizado sectorizado a la Secretaría de Medio Ambiente y Desarrollo Sostenible, se causarán y pagarán los derechos siguientes:
 
@@ -9460,13 +9460,13 @@ e) Persona adicional. 1.77 UMA
 
 Los beneficios que se otorgan en este artículo no podrán ser acumulables.
 
-*Adicionado P.O. 8793 12-Dic-2026*
-
 ##### SECCIÓN NOVENA · JUNTA ESTATAL DE CAMINOS
 
 *Adicionado P.O. 8793 12-Dic-2026*
 
 ###### Artículo 113 Quinquies.
+
+*Adicionado P.O. 8793 12-Dic-2026*
 
 Por los servicios prestados por la Junta Estatal de Caminos, se causará y pagará el derecho siguiente:
 
@@ -9632,13 +9632,13 @@ En caso de que se requiera pagar peaje por cuotas de carreteras o autopistas, de
 
 Si derivado del flete de la maquinaria solicitada, es necesario emplear maniobras complejas y equipo adicional para su traslado, se aumentará el costo de los servicios establecidos en los incisos a), b), c), d) y e) de la fracción IV del presente artículo en un 10 por ciento.
 
-*Adicionado P.O. 8793 12-Dic-2026*
-
 ##### SECCIÓN DÉCIMA · CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE TABASCO
 
 *Adicionado P.O. 8793 12-Dic-2026*
 
 ###### Artículo 113 Sexies.
+
+*Adicionado P.O. 8793 12-Dic-2026*
 
 Por los servicios prestados por el Centro de Conciliación Laboral del Estado de Tabasco, se causarán y pagarán los siguientes derechos conforme a lo siguiente:
 

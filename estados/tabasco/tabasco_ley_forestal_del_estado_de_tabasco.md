@@ -247,9 +247,9 @@ Además, difundirá las políticas de desarrollo forestal y de apoyos institucio
 
 La Comisión Estatal tendrá a su cargo la ejecución de las atribuciones que la Ley General y la presente Ley y su Reglamento le confieren, así como todas aquellas que sean necesarias para poder cumplir con su objeto.
 
-*Reformada P.O. 8628, “J” de fecha 14-Mayo-2025*
-
 ###### Artículo 12.
+
+*Reformada P.O. 8628, “J” de fecha 14-Mayo-2025*
 
 La Comisión Estatal estará a cargo de una Directora o Director General, quien será designado por la persona Titular del Poder Ejecutivo Estatal, debiendo recaer tal nombramiento preferentemente en un profesionista forestal con experiencia en la materia.
 
@@ -743,9 +743,9 @@ En un plazo de diez días hábiles contados a partir de la solicitud, la Secreta
 
 La función del Consejo es la de fungir como órgano de carácter consultivo y de asesoramiento para las dependencias federales y estatales responsables de la administración del sector forestal, en las materias que le señala la Ley y en las que se les solicite su opinión. Además, tendrá la atribución de fungir como órgano de asesoría, supervisión, vigilancia, evaluación y seguimiento en la aplicación de los criterios e instrumentos de política forestal, previstos en esta Ley y su reglamento, así mismo tendrá la función de órgano de concertación.
 
-*Reformada P.O. 8628, “J” de fecha 14-Mayo-2025*
-
 ###### Artículo 67.
+
+*Reformada P.O. 8628, “J” de fecha 14-Mayo-2025*
 
 El consejo está integrado por una Presidenta o Presidente Propietario y un Suplente, una Secretaria o Secretario Técnico y por una Consejera o Consejero representante de cada uno de los siguientes sectores:
 
@@ -913,11 +913,11 @@ III. Imposición de multa; y
 
 IV. Devolución de los recursos económicos.
 
+###### Artículo 84.
+
 *Reformada P.O. 8628, “J” de fecha 14-Mayo-2025*
 
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
-
-###### Artículo 84.
 
 La imposición de las multas a que se refiere el artículo anterior, la determinará la Comisión Estatal y serán aplicadas por la Secretaría de Administración y Finanzas del Gobierno del Estado, en la forma siguiente:
 

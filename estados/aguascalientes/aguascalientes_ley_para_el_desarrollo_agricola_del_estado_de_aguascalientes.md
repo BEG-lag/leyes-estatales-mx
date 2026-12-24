@@ -528,9 +528,9 @@ h) Las demás disposiciones legales que expida el Congreso del Estado y las disp
 
 La normatividad reglamentaria que al efecto expida el titular del Ejecutivo del Estado, garantizará la protección y la conservación de los productos y subproductos agrícolas, su sanidad, inocuidad, transformación, manejo y movilización en el territorio del Estado, así como las condiciones necesarias para el desarrollo sustentable de la población rural del Estado.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2025*
-
 ###### Artículo 6° Bis.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2025*
 
 Esta ley reconoce los derechos de las mujeres productoras agrícolas, por lo que la Secretaría fomentará su empoderamiento por medio del acceso a capacitación y asesoría, así como a las medidas, programas e instrumentos económicos para el pleno e igualitario ejercicio de sus derechos como productoras rurales. La Secretaría fomentará el desarrollo económico inclusivo y sostenible, que permita a las productoras agrícolas la participación efectiva, así como el acceso, aplicación y seguimiento de políticas y programas de desarrollo previstos en esta Ley.
 
@@ -584,9 +584,9 @@ XVI. Los Inspectores Agrícolas que designe la Secretaría; y
 
 XVII. Los Ayuntamientos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 8º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE NOVIEMBRE DE 2024*
 
 La persona titular del poder ejecutivo tendrá las siguientes facultades en materia agrícola:
 
@@ -772,9 +772,9 @@ II. Apoyar a la Secretaría y al Consejo con la evaluación y el seguimiento de 
 
 III. Las demás que le otorgue la presente Ley, su Reglamento y demás disposiciones relativas y aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2023*
 
 Son facultades de la Secretaría de Desarrollo Económico, Ciencia y Tecnología, en materia agrícola:
 
@@ -1308,31 +1308,31 @@ VI. Diseñar en coordinación con los productores, los esquemas que permitan cap
 
 Para los efectos del presente Capítulo, se tendrá como prioritario el rescate y rehabilitación de la infraestructura ociosa o subutilizada, existente en el Estado.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023*
-
 ##### SECCIÓN CUARTA · De la Agricultura Urbana
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 25 DE DICIEMBRE DE 2023*
 
 ###### Artículo 62 Bis.
 
-El Estado, por conducto de la Secretaría, promoverá la autoproducción alimentaria y al desarrollo de la agricultura, mediante el aprovechamiento y uso de espacios urbanos y periurbanos. Así mismo, fortalecerá la participación familiar y comunitaria, mediante la organización e inclusión social.
-
 *ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
+
+El Estado, por conducto de la Secretaría, promoverá la autoproducción alimentaria y al desarrollo de la agricultura, mediante el aprovechamiento y uso de espacios urbanos y periurbanos. Así mismo, fortalecerá la participación familiar y comunitaria, mediante la organización e inclusión social.
 
 ###### Artículo 62 Ter.
 
-Las personas físicas o morales que decidan participar en la elaboración de proyectos de huertos urbanos y/o similares, deberán cumplir con las indicaciones que la Secretaría establezca en el Reglamento.
-
 *ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
+
+Las personas físicas o morales que decidan participar en la elaboración de proyectos de huertos urbanos y/o similares, deberán cumplir con las indicaciones que la Secretaría establezca en el Reglamento.
 
 ###### Artículo 62 Quater.
 
-La Secretaría podrá convenir con instituciones dedicadas a la investigación y desarrollo científico en el Estado, ya sean de carácter público o privado, las universidades y demás instituciones educativas, con la finalidad de generar programas de formación, capacitación y asistencia técnica en actividades de producción, transformación, almacenamiento y comercialización de productos y subproductos provenientes de la Agricultura Urbana, así como la implementación y desarrollo de techos verdes, huertos urbanos y sistemas de terrazas que permitan la captación y uso de agua de lluvia.
-
 *ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
 
+La Secretaría podrá convenir con instituciones dedicadas a la investigación y desarrollo científico en el Estado, ya sean de carácter público o privado, las universidades y demás instituciones educativas, con la finalidad de generar programas de formación, capacitación y asistencia técnica en actividades de producción, transformación, almacenamiento y comercialización de productos y subproductos provenientes de la Agricultura Urbana, así como la implementación y desarrollo de techos verdes, huertos urbanos y sistemas de terrazas que permitan la captación y uso de agua de lluvia.
+
 ###### Artículo 62 Quinquies.
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2023*
 
 Los productos derivados de los huertos urbanos o demás actividades de agricultura urbana, podrán ser susceptibles de comercialización siempre y cuando cumplan con las disposiciones de sanidad, inocuidad y calidad que establezcan las autoridades competentes.
 
@@ -2042,17 +2042,17 @@ La Secretaría, en situaciones de emergencia o creación y actualización de cen
 
 Las autoridades del Estado podrán celebrar acuerdos o convenios de coordinación con las autoridades municipales o de la Federación, así como convenios de concertación con las personas que desarrollan las actividades productivas reguladas en esta Ley, para conjuntar esfuerzos en la ejecución de programas, acciones y medidas relativas a la movilización y campañas sanitarias en las diversas materias objeto del presente ordenamiento, así como para el uso de tecnologías con dicha finalidad.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
-
 ### TÍTULO SEXTO BIS · DE LA PRODUCCIÓN DEL MEZCAL EN EL ESTADO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 148 Bis.
+
+*ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
 El presente Título tiene por objeto, sin perjuicio de lo previsto en esta Ley, lo siguiente:
 
@@ -2072,9 +2072,9 @@ VII. Incentivar las acciones pertinentes para mejorar la infraestructura y el eq
 
 VIII. Fortalecer esquemas integrales por cadenas de producción.
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2026*
-
 ###### Artículo 148 Ter.
+
+*ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
 Corresponde a las Secretaría de Desarrollo Económico, Ciencia y Tecnología y a la Secretaría Desarrollo Rural y Agroempresarial, en el ámbito de sus respectivas competencias, la observancia y aplicación de las disposiciones previstas en el presente capítulo, quienes tendrán, además, las siguientes atribuciones:
 
@@ -2094,13 +2094,13 @@ VII. Celebrar convenios de concertación y suscripción de acuerdos con instituc
 
 VIII. Implementar acciones para la investigación y transferencia de tecnología en el cuidado del medio ambiente durante los procesos de la cadena productiva del mezcal, en coordinación con las instituciones públicas y privadas.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 4 DE MAYO DE 2026*
-
 #### CAPÍTULO II · DE LAS ACCIONES DE IMPULSO, PROMOCIÓN Y FORTALECIMIENTO
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2026*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 148 Quater.
+
+*ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
 La cadena productiva del mezcal se sustenta en las siguientes acciones:
 
@@ -2118,53 +2118,53 @@ VI. Promover la capacitación y profesionalización como ejes transversales en t
 
 VII. Fortalecer los sistemas de producción y transformación, a fin de que sean económicamente rentables, ambientalmente sustentables y socialmente responsables.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
-
 #### CAPÍTULO III · PROGRAMAS E INCENTIVOS
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 148 Quinquies.
 
-En los municipios con Denominación de Origen Mezcal, la producción se llevará a cabo de acuerdo con la demanda en el corto, mediano y largo plazo.
-
 *ADICIONADO, P.O. 4 DE MAYO DE 2026*
+
+En los municipios con Denominación de Origen Mezcal, la producción se llevará a cabo de acuerdo con la demanda en el corto, mediano y largo plazo.
 
 ###### Artículo 148 Sexies.
 
-En los programas e incentivos para la cadena productiva del mezcal, se observarán los lineamientos que para tal efecto publiquen la Secretaría de Desarrollo Económico, Ciencia y Tecnología y la Secretaría de Desarrollo Rural y Agroempresarial.
+*ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
+En los programas e incentivos para la cadena productiva del mezcal, se observarán los lineamientos que para tal efecto publiquen la Secretaría de Desarrollo Económico, Ciencia y Tecnología y la Secretaría de Desarrollo Rural y Agroempresarial.
 
 #### CAPÍTULO IV · FOMENTO, ASESORÍA Y PROMOCIÓN
 
-*ADICIONADO, P.O. 4 DE MAYO DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 148 Septies.
 
-La Secretaría de Desarrollo Económico, Ciencia y Tecnología, y la Secretaría de Desarrollo Rural y Agroempresarial, en el ámbito de sus respectivas competencias, fomentarán, asesorarán y apoyarán para la certificación de las vinatas y fábricas de mezcal de los municipios protegidos por la Denominación de Origen.
-
 *ADICIONADO, P.O. 4 DE MAYO DE 2026*
+
+La Secretaría de Desarrollo Económico, Ciencia y Tecnología, y la Secretaría de Desarrollo Rural y Agroempresarial, en el ámbito de sus respectivas competencias, fomentarán, asesorarán y apoyarán para la certificación de las vinatas y fábricas de mezcal de los municipios protegidos por la Denominación de Origen.
 
 ###### Artículo 148 Octies.
 
-La Secretaría de Desarrollo Económico, Ciencia y Tecnología deberá crear un padrón de Productores de Mezcal certificados y de productores sin certificación; además, podrá solicitar al organismo certificador o a cualquier autoridad, informe de las acciones y los resultados de las gestiones realizadas por los mezcaleros del Estado.
-
 *ADICIONADO, P.O. 4 DE MAYO DE 2026*
+
+La Secretaría de Desarrollo Económico, Ciencia y Tecnología deberá crear un padrón de Productores de Mezcal certificados y de productores sin certificación; además, podrá solicitar al organismo certificador o a cualquier autoridad, informe de las acciones y los resultados de las gestiones realizadas por los mezcaleros del Estado.
 
 ###### Artículo 148 Nonies.
 
-Los productores de la cadena productiva del mezcal deberán ser considerados como sujetos de fomento y promoción por parte del Gobierno del Estado, para que realicen las actividades económicas y productivas de cada uno de los eslabones que la integran.
-
 *ADICIONADO, P.O. 4 DE MAYO DE 2026*
+
+Los productores de la cadena productiva del mezcal deberán ser considerados como sujetos de fomento y promoción por parte del Gobierno del Estado, para que realicen las actividades económicas y productivas de cada uno de los eslabones que la integran.
 
 ###### Artículo 148 Decies.
 
-El Gobierno del Estado, definirá, el diseño y operación de programas relacionados con la atención de la cadena productiva del mezcal.
-
 *ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
+El Gobierno del Estado, definirá, el diseño y operación de programas relacionados con la atención de la cadena productiva del mezcal.
+
 ###### Artículo 148 Undecies.
+
+*ADICIONADO, P.O. 4 DE MAYO DE 2026*
 
 El Gobierno del Estado en conjunto con la Secretaría de Desarrollo Económico, Ciencia y Tecnología y la Secretaría de Desarrollo Rural y Agroempresarial, serán los responsables de supervisar, evaluar y dar seguimiento a todas las acciones de fomento y promoción de la cadena productiva del mezcal.
 

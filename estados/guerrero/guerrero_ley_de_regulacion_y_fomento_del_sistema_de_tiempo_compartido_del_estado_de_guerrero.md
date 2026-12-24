@@ -19,9 +19,9 @@ numbering_gaps:
 
 #### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. No. 105, DE FECHA MARTES 28 DE DICIEMBRE DE 1993*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. No. 105, DE FECHA MARTES 28 DE DICIEMBRE DE 1993*
 
 El objeto de esta Ley, es la regulación y fomento del sistema de tiempo compartido para la protección de los tiempos compartidarios y la promoción a la inversión privada o social, así como los sistemas de multipropiedad y multivacaciones.
 
@@ -89,9 +89,9 @@ Los derechos de los tiempocompartidarios estarán regulados por esta Ley, el Reg
 
 A falta de disposición expresa en esta Ley, se aplicará supletoriamente, el Código Fiscal del Estado, el Código Civil Estatal y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Guerrero.
 
-*REFORMADO, P.O. 24, DE FECHA VIERNES 25 DEMARZO DE 1994*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 24, DE FECHA VIERNES 25 DEMARZO DE 1994*
 
 No podrá efectuarse cualquier clase de promoción, publicidad, oferta y celebración de promesas o contratos de venta que tengan por objeto la creación o transmisión de derechos de Tiempo Compartido, sin que previamente se haya constituido el Sistema de Tiempo Compartido con sujeción a esta legislación, para tal efecto, la Comisión Técnica de Vigilancia de Tiempo Compartido emitirá su aprobación expidiendo el certificado de operación anual, previo el pago de derechos ante la Secretaría de Finanzas y Administración del Estado de Guerrero.
 
@@ -123,9 +123,9 @@ Para la constitución del Sistema de Tiempo Compartido el propietario de un inmu
 
 Dichos actos jurídicos deberán inscribirse en el Registro Público de la Propiedad quedando afecto el inmueble al cumplimiento del destino de tiempo compartido por el plazo fijado frente a terceros y con preferencia a cualquier otro derecho en los términos de ley.
 
-*ARTÍCULO REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
-
 ###### ARTICULO 14.
+
+*ARTÍCULO REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
 
 Para lo prevenido en el artículo anterior el Notario Público exigirá al declarante que exhiba los siguientes documentos, sin perjuicio de lo que prescriban otras leyes.
 
@@ -151,9 +151,9 @@ X.- En su caso, presentar copias certificadas del poder notarial que lo acredite
 
 XI.- Liquidación y pago por concepto de derechos para el registro de la constitución del inmueble al Sistema de Tiempo Compartido y Multipropiedad ante la Secretaría de Finanzas y Administración del Gobierno del Estado, conforme a las tarifas que establezca la Ley de Ingresos vigente, para tal efecto, deberán presentarse los avalúos bancario, catastral y comercial del inmueble que se pretenda afectar.
 
-*DEROGADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
-
 ###### ARTICULO 14 Bis.
+
+*DEROGADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
 
 Se deroga.
 
@@ -225,15 +225,15 @@ La Comisión Técnica de Vigilancia del Sistema de Tiempo Compartido a que se re
 
 #### CAPITULO CUARTO · DE LA COMISION TECNICA DE VIGILANCIA DEL SISTEMA DE TIEMPO COMPARTIDO
 
-*REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
 
 La regulación, inspección y vigilancia del Sistema de Tiempo Compartido, así como de la actividad de los propietarios, promotores, desarrolladores, prestadores de servicios turísticos y vendedores, queda confiada a la Comisión Técnica de Vigilancia del Sistema de Tiempo Compartido, la que además de las facultades y obligaciones que le atribuye esta Ley y su Reglamento, se sujetará en materia de Tiempo Compartido, y respecto de las personas físicas y morales mencionadas por la Ley de Desarrollo Urbano, a los Reglamentos Municipales y demás disposiciones aplicables sobre la materia.
 
-*REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
-
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
 
 La Comisión Técnica de Vigilancia del Sistema de Tiempo Compartido y Multipropiedad a que se refiere el artículo que antecede, está integrada por el Secretario General de Gobierno, el Secretario de Finanzas y Administración, el Secretario de Planeación, Presupuesto y Desarrollo Urbano y el Secretario de Fomento Turístico, quien la presidirá y por el Presidente Municipal que corresponda y contará con un Secretario Técnico, nombrado por el Presidente de dicha Comisión. El Secretario Técnico a que se refiere el párrafo anterior, recaerá en el Comisionado para la Protección de los Tiempocompartidarios, quien tendrá la personalidad jurídica, para la representación de la Comisión Técnica de Vigilancia del Sistema de Tiempo Compartido, en los términos del Título Noveno, Capítulo I del Código Civil, otorgado por conducto de su Presidente, y llevará los trabajos de carácter permanente de la misma.
 
@@ -635,9 +635,9 @@ Si la ruina o destrucción total del inmueble o desarrollo inmobiliario es por c
 
 Si por culpa o negligencia, no se contrata o no está vigente el seguro de daños por ruina o destrucción del inmueble, será por cuenta del culpable, las devoluciones de los precios en los términos antes señalados y, en su caso, el pago de las indemnizaciones que conforme a este precepto deban pagarse.
 
-*REFORMADA SU DENOMINACION, P.O. No. 105, DE FECHA MARTES 28 DE DICIEMBRE DE 1993*
-
 #### CAPITULO DECIMO SEGUNDO · DE LA MULTIPROPIEDAD Y MULTIVACACIONES
+
+*REFORMADA SU DENOMINACION, P.O. No. 105, DE FECHA MARTES 28 DE DICIEMBRE DE 1993*
 
 ###### ARTICULO 61.
 
@@ -655,9 +655,9 @@ Cada multipropietario puede enajenar o gravar su parte alícuota sin necesidad d
 
 Los derechos de los multipropietarios estarán regulados por esta Ley; por la escritura constitutiva del sistema de multipropiedad; por el reglamento de multipropiedad; por el reglamento de uso, goce y disfrute de las áreas, bienes y servicios comunes, así como por las cláusulas del contrato celebrado.
 
-*DEROGADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
-
 ###### ARTICULO 63 Bis.
+
+*DEROGADO, P.O. No. 24, DE FECHA VIERNES 25 DE MARZO DE 1994*
 
 Se deroga.
 
@@ -669,9 +669,9 @@ Se deroga.
 
 Se equiparan en cuanto a la descripción típica del fraude genérico contemplado en el Código Penal y se sancionará con una pena de uno a nueve años de prisión y multa de hasta quinientas veces el salario mínimo diario vigente a quien realice cualquier clase de promoción o campaña publicitaria, celebre cualquier acto jurídico, oferte la venta o compra u otros actos similares en violación a lo previsto en los Artículos 9, 16 y 21 de la presente Ley, o a quien venda derechos de tiempo compartido por plazos que excedan al de la afectación del inmueble al Sistema de Tiempo Compartido.
 
-*REFORMADO, P.O. No. 23, DE FECHA VIERNES 9 DE MARZO DE 1990*
-
 ###### ARTICULO 65.
+
+*REFORMADO, P.O. No. 23, DE FECHA VIERNES 9 DE MARZO DE 1990*
 
 Se equipara en cuanto a la descripción típica del fraude genérico contemplado en el Código Penal y se sancionará con una pena de uno a nueve años de prisión y multas hasta de quinientas veces el salario mínimo al que teniendo a su cargo la administración o el cuidado de bienes afectos al Sistema de Tiempo Compartido o Multipropiedad, los desvíe causando algún prejuicio en beneficio de sí o de otro.
 

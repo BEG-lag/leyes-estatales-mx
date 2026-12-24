@@ -131,9 +131,9 @@ II. Promover y difundir el uso de la bicicleta como medio de transporte alternat
 
 III. Proveer, en el ámbito de sus atribuciones, las condiciones de seguridad vial para el uso de la bicicleta.
 
-(REF. DEC. 373, P.O. 41, SUPL.1, 30 AGOSTO 2014)
-
 ###### Artículo 10.
+
+(REF. DEC. 373, P.O. 41, SUPL.1, 30 AGOSTO 2014)
 
 Los ayuntamientos deberán incluir la promoción del uso de la bicicleta en sus Planes de Desarrollo Municipal, en términos de lo dispuesto en la presente Ley.
 
@@ -199,9 +199,9 @@ Los ayuntamientos del Estado deberán implementar programas y campañas de difus
 
 La Secretaría de Educación del Gobierno del Estado promoverá de igual manera, entre la comunidad estudiantil de los niveles básico, como una cultura el uso de la bicicleta.
 
-(REF. DEC. 373, P.O. 41, SUP. 1, 30 AGOSTO 2014)
-
 ###### Artículo 17.
+
+(REF. DEC. 373, P.O. 41, SUP. 1, 30 AGOSTO 2014)
 
 A fin de contribuir al uso más seguro de la bicicleta en la entidad, las vialidades que se construyan deberán incluir ciclovías o ciclopistas, las cuales deberán estar articuladas, con la instalación de los señalamientos necesarios e indicar en el pavimento el área de espera para los ciclistas junto a los cruces peatonales.
 

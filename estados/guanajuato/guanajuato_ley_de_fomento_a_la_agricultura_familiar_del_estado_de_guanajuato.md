@@ -145,9 +145,9 @@ X. Ejercer una permanente vigilancia sobre la situación de las mujeres rurales;
 
 XI. Formular un plan para asegurar el avance progresivo de las acciones enunciadas en esta ley, en concordancia con el Programa Estatal para la Igualdad entre Mujeres y Hombres.
 
-*CAPITULO ADICIONADO CON ARTÍCULOS QUE LA INTEGRAN, P.O. 11 DE JULIO DE 2023*
-
 #### Capítulo III · Mujer Rural
+
+*CAPITULO ADICIONADO CON ARTÍCULOS QUE LA INTEGRAN, P.O. 11 DE JULIO DE 2023*
 
 ###### Artículo 6 Bis.
 
@@ -165,9 +165,9 @@ Los programas del sector agroalimentario, empresarial e industrial se integrará
 
 En la elaboración y ejecución de los planes, programas, proyectos y fondos que favorecen la actividad rural en el Estado, las dependencias y entidades responsables deberán ajustar los procedimientos y requisitos en aras de eliminar cualquier obstáculo que impida o limite el acceso de las mujeres rurales a ellos.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
-
 #### Capítulo IV · Atribuciones de las Autoridades
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
 
 ###### Artículo 7.
 
@@ -257,15 +257,15 @@ XIII. Informar, supervisar y evaluar la actividad en su ámbito de competencia r
 
 XIV. La Secretaría promoverá ante las instituciones de educación de tipo superior, investigaciones que beneficien la creación, desarrollo y protección de la agricultura familiar.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2023*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2023*
 
 El Ejecutivo del Estado y los Ayuntamientos en las gestiones, darán prioridad a las mujeres rurales y a las unidades de producción familiar.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2023*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2023*
 
 El Ejecutivo del Estado y los Ayuntamientos, se coordinarán a efecto de desarrollar mecanismos de información social y económica, geográfica y de cartografía, a fin de identificar a las mujeres rurales, los grupos y hogares vulnerables que practiquen la agricultura familiar.
 
@@ -287,9 +287,9 @@ La Secretaría promoverá acciones entre la comunidad educativa para sensibiliza
 
 La Secretaría de Educación de Guanajuato, promoverá que en las instituciones de educación tipo superior se implementen programas educativos y de especialización en agricultura familiar.
 
-*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 La Secretaría de Educación de Guanajuato, en coordinación con las dependencias y entidades competentes de la administración pública estatal, así como con centros de investigación, instituciones académicas y organizaciones del sector rural, promoverá e implementará programas complementarios de educación agrícola sostenible en escuelas ubicadas en localidades rurales, con el objeto de fortalecer las capacidades productivas, ambientales y sociales de las comunidades rurales.
 
@@ -305,9 +305,9 @@ IV. La transmisión de conocimientos tradicionales y saberes comunitarios vincul
 
 V. Asimismo, deberá procurar que los programas a que se refiere el presente artículo incorporen contenidos pertinentes al contexto territorial, cultural y productivo de cada región, así como criterios de inclusión, igualdad sustantiva y enfoque intergeneracional.
 
-*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
-
 ###### Artículo 13 Ter.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DEL 2026*
 
 La Secretaría en coordinación con las autoridades educativas promoverá la creación, operación y fortalecimiento de centros de innovación para la agricultura familiar, destinados al desarrollo, validación, adaptación y difusión de tecnologías apropiadas para pequeños productores.
 
@@ -331,9 +331,9 @@ Las estrategias y programas que promueva la Secretaría deberán formularse con 
 
 Los representantes gubernamentales deberán ser funcionarios con cargo de subsecretario o superior, con el objeto de asegurar que el desarrollo y fomento de la agricultura familiar reciba la prioridad adecuada. El reglamento regulará la participación de los representantes no gubernamentales.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
-
 #### Capítulo V · Consejo Ciudadano de Fomento
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
 
 a la Agricultura Familiar
 
@@ -349,9 +349,9 @@ Las mujeres rurales tendrán una participación equitativa en el Consejo.
 
 Para poder establecer un seguimiento y evaluación de las acciones de la presente ley, el Consejo podrá emitir recomendaciones para mejora continua.
 
-*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
-
 #### Capítulo VI · Registro
+
+*CAPITULO RECORRIDO EN SU ORDEN, P.O. 11 DE JULIO DE 2023*
 
 ###### Artículo 17.
 
@@ -369,15 +369,15 @@ Los sujetos de esta Ley podrán solicitar su registro ante la Secretaría, acred
 
 La información del registro será considerada atendiendo a lo establecido en la Ley de Transparencia y Acceso a la Información Pública para el Estado de Guanajuato.
 
-*ADICIONADO, P.O. 11 DE JULIO DE 2023*
-
 ###### Artículo 21.
+
+*ADICIONADO, P.O. 11 DE JULIO DE 2023*
 
 La Secretaría deberá contar en sus registros de agricultura familiar con datos estadísticos e indicadores sobre la condición de las mujeres rurales en el Estado, incorporando un desagregado por sexo de información de la actividad agropecuaria, forestal, agroindustrial y de servicios.
 
-*ADICIONADO, P.O. 11 DE JULIO DE 2023*
-
 ###### Artículo 22.
+
+*ADICIONADO, P.O. 11 DE JULIO DE 2023*
 
 Los sistemas de planificación, seguimiento y evaluación de las dependencias del Estado con incidencia en el sector rural deberán incorporar indicadores de género.
 

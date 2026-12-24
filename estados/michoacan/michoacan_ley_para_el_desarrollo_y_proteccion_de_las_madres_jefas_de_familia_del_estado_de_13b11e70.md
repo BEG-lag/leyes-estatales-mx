@@ -36,9 +36,9 @@ IV. Secretaría: La Secretaría de la Mujer en el Estado; y,
 
 V. Sistema: Es el Sistema Estatal de Desarrollo y Protección de las Madres Jefas de Familia, conformado por la Secretaría de la Mujer en coordinación con las distintas dependencias y entidades de la Administración Pública Estatal.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 3°.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Para los efectos de esta Ley, se consideran madres jefas de familia, las mujeres que tengan a su cargo hijos menores de edad, sean las únicas proveedoras del sustento familiar, no sean beneficiarias de otros apoyos, no perciban ingresos o percibiéndolos, comprobables o no, no sean mayores a dos veces el valor diario de la Unidad de Medida y Actualización.
 

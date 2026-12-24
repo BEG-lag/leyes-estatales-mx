@@ -28,17 +28,17 @@ En el Estado de Nayarit, toda persona tiene derecho a recibir educación de exce
 
 El Estado garantizará el derecho a la educación conforme al artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales de los que el Estado Mexicano sea parte, la Constitución Política del Estado Libre y Soberano de Nayarit, y la Ley General de Educación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTICULO 2o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
 
 La educación, basada en el respeto a los derechos humanos, es un medio para adquirir, actualizar, transmitir, completar y ampliar los conocimientos, cultura, capacidades, habilidades y aptitudes que permiten al individuo alcanzar su desarrollo personal y profesional, como consecuencia de ello, contribuir a su bienestar, a la transformación y al mejoramiento de la sociedad de la que forma parte.
 
 La educación que imparta el Estado, los Municipios, los Organismos Descentralizados y los Particulares con autorización y reconocimiento de validez oficial, será regulada por esta ley, y se ajustará a los principios y disposiciones que se establecen en el artículo 3o. de la Constitución Federal, la Ley General, la Ley de las Maestras y los Maestros, la Ley de Mejora Continua de la Educación, la Constitución Local, y a las disposiciones legales que de ellas emanen.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026*
-
 ###### ARTICULO 2o A.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
 La educación que imparta el Estado, sus organismos descentralizados y los particulares con autorización o con reconocimiento de validez oficial de estudios, se basará en los resultados del progreso científico; luchará contra la ignorancia, sus causas y efectos, las servidumbres, los fanatismos, los prejuicios, la formación de estereotipos, la discriminación y las violencias, especialmente las que se ejercen contra las niñas, niños, adolescentes y las mujeres, de conformidad con los deberes reforzados de protección de estos sectores poblacionales, así como personas con discapacidad o en situación de vulnerabilidad social, debiendo implementar políticas públicas orientadas a garantizar la transversalidad de estos criterios en los tres órdenes de gobierno.
 
@@ -74,9 +74,9 @@ X. Será de excelencia, orientada al mejoramiento permanente de los procesos for
 
 XI.- Será con perspectiva de género, consistente en la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación y las violencias, especialmente las que se ejercen contra las niñas, niños, adolescentes y las mujeres, la desigualdad y la exclusión de las mujeres, que se pretenden justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad sustantiva entre mujeres y hombres, a través de la incorporación de la perspectiva de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTICULO 3o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
 
 Toda persona gozará del derecho fundamental de recibir educación de excelencia, con solo satisfacer los requisitos que establezcan las instituciones a que se desea ingresar con base a las disposiciones aplicables; la educación es un proceso permanente para crear, acrecentar y transmitir conocimientos, capacidades, habilidades y aptitudes para contribuir al desarrollo integral del individuo y garantizar el mejoramiento de las condiciones generales de la sociedad, a partir del respeto a los derechos humanos.
 
@@ -86,9 +86,9 @@ El proceso educativo deberá asegurar en el educando su sentido de responsabilid
 
 En caso de emergencia sanitaria, caso fortuito o fuerza mayor que impida la asistencia presencial a clases, la autoridad educativa podrá en su ámbito de competencias, implementar acciones a fin de que las clases no se vean interrumpidas, empleando los recursos y medios tecnológicos, velando por la integridad de los alumnos, docentes y el personal que labora en los planteles educativos de la entidad.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 4o.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 El Estado impartirá Educación Inicial, Preescolar, Primaria, Secundaria, Especial, Normal, Media Superior y Superior, así como Indígena, Educación Física, Artística, Extraescolar y Multigrado, y es obligación de las madres y padres o tutores hacer que sus hijas, hijos o pupilos menores de dieciocho años, cursen la educación obligatoria, así como participar en su proceso educativo, al revisar su progreso y desempeño, velando siempre por su bienestar y desarrollo.
 
@@ -96,9 +96,9 @@ Estos servicios educativos se prestarán en el marco del federalismo y la concur
 
 Además de impartir la educación preescolar, la primaria, la secundaria y la media superior, el Estado promoverá y atenderá directamente, mediante sus organismos descentralizados, a través de apoyos financieros, o bien, por cualquier otro medio, todos los tipos y modalidades educativos, incluida la educación inicial, especial y superior, necesarios para el desarrollo de la Nación; apoyará la investigación científica y tecnológica, y alentará el fortalecimiento y la difusión de la cultura nacional y universal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTICULO 5o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
 
 La educación Inicial, Preescolar, Primaria, Secundaria, Media Superior y Superior que imparta el Estado y los Municipios, además de obligatoria y con pleno respeto a los derechos humanos, será:
 
@@ -136,9 +136,9 @@ c) Las donaciones o aportaciones voluntarias destinadas a dicha educación en ni
 
 V. Laica, al mantenerse por completo ajena a cualquier doctrina religiosa.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2014*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2014*
 
 La educación que imparta el Estado, los municipios, los organismos descentralizados y los particulares con autorización o reconocimiento de validez oficial de estudios, tendrá las siguientes finalidades:
 
@@ -264,9 +264,9 @@ Las instituciones del Sistema Educativo Estatal impartirán educación de manera
 
 Para los efectos de esta Ley y las demás disposiciones que regulan al Sistema Educativo Nacional, se entenderán como sinónimos los conceptos de Educador, Docente, Profesor y Maestro.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La aplicación y la vigilancia del cumplimiento de esta Ley corresponden a las autoridades educativas del Estado, y de los municipios.
 
@@ -298,15 +298,15 @@ XII.- Secretaría, a la Secretaría de Educación en el Estado.
 
 #### CAPÍTULO II · DEBERES Y ATRIBUCIONES DEL ESTADO
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026.*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026.*
 
 La autoridad educativa estatal ejercerá las facultades que en materia educativa le confiere la Constitución Federal, la Constitución Local, la Ley Orgánica, la Ley General, la Ley de las Maestras y los Maestros, la Ley de Mejora Continua de la Educación, la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, Ley General para la Igualdad Sustantiva entre Mujeres y Hombres, y sus correlativas en el Estado, así como las derivadas de la presente Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 9o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Son deberes y atribuciones de la autoridad educativa estatal:
 
@@ -566,9 +566,9 @@ XLVII.- Suscribir convenios de colaboración con el Consejo de Ciencia y Tecnolo
 
 XLVIII. - Las demás que fijen las leyes o normas aplicables en la materia.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 9o A.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Corresponden a las autoridades educativas del Estado, en el ámbito de la educación básica, las siguientes atribuciones:
 
@@ -614,9 +614,9 @@ XVI.- Impulsar capacitaciones, talleres, foros y demás actividades de formació
 
 XVII.- Las demás que le correspondan conforme a esta Ley y otras disposiciones aplicables.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 9o B.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Corresponden a las autoridades de educación media superior y a los organismos descentralizados, respecto de los servicios educativos a su cargo, las siguientes atribuciones:
 
@@ -650,9 +650,9 @@ XIII.- Las demás que le correspondan conforme a esta Ley y otras disposiciones 
 
 Corresponde al Estado autorizar el establecimiento de las Instituciones Educativas cuya matriz se encuentre fuera de la Entidad, para ejercer educativamente en Nayarit
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Las autoridades escolares, previa autorización de la autoridad educativa estatal y de conformidad con los lineamientos que expida la autoridad educativa federal, podrá ajustar el Calendario Escolar fijado por ésta, atendiendo a las condiciones propias de la Entidad Federativa. Las maestras y maestros serán debidamente remunerados si la modificación implica más días de trabajo que los establecidos en el Calendario Escolar.
 
@@ -660,9 +660,9 @@ Las autoridades escolares, previa autorización de la autoridad educativa estata
 
 Corresponde al Estado establecer las Normas y Procedimientos para evaluar los estudios realizados en la modalidad extraescolar, así como determinar su equivalencia con los estudios escolarizados dentro del Sistema Educativo Estatal.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los estudios realizados en otras entidades del País o en el Extranjero que sean compatibles con los Planes y Programas de Estudios vigentes en el Estado, deberán ser revalidados por la Secretaría de Educación para su reconocimiento y validez oficial.
 
@@ -670,23 +670,23 @@ Los estudios realizados en otras entidades del País o en el Extranjero que sean
 
 Los certificados y diplomas que extiendan las Autoridades de los Planteles Educativos, para que tengan validez oficial, deberán contar con la autorización de las Autoridades Educativas correspondientes en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 El personal de supervisión, directivo o docente que requiera el Sistema Educativo Estatal será nombrado por la autoridad educativa correspondiente, ajustándose a lo dispuesto por la Ley de las Maestras y los Maestros y a la Ley de Mejora Continua de la Educación.
 
 Para la actualización y formulación de los planes y programas de estudio para la educación normal y demás de formación de maestras y maestros de educación básica, la Secretaría también deberá mantenerlos acordes al marco general de una educación de calidad contemplado en el Sistema para la Carrera de las Maestras y los Maestros.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 El Ejecutivo del Estado promoverá la coordinación de todas las entidades que integran el Sistema Educativo Estatal, para la elaboración, aplicación, seguimiento y evaluación del Programa de Gobierno y el Programa Sectorial de Educación, acorde con el Plan Nacional y el Gran Plan Estatal de Desarrollo.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2014*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2014*
 
 Los municipios a través de sus ayuntamientos participarán, de acuerdo a sus posibilidades financieras, en la construcción, mantenimiento y equipamiento de los espacios educativos dentro de su respectiva jurisdicción territorial, además:
 
@@ -764,21 +764,21 @@ Las modalidades educativas son: la escolar y la extraescolar.
 
 Se consideran escolarizados los estudios que se impartan de manera sistemática en los centros educativos. Además de esta modalidad, habrá la extraescolar que no requiere los elementos sistemáticos de la anterior, pero que pueden ser evaluados por las Autoridades Educativas.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La Educación Inicial es un derecho de la niñez; es responsabilidad del Estado concientizar sobre su importancia y garantizarla, favorecerá el desarrollo de las capacidades físicas, cognoscitivas, afectivas y sociales del infante, y atenderá a niñas y niños menores de cuatro años de edad en Centros de Atención Infantil. Esta Educación también comprende las guarderías y la orientación a madres y padres de familia o tutores para la educación de sus hijas, hijos o pupilos.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La Educación Preescolar es obligatoria, promoverá el desarrollo de la personalidad de niñas y niños, de su inteligencia, de su voluntad, su carácter y sus capacidades físicas, afectivas, estéticas y sociales.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La Educación Primaria escolarizada es obligatoria para quienes han cumplido seis años de edad al 31 de diciembre del inicio del ciclo escolar, tenderá a propiciar en los alumnos los conocimientos fundamentales para desarrollar sus habilidades, hábitos, actitudes y el aprovechamiento racional de los medios que le proporcione la naturaleza.
 
@@ -812,9 +812,9 @@ El Estado organizará servicios permanentes de promoción y asesoría de educaci
 
 Quienes participen voluntariamente brindando asesoría en tareas relativas a esta educación tendrán derecho, en su caso, a que se les acredite como servicio social.
 
-*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 15 DE SEPTIEMBRE DE 2025*
 
 La Educación Especial tendrá como finalidad brindar apoyo psicopedagógico a personas con discapacidad temporal o permanente, así como a aquellas con capacidades y aptitudes sobresalientes.
 
@@ -830,9 +830,9 @@ Procurará atender a los educandos de manera adecuada a sus propias condiciones,
 
 Esta educación incluye orientación a las madres y padres o tutores, así como a las maestras y maestros y personal de escuelas de educación básica regular que atiendan alumnos con necesidades especiales de educación.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 En el Estado de Nayarit se procurara la educación indígena, así como el ejercicio de los derechos educativos, culturales, lingüísticos y el sentido de comunidad de los pueblos indígenas, migrantes y jornaleros agrícolas; contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas estatales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas respetando su autodeterminación en los términos del artículo 2o. de la Constitución Federal.
 
@@ -842,9 +842,9 @@ La educación en sus distintos tipos, niveles, modalidades y opciones educativas
 
 El Sistema Educativo Estatal contempla a la Educación Extraescolar, como una alternativa para la atención a la población mayor de quince años que no tuvo la oportunidad de recibir los servicios educativos y comprende los servicios de alfabetización, educación básica, media superior y superior, la capacitación para el trabajo y la extensión cultural.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2012*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2012*
 
 La Educación Media Superior es obligatoria y comprenderá el nivel de Bachillerato, medio Profesional y los demás niveles educativos que por su contenido programático sean equivalentes.
 
@@ -874,9 +874,9 @@ La Educación Superior tendrá como antecedentes el Bachillerato.
 
 La Educación Superior es aquella que imparten las Universidades, Tecnológicos, Institutos de Enseñanza Superior y las Normales que cuenten con la autorización o reconocimiento de validez oficial de estudios realizados en dichos Centros.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La autorización para la creación de Instituciones de Educación Media Profesional y Superior, será otorgada después de un minucioso estudio de los Planes y Programas y demás disposiciones legales, por la Autoridad Educativa competente y mediante decreto del titular del Poder Ejecutivo del Estado.
 
@@ -886,25 +886,25 @@ Las escuelas normales tienen por objeto la formación de docentes de nivel acad�
 
 #### CAPITULO IV · ASPECTOS SUSTANTIVOS DEL PROCESO EDUCATIVO
 
-*ADICIONADA, P.O. 27 DE JULIO DE 2011*
-
 ##### SECCIÓN I · De la Planeación
+
+*ADICIONADA, P.O. 27 DE JULIO DE 2011*
 
 ###### ARTICULO 38.
 
 El proceso educativo considerará como elementos básicos para su desarrollo, la planeación, la organización, la operación, la supervisión, la investigación educativa, y la evaluación y se garantizará que cada uno de ellos se realice con mayor eficiencia y calidad
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los planes y programas correspondientes a la Educación y los destinados a la formación de docentes, se sujetarán a las disposiciones del Artículo 3º de la Constitución Federal, de la Constitución Local, de la Ley General, de la Ley de las Maestras y los Maestros, de la Ley de Mejora Continua de la Educación, de la presente Ley y de los Reglamentos que de ellas se deriven.
 
 Por lo que respecta a Educación Básica y Normal, y demás para la formación de Maestras y Maestros para la Educación Básica, será la autoridad educativa federal la que los determine.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 40.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Es competencia de la autoridad educativa estatal, proponer a la autoridad educativa federal, actualizaciones y modificaciones de los planes y programas de estudio para el Estado de Nayarit, para atender el carácter regional, local, contextual y situacional del proceso de enseñanza aprendizaje, así como otros aspectos que se estimen pertinentes para el fortalecimiento de la educación en la entidad.
 
@@ -912,9 +912,9 @@ Es competencia de la autoridad educativa estatal, proponer a la autoridad educat
 
 Los Planes y Contenidos Programáticos, a partir de la Educación Secundaria, hasta la de tipo medio Superior y Superior, deberán incluir, además de los aspectos formativos e informativos, el desarrollo de habilidades que permitan al estudiante incorporarse al aparato productivo, aún sin haber concluido los estudios respectivos.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La tecnología educativa aplicada al Sistema Educativo Estatal, se deberá caracterizar por ser innovadora y por buscar soluciones a los problemas educativos de acuerdo a las características de los educandos, así como el desarrollo tecnológico y la innovación, asociados a la actualización, a la excelencia educativa y a la expansión de las fronteras del conocimiento se apoyará en las nuevas tecnologías de la información, comunicación, conocimiento y aprendizaje digital, mediante el uso de plataformas de acceso abierto.
 
@@ -922,15 +922,15 @@ La tecnología educativa aplicada al Sistema Educativo Estatal, se deberá carac
 
 Cuando por desastres naturales o contingencias sanitarias no sea posible asistir de manera ordinaria a los planteles educativos; se promoverá el uso de las tecnologías de la información y la comunicación, así como de los medios digitales, como una alternativa para garantizar el acceso a la educación y cumplir con los planes y programas educativos.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 43.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2008*
 
 Se buscará el mejoramiento de la educación en el Estado, mediante el perfeccionamiento del proceso educativo, la optimización de los recursos didácticos y la planeación, construcción, equipamiento, mantenimiento, rehabilitación, reforzamiento, reconstrucción y habilitación de inmuebles e instalaciones destinados al servicio del sistema educativo estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 43 A.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La planeación del sistema estatal de educación se dirigirá a proporcionar un servicio educativo eficiente, equitativo y de excelencia teniendo como finalidad:
 
@@ -944,9 +944,9 @@ III.- Promover la excelencia de la educación en todos sus niveles, apoyar la fo
 
 IV.- Estimular y promover el eficaz desempeño del personal especializado, de apoyo y de asistencia a la educación.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 43 B.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 En la elaboración de la planeación educativa estatal, se deberá considerar como elementos fundamentales, enunciativamente los siguientes:
 
@@ -970,61 +970,61 @@ f).- La participación directa de los diversos sectores sociales involucrados en
 
 g).- Mecanismos para la paz y las no violencias.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 43 C.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 El titular del Poder Ejecutivo Estatal contará con un Consejo Consultivo para la planeación del Sistema Educativo Estatal, cuya integración y atribuciones estarán contenidas en el Reglamento de la presente Ley.
 
-*ADICIONADA, P.O. 10 DE MARZO DE 2014*
-
 ##### SECCION II · Del Ingreso, Promoción, Reconocimiento y Permanencia
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+*ADICIONADA, P.O. 10 DE MARZO DE 2014*
 
 ###### Artículo 43 D.
 
-En la educación básica y media superior el ingreso, la promoción, y el reconocimiento de docentes y de personal con funciones de dirección y de supervisión, en las instituciones educativas dependientes del Estado y sus organismos descentralizados, así como de los ayuntamientos se sujetarán a lo dispuesto por la Ley de las Maestras y los Maestros, la Ley General, la Ley de Mejora Continua de la Educación, y el presente ordenamiento.
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
-(SE RECORRE SU NUMERACIÓN [ANTES SECCIÓN II], P.O. 10 DE MARZO DE 2014)
+En la educación básica y media superior el ingreso, la promoción, y el reconocimiento de docentes y de personal con funciones de dirección y de supervisión, en las instituciones educativas dependientes del Estado y sus organismos descentralizados, así como de los ayuntamientos se sujetarán a lo dispuesto por la Ley de las Maestras y los Maestros, la Ley General, la Ley de Mejora Continua de la Educación, y el presente ordenamiento.
 
 ##### SECCIÓN III · De la Evaluación Educativa
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+(SE RECORRE SU NUMERACIÓN [ANTES SECCIÓN II], P.O. 10 DE MARZO DE 2014)
 
 ###### ARTICULO 44.
 
-El personal que ejerza funciones docentes, directivas o de supervisión, tendrá derecho a acceder al Sistema Integral de Formación, Capacitación y Actualización.
-
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+
+El personal que ejerza funciones docentes, directivas o de supervisión, tendrá derecho a acceder al Sistema Integral de Formación, Capacitación y Actualización.
 
 ###### ARTICULO 45.
 
-El Sistema Integral de Formación, Capacitación y Actualización, será retroalimentado por evaluaciones diagnósticas, las cuales tendrán como objetivo fortalecer las capacidades, conocimientos, aptitudes, habilidades, destrezas y actitudes del personal que ejerza la función docente, directiva o de supervisión, para contribuir al logro de aprendizaje y desarrollo integral del educando, así como cumplir los objetivos y propósitos del Sistema Educativo Nacional y proporcionar elementos que promuevan el desarrollo humano y profesional de las maestras y los maestros.
-
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+
+El Sistema Integral de Formación, Capacitación y Actualización, será retroalimentado por evaluaciones diagnósticas, las cuales tendrán como objetivo fortalecer las capacidades, conocimientos, aptitudes, habilidades, destrezas y actitudes del personal que ejerza la función docente, directiva o de supervisión, para contribuir al logro de aprendizaje y desarrollo integral del educando, así como cumplir los objetivos y propósitos del Sistema Educativo Nacional y proporcionar elementos que promuevan el desarrollo humano y profesional de las maestras y los maestros.
 
 ###### ARTÍCULO 45 A.
 
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+
 La evaluación diagnóstica será un proceso para apreciar las capacidades, conocimientos, aptitudes, habilidades, destrezas y actitudes del personal que ejerza la función docente, directiva o de supervisión, para detectar las fortalezas e identificar sus áreas de oportunidad, las cuales serán atendidas a través del Sistema Integral de Formación, Capacitación y Actualización. La evaluación diagnóstica será formativa e integral y atenderá a los contextos locales y regionales de la prestación de los servicios educativos.
+
+###### ARTÍCULO 45 B.
 
 *REFORMADO, P.O. 10 DE MARZO DE 2014*
 
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
-###### ARTÍCULO 45 B.
-
 Con la finalidad de que el personal docente, técnico docente, asesor técnico pedagógico, con funciones de dirección y de supervisión, en la educación básica y media superior que imparta el Estado, reciba formación, capacitación y actualización profesional, la cual tendrá valor curricular, será objeto de una evaluación diagnóstica, a través de la cual se detectarán sus fortalezas y áreas de oportunidad.
-
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 ###### ARTICULO 46.
 
-Los resultados de la evaluación diagnóstica en ningún caso tendrán efecto sobre la permanencia en la plaza de las maestras y los maestros.
-
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
+Los resultados de la evaluación diagnóstica en ningún caso tendrán efecto sobre la permanencia en la plaza de las maestras y los maestros.
+
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La evaluación de los educandos será integral y comprenderá la valoración de los conocimientos, las habilidades, las destrezas y, en general, el logro de los propósitos establecidos en los planes y programas de estudio.
 
@@ -1034,29 +1034,29 @@ Las instituciones deberán informar periódicamente a los educandos y a las madr
 
 ##### SECCIÓN IV · De la Investigación Educativa
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 El Sistema Educativo Estatal impulsará y apoyará la difusión e investigación científica, humanística y tecnológica que contribuya a la formación de investigadores y profesionistas altamente calificados como fundamento de la modernización y desarrollo de la Entidad.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 48 A.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 La autoridad educativa estatal buscará los mecanismos necesarios a fin de incorporar a personal capacitado en la investigación educativa, estableciendo convenios y relaciones de colaboración en caso de ser necesarios, con organismos, dependencias, institutos educativos de nivel superior, tanto nacionales como internacionales, o asociaciones civiles, con el propósito de realizar trabajos y propuestas tendientes al mejoramiento de la calidad de la educación en la entidad.
 
-*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 48 B.
+
+*ADICIONADO, P.O. 17 DE DICIEMBRE DE 2025*
 
 El Sistema Educativo Estatal en colaboración con el Consejo de Ciencia y Tecnología del Estado de Nayarit, impulsarán la investigación tecnológica y de innovación, vinculada a desarrollar herramientas tecnológicas que apoyen la alfabetización inicial.
 
 #### CAPITULO V · DE LA PARTICIPACION DE LA SOCIEDAD EN LA EDUCACION
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Son derechos de las madres y padres de familia o tutores:
 
@@ -1108,9 +1108,9 @@ XII.- Conocer el presupuesto asignado a cada escuela, así como su aplicación y
 
 XIII.- Presentar quejas ante las autoridades correspondientes, sobre el desempeño de docentes, directores, supervisores, asesores técnicos pedagógicos de sus hijas, hijos o pupilos menores de dieciocho años, y sobre las condiciones de la escuela a la que asisten, así como promover prácticas cooperativas de ahorro, producción y consumo, de acuerdo a lo establecido en la ley de la materia y reglamentos o lineamientos oficiales.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 50.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Son obligaciones de las madres y padres de familia o tutores:
 
@@ -1140,9 +1140,9 @@ IX.- Coadyuvar con las instituciones educativas en la implementación de medidas
 
 En caso de incumplimiento de alguna de las obligaciones a las que se refiere este artículo por parte de madres y padres de familia o tutores, las autoridades educativas podrán dar aviso a las instancias encargadas de la protección de los derechos de niñas, niños y adolescentes para los efectos correspondientes en términos de la legislación aplicable.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 51.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Las Asociaciones de Madres y Padres de Familia no tendrán injerencia en los aspectos técnico-pedagógicos y laborales de las escuelas, y tendrán por objeto:
 
@@ -1166,15 +1166,15 @@ IX.- Alentar el interés familiar y comunitario para el desempeño del educando,
 
 X.- Proponer las medidas que estimen conducentes para alcanzar los objetivos señalados en las fracciones anteriores.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 52.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La organización y funcionamiento de las Asociaciones de Madres y Padres de Familia, en lo concerniente a sus relaciones con las autoridades de los establecimientos escolares, se sujetarán a las disposiciones que emita la autoridad educativa estatal.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 53.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La autoridad educativa estatal podrá promover, de conformidad con los lineamientos que establezca la autoridad educativa federal, la participación de la sociedad en actividades que tengan por objeto garantizar el derecho a la educación.
 
@@ -1204,9 +1204,9 @@ IV.- DEROGADA, P.O. 5 DE NOVIEMBRE DE 2020
 
 #### CAPITULO VI · DE LA EDUCACION QUE IMPARTAN LOS PARTICULARES
 
-*REFORMADA, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 54.
+
+*REFORMADA, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los particulares podrán impartir educación considerada como servicio público en todos sus tipos, niveles y modalidades, previa autorización y reconocimiento de validez oficial de estudios específicos que otorgue la autoridad educativa estatal, en los términos dispuestos por el artículo 3o. de la Constitución Federal, la Ley General, esta Ley y demás disposiciones jurídicas aplicables.
 
@@ -1236,9 +1236,9 @@ II.- Con instalaciones que satisfagan las condiciones higiénicas, de seguridad,
 
 III.- Con planes y programas de estudio que autoricen las Autoridades Educativas del Estado.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 56.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los particulares que impartan educación en el estado con autorización o reconocimiento de validez oficial de estudios deberán:
 
@@ -1270,25 +1270,25 @@ X.- Colaborar con las autoridades educativas en la implementación de acciones p
 
 XI.- Las demás que le señalen las leyes y normatividad aplicable a la materia.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 57.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los Particulares que impartan educación con autorización y reconocimiento de validez oficial de estudios, deberán incluir en la documentación que expidan y en la publicidad que hagan, una leyenda que indique su calidad de incorporados, el número y fecha del acuerdo respectivo, modalidad en que se imparte, domicilio para el cual se otorgó, así como la autoridad que lo emitió.
 
 Las autoridades educativas deberán entregar a las escuelas particulares un reporte de los resultados que hayan obtenido sus docentes y alumnos en las evaluaciones correspondientes.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 58.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Las autoridades educativas publicarán, en el Periódico Oficial, Órgano del Gobierno del Estado, y en sus portales electrónicos, una relación de las instituciones a las que hayan concedido autorización o reconocimiento de validez oficial de estudios, así como de aquellas a las que hayan autorizado para revalidar o equiparar estudios. Asimismo, publicarán, oportunamente y en cada caso, la inclusión o la supresión en dicha lista de las instituciones a las que se les otorguen, revoquen o retiren las autorizaciones o reconocimientos respectivos, así como aquellas que sean clausuradas.
 
 De igual manera indicarán en dicha publicación, los resultados una vez que apliquen las evaluaciones que, dentro del ámbito de sus atribuciones y de conformidad con lo dispuesto por esta Ley y demás disposiciones aplicables, les correspondan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La autoridad educativa estatal, podrá retirar el reconocimiento de validez de los estudios realizados en planteles particulares cuando compruebe la existencia de faltas graves consideradas en la presente Ley.
 
@@ -1316,9 +1316,9 @@ De la información contenida en el acta correspondiente así como la documentaci
 
 Las autoridades educativas emitirán la normativa correspondiente para realizar las tareas de inspección y vigilancia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Cuando se revoque la autorización para impartir educación a una Institución, se hará del conocimiento público a través del Periódico Oficial, Órgano del Gobierno del Estado.
 
@@ -1326,13 +1326,13 @@ Cuando se revoque la autorización para impartir educación a una Institución, 
 
 Los particulares que presten servicios por los que se impartan estudios sin reconocimiento de validez oficial, deberán mencionarlo en su correspondiente documentación y publicidad.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE NOVIEMBRE DE 2020*
-
 #### CAPITULO VII · DE LOS PLANTELES EDUCATIVOS
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE NOVIEMBRE DE 2020*
 
 ###### Artículo 60 A.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los planteles educativos constituyen un espacio fundamental para el proceso de enseñanza aprendizaje, donde se presta el servicio público de educación por parte de las autoridades educativas o por los particulares con autorización o reconocimiento de validez oficial de estudios.
 
@@ -1340,25 +1340,25 @@ Con el acuerdo de las autoridades educativas, madres y padres de familia o tutor
 
 Para el cumplimiento del presente artículo, se atenderán las disposiciones establecidas por la autoridad educativa federal, en coordinación y en apoyo con las autoridades educativas estatal y municipal.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 60 B.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los muebles e inmuebles destinados a la educación impartida por el Estado y los particulares con autorización o con reconocimiento de validez oficial de estudios, así como los servicios e instalaciones necesarios para proporcionar educación, forman parte del Sistema Educativo Estatal, en lo que se refiere a los aspectos pedagógicos y didácticos derivados de los planes y programas de estudio autorizados por las autoridades educativas federales.
 
 Dichos muebles e inmuebles deberán cumplir con los requisitos de calidad, seguridad, funcionalidad, oportunidad, equidad, sustentabilidad, resiliencia, pertinencia, integralidad, accesibilidad, inclusividad e higiene, incorporando los beneficios del desarrollo de la ciencia y la innovación tecnológica, para proporcionar educación de excelencia, con equidad e inclusión, conforme a los lineamientos que para tal efecto emita la autoridad educativa federal.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 60 C.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Para la construcción, equipamiento, mantenimiento, rehabilitación, reforzamiento, reconstrucción o habilitación de inmuebles destinados a la prestación del servicio público de educación, las autoridades educativas estatales en coordinación con la autoridad educativa federal, en el ámbito de sus competencias, así como los Comités Escolares de Administración Participativa, deben considerar las condiciones de su entorno y la participación de la comunidad escolar para que cumplan con los fines y criterios de la educación establecidos en la Constitución Federal y la Ley General.
 
 Las universidades y demás instituciones de educación superior autónomas a que se refiere la fracción VII del artículo 3o. de la Constitución Federal, se regularán en materia de infraestructura por sus órganos de gobierno y su normatividad interna.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 60 D.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Para que en un inmueble puedan prestarse servicios educativos, deben obtenerse las licencias, autorizaciones, avisos de funcionamiento y demás relacionados para su operación a efecto de garantizar el cumplimiento de los requisitos de construcción, diseño, seguridad, estructura, condiciones específicas o equipamiento que sean obligatorios para cada tipo de obra, en los términos y las condiciones de la normatividad municipal, estatal y federal aplicable. Además de lo anterior, deberá obtenerse un certificado de seguridad y operatividad escolar expedido por las autoridades correspondientes, en los términos que para tal efecto emita la autoridad educativa federal. Los documentos que acrediten el cumplimiento de dichos requisitos, deberán publicarse de manera permanente en un lugar visible del inmueble.
 
@@ -1370,9 +1370,9 @@ En la educación que impartan los particulares con autorización o con reconocim
 
 Asimismo, durante una emergencia sanitaria declarada por autoridad competente, la Secretaría de Educación deberá expedir para que un inmueble pueda prestar servicios educativos ya sea de carácter público o privado un certificado de control de higiene escolar que permitirá el acceso seguro al alumnado.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60 E.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La autoridad educativa estatal atenderá de manera prioritaria las escuelas que, por estar en localidades aisladas, zonas urbanas marginadas, rurales y en pueblos y comunidades indígenas, tengan mayor posibilidad de rezago o abandono escolar, estableciendo condiciones físicas y de equipamiento que permitan proporcionar educación con equidad e inclusión en dichas localidades.
 
@@ -1380,29 +1380,29 @@ En materia de inclusión se realizarán acciones, de manera gradual, orientadas 
 
 A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud Federal en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60 F.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Para llevar a cabo los procesos de construcción, equipamiento, mantenimiento, rehabilitación, reforzamiento, certificación, reconstrucción o habilitación de inmuebles destinados a la prestación del servicio público de educación, se atenderán los lineamientos que establecen las obligaciones que deben cumplirse, que para tal efecto emita la autoridad educativa federal, a través de la instancia que determine.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60 G.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Las autoridades educativas estatales, en el ámbito de sus respectivas competencias, deberán desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60 H.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Para el mantenimiento de los muebles e inmuebles, así como los servicios e instalaciones necesarios para proporcionar los servicios educativos, concurrirán las autoridades educativas y, de manera voluntaria, madres y padres de familia o tutores y demás integrantes de la comunidad.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 60 I.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La autoridad educativa estatal dará a conocer ampliamente los lineamientos de operación de los Comités Escolares de Administración Participativa con base en lo que emita la autoridad educativa federal, para los planteles de educación básica y, en su caso, de media superior, en los cuales además se aplicarán mecanismos de transparencia y eficiencia de los recursos asignados.
 
@@ -1410,9 +1410,9 @@ El Comité Escolar de Administración Participativa tendrá como objetivo la dig
 
 Sus integrantes serán electos al inicio de cada año lectivo mediante asamblea escolar en la que participen docentes, directivos, madres y padres de familia o tutores, además de estudiantes a partir del 4o. grado de primaria, de acuerdo con los lineamientos emitidos por la autoridad educativa federal.
 
-*ADICIONADO, P.O. 30 DE MARZO DE 2021*
-
 ###### ARTÍCULO 60 J.
+
+*ADICIONADO, P.O. 30 DE MARZO DE 2021*
 
 En caso de emergencia sanitaria declarada por autoridad competente, la Secretaría de Educación, en coordinación con las autoridades sanitarias del estado y de los municipios, se encargará de implementar protocolos preventivos en materia de higiene escolar, que contengan los aspectos mínimos para prevenir el contagio de la emergencia sanitaria declarada.
 
@@ -1422,15 +1422,15 @@ En caso de que no se cumpla con los protocolos previamente señalados y prioriza
 
 #### CAPÍTULO VIII · DE LA VALIDEZ OFICIAL DE ESTUDIOS Y DE LA CERTIFICACIÓN DE CONOCIMIENTOS
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 61.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los estudios realizados dentro del Sistema Estatal, tendrán validez en toda la República, por formar este parte del Sistema Educativo Nacional. Las Instituciones del Sistema Educativo Estatal, expedirán certificados y otorgarán constancias, diplomas, títulos o grados académicos a las personas que hayan concluido estudios de conformidad con los requisitos establecidos en los planes y programas de estudio correspondientes, los cuales deberán registrarse en el Sistema de Información y Gestión Educativa.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 62.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los estudios realizados en el extranjero podrán adquirir validez oficial, mediante su revalidación o equivalencia, siempre y cuando estén referidos a planes y programas de estudio del Sistema Educativo del Estado, y cumplan con las normas y criterios generales que determine la autoridad educativa federal.
 
@@ -1440,25 +1440,23 @@ Las revalidaciones y equivalencias emitidas, deberán registrarse en el Sistema 
 
 Las revalidaciones y equivalencias otorgadas en términos del presente artículo tendrán validez en toda la República.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 63.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La revalidación o convalidación de estudios podrá otorgarse por niveles educativos, por grados escolares, por asignaturas, por créditos académicos, por áreas y unidades de aprendizaje, según lo establezca la reglamentación respectiva.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 64.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Los estudios realizados dentro del Sistema Educativo Estatal podrán, en su caso, declararse equivalentes entre sí por niveles educativos, grados o ciclos escolares, créditos académicos, asignaturas u otras unidades de aprendizaje, según lo establezca la regulación respectiva, facilitando el tránsito de educandos en el Sistema Educativo Nacional.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTICULO 65.
 
-La Secretaría, aplicará los procedimientos establecidos por la autoridad educativa federal, para expedir certificados, constancias, diplomas o títulos a quienes acrediten los conocimientos parciales respectivos a determinado grado escolar de educación básica o terminales que correspondan a cierto nivel educativo, adquiridos en forma autodidacta, de la experiencia laboral o a través de otros procesos educativos.
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
+La Secretaría, aplicará los procedimientos establecidos por la autoridad educativa federal, para expedir certificados, constancias, diplomas o títulos a quienes acrediten los conocimientos parciales respectivos a determinado grado escolar de educación básica o terminales que correspondan a cierto nivel educativo, adquiridos en forma autodidacta, de la experiencia laboral o a través de otros procesos educativos.
 
 #### CAPÍTULO IX · DE LA CALIDAD DE LA EDUCACIÓN
 
@@ -1466,15 +1464,17 @@ La Secretaría, aplicará los procedimientos establecidos por la autoridad educa
 
 ###### ARTÍCULO 66.
 
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
+
 En el Estado de Nayarit, toda educación que se imparta, se promueva u ofrezca, deberá ser encaminada a la excelencia en su calidad, integrando los aspectos de equidad, pertinencia, relevancia, eficiencia y eficacia de sus programas y contenidos.
 
 *ADICIONADO, P.O. 13 DE ABRIL DE 2026*
 
 Las medidas que adopte para tal efecto estarán dirigidas, de manera prioritaria, a quienes pertenezcan a grupos y regiones con mayor rezago educativo, dispersos o que enfrentan situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, físico, mental, de identidad cultural, origen étnico o nacional, situación migratoria o bien, relacionadas con estereotipos de género, orientación sexual o prácticas culturales que constituyan barreras para acceder a servicios educativos.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2026*
 
 Las instituciones del sistema educativo estatal, realizarán acciones que las vinculen y proyecten con la comunidad de que formen parte para elevar la calidad de la educación, con la finalidad de establecer condiciones que permitan el ejercicio pleno del derecho a la educación de cada persona, favoreciendo la igualdad sustantiva entre mujeres y hombres y la excelencia para lo cual las autoridades educativas:
 
@@ -1516,9 +1516,9 @@ IX.- Fomentarán la educación sobre el cuidado y protección del medio ambiente
 
 X.- Impulsarán esquemas eficientes para el suministro de alimentos nutritivos para alumnos, a partir de microempresas locales, en aquellas escuelas que lo necesiten, conforme a los índices de pobreza, marginación y condición alimentaria.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2012*
-
 ###### ARTÍCULO 67 Bis.
+
+*ADICIONADO, P.O. 3 DE OCTUBRE DE 2012*
 
 Las instituciones del Sistema Educativo Estatal, en el ámbito de su competencia, deberán cumplir con las siguientes obligaciones:
 
@@ -1572,9 +1572,9 @@ XIV.- Promover acciones para recuperar o dar continuidad a los planes y programa
 
 XV.- Promover campañas para la concientización del correcto manejo de las redes sociales, mediante la participación de madres y padres de familia, así como de las y los trabajadores de la educación.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 68.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 La promoción de la calidad es responsabilidad de todos los involucrados en el sistema educativo; por lo que para lograr tal propósito, se deberá atender a las siguientes prescripciones:
 
@@ -1598,19 +1598,17 @@ VII.- Se implementen procesos de mejora continua en todos los procesos del siste
 
 VIII.- Los planteles de educación básica cuenten con proyecto escolar.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 69.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 Las autoridades educativas promoverán la participación de la sociedad en los procesos educativos, que tengan por objeto fortalecer y elevar la calidad de la educación que ofrezcan las instituciones públicas, así como ampliar la cobertura de los servicios educativos, de conformidad con los lineamientos que emita la autoridad educativa federal y la presente ley, así como su vinculación con el sector productivo y con los medios masivos de comunicación y difusión.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 70.
 
-El logro de la calidad educativa es responsabilidad de todos los involucrados en el sistema educativo.
-
 *ADICIONADO, P.O. 27 DE JULIO DE 2011*
+
+El logro de la calidad educativa es responsabilidad de todos los involucrados en el sistema educativo.
 
 #### CAPÍTULO X · De la Vinculación de la Educación con la Cultura y los Medios de Comunicación
 
@@ -1618,23 +1616,25 @@ El logro de la calidad educativa es responsabilidad de todos los involucrados en
 
 ###### ARTÍCULO 71.
 
-El sistema educativo estatal propiciará que en el proceso enseñanza aprendizaje se incorporen programas de fomento y difusión cultural que contribuyan al conocimiento y conservación de la identidad y el entorno.
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+El sistema educativo estatal propiciará que en el proceso enseñanza aprendizaje se incorporen programas de fomento y difusión cultural que contribuyan al conocimiento y conservación de la identidad y el entorno.
 
 ###### ARTÍCULO 72.
 
-La Secretaría establecerá directrices en materia de educación cultural y artística a través del diseño de esquemas curriculares y extracurriculares dirigidos a todos los involucrados del proceso educativo.
-
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
+
+La Secretaría establecerá directrices en materia de educación cultural y artística a través del diseño de esquemas curriculares y extracurriculares dirigidos a todos los involucrados del proceso educativo.
 
 ###### ARTÍCULO 73.
 
-Los medios de comunicación masiva, en el desarrollo de sus actividades, contribuirán al logro de las finalidades previstas por el artículo 6º de esta ley, conforme a los criterios establecidos en el artículo 16 de la Ley General.
-
 *REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
+Los medios de comunicación masiva, en el desarrollo de sus actividades, contribuirán al logro de las finalidades previstas por el artículo 6º de esta ley, conforme a los criterios establecidos en el artículo 16 de la Ley General.
+
 ###### ARTÍCULO 74.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 Corresponde a la Secretaría, lo siguiente:
 
@@ -1650,27 +1650,27 @@ III.- Solicitar a todo tipo de medios de comunicación y difusión masiva, tiemp
 
 IV.- Solicitar, especialmente a los periódicos y revistas que circulen en la entidad, espacios gratuitos para fines similares.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 El titular del Poder Ejecutivo del Estado mediante convenios de coordinación y colaboración, podrá promover en los medios de comunicación y difusión la divulgación de los fines y objetivos de la educación para inducir la participación corresponsable de la sociedad.
 
-*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
 La Secretaría deberá proporcionar la información necesaria para que la sociedad y en especial, las madres y padres de familia, se enteren con precisión y amplitud de los avances problemas o carencias de la actividad educativa en la entidad en sus diferentes niveles, en aspectos como la deserción, la eficiencia terminal, la reprobación, el aprovechamiento y otros de igual importancia.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 77.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 Las instituciones educativas podrán realizar actividades escolares y extraescolares con la finalidad de orientar y fomentar en las personas una actitud analítica y reflexiva, en relación con los mensajes que difundan los medios de comunicación.
 
-*ADICIONADO, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 78.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2011*
 
 Las autoridades educativas, del nivel básico y nivel medio superior y superior, crearán programas educativos por medio de la radio y la televisión para promover y operar diversos proyectos educativos y programas para retroalimentar los contenidos del aprendizaje.
 
@@ -1678,9 +1678,9 @@ Las autoridades educativas, del nivel básico y nivel medio superior y superior,
 
 #### CAPITULO XI · DE LAS INFRACCIONES, LAS SANCIONES Y EL RECURSO ADMINISTRATIVO
 
-*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 66, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 79.
+
+*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 66, P.O. 27 DE JULIO DE 2011*
 
 Son infracciones de quienes prestan servicios educativos:
 
@@ -1730,9 +1730,9 @@ XV.- Expulsar o negarse a prestar el servicio educativo a personas que presenten
 
 XVI.- Incumplir con las medidas correctivas derivadas de las visitas de inspección.
 
-*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 67, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 80.
+
+*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 67, P.O. 27 DE JULIO DE 2011*
 
 Las infracciones enumeradas en el artículo anterior, se sancionarán con:
 
@@ -1744,9 +1744,9 @@ II.- Clausura del plantel educativo, la que puede ser temporal o indefinida hast
 
 III.- Revocación de la autorización o retiro del reconocimiento de validez oficial de estudios correspondientes. La imposición de la sanción establecida en la fracción III no excluye la posibilidad de que sea impuesta alguna multa.
 
-*FE DE ERRATAS, P.O. 20 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 81.
+
+*FE DE ERRATAS, P.O. 20 DE AGOSTO DE 2011*
 
 Además de las previstas en el Artículo 79, también son infracciones a esta Ley:
 
@@ -1762,9 +1762,9 @@ III.- Impartir la educación básica, media superior, superior y normal, para la
 
 En los supuestos previstos en este artículo, además de la aplicación de las sanciones señaladas en la fracción I del Artículo 80, podrá procederse a la clausura del plantel respectivo.
 
-*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 69, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 82.
+
+*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 69, P.O. 27 DE JULIO DE 2011*
 
 Cuando la autoridad educativa responsable de la prestación del servicio, o que haya otorgado la autorización o el reconocimiento de validez oficial de estudios, considere que existen causas justificadas que ameriten la imposición de sanciones, lo hará del conocimiento del presunto infractor para que, dentro de un plazo de quince días naturales, manifieste lo que a su derecho convenga y proporcione los datos y documentos que le sean requeridos.
 
@@ -1772,9 +1772,9 @@ La autoridad dictará resolución con base en los datos aportados por el presunt
 
 Para determinar la sanción, se considerarán las circunstancias en que se cometió la infracción, los daños y perjuicios que se hayan producido o puedan producirse a los educandos, la gravedad de la infracción, las condiciones socioeconómicas del infractor, el carácter intencional o no de la infracción y si se trata de reincidencia
 
-*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 70, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 83.
+
+*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 70, P.O. 27 DE JULIO DE 2011*
 
 La negativa o revocación de la autorización otorgada a particulares, produce efectos de clausura del servicio educativo de que se trate.
 
@@ -1784,9 +1784,9 @@ La autoridad que dicte la resolución, adoptará las medidas que sean necesarias
 
 En el caso de autorizaciones, cuando la revocación se dicte durante un ejercicio lectivo, la institución podrá seguir funcionando a juicio y bajo la vigilancia de la autoridad, hasta que aquel concluya.
 
-*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 71, P.O. 27 DE JULIO DE 2011*
-
 ###### ARTÍCULO 84.
+
+*ADICIONADO, {RECORRIDO ANTES ARTÍCULO 71, P.O. 27 DE JULIO DE 2011*
 
 Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 

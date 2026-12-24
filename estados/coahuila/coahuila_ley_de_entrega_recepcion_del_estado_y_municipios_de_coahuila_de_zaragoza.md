@@ -124,15 +124,15 @@ B. ENTREGA INDIVIDUAL. Aquélla que se realiza cuando un servidor público que n
 
 *DEROGADO, P.O. 22 DE MARZO DE 2013*
 
-*REFORMADO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 22 DE MARZO DE 2013*
 
 LA ENTREGA EN LA RATIFICACIÓN DEL CARGO DEL SERVIDOR PÚBLICO. Los servidores públicos que en los términos de esta ley se encuentren obligados a realizar la entrega-recepción y que al término de su ejercicio sean ratificados en su cargo, deberán realizar dicho procedimiento ante su superior, rindiendo un informe que contenga de manera general la situación que guarda el área a su cargo ante el Órgano Interno de Control.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
 
 LOS ACUERDOS DE LOS PODERES LEGISLATIVO Y JUDICIAL EN LA ENTREGA-RECEPCIÓN. Los Poderes Legislativo y Judicial y sus entidades, en el ámbito de sus respectivas competencias, establecerán mediante reglamentos o acuerdos de carácter general, los órganos, criterios y procedimientos para realizar la entrega-recepción de conformidad con los principios que establece este ordenamiento.
 
@@ -176,9 +176,9 @@ LA OBLIGATORIEDAD EN LA ENTREGA. Ningún servidor público que se encuentre suje
 
 #### CAPITULO TERCERO · DEL PROCEDIMIENTO DE ENTREGA-RECEPCIÓN
 
-*REFORMADO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 22 DE MARZO DE 2013*
 
 LOS SUJETOS DE LA ENTREGA-RECEPCIÓN. En el acto de entrega-recepción intervendrán necesariamente el servidor público saliente, el servidor público que recibe, un testigo por cada parte, el enlace y un representante del Órgano Interno de Control.
 
@@ -340,9 +340,9 @@ VII. La relación de las rentas y productos de todos los bienes municipales; y
 
 VIII. La documentación normativa que regula la actividad municipal.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 22 DE MARZO DE 2013*
 
 LA FORMALIDAD EN LA ENTREGA. Para llevar a cabo la entrega-recepción de la Administración Pública del Estado y municipal en sus diferentes niveles, los titulares salientes deberán llevar a cabo un acto formal, en el que se haga entrega de la documentación a que se refieren los artículos 17 y 18 de la presente ley, según corresponda, a los titulares entrantes, elaborando para tal efecto, el acta de entrega-recepción y sus formatos correspondientes.
 
@@ -390,9 +390,9 @@ XVI. Deberá señalarse domicilio para oír y recibir notificaciones y requerimi
 
 El Acta de Entrega-Recepción con sus anexos se presentarán en carpetas o medios magnéticos en su caso, que serán integrados por cuadruplicado, y que corresponderán un tanto para el servidor público entrante, otro para el servidor público saliente, el tercero para el enlace y el cuarto para el representante del Órgano Interno de Control.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
 
 LA FORMALIDAD DEL ACTA. El servidor público saliente y el entrante al tomar posesión, o en su caso, el que quede encargado del despacho, firmarán el acta circunstanciada con asistencia de dos testigos que ellos mismos designen y del representante del Órgano Interno de Control y el enlace, conforme a las atribuciones que les otorga la ley respectiva, dando éstos constancia del documento sobre el estado en que se encuentran los asuntos y recursos, recabando un ejemplar de toda la información que ampare la entrega-recepción.
 
@@ -416,9 +416,9 @@ En caso de los servidores públicos entrantes de los municipios y entidades para
 
 #### CAPÍTULO CUARTO · DE LA ENTREGA-RECEPCIÓN AL CAMBIO DE ADMINISTRACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE FEBRERO DE 2020*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 04 DE FEBRERO DE 2020*
 
 EL INICIO DE LA ENTREGA GENERAL. Al término e inicio de un ejercicio constitucional, el procedimiento de entrega-recepción preferentemente iniciará a partir del día siguiente a que el servidor público entrante estatal o municipal haya sido legalmente reconocido en forma definitiva por la autoridad electoral competente; entendiendo por esto que no queda impugnación alguna que realizar o que han expirado los plazos para ejercitar los medios de defensa establecidos en la ley de la materia.
 
@@ -444,9 +444,9 @@ Asimismo deberán realizar la entrega-recepción de su despacho, al funcionario 
 
 Lo previsto en este artículo aplicará en el proceso de entrega-recepción que realicen estos servidores públicos al término de su empleo, cargo o comisión, con independencia de la causa que lo genere.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
 
 LA COMISIÓN DE ENLACE. Para los efectos del artículo 24 de la presente ley y con salvedad a lo establecido en el último párrafo de dicho artículo, una vez reconocido legal y definitivamente por la autoridad electoral competente, la autoridad entrante estatal o municipal, podrá constituir una comisión saliente que será el enlace, para que en coordinación con la autoridad estatal o municipal saliente, a través del Órgano Interno de Control, preparen la transferencia de información sobre el estado que guardan los asuntos y recursos financieros, humanos, materiales, obras y programas, jurídicos y generales, sin que esto implique la entrega de documentación alguna.
 
@@ -462,9 +462,9 @@ En caso que no se haya designado a un servidor público titular que reciba, el G
 
 LA OBLIGATORIEDAD DE BRINDAR INFORMACIÓN. Los titulares de las dependencias, ayuntamientos y entidades, estarán obligados a brindar la información correspondiente en el ámbito de su competencia, una vez que el Gobernador del Estado o el Presidente Municipal en funciones les dé a conocer los nombres de las personas integrantes de la comisión de enlace entrante referida en el artículo anterior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2013*
 
 LA ACLARACIÓN DE LA INFORMACIÓN. Los servidores públicos salientes de las dependencias, ayuntamientos y entidades, estarán obligados a proporcionar a los servidores públicos entrantes y a los órganos internos de control, la información que requieran y hacer las aclaraciones sobre los recursos e información sujeta al proceso de entrega-recepción que les soliciten durante los siguientes 30 días hábiles contados a partir del acto de entrega. Para estos efectos tratándose de los ayuntamientos se estará al plazo establecido en el Código Municipal.
 

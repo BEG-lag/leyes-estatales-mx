@@ -277,9 +277,9 @@ Las dependencias y organismos del sector público, como también las institucion
 
 XV. Vigilar, a través de sus áreas administrativas correspondientes, que la expedición de licencias, permisos y autorizaciones para la operación de instalaciones deportivas, gimnasios, academias y la realización de eventos deportivos, se realice previa validación y cumplimiento estricto del Programa Interno o Específico de Protección Civil.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2021*
-
 ###### ARTÍCULO 11-A.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2021*
 
 Corresponde a la Secretaría General de Gobierno del Poder Ejecutivo del Estado, el ejercicio de las siguientes atribuciones:
 
@@ -567,17 +567,17 @@ XV. La persona titular de la delegación de la Cruz Roja Mexicana en Aguascalien
 
 XVI. La persona titular de la superintendencia de la Comisión Federal de Electricidad en el Estado.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 Por cada persona representante mencionada en el artículo anterior, se designará una persona suplente que la sustituya en sus faltas temporales. El cargo de la consejería es de carácter honorario y tratándose de servidores públicos, sus funciones son inherentes al cargo que desempeñen.
 
 La persona titular de la Secretaría Ejecutiva podrá designar a su suplente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 La persona titular del Poder Ejecutivo, designará a la persona titular de la Coordinación, quien deberá de reunir los siguientes requisitos:
 
@@ -595,15 +595,15 @@ V. No tener antecedentes penales ni estar sujeto a proceso; y
 
 VI. No haber desempeñado cargos de dirección en partido político, cuando menos los últimos 6 meses anteriores al momento de su designación.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 El Comité Estatal de Emergencias es el órgano ejecutivo del Consejo Estatal y se constituye por una Presidencia, una Secretaría Ejecutiva, una Secretaría Técnica y cuatro Vocalías.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 Las cuatro vocalías integrantes del Comité Estatal de Emergencias serán:
 
@@ -615,9 +615,9 @@ III. La persona titular de la Secretaría de Finanzas;
 
 IV. Una Presidenta o un Presidente Municipal de los que formen parte del Consejo Estatal y que será designado por la Presidencia del Consejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 El Consejo se reunirá en sesiones ordinarias y extraordinarias, cuando el caso así lo requiera, a convocatoria de la presidencia.
 
@@ -639,9 +639,9 @@ IV. Los representantes de organismos intermedios y de participación social.
 
 Las Presidentas o Presidentes Municipales en los casos previstos en la Fracción I que antecede, participarán con voz y voto; en tanto que los representantes a que se refieren las Fracciones II, III y IV de este Artículo, participarán únicamente con voz informativa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 Corresponde a la Presidencia del Consejo Estatal:
 
@@ -661,9 +661,9 @@ VII. Proponer la celebración de convenios de coordinación con el Gobierno Fede
 
 VIII. Rendir al Consejo Estatal un informe anual sobre los trabajos realizados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 Corresponde a la Secretaría Ejecutiva del Consejo:
 
@@ -677,9 +677,9 @@ IV. Promover, ante la eventualidad de los desastres de origen natural, la realiz
 
 V. Las demás que le confieran el Consejo, la presente Ley y otras disposiciones legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2024*
 
 Corresponde a la Secretaría Técnica:
 
@@ -917,9 +917,9 @@ VII. La realización de acciones u omisiones que atenten al entorno en donde pre
 
 Los Programas Estatales y Municipales de Protección Civil, así como los subprogramas, programas institucionales, internos, específicos y operativos anuales que se deriven de los mismos, se expedirán y ejecutarán conforme a las normas generales vigentes en planeación y las disposiciones específicas de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE MAYO DE 2026*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE MAYO DE 2026*
 
 El Programa Estatal de Protección Civil integra el conjunto de políticas, estrategias y lineamientos que regulan las acciones de los sectores público, privado y social en materia de protección civil, aplicables a nivel estatal, en este se establecerán de manera transversal, estrategias y acciones para personas con discapacidad, que por este hecho se puedan encontrar en mayor riesgo ante las situaciones de emergencia, desastre o disturbios que se presenten en el Estado. Para lo cual podrán crearse programas especiales de acuerdo con las normas oficiales vigentes en la materia.
 
@@ -945,9 +945,9 @@ III. De Recuperación.
 
 Los Subprogramas deberán contemplar los fenómenos perturbadores según su origen en: geológicos, hidrometeorológicos, químico-tecnológicos, sanitario-ecológicos y socio-organizativos.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2017*
 
 El subprograma de Prevención agrupará las acciones de protección civil tendientes a evitar o mitigar los efectos o bien, a disminuir la realización de hechos de alto riesgo, siniestro o desastre; y promover el desarrollo de la cultura de protección civil en la comunidad, incluyendo la práctica periódica de simulacros, de acuerdo a las posibles contingencias que puedan presentarse, según el atlas de riesgo, de acuerdo a la ubicación de los centros de población del Estado, donde se practiquen.
 
@@ -1181,9 +1181,9 @@ Para tal efecto, el particular interesado o el personal registrado deberá de so
 
 Las personas a que se refiere el Artículo anterior, deberán de llevar una bitácora con la relación y registro de todas las acciones que realizan, misma que será entregada a las Coordinaciones de Protección Civil dentro de la actualización de los Programas Internos que elaboren.
 
-*REFORMADO [N. DE E. ESTA PÁRRAFO], P.O. 25 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 92.
+
+*REFORMADO [N. DE E. ESTA PÁRRAFO], P.O. 25 DE DICIEMBRE DE 2017*
 
 Los simulacros deberán realizarse por lo menos dos veces al año, de acuerdo al atlas de riesgo que corresponda a las (sic) centros de población, mismos que serán supervisados por las Coordinaciones de Protección Civil, o en su caso por las personas señaladas en el Artículo 109 de la presente Ley.
 
@@ -1203,9 +1203,9 @@ El personal registrado que lleve a cabo prácticas contra incendios emitirá su 
 
 Las brigadas de Protección Civil estarán conformadas por el personal capacitado y adiestrado que labore en ellas, lo anterior conforme a las Normas Oficiales correspondientes y las demás disposiciones aplicables.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2026*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. 11 DE MAYO DE 2026*
 
 Todas las brigadas que conforman la Unidad Interna de Protección Civil en un inmueble, deberán de tomar cursos de acuerdo a la especialización de cada una de ellas, asimismo, dicha brigada será capacitada acerca de los diferentes tipos de discapacidad, sus características, las técnicas de apoyo, momento oportuno de Evacuación y medidas de alertamiento, los cuales serán impartidos por las Coordinaciones de Protección Civil, el Departamento de Bomberos Estatal o Municipales, así como por capacitadores debidamente registrados ante la Coordinación.
 
@@ -1233,25 +1233,25 @@ Los equipos contra incendios deberán de estar en óptimas condiciones para su u
 
 Todo inmueble, con una altura mayor a 15 metros, deberá contar por lo menos con un depósito de agua, aljibe o cisterna, pudiendo ser éstos accionados por bombas o hidrantes; lo anterior para permitir un adecuado y eficiente desarrollo de los servicios que prestan a la ciudadanía los Departamentos de Bomberos, mismos que emitirán su dictamen para su buen funcionamiento.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE OCTUBRE DE 2017*
-
 #### CAPÍTULO XV-A · De la Investigación y la Prevención Contra Incendios
 
-*ADICIONADO, P.O. 16 DE OCTUBRE DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 16 DE OCTUBRE DE 2017*
 
 ###### ARTÍCULO 100-A.
 
-El Consejo Estatal, a propuesta del Secretario Ejecutivo y previa aportación de opiniones de los integrantes del Sistema Estatal de Seguridad Pública, implementará un Programa Estatal de Prevención e Investigación de Incendios, en concordancia con el Programa Nacional de Prevención de Incendios Forestales, el cual deberá contar con un Protocolo de Acción ante la actualización de dichos siniestros.
-
 *ADICIONADO, P.O. 16 DE OCTUBRE DE 2017*
+
+El Consejo Estatal, a propuesta del Secretario Ejecutivo y previa aportación de opiniones de los integrantes del Sistema Estatal de Seguridad Pública, implementará un Programa Estatal de Prevención e Investigación de Incendios, en concordancia con el Programa Nacional de Prevención de Incendios Forestales, el cual deberá contar con un Protocolo de Acción ante la actualización de dichos siniestros.
 
 ###### ARTÍCULO 100-B.
 
-Las Instituciones de Seguridad Pública del Estado y de los Municipios, así como la Fiscalía General y el personal de Protección Civil, brindarán capacitación a su personal sobre incendios intencionales, perfiles y modos de operar de los infractores, así como en su caso sobre los métodos de investigación específicos para los tipos penales protectores del equilibrio ecológico.
-
 *ADICIONADO, P.O. 16 DE OCTUBRE DE 2017*
 
+Las Instituciones de Seguridad Pública del Estado y de los Municipios, así como la Fiscalía General y el personal de Protección Civil, brindarán capacitación a su personal sobre incendios intencionales, perfiles y modos de operar de los infractores, así como en su caso sobre los métodos de investigación específicos para los tipos penales protectores del equilibrio ecológico.
+
 ###### ARTÍCULO 100-C.
+
+*ADICIONADO, P.O. 16 DE OCTUBRE DE 2017*
 
 Las Instituciones de Seguridad Pública del Estado y de los Municipios así como la Fiscalía General coordinarán sus acciones en la investigación para la prevención de delitos relacionados con incendios provocados así como la investigación de dichos ilícitos para evitar y esclarecer con la máxima diligencia dichos incendios.
 
@@ -1345,13 +1345,13 @@ Las Coordinaciones Municipales de Protección Civil previa suscripción de los c
 
 Las infracciones cometidas en violación del presente Capítulo o de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, en relación a disposiciones de protección civil, serán sancionadas en los términos de la legislación aplicable.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE JULIO DE 2025*
-
 #### CAPÍTULO XVIII BIS · De la Protección Civil en los Centros o Instituciones de Atención de Adicciones
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2025*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE JULIO DE 2025*
 
 ###### ARTÍCULO 116 BIS.
+
+*ADICIONADO, P.O. 21 DE JULIO DE 2025*
 
 Todas las instituciones o centros que realicen actividades de prevención, tratamiento, atención o reinserción social en materia de adicciones, deberán observar en lo conducente lo dispuesto en el presente Capítulo, y estarán sujetas a las revisiones y sanciones a que hacen referencia los artículos 115 y 148 de la presente Ley.
 
@@ -1375,9 +1375,9 @@ Las personas físicas o morales, que deseen colaborar con la captación de donac
 
 Para la captación de donaciones en especie, cuando no se cuente con personal suficiente para ello, la Coordinación podrá permitir el apoyo de personas físicas o morales, que deseen colaborar de forma altruista, previo registro y autorización de las mismas, conforme a los requisitos y criterios que establece en el reglamento de la presente ley.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
-
 ###### ARTÍCULO 121.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2024*
 
 Los donativos que se reciban, se aplicarán para el fin que fueron otorgados, las Coordinaciones de Protección Civil serán las que ejecuten el destino de éstos y en su caso de los remanentes, con base en las necesidades de la sociedad, la zona de desastre, o presencia de fenómeno perturbador, debiendo en todo caso rendir un informe detallado de la administración, entrega, distribución y población beneficiada a la Contraloría del Estado.
 
@@ -1393,9 +1393,9 @@ Los donativos que en dinero reciban los municipios en los términos señalados e
 
 Las autoridades estatales o municipales correspondientes, deberán de verificar en todo momento que las donaciones se apliquen estrictamente para beneficiar a la población afectada por la emergencia o desastres y no para fines particulares, políticos o partidistas.
 
-*REFORMADO, P.O. 6 DE JUNIO DE 2016*
-
 ###### ARTÍCULO 124.
+
+*REFORMADO, P.O. 6 DE JUNIO DE 2016*
 
 En caso de que alguna autoridad estatal, municipal o servidor público obstaculice, interfiera, desvíe o haga mal uso de los donativos recibidos tanto en efectivo como en especie, será sancionada conforme al Capítulo de sanciones de la presente Ley y el Código Penal para el Estado de Aguascalientes.
 

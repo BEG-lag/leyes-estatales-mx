@@ -147,9 +147,9 @@ IV. Se deroga.
 
 V. Las demás que con ese carácter señalen otros ordenamientos legales, en materia ecológica o ambiental.
 
-*REFORMADO, G.O. 2 DE JULIO DE 2013*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 2 DE JULIO DE 2013*
 
 Se crea el Consejo Estatal, que tendrá por objeto la definición de la Estrategia Estatal para la mitigación y adaptación al cambio climático a través de planes y programas; así como establecer la coordinación entre el Gobierno Estatal y los municipios y entre éstos y los actores de los diferentes sectores de la sociedad, a fin de mitigar las emisiones de gases de efecto invernadero y reducir la vulnerabilidad de la Entidad ante el fenómeno de cambio climático.
 
@@ -317,9 +317,9 @@ V. Difundir permanentemente la aplicación de los planes o programas de desarrol
 
 VI. Las demás que les señalen esta Ley y otras disposiciones jurídicas.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE JULIO DE 2013*
-
 ###### Artículo 15.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE JULIO DE 2013*
 
 Para la mitigación y adaptación de los efectos del cambio climático, la Secretaría propondrá la Estrategia Estatal al Consejo Estatal, que estará facultado para:
 
@@ -355,21 +355,21 @@ La Secretaría coordinará las acciones de las dependencias y entidades de la Ad
 
 La Secretaría será responsable de elaborar y publicar un reporte anual sobre los niveles de emisiones de los gases de efecto invernadero en el Estado, así como de las acciones realizadas en el año por el gobierno estatal en materia de adaptación y mitigación del cambio climático.
 
-*REFORMADO, G.O. 7 DE JULIO DE 2024*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 7 DE JULIO DE 2024*
 
 La Secretaría apoyará y asesorará a los municipios que lo soliciten, en la formulación, ejecución y operación de sus programas de atención al cambio climático y seguridad alimentaria como consecuencia de éste.
 
-*DEROGADO, G.O. 2 DE JULIO DE 2013*
-
 ###### Articulo 19.
+
+*DEROGADO, G.O. 2 DE JULIO DE 2013*
 
 Se deroga.
 
-*REFORMADO, G.O. 2 DE JULIO DE 2013*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 2 DE JULIO DE 2013*
 
 La Secretaría será la encargada de crear y presidir comités y subcomités operativos formados por representantes de las dependencias, servicios y demás organismos competentes, para el estudio, consulta, análisis, comunicación y coordinación en materia de cambio climático.
 
@@ -393,9 +393,9 @@ El Ejecutivo del Estado se coordinará con los municipios, con pleno respeto a l
 
 #### CAPÍTULO VI · De la obligación de reportar emisiones
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2013*
-
 ###### Artículo 25.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2013*
 
 Las fuentes emisoras ubicadas en el Estado están obligadas a reportar sus emisiones a la Secretaría, de acuerdo a las disposiciones de esta Ley y demás ordenamientos que de ella se deriven.
 

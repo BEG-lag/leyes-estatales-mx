@@ -23,9 +23,9 @@ audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controver
 
 El interés público. La presente ley es de orden público, interés social y de observancia general en el Estado de Coahuila.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El objeto. El objeto. Esta ley tiene por objeto regular y fomentar el empleo de los medios alternos de solución de controversias entre particulares, cuando éstos recaigan sobre derechos de los cuales pueden disponer libremente, bajo el principio de autonomía de la voluntad y libertad contractual, así como para pactar la reparación de los daños producidos por el delito, o restaurar las relaciones sociales afectadas por la comisión de los hechos delictivos o por conductas antisociales, así como la prestación, pública o privada, de estos servicios, con el fin de que los coahuilenses cuenten con vías no adversariales, pacíficas y voluntarias para dirimir sus conflictos.
 
@@ -75,9 +75,9 @@ III. La Evaluación Neutral; y
 
 IV. El Arbitraje.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El derecho de las partes para optar por los medios alternos. Es facultad de toda persona física o moral que enfrente un conflicto susceptible de solución por medio de transacción o convenio, de recurrir, en forma conjunta o separada, a los medios alternos de solución de controversias, para resolver sus diferencias sobre derechos de naturaleza disponible, de forma opcional a la vía jurisdiccional.
 
@@ -125,9 +125,9 @@ En materia de arbitraje, las partes tendrán libertad para convenir el procedimi
 
 En los procedimientos alternativos, podrán habilitarse días y horas, salvo los institucionales, que deberán sujetarse a su reglamento.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 9 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Procedencia de los medios alternos. Los medios alternos deberán ser previos al proceso jurisdiccional a cargo de los tribunales del fuero común; sin embargo, en caso de que persista el conflicto y aún habiéndose iniciado el proceso jurisdiccional, las personas pueden recurrir en cualquier momento a los procedimientos previstos en esta Ley, salvo que se trate de conflictos en materia penal, en cuyo caso resultarán procedentes hasta antes de que se emita la vista de ejercicio de la acción penal o bien, de que se dicte el auto de apertura a juicio oral, tratándose de delitos cometidos durante la vigencia del sistema penal acusatorio, según corresponda.
 
@@ -139,17 +139,17 @@ Cuando las partes comparezcan ante el Centro u otras instancias competentes en l
 
 En materia penal el facilitador deberá también hacer del conocimiento del ministerio público del inicio del proceso del medio alterno, en caso de que se haya iniciado una averiguación previa o se cuente con una investigación.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 9 Bis 1.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Exhorto a las partes. La autoridad jurisdiccional que tenga conocimiento de un asunto susceptible de solucionarse a través de los medios alternos, deberá orientar a las partes para que sometan al proceso que mejor les convenga, en la primera actuación de la investigación o del proceso judicial, dejando constancia de ello.
 
 En caso de que las partes manifiesten su negativa de dirimir su controversia a través de los medios alternos, deberá hacer de su conocimiento la posibilidad de someterse al procedimiento no jurisdiccional en cualquier etapa del juicio, de conformidad con lo previsto en esta Ley, y se continuará el proceso jurisdiccional. Ante ello y tratándose de matrería penal, el ministerio público o el juez en su caso, continuaran con la investigación o el proceso, y se hará saber a las partes hasta que etapa pueden participar en un procedimiento alterno de solución de controversias.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 9 Bis 2.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Examen de idoneidad. Recibida la solicitud para acceder a los medios alternos, el Centro o institución respectiva, examinará la controversia y se determinará si es susceptible de resolverse a través de éstos. En su caso, se hará constar que la persona solicitante acepta sujetarse al medio alterno y se invitará a la otra parte a la sesión inicial, de conformidad con los procedimientos previstos en esta Ley.
 
@@ -157,9 +157,9 @@ Cuando se estime que el asunto no es susceptible de ser resuelto por un medio al
 
 Se podrá solicitar al superior del facilitador que reconsidere el examen de idoneidad. En caso de que el superior jerárquico del facilitador estime que es procedente el medio alterno, asignará el asunto a un facilitador diferente al que de inicio lo rechazó.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El órgano facultado para operar los medios alternos. El órgano facultado para operar los medios alternos será el Centro de Medios Alternos de Solución de Controversias del Poder Judicial, el cual deberá procurar la solución extrajudicial de conflictos y prevenir el incremento de los mismos. Las funciones de dichos órganos no son jurisdiccionales y se caracterizan por la especialidad, permanencia, independencia, imparcialidad, profesionalismo, transparencia, responsabilidad y sujeción al estado humanista, social y democrático del derecho.
 
@@ -167,9 +167,9 @@ El Centro atenderá gratuitamente los casos que los particulares soliciten y los
 
 Los servidores públicos, estatales o municipales, y las personas físicas que deseen prestar estos servicios, podrán hacerlo siempre que cuenten con la certificación del Centro y se encuentren registrados en el mismo, de conformidad con lo dispuesto en esta Ley y su Reglamento, así como en el procedimiento que para tal efecto determine el Consejo de la Judicatura del Poder Judicial del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 10 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los órganos de solución de controversias en materia penal y de justicia para adolescentes. La Fiscalía General del Estado establecerá centros o instancias que brinden servicios gratuitos de solución de controversias en materia penal y de justicia para adolescentes, a través de los medios alternos previstos en esta Ley, en cuyo caso, los facilitadores encargados de la conducción de los medios alternos, deberán estar certificados e inscritos en el Centro.
 
@@ -179,9 +179,9 @@ La aplicación de los medios alternativos en materia penal y de justicia para ad
 
 La eficacia. Para la correcta aplicación de esta ley, el Centro coordinará la participación de los sectores público, privado y social, privilegiando la atención de aquellos conflictos que ameriten pronta solución por vías alternas.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 #### CAPÍTULO PRIMERO BIS · LOS MEDIOS ALTERNOS EN MATERIA PENAL Y DE JUSTICIA PARA ADOLESCENTES
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 ###### Artículo 11 Bis.
 
@@ -235,9 +235,9 @@ Los Notarios y Corredores públicos podrán ejercer la función de facilitador, 
 
 La responsabilidad por el ejercicio de la función. Los facilitadores son responsables por sus actuaciones en los términos de los artículos 20 y 21 de esta Ley.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Registro de facilitadores. El Centro integrará el registro de facilitadores, inscribiendo a los que cuenten con la certificación expedida por el mismo.
 
@@ -319,9 +319,9 @@ Si una vez iniciado el procedimiento de cualquiera de los medios alternos se pre
 
 ##### SECCIÓN QUINTA · EXCUSAS
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 Las excusas. El facilitador deberá excusarse bajo pena de inhabilitación como tal, en todos los casos previstos en el artículo anterior, así como en los Códigos Procesales del Estado, para excusas de jueces, según la materia en la que verse el conflicto a solucionar.
 
@@ -331,9 +331,9 @@ El facilitador que tenga impedimento para conducir los medios alternos, deberá 
 
 ##### SECCIÓN SEXTA · RECUSACIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
 
 Las recusaciones. Las partes, desde que tengan conocimiento de la existencia de un impedimento, podrán recusar al facilitador por las mismas causas que los jueces del Poder Judicial del Estado, y solicitar al superior jerárquico de éste, que lo sustituya en la conducción del procedimiento de que se trate.
 
@@ -345,9 +345,9 @@ El árbitro sólo podrá ser recusado si existen circunstancias que den lugar a 
 
 Las partes podrán recusar al árbitro nombrado por ellas, o en cuyo nombramiento intervinieren, por causas que ignoraban antes de efectuada la designación. También podrán recusarlo si la designación la hizo el Centro o cuando los impedimientos fueren conocidos con posterioridad.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 De los trámites de impedimentos, excusas y recusaciones. Los impedimentos, excusas y recusaciones de los facilitadores serán calificados de plano por su superior jerárquico. La de los Directores de los Centros Regionales, en su caso, serán calificados de igual forma por el Director General y los de éste último se calificarán de manera semejante por el Presidente del Consejo de la Judicatura del Poder Judicial del Estado.
 
@@ -379,9 +379,9 @@ La prohibición. Quien actúe como facilitador durante un conflicto, no podrá i
 
 De igual forma, los facilitadores que conduzcan un medio alterno estarán impedidos para actuar en caso de que hayan fungido como magistrados, jueces, ministerio público, secretarios de acuerdos o proyectistas, testigos, peritos, apoderados legales, abogados defensores o asesores en procedimientos jurisdiccionales relacionados con dichos asuntos, quedando también legítimamente impedidos para declarar cualquier dato o circunstancia que perjudique a las partes y que haya conocido por su intervención en dicho mecanismo alternativo.
 
-*ADICIONADA, P.O. 17 DE MAYO DE 2013*
-
 ##### SECCIÓN NOVENA · ATRIBUCIONES
+
+*ADICIONADA, P.O. 17 DE MAYO DE 2013*
 
 ###### Artículo 21 Bis.
 
@@ -405,9 +405,9 @@ VIII. Mantener el buen desarrollo de los procesos de medios alternos, así como 
 
 IX. Las demás inherentes al desarrollo de sus funciones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 21 Bis 1.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Clasificación. Los facilitadores podrán ser públicos o privados. Serán públicos aquellos que se encuentren adscritos al Centro o a instancias de justicia alternativa que establezca el Ejecutivo del Estado, la Fiscalía General del Estado y los Municipios, teniendo el carácter de servidores públicos; serán privados las personas físicas que realicen esa función en forma individual o como integrantes de cualquier otra institución que preste servicios de medios alternativos, de conformidad con lo previsto en la ley.
 
@@ -435,9 +435,9 @@ La comparecencia. Las partes deberán comparecer personalmente, salvo cuando ell
 
 En el procedimiento arbitral, las partes podrán actuar por sí mismas o a través de un representante legal.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Derechos de las partes. Las partes en los medios alternos tendrán los derechos siguientes:
 
@@ -489,9 +489,9 @@ La autenticidad de los acuerdos. Por la sola firma del facilitador, se presume q
 
 El acuerdo final podrá ser validado por la firma del director del Centro, a petición de alguna de las partes.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 La eficacia jurídica. Los acuerdos de mediación, conciliación, y evaluación neutral celebrados ante facilitadores del Centro, deberán ser validados por el Director del Centro, con su firma, para contar con la calidad de cosa juzgada y, en caso de incumplimiento, podrán ser ejecutados por esta autoridad mediante una petición por escrito al juez competente, en los términos de las disposiciones legales aplicables. Se exceptúa de lo anterior los acuerdos que sean celebrados en asuntos de orden penal y de justicia para adolescentes, los cuales requerirán de su ratificación ante el juez de control penal para que tengan la calidad de cosa juzgada.
 
@@ -519,9 +519,9 @@ El concepto. La mediación es un procedimiento extrajudicial de solución de con
 
 ##### SECCIÓN SEGUNDA · EL MEDIADOR
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El facilitador en mediación. El facilitador en mediación será neutral en su actuación y deberá propiciar la comunicación entre las partes con el propósito que éstas puedan llegar voluntariamente a una solución que le ponga fin a la controversia.
 
@@ -533,9 +533,9 @@ El mediador podrá estar asistido de un comediador, preferentemente de distinta 
 
 ##### SECCIÓN TERCERA · EL PROCEDIMIENTO DE MEDIACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 32.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
 
 El inicio de la mediación. Para iniciar el procedimiento de mediación, se requiere la petición verbal o escrita de una o de ambas partes al Centro o ante un mediador particular o institucional, en su caso, para el trámite del procedimiento, en la que deberá expresar sus datos personales, el asunto a resolver, su voluntad de vincularse a un mecanismo alternativo de solución de controversia, el nombre y domicilio de la persona con la que tenga el conflicto a fin de que sea invitada a asistir a una sesión de mediación o conciliación, según el caso.
 
@@ -547,9 +547,9 @@ Previo al trámite de su solicitud, el facilitador le deberá hacer saber al sol
 
 Una vez que la parte solicitante acepte vincularse a un medio alterno, de inmediato se registrará su solicitud con el número que corresponda, se le asignará en su caso un facilitador y se fijará la fecha y hora para que tenga lugar la sesión inicial dentro de un término de diez días siguientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
 
 La invitación a la contraparte. El mediador designado dentro de los cinco días hábiles siguientes a que el solicitante aceptó vincularse a la mediación, deberá comunicar de inmediato a la contraparte, preferentemente en forma personal o bien por vía telefónica, electrónica o por cualquier otro medio que asegure la transmisión de la información, a través de un formulario de invitación, a fin de que dentro del término de diez días manifieste su intención de vincularse a la mediación.
 
@@ -561,9 +561,9 @@ En caso de no recibir respuesta, el facilitador o personal del Centro debidament
 
 Cuando la contraparte se niegue a recibir la invitación, se hará la constancia respectiva y para que el facilitador determine lo procedente.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 33 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 El formato de invitación. El formato de invitación que deberá contener los siguientes requisitos:
 
@@ -599,9 +599,9 @@ Las partes y el mediador podrán revelar la información obtenida en el procedim
 
 En caso de que alguno de los participantes revele la totalidad o parte de la información ofrecida en el procedimiento de mediación sin que medie consentimiento escrito, ésta no será tomada en cuenta por la autoridad o el árbitro ante quien se presente, independientemente de que se le hagan exigibles los daños y perjuicios que se originen por el incumplimiento del deber de reserva.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Del procedimiento de mediación. En la sesión inicial del procedimiento, en caso de que las partes acepten expresamente participar en el mecanismo de mediación, el mediador hará una exposición del conflicto en la que cada una las partes deberá manifestar sus puntos de vista respecto del origen del asunto y sus pretensiones.
 
@@ -619,9 +619,9 @@ Cuando del mecanismo de mediación se haya llegado a una solución parcial del c
 
 Las comunicaciones para las sesiones individuales y conjuntas. Las comunicaciones para las sesiones individuales o conjuntas podrán hacerse en forma oral o escrita, por conducto de los interesados, por mensajería, vía telefónica o por cualquier otro medio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
 
 La duración de la mediación. El procedimiento de mediación no podrá exceder de un plazo de treinta días contados a partir de la fecha de la primera sesión, pudiendo prorrogarse por acuerdo de las partes, por otros treinta días, salvo que el procedimiento requiera de mayor tiempo.
 
@@ -679,9 +679,9 @@ Terminada la mediación en alguna etapa de procedimiento, no impide se acuda nue
 
 Cuando no se alcance un consenso respecto de algún acuerdo, o bien solo se alcance una solución parcial, las partes conservarán sus derechos para resolver el conflicto mediante las acciones legales que procedan.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 41 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Suspensión de la sesión de mediación. Si en el desarrollo de la sesión, el facilitador estima fundadamente que el asunto no es susceptible de resolverse por el medio elegido, deberá suspender la sesión y dar por terminado el procedimiento. En caso de tratarse de hechos posiblemente constitutivos de delito grave, deberá canalizar a la víctima u ofendido, de manera inmediata al Ministerio Público.
 
@@ -741,9 +741,9 @@ El convenio se elaborará por triplicado entregándose un ejemplar a cada una de
 
 En asuntos de orden penal, en caso de que se haya iniciado expediente de investigación ante el Ministerio Público, se entregará una copia de éste a quien la tenga a su cargo.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 42 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 Contravención del acuerdo en asuntos de orden penal. Si el imputado contraviene sin justa causa las obligaciones pactadas dentro del término acordado o, en caso de no establecerlo, dentro de los noventa días, contado a partir del día siguiente a la aprobación judicial del acuerdo, el procedimiento penal se reanudará en la etapa en la que se hubiere suspendido. El plazo fijado para el cumplimiento de las obligaciones pactadas suspenderá el trámite del proceso y la prescripción de la acción penal.
 
@@ -799,9 +799,9 @@ La formalidad del acuerdo de conciliación. El acuerdo de conciliación podrá c
 
 El procedimiento conciliatorio se iniciará cuando la otra parte acepte la invitación a la conciliación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2013*
 
 La audiencia de conciliación. La audiencia de conciliación es una y comprende la sesión o sesiones necesarias para el cumplimiento de los fines previstos en la presente ley. Las sesiones de conciliación serán orales y no se levantará constancia de su resultado ni de las aseveraciones que las partes expongan.
 
@@ -817,21 +817,21 @@ La invitación. Recibida la solicitud, el conciliador, después de su designaci�
 
 Las actuaciones. El conciliador conduce la audiencia de conciliación con libertad de acción, por lo que el procedimiento de conciliación no estará sujeto a formalidad alguna.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El plazo. El plazo para la conclusión de la conciliación no podrá exceder de treinta días, contados a partir de la fecha de la audiencia, pudiéndose prorrogar por acuerdo de las partes en un plazo igual.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 La representación y asesoría. La concurrencia a la audiencia de conciliación es personal, salvo que las partes se hagan representar o asesorar por personas de su elección, salvo que se trate de asuntos de orden penal, en cuyo caso las partes sólo podrán hacerse acompañar de sus defensores o asesores jurídicos, sin embargo, éstos no podrán intervenir directamente en las sesiones, pudiendo el facilitador solicitar que se retiren cuando rompa las reglas establecidas. Los nombres y las direcciones de esas personas deberán comunicarse por escrito al conciliador y a la otra parte. Esa comunicación deberá precisar si la designación se hace a efectos de representación o de asesoramiento, según corresponda.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 La conclusión de la conciliación. El procedimiento de conciliación se da por concluido en los mismos supuestos en los que se dé por terminado el procedimiento de mediación, y en aquellos supuestos que conforme a la Ley deba darse por finalizado.
 
@@ -857,9 +857,9 @@ Si las partes no quisieren firmar, se asentará esta circunstancia en el acta.
 
 ##### SECCIÓN PRIMERA · CONCEPTO
 
-*REFORMADO, P.O. 17 DE MAYO DE 2013*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2013*
 
 El concepto. La evaluación neutral es un procedimiento alterno para la solución de controversias mediante el cual un tercero, experto e independiente de las partes, llamado facilitador en evaluación neutral, recibe de éstas sus argumentos de hecho y de derecho, así como sus pruebas, con el propósito de ponderar la validez legal de sus respectivas posiciones y sugerirles recomendaciones sobre las que puedan concertar un acuerdo y con ello solucionar su controversia.
 
@@ -1335,9 +1335,9 @@ La oportunidad de la fijación. Salvo pacto en contrario de las partes, cuando e
 
 El tribunal arbitral no podrá cobrar honorarios adicionales por la interpretación, rectificación, por completar su laudo o dictar un laudo adicional.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2013*
-
 #### CAPÍTULO SEXTO · CENTRO DE MEDIOS ALTERNOS DE SOLUCIÓN DE CONTROVERSIAS
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
 ###### Artículo 111.
 

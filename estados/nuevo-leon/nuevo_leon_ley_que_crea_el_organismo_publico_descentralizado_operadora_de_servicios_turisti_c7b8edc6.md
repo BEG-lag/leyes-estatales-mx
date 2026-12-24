@@ -61,9 +61,9 @@ V.- Cualquiera otra percepción de la cual el organismo resulte beneficiario.
 
 Los bienes y derechos que integran el Patrimonio de la institución estarán afectos a sus fines, pudiendo afectarlos como garantía y fuente de pago en la obtención de créditos para la realización de su objeto.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 1993*
-
 ###### ARTICULO CUARTO.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 1993*
 
 El gobierno de la institución estará a cargo de un Consejo de Administración compuesto de seis miembros, el cual se integrará de la siguiente forma:
 
@@ -85,9 +85,9 @@ I.- Transmitir el dominio de los bienes inmuebles que integran el patrimonio de 
 
 II.- Dar en arrendamiento los bienes inmuebles de la institución por un período que exceda de cinco años.
 
-*REFORMADO, P.O. 13 DE OCTUBRE DE 1993*
-
 ###### ARTICULO SEPTIMO.
+
+*REFORMADO, P.O. 13 DE OCTUBRE DE 1993*
 
 El Consejo de Administración celebrará, cuando menos una sesión ordinaria al año y las extraordinarias que sean necesarias para la debida marcha del organismo. Para que el Consejo de Administración funcione válidamente deberán encontrarse presentes la mayoría de sus miembros; sus resoluciones serán válidas cuando sean tomadas por la mayoría de los presentes.
 
@@ -121,9 +121,9 @@ II.- Formular, de acuerdo con el Presidente del Consejo, la orden del día de la
 
 III.- Controlar el archivo de actuaciones del Consejo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 13 DE OCTUBRE DE 1993*
-
 ###### ARTICULO DECIMO PRIMERO.
+
+*REFORMADO PRIMER PARRAFO, P.O. 13 DE OCTUBRE DE 1993*
 
 Para el mejor funcionamiento de "Operadora de Servicios Turísticos de Nuevo León" el Secretario del Consejo delegara en el Director de Turismo la administración de la misma, quien será el encargado de ejercer resoluciones del Consejo con las siguientes facultades:
 

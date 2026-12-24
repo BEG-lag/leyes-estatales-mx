@@ -429,9 +429,9 @@ VI. La Secretaría remitirá el proyecto de resolución con el expediente integr
 
 VII. El decreto que declare afecto un bien al patrimonio cultural del Estado será publicado en el Periódico Oficial del Gobierno del Estado, en un periódico de circulación estatal y en uno de los de mayor circulación en el Municipio a cuya adscripción corresponda el inmueble.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 El propietario o poseedor podrá inconformarse ante el Tribunal de lo Contencioso Administrativo, contra la declaratoria del gobernador del estado por la que se adscriba un bien o bienes inmuebles al patrimonio cultural del estado, en los términos del Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 
@@ -455,17 +455,17 @@ II. En ningún supuesto se procederá a la demolición o remoción definitiva de
 
 Los bienes afectos al patrimonio cultural del Estado deberán ostentar una placa o emblema que facilite su identificación.
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 En todo lo relativo al procedimiento previsto en esta sección, se aplicará de manera supletoria el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 
 ##### Sección Segunda · De la inscripción de las declaratorias
 
-*REFORMADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 7 DE JUNIO DE 2013*
 
 El Registro Público de la Propiedad establecerá una sección en el folio electrónico en la cual se inscribirá o anotará que un bien inmueble está afecto al patrimonio cultural del estado.
 

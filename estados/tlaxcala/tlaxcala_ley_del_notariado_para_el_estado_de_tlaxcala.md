@@ -107,9 +107,9 @@ La oficina del Notario no podrá ser instalada en el interior de empresas u ofic
 
 Se prohíbe a quienes no sean notarios, usar anuncios al público, en oficinas o comercios, que den la idea que quienes lo usan o a quién beneficia realizan trámites o funciones notariales sin serlo, tales como “asesoría notarial”, “actas notariales”, “gestoría ante Notario”, así como otros términos semejantes referidos a la función notarial y que deban comprenderse como propios de ésta.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
 
 El Notario ejercerá sus funciones libremente en el Estado únicamente en cuanto a autenticación de hechos y a través de plataformas digitales o medios electrónicos.
 
@@ -161,9 +161,9 @@ III. Condiciones socioeconómicas de la población del lugar propuesto como resi
 
 IV. Considerable y notable desarrollo económico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
 
 El territorio del Estado de Tlaxcala se dividirá en las siguientes demarcaciones notariales:
 
@@ -193,9 +193,9 @@ En cada demarcación habrá, por lo menos tres notarios públicos, cuyo número 
 
 En las demarcaciones donde existieren varios notarios ejercerán todos indistintamente su función dentro de la circunscripción correspondiente.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2024*
 
 El Notario residirá en la misma demarcación donde esté asignada su patente.
 
@@ -481,9 +481,9 @@ III. El lugar y la fecha de la expedición, y
 
 IV. La fotografía del Notario, así como su firma. La fotografía deberá cancelarse con el sello del Despacho del titular del Ejecutivo.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 12 DE MARZO DE 2024*
 
 Cuando un Notario titular hubiere cumplido cinco años de haber sido designado, podrá proponer al Ejecutivo la designación de un Notario Auxiliar de entre los que hayan recibido la Constancia de Aspirante.
 
@@ -833,9 +833,9 @@ Si el Notario necesitara sustituir su sello por deterioro o desgaste, la Direcci
 
 ##### SECCIÓN TERCERA · DEL PROTOCOLO
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Protocolo es el conjunto de volúmenes integrados por folios separados, sellados y numerados progresivamente en los que el Notario asienta y autentifica, con las formalidades de Ley, los actos y hechos jurídicos otorgados ante su fe. El protocolo se integra por el protocolo ordinario y especial, el libro de registro de cotejos, sus apéndices; el protocolo digital y sus índices. En sentido amplio es la expresión que se refiere a todos los documentos que obran en el haber de cada Notaría. Los folios que forman el protocolo son aquellas hojas que constituyen la papelería oficial que el Notario usa para ejercer la función notarial.
 
@@ -883,9 +883,9 @@ VI. En los demás casos que determine la Ley y otras disposiciones aplicables.
 
 Si alguna autoridad competente ordena la inspección del algún instrumento, ésta se efectuará en la Notaría o en la Dirección, ante la presencia del Notario o del Director, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Notario es responsable administrativamente de la conservación y resguardo de los folios y libros que integren su protocolo. En caso de pérdida, extravío o robo de los folios y libros del protocolo de un Notario, este o el personal subordinado a su cargo, deberán dar aviso de inmediato a las autoridades competentes en un plazo no mayor a cuarenta y ocho horas, y hacerlo del conocimiento del Ministerio Público, levantando en ambos casos acta circunstanciada, de tal manera que la autoridad administrativa proceda a tomar las medidas pertinentes, y la autoridad ministerial inicie la indagatoria que proceda.
 
@@ -1409,9 +1409,9 @@ En las actas a que se refiere la fracción I del artículo anterior, bastará me
 
 No impedirá la actuación del Notario el hecho de que dicha persona se niegue a identificarse o a recibir documentos relacionados con la diligencia.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2016*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2016*
 
 En los casos señalados en el artículo 124 de esta Ley, el Notario autorizará el acta, la cual se deberá asentar en el protocolo de su notaría, dentro (sic) los dos días hábiles siguientes, a dicha actuación, la que deberá ser firmada por el solicitante para su validez.
 
@@ -1889,9 +1889,9 @@ Cuando un Notario titular cesare definitivamente en sus funciones, de haber Nota
 
 En el caso de que el Notario hubiere estado asociado en los términos de esta Ley, no se clausurará el Protocolo, el cual seguirá a cargo del Notario Asociado, quien asentará en los volúmenes que tuviere en uso, la razón de haber dejado de actuar en aquéllos el Notario faltante, en la que expresará la fecha y la causa, observando en todo caso lo dispuesto en el artículo 173 de esta Ley.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 En el caso de que el Notario faltante tuviere Suplente, éste actuará hasta por noventa días hábiles más, únicamente con el fin de concluir lo realizado por el Notario substituido y expedir testimonios o copias, no pudiendo asentar un instrumento más. Transcurrido este término se procederá a la clausura y quedará a cargo del titular de la Dirección concluir los trámites siempre y cuando se haya justificado el pago de los impuestos correspondientes y sea jurídicamente procedente, lo que deberá ser en términos de esta Ley.
 
@@ -1957,9 +1957,9 @@ XI. Tramitar los asuntos relacionados con el notariado del Estado, y
 
 XII. Las demás que le señalen esta Ley y otros ordenamientos aplicables.
 
-*ADICIONADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 198 Bis.
+
+*ADICIONADO, P.O.18 DE DICIEMBRE DE 2025*
 
 Si la Dirección se percatase o tuviera a la vista un instrumento, testimonio y/o documento que se considere apócrifo o alterado, se retendrá y se hará la denuncia pertinente en la Fiscalía General de Justicia del Estado.
 
@@ -1969,9 +1969,9 @@ La Dirección no estará obligada a expedir testimonio o trámite alguno si se p
 
 Para vigilar que el funcionamiento de las notarías se realice con apego a la Ley, el titular de la Dirección podrá practicar u ordenar en cualquier tiempo la práctica de visitas de inspección. En este último caso, podrá facultar a los servidores públicos de la Dirección que deban llevarla a cabo.
 
-*REFORMADA, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 200.
+
+*REFORMADA, P.O.18 DE DICIEMBRE DE 2025*
 
 La Dirección practicará inspecciones ordinarias, que deberán llevarse a cabo obligatoriamente por lo menos una vez al año; inspecciones extraordinarias que se practicarán de manera aleatoria o cuando la Dirección lo considere necesario, así como especiales, cuando tenga conocimiento, por queja o por cualquier otro medio, de que un Notario ha incurrido en una probable contravención a la Ley.
 
@@ -2015,29 +2015,29 @@ IX. El Notario o la persona con quien se entienda la inspección, podrá formula
 
 X. Si la inspección fuera ordinaria, el Notario deberá ser notificado por lo menos con cinco días de anticipación, si la inspección fuera extraordinaria no será necesaria notificación previa y tratándose de inspección especial deberá ser notificado por lo menos con veinticuatro horas de anticipación, pudiendo inclusive llevarse a cabo tal notificación por correo certificado con acuse de recibo.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 202.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 La notificación de inspección sea esta ordinaria extraordinaria o especial, que practique el servidor público autorizado, se hará en días y horas hábiles en el domicilio de la notaría, mediante cédula de notificación que contendrá el nombre y apellidos del Notario, demarcación, el número y domicilio de la notaría, un extracto de la orden de inspección, que expresará el fundamento legal, el motivo de la inspección, fecha, hora, nombre y firma del servidor público que la practicará.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 203.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 Al practicarse la inspección, la Dirección podrá recoger alguno o todos los libros del protocolo, el apéndice, los folios u otros documentos en los que se encuentre irregularidades graves durante la inspección.
 
 Si de la inspección realizada, el servidor público que realiza la diligencia se percata de hechos o indicios constitutivos de delito, le dará vista inmediatamente a las autoridades correspondientes y a la Fiscalía General de Justicia del Estado.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 204.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 Las inspecciones a las notarías asociadas se llevarán a efecto en presencia de todos los notarios asociados que integren la notaría, siendo aplicables las disposiciones de este Capítulo.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 205.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 Si a la primera búsqueda el servidor público que practique la inspección ordinaria no encuentra al Notario o notarios cuya notaría es objeto de inspección, dejará citatorio por escrito, con su empleado o a falta de ambos con cualquier persona, para que espere a una hora determinada del día hábil siguiente. Si el Notario no acude a la cita la inspección se llevará a cabo con quien esté presente.
 
@@ -2087,9 +2087,9 @@ Cualquiera que sea el sentido de la resolución, deberá ser emitida dentro de l
 
 Con motivo del procedimiento de supervisión notarial, la Dirección podrá obtener pruebas y recabar informes, que le permitan determinar la responsabilidad del Notario.
 
-*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 214.
+
+*REFORMADO, P.O.18 DE DICIEMBRE DE 2025*
 
 Cuando se trate de inspecciones que deban practicarse a Notarios Asociados o Suplentes, se observarán las mismas disposiciones señaladas en esta sección.
 
@@ -2151,9 +2151,9 @@ Para efecto de las sanciones previstas en las fracciones I, II y III de este art
 
 Estas sanciones se notificarán personalmente al Notario responsable y se harán del conocimiento del Consejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O.18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 221.
+
+*REFORMADO PRIMER PÁRRAFO, P.O.18 DE DICIEMBRE DE 2025*
 
 Las sanciones a que se refiere el artículo anterior serán aplicables de manera gradual, pudiendo ser acumulativas las multas con cualquiera de las previstas en las fracciones I y III del artículo anterior.
 
@@ -2269,13 +2269,13 @@ En caso de cancelación de la Patente de un Notario titular, la titularidad de l
 
 (DEROGADO, P.O. 30 DE ABRIL DE 2025).
 
-*ADICIONADA, P.O. 30 DE ABRIL DE 2025*
-
 ##### SECCIÓN TERCERA · DEL PROCEDIMIENTO RELATIVO A LA APLICACIÓN DE SANCIONES
 
-*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
+*ADICIONADA, P.O. 30 DE ABRIL DE 2025*
 
 ###### Artículo 226 Bis.
+
+*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
 
 Para la aplicación de las sanciones previstas en las fracciones I, II y III del artículo 220 de esta Ley, se deberá observar el procedimiento siguiente:
 
@@ -2341,15 +2341,15 @@ Transcurrido el término referido, se hayan presentado o no alegatos, se mandar�
 
 VI. Resolución de la Queja: Desahogadas las pruebas, y en su caso presentados los alegatos de las partes, la Dirección resolverá en un plazo máximo de treinta días hábiles y no menor de quince días hábiles.
 
-*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
-
 ###### Artículo 226 Ter.
+
+*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
 
 Para la aplicación de la sanción prevista en la fracción IV del artículo 220 de esta Ley; si de la presentación de queja, se desprenden hechos que encuadren en los supuestos previstos en el artículo 225 de esta Ley, la Dirección procederá a notificar mediante oficio esta circunstancia al Secretario, para que por su conducto notifique al Ejecutivo del Estado quien dictará un acuerdo de inicio del procedimiento de sanción correspondiente, en el que ordenará a la Dirección sustancie el procedimiento en todas sus etapas y lo deje en estado para resolver, debiendo seguir las mismas reglas señaladas en el artículo anterior, pero con la salvedad de que la resolución será emitida por el citado Ejecutivo.
 
-*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
-
 ###### Artículo 226 Quater.
+
+*ADICIONADO, P.O. 30 DE ABRIL DE 2025*
 
 El procedimiento de queja concluirá por:
 
@@ -2365,9 +2365,9 @@ V. Caducidad por inactividad procesal durante el termino de ciento ochenta días
 
 VI. Acuerdo convenido en proceso de conciliación entre las partes.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Articulo 226 Quinquies.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Posterior a la sanción, el Notario sancionado tendrá quince días hábiles para llegar a un acuerdo convenido entre las partes, transcurrido el plazo la sanción quedará firme.
 
@@ -2509,15 +2509,15 @@ XXVI. Promover entre sus agremiados el uso de las nuevas tecnologías en materia
 
 XXVII. Las demás que establezca esta Ley, su Reglamento y otras disposiciones aplicables.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2025*
-
 ###### Artículo 239.
+
+*REFORMADO, P.O. 30 DE ABRIL DE 2025*
 
 El Consejo estará integrado por un Presidente, un Secretario, un Vocal Propietario y un Suplente, que serán electos por los notarios en ejercicio en el Estado de Tlaxcala, mediante convocatoria oficial a solicitud del Ejecutivo y de algún miembro de la Directiva del Consejo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 240.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Para ser miembro de la Directiva del Consejo se requiere ser Notario en ejercicio y no haber sido condenado mediante sentencia firme por delito doloso.
 
@@ -2529,15 +2529,15 @@ Los cargos del Consejo son gratuitos, de aceptación voluntaria y en ningún cas
 
 La cesación del ejercicio del notariado implica la del cargo de Consejero.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2025*
-
 ###### Artículo 243.
+
+*REFORMADO, P.O. 30 DE ABRIL DE 2025*
 
 La Directiva del Consejo, a solicitud del Ejecutivo, convocará a reunión plenaria para las sesiones ordinarias, bastará con la convocatoria del Presidente del Consejo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 244.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Consejo podrá solicitar a la Dirección que practique u ordene la inspección extraordinaria a un Notario, la que deberá efectuarse dentro de los quince días hábiles siguientes a la solicitud. Un Notario designado por el propio Consejo, podrá acompañar al servidor público que practique la inspección.
 

@@ -60,9 +60,9 @@ VI. Definir la competencia de los sujetos, así como la coordinación entre los 
 
 VII. Verificar el cumplimiento de la Ley y la imposición de sanciones.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 10 DE MARZO DE 2026*
-
 ###### ARTÍCULO 4º.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 10 DE MARZO DE 2026*
 
 Para efectos de la presente Ley, se entenderá por:
 
@@ -384,9 +384,9 @@ XXI. Difundir y promover en su página web institucional, las fiestas tradiciona
 
 XXII. Las demás que esta Ley y otros ordenamientos le señalen.
 
-*REFORMADO EN EL P.O. EL 08 DE MAYO 2025*
-
 ###### ARTICULO 10.
+
+*REFORMADO EN EL P.O. EL 08 DE MAYO 2025*
 
 Los municipios deberán establecer en el primer semestre de su gestión el consejo consultivo municipal de turismo, con el objeto de coordinar, proponer y formular las estrategias y acciones de la administración pública municipal, con el fin de lograr un desarrollo integral de la actividad turística en el municipio.
 
@@ -406,9 +406,9 @@ Los cargos de este consejo serán honoríficos, por lo que las personas que los 
 
 La toma de protesta de los consejos consultivos municipales, la deberá celebrar por la persona titular de la presidencia del consejo consultivo estatal o a quien designe.
 
-*DENOMINACIÓN REFORMADA P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ### TITULO TERCERO · DEL PROGRAMA SECTORIAL DE TURISMO; DEL SISTEMA DE INFORMACION TURISTICA; Y DEL CATÁLOGO ESTATAL DE TURISMO
+
+*DENOMINACIÓN REFORMADA P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 #### Capítulo I · Del Programa Sectorial de Turismo
 
@@ -428,9 +428,9 @@ La Secretaría al aplicar el programa, las políticas, objetivos y prioridades q
 
 #### Capítulo II · Del Sistema de Información Turística
 
-*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 14.
+
+*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 La Secretaría en coordinación con los prestadores de servicios turísticos, creará un sistema integral de información, que permita conocer los recursos, características y participantes de la actividad turística, así como integrar y actualizar el Catálogo Estatal de Turismo.
 
@@ -448,9 +448,9 @@ Los datos y estadísticas captados por medio del Sistema Integral de Informació
 
 Del Catálogo Estatal de Turismo
 
-*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 17.
+
+*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 En el Catálogo Estatal de Turismo quedarán inscritos los prestadores de servicios turísticos, los establecimientos en que se ofrezcan sus servicios y las características de éstos.
 
@@ -458,9 +458,9 @@ En el Catálogo Estatal de Turismo quedarán inscritos los prestadores de servic
 
 La operación, administración y actualización del Catálogo Estatal de Turismo estarán a cargo de la Secretaría; dicho Catálogo tendrá fines exclusivamente de promoción turística, y su integración será de carácter voluntario para los prestadores de servicios turísticos que soliciten su inscripción ante la Secretaría, siempre que cumplan con los requisitos previstos en el artículo 19 de la presente Ley.
 
-*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 18.
+
+*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 Los prestadores de servicios turísticos, así como las personas físicas y morales que se inscriban en el Catálogo Estatal de Turismo, tendrán los siguientes beneficios:
 
@@ -474,9 +474,9 @@ IV. Participar en los programas de capacitación turística que promueva o lleve
 
 V. Recibir el apoyo institucional de la Secretaría, siempre y cuando sea solicitado, para el beneficio común del sector turístico.
 
-*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 19.
+
+*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 El Catálogo Estatal de Turismo deberá contener cuando menos, los siguientes datos:
 
@@ -506,9 +506,9 @@ Asimismo, las personas físicas y morales propietarias de bienes muebles e inmue
 
 La Secretaría impulsará y realizará la renovación y mejora de la Planta Turística, a través de asistencia técnica y de asesoramiento financiero.
 
-*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 22.
+
+*REFORMADO P.O. DEL 17 DE NOVIEMBRE DE 2026*
 
 La Secretaría, a través de la realización de estudios sociales y de mercado, así como de la consulta al Catálogo Estatal de Turismo, estimulará y promoverá entre la iniciativa privada y el sector social, la creación y operación de cadenas productivas y redes de valor en torno a los desarrollos turísticos nuevos y existentes, con el fin de impulsar la economía local y buscar el desarrollo regional.
 
@@ -580,9 +580,9 @@ La Secretaría promoverá las acciones de coordinación y formulará recomendaci
 
 La Secretaría podrá solicitar a la dependencia competente, el registro de las instituciones educativas establecidas en el Estado, dedicadas a la especialización en las diferentes ramas de la actividad y servicios turísticos, reconocidas oficialmente, con el objeto de informar a los prestadores de servicios turísticos, sobre la validez oficial y el nivel académico de dichas instituciones educativas.
 
-*REFORMADO EN EL P.O. DEL 02 DE MARZO DE 2026*
-
 ###### ARTICULO 35.
+
+*REFORMADO EN EL P.O. DEL 02 DE MARZO DE 2026*
 
 La Secretaría diseñará y aplicará los programas de capacitación, y se coordinará con la Secretaría de Turismo Federal, dependencias federales, estatales y municipales, así como con organismos de los sectores social y privado, a efecto de obtener su asistencia y colaboración para la impartición de cursos de capacitación turística, tanto a prestadores de servicios turísticos, como a servidores públicos.
 
@@ -620,9 +620,9 @@ V. La protección del medioambiente, y
 
 VI. La innovación tecnológica en la prestación de los servicios turísticos.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 25 DE MARZO DE 2026*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 25 DE MARZO DE 2026*
 
 El reconocimiento a que se refiere el artículo anterior será entregado por el Ejecutivo del Estado anualmente. La convocatoria que al efecto se emita, establecerá sus características, condiciones y requisitos para su otorgamiento.
 
@@ -638,9 +638,9 @@ El turismo social comprende todos aquellos programas, mecanismos y acciones que 
 
 La Secretaría podrá concertar acuerdos con los prestadores de servicios turísticos para lograr una oferta razonable de paquetes, planes y circuitos turísticos a precios y condiciones adecuadas, que fortalezcan el desarrollo del turismo social.
 
-*REFORMADO P.O. DEL EDO. DEL 02 DE OCTUBRE 2025*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO P.O. DEL EDO. DEL 02 DE OCTUBRE 2025*
 
 La Secretaría concertará con los sectores social y privado su participación en programas, que hagan posible el cumplimiento de los objetivos turísticos en beneficio de los diferentes sectores que integran la población en general, y desarrollará en conjunto con el sector privado y social, acciones específicas para la atención de los grupos de atención prioritaria.
 
@@ -666,13 +666,13 @@ La Secretaría concertará con los prestadores de servicios turísticos, descuen
 
 En los espacios y actividades destinados al turismo infantil, los prestadores de servicios turísticos deberán contar con personal expresamente capacitado para garantizar la seguridad de los infantes, que hagan uso de las instalaciones y actividades a ellos reservadas.
 
-(MODIFICA SU DENOMINACIÓN EN EL P.O. DEL EDO. DEL 28 NOVIEMBRE 2025)
-
 #### Capítulo III · Del Turismo de Aventura y Naturaleza
 
-*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
+(MODIFICA SU DENOMINACIÓN EN EL P.O. DEL EDO. DEL 28 NOVIEMBRE 2025)
 
 ###### ARTICULO 50.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
 
 La Secretaría impulsará y promoverá el turismo de aventura y naturaleza, el cual comprende todos aquellos viajes que tienen como fin realizar actividades recreativas asociadas a desafíos impuestos por la naturaleza, en condiciones adecuadas de seguridad, dentro de las cuales se clasifican entre otras, buceo, rapel, ciclismo de montaña, descenso en ríos.
 
@@ -684,15 +684,15 @@ Las dependencias y las entidades de la administración pública del Estado, coor
 
 Las personas físicas, o morales que se dediquen a prestar sus servicios para desarrollar turismo de aventura y naturaleza, deberán contar con el permiso de funcionamiento, y cumplir con los requisitos establecidos en el Reglamento derivado de la presente Ley.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
-
 ###### ARTICULO 52.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
 
 Las personas físicas, o morales que obtengan el permiso de funcionamiento deberán cumplir en forma permanente con las condiciones de operación establecidas en la normatividad vigente y demás ordenamientos legales relativos a la regulación de la prestación del servicio, por lo que para este fin la Secretaría realizará en forma periódica, visitas de verificación en los términos establecidos en la presente Ley y su Reglamento.
 
-*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
-
 ###### ARTICULO 53.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 28 DE NOVIEMBRE 2025*
 
 El prestador de servicios turísticos y el turista, estarán obligados a respetar el medio ambiente en el que se desarrollen las actividades de turismo de aventura y naturaleza, para lo cual deberán apegarse a lo establecido en las leyes aplicables en la materia.
 
@@ -722,9 +722,9 @@ La Secretaría, en coordinación con los ayuntamientos, promoverán y fomentará
 
 La Secretaría en conjunto con la Secretaría de Educación de Gobierno del Estado, promoverá programas que difundan la importancia de respetar y conservar los atractivos turísticos, así como mostrar un espíritu de servicio y hospitalidad hacia el turista nacional y extranjero.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 59.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 La Secretaría, en coordinación con la Secretaría Estatal de Cultura, establecerá programas que tengan como finalidad fomentar y promover la cultura del Estado, así como la difusión del patrimonio cultural, histórico, artístico y arqueológico, con apego a la legislación federal y estatal aplicables en la materia; dichos programas deberán ser difundidos entre los prestadores de servicios turísticos en la Entidad
 
@@ -756,9 +756,9 @@ La gastronomía local se incluirá en las campañas de promoción del turismo.
 
 La Secretaría podrá actuar en coordinación con los prestadores de los servicios gastronómicos y turísticos, e instituciones educativas, para el rescate, preservación y promoción de las tradiciones gastronómicas de la Entidad.
 
-*CAPÍTULO ADICIONADO EN EL P.O DEL EDO. DEL 21 DE MARZO DE 2025*
-
 #### Capitulo IX · Del Enoturismo
+
+*CAPÍTULO ADICIONADO EN EL P.O DEL EDO. DEL 21 DE MARZO DE 2025*
 
 ###### ARTÍCULO 62 QUÁTER.
 
@@ -1170,9 +1170,9 @@ VIII. Hacer propuestas a la Secretaría sobre el diseño y los elementos de las 
 
 IX. Elegir por mayoría a la persona merecedora del premio estatal de turismo, que refiere el artículo 40 de esta ley
 
-*ARTICULO REFORMADO EN EL P.O. DEL 08 DE MAYO 2025*
-
 ###### ARTICULO 87.
+
+*ARTICULO REFORMADO EN EL P.O. DEL 08 DE MAYO 2025*
 
 La persona que presida el Consejo tendrá las siguientes atribuciones:
 
@@ -1202,9 +1202,9 @@ VI. Designar subcomisiones para el trámite de asuntos específicos dentro del C
 
 #### Capítulo III · De la Integración de los Consejos Consultivos Regionales Municipales
 
-*REFORMADO EN EL P.O. DEL EDO. EL 08 DE MAYO 2025*
-
 ###### ARTICULO 88.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 08 DE MAYO 2025*
 
 Se integrarán cuatro consejos consultivos regionales municipales que conocerán de los aspectos técnicos y económicos, inherentes al servicio de turismo en todas sus modalidades, con el fin de emitir a las autoridades las opiniones correspondientes en dicha materia.
 
@@ -1292,9 +1292,9 @@ En un plazo no mayor a quince días de la aprobación del acta de sesión, deber
 
 #### Capítulo IV · De las Funciones de los Consejos Consultivos
 
-*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 08 DE MAYO 2025*
-
 ###### ARTICULO 90.
+
+*ARTICULO REFORMADO EN EL P.O. DEL EDO. EL 08 DE MAYO 2025*
 
 El Consejo Consultivo Estatal, los consejos consultivos regionales municipales, y los consejos consultivos municipales, tendrán las siguientes funciones:
 

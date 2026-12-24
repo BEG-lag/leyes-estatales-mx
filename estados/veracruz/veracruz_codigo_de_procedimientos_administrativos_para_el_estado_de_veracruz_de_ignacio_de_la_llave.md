@@ -22,9 +22,9 @@ numbering_gaps:
 
 ### TÍTULO PRIMERO · PRINCIPIOS GENERALES
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 Las disposiciones del presente Código tienen por objeto regular las bases generales de los actos y procedimientos de la Administración Pública; del recurso de revocación, el juicio contencioso administrativo ante el órgano jurisdiccional competente; así como la calificación y sanción a servidores públicos estatales y municipales respecto de faltas administrativas graves y a particulares vinculados con éstas, en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -36,9 +36,9 @@ Los procedimientos administrativos, así como los recursos y medios de impugnaci
 
 A falta de disposición expresa, se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Veracruz, siempre que las disposiciones de este último no contravengan al presente Código y sean congruentes con los principios que rigen el procedimiento administrativo y el juicio contencioso en el Estado. Los recursos y medios de impugnación no previstos en el presente Código o en las leyes especiales se tendrán por inexistentes o insubsistentes.
 
-*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 2.
+
+*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
 
 Para efectos del presente Código, se entenderá por:
 
@@ -114,9 +114,9 @@ XXX. Tribunal: El Tribunal de Justicia Administrativa del Estado de Veracruz; y
 
 XXXI. UMA: La Unidad de Medida y Actualización que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 3.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 La Administración Pública, conforme a los principios de descentralización, desconcentración, coordinación, cooperación, eficiencia y eficacia, deberá abstenerse de prácticas que impliquen vías de hecho administrativas contrarias a los derechos humanos y a las disposiciones previstas en este Código o en otras normas.
 
@@ -128,9 +128,9 @@ Para su debida validez y eficacia, las comunicaciones entre los servidores públ
 
 El incumplimiento de las disposiciones previstas en este ordenamiento dará lugar a la responsabilidad de los servidores públicos, en términos de la Ley General y la Ley de Responsabilidades Administrativas, sin perjuicio de las demás responsabilidades que señalen las leyes del Estado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 El procedimiento administrativo y el juicio contencioso se regirán por los principios de legalidad, prosecución del interés público, igualdad y proporcionalidad, respeto a los derechos humanos, verdad material, imparcialidad, sencillez, celeridad, oficiosidad, eficacia, publicidad, gratuidad y buena fe; adicionalmente el Tribunal observará en sus actuaciones los principios de autonomía, celeridad, plena jurisdicción, razonabilidad, presunción de inocencia, tipicidad y debido proceso; en consecuencia:
 
@@ -256,9 +256,9 @@ IV. Que sea expedido sin que medie error respecto a la referencia específica de
 
 #### CAPÍTULO II · DE LA EFICACIA Y LA EJECUTIVIDAD
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 El acto administrativo será válido mientras su invalidez no haya sido declarada por el Tribunal, en términos de las normas jurídicas aplicables o, en su defecto, de este Código.
 
@@ -276,9 +276,9 @@ I. Los que otorguen un beneficio, concesión, licencia, permiso o autorización 
 
 II. Los que ordenen la inspección, investigación o vigilancia en los términos de este Código y demás normas aplicables. En este supuesto, dichos actos serán exigibles desde la fecha en que los expida la Administración Pública.
 
-*REFORMADO, PRIMER PARRAFO; G.O. 05 DE AGOSTO DE 2005*
-
 ###### Artículo 12.
+
+*REFORMADO, PRIMER PARRAFO; G.O. 05 DE AGOSTO DE 2005*
 
 Los actos administrativos, tales como reglamentos, decretos, acuerdos, circulares, o cualesquiera otras disposiciones de observancia general, obligan y surten sus efectos, tres días después de la fecha de su publicación en la Gaceta Oficial del estado, a menos que en ellos se señale expresamente el día del inicio de su vigencia.
 
@@ -292,9 +292,9 @@ Los manuales de organización que expidan las dependencias y entidades, se hará
 
 El inicio de la vigencia de los actos que refiere el primer párrafo de este artículo, se sujetará a los términos que, al efecto dispone la Ley de la Gaceta Oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, G.O. 29 DE AGOSTO DE 2007*
-
 ###### Artículo 13.
+
+*REFORMADO, G.O. 29 DE AGOSTO DE 2007*
 
 Los actos administrativos que indica el párrafo primero del artículo anterior, sólo podrán ser abrogados o derogados por otro posterior que así lo declare expresamente, o porque contenga disposiciones total o parcialmente incompatibles con el anterior, siempre que el acto anterior sea de igual o menor jerarquía que el posterior.
 
@@ -308,9 +308,9 @@ El acto administrativo válido es ejecutivo cuando el ordenamiento jurídico apl
 
 #### CAPÍTULO III · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN
 
-*REFORMADO, PRIMER PARRAFO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 16.
+
+*REFORMADO, PRIMER PARRAFO, G.O. 2 DE FEBRERO DE 2004*
 
 La omisión o irregularidad de cualquiera de los elementos de validez exigidos por el artículo 7 de este Código, producirá la nulidad del acto administrativo. De igual manera, serán nulas las comunicaciones entre servidores públicos que omitan los requisitos previstos en el segundo párrafo del artículo 3 del presente ordenamiento.
 
@@ -326,9 +326,9 @@ El acto anulable se considerará válido; gozará de presunción de legalidad y 
 
 El saneamiento del acto anulable, tendrá por efecto que éste se considere como si siempre hubiere sido válido.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 El superior jerárquico podrá, de oficio, reconocer la ausencia de alguno de los elementos de validez del acto administrativo en ejercicio de su facultad de revisión y en consecuencia, revocarlo o modificarlo en vía administrativa. También podrá revocarlo de oficio, cuando sobrevengan cuestiones de oportunidad e interés público previstos en Ley.
 
@@ -418,9 +418,9 @@ Los menores de edad, los sujetos a interdicción, las sucesiones, los concursos 
 
 Cuando una solicitud o promoción se formule por dos o más personas, deberán designar un representante común de entre ellas. Si no se hace el nombramiento, la autoridad o el Tribunal tendrán como representante común a la persona mencionada en primer término. Los interesados podrán revocar, en cualquier momento, la designación del representante común, nombrando a otro, lo que se hará saber por escrito a la autoridad o al Tribunal.
 
-*REFORMADO, G.O. 6 DE ENERO DE 2003*
-
 ###### Artículo 31.
+
+*REFORMADO, G.O. 6 DE ENERO DE 2003*
 
 En el juicio contencioso la autoridad podrá, mediante simple oficio, acreditar delegados, los que tendrán amplias facultades para ofrecer y rendir pruebas, formular alegatos, interponer recursos, comparecer a las audiencias, recibir documentos y formular otras promociones; pero no podrán desistirse del juicio de lesividad, ni delegar sus facultades a terceros.
 
@@ -464,9 +464,9 @@ En el juicio contencioso no se producirá la caducidad de la instancia por inact
 
 #### CAPÍTULO IV · DE LOS TÉRMINOS Y NOTIFICACIONES
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 37.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
 
 Las notificaciones se efectuarán, a más tardar, el día hábil siguiente al en que se dicte el acto administrativo, resolución, acuerdo o sentencia según sea el caso, y se harán:
 
@@ -570,9 +570,9 @@ V. Si se resuelve que la notificación fue legalmente practicada y, como consecu
 
 ##### SECCIÓN PRIMERA · DE LAS REGLAS GENERALES
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 45.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 En el procedimiento administrativo, en el recurso de revocación, en el juicio contencioso y en la calificación e imposición de sanciones por faltas administrativas se admitirán toda clase de pruebas, excepto la confesional de las autoridades mediante absolución de posiciones, las que no tengan relación con el asunto, las que resulten inútiles para la decisión del caso, así como las que sean contrarias al derecho.
 
@@ -590,9 +590,9 @@ Sólo los hechos están sujetos a prueba; el derecho lo estará únicamente cuan
 
 Los hechos notorios no necesitan ser probados y las autoridades o el Tribunal deben invocarlos, aunque no hayan sido alegados por las partes.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 49.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
 
 Los servidores públicos y los terceros están obligados en todo tiempo a prestar auxilio a las autoridades o al Tribunal en la averiguación de la verdad; en consecuencia, deben, sin demora, exhibir documentos y cosas que tengan en su poder, cuando para ello fueren requeridos en vía de informes. Las autoridades y el Tribunal tienen la facultad y el deber de compeler a los servidores públicos y a los terceros por los medios de apremio para que cumplan con esta obligación; en caso de oposición, oirán las razones en que la funden y resolverán lo conducente sin ulterior recurso.
 
@@ -710,17 +710,17 @@ Cuando el citado para absolver posiciones no comparezca, el personal actuante de
 
 ##### SECCIÓN TERCERA · DE LOS DOCUMENTOS PÚBLICOS Y PRIVADOS
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 66.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 Son documentos públicos, todos aquellos que sean expedidos por las personas en ejercicio del servicio público. Son documentos privados los que no cumplan con la condición anterior.
 
 La calidad de públicos se demuestra por la existencia regular sobre los documentos, de sellos, firmas u otros signos exteriores que, en su caso, prevengan las normas, salvo prueba en contrario.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 67.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 Los documentos públicos expedidos por autoridades de la Federación, de las entidades federativas o de los municipios, harán fe en el Estado de Veracruz, sin necesidad de legalización.
 
@@ -814,9 +814,9 @@ La falta de cumplimiento de alguno de los requisitos para el ofrecimiento de la 
 
 Los servidores públicos no están obligados a declarar como testigos. Sólo cuando la autoridad o el Tribunal lo estimen indispensable para la investigación de la verdad, se les solicitará que rindan su testimonio por oficio, conforme al interrogatorio escrito que para tal efecto presente el oferente de la prueba.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 81.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 La autoridad o el Tribunal señalarán día y hora para la recepción de la prueba testimonial. Para el examen de los testigos se presentarán, al ofrecerse la prueba, interrogatorios escritos. Las preguntas deberán tener relación directa con los puntos controvertidos, no serán contrarias al derecho deberán estar concebidas en términos claros y precisos, sin que pueda ir implícita la respuesta en ellas ni se comprenda en una sola más de un hecho.
 
@@ -1062,15 +1062,15 @@ Al hacer la aclaración, las autoridades o el Tribunal, no podrán modificar los
 
 #### CAPÍTULO I
 
-*REFORMADO, G.O. 22 DE ABRIL DE 2003*
-
 ###### Artículo 121.
+
+*REFORMADO, G.O. 22 DE ABRIL DE 2003*
 
 Las disposiciones de este Código se aplicarán a los actos que emita la Administración Pública dentro del procedimiento administrativo y que produzcan efectos en la esfera jurídica de los particulares.
 
-*REFORMADO, G.O. 22 DE ABRIL DE 2003*
-
 ###### Artículo 122.
+
+*REFORMADO, G.O. 22 DE ABRIL DE 2003*
 
 El procedimiento administrativo podrá iniciarse de oficio o a petición del interesado y tenderá a asegurar el cumplimiento de los fines de la Administración Pública, así como a garantizar los derechos e intereses legítimos de los particulares, de conformidad con lo dispuesto en las normas aplicables.
 
@@ -1168,9 +1168,9 @@ En el caso de que la recusación sea procedente y fundada, la resolución respec
 
 Si se declarara improcedente o infundada la causa de recusación que se hubiere alegado, el recusante no podrá volver a hacer valer alguna otra causa de recusación, en ese procedimiento, a menos que sea superveniente o que en su defecto, haya cambio de servidor público, en cuyo caso podrá hacer valer la causal de impedimento respecto a éste.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 La intervención del servidor público que se encuentre en alguno de los supuestos del artículo 128 de este Código, no implicará la invalidez de los actos administrativos en que haya intervenido, cuando éstos sean favorables al particular, pero en todo caso dará lugar a responsabilidad administrativa, en términos de la Ley General y la Ley de Responsabilidades Administrativas.
 
@@ -1204,9 +1204,9 @@ IV. Las pruebas que, en su caso, se ofrezcan; y
 
 VII. El lugar, fecha y firma del interesado o, en su caso, la de su representante o apoderado legal.
 
-*REFORMADO PRIMER PARRAFO, G.O. 6 DE ENERO DE 2003*
-
 ###### Artículo 140.
+
+*REFORMADO PRIMER PARRAFO, G.O. 6 DE ENERO DE 2003*
 
 Cuando el escrito inicial no contenga los requisitos o no se acompañe de los documentos previstos en el artículo anterior, la autoridad prevendrá por escrito y por una sola vez al interesado o, en su caso, a su representante o apoderado legal, para que dentro del plazo de cinco días siguientes al en que surta efectos la notificación de dicha prevención, subsane la falta. En el supuesto de que en el plazo señalado no se cumpla con la prevención o se cumpla parcialmente, la autoridad resolverá que se tiene por no presentada la solicitud.
 
@@ -1392,9 +1392,9 @@ Las autoridades podrán, de conformidad con las normas, verificar bienes, person
 
 Al efecto, las autoridades fiscales podrán designar por escrito a notificadores, inspectores, auditores, verificadores y visitadores para que, con ese carácter, diligencien los actos administrativos que se les encomienden.
 
-*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 162-A.
+
+*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
 
 Las autoridades fiscales podrán solicitar de los contribuyentes, responsables solidarios o terceros, datos, informes o documentos para planear y programar actos de fiscalización, sin cumplir con lo dispuesto por las fracciones IV, V, VI, y VII del Artículo del Artículo 177 de este Código.
 
@@ -1424,9 +1424,9 @@ VI. Allegarse las pruebas necesarias para formular la denuncia, querella o decla
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inician con el primer acto que se notifique al contribuyente.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 164 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 Las autoridades fiscales podrán:
 
@@ -1584,9 +1584,9 @@ El plazo a que se refiere el primer párrafo de este artículo podrá ampliarse 
 
 Cuando las autoridades no cierren el acta final de visita o no notifiquen el oficio de observaciones o, en su caso, el de conclusión de la revisión dentro de los plazos mencionados, ésta se entenderá concluida en esa fecha, quedando sin efectos la orden y las actuaciones derivadas de dicha visita o revisión.
 
-*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 173 A.
+
+*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
 
 Los plazos para concluir las visitas domiciliarias o las revisiones de gabinete a que se refiere el primer párrafo del artículo anterior y los plazos de las pórrogas que procedan conforme a dicho artículo, se suspenderán en los casos de:
 
@@ -1628,9 +1628,9 @@ III. Embargar precautoriamente los bienes o la negociación u ordenar la prácti
 
 IV. Requerir la presentación del documento omitido en un plazo de quince días para el primer requerimiento, y de seis días para el subsecuente. Si no se atiende el requerimiento se impondrá la multa correspondiente, en términos de la ley de la materia. La autoridad en ningún caso formulará más de dos requerimientos por una misma omisión.
 
-*ADICIONADO. G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 176 Bis.
+
+*ADICIONADO. G.O. 16 DE DICIEMBRE DE 2013*
 
 Las declaraciones que presenten los contribuyentes, serán definitivas y sólo se podrán modificar por el propio contribuyente hasta en tres ocasiones, siempre que no se haya iniciado el ejercicio de las facultades de comprobación.
 
@@ -1676,9 +1676,9 @@ III. Quince días contados a partir del siguiente a aquel en que se le notificó
 
 Los plazos a que se refieren las fracciones II y III de este artículo, se podrán ampliar por las autoridades fiscales por diez días más, siempre que, mediante escrito, sea solicitado por el interesado antes de vencer el plazo de que dispone para presentar la documentación solicitada, cuando se trate de informes cuyo contenido sea difícil de proporcionar o de difícil obtención.
 
-*REFORMADO, G.O. 2 FEBRERO 2004*
-
 ###### Artículo 179.
+
+*REFORMADO, G.O. 2 FEBRERO 2004*
 
 Se presumirán ciertos, salvo prueba en contrario, los hechos afirmados en los dictámenes que, conforme a las disposiciones fiscales federales, formulen los contadores públicos sobre los estados financieros de los contribuyentes; en cualquier otro dictamen que tenga repercusión fiscal formulado por contador público o relación con el cumplimiento de las disposiciones fiscales; o bien en las aclaraciones que dichos contadores formulen respecto de sus dictámenes.
 
@@ -1766,9 +1766,9 @@ III. Señalen el nombre o domicilio de un tercero, real o ficticio, si se compru
 
 IV. Se refieran a cobros o pagos efectuados por el contribuyente o por su cuenta, por persona interpósita o ficticia.
 
-*REFORMADO PRIMER ÁRRAFO, G.O. 16 DE DICIEMBRE DE 2013*
-
 ###### Artículo 187.
+
+*REFORMADO PRIMER ÁRRAFO, G.O. 16 DE DICIEMBRE DE 2013*
 
 Las autoridades fiscales emitirán la resolución al procedimiento a través del cual ejerzan cualesquiera de las facultades de comprobación a que alude este Capítulo, dentro de un plazo máximo de seis meses, contados a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que se concluyan los plazos a que se refiere la fracción VI del artículo 177 de este Código.
 
@@ -1872,9 +1872,9 @@ II. A petición del interesado, para garantizar un crédito fiscal; o
 
 III. Cuando a criterio razonado de la autoridad fiscal hubiere peligro de que el obligado se ausente, enajene u oculte bienes o realice cualquier maniobra tendente a evadir el cumplimiento del crédito fiscal. La resolución que determino el crédito se notificará al interesado dentro de los treinta días posteriores a la fecha del embargo precautorio. Si el crédito fiscal se cubre en la diligencia del requerimiento de pago, el deudor no estará obligado a pagar gastos de ejecución.
 
-*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 196-A.
+
+*ADICIONADO, G.O. 2 DE FEBRERO DE 2004*
 
 Sin perjuicio de lo señalado en el artículo anterior, se podrá practicar embargo precautorio sobre los bienes o la negociación del contribuyente, para asegurar el interés fiscal, cuando:
 
@@ -1904,9 +1904,9 @@ El notificador ejecutar designado por la oficina en que sea radicado el crédito
 
 Si el requerimiento de pago se hizo por edicto, la diligencia de embargo se entenderá con una autoridad administrativa estatal o municipal de la circunscripción donde estén ubicados los bienes, salva que en el momento de iniciarse la diligencia compareciera el deudor, en cuyo caso se entenderá con él.
 
-*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 198.
+
+*REFORMADO; G.O. 21 DE DICIEMBRE DE 2012*
 
 La persona con quien se entienda la diligencia de embargo, tendrá derecho a señalar los bienes en que éste se deba trabar, siempre que los mismos sean de fácil realización o venta, sujetándose al orden siguiente:
 
@@ -1924,9 +1924,9 @@ V. Negociaciones comerciales, industriales o agropecuarias.
 
 La persona con quien se entienda la diligencia de embargo podrá designar dos testigos y, si no lo hiciere o al terminar la diligencia los testigos designados se negaren a firmar, así lo hará constar el ejecutor en el acta, sin que tales circunstancias afecten la legalidad del embargo.
 
-*REFORMADO, PRIMER PÁRRAFO.G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 199.
+
+*REFORMADO, PRIMER PÁRRAFO.G.O. 21 DE DICIEMBRE DE 2012*
 
 El notificador ejecutor podrá señalar bienes sin sujetarse al orden establecido en el artículo anterior:
 
@@ -1942,9 +1942,9 @@ b) Bienes que ya reportaren cualquier gravamen real.
 
 El ejecutor deberá señalar, invariablemente, bienes que sean de fácil realización o venta. En el caso de bienes inmuebles, el ejecutor solicitará al deudor o a la persona con quien se entienda la diligencia que manifieste bajo protesta de decir verdad si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Para estos efectos, el deudor o la persona con quien se entienda la diligencia deberá acreditar fehacientemente dichos hechos dentro de los 15 días siguientes a aquel en que se inició la diligencia correspondiente, haciéndose constar esta situación en el acta que se levante o bien, su negativa.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
-
 ###### Artículo 199 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
 
 La inmovilización que proceda como consecuencia del embargo de depósitos o seguros a que se refiere el 198 fracción I del presente Código, así como la inmovilización de depósitos bancarios, seguros o cualquier otro depósito en moneda nacional o extranjera que se realice en cualquier tipo de cuenta que tenga a su nombre el contribuyente en las entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, derivado de créditos fiscales firmes, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro, incluidas las aportaciones voluntarias que se hayan realizado hasta por el monto de las aportaciones que se hayan realizado conforme a la Ley de la materia, sólo se procederá hasta por el importe del crédito y sus accesorios, siempre y cuando éste se encuentre firme y sea exigible al momento del embargo de los depósitos bancarios y el mismo no se encuentre garantizado en alguna de las formas previstas en el artículo 51 del Código número 18 Financiero para el Estado de Veracruz de Ignacio de la Llave. La autoridad fiscal que haya ordenado la inmovilización, girará oficio solicitando a la unidad administrativa competente de la Comisión Nacional Bancaria y de Valores, de la Comisión Nacional de Seguros y Fianzas o de la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o a la entidad financiera o sociedad cooperativa de ahorro y préstamo a la que corresponda la cuenta, a efecto de que esta última de inmediato la inmovilice y conserve los fondos depositados.
 
@@ -1956,9 +1956,9 @@ La entidad financiera o la sociedad cooperativa de ahorro y préstamo informará
 
 Si al transferirse el importe al Fisco Estatal el contribuyente considera que éste es superior al crédito fiscal, deberá demostrar tal hecho ante el superior jerárquico de la autoridad fiscal ejecutora, con prueba documental suficiente, para que dicha autoridad proceda a la devolución de la cantidad transferida en exceso en términos del artículo 45 fracción II y 46 del Código Financiero para el Estado de Veracruz de Ignacio de la Llave, en un plazo no mayor de veinte días. Si a juicio de la autoridad fiscal, las pruebas no son suficientes, se lo notificará al interesado haciéndole saber que puede hacer valer el recurso de revocación correspondiente.
 
-*ADICIONADO, G.O. 30 DE DICIEMBRE DE 2014*
-
 ###### Artículo 199 Ter.
+
+*ADICIONADO, G.O. 30 DE DICIEMBRE DE 2014*
 
 En el caso de créditos fiscales estatales, la autoridad fiscal solicitará a las instituciones de crédito información de cuentas bancarias de contribuyentes deudores, así como su aseguramiento, inmovilización y, en su caso, transferencia de saldos.
 
@@ -2038,9 +2038,9 @@ Si no fuere factible romper a forzar las cerraduras de cajas y otros objetos uni
 
 El notificador ejecutor subsanará cualquier otra dificultad que se suscite en la diligencia de embargo, dando aviso de inmediato al jefe de la oficina ejecutara.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE FEBRERO DE 2004*
-
 ###### Artículo 210.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 2 DE FEBRERO DE 2004*
 
 El jefe de la oficina ejecutara, bajo su responsabilidad, nombrará y removerá libremente a los depositarios, quienes tendrán el carácter de administradores en los embargos de bienes inmuebles; o de interventores con cargo a la caja o de administradores en los embargos de negociaciones comerciales, industriales o agropecuarias, sin perjuicio de las determinaciones de las autoridades jurisdiccionales competentes. Cuando el nombrado no aceptare el cargo o el jefe de la oficina exactora no lo hubiere designado, el ejecutor podrá efectuar el nombramiento correspondiente dentro de la misma diligencia de embargo.
 
@@ -2346,177 +2346,177 @@ Para resolver sobre la preferencia de derechos, se estará a lo dispuesto por lo
 
 #### CAPÍTULO IV · DEL PROCEDIMIENTO ADMINISTRATIVO PARA EL FINCAMIENTO DE RESPONSABILIDADES A LOS SERVIDORES PÚBLICOS
 
-*DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 251.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 252.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 252 Bis.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 252 Ter.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 253.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 254.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 255.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 256.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 257.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 258.
 
-Derogado.
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+Derogado.
 
 ###### Artículo 259.
 
-Derogado.
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2017*
 
-*REFORMADA SU DENOMINACIÓN, G.O. 13 DE AGOSTO DE 2013*
+Derogado.
 
 #### CAPÍTULO V · DEL PROCEDIMIENTO ADMINISTRATIVO PARA LOS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA DEL ESTADO Y DE LOS MUNICIPIOS
 
-*DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+*REFORMADA SU DENOMINACIÓN, G.O. 13 DE AGOSTO DE 2013*
 
 ###### Artículo 259 Bis.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Ter.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Quater.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Quinquies.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Sexies.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Septies.
 
-Se deroga.
-
 *DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
+Se deroga.
 
 ###### Artículo 259 Octies.
 
+*DEROGADO, G.O. 28 DE NOVIEMBRE DE 2014*
+
 Se deroga.
 
-*REFORMADA SU NUMERACIÓN, G.O. 13 DE AGOSTO DE 2013*
-
 #### CAPÍTULO VI · (CAPITULO DEROGADO, CON LOS ARTÍCULOS QUE LO INTEGRAN;
+
+*REFORMADA SU NUMERACIÓN, G.O. 13 DE AGOSTO DE 2013*
 
 G.O. 4 DE FEBRERO DE 2025) DEL PROCEDIMIENTO PARA LA RESCISIÓN ADMINISTRATIVA DE LOS CONTRATOS DE OBRA PÚBLICA.
 
 Se deroga
 
-*DEROGADO, 4 DE FEBRERO DE 2025*
-
 ###### Artículo 259-A.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259-B.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259 C.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259 D.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259 E.
 
-Se deroga.
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga.
 
 ###### Artículo 259 F.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259 G.
 
-Se deroga
-
 *DEROGADO, 4 DE FEBRERO DE 2025*
+
+Se deroga
 
 ###### Artículo 259 H.
 
+*DEROGADO, 4 DE FEBRERO DE 2025*
+
 Se deroga
 
-*REFORMADA SU NUMERACIÓN, G.O. 13 DE AGOSTO DE 2013*
-
 #### CAPÍTULO VI · DE LA DACIÓN EN PAGO
+
+*REFORMADA SU NUMERACIÓN, G.O. 13 DE AGOSTO DE 2013*
 
 ###### Artículo 259 I.
 
@@ -2708,9 +2708,9 @@ La Secretaría podrá establecer penas convencionales a cargo del adjudicatario 
 
 Para cubrir oportunamente los gastos debidamente justificados que se eroguen por la administración y venta de los bienes, su importe se cargará a la cuenta que al efecto se establezca, el cual se recuperará con el producto de su venta.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 259 Z.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2017*
 
 Los servidores públicos que participen en la realización de los procedimientos descritos en este Capítulo, serán responsables por la inobservancia de las disposiciones establecidas al efecto, en términos de la Ley General y la Ley de Responsabilidades Administrativas, sin perjuicio de la responsabilidad penal que corresponda conforme a las leyes aplicables.
 
@@ -2922,9 +2922,9 @@ XI. Incumplimiento de contratos administrativos celebrados por la Administració
 
 XII. Los demás actos y resoluciones que señale la ley.
 
-*ADICIONADO, G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 280 Bis.
+
+*ADICIONADO, G.O. 13 DE AGOSTO DE 2013*
 
 Procede el juicio contencioso en vía sumaria exclusivamente en contra de:
 
@@ -2978,9 +2978,9 @@ Sólo podrán intervenir en juicio quienes tengan un interés jurídico o legít
 
 Cuando las partes tengan reconocida la personería ante la autoridad demandada, ésta será admitida en el juicio, siempre que se compruebe esa circunstancia con las constancias respectivas.
 
-*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 284.
+
+*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Las partes deberán señalar, en el escrito inicial que presenten, domicilio en el municipio donde resida la Sala Regional Unitaria, para que en él se hagan las notificaciones personales indicadas en este Código. En caso contrario, se les requerirá para que lo señalen en un plazo de tres días, con el apercibimiento que de no hacerlo, las notificaciones que deban ser personales se efectuarán por lista de acuerdos.
 
@@ -2996,23 +2996,23 @@ Las diligencias que deban realizarse fuera de la jurisdicción de las Salas Regi
 
 Las diligencias que deban realizarse fuera del territorio del Estado, se encomendarán por medio de exhorto al Tribunal de Justicia Administrativa de la entidad federativa de que se trate. El Tribunal, a solicitud de parte, podrá entregar el exhorto al interesado, quien bajo su más estricta responsabilidad lo hará llegar al Tribunal exhortado para su trámite, pudiéndose devolver el documento diligenciado por conducto del mismo interesado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 286.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Los magistrados de las Salas Regionales Unitarias estarán impedidos para conocer de los juicios en que intervengan, en los casos previstos por la Ley. Cuando alguno de los magistrados se encuentre impedido, hará la manifestación ante el presidente del Tribunal, quien la remitirá a la Sala Superior para que califique la excusa de plano y, cuando proceda, designe a quien deba sustituir al magistrado impedido.
 
 En el caso de que, presentándose un impedimento, el magistrado que conozca del asunto no se excuse en los términos del párrafo anterior, la parte perjudicada podrá recusarlo a través de la interposición del incidente a que se refieren los artículos 312, fracción V, 317 y 318 de este Código.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 287.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 El secretario general o los secretarios de acuerdos autorizarán las actuaciones jurisdiccionales. También cuidarán que los expedientes sean foliados al agregarse cada una de las hojas, las rubricarán en el centro de lo escrito y pondrán el sello oficial en el fondo del cuaderno, de manera que queden selladas las dos caras.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 288.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Las resoluciones de las Salas del Tribunal tendrán el carácter de:
 
@@ -3086,17 +3086,17 @@ V. En los demás casos en que por disposición legal haya impedimento para emiti
 
 El sobreseimiento del juicio podrá ser total o parcial, en relación a alguna de las partes o a alguno de los actos impugnados.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 291.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Contestada la demanda, el magistrado de la Sala Regional Unitaria examinará el expediente y si encontrare acreditada alguna causa evidente de improcedencia a sobreseimiento, a petición de parte o de oficio, emitirá la resolución en la que se dé por concluido el juicio. En caso de que la causal no sea clara, ésta se decidirá en la sentencia definitiva.
 
 #### CAPÍTULO III · DE LA DEMANDA
 
-*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 292.
+
+*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 La demanda deberá formularse por escrito y presentarse directamente ante la Autoridad que emitió el acto o ante la Oficialía de Partes de la Sala Regional Unitaria con jurisdicción en términos del presente Código, dentro de los quince días siguientes al en que surta efectos la notificación del acto o resolución que se impugna, o al en que se haya tenido conocimiento del mismo, con las excepciones siguientes:
 
@@ -3186,15 +3186,15 @@ VI. El interrogatorio para los testigos y cuestionario para los peritos, en caso
 
 Si no se adjuntan a la demanda los documentos a que se refiere este precepto, la Sala Regional Unitaria requerirá al promovente para que los presente dentro del plazo de cinco días. Cuando el promovente no los presente dentro de dicho plazo y se trate de los documentos a que se refieren las fracciones I a IV, se tendrá por no presentada la demanda. Si se trata de las pruebas a que se refieren las fracciones V y VI, las mismas se tendrán por no ofrecidas.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 296.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 Dentro de los tres días siguientes a la presentación de la demanda, se dictará acuerdo sobre su admisión. En el mismo acuerdo se admitirán o desecharán las pruebas ofrecidas y, en su caso, se dictarán las providencias necesarias para su desahogo. Tratándose de la suspensión deberá resolverse dentro del término de veinticuatro horas siguientes a la presentación de la demanda.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 297.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 La Sala Regional Unitaria desechará la demanda, cuando:
 
@@ -3218,9 +3218,9 @@ IV. Cuando con motivo de la contestación, se introduzcan cuestiones que sin vio
 
 En el escrito de ampliación de demanda se deberá señalar el nombre del actor y el juicio en que se actúa, y le serán aplicables en la conducente, lo dispuesto en el último párrafo de los artículos 293 y 295 de este Código.
 
-*REFORMADO6; G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 299.
+
+*REFORMADO6; G.O. 19 DE DICIEMBRE DE 2017*
 
 El tercero interesado, dentro de los quince días siguientes al en que surta efectos la notificación que se le haga de la demanda, podrá apersonarse en juicio, mediante escrito que contendrá los requisitos de la demanda o de la contestación, según sea el caso, así como la justificación de su derecho para intervenir en el asunto. Para el caso que no haya sido señalado por la parte actora, el tercero interesado podrá apersonarse en cualquier momento del juicio, hasta antes de la audiencia de ley.
 
@@ -3286,19 +3286,19 @@ En caso de resolución negativa ficta, la autoridad expresará los hechos y el d
 
 En la contestación de la demanda o hasta antes del cierre de instrucción, la autoridad demandada podrá allanarse a los hechos o a las pretensiones del demandante, o revocar el acto o negativa ficta impugnados. En ambos casos la Sala Regional Unitaria no estará eximida de estudiar en la sentencia respectiva las cuestiones efectivamente planteadas en el juicio, acorde a las nuevas circunstancias. Esto sin perjuicio de las disposiciones en materia de improcedencia, sobreseimiento o cualquier otra de orden e interés público.
 
-*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 304.
+
+*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
 
 Se dictará acuerdo sobre la contestación de demanda a más tardar al tercer día siguiente al de su presentación. En el mismo acuerdo se tendrán por admitidas o desechadas las pruebas ofrecidas; se ordenarán, en su caso, las providencias necesarias para su desahogo, señalando el derecho del demandante para ampliar su demanda y las consecuencias de no hacerlo, y se fijará fecha para la audiencia del juicio, la que deberá celebrarse dentro de los treinta días siguientes o cuarenta y cinco días en el supuesto de ampliación de demanda, ambos plazos contados a partir de la fecha de emisión del acuerdo respectivo, excepto en la vía sumaria, en que deberá verificarse dentro de los diez días hábiles siguientes, computados a partir de la emisión del acuerdo que la señale.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 13 DE AGOSTO DE 2013*
-
 #### CAPÍTULO V · DE LAS MEDIDAS CAUTELARES Y LA SUSPENSIÓN DEL ACTO IMPUGNADO
 
-*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
+*REFORMADA SU DENOMINACIÓN; G.O. 13 DE AGOSTO DE 2013*
 
 ###### Artículo 305.
+
+*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
 
 Iniciado el juicio contencioso administrativo, podrán decretarse todas las medidas cautelares necesarias o la suspensión del acto impugnado, para el efecto de mantener las cosas en el estado en que se encuentren, en tanto se dicte sentencia. No se otorgarán las medidas cautelares ni la suspensión, si se sigue perjuicio al interés público, si se contravienen disposiciones de orden público o se deja sin materia el juicio.
 
@@ -3312,23 +3312,23 @@ La suspensión del acto impugnado se decretará dentro del término de veinticua
 
 Cuando se otorguen las medidas cautelares o la suspensión del acto, se comunicarán sin demora a la autoridad demandada para su inmediato cumplimiento.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 305 Bis.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 La suspensión del acto impugnado se decretará de oficio o a petición de parte en cualquier momento del juicio, mientras no se haya celebrado la audiencia. Sólo procederá la suspensión de oficio cuando se trate de multa excesiva, confiscación de bienes y actos que de llegar a consumarse hagan imposible restituir al actor en el pleno goce de sus derechos.
 
-*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 306.
+
+*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
 
 La suspensión podrá concederse con efectos restitutorios, siempre que proceda el otorgamiento de la medida cautelar genérica, cuando se trate de actos que afecten a particulares de escasos recursos económicos, o bien, cuando a criterio de la sala sea necesario otorgarle estos efectos con el objeto de conservar la materia del litigio o impedir perjuicios irreparables al propio particular.
 
 La suspensión podrá ser revocada o modificada por la sala, en cualquier momento del juicio, previa vista que se conceda a los interesados en un plazo de tres días, si varían las condiciones en las cuales se otorgó.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 307.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Tratándose de multas, impuestos, derechos o cualquier otro concepto que de conformidad con las leyes sea considerado o equiparado a un crédito fiscal, la Sala Regional Unitaria podrá conceder la suspensión del procedimiento administrativo de ejecución.
 
@@ -3384,9 +3384,9 @@ V. Recusación por causa de impedimento.
 
 Cuando la promoción del incidente sea frívola e improcedente, con la finalidad de prolongar, dilatar u obstaculizar la substanciación o resolución del procedimiento, se impondrá a quien lo promueva una multa de cincuenta hasta cien UMAS. La misma regla se aplicará cuando se trate de la promoción de diligencias, medios de impugnación y en general actuaciones de forma frívola y notoriamente improcedente, cuando éstas obstaculicen innecesariamente el procedimiento, la resolución o la ejecución de la sentencia.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 313.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Cuando ante una de las Salas Regionales Unitarias se promueva juicio del que otra deba conocer por razón de territorio conforme a lo dispuesto en el presente Código, aquella de oficio se declarará incompetente de plano y comunicará su resolución a la que en su concepto corresponda ventilar el negocio, enviándole los autos.
 
@@ -3394,9 +3394,9 @@ Si la Sala Regional Unitaria a la que se le envían las actuaciones del expedien
 
 Cualquiera de las partes en un juicio podrá ocurrir ante la Sala Superior promoviendo la incompetencia respectiva, para lo cual se exhibirá copia certificada de la demanda y demás constancias que estime pertinentes. La Sala Superior resolverá de plano la cuestión de competencia y ordenará la remisión de los autos a la Sala Regional que corresponda, la cual deberá continuar y resolver el asunto motivo del juicio.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 314.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE NOVIEMBRE DE 2018*
 
 Las Salas del Tribunal acordarán las acumulaciones de los juicios contenciosos, sumarios, de los recursos de revisión según corresponda, que ante ellas se sigan, de oficio o a petición de parte, en los siguientes casos:
 
@@ -3428,15 +3428,15 @@ I. Se decretará por la Sala Regional Unitaria a partir de la fecha en que ésta
 
 II. Si transcurrido el plazo máximo de interrupción, no comparece el albacea, el representante legal o el autor, la Sala Regional Unitaria acordará la reanudación del juicio, ordenando que su primera notificación se realice al representante de la sucesión o de la liquidación según sea el caso, por estrados de la autoridad demandada, en la que se le requerirá para que señale domicilio para oír y recibir notificaciones personales en el municipio donde reside la citada Sala.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 317.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 Las partes podrán recusar a los magistrados del Tribunal, cuando estén en alguno de los casos de impedimento a que se refiere la presente Ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 318.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 La recusación de magistrados se promoverá mediante escrito que se presente ante la Sala Regional Unitaria en que se halle adscrito el magistrado, acompañando las pruebas que se ofrezcan. La Sala Regional Unitaria, dentro de los cinco días siguientes, enviará al presidente del Tribunal, el escrito de recusación junto con un informe que el magistrado recusado debe rendir, a fin de que se someta el asunto al conocimiento de la Sala Superior. A falta de informe, se presumirá cierto el impedimento. Si la Sala Superior considera fundada la recusación, el magistrado recusado será sustituido por quien esa designe.
 
@@ -3478,25 +3478,25 @@ El desahogo de las pruebas admitidas se llevará a cabo de conformidad con lo es
 
 Concluido el desahogo de las pruebas, las partes podrán alegar en forma escrita o verbal, por sí o por medio de sus apoderados. Los alegatos verbales no podrán exceder de quince minutos por cada una de las partes.
 
-*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
-
 ###### Artículo 323.
+
+*REFORMADO; G.O. 13 DE AGOSTO DE 2013*
 
 Concluida la audiencia, los autos serán turnados para resolver, lo cual deberá realizarse dentro de los diez días siguientes a la fecha de celebración de la audiencia. Cuando por el número de constancias que deban tomarse en cuenta no sea posible dictar sentencia dentro del plazo señalado en los términos de este artículo, podrá ampliarse hasta por diez días.
 
 En la vía sumaria, desahogada la audiencia, se pronunciará sentencia dentro de los cinco días siguientes a la fecha de su celebración.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 324.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 En cualquier momento de la tramitación del juicio contencioso, hasta antes del cierre de la instrucción, las partes podrán llegar a arreglos conciliatorios que pongan fin al asunto, siempre que no sean contrarios a las normas. Los convenios respectivos aprobados por el magistrado de la Sala Regional Unitaria del conocimiento producirán todos los efectos jurídicos inherentes a una sentencia ejecutoria, con autoridad de cosa juzgada.
 
 #### CAPÍTULO VIII · DE LA SENTENCIA
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 325.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE NOVIEMBRE DE 2018*
 
 Las sentencias que dicte el Tribunal por conducto de sus Salas deberán contener:
 
@@ -3538,15 +3538,15 @@ IV. Si los hechos que los motivaron no se realizaron, fueron distintos a se apre
 
 V. Arbitrariedad, desproporción, desigualdad, injusticia manifiesta, desvío de poder o cualquier otra causa similar a éstas.
 
-*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 327.
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2018*
 
 Las sentencias que declaren la nulidad del acto impugnado precisarán la forma y términos en que las autoridades deben otorgar o restituir a los particulares en el pleno goce de los derechos afectados.
 
-*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 328.
+
+*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 Las partes podrán formular excitativa de justicia ante la Sala Superior, si el magistrado de la Sala Regional Unitaria no dicta sentencia dentro del plazo legal respectivo.
 
@@ -3564,15 +3564,15 @@ III. Las consentidas expresamente por las partes o sus representantes legales.
 
 #### CAPÍTULO IX · DEL CUMPLIMIENTO DE LA SENTENCIA
 
-*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 330.
+
+*REFORMADO, PRIMER PÁRRAFO; 20 DE DICIEMBRE DE 2022*
 
 Cuando haya causado ejecutoria una sentencia favorable al actor, la Sala Regional Unitaria competente la comunicará por oficio y sin demora alguna, a las autoridades demandadas para su cumplimiento. En el propio oficio en que se haga la notificación a los demandados, se les prevendrá para que informen sobre el cumplimiento que se dé a la sentencia respectiva.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 331.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Si dentro de los tres días siguientes a la notificación a los demandados, la sentencia no quedare cumplida o no se encontrare en vías de cumplimiento, la Sala Regional Unitaria competente, de oficio o a petición de parte, solicitará un informe a las autoridades para que manifiesten lo conducente. Se procederá de la misma forma, cuando el actor manifieste que existe defecto o exceso en la ejecución de la sentencia o que se ha repetido el acto impugnado.
 
@@ -3580,9 +3580,9 @@ Si dentro de los tres días siguientes a la notificación a los demandados, la s
 
 La Sala Regional Unitaria resolverá si el demandado ha cumplido con los términos de la sentencia, si no existe defecto o exceso en la ejecución de la misma o si no se ha repetido el acto impugnado; de lo contrario, la requerirá para que cumpla la decisión respectiva en un plazo de tres días posteriores al que surta efectos la notificación y previniéndola que, en caso de renuencia, se le impondrá una multa de cincuenta hasta mil UMAS. Cuando la naturaleza del acto lo permita, el magistrado comisionará al Secretario de Acuerdos de la referida Sala o al actuario para que dé cumplimiento a la ejecutoria, en caso de que no lo haga la autoridad en ese plazo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 332.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 En el supuesto de que la autoridad o servidor público persistiera en su actitud, la Sala Superior resolverá, a instancia de la Sala Regional Unitaria, solicitando del titular de la autoridad a quien se encuentre subordinado, conmine al servidor público responsable para que dé cumplimiento a las determinaciones del Tribunal, en un plazo de tres días siguientes al en que surta efectos la notificación. Cuando los servidores públicos de la autoridad no tuvieren superior, el requerimiento se hará directamente con ellos. Si agotados los requerimientos anteriores, no se da cumplimiento a la resolución, la Sala Superior podrá decretar la destitución del servidor público responsable, excepto que goce de fuero. En este último caso, la Sala Superior dará vista al Congreso del Estado, para los efectos a que haya lugar.
 
@@ -3600,15 +3600,15 @@ Cuando el actor fallezca o se haya declarado ausente durante el período de ejec
 
 Las autoridades requeridas corno superiores jerárquicos incurren en responsabilidad, por falta de cumplimiento de las ejecutorias, en los mismos términos que las autoridades demandadas.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 332 Bis.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 En el caso de inejecución de sentencia, la Sala Superior, una vez determinado el incumplimiento por la imposibilidad manifiesta de la autoridad condenada, ordenará a la Sala Regional Unitaria instruir de oficio el cumplimiento sustituto de la sentencia, a fin de determinar lo conducente sobre el modo o cuantía de la restitución.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 333.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Si la naturaleza del acto lo permite, la Sala Regional Unitaria determinará el cumplimiento sustituto de las ejecutorias, cuando su ejecución afecte gravemente a la sociedad o a terceros en mayor proporción que los beneficios económicos que pudiere obtener el actor.
 
@@ -3636,15 +3636,15 @@ II. Queja; y
 
 III. Revisión.
 
-*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 337.
+
+*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de reclamación tiene por objeto que las Salas Regionales Unitarias o la Sala Superior revoquen, modifiquen o confirmen sus propios acuerdos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 338.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de reclamación es procedente en contra de acuerdos de trámite pronunciados por los Magistrados de las Salas Regionales Unitarias que:
 
@@ -3666,9 +3666,9 @@ IV. Concedan o nieguen la suspensión o señalen el monto de las fianzas o contr
 
 V. Desechen las pruebas ofrecidas hasta antes de la celebración de la audiencia del juicio.
 
-*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 339.
+
+*REFORMADO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de reclamación se interpondrá por escrito, con expresión de agravios y acompañando las copias respectivas para cada una de las partes, dentro del plazo de tres días, contados a partir del siguiente al en que surta efectos la notificación del acuerdo recurrido, ante la Sala Regional Unitaria que conozca del juicio.
 
@@ -3688,15 +3688,15 @@ II. Contra la omisión de la autoridad responsable, de tramitar la demanda o cua
 
 III. Contra actos de las autoridades tendentes a repetir el acto o procedimiento anulado.
 
-*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 342.
+
+*REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de queja deberá interponerse por escrito ante la Sala que conozca o hubiere conocido del juicio, dentro de un plazo de tres días contados a partir del día siguiente al en que surta sus efectos la notificación de la resolución recurrida, o en cualquier momento cuando se omita tramitar la demanda presentada ante la autoridad responsable, debiendo acompañar una copia del acuse de presentación ante la referida autoridad, y copias del recurso para cada una de las partes involucradas.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 343.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 Admitido el recurso, la Sala Regional Unitaria requerirá a la autoridad contra la que se hubiere Interpuesto, para que rinda un informe con justificación sobre la materia de la queja, dentro de un plazo de tres días y dentro de los tres días siguientes dictará la resolución que proceda.
 
@@ -3704,15 +3704,15 @@ Admitido el recurso, la Sala Regional Unitaria requerirá a la autoridad contra 
 
 La falta de informes establece la presunción de ser ciertos los hechos que el interesado le impute a las autoridades. En este supuesto, las autoridades omisas se harán acreedoras a una multa de cincuenta a cien UMAS, que impondrá de plano la Sala que conozca de la queja al resolver el recurso.
 
-*REFORMADO, G.O. 20 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 343 Bis.
+
+*REFORMADO, G.O. 20 DE NOVIEMBRE DE 2022*
 
 En caso de que se reclame la omisión de dar trámite a la demanda presentada ante la autoridad responsable, el recurrente deberá expresar los agravios y los hechos bajo protesta de decir verdad. La Sala Regional Unitaria que haya admitido el recurso requerirá inmediatamente a la autoridad para que, en un término de tres días, rinda un informe con justificación y, en su caso, remita la demanda y las constancias que hayan sido presentadas por el actor, así como aquellas que considere pertinentes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 344.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de revisión es procedente contra las resoluciones pronunciadas por las Salas Regionales Unitarias que:
 
@@ -3722,9 +3722,9 @@ II. Decidan la cuestión planteada, por violaciones cometidas en ellas o durante
 
 III. Pongan fin al procedimiento de ejecución de la sentencia.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
-
 ###### Artículo 345.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
 El recurso de revisión podrá ser interpuesto por cualquiera de las partes, con expresión de agravios, dentro del plazo de cinco días siguientes al en que surta efectos la notificación de la resolución que se impugne. Se presentará ante la Sala Regional Unitaria correspondiente para su remisión y posterior resolución de la Sala Superior.
 

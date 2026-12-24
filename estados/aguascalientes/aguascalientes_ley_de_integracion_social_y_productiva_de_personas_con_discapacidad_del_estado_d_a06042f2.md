@@ -17,9 +17,9 @@ congress_last_reform: '2024-06-10'
 
 #### CAPITULO I · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 La presente Ley es de orden público, de interés social y de observancia general en el Estado de Aguascalientes, su objeto es establecer las bases que permitan la plena inclusión de las personas con discapacidad, conforme al artículo 1º de la Constitución Política de los Estados Unidos Mexicanos, con el propósito de asegurar el pleno ejercicio de los derechos humanos y libertades fundamentales, dentro del marco de respeto, igualdad y equiparación de oportunidades, eliminando las barreras físicas y sociales para la inclusión social de este grupo a las diferentes actividades de carácter social, cultural, laboral, de salud, educativas y deportivas.
 
@@ -27,15 +27,15 @@ La presente Ley es de orden público, de interés social y de observancia genera
 
 Esta Ley ordena el establecimiento de políticas públicas necesarias para el ejercicio de los derechos humanos de las personas con discapacidad.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 2°.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2019*
 
 Se entiende por persona con discapacidad, aquella con alguna limitación física, mental, intelectual o sensorial, congénita o adquirida, prolongada o permanente, que implique desventajas para su integración social, familiar, escolar, laboral, deportiva y política.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 3°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 Se promoverá el ejercicio de los derechos humanos de las personas con discapacidad dentro del marco de respeto, igualdad y equiparación de oportunidades, eliminando las barreras físicas y sociales para la inclusión social de estas personas a las diferentes actividades de carácter social, familiar, cultural, laboral, educativo y deportivo, conforme con ajustes razonables bajo un diseño universal de los productos, entornos, programas y servicios.
 
@@ -65,9 +65,9 @@ IV.- Asistencia social: es el conjunto de acciones tendientes a modificar y mejo
 
 V.- Desarrollo Integral Productivo: El conjunto de acciones y buenas prácticas en todos los sectores productivos, tanto públicos como privados, con el fin de que contraten, empleen y capaciten a las personas con discapacidad, con el fin de garantizar que tengan estabilidad económica y una vida plena.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 Las dependencias, entidades paraestatales y órganos desconcentrados de la Administración Pública Estatal, organismos constitucionales autónomos, Poder Legislativo, Poder Judicial y los Ayuntamientos del Estado de Aguascalientes, deberán contemplar en todos sus reglamentos, lineamientos, programas, planes, proyectos y acciones la inclusión de las personas con discapacidad.
 
@@ -99,9 +99,9 @@ Es obligación de las dependencias y entidades del Poder Ejecutivo, el Poder Leg
 
 De igual manera, los organismos públicos señalados en el párrafo anterior, procurarán que las Campañas de Comunicación Social se transmitan en versiones y formatos accesibles para personas con discapacidad; y las Campañas de Comunicación Social deberán considerar el uso de la Lengua de Señas Mexicanas por medio de un intérprete, subtitulase (sic), así como de textos o tecnologías que permitan el acceso a los contenidos de Comunicación Social en televisión o medios electrónicos a las personas con discapacidad auditiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 5°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 El Poder Ejecutivo del Estado, en colaboración con los Ayuntamientos del Estado en el ámbito de sus respectivas competencias, organizará, operará, supervisará y evaluará la prestación de los servicios básicos de salud a personas con discapacidad que proporcionen las Dependencias y Entidades de la Administración Pública Estatal y las personas morales de los sectores público y privado, de conformidad con la Ley del Sistema Estatal de Asistencia Social y de Integración Familiar.
 
@@ -115,15 +115,15 @@ II.- Desarrollar en forma coordinada con los Municipios programas de apoyo finan
 
 III.- Fomentar la participación ciudadana, así como apoyar la actividad de las organizaciones de la sociedad civil que orienten sus acciones a favor de las personas con discapacidad, a través de apoyos financieros, técnicos, humanos, labórales y de servicios.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 6°.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 20 DE MAYO DE 2019*
 
 El Ejecutivo del Estado, a través del Instituto de Servicios de Salud, auxiliado por el Sistema para el Desarrollo Integral de la Familia, y de la Secretaría de Desarrollo Social, promoverá, ejecutará, y coordinará con la Federación y los Municipios, convenios de colaboración, para que las Instituciones Públicas de Salud y Asistencia Social implementen programas de prevención de discapacidades, que tienda (sic) a la orientación, planeación familiar, consejo genético, atención perinatal, detección y diagnóstico precoz, asistencia pediátrica, en etapa de lactante, preescolar y escolar; asimismo en la higiene y la seguridad en el trabajo y en el tráfico vial, así como acciones para evitar barreras arquitectónicas y todo aquello que en su momento se considere necesario para alcanzar el objetivo de esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MARZO DE 2019*
-
 ###### ARTICULO 7°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MARZO DE 2019*
 
 Se crea el Comité Coordinador de Integración Social y Productiva de las Personas con Discapacidad que estará sujeto al Ejecutivo del Estado a través del Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes; el mismo, coordinará todas las acciones a favor de las personas con discapacidad, unificando los criterios de las instituciones que les den servicio social, elaborando conjuntamente planes, proyectos y programas para brindarles apoyo integral, acceso a conocimientos técnicos especializados en arte y cultura, acceso y disfrute de espacios y servicios culturales, acceso a cursos, talleres y capacitación formal para el trabajo y asesoría integral para apertura de micro y pequeña empresa de forma inclusiva, evitando duplicidad de servicios con otras instituciones procurando siempre una correcta aplicación de los recursos públicos que se destinen para este fin, el cual tendrá las siguientes atribuciones:
 
@@ -231,9 +231,9 @@ El Comité Coordinador de Integración Social y Productiva de las Personas con D
 
 El cargo de los integrantes del Comité Coordinador de integración Social y Productiva de las Personas con Discapacidad es de naturaleza honorífica, por lo cual no recibirán remuneración adicional alguna por los servicios que presten.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 El Comité Coordinador deberá sesionar de forma ordinaria una vez cada tres meses, y de forma extraordinaria todas las veces que sean necesarias.
 
@@ -277,9 +277,9 @@ IX.- (DEROGADA, P.O. 15 DE NOVIEMBRE DE 2010)
 
 X.- Las demás que señale esta Ley y su Reglamento.
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2018*
-
 ###### ARTICULO 11 A.
+
+*ADICIONADO, P.O. 18 DE JUNIO DE 2018*
 
 Para el cumplimiento de sus objetivos, el Comité Técnico tendrá las siguientes facultades:
 
@@ -311,23 +311,23 @@ XII. Formular propuestas a las autoridades a fin de salvaguardar los derechos de
 
 El Comité Técnico de Integración social y Productiva para Personas con Discapacidad deberá rendir informe de sus actividades trimestralmente ante el Comité Coordinador de Integración Social y Productiva para Personas con Discapacidad.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2019*
 
 Las personas morales que se constituyan legalmente con el objeto de atender a las personas con discapacidad, podrán acreditarse en cualquier momento, ante el Comité Técnico de Integración Social y Productiva para Personas con Discapacidad.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2019*
 
 Los padres o tutores podrán agruparse para velar por los intereses de personas con discapacidad que tengan a su cargo y que no puedan integrarse a la vida social y productiva debido a la naturaleza de su discapacidad. Asimismo se podrán agrupar para buscar el apoyo y servicios que éstos requieran ante las instituciones públicas o privadas y conforme a lo que establece la Ley del Sistema Estatal de Asistencia Social y de Integración Familiar para el Estado de Aguascalientes.
 
 #### CAPITULO II · Valoración de la Discapacidad
 
-*REFORMADO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2019*
 
 Corresponde al Sistema Estatal para el Desarrollo Integral de la Familia de Aguascalientes, la creación de la Comisión de Valoración de las personas con discapacidad integrada por: un Presidente, un Secretario y Profesionales de la rama de medicina, psicología, fisioterapia, trabajo social, educación, cultura, deporte y productividad, que deberán ser Vocales en un número no menor de cinco ni mayor de siete, procurando incluirse mayoritariamente a profesionales con discapacidad.
 
@@ -539,9 +539,9 @@ Todo personal que intervenga en la educación especial deberá poseer la especia
 
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO ÚNICO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2016*
-
 ###### ARTICULO 43.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2016*
 
 Todos los hospitales, tanto infantiles como de rehabilitación que funcionen con cargo a recursos públicos, deberán contar con una sección pedagógica la cual será coordinada, supervisada y atendida por el Instituto de Educación de Aguascalientes y el Instituto de Servicios de Salud del Estado de Aguascalientes, para prevenir la marginación del proceso educativo de los alumnos en edad escolar internados en esos hospitales.
 
@@ -559,15 +559,15 @@ Se fomentará el empleo de los trabajadores con discapacidad mediante el estable
 
 El Ejecutivo del Estado a través de la Dirección General del Trabajo del Estado, establecerá programas de promoción del empleo de las personas con discapacidad creando al efecto una bolsa de trabajo en la que se concentren listas de aspirantes con sus aptitudes y capacidades.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
-
 ###### ARTICULO 47.
+
+*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 Se crean Centros Especiales de Empleo, cuyo objetivo principal será asegurar un empleo remunerado, realizando un trabajo productivo, al personal con discapacidad, cuya promoción y apoyo técnico depende del Sistema Estatal para el Desarrollo Integral de la Familia en Aguascalientes en coordinación con la Secretaria de Desarrollo Económico, Ciencia y Tecnología y la Dirección General del Trabajo.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2015*
-
 ###### ARTICULO 48.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2015*
 
 La totalidad de la plantilla de los Centros Especiales de Empleo estará constituida por trabajadores con discapacidad, a excepción de las plazas del personal sin discapacidad imprescindible para el desarrollo de su actividad.
 
@@ -613,9 +613,9 @@ Los procesos de rehabilitación serán prestados tomando en cuenta la coordinaci
 
 #### CAPITULO X · Integración a la Vida Productiva
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2022*
-
 ###### ARTICULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2022*
 
 Los Gobiernos Estatal y Municipales, sus entidades paraestatales, así como los Poderes Legislativo y Judicial, y los Órganos Constitucionales Autónomos deberán contratar y capacitar como mínimo el cinco por ciento de su planta laboral a personas con alguna discapacidad, supeditándose a esta cuota laboral todos los reglamentos secundarios y municipales; los gobiernos mencionados harán las modificaciones pertinentes a sus políticas internas, e infraestructura adecuada para crear espacios laborales inclusivos.
 
@@ -649,9 +649,9 @@ El Ejecutivo del Estado, a través del Sistema Estatal para el Desarrollo Integr
 
 #### CAPITULO XI · Movilidad y Barreras Arquitectónicas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2019*
 
 Son derechos en materia de urbanismo y movilidad, que esta Ley reconoce y protege en favor de las personas con algún grado de discapacidad los siguientes:
 
@@ -675,9 +675,9 @@ IV. Contar con espacios físicos donde se realicen, practiquen o presenten activ
 
 V. Tener acceso a equipo especializado para diferentes tipos de discapacidad en los sitios públicos, adecuado a los nuevos avances de la tecnología de la información y las comunicaciones, como instrumentos de lectura y escritura para la comunicación táctil, los macrotipos, los dispositivos multimedia de fácil acceso, así como el lenguaje escrito, los sistemas auditivos, los medios de voz digitalizada y formatos aumentativos o alternativos de comunicación. Los gobiernos estatales y municipales garantizarán estos derechos de acuerdo con la disponibilidad presupuestaria.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### ARTICULO 62 A.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
 
 El Sistema Estatal para el Desarrollo Integral de la Familia, en coordinación con las autoridades competentes en materia de movilidad y seguridad vial estatal y municipales, impulsarán el derecho que tienen las personas con discapacidad, al libre desplazamiento, adoptando medidas efectivas que aseguren su movilidad personal con la mayor independencia posible, para lo cual les corresponde realizar las acciones siguientes:
 
@@ -697,9 +697,9 @@ VII. Promover convenios con los concesionarios del transporte público a fin de 
 
 VIII. Las demás establecidas en las disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### ARTICULO 62 B.
+
+*ADICIONADO, P.O. 10 DE JUNIO DE 2024*
 
 El Sistema Estatal para el Desarrollo Integral de la Familia, en coordinación con las autoridades competentes en materia de movilidad, serán las encargadas de supervisar que se realicen los ajustes razonables al sistema de transporte público, de acuerdo con el principio de progresividad, para que las personas con discapacidad puedan tener acceso y uso, en los términos de la legislación aplicable.
 
@@ -711,9 +711,9 @@ Las autoridades competentes deberán vigilar que en los sitos que sean asignados
 
 La Secretaría de Finanzas del Poder Ejecutivo del Estado en coordinación con el Sistema Estatal para el Desarrollo Integral de la Familia proporcionarán los elementos necesarios para la identificación de los vehículos que transporten a personas con discapacidad, de tal forma, (sic) puedan acceder a un trato preferencial y ocupar los sitos (sic) asignados para ellos.
 
-*REFORMADO, P.O. 20 DE MAYO DE 2019*
-
 ###### ARTICULO 64.
+
+*REFORMADO, P.O. 20 DE MAYO DE 2019*
 
 Para efecto de los artículos anteriores, la Administración Pública Estatal y las Municipales establecerán los criterios urbanísticos, arquitectónicos básicos y de diseño universal de productos y servicios a que deben ajustarse razonablemente los proyectos públicos, y dispondrá sobre la adaptación de las construcciones ya existentes.
 
@@ -737,9 +737,9 @@ El Ejecutivo del Estado buscará que gradualmente hasta lograr una integración 
 
 El Ejecutivo del Estado brindará estímulos a aquellos concesionarios que adapten completamente con ajustes razonables y diseños universales los vehículos en beneficio de las personas con discapacidad.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2024*
-
 ###### ARTICULO 66.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2024*
 
 Se prohíbe que, dentro de los estacionamientos privados, públicos de paga y públicos gratuitos se invadan cajones destinados al estacionamiento de vehículos en los que se trasladen personas con discapacidad por otros en los que se trasladen personas distintas a las que establece esta ley, los propietarios de los estacionamientos citados se harán acreedores a la sanción a que se refiere la fracción II, del Articulo 68 de esta Ley.
 

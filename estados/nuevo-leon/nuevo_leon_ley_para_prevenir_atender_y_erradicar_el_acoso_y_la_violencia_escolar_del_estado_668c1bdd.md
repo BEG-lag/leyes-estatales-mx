@@ -19,15 +19,15 @@ congress_last_reform: '2026-10-30'
 
 #### CAPÍTULO I · DEL OBJETO
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 La presente Ley es de orden público, interés social y observancia general en el Estado de Nuevo León y tiene por objeto establecer los principios y criterios que, desde la perspectiva de una cultura de paz, enfoque de género y de derechos humanos de la infancia y juventud, orienten el diseño e instrumentación, evaluación y control de las políticas públicas para reconocer, atender, erradicar y prevenir el acoso y la violencia física y psicológica escolar, dentro o al exterior de las instituciones educativas públicas y privadas, su aplicación será obligatoria desde educación inicial, básica y hasta la media superior.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Para efectos de lo establecido en esta Ley, cada escuela con organización completa de educación básica y media superior, deberán contar ya sea con un psicólogo o un criminólogo y/o un trabajador social, el cual estará debidamente titulado y certificado como mediador para la solución de conflictos y será el responsable de coadyuvar con las acciones relacionadas con la prevención, atención y erradicación del acoso y violencia escolar.
 
@@ -101,9 +101,9 @@ XXII. Registro Estatal de Incidencia de casos de acoso o violencia entre escolar
 
 XXIII. Violentómetro Escolar: Es el medidor de indicadores y factores de riesgo en materia de violencia y acoso escolar, que permita realizar acciones de prevención por parte del personal educativo y especializado para atender y erradicar la violencia y acoso escolar en las escuelas y garantizar la seguridad y el bienestar en los planteles educativos.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Los principios rectores de esta Ley son:
 
@@ -149,9 +149,9 @@ V. Sexual: Toda aquella discriminación, acoso o violencia contra otro miembro d
 
 VI. De exclusión social: Cuando el miembro de la comunidad escolar es notoriamente excluido y aislado, o amenazado con serlo, de la convivencia escolar por razones de discriminación de cualquier tipo.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Los alumnos de una institución educativa tienen derecho a:
 
@@ -303,9 +303,9 @@ IV. Se fijarán un mínimo de cinco ejemplares en los lugares más visibles del 
 
 El Consejo elaborará el Plan General de Prevención del Acoso y Violencia Escolar, el cual deberá realizarse un mes antes del inicio del ciclo anual de actividades, con una amplia consulta de las autoridades, personal escolar directivo, docentes, especialistas de la materia, padres de familia o tutores, educandos, así como de organismos y organizaciones de la sociedad civil especializados en el tema.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Cada escuela, con el apoyo ya sea de un psicólogo o un criminólogo y/o de un trabajador social, certificado como mediador para la solución de conflictos elaborará su propio Programa de Prevención del Acoso y la Violencia Escolar de conformidad con su propio diagnóstico e incidencia, con base en el Plan General que emita el Consejo.
 
@@ -407,9 +407,9 @@ Las escuelas y planteles educativos, informarán a la Secretaría o a la Entidad
 
 La Secretaría supervisará que los talleres se realicen con los estándares de calidad, la metodología y herramientas pedagógicas apropiadas.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Cada institución educativa, con apoyo ya sea de un psicólogo o un criminólogo y/o de un trabajador social, certificado como mediador para la solución de conflictos deberá:
 
@@ -425,9 +425,9 @@ IV. Realizar una evaluación de la capacitación proporcionada, así como de los
 
 Con base en los resultados anteriores, la institución educativa deberá en su caso, detectar las deficiencias, y a partir de ellas redefinir las estrategias y elaborar un nuevo programa tendiente a continuar la actividad de formación integral de los alumnos, con base en el respeto irrestricto a los derechos humanos.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Las instituciones educativas al inicio del ciclo escolar presentarán a la Secretaría el programa de capacitación en la materia, para los estudiantes, elaborado con el apoyo ya sea de un psicólogo o un criminólogo y/o de un trabajador social, certificado como mediador para la solución de conflictos, en el cual deberá incluirse como mínimo una actividad académica mensual, en la que participarán obligatoriamente todos los alumnos. Dicha capacitación será impartida por profesionales de la psicología y/o pedagogía asignados al plantel.
 
@@ -435,9 +435,9 @@ En el programa de capacitación a los estudiantes se deberá incluir, la fecha d
 
 Dicho programa de capacitación deberá ser entregado a los padres de familia al inicio del ciclo escolar y se les recordará por escrito con cinco días de anticipación a la celebración de la actividad académica, para que, en su caso, asistan en compañía de sus hijos.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Las instituciones educativas al inicio del ciclo escolar presentarán a la Secretaría un programa de capacitación en la materia, para los Padres de Familia, elaborado con el apoyo ya sea de un psicólogo o un criminólogo y/o de un trabajador social, certificado como mediador para la solución de conflictos, en el cual se deberá incluir como mínimo una actividad académica trimestral obligatoria, y será impartida por profesionales de la psicología y/o pedagogía asignados al plantel.
 
@@ -517,9 +517,9 @@ VI. La conformación de las Brigadas deberá realizarse dentro de los primeros q
 
 #### CAPÍTULO VII · DEL PROCEDIMIENTO GENERAL DE REHABILITACIÓN INTEGRAL EN MATERIA DE VIOLENCIA Y ACOSO ENTRE ESCOLARES
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 La Secretaría coordinará la elaboración del Procedimiento de Rehabilitación en Casos de Acoso y Violencia entre Escolares, a través de una consulta amplia. El Procedimiento de Rehabilitación será armónico con el Plan General de Prevención y deberá consultarse con el personal escolar directivo, ya sea el psicólogo o criminólogo y/o el trabajador social, padres de familia o tutores, educandos y organizaciones de la sociedad civil especializadas en el tema.
 
@@ -581,9 +581,9 @@ IV. Respeto a los Derechos Humanos de los estudiantes: abstenerse en todo moment
 
 El Procedimiento de Rehabilitación en Casos de Acoso o Violencia Escolar, deberá garantizar las intervenciones de cada autoridad competente del acoso o violencia que correspondan, con base en una unidad conceptual y un conjunto de lineamientos de coordinación que impidan la fragmentación de la acción y la revictimización que sufren las personas receptoras de violencia o de acoso escolar al acudir a servicios de atención, sin la coordinación adecuada.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Cada Director supervisará, con el apoyo del ya sea del psicólogo o criminólogo y/o el trabajador social, el Procedimiento de Rehabilitación en Casos de Acoso o Violencia Escolar.
 
@@ -605,9 +605,9 @@ IV. Informar a los padres o tutores del alumno generador y partícipes; y
 
 V. Comunicar a los padres o tutores del alumno receptor, las medidas adoptadas para prevenir o sancionar cualquier acto de acoso o violencia entre escolares o represalia.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 36 bis.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 Cuando el docente o autoridad escolar que siendo testigo o tenga conocimiento de acoso escolar o de una posible conducta delictiva, que afecte el correcto desarrollo integral de las y los estudiantes, seguirá el procedimiento establecido en la presente Ley, y en caso de que la conducta pueda constituir un hecho delictivo, se deberá hacer del conocimiento del Ministerio Público.
 
@@ -677,9 +677,9 @@ III. La implementación de medidas disciplinarias; y
 
 IV. En todos los casos, el informe reservará los datos personales de los involucrados en el acoso, de conformidad con las leyes de la materia.
 
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 Las instituciones educativas a partir de datos proporcionados por psicólogo o criminólogo y/o el trabajador social, deberán presentar a la Secretaría un Informe al término del ciclo escolar, respecto a los incidentes de acoso y violencia entre escolares. Dicho informe, será la base para el que realice la Secretaría anualmente en la materia. El informe deberá incluir como mínimo los datos y acciones a que se refiere el Artículo anterior.
 
@@ -829,9 +829,9 @@ III. Realizar acciones de capacitación y sensibilización a su personal en el t
 
 IV. Las demás que señale esta Ley, su Reglamento y las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Corresponde a la Fiscalía General de Justicia:
 
@@ -981,9 +981,9 @@ XXII. Aplicar las medidas disciplinarias a los agresores de acoso y violencia es
 
 XXIII. La demás que prevea esta Ley o su Reglamento.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2026*
-
 ###### Artículo 59 BIS.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2026*
 
 Los miembros y personal de una institución escolar, tendrán las siguientes facultades:
 
@@ -1153,31 +1153,31 @@ V. Se proporcione información falsa u oculte información a las autoridades com
 
 VI. Cometa cualquier otra acción u omisión contrarias a lo establecido en la presente Ley, y que sean cometidas por servidores públicos, será sancionada conforme a la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Nuevo León.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2021*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2021*
 
 Cuando se trate de quejas en contra de trabajadores de instituciones educativas a cargo del Estado, sus municipios y organismos descentralizados, o contra particulares con autorización o con reconocimiento de validez oficial de estudios, en su caso, se sancionarán conforme lo establecido en la Ley de Educación del Estado.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2021*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 10 DE MARZO DE 2021*
 
 Por las infracciones a la presente Ley, la Secretaría de Educación del Estado sancionará, en los términos de lo establecido en la Ley de Educación del Estado.
 
-*ADICIONADO, CON EL CAPITULO Y ARTÍCULO QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2025*
-
 ### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y SUS FACULTADES
+
+*ADICIONADO, CON EL CAPITULO Y ARTÍCULO QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2025*
 
 PARA IMPLEMENTAR LA LEY
 
-*ADICIONADO, CON EL ARTÍCULO QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2025*
-
 #### CAPITULO III BIS · DE LOS DOCENTES, DIRECTIVOS, PERSONAL ADMINISTRATIVO O SUBALTERNO VÍCTIMAS DE VIOLENCIA ESCOLAR
 
-*ADICIONADO, P.O. 23 DE MAYO DE 2025*
+*ADICIONADO, CON EL ARTÍCULO QUE LO INTEGRAN, P.O. 23 DE MAYO DE 2025*
 
 ###### Artículo 72 BIS.
+
+*ADICIONADO, P.O. 23 DE MAYO DE 2025*
 
 Los docentes, directivos, personal administrativo o subalterno que sean víctimas de violencia escolar tendrán derecho a:
 
@@ -1197,9 +1197,9 @@ VII. Que se apliquen de manera inmediata y adecuada las medidas disciplinarias p
 
 VIII. Que se le garanticen sus derechos para interponer las acciones legales correspondientes ante las autoridades judiciales competentes.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2026*
-
 ###### Artículo 72 BIS I.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2026*
 
 En el caso de surgir un conflicto de violencia escolar entre el personal directivo, docente o administrativo en la institución educativa, el mismo podrá resolverse a través del uso de mecanismos alternativos como la mediación o de los modelos contemplados en los procesos de justicia restaurativa, mediante los centros o instancias competentes del Poder Judicial del Estado o las instituciones debidamente acreditadas conforme a dicha legislación, siempre y cuando estos mecanismos sean compatibles con los procedimientos administrativos, laborales o disciplinarios que, en su caso, resulten aplicables.
 

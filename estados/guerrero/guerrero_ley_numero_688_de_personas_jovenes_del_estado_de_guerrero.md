@@ -504,25 +504,25 @@ El Gobierno implementará un programa de becas educativas que incentiven a las p
 
 #### CAPÍTULO VI · DEL DERECHO A LA SALUD
 
-*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
 
 Las personas jóvenes tienen derecho a la protección de la salud en los términos que establece la Constitución Política de los Estados Unidos Mexicanos, los Instrumentos y Tratados Internacionales suscritos por el Estado Mexicano, la Ley General de Salud, la Ley de Salud del Estado de Guerrero, así como las demás disposiciones jurídicas aplicables.
 
 Las personas jóvenes tienen derecho a vivir y desarrollarse en un ambiente sano y libre de drogas.
 
-*ADICIONADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
 
 El Estado garantizará el derecho a la salud mental de las personas jóvenes mediante la implementación de servicios integrales de atención psicológica y psiquiátrica en el primer nivel de atención, programas permanentes de prevención del suicidio, ansiedad, depresión y consumo problemático de sustancias, protocolos de detección temprana en centros educativos, líneas de atención accesibles, gratuitas y confidenciales, así como programas comunitarios de bienestar emocional con participación juvenil.
 
 Asimismo, el Estado garantizará la capacitación obligatoria y continua del personal de salud y educativo en materia de salud mental juvenil con enfoque de derechos humanos.
 
-*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
 
 Las personas jóvenes tienen derecho, en términos de la legislación aplicable, al más alto nivel de salud integral posible.
 
@@ -544,9 +544,9 @@ El Estado deberá implementar protocolos de atención diferenciada, libres de di
 
 El Gobierno establecerá políticas y programas de salud integral, específicamente orientados a la prevención de enfermedades, promoción de la salud y estilos de vida saludables entre las personas jóvenes.
 
-*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
 
 El Estado garantizará el acceso efectivo, oportuno y continuo de las personas jóvenes a programas de gratuidad que aseguren el acceso a los servicios de salud del Estado de Guerrero, conforme al principio de progresividad del gasto público, sin que la disponibilidad presupuestaria limite el ejercicio de este derecho.
 
@@ -560,9 +560,9 @@ En los casos en que la información sea solicitada por las personas jóvenes men
 
 El Gobierno a través de la Fiscalía General del Estado de Guerrero y las Secretarías o instancias que corresponda, tomarán las medidas necesarias para la prevención de la explotación humana, abuso y el turismo sexual, y de cualquier otro tipo de violencia o maltrato sobre las personas jóvenes. Asimismo, promoverá la recuperación física, psicológica, social y económica de las víctimas, en el marco que las leyes que sean aplicables.
 
-*ADICIONADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 98 ALCANCE I, 08 DE DICIEMBRE DE 2026*
 
 El Estado promoverá la participación activa de las personas jóvenes en el diseño, implementación y evaluación de las políticas públicas en materia de salud, mediante la creación de mecanismos de consulta, consejos consultivos juveniles y su integración en programas comunitarios de prevención y promoción de la salud.
 
@@ -1320,9 +1320,9 @@ f) Las demás necesarias, dentro de su ámbito de competencia, para el cumplimie
 
 #### CAPÍTULO VIII · DE LAS SANCIONES APLICABLES A LOS SERVIDORES PÚBLICOS RESPONSABLES DE APLICAR LA PRESENTE LEY
 
-*REFORMADO, P.O. EDICIÓN No. 75 ALCANCE III, MARTES 17 DE SEPTIEMBREE DE 2024*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. EDICIÓN No. 75 ALCANCE III, MARTES 17 DE SEPTIEMBREE DE 2024*
 
 Los servidores públicos del Estado de Guerrero serán responsables por todo acto u omisión que viole, infrinja, incumpla o contraríe las disposiciones de esta Ley, y la Ley No. 465 de Responsabilidades Administrativas para el Estado de Guerrero.
 

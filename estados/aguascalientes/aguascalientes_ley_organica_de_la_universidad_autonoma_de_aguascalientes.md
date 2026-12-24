@@ -57,19 +57,19 @@ III.- Incorporar a establecimientos de enseñanza siempre que los estudios que i
 
 IV.- Administrar libremente su patrimonio.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 1979*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 1979*
 
 Para desarrollar sus funciones la Universidad establecerá de acuerdo con las disposiciones del Estatuto de esta Ley las estructuras que considere necesarias.
 
-*REFORMADA SU DENOMINACION, P.O. 2 DE NOVIEMBRE DE 1997*
-
 #### CAPITULO II · DE LAS AUTORIDADES UNIVERSITARIAS
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
+*REFORMADA SU DENOMINACION, P.O. 2 DE NOVIEMBRE DE 1997*
 
 ###### ARTICULO 7o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El gobierno y la administración de la Universidad estarán a cargo de:
 
@@ -89,9 +89,9 @@ VII.- Los titulares de las unidades académicas de segundo nivel; y
 
 VIII.- Los profesores, en los sitios y tiempos propios de su trabajo.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 La Junta de Gobierno se integrará por nueve miembros, quienes tendrán carácter honorífico y no podrán ocupar simultáneamente otro puesto de gobierno en la Universidad. Sus integrantes serán nombrados por el Consejo Universitario, previo cumplimiento de los requisitos establecidos y de conformidad con las siguientes bases:
 
@@ -103,9 +103,9 @@ III.- Ser profesor numerario con una antigüedad mínima de diez años en la Uni
 
 IV.- El Consejo Universitario reemplazará cada año al miembro de la Junta con mayor antigüedad en el desempeño de su cargo, por votación aprobatoria de más de la mitad de los miembros del Consejo, así como las vacantes que se presenten, previo análisis de la trayectoria de las personas propuestas para verificar el cumplimiento de los ordenamientos legales. Los requisitos para la designación se fijarán en el Estatuto y los miembros designados de la Junta rendirán protesta ante el Consejo.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 9o.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Corresponde a la Junta de Gobierno:
 
@@ -131,15 +131,15 @@ VI.- Designar o remover al Contralor Universitario; y
 
 VII.- (DEROGADA, P.O. 17 DE AGOSTO DE 1998)
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Consejo Universitario será presidido por el Rector, quien sólo tendrá voto de calidad en caso de empate. Se integrará por el Secretario General, los titulares de las unidades de apoyo de primer nivel, quienes tendrán voz pero no voto; dos representantes administrativos de la universidad, quienes tendrán voz pero no voto; los titulares de las unidades académicas de primer nivel, dos representantes de los profesores y dos de los alumnos de cada unidad académica de primer nivel, quienes tendrán voz y voto. El procedimiento para la elección de consejeros, requisitos, duración en el cargo, forma de renovación y suplencias se determinará en el Estatuto.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Son facultades del Consejo Universitario:
 
@@ -181,9 +181,9 @@ XII.- Conocer y resolver cualquier asunto que no sea competencia expresa de otra
 
 XIII.- Las demás que esta Ley, el Estatuto, los reglamentos de la Universidad, y demás disposiciones aplicables le confieran.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 12.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Rector es la máxima autoridad ejecutiva de la Universidad, representante legal de la misma y Presidente del Consejo Universitario. Durará en su cargo tres años y podrá ser reelecto una sola vez. Su designación y remoción, así como su substitución, se harán de conformidad con esta Ley y su Estatuto.
 
@@ -197,15 +197,15 @@ IV.- Al momento de su designación y durante su gestión, el Rector deberá cump
 
 V.- No haber sido miembro de la Junta de Gobierno tres años antes de la elección.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Rector será suplido, en ausencias que no excedan de tres meses, por el Secretario General de la Universidad. Si la ausencia fuera mayor o definitiva se procederá a reemplazarlo en la forma y términos que establezca el Estatuto.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Rector dirigirá el funcionamiento general de la Universidad para que ésta cumpla con sus fines en el desarrollo de sus funciones. Cumplirá y hará cumplir esta Ley, su Estatuto y sus reglamentos, así como los acuerdos tomados por la Junta de Gobierno, el Consejo Universitario y los Consejos de las unidades académicas de primer nivel. Será auxiliado por los titulares de las unidades de apoyo de primer nivel y tendrá las siguientes facultades y obligaciones:
 
@@ -235,29 +235,29 @@ XI.- Rendir en el mes de enero de cada año ante el Consejo Universitario y en s
 
 XII.- Los demás que le otorgue esta Ley, su Estatuto y los reglamentos de la Universidad.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Secretario General auxiliará al Rector y lo sustituirá en ausencias menores de tres meses. Desempeñará, además, las funciones de Secretario del Consejo Universitario. Será el representante legal de la institución junto con el Rector. Será el responsable de los archivos escolar y general de la Universidad y de los procesos de certificación de estudios.
 
 Otras funciones específicas y los requisitos que deba cumplir para su nombramiento serán señalados por el Estatuto.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Estatuto establecerá las unidades orgánicas de apoyo de primer nivel que auxiliarán al Rector y fijará los requisitos que deberán tener sus titulares, así como las funciones que a cada uno correspondan.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los Consejos de las unidades académicas de primer nivel serán presididos por el titular respectivo, quien tendrá voto de calidad; el Secretario Administrativo será Secretario del Consejo, con voz y sin voto; los Consejos respectivos se integrarán con los titulares de los departamentos académicos, un consejero maestro por cada departamento y un número de consejeros alumnos igual a la suma de jefes de departamento y maestro, todos ellos con voz y voto. El Estatuto determinará los requisitos para ser electo representante de los profesores o de los alumnos, así como los procedimientos para su elección.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 A los Consejos de las unidades académicas compete:
 
@@ -281,49 +281,49 @@ IX.- Resolver conflictos entre las autoridades del área, en los términos del E
 
 X.- Conocer y resolver cualquier asunto del área que no se asigne a otra autoridad, así como todas las demás cuestiones que les señale esta Ley, el Estatuto y los reglamentos.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 19.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los titulares de las unidades académicas de primer nivel serán responsables de la dirección docente, de investigación y de difusión de las mismas. Tendrán a su cargo la ejecución y cumplimiento de las disposiciones contenidas en la legislación institucional, así como de los acuerdos del Consejo Universitario, los del Consejo de la unidad y los del Rector, en todo lo relativo al funcionamiento de su área. El Estatuto establecerá los requisitos para ocupar el cargo de titular de la unidad académica, pero siempre deberá tener título de licenciatura registrado en términos de ley.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los titulares de las unidades académicas de segundo nivel, bajo la autoridad del titular de la unidad académica de primer nivel a la que pertenezcan, serán responsables de la dirección docente, de investigación y de extensión de su departamento. El Estatuto establecerá los requisitos para acceder al cargo y forma de su designación. En todo caso deberán tener título de licenciatura registrado en términos de ley.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los titulares de las unidades académicas y de apoyo de primer nivel y los de las unidades académicas de segundo nivel durarán en su cargo tres años y podrán ser reelectos sólo una vez. El Estatuto establecerá limitaciones adicionales.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los profesores ejercen funciones de autoridad en las aulas, laboratorios, talleres, oficinas y espacios anexos a su centro de trabajo, en caso de no estar presente una autoridad superior, siempre dentro de los límites que fije el Estatuto.
 
-*REFORMADA SU DENOMINACION, P.O. 2 DE NOVIEMBRE DE 1997*
-
 #### CAPITULO III · DE OTROS ORGANISMOS DE LA UNIVERSIDAD
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
+*REFORMADA SU DENOMINACION, P.O. 2 DE NOVIEMBRE DE 1997*
 
 ###### ARTICULO 23.
 
-Se creará la Comisión Ejecutiva Universitaria presidida por el Rector e integrada por el Secretario General y los titulares de las unidades académicas y de apoyo de primer nivel. Tendrá las funciones de consulta para el Rector y de coordinación para los funcionarios de primer nivel de la Universidad, elaborará dictámenes para apoyar las decisiones del Consejo Universitario y del Rector. El Estatuto establecerá sus facultades y forma de operación.
-
 *REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
+
+Se creará la Comisión Ejecutiva Universitaria presidida por el Rector e integrada por el Secretario General y los titulares de las unidades académicas y de apoyo de primer nivel. Tendrá las funciones de consulta para el Rector y de coordinación para los funcionarios de primer nivel de la Universidad, elaborará dictámenes para apoyar las decisiones del Consejo Universitario y del Rector. El Estatuto establecerá sus facultades y forma de operación.
 
 ###### ARTICULO 24.
 
-En cada unidad académica de primer nivel habrá una Comisión Ejecutiva, presidida por el titular de la unidad, cuya integración establecerá el Estatuto. Funcionará como órgano de consulta para el titular y de coordinación para los demás funcionarios del área; elaborará dictámenes para apoyar decisiones del Consejo y del titular de la unidad y tomará las decisiones que señale el Estatuto.
-
 *REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
+En cada unidad académica de primer nivel habrá una Comisión Ejecutiva, presidida por el titular de la unidad, cuya integración establecerá el Estatuto. Funcionará como órgano de consulta para el titular y de coordinación para los demás funcionarios del área; elaborará dictámenes para apoyar decisiones del Consejo y del titular de la unidad y tomará las decisiones que señale el Estatuto.
+
 ###### ARTICULO 25.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Se creará la Comisión de Honor y Justicia de la Universidad, cuya integración y facultades se precisarán en el Estatuto para conocer, atender, dirimir y resolver conflictos y controversias que sean estrictamente de competencia universitaria y que no estén contemplados en el ámbito de algún otro órgano de la institución, sin perjuicio de la esfera de competencia y las funciones que ejerza cualquier autoridad jurisdiccional de conformidad con la legislación aplicable, ya sea en el orden civil, penal o laboral.
 
@@ -331,37 +331,37 @@ La Comisión es una autoridad de carácter honorífico y autónomo respecto de l
 
 Para el mejor ejercicio de sus funciones, la Comisión se allegará los elementos que juzgue necesarios para la resolución de cada caso planteado ante la misma, los que podrá, previa petición, hacer llegar al Consejo Universitario; las resoluciones de la Comisión serán inatacables, pero dejando a salvo los recursos y acciones previstos en la legislación ordinaria, sean del fuero común o federal.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 26.
+
+*REFORMADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Para apoyar la toma de decisiones de los órganos de gobierno habrá grupos de apoyo con carácter consultivo y sin autoridad. En la institución se creará un comité de construcciones y uno de compras, que normarán y vigilarán lo relativo a la realización de construcciones y a la adquisición de bienes y servicios, en los términos que el Estatuto y los reglamentos respectivos establezcan.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 27.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 De conformidad con lo que señale el Estatuto, la Universidad promoverá y creará entidades que la auxilien: en la obtención de recursos, en su relación con los exalumnos, como vínculo con la comunidad para detectar necesidades, mejorar las actividades de docencia, investigación, difusión y servicio, así como cualquier otra actividad que coadyuve al mejor cumplimiento de la misión institucional. Todas estas entidades estarán subordinadas y rendirán cuentas al Consejo Universitario.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 28.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 La Universidad tendrá una Contraloría Universitaria que dependerá de la Junta de Gobierno y cuyo titular será designado por la misma Junta. El Contralor deberá tener título de licenciatura registrado en términos de ley, ser de reconocida solvencia moral y no tener relación de parentesco, personal o profesional con el Rector. Será el órgano encargado de establecer normas para la realización de auditorías en las unidades académicas y de apoyo, así como de realizar las auditorías ordinarias y especiales que se requieran en alguna área específica de la Universidad. Tendrá la obligación de sancionar el informe que presente el Rector a que se refiere el Artículo 14 fracción XI. También le corresponderá planear, organizar y coordinar el sistema de control y evaluación universitario, conforme al reglamento que para el efecto emita el Consejo Universitario. Las funciones precisas y la estructura organizacional de la Contraloría quedarán establecidas en el Estatuto.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 1997*
-
 #### CAPITULO IV · DE LOS UNIVERSITARIOS
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 1997*
 
 ###### ARTICULO 29.
 
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
+
 La Universidad se integrará por profesores y alumnos; funcionarios y técnicos académicos. El Estatuto definirá sus derechos y obligaciones, así como sus categorías. El personal de apoyo cumple funciones subordinadas y sus facultades deberán delimitarse en el Reglamento respectivo.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997)(F. DE E., P.O. 23 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 30.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997)(F. DE E., P.O. 23 DE NOVIEMBRE DE 1997*
 
 El Rector contratará a los miembros del personal académico, de conformidad con esta Ley, su Estatuto y Reglamentos así como la legislación laboral, en su caso. La ideología de quienes aspiren a formar parte de la planta académica no será obstáculo para su ingreso, permanencia o promoción. Los nombramientos definitivos se conferirán por el sistema de oposición en los términos del reglamento respectivo.
 
@@ -369,41 +369,41 @@ El Rector contratará a los miembros del personal académico, de conformidad con
 
 Unicamente el personal académico numerario, es decir los profesores y técnicos académicos numerarios, tendrán derecho a participar en los Procesos de Elección para Rector, para titulares de las unidades académicas de primer nivel y para titulares de las unidades académicas de segundo nivel y de votar para elegir a sus representantes ante el Consejo Universitario.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 31.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Las relaciones entre el personal académico y la Universidad se regirán por el contrato colectivo de trabajo, de conformidad con la legislación laboral aplicable. Los aspectos académicos, que no sean objeto de negociación sindical, se regularán exclusivamente por esta Ley, su Estatuto y los reglamentos.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 32.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El Estatuto y los reglamentos precisarán las categorías de alumnos que habrá en la Universidad; la forma de adquirirlas y los requisitos para conservarlas; los derechos y obligaciones de los alumnos; las sanciones académicas aplicables por infringir las normas de la institución y los procedimientos para su aplicación. La ideología de los alumnos no será motivo de sanción ni causal para impedir el ingreso a la Universidad o su permanencia en ella.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 33.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El personal de apoyo será de confianza o sindicalizado, de conformidad con la legislación laboral. Además de lo que esa legislación establezca, las relaciones de la Universidad con el personal sindicalizado se regirán por el contrato colectivo de trabajo respectivo y las de la Universidad con el personal de confianza por la normatividad que la propia Universidad establezca al respecto sin contravenir la legislación laboral en vigor.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 34.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los alumnos de los distintos niveles de enseñanza tendrán la más amplia libertad de asociarse. Las sociedades de alumnos que se constituyan y la federación de estas sociedades serán totalmente independientes de las autoridades de la Universidad y se organizarán de acuerdo con las normas que los estudiantes determinen. Los profesores de las unidades académicas y de la Universidad, en general, disfrutarán del mismo derecho a que se ha hecho referencia en el párrafo que antecede.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
-
 #### CAPITULO V · DEL PATRIMONIO DE LA UNIVERSIDAD, LA INFRAESTRUCTURA Y EQUIPAMIENTO DE SUS BIENES
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2024*
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE MAYO DE 2024*
 
 ##### SECCION PRIMERA · EL PATRIMONIO DE LA UNIVERSIDAD
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
+*ADICIONADA, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 35.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El patrimonio de la Universidad se integrará por:
 
@@ -421,9 +421,9 @@ Los intereses, dividendos, rendimientos, utilidades y rentas que se deriven de s
 
 VI.- El nombre, el lema, el escudo y los logotipos que registre ante las autoridades competentes.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 36.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El régimen jurídico aplicable a los bienes que constituyen el patrimonio universitario será el siguiente:
 
@@ -433,27 +433,27 @@ II.- El Consejo Universitario, por mayoría de dos terceras partes de sus miembr
 
 III.- La desincorporación de los bienes muebles de la Universidad se acordará por el Rector, a solicitud del área responsable de su custodia, con intervención del área responsable de las finanzas y de la Contraloría. En el caso de bienes que excedan los montos que establezca al efecto el Consejo Universitario, se requerirá un dictamen previo del comité respectivo y la ratificación del propio Consejo.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997))(F. DE E., P.O. 23 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 37.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997))(F. DE E., P.O. 23 DE NOVIEMBRE DE 1997*
 
 El Consejo Universitario, por voto aprobatorio de las dos terceras partes de sus miembros, autorizará la enajenación de bienes muebles de la Universidad, si se trata de aquéllos que no tengan un valor histórico, artístico o cultural; que no sean imprescindibles para la realización de las funciones de la institución y que se cuente con un dictamen técnico favorable por parte de la Contraloría con respecto a las condiciones de la enajenación y, en su caso, el precio de la venta o los términos de la licitación o subasta.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
-
 ##### SECCION SEGUNDA · LA INFRAESTRUCTURA Y EQUIPAMIENTO DE SUS BIENES
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 13 DE MAYO DE 2024*
 
 ###### ARTICULO 37 A.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2024*
-
 ###### ARTICULO 37 B.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2024*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrara aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que este provisto por lo menos de:
 
@@ -471,13 +471,13 @@ VI.- Un dispensador de jabón líquido o de gel desinfectante; y
 
 VII.- Un lavabo, un dispensador de toallas de papel para el secado de manos, y un dispensador de agua potable.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 1997*
-
 #### CAPITULO VI · DE LAS RESPONSABILIDADES DE LOS FUNCIONARIOS Y PERSONAL UNIVERSITARIO
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 2 DE NOVIEMBRE DE 1997*
 
 ###### ARTICULO 38.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Son sujetos de responsabilidad administrativa:
 
@@ -495,15 +495,15 @@ VI.- Quienes intervengan en el proceso de asignación de calificaciones, elabora
 
 VII.- Quienes intervengan en los procesos de evaluación y certificación académica de cualquier tipo.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 39.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Los sujetos señalados en el artículo anterior tendrán las obligaciones que se contengan en el Reglamento que emita el Consejo Universitario para salvaguardar la legalidad, honradez, imparcialidad y eficiencia que deben observar en el desempeño de su empleo, cargo o comisión y cuyo incumplimiento dará lugar al procedimiento y a las sanciones que en dicho Reglamento se especifiquen, sin perjuicio de sus derechos laborales previstos en las leyes en vigor y sin contravenir estos últimos.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 40.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 Son autoridades competentes para investigar la existencia de violaciones al Reglamento referido en el artículo anterior:
 
@@ -521,21 +521,21 @@ VI.- El Contralor Universitario; y
 
 VII.- Las que señale el Estatuto y el propio Reglamento.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 41.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El procedimiento de responsabilidad administrativa por incumplimiento o violación de las obligaciones podrá iniciarse de manera indistinta ante la autoridad universitaria inmediata superior o el Contralor Universitario, sujetándose a las disposiciones que en el reglamento respectivo se especifiquen.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 42.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 El incumplimiento o violación de obligaciones dará lugar a las sanciones que en el reglamento correspondiente se especifiquen, sin detrimento de la aplicación de normas federales o estatales.
 
-*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
-
 ###### ARTICULO 43.
+
+*ADICIONADO, P.O. 2 DE NOVIEMBRE DE 1997*
 
 La Contraloría Universitaria llevará el registro de la situación patrimonial de los sujetos señalados en el Artículo 37 de esta Ley, de conformidad y en los plazos que señale el Reglamento que norme las disposiciones de este Capítulo.
 

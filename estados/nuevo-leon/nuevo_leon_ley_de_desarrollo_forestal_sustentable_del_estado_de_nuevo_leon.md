@@ -741,9 +741,9 @@ II. El secretario técnico, quién será el Representante de la Comisión Nacion
 
 Serán miembros invitados del Consejo Estatal Forestal las comisiones del Congreso del Estado, relacionadas con la materia forestal además de los acordados en el Pleno del Consejo; quienes podrán participar con derecho a voz pero sin voto, convocados para el tratamiento de un asunto específico.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Consejo Estatal Forestal deberá sesionar por lo menos, cada tres meses, para efecto de evaluar el cumplimiento de los Programas de Manejo del Fuego, y en general, para dar seguimiento a la política forestal de la entidad.
 
@@ -851,9 +851,9 @@ XVI. El apoyo, estímulo y compensación de los efectos económicos del largo pl
 
 #### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE LA POLÍTICA FORESTAL
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Son instrumentos de la política estatal en materia forestal, los siguientes, los cuales deberán publicarse una vez aprobados en el Periódico Oficial del Estado:
 
@@ -1049,9 +1049,9 @@ XI. Los demás que fije el reglamento de la presente Ley.
 
 La Corporación participará junto con la CONAFOR en la delimitación de las Unidades de Manejo Forestal con el propósito de lograr una ordenación forestal sustentable, una planeación ordenada de las actividades de protección, conservación, restauración y en general, el manejo eficiente de los recursos forestales.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Los titulares de los terrenos que integren Unidades de Manejo Forestal realizarán sus actividades con base en el artículo 106 de la Ley General de Desarrollo Forestal Sustentable.
 
@@ -1291,31 +1291,31 @@ Con el objeto de verificar el debido uso de la documentación oficial de transpo
 
 INCENDIOS FORESTALES
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 La prevención, combate y control de Incendios Forestales representa una obligación concurrente de municipios y Estado, en coordinación con la federación, así como de propietarios y poseedores de terrenos forestales, de conformidad con lo dispuesto por la Ley General y los Programas de Manejo del Fuego, Nacional, Estatal, Municipales y/o Intermunicipales.
 
 Para lo establecido en el párrafo anterior las autoridades competentes realizarán campañas de difusión permanentes para informar a la población sobre las medidas de prevención que deben tomarse para evitar incendios en zonas forestales, así como las acciones que se deben realizar para combatir y reducir el impacto de los incendios forestales.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Para cumplir con la política estatal de Manejo del Fuego, se establecerá el Comité Estatal de Manejo del Fuego, El Grupo Directivo y el Grupo Técnico Operativo, los cuales realizarán sus tareas bajo el concepto de Mando Unificado del Sistema de Comando de Incidentes.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Los propietarios y poseedores de los terrenos forestales y sus colindantes, que realicen el aprovechamiento de recursos forestales, la forestación o plantaciones forestales comerciales y reforestación, así como los prestadores de servicios forestales responsables de los mismos y los encargados de la administración de las áreas naturales protegidas, estarán obligados a ejecutar trabajos de manejo de combustibles, y prevención cultural y realizar el ataque inicial de los Incendios Forestales en los términos de las Normas Oficiales Mexicanas aplicables.
 
 Como primeros respondientes, los Propietarios o Poseedores de terrenos forestales serán apoyados en su caso por la autoridad municipal, siguiendo los protocolos y procedimientos establecidos por el Centro Municipal o Intermunicipal de Manejo del Fuego, si los hubiere; y en el caso de que éstos superen su capacidad operativa de respuesta, acudirá a la instancia estatal. Si ésta resultase insuficiente, se procederá a informar a la Comisión Nacional Forestal, la cual actuará de acuerdo con los programas y procedimientos respectivos
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Gobernador del Estado, con apoyo del Comité Estatal de Manejo del Fuego, podrá establecer vedas para el uso del fuego en determinadas áreas forestales.
 
@@ -1323,19 +1323,19 @@ El Gobernador del Estado, con apoyo del Comité Estatal de Manejo del Fuego, pod
 
 Queda sujeta a la autorización de la Corporación quien de acuerdo a las Normas Oficiales Mexicanas, otorgará el permiso de las quemas en terrenos colindantes con poblaciones urbanas o suburbanas que por su ubicación pongan en riesgo la vegetación forestal.
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 ##### SECCIÓN PRIMERA · DEL COMITÉ ESTATAL DE MANEJO DEL FUEGO
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 83.
 
-Como mecanismo de coordinación para la prevención, combate y control de incendios forestales, así como órgano de creación de la política estatal en materia de Manejo del Fuego, se establece el Comité Estatal de Manejo del Fuego.
-
 *REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
+Como mecanismo de coordinación para la prevención, combate y control de incendios forestales, así como órgano de creación de la política estatal en materia de Manejo del Fuego, se establece el Comité Estatal de Manejo del Fuego.
+
 ###### Artículo 84.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Comité Estatal de Manejo del Fuego está conformado por las siguientes dependencias y órganos:
 
@@ -1361,21 +1361,21 @@ X. Aquellos representantes de las Secretarias del Ejecutivo Federal que deban co
 
 XI. Representantes de los dueños de tierras privadas y de propiedad comunal en las que se encuentren zonas susceptibles de ser afectadas por incendios forestales.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Los miembros a quienes se refiere la fracción VIII del artículo anterior, durarán en su encargo hasta la conclusión de sus periodos de gobierno.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El miembro a quien se refiere la fracción IX del artículo 84 de esta ley, deberá contar con comprobada experiencia en materia de Manejo del Fuego y será propuestos por las respectivas instituciones educativas. Además, podrá ser sustituido y removido libremente por aquellas. Las disposiciones para su elección serán establecidas en el Reglamento de la Ley.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Corresponde al Comité Estatal de Manejo del Fuego lo siguiente:
 
@@ -1391,43 +1391,43 @@ V. Mantener un padrón de asociaciones civiles, individuos o entidades privadas 
 
 VI. La demás que determine la Ley General, su reglamento, el Programa Nacional de Manejo del Fuego y el reglamento de la presente Ley.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 En el Reglamento de la presente Ley se establecerán las disposiciones internas de funcionamiento del Comité Estatal de Manejo del Fuego.
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 ##### SECCIÓN SEGUNDA · DEL PROGRAMA ESTATAL DE MANEJO DEL FUEGO.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 1.
 
-El Programa Estatal de Manejo del Fuego es aquel instrumento de planeación, vinculante para todas las autoridades que les corresponda la protección de la ciudadanía, así como el combate de Incendios Forestales, que define los objetivos y alcances de la prevención, detección, combate, e información relacionada con los Incendios Forestales del Estado, que considera la coordinación y concertación de las entidades públicas de los gobiernos estatal y de los Municipios, de los propietarios y poseedores de terrenos forestales y sociedad civil organizada en conjunto con los órganos correspondientes de la federación.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Programa Estatal de Manejo del Fuego es aquel instrumento de planeación, vinculante para todas las autoridades que les corresponda la protección de la ciudadanía, así como el combate de Incendios Forestales, que define los objetivos y alcances de la prevención, detección, combate, e información relacionada con los Incendios Forestales del Estado, que considera la coordinación y concertación de las entidades públicas de los gobiernos estatal y de los Municipios, de los propietarios y poseedores de terrenos forestales y sociedad civil organizada en conjunto con los órganos correspondientes de la federación.
 
 ###### Artículo 87 Bis 2.
 
-El Programa Estatal de Manejo del Fuego deberá de ser validado por el Comité Estatal de Manejo del fuego de acuerdo con las disposiciones del Reglamento de esta ley.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Programa Estatal de Manejo del Fuego deberá de ser validado por el Comité Estatal de Manejo del fuego de acuerdo con las disposiciones del Reglamento de esta ley.
 
 ###### Artículo 87 Bis 3.
 
-Para su elaboración, el Grupo Técnico Operativo apoyará al Comité Estatal de Manejo del Fuego como órgano especializado de manejo de Incendios Forestales. Además, se podrá consultar al Centro Regional de Manejo del Fuego por conducto de la Comisión Nacional Forestal como órgano especializado de consulta.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+Para su elaboración, el Grupo Técnico Operativo apoyará al Comité Estatal de Manejo del Fuego como órgano especializado de manejo de Incendios Forestales. Además, se podrá consultar al Centro Regional de Manejo del Fuego por conducto de la Comisión Nacional Forestal como órgano especializado de consulta.
 
 ###### Artículo 87 Bis 4.
 
-El Comité Estatal de Manejo del Fuego, podrá invitar a universidades, entidades privadas y en general, a cualquier persona física o moral con reconocida experiencia en materia de Incendios Forestales para coadyuvar en la elaboración del Programa Estatal de Manejo del Fuego.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
+El Comité Estatal de Manejo del Fuego, podrá invitar a universidades, entidades privadas y en general, a cualquier persona física o moral con reconocida experiencia en materia de Incendios Forestales para coadyuvar en la elaboración del Programa Estatal de Manejo del Fuego.
+
 ###### Artículo 87 Bis 5.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Programa Estatal de Manejo del Fuego contendrá por lo menos, lo siguiente:
 
@@ -1477,9 +1477,9 @@ XVII.- El manejo del fuego de forma ambientalmente responsable para asegurar la 
 
 XVIII.- Instituir acciones de rescate con participación ciudadana en zonas siniestradas por incendios forestales.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 6.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Para la elaboración del Programa Estatal de Manejo del Fuego, se deberán de tomar en cuenta lo siguiente:
 
@@ -1487,117 +1487,117 @@ I. Las disposiciones del Programa Nacional de Manejo del Fuego, para que el prog
 
 II. La información disponible en el Sistema Estatal de Información Forestal y del Sistema Nacional de Información y Gestión Forestal.
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 ##### SECCIÓN TERCERA · DE LOS PROGRAMAS MUNICIPALES E INTERMUNICIAPLES DE MANEJO DEL FUEGO.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 7.
 
-El Comité Estatal de Manejo del Fuego, propondrá la creación ya sea de planes Municipales o Intermunicipales de Manejo del Fuego para las distintas regiones del Estado.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Comité Estatal de Manejo del Fuego, propondrá la creación ya sea de planes Municipales o Intermunicipales de Manejo del Fuego para las distintas regiones del Estado.
 
 ###### Artículo 87 Bis 8.
 
-Para la elaboración de los correspondientes planes municipales e intermunicipales, se solicitará a los municipios involucrados lleven a cabo la propuesta del programa respectivo, el cual será validado por el Comité Estatal de Manejo del Fuego de acuerdo con las disposiciones de esta Ley y su Reglamento.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+Para la elaboración de los correspondientes planes municipales e intermunicipales, se solicitará a los municipios involucrados lleven a cabo la propuesta del programa respectivo, el cual será validado por el Comité Estatal de Manejo del Fuego de acuerdo con las disposiciones de esta Ley y su Reglamento.
 
 ###### Artículo 87 Bis 9.
 
-El Comité Estatal de Manejo del Fuego podrá solicitar el apoyo del Grupo Técnico Operativo y del Centro Regional de Manejo del Fuego para la revisión de los programas municipales e intermunicipales de Manejo del Fuego.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Comité Estatal de Manejo del Fuego podrá solicitar el apoyo del Grupo Técnico Operativo y del Centro Regional de Manejo del Fuego para la revisión de los programas municipales e intermunicipales de Manejo del Fuego.
 
 ###### Artículo 87 Bis 10.
 
-Los correspondiente Programas Municipales e Intermunicipales de Manejo del Fuego determinarán el establecimiento de Centros Municipales o Intermunicipales de Manejo del Fuego, los cuales podrán tener un carácter temporal o permanente y serán coordinados por el Centro Estatal de Manejo del Fuego.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+Los correspondiente Programas Municipales e Intermunicipales de Manejo del Fuego determinarán el establecimiento de Centros Municipales o Intermunicipales de Manejo del Fuego, los cuales podrán tener un carácter temporal o permanente y serán coordinados por el Centro Estatal de Manejo del Fuego.
 
 ###### Artículo 87 Bis 11.
 
-Los Planes Municipales e Intermunicipales de Manejo del Fuego habrán de elaborarse, en lo conducente, observando los mismos lineamientos y disposiciones del Programa Estatal de Manejo del Fuego.
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
+Los Planes Municipales e Intermunicipales de Manejo del Fuego habrán de elaborarse, en lo conducente, observando los mismos lineamientos y disposiciones del Programa Estatal de Manejo del Fuego.
 
 ##### SECCIÓN CUARTA · DEL CENTRO ESTATAL DE MANEJO DEL FUEGO
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 12.
 
-De conformidad con lo establecido por el Comité Estatal de Manejo del Fuego en el Programa Estatal, se establecerá un Centro Estatal de Manejo del Fuego que tendrá carácter permanente.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+De conformidad con lo establecido por el Comité Estatal de Manejo del Fuego en el Programa Estatal, se establecerá un Centro Estatal de Manejo del Fuego que tendrá carácter permanente.
 
 ###### Artículo 87 Bis 13.
 
-El Centro Estatal de Manejo del Fuego contará con los recursos humanos, técnicos y económicos que determine el Comité Estatal de Manejo del Fuego, ya sea en el Programa Estatal o mediante minuta. Los recursos económicos necesarios deberán de contemplarse en el presupuesto de egresos correspondiente y entregados por medio de la Secretaría de Finanzas al Grupo Directivo para la administración y manejo del Centro Estatal de Manejo del Fuego. La forma de administrar los recursos que reciba el Grupo Directivo por este concepto se establecerá en el Reglamento de la Ley.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Centro Estatal de Manejo del Fuego contará con los recursos humanos, técnicos y económicos que determine el Comité Estatal de Manejo del Fuego, ya sea en el Programa Estatal o mediante minuta. Los recursos económicos necesarios deberán de contemplarse en el presupuesto de egresos correspondiente y entregados por medio de la Secretaría de Finanzas al Grupo Directivo para la administración y manejo del Centro Estatal de Manejo del Fuego. La forma de administrar los recursos que reciba el Grupo Directivo por este concepto se establecerá en el Reglamento de la Ley.
 
 ###### Artículo 87 Bis 14.
 
-En el Centro Estatal de Manejo del Fuego deberá de mantener un inventario de recursos humanos y materiales para solventar posibles necesidades o coadyuvar en las tareas de prevención, combate y control de Incendios Forestales. Dicho inventario será actualizado y resguardado según lo determine el Comité Estatal de Manejo del Fuego;
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+En el Centro Estatal de Manejo del Fuego deberá de mantener un inventario de recursos humanos y materiales para solventar posibles necesidades o coadyuvar en las tareas de prevención, combate y control de Incendios Forestales. Dicho inventario será actualizado y resguardado según lo determine el Comité Estatal de Manejo del Fuego;
 
 ###### Artículo 87 Bis 15.
 
-El Grupo Técnico Operativo estará a cargo del Centro Estatal de Manejo del Fuego y coordinará los demás centros municipales e intermunicipales que se establezcan temporal o permanentemente.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Grupo Técnico Operativo estará a cargo del Centro Estatal de Manejo del Fuego y coordinará los demás centros municipales e intermunicipales que se establezcan temporal o permanentemente.
 
 ###### Artículo 87 Bis 16.
 
-El Grupo Directivo designará mediante minuta a la persona encargada del Centro Estatal de Manejo del Fuego, quien deberá contar con probada experiencia en materia de Incendios Forestales.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Grupo Directivo designará mediante minuta a la persona encargada del Centro Estatal de Manejo del Fuego, quien deberá contar con probada experiencia en materia de Incendios Forestales.
 
 ###### Artículo 87 Bis 17.
 
-En el Centro Estatal de Manejo del Fuego se brindarán capacitaciones en materia de Incendios Forestales a los miembros del Grupo Técnico Operativo, a propietarios y poseedores de terrenos forestales, servidores públicos de dependencias de protección civil y policía de los distintos municipios del Estado, organizaciones de la sociedad civil, grupos de voluntarios, y en general, a toda persona que el encargado del Centro Estatal de Manejo del Fuego determine como relevante para la prevención, combate y control de Incendios Forestales.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+En el Centro Estatal de Manejo del Fuego se brindarán capacitaciones en materia de Incendios Forestales a los miembros del Grupo Técnico Operativo, a propietarios y poseedores de terrenos forestales, servidores públicos de dependencias de protección civil y policía de los distintos municipios del Estado, organizaciones de la sociedad civil, grupos de voluntarios, y en general, a toda persona que el encargado del Centro Estatal de Manejo del Fuego determine como relevante para la prevención, combate y control de Incendios Forestales.
 
 ###### Artículo 87 Bis 18.
 
-En el Centro Estatal de Manejo se levantará un registro de grupos de voluntarios y organizaciones de la sociedad civil, que estén dispuestas en coadyuvar en las tareas de prevención, combate y control de Incendios Forestales.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+En el Centro Estatal de Manejo se levantará un registro de grupos de voluntarios y organizaciones de la sociedad civil, que estén dispuestas en coadyuvar en las tareas de prevención, combate y control de Incendios Forestales.
 
 ###### Artículo 87 Bis 19.
 
-La operación del Centro Estatal de Manejo del Fuego se llevará a cabo en coordinación con el titular de la CONAFOR en la entidad y se regirá por la metodología del Sistema de Comando de Incidentes y Mando Unificado, según se establezca en las normas oficiales mexicanas.
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
+La operación del Centro Estatal de Manejo del Fuego se llevará a cabo en coordinación con el titular de la CONAFOR en la entidad y se regirá por la metodología del Sistema de Comando de Incidentes y Mando Unificado, según se establezca en las normas oficiales mexicanas.
 
 ##### SECCIÓN QUINTA · DE LOS CENTROS MUNICIPALES E INTERMUNICIPALES DE MANEJO DEL FUEGO
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 20.
 
-De conformidad con el Programa Estatal de Manejo del Fuego, El Comité Estatal de Manejo del Fuego determinará el establecimiento temporal o permanente de centros municipales o intermunicipales de Manejo del Fuego que habrán de operar y en que periodos.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+De conformidad con el Programa Estatal de Manejo del Fuego, El Comité Estatal de Manejo del Fuego determinará el establecimiento temporal o permanente de centros municipales o intermunicipales de Manejo del Fuego que habrán de operar y en que periodos.
 
 ###### Artículo 87 Bis 21.
 
-El Grupo Directivo asignará, con el presupuesto aprobado y disponible, recursos suficientes para el establecimiento de los Centros Municipales e Intermunicipales de Manejo del Fuego, sin menoscabo de aquellos recursos que los municipios involucrados destinen para este rubro.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+El Grupo Directivo asignará, con el presupuesto aprobado y disponible, recursos suficientes para el establecimiento de los Centros Municipales e Intermunicipales de Manejo del Fuego, sin menoscabo de aquellos recursos que los municipios involucrados destinen para este rubro.
 
 ###### Artículo 87 Bis 22.
 
-Los Centros Municipales y/o Intermunicipales estarán encabezados por la persona que designe el Grupo Directivo, tomando en consideración las propuestas y opiniones de los presidentes municipales de los municipios en cuestión, así como las de los poseedores o propietarios de las tierras susceptibles de afectación por incendios forestales.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
+Los Centros Municipales y/o Intermunicipales estarán encabezados por la persona que designe el Grupo Directivo, tomando en consideración las propuestas y opiniones de los presidentes municipales de los municipios en cuestión, así como las de los poseedores o propietarios de las tierras susceptibles de afectación por incendios forestales.
+
 ###### Artículo 87 Bis 23.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 En materia de prevención, combate y control de Incendios Forestales, los Centros Municipales de Manejo del Fuego fungirán como centros de capacitación para los miembros del Grupo Técnico Operativo, propietarios y poseedores de terrenos forestales en su rol como primeros respondientes, servidores públicos de dependencias de protección civil y policía de los distintos municipios donde se ubiquen, grupos de voluntarios, y en general, a toda persona que el encargado del Centro Municipal o Intermunicipal que corresponda determine como relevante para la prevención, combate y control de Incendios Forestales.
 
@@ -1605,25 +1605,25 @@ En materia de prevención, combate y control de Incendios Forestales, los Centro
 
 Artículo 89 Bis 24.- La operación y administración de los Centros Municipales e Intermunicipales de Manejo del Fuego, se regirá por la metodología del Sistema de Comando de Incidentes y Mando Unificado, según se establezca en las normas oficiales mexicanas.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 25.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 En los Centros Municipales e Intermunicipales de Manejo del Fuego se deberá de mantener un inventario de recursos humanos y materiales para solventar posibles necesidades o coadyuvar en las tareas de prevención, combate y control de Incendios Forestales. Dicho inventario será actualizado y resguardado según lo determine el Comité Estatal de Manejo del Fuego;
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 ##### SECCIÓN SEXTA · DEL GRUPO DIRECTIVO Y DEL GRUPO TÉCNICO OPERATIVO
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 26.
 
-El Grupo Directivo será el órgano intersecretarial que tiene como función coadyuvar al Comité Estatal de Manejo del Fuego en la implementación y ejecución de la política pública en materia de prevención, combate y control de Incendios Forestal y Manejo del Fuego en la Entidad. Además, tendrá a su cargo la coordinación del Comité Estatal de Manejo del Fuego y la dirección política e institucional en materia de Incendios forestales. Se auxilia del Grupo Técnico Operativo y actúa bajo el concepto de Mando Unificado del Sistema de Comando de Incidentes.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
+El Grupo Directivo será el órgano intersecretarial que tiene como función coadyuvar al Comité Estatal de Manejo del Fuego en la implementación y ejecución de la política pública en materia de prevención, combate y control de Incendios Forestal y Manejo del Fuego en la Entidad. Además, tendrá a su cargo la coordinación del Comité Estatal de Manejo del Fuego y la dirección política e institucional en materia de Incendios forestales. Se auxilia del Grupo Técnico Operativo y actúa bajo el concepto de Mando Unificado del Sistema de Comando de Incidentes.
+
 ###### Artículo 87 Bis 27.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Grupo Directivo estará integrado por:
 
@@ -1639,9 +1639,9 @@ VI. El representante facultado de la Gerencia de la CONAFOR en el Estado.
 
 VII. El Director Regional o el representante facultado de la CONANP.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 28.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Corresponde al Grupo Directivo lo siguiente:
 
@@ -1651,63 +1651,63 @@ II. Coordinar los Centros Municipales e Intermunicipales de Manejo del Fuego, de
 
 IV. Designar a los elementos del Grupo Técnico Operativo que habrán de operar el Centro Estatal de Manejo del Fuego.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 29.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 El Grupo Directivo, asignará a los elementos que habrán de integrar el Grupo Técnico Operativo, que tiene como funciones principales la toma de decisiones técnicas para la planeación estratégica, la coordinación de recursos asignados por el Comité Estatal de Manejo del Fuego y el Grupo Directivo para la prevención, detección, el combate de Incendios Forestales, el manejo de combustibles en zonas prioritarias y la Protección Civil.
 
-*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
-
 ##### SECCIÓN SÉPTIMA · DE LOS PROPIETARIOS Y POSEEDORES DE TERRENOS FORESTALES
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+*ADICIONADA LA SECCIÓN, P.O. 26 DE OCTUBRE DE 2022*
 
 ###### Artículo 87 Bis 30.
 
-Corresponde a los Propietarios y Poseedores de terrenos forestales, la participación activa en las actividades relaciones con la conservación y mantenimiento de los recursos forestales.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
+
+Corresponde a los Propietarios y Poseedores de terrenos forestales, la participación activa en las actividades relaciones con la conservación y mantenimiento de los recursos forestales.
 
 ###### Artículo 87 Bis 31.
 
-Como primer recurso de respuesta, los propietarios y poseedores de terrenos forestales, serán los primeros respondientes de Incendios Forestales, recibiendo en la medida de lo posible, apoyo del Centro de Manejo del Fuego para cercano a su localidad.
-
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
+Como primer recurso de respuesta, los propietarios y poseedores de terrenos forestales, serán los primeros respondientes de Incendios Forestales, recibiendo en la medida de lo posible, apoyo del Centro de Manejo del Fuego para cercano a su localidad.
+
 ###### Artículo 87 Bis 32.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Los propietarios y poseedores de terrenos forestales están obligados a realizar las acciones de restauración y conservación pertinentes y aquellas que para tal caso dicte la CONAFOR en un plazo de dos años, debiendo restaurar la cubierta vegetal afectada hasta su total restablecimiento. Lo anterior mediante la reforestación, cuando la regeneración natural no sea posible, poniendo especial atención en la prevención, control y combate de plagas y enfermedades, así como en las prácticas de conservación y restauración de suelos.
 
 Cuando los dueños o poseedores legales de los predios dañados por incendio, demuestren su imposibilidad para cumplirlo directamente, podrán solicitar fundadamente a las autoridades municipales, estatales o federal, el apoyo para realizar dichos trabajos.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 33.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Podrán solicitar al Comité Estatal de Manejo del Fuego y al Grupo Directivo, sea recibida su opinión no vinculante en temas relacionados con el manejo de los predios forestales que les corresponden.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 34.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Cuando la Comité Estatal de Manejo del Fuego, con base en estudios técnicos, determine la existencia de un riesgo a los ecosistemas forestales, notificará a los propietarios y poseedores de terrenos forestales, o aquellos que resultaren afectados, la ejecución de las actividades necesarias para evitar o reducir la situación de riesgo, con el apercibimiento de que en caso de no realizarlas en el término que se conceda para ello, el Estado realizará los trabajos correspondientes con cargo a los obligados. El monto de las erogaciones que se realicen será considerado como crédito fiscal y su recuperación será mediante el procedimiento económico coactivo correspondiente.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 35.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Como primeros respondientes ante la ocurrencia de un Incendio Forestal, los propietarios y poseedores de predios forestales, podrán solicitar que se les brinde capacitación en los Centros de Manejo del Fuego en materia de prevención, combate y control de Incendios Forestales, así como del Mando Unificado y del Sistema de Comando de Incidentes.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 36.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Podrán también formar brigadas de combate del fuego e inscribirlas en los Centros de Manejo del Fuego.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 87 Bis 37.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2022*
 
 Quienes hagan uso del fuego en contravención de las disposiciones de las Normas Oficiales Mexicanas, recibirán las sanciones que prevé la presente Ley y su Reglamento, sin perjuicio de las establecidas en las Leyes penales.
 
@@ -1721,9 +1721,9 @@ La reforestación que se realice con propósitos de conservación y restauració
 
 Las acciones de reforestación que se lleven a cabo en los terrenos forestales sujetos al aprovechamiento deberán incluirse en el programa de manejo forestal correspondiente. El prestador de servicios técnicos forestales que, en su caso, funja como encargado técnico será responsable solidario junto con el titular, de la ejecución del programa en este aspecto. La reforestación o forestación de las áreas degradadas será una acción prioritaria en los programas de manejo prediales, zonales o regionales. Para los efectos del presente capítulo, se consideran prioritarias las zonas incendiadas, especialmente las que hayan sufrido incendios reiterados.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2022*
 
 La Corporación así como los Municipios, con el apoyo de los integrantes del Comité Estatal de Manejo del Fuego, en ámbito de su competencia, promoverán programas tendentes a la forestación y reforestación de los terrenos forestales y preferentemente forestales. Para tal efecto la Corporación, así como los ayuntamientos podrán celebrar convenios y contratos con instituciones públicas y privadas, Asociaciones Regionales de Silvicultores, así como las Dependencias y Entidades Federales.
 

@@ -467,9 +467,9 @@ La Secretaría coordinará la elaboración y el seguimiento de los programas de 
 
 ### TÍTULO OCTAVO · DE LAS ZONAS DE INDUSTRIALIZACIÓN
 
-*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 El Ejecutivo, a través de la Secretaría, atendiendo al Plan y conforme a sus recursos disponibles, apoyará la creación, desarrollo y consolidación de conjuntos y parques empresariales; corredores y ciudades industriales; zonas económicas estatales, portuarias, aeroportuarias y costeras, procurando la participación de los sectores público, privado y social.
 
@@ -569,9 +569,9 @@ IV. Vinculación con el sector educativo y tecnológico para formar recursos hum
 
 V. Celebración de acuerdos y convenios con entidades del sector público, privado y social, que generen recursos para su fomento.
 
-*ADICIONADO, G.O. 30 DE JULIO DE 2013*
-
 ###### Artículo 35 Bis.
+
+*ADICIONADO, G.O. 30 DE JULIO DE 2013*
 
 Por su importancia en la generación de empleo y en la derrama económica, el sector de las micro, pequeñas y medianas empresas se considera prioritario para el desarrollo económico de la Entidad. La Secretaría articulará un programa permanente de apoyo y fortalecimiento a este sector, que contemplará: Capacitación, consultoría, financiamiento y comercialización, e implementará con carácter de permanente y obligatorio para el Estado y los Municipios un sistema de apertura rápida de empresas.
 
@@ -659,8 +659,6 @@ Los beneficiarios gozarán de la garantía de audiencia y defensa, y podrán rec
 
 El Consejo, analizando las solicitudes de incentivos en particular, podrá establecer como condición de acceso a los mismos, la obligación de los inversionistas solicitantes para garantizar, al menos, el cumplimiento de sus obligaciones fiscales y laborales, para el supuesto de que decidan abandonar repentinamente el Estado o el País.
 
-*DEROGADO, G.O. 15 DE MARZO DE 2017*
-
 ### TÍTULO DÉCIMO SÉPTIMO · DE LOS POLOS DE DESARROLLO
 
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
@@ -671,21 +669,21 @@ El Consejo, analizando las solicitudes de incentivos en particular, podrá estab
 
 ###### Artículo 41.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 42.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 43.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 #### CAPÍTULO SEGUNDO · DETERMINACIÓN DE POLOS DE DESARROLLO
 
@@ -693,51 +691,51 @@ Derogado.
 
 ###### Artículo 44.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 45.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 46.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 47.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 48.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 49.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 50.
 
-Derogado
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado
 
 ###### Artículo 51.
 
-Derogado
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado
 
 #### CAPÍTULO TERCERO · DE LAS ATRIBUCIONES DE LOS POLOS DE DESARROLLO
 
@@ -745,9 +743,9 @@ Derogado
 
 ###### Artículo 52.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 #### CAPÍTULO CUARTO · DE LA OPERACIÓN DE LOS POLOS DE DESARROLLO
 
@@ -755,35 +753,37 @@ Derogado.
 
 ###### Artículo 53.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 54.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 55.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 56.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
+
+Derogado.
 
 ###### Artículo 57.
 
-Derogado.
-
 *DEROGADO, G.O. 15 DE MARZO DE 2017*
 
+Derogado.
+
 ###### Artículo 58.
+
+*DEROGADO, G.O. 15 DE MARZO DE 2017*
 
 Derogado.
 

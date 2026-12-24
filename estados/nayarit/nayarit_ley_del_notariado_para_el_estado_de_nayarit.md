@@ -1067,9 +1067,9 @@ Las personas titulares de las Notarías que hubieren obtenido la Patente en el �
 
 Los protocolos especiales les serán autorizados por la Secretaría de Hacienda y Crédito Público a través de la unidad administrativa respectiva y será a ella, a quienes las personas titulares de las Notarías que ostenten tal designación deberán dar aviso del cierre y apertura de cada protocolo. Serán a cargo de esa dependencia las revisiones o el requerimiento de información periódica para verificar el cumplimiento de las disposiciones legales que les sean aplicables. En el caso de ausencia temporal o definitiva de las personas titulares de las Notarías del Patrimonio Inmobiliario Federal quienes los suplan, en términos de esta ley, sean o no personas titulares de las Notarías del Patrimonio Inmobiliario Federal, podrán autorizar, tanto preventiva como definitivamente, los instrumentos que se encuentren asentados en el protocolo respectivo, así como expedir testimonios de los que estén asentados dentro del protocolo, pero no podrán asentar nuevos instrumentos.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2023*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 4 DE MAYO DE 2023*
 
 Para integrar el protocolo, la Dirección, bajo su responsabilidad, proveerá a cada persona titular de la Notaría y a costa de éste, de un máximo de dos mil folios por solicitud. La Dirección cuidará que en la fabricación de los folios se tomen las medidas de seguridad más adecuadas para procurar su inalterabilidad. La Dirección informará mensualmente a la Secretaría de la entrega de folios que efectúe a las personas titulares de las Notarías, en la forma que para ese efecto determine dicha autoridad.
 
@@ -1829,9 +1829,9 @@ La persona titular de la Notaría en funciones expedirá los testimonios de los 
 
 Expedido un testimonio no podrá testarse ni entrerrenglonarse, aunque se adviertan en él errores de copia o transcripción del instrumento original asentado en el protocolo. En ese caso, el solicitante lo presentará a la persona titular de la Notaría, quien una vez constatado el error, hará mención de ello en nota complementaria que consignará en el original y asentará una certificación en el testimonio, haciendo constar la discrepancia y el texto correcto que corresponda en lugar del erróneo.
 
-*FE DE ERRATAS, P.O. 25 DE JULIO DE 2022*
-
 ###### Artículo 173.
+
+*FE DE ERRATAS, P.O. 25 DE JULIO DE 2022*
 
 Cuando se trate del cotejo de un documento con su copia, se presentarán ambos a la persona titular de la Notaría quien hará constar al calce, al reverso o en hoja anexa de la copia mediante certificación firmada y sellada, que es fiel reproducción del original, debiendo asentar la fecha del cotejo. El documento original será devuelto por la persona titular de la Notaría. Por rúbrica se debe entender un rasgo de puño y letra de la persona titular de la Notaría que puede coincidir con su firma o con parte de ésta.
 

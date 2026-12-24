@@ -25,17 +25,17 @@ pending_reforms:
 
 #### Capítulo I · Disposiciones Generales
 
-*REFORMADO, P.O. 23 DE MAYO DE 2018*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 23 DE MAYO DE 2018*
 
 El presente ordenamiento tiene por objeto reglamentar la organización, administración y funcionamiento interno del Congreso, así como los actos y procedimientos legislativos, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nayarit y la Ley Orgánica del Poder Legislativo del Estado de Nayarit.
 
 En la aplicación de este Reglamento se observarán los principios de austeridad, racionalidad, eficacia, eficiencia, rendición de cuentas, transparencia, legalidad, honestidad, economía, sustentabilidad y sostenibilidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Los casos no previstos en el presente Reglamento, serán resueltos por la mayoría de quienes integran la Asamblea, o en su caso por la Diputación Permanente.
 
@@ -155,9 +155,9 @@ VII. A continuación el Presidente o la Presidenta de la Mesa Directiva designar
 
 VIII. En seguida el Presidente o la Presidenta de la Mesa Directiva, antes de clausurar la sesión podrá dirigir un mensaje, y a la conclusión del mismo citará formalmente a las personas integrantes de la Legislatura a sesión solemne de apertura del primer período ordinario de sesiones correspondiente al primer año de ejercicio constitucional, a celebrarse de conformidad a lo dispuesto por la Constitución Local el día 18 de agosto del año de que se trate.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Si por cualquier causa injustificada, una persona electa como diputada o diputado para el periodo correspondiente no se presentare a rendir protesta en la fecha y hora determinadas para la instalación de la Legislatura, se procederá conforme las siguientes reglas:
 
@@ -187,35 +187,35 @@ c) Fallecimiento de un familiar hasta en segundo grado, o
 
 d) Comprobar de manera fehaciente que no recibió el citatorio o la comunicación correspondiente.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
-
 #### Capítulo III · Derechos y Obligaciones de los Diputados y las Diputadas
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
 
 ###### Artículo 7.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas gozarán de inviolabilidad política por las opiniones emitidas en el ejercicio de su cargo y jamás podrán ser reconvenidos por ellas.
 
 Si alguna autoridad reconviniere o pretendiera enjuiciar a un diputado o una diputada por las opiniones que manifieste durante el desempeño de su cargo, el Presidente o la Presidenta del Congreso o el de la Diputación Permanente hará un extrañamiento público por el respeto a la inviolabilidad política y solicitará que cese el acto, independientemente de exigir las responsabilidades a que hubiere lugar.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Durante el período de su mandato, los diputados y las diputadas son responsables por la comisión de delitos y faltas cometidas en su ejercicio, con apego a lo establecido en la Constitución General, la Constitución Local y las leyes que de ambas emanen. No podrán ser detenidos ni se ejercerá acción penal en su contra, hasta en tanto no se emita la respectiva declaración de procedencia.
 
 El efecto de la declaración de que ha lugar a proceder, será separar al diputado o diputada de su encargo en tanto esté sujeto al proceso penal. En caso de resolución absolutoria, aquél podrá reasumir su función.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 Cuando alguna autoridad ordene la detención o instruya proceso penal contra un diputado o diputada, se le deberá de informar a la Mesa Directiva de la Honorable Asamblea Legislativa, para los efectos legales conducentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 10.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas tendrán los siguientes derechos:
 
@@ -243,15 +243,15 @@ VI. Recibir con oportunidad todas las iniciativas presentadas, los dictámenes y
 
 VII. Las demás que se deriven de la Ley y el presente Reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas, en el ejercicio de su cargo, tienen derecho a percibir las dietas que señale el presupuesto. Dichas percepciones sólo podrán ser disminuidas por las deducciones establecidas en las leyes tributarias; de las que resulten por la imposición de sanciones previstas en el régimen interno del Congreso, y aquellas que así resuelva la autoridad judicial competente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas tendrán las siguientes obligaciones:
 
@@ -275,15 +275,15 @@ V. Presentar un informe anual sobre sus labores legislativas y de gestión socia
 
 VI. Las demás que se deriven de la Ley y el presente Reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas no podrán aducir ocupaciones particulares para excusarse del cumplimiento de los deberes legislativos o de representación. Tampoco podrán invocar o hacer uso de su condición de legisladores para el ejercicio de actividades de orden mercantil, industrial o profesional.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 El desempeño del cargo de diputado o diputada es incompatible con cualquier empleo, cargo, comisión o representación de la Federación, estados o municipios, con excepción de las actividades docentes, sindicales, partidista, literarias, de creación artística, de investigación científica, tecnológica, técnica o humanística, siempre que sean compatibles con sus funciones y no perciba remuneración alguna por ellas.
 
@@ -291,15 +291,15 @@ El desempeño del cargo de diputado o diputada es incompatible con cualquier emp
 
 ##### Sección Primera · Justificaciones
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La asistencia y permanencia en las sesiones o reuniones que celebre la Asamblea; Diputación Permanente, o Comisiones, constituye un deber primordial de los diputados y las diputadas para el ejercicio de sus funciones colegiadas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Las inasistencias de los diputados y las diputadas serán justificadas o injustificadas.
 
@@ -315,9 +315,9 @@ III. Cuando exista motivo o circunstancia de gravedad calificada por la Asamblea
 
 Las faltas injustificadas, conforme lo señala este Reglamento, darán lugar a la suspensión.
 
-*REFORMADO {PRIMER PÁRRAFO}, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 17.
+
+*REFORMADO {PRIMER PÁRRAFO}, P.O. 2 DE JULIO DE 2011*
 
 La solicitud de justificación por inasistencia o retardo deberá atender las siguientes formalidades:
 
@@ -333,9 +333,9 @@ c) La Presidencia podrá autorizar justificantes para faltar hasta por tres sesi
 
 ##### Sección Segunda · Permanencia
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Iniciada una sesión, los diputados y las diputadas deberán permanecer en sus lugares y, con autorización de la presidencia, podrán comentar entre sí los asuntos en trámite, siempre y cuando no ocasionen interrupciones ni afecten el desarrollo de los trabajos.
 
@@ -345,9 +345,9 @@ Tratándose de sesiones que se desarrollen de manera virtual, las y los diputado
 
 Únicamente con permiso de la presidencia, podrán retirarse de las sesiones hasta un total de cinco diputados o diputadas; si lo hicieren sin autorización, se harán acreedores a un descuento de un día de su dieta, y si persisten se duplicará la sanción. En ningún caso se otorgarán permisos cuando ello afecte el quórum de votación de algún proyecto en trámite o la mayoría que se requiere para la validez de la sesión.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Durante el desarrollo de las sesiones, quienes integran la Mesa Directiva y los diputados y las diputadas tendrán asistencia, en cuanto a consultas e información, por el personal adscrito a la Secretaría General del Congreso.
 
@@ -407,21 +407,21 @@ El carácter colegiado y deliberativo de la Asamblea, se regirá por los princip
 
 La Asamblea Legislativa estará invariablemente presidida por una Mesa Directiva, con facultades para regular su funcionamiento en sesiones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Los diputados y las diputadas tomarán asiento en la sala de sesiones “Lic. Benito Juárez García” conforme a su afiliación en grupos parlamentarios, asociación parlamentaria plural o representaciones parlamentarias y ocuparán siempre la misma curul, de conformidad al acuerdo emitido por la Comisión de Gobierno.
 
 Sólo tendrán acceso al estrado de la Mesa Directiva, además de los diputados y las diputadas, quien ocupe la titularidad de la Secretaría General y el personal que la Presidencia de la Mesa Directiva autorice, cuando por la naturaleza de los asuntos que vayan a tratarse sea necesaria su presencia.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 #### Capítulo II · Comisión de Gobierno
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 25.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Comisión de Gobierno expresa la pluralidad del Congreso, y su funcionamiento colegiado tendrá por objeto impulsar entendimientos y convergencias políticas con los diputados y las diputadas, fracciones parlamentarias y órganos internos que resulten necesarios, a efecto de alcanzar acuerdos para que la Asamblea esté en condiciones de adoptar las decisiones que constitucional y legalmente le competen.
 
@@ -461,9 +461,9 @@ X. Autorizar la celebración y el desahogo de sesiones del Pleno o reuniones de 
 
 XI. Las demás que le atribuyan este ordenamiento y los acuerdos de la Asamblea.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Corresponden al Presidente o la Presidenta de la Comisión de Gobierno, las atribuciones siguientes:
 
@@ -491,17 +491,17 @@ X. Acordar con los titulares de las dependencias del Congreso para vigilar el co
 
 XI. Las demás que se deriven de la ley, este reglamento o que le sean conferidas por la propia Comisión.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Para el desahogo de los asuntos de la Mesa Directiva de la Legislatura, el Presidente o la Presidenta de la Comisión de Gobierno colaborará en lo necesario para facilitar sus trabajos relacionados con los asuntos que haya conocido la comisión con anterioridad y que sea oportuno hacer del conocimiento del pleno.
 
 Los vicepresidentes o las vicepresidentas y el secretario o la secretaria de dicha comisión, tendrán la intervención que corresponda a su colegiación interna, atendiendo la naturaleza de sus funciones.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Realizará las funciones de Secretario o Secretaria, un diputado o diputada del mismo Grupo Parlamentario de quien presida la Comisión de Gobierno y tendrá las siguientes atribuciones:
 
@@ -521,17 +521,17 @@ III. Las demás que le confiera en forma explícita la Presidencia de la Comisi�
 
 La Mesa Directiva del Congreso se integrará con los cargos y en los términos establecidos en la Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 La Mesa Directiva será electa por la Asamblea por el voto de la mayoría de los diputados y las diputadas presentes en la sesión, conforme lo establecido en la ley.
 
 La elección de la Mesa Directiva se efectuará en la última sesión de cada mes del periodo ordinario, excepto la que presidirá los trabajos con los que se inicia un periodo ordinario o uno extraordinario, cuya elección se verificará en la junta preparatoria que celebre la Diputación Permanente,
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 En ausencia temporal del presidente o presidenta, ejercerá sus funciones quien sea el vicepresidente o vicepresidenta, y éste a su vez será substituido por el vicepresidente o vicepresidenta suplente. Si quienes sean los vicepresidentes o vicepresidentas faltaren, la Asamblea presidida por un Secretario o Secretaria designará a un Presidente o Presidenta provisional que cubrirá la vacante para la sesión respectiva.
 
@@ -539,9 +539,9 @@ Cuando ocurra una falta absoluta del Presidente o la Presidenta, la Asamblea pre
 
 En el caso de que falten los secretarios propietarios, serán sustituidos por las o los suplentes, y si éstos faltaren, la Asamblea designará a quienes fungirán como secretarios o secretarias que cubrirán la vacante para la sesión o período según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Quienes integran la Mesa Directiva sólo podrán ser removidos con el voto de las dos terceras partes de los diputados presentes en la Asamblea, por las siguientes causas:
 
@@ -557,9 +557,9 @@ Para ese efecto, tendrán derecho de audiencia ante la Comisión de Gobierno, qu
 
 Durante los recesos del Congreso, cuando se convoque a periodo extraordinario de sesiones, la Diputación Permanente en Junta Preparatoria elegirá a la Mesa Directiva que fungirá mientras dure el mismo. La Junta también tendrá por objeto dar a conocer los asuntos a tratar en el periodo convocado.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La elección de la Mesa Directiva se comunicará a quien sea Titular del Poder Ejecutivo del Estado, al Presidente o Presidenta del Tribunal Superior de Justicia, a los presidentes o las presidentas municipales de la entidad y a las Legislaturas de los Estados y de la Ciudad de México.
 
@@ -603,9 +603,9 @@ g) Recibir y proponer ante el Pleno o la Diputación Permanente, en los casos en
 
 h) Las demás que le atribuyen la Ley, este Reglamento y los acuerdos de la Asamblea.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Mesa Directiva será dirigida y coordinada por el presidente o la presidenta y, para el mejor desarrollo de sus funciones, asistirá a las reuniones que preferentemente celebre la Comisión de Gobierno antes de cada sesión durante los periodos ordinarios o extraordinarios.
 
@@ -613,9 +613,9 @@ A las reuniones concurrirá quien sea el titular de la Secretaría General del C
 
 ##### Sección Primera · Presidente de la Mesa Directiva
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 El Presidente o la Presidenta de la Mesa Directiva tiene la representación institucional y protocolaria de la Asamblea en el ámbito de su funcionamiento colegiado, expresa la unidad orgánica del Congreso y garantiza la inviolabilidad del recinto legislativo.
 
@@ -627,9 +627,9 @@ Cuando el Presidente o Presidenta de la Mesa Directiva haga uso de la palabra en
 
 El Presidente o Presidenta responderá únicamente, ante el pleno del Congreso, cuando en el ejercicio de sus atribuciones se aparte de las disposiciones que las rigen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Son atribuciones del Presidente o la Presidenta de la Mesa Directiva las siguientes:
 
@@ -701,9 +701,9 @@ XXVI. Las demás que establezca la ley, este reglamento y los acuerdos aprobados
 
 ##### Sección Segunda · Vicepresidencia de la Mesa Directiva
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Son atribuciones del Vicepresidente o Vicepresidenta:
 
@@ -727,9 +727,9 @@ VI. Las demás que le resulten de las disposiciones de la Ley y de este Reglamen
 
 ##### Sección Tercera · Secretarios de la Mesa Directiva
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Son atribuciones de los Secretarios y de las Secretarias:
 
@@ -775,9 +775,9 @@ XIV. Las demás que se deriven de la Ley, de este Reglamento y de los acuerdos d
 
 #### Capítulo V · Grupos Parlamentarios
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 De conformidad a lo dispuesto por la Ley, los diputados y las diputadas podrán constituirse en Grupo Parlamentario para actuar en forma organizada y coordinada a fin de coadyuvar al mejor desarrollo del proceso legislativo y de las funciones representativas del Congreso.
 
@@ -789,9 +789,9 @@ De acuerdo con las posibilidades presupuestarias de la Legislatura y conforme al
 
 Los partidos políticos que no cuenten con el número suficiente para integrar un Grupo Parlamentario, se les reconocerá como representación parlamentaria.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Las diputadas o diputados que dejen de pertenecer a un Grupo Parlamentario y opten por no integrarse a ninguno de los existentes, serán considerados como diputados sin partido, a su vez podrán constituir una asociación parlamentaria plural. Se les guardarán las consideraciones que merecen todos los legisladores y se les apoyará en igualdad, conforme a las posibilidades presupuestarias de la Legislatura, para el desempeño de sus funciones.
 
@@ -815,27 +815,25 @@ b) Nombre y firma del diputado o diputada que resultó designado Coordinador del
 
 II. En su oportunidad, la Mesa Directiva procederá a examinar la documentación presentada, y una vez comprobados los requisitos correspondientes, el Presidente o Presidenta hará, en su caso, la declaratoria de haber quedado constituidos los grupos parlamentarios, los cuales, a partir de ese momento, ejercerán las atribuciones señaladas por la Ley y este Reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 El funcionamiento, las actividades y los procedimientos para la designación de los coordinadores o coordinadoras de los grupos parlamentarios, serán regulados por las normas estatutarias y los lineamientos de los respectivos partidos políticos, dentro del marco de la Ley y de este Reglamento.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Corresponde a las coordinadoras o coordinadores de los grupos parlamentarios, llevar a cabo las tareas de coordinación con la Comisión de Gobierno, la Mesa Directiva del Congreso, Diputación Permanente y las comisiones ordinarias y especiales.
 
 Para esos efectos, formarán parte de la Comisión de Gobierno. Si el coordinador o coordinadora de un Grupo Parlamentario deja de serlo, se considerará, sin representación en dicha comisión, a fin de que el lugar lo ocupe quien lo sustituya, de conformidad con los requisitos establecidos en este reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 48.
 
-Los diputados y las diputadas podrán cambiar la denominación, disolver, fusionar o integrar nuevos grupos parlamentarios, siempre y cuando estas modificaciones tengan por origen la afiliación a algún partido político, en los términos de la Ley y de este Reglamento.
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
+Los diputados y las diputadas podrán cambiar la denominación, disolver, fusionar o integrar nuevos grupos parlamentarios, siempre y cuando estas modificaciones tengan por origen la afiliación a algún partido político, en los términos de la Ley y de este Reglamento.
 
 #### Capítulo V Bis · Asociación Parlamentaria Plural
 
@@ -843,13 +841,15 @@ Los diputados y las diputadas podrán cambiar la denominación, disolver, fusion
 
 ###### Artículo 48 Bis.
 
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
+
 De conformidad a lo dispuesto por la Ley, los diputados y las diputadas sin partido y en su caso independientes, podrán constituirse en Asociación Parlamentaria Plural para actuar en forma organizada y coordinada a fin de coadyuvar al mejor desarrollo del proceso legislativo y de las funciones representativas del Congreso. Solo se podrá conformar una Asociación Parlamentaria Plural en el caso de las diputadas o diputados sin partido o independientes.
 
 De acuerdo con las posibilidades presupuestales de la Legislatura y conforme al programa de trabajo que al efecto elaboren, la Asociación Parlamentaria Plural contará con los recursos necesarios para desarrollar las actividades que le corresponden.
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 48 Ter.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Para la constitución de la asociación parlamentaria plural se observará el siguiente procedimiento:
 
@@ -861,9 +861,9 @@ b) Nombre y firma del diputado o diputada que asumirá la Coordinación de la as
 
 II. En su oportunidad, la Mesa Directiva procederá a examinar la documentación presentada, y una vez comprobados los requisitos correspondientes, se procederá a su constitución, el cual, a partir de ese momento, ejercerá las atribuciones señaladas por la Ley y este Reglamento.
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 48 Quáter.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Corresponde a la coordinadora o coordinador de la asociación parlamentaria plural, llevar a cabo las tareas de coordinación con la Comisión de Gobierno, la Mesa Directiva del Congreso o de la Diputación Permanente y las comisiones ordinarias y especiales.
 
@@ -901,9 +901,9 @@ V. La Mesa Directiva de la Diputación Permanente tiene en lo conducente las mis
 
 ##### Sección Primera · Disposiciones Generales
 
-*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
 
 Para los efectos del estudio y dictamen de iniciativas de leyes, decretos o acuerdos, y despachar los demás asuntos de su competencia, la legislatura contará con el número y tipo de comisiones legislativas que le resulten necesarias.
 
@@ -913,17 +913,17 @@ Por su naturaleza, las comisiones pueden ser ordinarias, especiales o de investi
 
 La Legislatura, a propuesta de la Comisión de Gobierno, podrá aumentar o disminuir el número de comisiones y aun subdividirlas en los ramos pertinentes, según lo crea necesario o lo exija el despacho de los asuntos.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Cuando algún integrante de las comisiones tuviere interés personal justificado, y éste fuere distinto al que corresponde a sus funciones como diputado o diputada, tratándose de asuntos que se remitan para su estudio, se abstendrán de votar y firmar el dictamen, informándolo por escrito al Presidente o Presidenta de la Comisión de Gobierno o de la Diputación Permanente, en su caso, a fin de que sean sustituidos para el sólo efecto del trámite respectivo.
 
 ##### Sección Segunda · Competencia de las Comisiones
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 54.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 2 DE JULIO DE 2011*
 
 La competencia de las comisiones ordinarias y especiales se derivará de su denominación, de las que les otorguen la ley y este reglamento, así como las que les sean delegadas por la Asamblea Legislativa, o en su caso, de los asuntos que motivaren su integración.
 
@@ -931,9 +931,9 @@ Las comisiones dictaminarán conjuntamente cuando la naturaleza del asunto así 
 
 Cuando exista duda respecto de la competencia de las comisiones, decidirán sobre el particular la Mesa Directiva de la Asamblea o la Diputación Permanente en su caso.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2009*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2009*
 
 La competencia de las Comisiones Legislativas ordinarias es enunciativamente la que a continuación se indica:
 
@@ -1545,9 +1545,9 @@ III. Elaborar el orden del día de las reuniones de Comisión, y
 
 IV. Rendir por escrito un informe de los trabajos desarrollados al término de los periodos de sesiones ordinarias que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Son atribuciones y funciones de los presidentes o presidentas de las comisiones:
 
@@ -1571,17 +1571,17 @@ En casos urgentes y a solicitud de la Comisión de Gobierno, de la Mesa Directiv
 
 ##### Sección Cuarta · Funcionamiento de las Comisiones
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las comisiones funcionarán válidamente con la mayoría de los diputados y las diputadas que la forman, y regirán sus actividades conforme al programa y calendario de trabajo que al efecto se determine, dando cuenta oportuna de su elaboración o modificaciones al Presidente o Presidenta de la Comisión de Gobierno, al de la Mesa Directiva del Pleno o al de la Diputación Permanente, quienes harán observaciones únicamente para alcanzar una mejor coordinación de los trabajos legislativos.
 
 Quienes integren las comisiones no percibirán ninguna retribución extraordinaria por su desempeño dentro de las mismas.
 
-*REFORMADO, P.O. 5 DE JUNIO DE 2010*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 5 DE JUNIO DE 2010*
 
 Las comisiones ordinarias celebrarán reuniones cuando menos una vez al mes y en cada reunión se levantará una minuta que asentará de forma sumaria los asuntos y acuerdos respectivos.
 
@@ -1659,15 +1659,15 @@ d) Solicitar al pleno se autorice la comparecencia ante comisiones, de funcionar
 
 e) Los asuntos que le sean encomendados por la Asamblea Legislativa o la Diputación Permanente, así como los que se deriven de su propia competencia.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las comisiones, por conducto de su presidente o presidenta, podrán solicitar a oficinas del gobierno del Estado o los Ayuntamientos, todos los datos y documentos que estimen convenientes para el despacho de los asuntos, siempre que se refieran a la iniciativa por dictaminar y el asunto no tenga carácter de reservado o confidencial en los términos de la Ley de Transparencia y Acceso a la Información Pública. En caso de negativa o demora para proporcionar dicha información, se comunicará primero a la presidencia del Congreso, a fin de que por su conducto se dirija escrito a la persona Titular del Poder Ejecutivo del estado o de alguno de los Municipios para hacerles de su conocimiento los hechos y solicitarles ordenen lo conducente conforme a sus respectivos órdenes de competencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Las comisiones podrán también, para ilustrar su opinión en el despacho de los asuntos que se les encomienden, solicitar se autorice la comparecencia ante ellas de los funcionarios y las funcionarias del Poder Ejecutivo que correspondan, sin perjuicio de la libertad que éstos tienen de asistir cuando quisieren o fueren citados a las sesiones en la discusión de algún asunto de su dependencia y tomar parte en el debate. Podrán, asimismo, invitar a los funcionarios municipales y federales, para obtener mayor información y sustento en sus análisis, si fuere el caso.
 
@@ -1679,15 +1679,15 @@ Con este mismo propósito podrán presidir y organizar foros u otras actividades
 
 Cuando alguna comisión juzgue necesario demorar o suspender el despacho de algún asunto, lo manifestará a la Mesa Directiva de la Legislatura antes de que expire el plazo señalado en este Reglamento.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 De toda convocatoria o cita de reunión de los integrantes de las comisiones, se enviará copia a las coordinaciones de los grupos parlamentarios, asociación parlamentaria plural y representaciones parlamentarias para su conocimiento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Sólo por causa justificada y mediante acuerdo de las dos terceras partes de los integrantes de la Legislatura, o de la Diputación Permanente, podrá dispensarse temporal o definitivamente del conocimiento de algún asunto o removerse del desempeño a alguno de los integrantes de las comisiones, haciéndose desde luego por el Pleno de la Legislatura o por la Diputación Permanente, el nombramiento de quienes los sustituirán. Los nombramientos que haga la Diputación Permanente, serán sometidos a la aprobación de la Asamblea Legislativa en la primera oportunidad que ésta se reúna, para su ratificación.
 
@@ -1711,9 +1711,9 @@ Los dictámenes que las comisiones produzcan, sobre asuntos que no llegue a cono
 
 Las sesiones que celebre la Asamblea serán por su naturaleza ordinarias y extraordinarias, tendrán la modalidad de públicas, privadas, permanentes, solemnes o especiales.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Son ordinarias las sesiones que se celebren preferentemente los martes y jueves de cada semana durante los periodos ordinarios de la Legislatura, o cuando lo acuerde la Comisión de Gobierno y la Presidencia de la Mesa Directiva, podrá realizarse más de una sesión el mismo día o en cualquier otro diferente a los señalados, tomando en consideración su importancia, la cantidad de dictámenes legislativos y los requerimientos de su trámite procesal.
 
@@ -1755,15 +1755,15 @@ IV. Tratar asuntos puramente económicos del Congreso y los que en lo general, a
 
 Las sesiones comenzarán preferentemente a las once horas. En un sólo día no podrá haber más de dos sesiones.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Presidencia del Congreso, al iniciar o concluir los trabajos, manifestará: "se abre la sesión" o "se clausura la sesión", respectivamente, haciendo sonar el timbre oficial.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 A la hora en que una sesión deba dar principio, la Presidencia ordenará abrir el sistema electrónico para el registro de asistencia hasta por 5 minutos o en su caso, ordenará a la secretaría para que proceda a pasar lista de asistencia, y si al término no hubiere quórum, se aplazará el inicio por treinta minutos hasta en dos ocasiones. Si no se completare el quórum en el tercer registro de asistencia, se declarará que por esta razón no se celebra y se citará para otra sesión, levantándose para todos los casos, la minuta donde conste el nombre de los diputados o las diputadas ausentes para los efectos que legalmente correspondan.
 
@@ -1771,21 +1771,21 @@ Se exceptuarán los casos en que, previamente y con oportunidad, el la Presidenc
 
 ##### Sección Segunda · Orden del Día de las Sesiones
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 El orden del día es el documento que rige los trabajos de la Asamblea, el cual deberá publicarse en la página de internet y solo podrá modificarse en el transcurso de la sesión con el voto afirmativo de la mayoría absoluta de quienes integran el Congreso o por acuerdo de la Presidencia de la Mesa Directiva o la Comisión de Gobierno.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 El orden del día de las sesiones que se someterá a la aprobación de la Asamblea, será integrado por acuerdo de la Presidencia de la mesa directiva, y la Comisión de Gobierno, con las solicitudes que oportunamente reciba por parte de diputados o diputadas en lo individual, Comisiones, grupos parlamentarios, asociación parlamentaria plural o representaciones parlamentarias.
 
-*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
 
 En el orden del día se incluirán obligatoriamente los asuntos básicos y los complementarios que procedan, así como los extraordinarios, si hubiere.
 
@@ -1841,9 +1841,9 @@ Los puntos extraordinarios de naturaleza superveniente, se incluirán en el orde
 
 Las disposiciones contenidas en la presente sección aplicarán en lo conducente a las reuniones de la Diputación Permanente.
 
-*REFORMADO, PRIMER PÁRRAFO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 81.
+
+*REFORMADO, PRIMER PÁRRAFO, P.O. 20 DE ABRIL DE 2018*
 
 El orden del día de las sesiones se integrará de manera enunciativa más no limitativa, por los apartados siguientes:
 
@@ -1903,9 +1903,9 @@ VII. Las observaciones y correcciones que se formulen al acta anterior y la decl
 
 VIII. La firma de los asistentes, fecha y hora, tanto de apertura como de clausura de la misma, y citación para la siguiente.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y las diputadas podrán hacer las observaciones que consideren convenientes, así como solicitar que se incluyan las expresiones precisas con apego a su dicho. Hecho lo anterior, el presidente hará la aclaración y el acta se someterá a aprobación.
 
@@ -1917,15 +1917,15 @@ Las actas de las sesiones se integrarán para su compilación cronológica y se 
 
 ##### Sección Cuarta · Público que Asista a las Sesiones
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 A las sesiones públicas del Congreso podrán asistir las personas que lo deseen, teniendo acceso al área reservada para la ciudadanía.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las personas que asistan a presenciar las sesiones del Congreso tienen las siguientes obligaciones:
 
@@ -1939,15 +1939,15 @@ III. Abstenerse de usar teléfonos celulares y de fumar, y
 
 IV. No asistir a las sesiones en estado de ebriedad, bajos los efectos de drogas enervantes o portando cualquier tipo de armas.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La persona que perturbe de cualquier modo las sesiones serán llamados al orden por la Presidencia de la Legislatura o por la de la Diputación Permanente y, en caso necesario, serán desalojados de la sala; pero si la falta fuere grave o si se presume la comisión de un delito, la Presidencia la mandará detener, poniéndolo de inmediato a disposición de la autoridad competente.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Siempre que los medios indicados no basten para mantener el orden, la Presidencia suspenderá la sesión declarando un receso, y mandará desalojar la sala, incluso para continuarla como privada.
 
@@ -1957,9 +1957,9 @@ La Presidencia hará respetar la inviolabilidad política de los diputados y las
 
 Estas reglas serán aplicables, igualmente, en las reuniones de la Diputación Permanente.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Presidencia de la Mesa Directiva cuidará en todo tiempo el libre acceso de los medios de comunicación a las sesiones públicas, a fin de que cumplan con su función.
 
@@ -2019,9 +2019,9 @@ VII. Envío al Poder Ejecutivo para los efectos constitucionales conducentes.
 
 Tratándose del trámite de las observaciones del Gobernador o Gobernadora, a las resoluciones aprobadas por el Congreso, se estará a lo dispuesto por la Constitución local y la Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE DICIEMBRE DE 2021*
-
 ###### Artículo 92.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE DICIEMBRE DE 2021*
 
 Las iniciativas presentadas se darán a conocer ante la Asamblea por conducto de la Secretaría de la Mesa Directiva y, de considerarlo pertinente por su importancia, el Presidente o Presidenta del Congreso dispondrá su lectura. Enseguida ordenará su turno a la o las comisiones legislativas competentes, para su estudio y dictamen, con excepción de las iniciativas presentadas por las comisiones legislativas en asuntos de su competencia, mismas que tendrán el carácter de dictámenes y pasarán a discusión del Pleno o de la Diputación Permanente, habiéndose desahogado previamente el procedimiento previsto en el artículo 94 bis del presente reglamento y las lecturas correspondientes.
 
@@ -2037,9 +2037,9 @@ Cuando el Gobernador o Gobernadora haga uso de su derecho de presentar iniciativ
 
 El Presidente o Presidenta de la Mesa Directiva tendrá la atribución de dar seguimiento al trámite legislativo para que se dictamine y resuelva en el plazo que establece la Constitución Local.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 92 bis.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2022*
 
 Las juntas directivas de cada comisión podrán analizar para su dictaminación, las iniciativas presentadas en legislaturas anteriores cuando así lo consideren pertinente, o bien, ordenar su archivo definitivo por considerarlas improcedentes.
 
@@ -2067,9 +2067,9 @@ Cualquier petición o solicitud que por escrito se presente al Congreso distinta
 
 Las formalidades que se estimen pertinentes serán aplicadas en el desarrollo de actos parlamentarios, foros de consulta, audiencias públicas y Asambleas o reuniones populares a las que convoque el Congreso, a juicio de los órganos de gobierno correspondientes.
 
-*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
-
 ###### Artículo 94 bis.
+
+*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 Las y los ciudadanos, los entes públicos o privados y representantes de los demás sectores sociales y económicos, podrán hacer observaciones y propuestas para la modificación de las iniciativas de Ley o Decreto que se presenten ante el Congreso.
 
@@ -2195,9 +2195,9 @@ c) El dictamen que en su oportunidad presente la Comisión observará únicament
 
 d) Los acuerdos podrán publicarse en el Periódico Oficial, Órgano del Gobierno del Estado o en la Gaceta del Congreso, pero invariablemente surtirá sus efectos a partir de la aprobación.
 
-*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
-
 ###### Artículo 98 bis.
+
+*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 Turnada la iniciativa a la comisión respectiva, se publicará en la página de internet la apertura del registro para la recepción de observaciones y propuestas respecto a la iniciativa de Ley o Decreto que se trate.
 
@@ -2211,9 +2211,9 @@ Una vez que se haya cerrado el registro, la Secretaría General remitirá a la c
 
 ##### Sección Cuarta · Dictámenes Legislativos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 99.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
 
 Las comisiones presentarán su dictamen con proyecto de ley, decreto o acuerdo preferentemente en el mismo Período de Sesiones en el que se presentó la iniciativa o a más tardar en el siguiente periodo.
 
@@ -2221,15 +2221,15 @@ Las comisiones presentarán su dictamen con proyecto de ley, decreto o acuerdo p
 
 Cuando exista causa debidamente justificada, y una vez que la Presidencia de la Junta Directiva dé aviso por conducto de la Mesa Directiva a la Asamblea o la Diputación Permanente, según sea el caso, se ampliará el término para la presentación del dictamen hasta por 15 días hábiles más. En el caso de que se requiera prorrogar este último plazo, previo informe de la Comisión con los argumentos y explicaciones pertinentes, la Asamblea o la Diputación Permanente podrán autorizarlo conociendo de las causas y resolviendo la fecha en que deba presentarse.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Presidencia de la Comisión Legislativa, por sí o por conducto de algún integrante, o por otros u otras cuando actúen conjuntamente, solicitarán la información, asesoría y antecedentes que estimen necesarios para el cumplimiento de sus fines, siendo responsables de la custodia y resguardo de la documentación oficial que se les entregue.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE DICIEMBRE DE 2021*
-
 ###### Artículo 101.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE DICIEMBRE DE 2021*
 
 Todo dictamen legislativo será elaborado con perspectiva de género, se redactará con un lenguaje claro, preciso, incluyente y no sexista, y comprenderá lo siguiente:
 
@@ -2261,9 +2261,9 @@ Los dictámenes que no reúnan los requisitos anteriores, se desecharán de plan
 
 Tratándose de dictámenes con proyecto de Acuerdo, deberán contener la parte de consideraciones donde se consigne la motivación, especificando claramente lo que resuelve la Comisión en punto o puntos sucesivos numerados, mas no en artículos, así como el nombre y firma de los integrantes de las comisiones competentes.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los dictámenes serán elaborados y suscritos por quienes integren las comisiones legislativas. Al efecto, se reunirán cuantas veces sea necesario para analizar y debatir colegiadamente conforme a las reglas previstas por este Reglamento, resolviendo por mayoría de votos el documento final. Si quien o quienes integren la comisión no estuvieren conformes con el contenido del dictamen, tendrán derecho a presentar voto particular para análisis de la Asamblea.
 
@@ -2293,9 +2293,9 @@ I. Turnarse por escrito a la Secretaría de la Mesa Directiva por conducto de la
 
 II. Incluirse en los asuntos en cartera para programar su desahogo en sesión plenaria.
 
-*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 05 DE SEPTIEMBRE DE 2009*
 
 Puestos a consideración de la Asamblea los dictámenes con sus respectivos proyectos, alguno de los secretarios de la mesa directiva procederá a dar lectura a la documentación que los contiene al tenor de las siguientes prescripciones:
 
@@ -2313,9 +2313,9 @@ III. A petición de la Presidencia de la Mesa Directiva cuando los proyectos sea
 
 IV. Se deroga (P.O. 05 DE SEPTIEMBRE DE 2009)
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Concluidas las lecturas, o atendiendo la dispensa de trámite autorizada, la Presidencia de la Mesa Directiva dispondrá se observe lo previsto por la Constitución Local a fin de que el día de la discusión del proyecto, quien haya promovido la iniciativa o un representante participe como orador u oradora en los debates, con voz pero sin voto, con el objeto de ampliar y aclarar los criterios en que fundamente las propuestas.
 
@@ -2333,9 +2333,9 @@ I. Cuando a juicio del Congreso, el asunto legislativo traiga aparejado un benef
 
 II. Cuando esté inmediatamente próxima la conclusión del periodo de sesiones o exista una situación considerada de emergencia, la tramitación resolutiva del asunto sea de naturaleza fundamental y necesidad prioritaria, a juicio del Congreso.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La dispensa de trámite de la segunda lectura de un dictamen se solicitará siempre y cuando se haya efectuado la primera y cuando el dictamen haya sido difundido en la página de internet cuando menos un día antes de la sesión correspondiente.
 
@@ -2375,9 +2375,9 @@ Los proyectos se discutirán primero en lo general e inmediatamente después en 
 
 Los diputados y diputadas, aun cuando se manifiesten por la afirmativa en la discusión en lo general, podrán reservarse para impugnar los artículos, apartados, párrafos, fracciones, incisos o numeraciones, para discutirlos separadamente en lo particular, formulando por escrito las propuestas correspondientes. Las demás partes no impugnadas, que no impliquen discusión, se votarán en un sólo acto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Llegado el momento de la discusión, el Presidente o Presidenta de la Mesa Directiva, si lo estima necesario, explicará el procedimiento respectivo, sujetándose a las bases siguientes:
 
@@ -2411,25 +2411,25 @@ III. Previa solicitud, y aún sin encontrarse inscrito en la lista de oradores, 
 
 IV. Si excepcionalmente ningún diputado o diputada pide la palabra, quien o quienes integren la Comisión respectiva podrá intervenir para informar sobre los motivos generales del dictamen, y de inmediato se someterá a votación, y si solo se pidiere la palabra para hablar en favor del dictamen la discusión no se detendrá, aunque no hubiere quien impugne, pero intervendrán únicamente hasta cuatro diputados o diputadas. En ambos supuestos, su participación durara hasta diez minutos cada una.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados y diputadas integrantes de las comisiones dictaminadoras intervendrán cuantas ocasiones se requiera para aclarar o abundar sobre los puntos debatidos del proyecto. En el caso de que asistan autores o autoras de las iniciativas, el Presidente o Presidenta de la Mesa Directiva autorizará que, primeramente, y hasta por 10 minutos, intervengan con una exposición general del proyecto y, posteriormente, si lo determina la Asamblea, procedan a responder objetivamente las preguntas de los legisladores, si hubieren.
 
 Cuando algún o alguna integrante de la Legislatura solicite se dé lectura al articulado de una ley o decreto, así como de algún documento de interés general con la finalidad de ilustrar la discusión, o solicite una lectura adicional de alguna parte del proyecto o de las constancias que obren en el expediente, si el presidente de la mesa lo juzga pertinente, ordenará que se haga por conducto de la Secretaría y una vez satisfecha la petición, proseguirá el debate.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 Durante la discusión en lo general, y únicamente los diputados o diputadas que no estén inscritos en la respectiva lista de participaciones podrán solicitar el uso de la palabra para, con autorización de la Presidencia de la mesa, contestar las alusiones personales o rectificar hechos hasta por cinco minutos, siempre y cuando se refieran a los conceptos vertidos por quien tiene la palabra en turno y una vez que haya concluido su intervención. El orador u oradora iniciará su exposición precisando la alusión a contestar o el hecho a rectificar.
 
 Después de cinco intervenciones con estas características, el Presidente o Presidenta de la Mesa Directiva podrá preguntar al Pleno si el asunto se considera suficientemente discutido; de votar en sentido afirmativo la mayoría de los diputados y las diputadas presentes, se procederá a dar curso a la siguiente participación registrada en la lista; o se procederá a la votación, según corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
 
 Ningún diputado o diputada podrá tener alguna interrupción cuando se encuentre en uso de la palabra, salvo por el Presidente o Presidenta, para preguntarle si acepta alguna interpelación o para llamar al orden cuando profiera ofensas, se aparte del tema, así como cuando se deban atender asuntos urgentes que ocurran en la sesión.
 
@@ -2469,9 +2469,9 @@ IV. Cuando la Asamblea acuerde la moción suspensiva de la discusión del proyec
 
 Una vez puesto a debate el proyecto, no podrá ser retirado sin autorización de la Legislatura, pero los autores podrán aceptar las modificaciones en el sentido que determine la discusión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Declarado un proyecto suficientemente discutido, el Presidente o Presidenta preguntará si se aprueba en lo general. Si no se aprueba se resolverá si se desecha en todo o en parte y vuelve a la comisión para que lo reelabore en el sentido orientado por la discusión; lo mismo se observará al discutirse en lo particular.
 
@@ -2483,9 +2483,9 @@ Si se aprueba en lo general y no hubiere intervenciones, o en su caso, no se apr
 
 Los proyectos de las iniciativas dictaminadas que fueren desechados en su totalidad, no podrán, por ningún motivo, presentarse de nuevo en el mismo periodo de sesiones, salvo que se trate de una moción suspensiva que se complemente e integre oportunamente.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La discusión en lo particular iniciará con el registro de los diputados y diputadas que soliciten el uso de la palabra en virtud de la reserva de artículo o grupo de artículos.
 
@@ -2511,9 +2511,9 @@ VI. Desahogadas las propuestas presentadas y en el caso de no aprobarse propuest
 
 VII. Declaratoria que apruebe o rechace.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 La Comisión de Gobierno podrá acordar la celebración de debates sobre asuntos de interés general, abarcando un máximo de quince minutos por Grupo Parlamentario, asociación parlamentaria plural, partido político o diputado o diputada sin partido debidamente acreditados.
 
@@ -2555,9 +2555,9 @@ d) Procederán con autorización del Presidente o Presidenta hasta dos participa
 
 ##### Sección Séptima · Moción Suspensiva
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los diputados o las diputadas podrán solicitar moción suspensiva a la discusión de un proyecto, debiendo presentarla por escrito, debidamente motivada, ante la Secretaría General, un día antes de la sesión correspondiente para que el asunto quede registrado. Aprobado un proyecto en lo general no se admitirán a trámite mociones suspensivas al discutirse en lo particular.
 
@@ -2587,9 +2587,9 @@ b) No sea posible continuar la discusión del proyecto por no contarse con la in
 
 c) El dictamen fuere presentado con inconsistencias de orden técnico, o no hubiere, en ese momento, condiciones para buscar esclarecer las dudas presentadas o lograr consensos básicos.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La moción suspensiva se levantará una vez que se subsanen los motivos que la produjeron, a solicitud del diputado o diputada o la comisión que la hubiere tramitado, pidiendo su inclusión en el orden del día de la sesión en que deba discutirse si procede o no levantar la moción, requiriéndose el voto de la mayoría de diputados.
 
@@ -2617,25 +2617,25 @@ La votación nominal se hará del modo siguiente: cada miembro de la Legislatura
 
 Los diputados o diputadas que forman parte de la Mesa Directiva votarán al último. Concluida la votación, la secretaría preguntará en voz alta si faltare algún diputado o alguna diputada por votar y, no habiéndolo, el Presidente o la Presidenta de la Mesa Directiva emitirá su voto.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las votaciones económicas se llevarán a cabo en actos separados, ya sea a favor, en contra o abstención, levantando la mano conforme al sentido de su voto. El Presidente o Presidenta declarará los resultados que se obtengan y, en caso de duda manifiesta, la votación podrá repetirse hasta por una vez más.
 
 Cuando la Presidencia declare el resultado de la votación económica y algún diputado o alguna diputada pida la palabra para inconformarse y solicitar que se haga un recuento de los votos, se procederá de inmediato. Para este fin, mantendrán todos y todas, incluso quienes integren la Mesa Directiva, la mano levantada en el sentido de su votación. La secretaría computará la aprobación, rechazo o abstinencia, y lo comunicará al Presidente o la Presidenta para que declare los resultados finales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 133.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Las votaciones por cédulas se harán mediante boletas individuales que previamente se entregarán a cada diputado o diputada, sobre las cuales se anotará con su puño y letra el sentido de su voto: sí, no o abstención. Las boletas serán depositadas en urna especial ubicada en la Mesa Directiva, frente al Presidente o Presidenta del Congreso; concluida la votación se computarán los resultados y se darán a conocer a la Asamblea, mediante declaración de la Presidencia de la Mesa Directiva.
 
 Las votaciones por cédula se efectuarán en los casos especiales que expresamente determine la Asamblea, así como en los asuntos determinados por la Ley y este Reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 134.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La votación electrónica será aquella que se consigne en el sistema instalado en la sala de sesiones, y mediante el cual podrán emitir el sentido del voto cada diputado o diputada presentes en la sesión.
 
@@ -2709,9 +2709,9 @@ II. Es materia de decreto toda resolución que otorgue derechos e imponga obliga
 
 III. Son materia de acuerdo todas las demás resoluciones del Congreso que no tengan el carácter de ley o decreto, en los términos de la Ley y de este reglamento.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 139.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las leyes, decretos o acuerdos serán redactados con precisión y claridad en la forma que hubiesen sido aprobados y, al expedirse, deberán ser firmados por el Presidente o Presidenta y los secretarios o secretarias de la Mesa Directiva, únicamente en el caso de los dos primeros para su remisión a quien funja como titular del Poder Ejecutivo, en los términos y con las formalidades prevenidas en la Constitución Local y la Ley.
 
@@ -2721,9 +2721,9 @@ Los acuerdos aprobados serán suscritos solamente por los secretarios o secretar
 
 De todas las resoluciones emitidas se reservarán los ejemplares necesarios para el archivo e integración de los expedientes, llevándose al efecto un registro de las mismas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 140.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Publicada una resolución, la Secretaría General procederá a revisar y cotejar su contenido con el documento original que conste de su aprobación para los efectos procedentes. Un ejemplar de cada resolución publicada será entregada a cada diputado y diputada por conducto del coordinador o coordinadora del grupo parlamentario o asociación parlamentaria plural o directamente a quienes no pertenezcan a ninguno.
 
@@ -2737,9 +2737,9 @@ Cuando una ley o decreto fueren devueltos por el titular del Poder Ejecutivo del
 
 ##### Sección Décima · Diario de los Debates
 
-*REFORMADO, P.O. 4 DE MARZO DE 2014*
-
 ###### Artículo 142.
+
+*REFORMADO, P.O. 4 DE MARZO DE 2014*
 
 Con el objeto de asegurar la memoria del trabajo legislativo, así como la difusión del mismo, el Congreso contará con un diario de los debates a cargo de la Coordinación de Registro Documental y Estadística Parlamentaria, en el cual deberán asentarse íntegramente: la fecha y tipo de sesión, los nombres de los integrantes de la Mesa Directiva, la lista de asistentes, el orden del día, el acta anterior, la versión de las discusiones y sus resultados, así como los documentos a los que se dé lectura y las resoluciones que se tomen.
 
@@ -2747,25 +2747,25 @@ Con el objeto de asegurar la memoria del trabajo legislativo, así como la difus
 
 Dichos documentos tendrán valor histórico, por lo que deberán ser transferidos en original, de conformidad con su ciclo vital, al Archivo Histórico.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La autenticidad del contenido del diario de los debates así como la oportunidad de su publicación, distribución e inclusión en la página de internet, serán coordinadas por la Secretaría General con acuerdo de la Comisión de Gobierno.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
-
 #### Capítulo III · Análisis del Informe de Gobierno y Evaluación del Plan Estatal de Desarrollo
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
 
 ###### Artículo 144.
 
-De conformidad a lo dispuesto por la Constitución Local, el Congreso recibirá el informe anual que por escrito presente el Gobernador, sobre el estado general que guarda la Administración Pública para efectos de su análisis y correspondiente evaluación del cumplimiento del Plan Estatal de Desarrollo.
-
 *REFORMADO, P.O. 2 DE JULIO DE 2011*
 
+De conformidad a lo dispuesto por la Constitución Local, el Congreso recibirá el informe anual que por escrito presente el Gobernador, sobre el estado general que guarda la Administración Pública para efectos de su análisis y correspondiente evaluación del cumplimiento del Plan Estatal de Desarrollo.
+
 ###### Artículo 145.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 El análisis del informe de Gobierno y Evaluación del cumplimiento del Plan Estatal de Desarrollo se realizará enunciativamente de conformidad a las siguientes prescripciones:
 
@@ -2803,15 +2803,15 @@ g) Para finalizar el debate quien comparece deberá tener una participación a e
 
 h) Si de las comparecencias de quienes se desempeñan en el servicio público existiera inconformidad por parte de la Asamblea, ésta podrá acordar lo conducente y lo comunicará al Gobernador o Gobernadora para los efectos legales correspondientes.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La información que proporcionen las o los comparecientes versará sobre las políticas públicas del ramo a su cargo, su vinculación y cumplimiento con el Plan Estatal de Desarrollo, los presupuestos y programas, el marco jurídico que les resulte aplicable, así como el programa legislativo de su dependencia, y expresarán sus opiniones sobre los problemas y posibles soluciones a los mismos, dando respuesta a las preguntas e interpelaciones de los legisladores y las legisladoras;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 147.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Con independencia a las comparecencias motivadas por el informe gubernamental, a petición de la mayoría del pleno de la Legislatura, o en su caso, de la Diputación Permanente, se solicitará al Titular del Poder Ejecutivo la comparecencia de los secretarios o las secretarias del Despacho, del Titular de la Fiscalía General y los y las titulares de dependencias de la administración descentralizada o paraestatal, para que comparezcan ante el pleno del Congreso, la Diputación Permanente o las comisiones, para ampliar, explicar o detallar aspectos relacionados a los ramos de su competencia.
 
@@ -2823,15 +2823,15 @@ El formato de la comparecencia se ajustará en lo conducente al previsto en el a
 
 A las citadas comparecencias se hará una invitación especial a todos los medios de comunicación, otorgándoles el apoyo necesario a fin de propiciar una amplia cobertura de las mismas.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Las versiones literales de las sesiones de comparecencia serán impresas en los tantos necesarios a fin de que un ejemplar sea remitido al Gobernador o Gobernadora del Estado, uno al funcionario que compareció, otro al archivo de la Legislatura y los correspondientes ejemplares por los medios idóneos a los diputados y las diputadas integrantes del Congreso.
 
-*ADICIONADO, P.O. 6 DE ABRIL DE 2015*
-
 #### Capítulo III Bis · De las Comparecencias de Autoridades o Servidores Públicos a solicitud de la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit
+
+*ADICIONADO, P.O. 6 DE ABRIL DE 2015*
 
 ###### Artículo 149 bis.
 
@@ -2859,19 +2859,19 @@ VIII. Con posterioridad, la Presidencia de la Comisión Legislativa de Justicia 
 
 IX. Una vez concluida la comparecencia, la Comisión Legislativa de Justicia y Derechos Humanos emitirá el Acuerdo de trámite respectivo, que deberá ser enviado a la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit para que sea integrado al expediente de la recomendación respectiva.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2011*
-
 #### Capítulo IV · Del uso de las Tecnologías de Información y Medios de Difusión Oficial
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
+*ADICIONADO, P.O. 2 DE JULIO DE 2011*
 
 ###### Artículo 150.
 
-Con el objeto de facilitar, simplificar y agilizar el trámite y procedimiento legislativo, se podrá hacer uso de los medios electrónicos, ópticos o cualquier tecnología de comunicación e información.
-
 *REFORMADO, P.O. 2 DE JULIO DE 2011*
 
+Con el objeto de facilitar, simplificar y agilizar el trámite y procedimiento legislativo, se podrá hacer uso de los medios electrónicos, ópticos o cualquier tecnología de comunicación e información.
+
 ###### Artículo 151.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 El Congreso contará con las herramientas tecnológicas necesarias para efectuar actuaciones electrónicas, las cuales son toda transmisión de documentos electrónicos vía internet y se tendrán por recibidos, para efectos de su eficacia jurídica, al generarse un acuse de recibo electrónico por el sistema de información.
 
@@ -2879,9 +2879,9 @@ Hace prueba plena de que el documento electrónico se ha enviado y recibido cuan
 
 La Coordinación de Informática Legislativa será la encargada de verificar todos los datos tendientes a acreditar, si el archivo electrónico ha sido enviado y recibido por las partes.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 152.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 El acuse de recibo de una actuación electrónica lo constituirán los siguientes elementos:
 
@@ -2893,23 +2893,23 @@ III.-El nombre y cargo del destinatario, y
 
 IV.- El nombre y cargo del emisor.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 Toda actuación electrónica se deberá respaldar y archivar electrónicamente para garantizar su integridad, confiabilidad y conservación.
 
 Cuando derivado del uso de una actuación electrónica no pueda visualizarse el documento electrónico por algún problema técnico atribuible al emisor, el destinatario lo hará de su conocimiento para que se entregue la información mediante documento impreso.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los Diputados y las Diputadas para el desarrollo de las sesiones plenarias, reuniones de la Diputación Permanente o de comisiones legislativas contarán con dispositivos tecnológicos que les permita recibir y transmitir información en tiempo real, así como de dispositivos de votación y asistencia electrónica, al igual que de audio en su curul, entre otros dispositivos, con el fin de optimizar recursos y tiempo en la labor legislativa y parlamentaria.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 El Congreso contará con una página de internet que contendrá enunciativamente la siguiente información:
 
@@ -2951,15 +2951,15 @@ q. Foro de discusión y consulta ciudadana.
 
 La página de Internet no deberá contener propaganda o publicidad comercial, partidista o de proselitismo político.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 156.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 El Congreso podrá difundir las sesiones de la Asamblea o la Diputación Permanente en circuito cerrado y/o por medio de la página de Internet de conformidad a las disposiciones que rigen la naturaleza de las sesiones.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 157.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La Gaceta Parlamentaria deberá publicarse cuando menos cada mes, y difundirse en la página de internet. La crónica parlamentaria en donde se contiene el diario de los debates de cada una de las sesiones, deberá publicarse en la página de internet a más tardar en 10 días hábiles posteriores contados a partir del día siguiente a la celebración de cada sesión.
 
@@ -3021,27 +3021,27 @@ III. La Contraloría Interna, y
 
 IV. La Auditoría Superior del Estado.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 159.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 La administración general del Congreso será coordinada por la Comisión de Gobierno, la cual tiene facultades para regular las actividades y el funcionamiento de las dependencias del Congreso, en los términos expresamente previstos en la Ley y este Reglamento. Por lo que respecta a la Auditoría Superior del Estado, se estará a lo dispuesto por la ley de la materia.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2021*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2021*
 
 Para el despacho ejecutivo, político y administrativo que la Ley confiere a la Comisión de Gobierno, su presidente o presidenta contará con una secretaría particular; una persona que se desempeñe como asistente administrativo y, de conformidad con el presupuesto autorizado, con el personal de apoyo logístico para el debido cumplimiento de sus funciones, los cuales serán de libre designación. La Secretaría Particular dará seguimiento a las funciones del Sistema Institucional de Archivos.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 161.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los y las titulares de las dependencias serán nombrados y removidos por la Legislatura. Los directores o directoras, coordinadores o coordinadoras, y jefes o jefas de departamento serán nombrados y removidos en los términos que establezca el Estatuto del Servicio Profesional de Carrera.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La Secretaría General, la Oficialía Mayor y Contraloría Interna son responsables del buen funcionamiento de sus dependencias; sus titulares están obligados a cumplir y hacer cumplir las disposiciones que establecen la Ley y este Reglamento, y entre ellos no habrá preeminencia alguna, debiendo pugnar por la organización y eficiencia en el trabajo de las direcciones, coordinaciones y departamentos a su cargo.
 
@@ -3057,9 +3057,9 @@ Las ausencias mayores al término citado o de ausencia absoluta, serán cubierta
 
 En el caso de ausencias temporales o absolutas de los titulares de los órganos técnicos, la Presidencia de la Comisión de Gobierno designará al encargado del despacho; en el supuesto de falta absoluta, el encargado asumirá las funciones durante el tiempo que se requiera en tanto la Asamblea designa a un nuevo titular.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 163.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Los y las titulares de las dependencias y demás funcionarios del Congreso tienen prohibido:
 
@@ -3069,17 +3069,17 @@ II. Desempeñar otro empleo, cargo o comisión en los poderes del Estado o la Fe
 
 III. Conducirse con parcialidad en el ejercicio de su encargo, cuando con ello se afecten las funciones del Congreso, conforme lo dispuesto en las normas internas de la Legislatura.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La Comisión de Gobierno, por conducto de su presidente, dirigirá y coordinará jerárquicamente las actividades de sus dependencias; para tal efecto, dicha Comisión emitirá los manuales administrativos, circulares o disposiciones administrativas de carácter general, de conformidad a la Ley y este Reglamento, con la finalidad de establecer la organización, evaluar y controlar las funciones de las dependencias y, en general, la política administrativa del Congreso. En ese sentido, presentará a la Legislatura o a la Diputación Permanente, los informes que se le soliciten.
 
 #### Capítulo II · Secretaría General del Congreso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 165.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Secretaría General del Congreso es el órgano técnico competente para realizar las funciones relacionadas con el proceso legislativo, la realización de estudios de investigación, así como dirigir los asuntos jurídico-parlamentarios, en los términos de la Ley y el presente Reglamento.
 
@@ -3089,9 +3089,9 @@ Para ese efecto, se encargará de la recepción, integración, tramitación y co
 
 En su actuación, el Secretario o la Secretaria General se rige por lo dispuesto en la Ley y demás ordenamientos que regulan la vida interior del Congreso, así como por las normas, políticas, lineamientos y acuerdos que dicte la Comisión de Gobierno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 166.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Al Secretario o la Secretaria General le corresponde observar las facultades y obligaciones siguientes:
 
@@ -3159,9 +3159,9 @@ XVIII. DEROGADA, P.O. 25 DE DICIEMBRE DE 2013
 
 XIX. Las demás que se deriven de la Ley, el presente Reglamento y acuerdos aplicables.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 167.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Quien sea titular de la Secretaría General, para el despacho de los asuntos de su competencia, se auxiliará en las siguientes secretarías:
 
@@ -3169,13 +3169,13 @@ a) Particular, la persona responsable será designada por el o la titular, y
 
 b) Técnica, la persona responsable será nombrado por la Comisión de Gobierno a propuesta de la o el titular.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
-
 ##### Sección Primera · Disposiciones Generales para los Directores y Directoras y Coordinadores y Coordinadoras de la Secretaría General
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
 
 ###### Artículo 168.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 Son disposiciones comunes para los directores y coordinadores adscritos a la Secretaría General:
 
@@ -3213,15 +3213,15 @@ X. Informar de sus actividades al Secretario o Secretaria General del Congreso, 
 
 XI. Las demás que le confiera el Secretario o Secretaria General, las que se deriven del presente Reglamento y de las normas, disposiciones y acuerdos aplicables.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 169.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Los directores o directoras y coordinadores o coordinadoras se designarán por la Comisión de Gobierno, por votación ponderada, de entre los candidatos o candidatas del servicio que hubieren acreditado los requisitos establecidos por el Estatuto del Servicio Profesional de Carrera; en caso de no existir candidatos o candidatas idóneas, entonces se procederá mediante concurso abierto de oposición.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 170.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 Para ser designado titular de una dirección o coordinación de los adscritos a la Secretaría General, se requiere:
 
@@ -3245,9 +3245,9 @@ Las ausencias temporales de los directores o directoras y coordinadores o coordi
 
 ##### Sección Segunda · Dirección de Proceso Legislativo
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 171.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 La Dirección de Proceso Legislativo es la dependencia operativa encargada de atender y desahogar las actividades relacionadas con la preparación y desarrollo de los trámites legislativos, con las siguientes funciones:
 
@@ -3293,13 +3293,13 @@ XII. DEROGADA, P.O. 25 DE DICIEMBRE DE 2013
 
 XIII. DEROGADA, P.O. 25 DE DICIEMBRE DE 2013
 
-*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
-
 ##### Sección Tercera · Coordinación de Apoyo Parlamentario
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
 
 ###### Artículo 172.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Coordinación de Apoyo Parlamentario es una dependencia de la Dirección de Proceso Legislativo que brinda asistencia técnica y asesoría, compuesta por profesionales especializados en diferentes materias relacionadas con las funciones del Poder Legislativo y tendrá las siguientes funciones:
 
@@ -3339,9 +3339,9 @@ XI. Con el apoyo de la Dirección de Investigación Legislativa, instrumentar lo
 
 XII. Instrumentar acciones de logística parlamentaria relativas al cumplimiento de los objetivos de los planes de trabajo de las Comisiones Legislativas.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 173.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La Coordinación de Apoyo Parlamentario será dirigida operativamente por uno de sus integrantes, el cual será designado por la Comisión de Gobierno de conformidad con el Estatuto del Servicio Profesional de Carrera.
 
@@ -3349,15 +3349,15 @@ La Coordinación de Apoyo Parlamentario será dirigida operativamente por uno de
 
 Quien funja como titular de la Coordinación de Apoyo Parlamentario efectuará sus trabajos en coordinación con el Director o Directora de Proceso Legislativo.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 174.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 Para ser integrante de la Coordinación, se deberán reunir los requisitos previstos en el artículo 170 del presente Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 175.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 El coordinador o la coordinadora tendrán las siguientes funciones:
 
@@ -3381,13 +3381,13 @@ IV. Las demás que le asignen expresamente el Presidente o la Presidenta de la C
 
 DEROGADO, P.O. 25 DE DICIEMBRE DE 2013
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Quinta · Coordinación de Registro Documental y Estadística Parlamentaria
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 177.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Coordinación de Registro Documental y Estadística Parlamentaria, es la dependencia de la Dirección de Proceso Legislativo que tendrá las siguientes funciones:
 
@@ -3499,13 +3499,13 @@ XXIX. Llevar a cabo la compilación del marco jurídico local vigente, mantenien
 
 XXX. Las demás que se deriven del presente Reglamento y de las disposiciones legales conducentes, así como de los acuerdos de la Comisión de Gobierno o aquellas que le encomiende la Dirección de Proceso Legislativo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Sexta · Secretaría Técnica
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 178.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Secretaría Técnica es la dependencia de la Secretaría General encargada de instrumentar las acciones tendientes a lograr el cumplimiento de las facultades que le atribuyen la Ley y el Reglamento al tenor de los siguientes preceptos:
 
@@ -3531,13 +3531,13 @@ V. Integrar el Programa Operativo Anual de la Secretaría General del Congreso, 
 
 VI. Implementar todo aquello que el Secretario o Secretario(SIC) General le indique, para el mejor desempeño de su encargo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
-
 ##### Sección Séptima · Dirección de Investigación Legislativa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE JULIO DE 2011*
 
 ###### Artículo 179.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Dirección de Investigación Legislativa es la dependencia de la Secretaría General encargada de los asuntos relacionados con la investigación legislativa y el control y administración de la Biblioteca. Tendrá a su cargo las siguientes funciones:
 
@@ -3607,13 +3607,13 @@ XVI. Las demás que se deriven del presente Reglamento y de las disposiciones y 
 
 En la Dirección de Investigación Legislativa se dará preferencia a un equipo de investigadores de un perfil multidisciplinario, con especial enfoque a las áreas jurídica, financiera, de administración pública, de opinión e investigación aplicada de conformidad con el Estatuto del Servicio Profesional de Carrera y el presupuesto disponible.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Octava · Coordinación de Estudios de las Finanzas y Administración Pública
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 180.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Coordinación de Estudios de las Finanzas y Administración Pública, es la dependencia de la Dirección de Investigación Legislativa que tendrá las siguientes funciones:
 
@@ -3649,13 +3649,13 @@ XV. Proponer instrumentos que permitan la difusión ágil y oportuna de los aná
 
 XVI. Las demás que le sean encomendadas en apego a lo establecido por la Ley, este Reglamento y demás disposiciones jurídicas aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Novena · Coordinación de Estudios de Opinión Pública e Investigación Aplicada.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 181.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Coordinación de Estudios de Opinión Pública e Investigación Aplicada, es la dependencia de la Dirección de Investigación Legislativa que tendrá las siguientes funciones:
 
@@ -3679,9 +3679,9 @@ VIII. Las demás que le encomienden sus superiores y los órganos de Gobierno en
 
 #### Capítulo III · Oficialía Mayor
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 182.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La Oficialía Mayor es la dependencia responsable de la gestión financiera y administrativa interna del Congreso, y su titular tendrá las siguientes facultades y obligaciones:
 
@@ -3739,9 +3739,9 @@ XXIII. Expedir copias certificadas de constancias que obren en sus archivos, con
 
 XXIV.- Los demás que le asigne la Asamblea Legislativa, la Diputación Permanente y la Comisión de Gobierno.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 183.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Oficialía Mayor, para el despacho de los asuntos de su competencia, se auxiliará en las siguientes secretarías:
 
@@ -3753,13 +3753,13 @@ a) Particular, el o la responsable será designado por el o la titular, y
 
 b) Técnica, el o la responsable será nombrado por la Comisión de Gobierno a propuesta del titular.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
-
 ##### Sección Primera · Disposiciones Generales para Titulares de las Direcciones de la Oficialía Mayor
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MAYO DE 2019*
 
 ###### Artículo 184.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 Son disposiciones comunes para los Titulares de las Direcciones adscritas a la Oficialía Mayor:
 
@@ -3795,13 +3795,13 @@ IX. Coadyuvar en la definición de normas, políticas y procedimientos de desarr
 
 X. Las demás que le confiera el o la Titular de la Oficialía Mayor del Congreso, las que se deriven del presente Reglamento y de las normas, disposiciones y acuerdos aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Segunda · Dirección de Administración de Personal y Desarrollo Institucional
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 185.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 Corresponde a la Dirección de Administración de Personal y Desarrollo Institucional:
 
@@ -3865,13 +3865,13 @@ XXV. Formular y ejecutar el programa anual de capacitación y formación permane
 
 XXVI. Las demás que le asigne el Titular de la Oficialía Mayor.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Tercera · Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 186.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2019*
 
 Corresponden al titular de la Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén las siguientes funciones:
 
@@ -3921,13 +3921,13 @@ XVIII.- Dar curso a la correspondencia que emita el Congreso, y
 
 XIX.- Las demás que le asigne el Titular de la Oficialía Mayor
 
-*REFORMADA SU DENOMINACIÓN, 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Cuarta · Dirección de Tesorería
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 187.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 Corresponde a la Dirección de Tesorería:
 
@@ -3963,17 +3963,17 @@ XI. Formular y presentar a la Oficialía Mayor los estudios administrativos, los
 
 XII. Las demás que le asigne el o la Titular de la Oficialía Mayor
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Quinta · Secretaría Técnica
+
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188.
 
 La Secretaría Técnica es la dependencia de la Oficialía Mayor encargada de instrumentar las acciones tendientes a lograr el cumplimiento de las facultades que le atribuyen la Ley y el Reglamento. Entre sus funciones principales se encuentran la asesoría jurídica, técnica y operativa en cuanto al cumplimiento de las funciones del titular de este órgano técnico, así como todas que aquellas que éste le indique.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Sexta · Departamento de Programación, Presupuesto y Finanzas
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 A.
 
@@ -4017,9 +4017,9 @@ XV. Realizar los pagos relativos al ejercicio presupuestal conforme a los capít
 
 XVI. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el Titular o la Titular de la Dirección de Tesorería.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Séptima · Departamento de Contabilidad
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Articulo 188 B.
 
@@ -4045,9 +4045,9 @@ VIII. Proporcionar a las autoridades correspondientes la información de caráct
 
 IX. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Tesorería.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Octava · Departamento de Trámites y Liquidación de Pagos
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Articulo 188 C.
 
@@ -4077,9 +4077,9 @@ VI. Registrar, archivar y resguardar la documentación comprobatoria de los recu
 
 VII. Las demás actividades que las disposiciones legales le atribuyan, así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Tesorería.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Novena · Departamento de Validación, Control e Integración Documental
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 D.
 
@@ -4103,9 +4103,9 @@ VI. Dar seguimiento en tiempo y forma a la solventación de las observaciones de
 
 VII. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Tesorería.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima · Departamento de Administración y Control de Personal
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 E.
 
@@ -4141,9 +4141,9 @@ XII. Elaborar la expedición de nombramientos autorizados por la Comisión de Go
 
 XIII. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Administración de Personal y Desarrollo Institucional.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Primera · Departamento de Nómina
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 F.
 
@@ -4181,9 +4181,9 @@ X. Aplicar la deducciones vía nomina por incidencias del personal registradas p
 
 XI. Las demás actividades que las disposiciones legales le atribuyan, así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Administración de Personal y Desarrollo Institucional.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Segunda · Departamento de Capacitación y Formación Permanente
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 G.
 
@@ -4207,9 +4207,9 @@ VII. Apoyar en el diseño, estructura y suscripción de los instrumentos de coor
 
 VIII. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Administración de Personal y Desarrollo Institucional.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Tercera · Departamento de Adquisiciones
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 H.
 
@@ -4241,9 +4241,9 @@ IX. Tramitar el pago correspondiente de las adquisiciones de bienes y servicios 
 
 X. Las demás actividades que las disposiciones legales le atribuyan, así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Cuarta · Departamento de Bienes Muebles, Inmuebles e Intangibles
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 I.
 
@@ -4277,9 +4277,9 @@ X. Mantener actualizada la base datos del personal que laboral para el Congreso 
 
 XI. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Quinta · Departamento de Almacén
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 J.
 
@@ -4321,9 +4321,9 @@ XI. Elaborar y presentar a la Dirección de Adquisiciones, Servicios Generales, 
 
 XII. Las demás actividades que las disposiciones legales le atribuyan así como aquellas que le sean encomendadas por el o la Titular de la Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Sexta · Departamento de Servicios Generales
+
+*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 K.
 
@@ -4409,9 +4409,9 @@ VIII. Operar sistemas de control de acceso, registro, permanencia y salida a las
 
 IX. Las demás actividades que las disposiciones legales le atribuyan, así como aquellas que le sean encomendadas por la o el Titular de la Dirección de Adquisiciones, Servicios Generales, Control de Bienes y Almacén.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Décima Novena · Departamento de Logística y Eventos
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 188 N.
 
@@ -4437,9 +4437,9 @@ VIII. Las demás actividades que las disposiciones legales le atribuyan, así co
 
 #### Capítulo IV · Contraloría Interna
 
-*REFORMADO P.O. 20 DE JULIO DE 2026*
-
 ###### Artículo 189.
+
+*REFORMADO P.O. 20 DE JULIO DE 2026*
 
 La Contraloría Interna es el órgano interno de control del Congreso, responsable de recibir y realizar investigaciones, llevar a cabo auditorías y aplicar los procedimientos y sanciones inherentes a las responsabilidades administrativas de las personas servidoras públicas del Congreso, con excepción de las Diputadas y Diputados, y su titular tendrá las siguientes facultades y obligaciones:
 
@@ -4505,9 +4505,9 @@ XIX. Expedir copias certificadas de constancias que obren en sus archivos, con l
 
 XX. Las que le encomiende en la esfera administrativa la Comisión de Gobierno, así como las demás que las disposiciones legales y normativas le faculten.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2021*
-
 ###### Artículo 189 Bis.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2021*
 
 La Autoridad Investigadora es la encargada de llevar a cabo las investigaciones por posibles actos u omisiones que pudieran constituir faltas administrativas cometidas por los servidores públicos del Congreso y particulares que puedan constituir responsabilidades administrativas en el ámbito de su competencia, y su titular tendrá las siguientes atribuciones:
 
@@ -4541,9 +4541,9 @@ XIV. Elaborar y entregar al Contralor Interno el informe trimestral de actividad
 
 XV. Las demás que le encomiende la Comisión de Gobierno, el Contralor Interno, la Ley General de Responsabilidades Administrativas y las disposiciones legales aplicables.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2021*
-
 ###### Artículo 189 Ter.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2021*
 
 La Autoridad Substanciadora conduce el procedimiento de responsabilidad administrativa de los servidores públicos del Congreso, y su titular tendrá las siguientes atribuciones:
 
@@ -4571,13 +4571,13 @@ XI. Elaborar y entregar al Contralor Interno el informe trimestral de actividade
 
 XII. Las demás que le encomiende la Comisión de Gobierno, el Contralor Interno, la Ley General de Responsabilidades Administrativas y las disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Primera · Dirección de Auditoría Financiera
 
-*REFORMADO P.O. 20 DE JULIO DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 190.
+
+*REFORMADO P.O. 20 DE JULIO DE 2026*
 
 Corresponde a la Dirección de Auditoría Financiera y Órgano Garante:
 
@@ -4619,13 +4619,13 @@ XI. Fungir como autoridad garante en materia de acceso a la información públic
 
 XII. Las demás que le encomiende la Comisión de Gobierno, la persona titular de la Contraloría Interna, así como las demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Segunda · Dirección de Auditoría Operacional y Administrativa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JULIO DE 2011*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 191.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JULIO DE 2011*
 
 Corresponde a la Dirección de Auditoría Operacional y Administrativa:
 
@@ -4671,9 +4671,9 @@ XI. Las demás que le encomiende la Comisión de Gobierno, el Contralor Interno 
 
 #### Capítulo V · Áreas de Apoyo Técnico Administrativo
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 Las áreas de apoyo técnico de la Comisión de Gobierno son las dependencias administrativas que a continuación se enuncian:
 
@@ -4703,19 +4703,19 @@ VI. Unidad de Tecnologías de la Información y Comunicaciones, y
 
 VII. Coordinación de Archivos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Primera · Unidad de Comunicación Social
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 193.
 
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
+
 La Unidad de Comunicación Social es la oficina encargada de la difusión de las actividades del Congreso; sirve de enlace con los medios de comunicación y su titular será nombrado por la Comisión de Gobierno por el voto ponderado de sus integrantes.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 194.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Coordinación de Comunicación Social estará a cargo de un Coordinador o Coordinadora, que deberá reunir los requisitos siguientes:
 
@@ -4733,9 +4733,9 @@ IV. No haber sido condenado por delito intencional que haya ameritado pena priva
 
 El o la titular de la Coordinación de Comunicación Social será sustituido en sus ausencias por el funcionario que designe la Comisión de Gobierno.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 195.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2011*
 
 Al titular de la Coordinación de Comunicación Social le corresponden las funciones siguientes:
 
@@ -4761,17 +4761,17 @@ VI. Asistir a diputados y diputadas en el desarrollo de las acciones necesarias 
 
 ##### Sección Segunda · Unidad de Gestoría Social
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
-
 ###### Artículo 196.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Unidad de Gestoría Social será la oficina de recepción, organización, control y seguimiento de la gestión de los asuntos que sean turnados por los diputados y las diputadas en el ejercicio de sus funciones, en atención a los problemas de sus distritos y, en general, todos aquellos que impliquen la intervención institucional ante las autoridades federales, estatales y municipales.
 
 La persona titular será nombrada por la Comisión de Gobierno por el voto ponderado de sus integrantes, y deberá rendir informe mensual al Presidente o Presidenta de la Comisión de Gobierno sobre los asuntos atendidos y los resultados que en su caso obtengan.
 
-*ADICIONADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 197.
+
+*ADICIONADO, P.O. 2 DE JULIO DE 2011*
 
 La Unidad de Gestoría Social deberá reunir los requisitos siguientes:
 
@@ -4789,21 +4789,21 @@ IV. No haber sido condenado por delito intencional que haya ameritado pena priva
 
 La persona titular de la Unidad de Gestoría Social será sustituida en sus ausencias por quien designe la Comisión de Gobierno.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE MAYO DE 2021*
-
 ##### Sección Tercera · Unidad de Transparencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE MAYO DE 2021*
 
 ###### Artículo 198.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2021*
 
 La Unidad de Transparencia, es la unidad administrativa responsable de recibir y despachar las solicitudes de información pública y de datos personales, que se formulen ante el Congreso, y dependerá directamente de la Comisión de Gobierno.
 
 Tendrá las funciones que establece la ley de la materia la persona titular será nombrada por la Comisión de Gobierno por el voto ponderado de sus integrantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2021*
-
 ###### Artículo 199.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE MAYO DE 2021*
 
 La Unidad de Transparencia estará a cargo de un titular que tendrá las siguientes funciones:
 
@@ -4875,9 +4875,9 @@ XVIII. Asesorar a las áreas adscritas al responsable en materia de protección 
 
 XIX. Las demás necesarias para garantizar y agilizar el flujo de información entre la entidad pública y los particulares, así como, el adecuado tratamiento de los datos personales.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
-
 ###### Artículo 200.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 El Congreso del Estado contará con un Comité de Transparencia, que será la instancia responsable de ejercer las atribuciones previstas en la Ley de Transparencia y Acceso a la Información Pública del Estado de Nayarit, en la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Nayarit y demás disposiciones aplicables. Su integración y funcionamiento se sujetarán a lo siguiente:
 
@@ -4921,13 +4921,13 @@ XIII. DEROGADA, P.O. 20 DE JULIO DE 2026
 
 Cada integrante del Comité de Transparencia podrá designar a una persona suplente preferentemente con jerarquía inmediata inferior a la suya.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Cuarta · Unidad Jurídica
 
-*REFORMADO, P.O. 30 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 201.
+
+*REFORMADO, P.O. 30 DE MAYO DE 2019*
 
 La Unidad Jurídica es la dependencia administrativa encargada de atender los asuntos legales del Congreso en sus aspectos consultivo y contencioso; para estos efectos la persona titular podrá ejercer de forma delegada, por acuerdo del Presidente o Presidenta de la Comisión de Gobierno, la representación jurídica del Congreso, en los juicios en los que éste sea parte, ejerciendo todas las acciones preventivas y correctivas que sean necesarias para proteger el interés jurídico del Poder Legislativo de acuerdo a las siguientes funciones:
 
@@ -4951,15 +4951,15 @@ VII. Los demás que le instruya la Presidencia de la Comisión de Gobierno.
 
 ##### Sección Quinta · Unidad de Asesores
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 202.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 La Unidad de Asesores es la responsable de proporcionar asesoría multidisciplinaria a la Comisión de Gobierno; y por conducto de su Presidente o Presidenta, a los grupos parlamentarios, asociación parlamentaria plural y representaciones parlamentarias.
 
-*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
-
 ##### Sección Sexta · Unidad de Tecnologías de la Información y Comunicaciones
+
+*ADICIONADA, P.O. 25 DE DICIEMBRE DE 2013*
 
 ###### Artículo 202 Bis.
 
@@ -5043,27 +5043,27 @@ XXXVI. Elaborar anualmente el programa operativo de actividades, y
 
 XXXVII. Aquellas relacionadas con su función que deriven de las disposiciones de la Ley y del presente Reglamento.
 
-*ADICIONADA, P.O. 26 DE MAYO DE 2021*
-
 ##### Sección Séptima · Coordinación de Archivos
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2021*
+*ADICIONADA, P.O. 26 DE MAYO DE 2021*
 
 ###### Artículo 203.
 
-La Coordinación de Archivos es el área encargada de implementar métodos y prácticas destinadas a planear, dirigir y controlar la generación, circulación, organización, conservación, uso, clasificación, transferencia y destino de los documentos de archivo, así como vigilar el cumplimiento de las disposiciones en materia de gestión documental, administración de archivos y coordinar las áreas operativas.
-
 *ADICIONADO, P.O. 26 DE MAYO DE 2021*
 
+La Coordinación de Archivos es el área encargada de implementar métodos y prácticas destinadas a planear, dirigir y controlar la generación, circulación, organización, conservación, uso, clasificación, transferencia y destino de los documentos de archivo, así como vigilar el cumplimiento de las disposiciones en materia de gestión documental, administración de archivos y coordinar las áreas operativas.
+
 ###### Artículo 204.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2021*
 
 La persona titular de la Coordinación de Archivos, será nombrada por la Comisión de Gobierno, deberá cubrir un perfil afín a las áreas relacionadas con la administración de documentos y contar con experiencia en esta materia, cuando menos de tres años en materia archivística.
 
 Tendrá las atribuciones que señalan la Ley General de Archivos, la Ley de Archivos del Estado de Nayarit y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE MAYO DE 2021*
-
 ###### Artículo 205.
+
+*ADICIONADO, P.O. 26 DE MAYO DE 2021*
 
 Las áreas operativas del Sistema Institucional de Archivos serán:
 
@@ -5077,13 +5077,13 @@ IV. Archivo histórico.
 
 Los responsables de los archivos referidos en la fracción II, serán nombrados por el titular de cada área o unidad; los responsables del archivo de concentración y del archivo histórico serán nombrados por la Comisión de Gobierno.
 
-*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
-
 #### Capítulo VI · Facultades y Sesiones de la Unidad para la Igualdad de Género
 
 *ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 ###### Artículo 206.
+
+*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 La Unidad para la Igualdad de Género tendrá las siguientes atribuciones:
 
@@ -5105,9 +5105,9 @@ VIII. Promover la incorporación del lenguaje incluyente, y
 
 IX. Las demás aplicables en materia de género contempladas por la Ley y el presente Reglamento.
 
-*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
-
 ###### Artículo 207.
+
+*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 La Unidad para la Igualdad de Género llevará a cabo sesiones de carácter ordinarias y extraordinarias. Las ordinarias se celebrarán por lo menos una vez al mes, y las extraordinarias cuando se presenten temas de carácter urgente, o cada que sea solicitado por los titulares de las áreas que lo requieran.
 

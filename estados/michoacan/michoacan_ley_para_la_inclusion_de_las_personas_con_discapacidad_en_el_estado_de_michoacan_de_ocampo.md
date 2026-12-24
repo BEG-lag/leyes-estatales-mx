@@ -156,9 +156,9 @@ XI. Solicitar información al Poder Ejecutivo, Legislativo, Judicial, los gobier
 
 XII. Las demás que le confiera los ordenamientos jurídicos.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
 
 Son atribuciones de las autoridades municipales, en materia de protección e integración de personas con discapacidad:
 
@@ -246,9 +246,9 @@ Las personas con discapacidad gozan de los derechos humanos reconocidos en los t
 
 La legislación relativa a los derechos humanos se interpretará favoreciendo en todo momento a las personas para la protección más amplia de sus prerrogativas.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 Queda prohibida toda discriminación por motivos de discapacidad y/o vulnerabilidad. Se entenderá cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluyendo todas las formas de discriminación, entre ellas la denegación de ajustes razonables.
 
@@ -354,9 +354,9 @@ El apoyo y orientación psicológica estarán dirigidos a optimizar al máximo l
 
 El apoyo y orientación psicológica comprenderá también programas de educación y conocimiento de los derechos sexuales y reproductivos, para las personas con discapacidad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 La Secretaría de Salud protegerá el derecho de las personas con discapacidad para que cuenten con los servicios de salud, así como de rehabilitación y habilitación sin discriminación, para tal efecto la Secretaria de Salud creara un censo y registro de todas las personas con discapacidad. El censo servirá para la creación de programas y servicios diseñados con criterios de calidad, especialización, género y gratuidad o precio accesible; realizara las siguientes acciones:
 
@@ -378,9 +378,9 @@ VIII. Capacitar en coordinación con instituciones u organizaciones especializad
 
 IX. Establecer de manera coordinada con el Consejo y el DIF estatal, programas de capacitación para familiares que atienden a personas con discapacidad para orientarlos sobre la atención adecuada.
 
-*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 28 DE AGOSTO DE 2019*
 
 La Secretaría de Salud deberá prever y reservar un fondo mínimo del 3% de su presupuesto en insumos, medicamentos, material de curación y recursos necesarios, para garantizar la suficiencia para la prevención y atención de las personas con discapacidad.
 
@@ -426,9 +426,9 @@ V. La inclusión a la vida social y al sistema de trabajo que permita a la perso
 
 VI. Informar, orientar y capacitar a los padres de familia o tutores de las personas con discapacidad considerando que este núcleo es el primer y más importante referente para su desarrollo físico, emocional, intelectual y social.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
-
 ###### Artículo 33.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2018*
 
 Para garantizar el derecho a la educación a la Secretaría de Educación le corresponderá:
 
@@ -520,9 +520,9 @@ Asimismo, se deberá contar con un área determinada específicamente para perso
 
 #### CAPÍTULO IV · TRABAJO Y EMPLEO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 El Consejo, el Ejecutivo del Estado y los titulares de los gobiernos municipales, promoverán el derecho al trabajo y empleo de las personas con discapacidad en igualdad de oportunidad y equidad, que les otorgue certeza en su desarrollo personal, social y laboral, así mismo deberán crear programas de capacitación y enseñanza de oficios para las personas con discapacidad en el Estado de Michoacán de Ocampo. Para tal efecto procurarán preferentemente las siguientes acciones:
 
@@ -708,9 +708,9 @@ Los municipios, al expedir la autorización a las empresas del ramo, para coloca
 
 Además, deberán destinar al menos el 10% de los espacios de estacionamiento, en lugares preferentes y de fácil acceso a sus instalaciones, para uso exclusivo de vehículos de personas con discapacidad.
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2020*
 
 El Poder Ejecutivo del Estado, a través de la Secretaría de Finanzas y Administración, dotará de placas metálicas para vehículos automotores para personas con discapacidad permanente.
 
@@ -724,9 +724,9 @@ En los canales de televisión estatal se deberán transmitir los programas con m
 
 #### CAPÍTULO VII · DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 04 DE DICIEMBRE DE 2020*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 04 DE DICIEMBRE DE 2020*
 
 La Secretaría de Desarrollo Social y Humano promoverá el derecho de las personas con discapacidad que permitan aumentar el índice de desarrollo humano, así como el de sus familias, incluyendo alimentación, vestido y vivienda adecuados y a la mejora continua de sus condiciones de vida, sin discriminación por motivos de discapacidad. Para estos efectos, realizará las siguientes acciones:
 
@@ -1068,9 +1068,9 @@ La evaluación de las personas con discapacidad se basarán en criterios unifica
 
 La Secretaría de Salud, con la colaboración el Instituto Nacional de Geografía y Estadística, el Consejo y el CREE elaborarán un padrón único de las personas con discapacidad del Estado de Michoacán.
 
-*REFORMADO SU NÚMERO, P.O. 19 DE NOVIEMBRE DE 2020*
-
 ### TÍTULO QUINTO · SANCIONES Y RECURSOS
+
+*REFORMADO SU NÚMERO, P.O. 19 DE NOVIEMBRE DE 2020*
 
 #### CAPÍTULO I · SANCIONES
 

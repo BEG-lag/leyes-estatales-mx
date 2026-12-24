@@ -53,9 +53,9 @@ En la actuación notarial se hará uso de los medios electrónicos y firma elect
 
 Los notarios tendrán derecho a obtener de los interesados los gastos erogados en relación con el servicio y a cobrar los honorarios que devenguen en cada caso, conforme al convenio que al efecto celebren con los particulares, a falta de acuerdo se estará a lo dispuesto por la Ley arancelaria aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Cuando así lo acuerde el Titular del Poder Ejecutivo, la Secretaría de Gobierno a través de la unidad administrativa que corresponda, requerirá a los notarios de la Entidad que hayan obtenido su certificación notarial en el periodo inmediato anterior, para que colaboren en la prestación de servicios notariales, cuando se trate de satisfacer demandas de interés social o público. En estos casos, las condiciones para la prestación del servicio se fijarán por la Secretaría de Gobierno, considerando las características de los propios servicios y escuchando la opinión del Colegio Estatal de Notarios, debiendo efectuar su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -77,9 +77,9 @@ La denominación de Notaría Pública sólo podrá utilizarla en una oficina, el
 
 Las notarías públicas estarán abiertas al público por lo menos ocho horas diarias y serán obligatorios los días de despacho que lo sean para las oficinas públicas del Gobierno del Estado.
 
-*ARTÍCULO REFORMADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 11.
+
+*ARTÍCULO REFORMADO, P.O. 30 DICIEMBRE 2022*
 
 La creación de nuevas notarías públicas será determinada por el Titular del Poder Ejecutivo, tomando en cuenta las necesidades de la prestación del servicio notarial, para lo cual analizará los datos del producto interno bruto referido al municipio que corresponda y el número de habitantes del municipio de adscripción de la nueva notaría, de conformidad con los datos del último indicador levantado por el organismo competente; asimismo, se tomará en consideración el número de actos que se inscribieron en el Registro Público de la Propiedad y de Comercio, dentro de los veinticuatro meses anteriores. Esta información se publicará en el Periódico Oficial del Gobierno del Estado.
 
@@ -87,9 +87,9 @@ En cada uno de los municipios del Estado deberá existir al menos una notaría p
 
 Los notarios podrán cambiar de adscripción cuando existiendo causa justificada lo autorice el Titular del Poder Ejecutivo y se observen las reglas a que se hace referencia en este artículo. Cada cambio se anotará en el Registro de Notarios y en el fíat respectivo. La solicitud de cambio debidamente sustentada se presentará ante la Secretaría de Gobierno, la que escuchará la opinión del Colegio Estatal de Notarios, y elaborará un dictamen que enviará al Titular del Poder Ejecutivo para que determine si existe causa justificada y emita la resolución correspondiente. Únicamente se podrá autorizar el cambio de adscripción de los notarios que tengan por lo menos cinco años en el ejercicio de la función notarial, cuenten con su certificación notarial vigente y no hayan sido sancionados a través de un procedimiento por parte de la unidad administrativa que corresponda de la Secretaría de Gobierno dentro de los cinco años previos.
 
-*PARRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 11-A.
+
+*PARRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
 
 Para presentar el examen de aspirante a notario, el interesado deberá satisfacer los siguientes requisitos acompañando las constancias documentales que sirvan para acreditarlos:
 
@@ -145,9 +145,9 @@ V. La atribución del jurado para establecer lugar, fecha y hora de celebración
 
 #### CAPÍTULO II · De los requisitos para ser notario
 
-*PÁRRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 12.
+
+*PÁRRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
 
 El interesado en participar en el examen de oposición para obtener el fíat de notario deberá presentar su solicitud ante la unidad administrativa que corresponda de la Secretaría de Gobierno, y satisfacer los siguientes requisitos mediante las constancias documentales que sirvan para acreditarlos:
 
@@ -221,21 +221,21 @@ X. La calidad de aspirante a notario se acreditará con la constancia emitida po
 
 XI. FRACCIÓN DEROGADA, P.O. 30 DICIEMBRE 2022.
 
-*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 13-A.
+
+*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
 
 La Secretaría de Gobierno podrá implementar mecanismos para proporcionar preparación básica en el examen de aspirante a notario y para el examen de oposición para la obtención del fíat, con la finalidad de garantizar un nivel jurídico adecuado, así como calidad personal y social del servicio notarial, con la colaboración de las autoridades y organizaciones públicas o privadas.
 
-*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 13-B.
+
+*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
 
 La Secretaría de Gobierno podrá celebrar convenios con la sociedad civil organizada, así como con organismos públicos o privados, a efecto de que colaboren, coadyuven o sean observadores, en los procedimientos para obtener la calidad de aspirante a notario, notario auxiliar y el fíat de notario público.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 #### CAPÍTULO III · De los exámenes y de la expedición del fíat
+
+*REFORMADA SU DENOMINACIÓN, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 *PÁRRAFO PRIMERO REFORMADO, P.O. 13 DICIEMBRE 2023*
 
@@ -255,9 +255,9 @@ V. Principio de independencia. Cualidad que deben tener las autoridades y el jur
 
 VI. Principio de máxima publicidad. Implica que toda la información que posean las autoridades y el jurado será pública, completa, oportuna y accesible, sujeta a un claro régimen de excepciones que deberán estar definidas y ser además legítimas y estrictamente necesarias en una sociedad democrática.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El jurado para los exámenes para acreditar la calidad de aspirante a notario y de oposición para obtener el fíat de notario se compondrá de cinco miembros, el cual se integrará de la siguiente forma:
 
@@ -295,9 +295,9 @@ No podrán ser miembros del jurado, los notarios de la adscripción en la que se
 
 Los integrantes del jurado tendrán el deber de excusarse, cuando se presente alguno de los impedimentos a que se refiere el artículo 41 del Código de Procedimientos Civiles para el Estado de Guanajuato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DICIEMBRE 2022*
 
 Cuando una o varias notarías estuvieren vacantes o se hubiere resuelto crear una o más, la Secretaría de Gobierno publicará la convocatoria emitida por el Titular del Poder Ejecutivo para que quienes cuenten con la calidad de aspirante a notario o licencia de notario auxiliar, presenten el examen de oposición correspondiente.
 
@@ -455,9 +455,9 @@ Si por cuestiones de tiempo fuere imposible verificar la prueba complementaria e
 
 En todos los casos el secretario del jurado levantará por duplicado el acta correspondiente, que deberá ser suscrita por los integrantes del mismo. La unidad administrativa que corresponda de la Secretaría de Gobierno, publicará en los mismos medios señalados en el artículo 17 de esta Ley, los resultados y calificaciones que le fueren asignados a cada número de cédula de los sustentantes.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El presidente del jurado entregará a los sustentantes que hayan obtenido la calificación mínima aprobatoria, una copia del acta del examen y comunicará al Titular del Poder Ejecutivo de su resultado; asimismo, le remitirá el acta del examen para los efectos del otorgamiento de la constancia que acredite la calidad de aspirante a notario o del fíat de notario, según sea el caso, lo cual deberá hacerse dentro de los treinta días hábiles siguientes a la recepción de dicha acta. El otorgamiento del fíat de notario será para quien haya obtenido la calificación aprobatoria más alta.
 
@@ -479,9 +479,9 @@ IV. La fotografía del notario, así como su filiación y firma. La fotografía 
 
 El Titular del Poder Ejecutivo al otorgar el fíat al notario, le expedirá la cédula de identidad correspondiente, previo pago de los derechos que señale la Ley de ingresos respectiva.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 22-A.
+
+*ADICIONADO, P.O. 13 DE JULIO DE 2020*
 
 Al notario auxiliar, en su caso, se le otorgará una licencia, con la razón "Notario Auxiliar", la cual tendrá los mismos datos que para el fíat establece el artículo anterior.
 
@@ -495,9 +495,9 @@ La Secretaría de Gobierno, a través de la unidad administrativa que correspond
 
 Lo establecido en el párrafo anterior, le será aplicable a los notarios auxiliares.
 
-*CAPITULO ADICIONADO CON SUS ARTÍCULOS, P.O. 13 DICIEMBRE DE 2023*
-
 #### CAPÍTULO IV · Del Procedimiento de Homologación de la Función Notarial
+
+*CAPITULO ADICIONADO CON SUS ARTÍCULOS, P.O. 13 DICIEMBRE DE 2023*
 
 ###### Artículo 23-A.
 
@@ -597,9 +597,9 @@ Los notarios deberán desempeñar su función en la notaría a su cargo y dentro
 
 Se prohíbe a quienes no son notarios usar en anuncios al público, en oficinas de servicios o comercios, frases que den la idea que quien los usa o a quien beneficia realiza trámites o funciones notariales sin ser notario, tales como «asesoría notarial», «trámites notariales», «servicios notariales», «escrituras notariales», «actas notariales», así como otros términos semejantes referidos a la función notarial y que deban comprenderse como propios de ésta.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 27-A.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 Se aplicarán las penas previstas por el artículo 235 del Código Penal del Estado de Guanajuato a quien, careciendo del fíat de notario o de licencia de notario auxiliar, en los términos de esta Ley, realice alguna de las siguientes conductas:
 
@@ -613,15 +613,15 @@ III. Envíe libros de protocolo o folios a firma al Estado de Guanajuato; y
 
 IV. Reproduzca instrumentos públicos en los que consten o se hagan constar actos jurídicos o hechos que para su validez requieran otorgarse en escritura pública.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 27-B.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario que consienta las conductas prohibidas por los artículos 27 y 27-A de esta Ley, se hará acreedor a las penas previstas por el artículo 235 del Código Penal del Estado de Guanajuato, independientemente de la responsabilidad notarial que le corresponda.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 27-C.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario que se encuentre suspendido o con goce de licencia, y consienta o participe en las conductas descritas por los artículos 27 y 27-A de esta Ley, se hará acreedor a las penas previstas por el artículo 235 del Código Penal del Estado de Guanajuato y a la sanción prevista en el artículo 124 del presente ordenamiento.
 
@@ -693,9 +693,9 @@ El notario deberá celebrar convenios de suplencia recíproca con otros notarios
 
 El convenio de suplencia deberá hacerse del conocimiento de la unidad administrativa que corresponda de la Secretaría de Gobierno; debiendo comunicarse el inicio de la suplencia, por lo menos tres días hábiles de anticipación al periodo de cada suplencia.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario suplente sólo podrá actuar para dar cumplimiento a las obligaciones fiscales y administrativas correspondientes; para autorizar definitivamente los instrumentos que estuviesen pendientes; para expedir copias certificadas; o para expedir los testimonios que le fueran solicitados por los interesados. La suplencia se referirá al desempeño de la función notarial, sin que el suplente deba tomar a su cargo responsabilidades pecuniarias.
 
@@ -717,9 +717,9 @@ En el protocolo, así como en los instrumentos en que intervenga el notario supl
 
 La Secretaría de Gobierno deberá llevar un control y registro de los convenios de suplencia celebrados por los notarios.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Si el notario no hubiere celebrado convenio de suplencia, para los casos de licencias, el Titular del Poder Ejecutivo a propuesta de la Secretaría de Gobierno, nombrará al notario suplente. Posteriormente el notario podrá celebrar convenio de suplencia y dejar sin efecto la designación realizada. En ningún caso podrá un notario suplir a más de un notario a la vez.
 
@@ -735,33 +735,33 @@ Los notarios sólo podrán excusarse de actuar como suplentes por causas graves 
 
 Al iniciar sus funciones el notario suplente deberá dar los avisos a que se refiere la fracción IV del artículo 25 de esta Ley.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 41-A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En caso de fallecimiento, suspensión, revocación, cambio de adscripción o renuncia del notario, entrará a sustituirlo el notario que designe el Titular del Poder Ejecutivo, a propuesta de la Secretaría de Gobierno.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 41-B.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La sustitución definitiva de un notario deberá hacerse constar en el Registro de Notarios.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 41-C.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La unidad administrativa que corresponda de la Secretaría de Gobierno comunicará la sustitución definitiva del notario, al Supremo Tribunal de Justicia, a la Procuraduría General de Justicia, al Ayuntamiento de la ubicación de la Notaría Pública, al Registro Público de la Propiedad y de Comercio de la adscripción que corresponda, así como al Colegio Estatal de Notarios.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 41-D.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En caso de sustitución definitiva el titular de la unidad administrativa que corresponda de la Secretaría de Gobierno cerrará el protocolo y hará constar en el libro de instrumentos notariales, el notario designado para concluir los actos jurídicos pendientes de su tramitación.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 41-E.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El titular de la unidad administrativa que corresponda de la Secretaría de Gobierno en un plazo que no exceda de veinte días hábiles entregará clasificado el protocolo pendiente al notario sustituto designado por el Titular del Poder Ejecutivo.
 
@@ -801,9 +801,9 @@ Este impedimento lo tendrán también los notarios suplentes.
 
 En caso de terminación del convenio de asociación, cada notario seguirá actuando en su propio protocolo, debiendo dar los avisos correspondientes a las dependencias oficiales a que hace mención el artículo 25 fracción IV de esta Ley y además harán las anotaciones respectivas en sus protocolos.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En caso de fallecimiento de uno de los notarios asociados durante la vigencia del convenio de asociación, el que sobreviva deberá ajustarse a lo previsto por el artículo anterior y concluirá los actos que se encontraran pendientes de autorizar al momento de su fallecimiento, siempre y cuando sean expensados para tales efectos, debiendo dar los avisos correspondientes a las dependencias oficiales a que hace mención el artículo 25 fracción IV de esta Ley y además harán las anotaciones respectivas en su protocolo, debiendo entregar a la unidad administrativa que corresponda de la Secretaría de Gobierno el protocolo, su apéndice e índice, el libros (sic) de ratificaciones, su apéndice e índice, el sello, hojas testimonio, hologramas y folios no utilizados que correspondan al número de notaría en que se dejará de actuar.
 
@@ -813,9 +813,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### Capítulo VIII · Del notario auxiliar
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 48-B.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
 
 El notario con certificación notarial vigente, que hubiere cumplido quince años en el ejercicio de la función podrá solicitar y proponer un notario auxiliar, siempre que cumpla con los siguientes requisitos:
 
@@ -839,9 +839,9 @@ La licencia otorgada a un notario para separarse de la función notarial hasta p
 
 No podrá solicitar notario auxiliar, el notario que se encuentre suspendido en el ejercicio de la función notarial, que se encuentre con licencia, o le hubiere sido revocado el fíat, o bien, se encuentre sujeto a procedimiento administrativo sancionador por alguna de las hipótesis establecidas en el artículo 124 de esta Ley.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 48-C.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2020*
 
 Para ser notario auxiliar se requiere lo siguiente:
 
@@ -867,9 +867,9 @@ Los requisitos contenidos en las fracciones III y IV deberán estar actualizados
 
 La carta de recomendación a que se refiere la fracción IV del artículo 13 de esta Ley, para tener por acreditado el requisito señalado en la fracción IV de este artículo, deberá contener la mención de que se expide al interesado, para la solicitud del examen para notario auxiliar.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 48-D.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2020*
 
 El examen de conocimientos para obtener la licencia de notario auxiliar se llevará a cabo bajo las siguientes reglas:
 
@@ -901,9 +901,9 @@ c) El día del examen, en sesión previa, el jurado elaborará de entre las prop
 
 A los integrantes del jurado les será aplicable el deber de excusarse en los términos del artículo 16 de esta Ley.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-E.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El jurado calificará la prueba en una escala de cero a cien puntos.
 
@@ -927,9 +927,9 @@ La salvaguarda e inviolabilidad de los exámenes será responsabilidad de los in
 
 (DEROGADO, P.O. 13 DE JULIO DE 2020)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 48-G.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2020*
 
 Una vez recibido por el Ejecutivo del Estado la solicitud para designar notario auxiliar y satisfechos los requisitos señalados en este capítulo, dentro de los treinta días hábiles siguientes a la recepción del acta a que se refiere el artículo 48-E, el Titular del Poder Ejecutivo expedirá la licencia de notario auxiliar y la mandará publicar en el Periódico Oficial del Gobierno del Estado.
 
@@ -937,15 +937,15 @@ Una vez recibido por el Ejecutivo del Estado la solicitud para designar notario 
 
 A partir del día hábil siguiente al de la publicación referida en el párrafo anterior, entrará en funciones el notario auxiliar, quien deberá comunicar a las autoridades a que se refiere la fracción IV del artículo 25 de esta Ley, el inicio de sus funciones.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-H.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario auxiliar colaborará en el ejercicio de la función del notario, actuará en el mismo protocolo y utilizará el mismo sello de autorizar y en su domicilio. El notario auxiliar hará constar ese carácter, indicándolo en todos los instrumentos en que intervenga.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-I.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario y el notario auxiliar tendrán las mismas atribuciones, impedimentos y sanciones en términos de esta Ley y serán responsables de manera solidaria de su ejercicio notarial.
 
@@ -953,9 +953,9 @@ El notario y el notario auxiliar tendrán las mismas atribuciones, impedimentos 
 
 Entre el notario titular y el notario auxiliar no existirá una relación laboral de subordinación.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-J.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El notario podrá solicitar al Titular del Poder Ejecutivo la revocación de la licencia del notario auxiliar, quien procederá a formalizarla, cuyo acuerdo será publicado en el Periódico Oficial del Gobierno del Estado. Asimismo, el notario notificará al notario auxiliar la revocación.
 
@@ -963,9 +963,9 @@ El notario podrá solicitar al Titular del Poder Ejecutivo la revocación de la 
 
 La revocación de la licencia del notario auxiliar se comunicará por la Secretaría de Gobierno a las autoridades a que se refiere la fracción IV del artículo 25 de esta Ley.
 
-*PÁRRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 48-K.
+
+*PÁRRAFO REFORMADO, P.O. 30 DICIEMBRE 2022*
 
 El notario auxiliar tendrá derecho a separarse libremente, asentando las causas de su separación en los términos del Reglamento de esta Ley y comunicándole al notario y a la Secretaría de Gobierno con quince días naturales de anticipación. A pesar de la separación no cesará la responsabilidad del notario auxiliar en todos los actos en que haya intervenido.
 
@@ -973,41 +973,41 @@ El notario auxiliar tendrá derecho a separarse libremente, asentando las causas
 
 El notario auxiliar tendrá derecho a participar en los procedimientos para la obtención del fíat de notario, previa acreditación de los requisitos a que se refiere el artículo 12.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 48-L.
+
+*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 El notario auxiliar terminará los actos que hubieren quedado pendientes por la terminación de la función notarial del titular por los supuestos establecidos en las fracciones I, II, IV y V del artículo 107 de esta Ley, dentro de los seis meses posteriores a la actualización de los supuestos, transcurrido este plazo entregará a la unidad administrativa que corresponda de la Secretaría de Gobierno el protocolo, su apéndice e índice, el libro de ratificaciones, su apéndice e índice, el sello, hojas testimonio, hologramas y folios no utilizados.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 48-M.
+
+*REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 En caso de separación, suspensión o terminación de la función notarial del notario titular, salvo por lo dispuesto en los artículos 23-A y 48-L, cesarán de inmediato las funciones del notario auxiliar, quedando sin efectos su licencia. La unidad administrativa que corresponda de la Secretaría de Gobierno procederá en los términos de lo dispuesto por el artículo 125 de esta Ley.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 48-N.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La designación del notario auxiliar dejará de surtir efectos si tanto él como el notario dejan de mantener vigente la certificación notarial en los términos de esta Ley.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2020*
-
 ###### Artículo 48-O.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2020*
 
 El notario auxiliar no podrá actuar como tal, a pesar de haber sido designado previamente, si se llegare a conceder al titular cualquier licencia para separarse de sus funciones en los términos de esta Ley. Tampoco podrá actuar cuando al notario le hubiere sido concedida licencia para desempeñar un cargo público o de elección popular, sea federal, estatal o municipal, o de la Ciudad de México.
 
-*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 48-P.
+
+*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
 
 El notario auxiliar que se separe voluntariamente de la notaría pública para la cual se le concedió originalmente su licencia; haya fallecido el notario titular que lo propuso; o le sea revocada su licencia sin que medie causa grave o no haya incurrido en alguna de las conductas que se prevén para la suspensión o revocación de fíat; podrá obtener una nueva licencia, para colaborar con otro notario, previa solicitud al Titular del Poder Ejecutivo. Para tal efecto, el notario auxiliar deberá acreditar el cumplimiento de los requisitos establecidos en el artículo 48-C fracciones III, IV y VI de esta Ley y deberá contar con la conformidad del notario titular, quien, por su parte, deberá cumplir con los requisitos señalados en el artículo 48-B de esta Ley.
 
 El notario auxiliar a quien le haya sido revocada la licencia a solicitud del notario titular, además de los requisitos anteriores, deberá presentar una carta de recomendación por parte del Colegio Estatal de Notarios.
 
-*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
-
 ###### Artículo 48-Q.
+
+*ARTÍCULO ADICIONADO, P.O. 30 DICIEMBRE 2022*
 
 El notario auxiliar continuará en el ejercicio de la función con el mismo notario titular, aun cuando se le hubiere autorizado a éste el cambio de adscripción.
 
@@ -1017,9 +1017,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO IX · Del sello de autorizar
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Para autorizar los instrumentos a que se refiere esta Ley, cada notaría empleará un sello, el cual tendrá el nombre y apellidos del notario, número y lugar de ubicación de la notaría; al centro el Escudo Nacional y la leyenda: Estados Unidos Mexicanos, además de las características que señale el reglamento de esta Ley.
 
@@ -1027,9 +1027,9 @@ Cada notaría contará con dos piezas del sello, las cuales, a costa del notario
 
 El procedimiento de distribución y reposición de las piezas del sello se establecerá en el reglamento de esta Ley.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El sello de la notaría se imprimirá en la parte superior derecha del anverso de cada folio que se vaya a utilizar, debiendo hacerlo también en todas las actuaciones notariales.
 
@@ -1101,9 +1101,9 @@ En todos estos casos, además del aviso correspondiente a que se refiere la frac
 
 Todo instrumento se iniciará al principio de un folio y si al final del último empleado en el mismo queda espacio, después de la firma de autorización, éste se empleará para asentar las notas a que se refiere el artículo 61 de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Al final de cada tomo del protocolo y dentro de los treinta días hábiles siguientes a la fecha que corresponda a su último instrumento público, en el último folio o en hoja de similares características, el notario levantará razón en la que hará constar que cierra ese tomo, el número de actos que autorizó, los que no hubieren pasado y los que se encuentren pendientes de autorización, expresando en este último caso el motivo, así como en su caso información sobre los folios inutilizados o extraviados. El notario empastará el tomo formado en un plazo máximo de ciento ochenta días naturales a partir de la fecha del cierre del tomo.
 
@@ -1509,9 +1509,9 @@ Cuando un notario dejare de ejercer sus funciones por cualquier causa, la Secret
 
 Cuando la causa para dejar de ejercer sus funciones no sea justificada, se procederá en los términos del último párrafo del artículo 125 de esta Ley.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
-
 ###### Artículo 109.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 13 DE DICIEMBRE DE 2023*
 
 El Ministerio Público, el Oficial del Registro Civil, el Colegio Estatal de Notarios, el registrador público de la propiedad, el notario suplente, el notario auxiliar o cualquier otro interesado que conozca del fallecimiento o notoria incapacidad física o mental que impidan el ejercicio de la función de un notario o tuvieren noticia de ello, lo comunicarán inmediatamente a la Secretaría de Gobierno y al Colegio Estatal de Notarios.
 
@@ -1545,31 +1545,31 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO XIII · De la vigilancia e inspección de notarías
 
-*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ##### Sección Primera · Reglas comunes a las visitas
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 ###### Artículo 110.
 
-El Titular del Poder Ejecutivo para vigilar que las notarías funcionen con regularidad y con sujeción a lo dispuesto en esta Ley, su reglamento y demás disposiciones aplicables, se auxiliará de un cuerpo de inspectores de notarías, dependiente de la unidad administrativa que corresponda de la Secretaría de Gobierno, quienes serán nombrados y removidos libremente por el Secretario de Gobierno.
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
-*REFORMADO, P.O. 30 DICIEMBRE 2022*
+El Titular del Poder Ejecutivo para vigilar que las notarías funcionen con regularidad y con sujeción a lo dispuesto en esta Ley, su reglamento y demás disposiciones aplicables, se auxiliará de un cuerpo de inspectores de notarías, dependiente de la unidad administrativa que corresponda de la Secretaría de Gobierno, quienes serán nombrados y removidos libremente por el Secretario de Gobierno.
 
 ###### Artículo 111.
 
-Para ser inspector de notarías, se deberán reunir los requisitos que señalan las fracciones I, II, III y IV del artículo 12 de esta Ley.
+*REFORMADO, P.O. 30 DICIEMBRE 2022*
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+Para ser inspector de notarías, se deberán reunir los requisitos que señalan las fracciones I, II, III y IV del artículo 12 de esta Ley.
 
 ###### Artículo 112.
 
-Las visitas se practicarán en las oficinas de la notaría en días y horas designados. El inspector sólo podrá habilitar días y horas para concluir las visitas.
-
 *REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
+Las visitas se practicarán en las oficinas de la notaría en días y horas designados. El inspector sólo podrá habilitar días y horas para concluir las visitas.
+
 ###### Artículo 113.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Al momento de realizarse la notificación de la visita de inspección, el inspector se identificará ante el notario o ante la persona que se encuentre en la notaría en el momento de la diligencia, mostrándole la orden que autoriza la visita de inspección.
 
@@ -1579,9 +1579,9 @@ Los notarios están obligados a dar las facilidades que requieran los inspectore
 
 Si no se puede llevar a cabo la visita de inspección en la oficina notarial, por no existir en el domicilio registrado por el notario ante la unidad administrativa que corresponda de la Secretaría de Gobierno, o se obstruya por su negativa u oposición a permitir la práctica de la visita o se impida su verificación por cualquier otra causa imputable al notario, la autoridad competente iniciará por esa causa el procedimiento de responsabilidad notarial previsto en esta Ley para aplicar las sanciones que correspondan.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 114.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El inspector una vez que se haya identificado plenamente y mostrada la orden de la visita, la practicará haciendo constar en acta la misma. El inspector asentará en el acta las irregularidades que observe, consignará los puntos de esta Ley o su reglamento que a su juicio no hayan sido fielmente cumplidos, y las razones y dispositivos legales en que se apoya, así como las explicaciones, aclaraciones y fundamentos que el notario exponga, agregando los documentos que el notario le solicite. Asimismo, el notario estará obligado a expedirle las copias certificadas de los documentos que tengan relación con la visita y que el inspector le solicite.
 
@@ -1589,9 +1589,9 @@ Desde el momento de iniciar la visita, el inspector hará saber al notario que t
 
 Si el notario o los testigos no desean firmar el acta en unión del inspector, éste lo hará constar en la misma, cuya copia entregará al notario.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 115.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El inspector que practique una visita, deberá entregar a la unidad administrativa que corresponda de la Secretaría de Gobierno, el acta, las constancias y el resultado de la misma en un término que no excederá de cinco días hábiles a partir de la fecha en que termine la visita.
 
@@ -1603,25 +1603,25 @@ Si de dicha calificación se desprende que el inspector no se ajustó a lo estab
 
 Calificada la visita, el resultado de la misma se notificará al notario visitado.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Si de la visita se desprende que el notario ha incurrido en una posible responsabilidad notarial, se abrirá el procedimiento para imponer sanción, previsto en el capítulo XIV de esta Ley.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 117.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Las visitas de inspección podrán ser generales o especiales.
 
-*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ##### Sección Segunda · De la visita de inspección general
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 ###### Artículo 118.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Las visitas de inspección general deberán practicarse en todas las notarías públicas del Estado por lo menos una cada dos años.
 
@@ -1659,21 +1659,21 @@ XI. Que el notario haya cumplido en tiempo y forma con la obligación contenida 
 
 También se verificará, con respecto al notario auxiliar, lo dispuesto en las fracciones III y X de este artículo, así como que cuenta con la licencia respectiva.
 
-*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ##### Sección Tercera · De la visita de inspección especial
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+*ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 ###### Artículo 118-A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Las visitas de inspección especial se practicarán cuando se reciba queja o denuncia por escrito de parte interesada, acompañada por elementos de prueba que hagan presumir la existencia de una irregularidad en el ejercicio de la función notarial; o cuando la autoridad, tenga conocimiento de una posible irregularidad.
 
 Toda visita de inspección especial se realizará previa orden por escrito, fundada y motivada emitida por el Secretario de Gobierno, en la que se expresará: el número de la notaría y el nombre del notario titular y, en su caso, el notario auxiliar, el domicilio de la notaría, el motivo de la visita determinando el período o instrumento que se inspeccionará, la fecha y hora de inicio de realización de la visita y el nombre del inspector que la practicará.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 118-B.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Toda persona podrá presentar escrito de queja o denuncia ante la unidad administrativa que corresponda de la Secretaría de Gobierno, en contra del notario que presumiblemente haya incurrido en violación a las obligaciones que le impone esta Ley o en conductas que ameritan sanción por responsabilidad notarial.
 
@@ -1697,9 +1697,9 @@ La unidad administrativa que corresponda de la Secretaría de Gobierno, recibir�
 
 Cuando la autoridad administrativa reciba una denuncia, o tenga conocimiento por cualquier medio, de alguna irregularidad en el ejercicio de la función notarial, solicitará información o documentos de cualquier persona o autoridad, ya sea que pertenezca al notario o a terceros, para efecto de determinar y, en su caso, justificar la solicitud a la Secretaría de Gobierno de una orden de visita de inspección especial.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 118-C.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El inspector se identificará ante el notario o ante la persona que se encuentre en la notaría en el momento de la diligencia.
 
@@ -1713,9 +1713,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO XIV · De la responsabilidad notarial y sus sanciones
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Los notarios serán responsables de los ilícitos y faltas que cometan con motivo del desempeño de su función. La responsabilidad notarial en que incurran por violaciones a los preceptos de esta Ley, se hará efectiva por el Titular del Poder Ejecutivo, a través del Titular de la Secretaría de Gobierno.
 
@@ -1757,9 +1757,9 @@ VI. Por no atender, en el término de quince días, los requerimientos e informe
 
 Estas causales prescribirán en dos años a partir de la fecha en que se realice la conducta motivo de la infracción. Dicha prescripción se interrumpirá con la notificación al notario del acuerdo que ordenó iniciar el procedimiento de responsabilidad notarial. Durante su tramitación no correrá la prescripción, salvo que se dejare de actuar en el citado procedimiento durante un plazo mayor a ciento ochenta días naturales por causas imputables al órgano instructor. La prescripción empezará a correr nuevamente desde el día siguiente al en que se hubiere practicado el último acto procedimental o realizado la última promoción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 122.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Se multará al notario que incurra en cualquiera de los siguientes casos:
 
@@ -1905,9 +1905,9 @@ XVIII. Por reincidir en la falta prevista en la fracción XVI del artículo 123.
 
 Estas causales prescribirán en cinco años a partir de la fecha en que se realice la conducta motivo de la infracción. Dicha prescripción se interrumpirá con la notificación al notario del acuerdo que ordenó iniciar el procedimiento de responsabilidad notarial. Durante su tramitación no correrá la prescripción, salvo que se dejare de actuar en el citado procedimiento durante un plazo mayor a ciento ochenta días naturales por causas imputables al órgano instructor. La prescripción empezará a correr nuevamente desde el día siguiente al en que se hubiere practicado el último acto procedimental o realizado la última promoción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 125.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Por ser el ejercicio de la función notarial de orden público, la unidad administrativa que corresponda de la Secretaría de Gobierno, una vez que se interrumpa la función notarial temporal o definitivamente por cualquier causa procederá de inmediato al aseguramiento del protocolo, su apéndice e índice, del libro de ratificaciones, su apéndice e índice, el sello, hojas testimonio, hologramas, folios no utilizados y expedientes judiciales, de la notaría que corresponda, incluso en horas y días inhábiles, pudiendo hacer uso de la fuerza pública en caso de que así lo estime. Lo anterior, sin perjuicio del derecho que corresponda al notario para impugnar la resolución que decreta la sanción.
 
@@ -1919,9 +1919,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO XV · Del procedimiento para imponer sanciones
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 126.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El procedimiento para imponer sanciones por responsabilidad notarial conforme a esta Ley, se sujetará a lo siguiente:
 
@@ -1951,29 +1951,29 @@ c) Tratándose de suspensión, a depositar el protocolo, su apéndice e índice,
 
 d) Cuando se revoque el fíat, a depositar el protocolo, su apéndice e índice, el libro de ratificaciones, su apéndice e índice, el sello, hojas testimonio, hologramas, folios no utilizados y expedientes judiciales, definitivamente en el Archivo General de Notarías.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 126-A.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La unidad administrativa que corresponda de la Secretaría de Gobierno notificará al Colegio Estatal de Notarios que se ha iniciado el procedimiento de responsabilidad notarial para aplicar sanciones; a fin de que éste se pueda imponer del contenido del expediente con el objeto de escuchar su opinión, la que deberá rendirse por escrito a más tardar en la fecha señalada para la audiencia de alegatos, la que se le notificará con al menos cinco días hábiles de antelación a la misma.
 
-*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 126-B.
+
+*ADICIONADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 En el procedimiento previsto en el presente capítulo son de aplicación supletoria las disposiciones contenidas en el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 127.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La unidad administrativa que corresponda de la Secretaría de Gobierno, podrá iniciar de oficio procedimiento para aplicar una sanción por responsabilidad notarial, cuando de las visitas de inspección general se desprendan hechos que hagan presumir la comisión de una falta por parte del notario.
 
 En este supuesto, se aplicará en lo conducente el procedimiento a que se refiere el artículo 126 de esta Ley.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Cuando del acta de visita de inspección levantada o de la resolución que se emita en el procedimiento señalado en el artículo 126 de esta Ley, se desprenda la posible comisión de uno o varios delitos, la unidad administrativa que corresponda de la Secretaría de Gobierno dará cuenta a ésta y formulará inmediatamente la denuncia de hechos ante la autoridad que corresponda.
 
@@ -2193,9 +2193,9 @@ Las delegaciones del Colegio Estatal de Notarios adoptarán en lo posible la est
 
 El Colegio Estatal de Notarios conformará una comisión de apoyo y consulta, que entre otras funciones tendrá la de mantener y preservar los valores éticos y jurídicos inherentes a la función notarial, al que se le denominará Consejo Consultivo, el cual se integrará por los notarios que lleguen a presidir el Colegio Estatal de Notarios y quien sea el presidente en funciones. La organización y funcionamiento del Consejo Consultivo deberán preverse en el estatuto del Colegio.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La Asamblea General es la autoridad máxima dentro del Colegio Estatal de Notarios, en ella participarán los delegados de todas las delegaciones y tendrán voz y voto.
 
@@ -2245,9 +2245,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO XIX · De la certificación notarial
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 153.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La certificación notarial es el sistema de carácter obligatorio que tiene por objeto la actualización permanente de los notarios y de los aspirantes a notario con relación a los conocimientos propios de la función notarial.
 
@@ -2263,9 +2263,9 @@ El Colegio Estatal de Notarios conjuntamente con la Secretaría de Gobierno por 
 
 El Comité Técnico se integrará por el titular de la unidad administrativa que corresponda de la Secretaría de Gobierno, el Director de Notarías y tres representantes del Colegio Estatal de Notarios o sus respectivos suplentes, con facultades para la valoración, aceptación o rechazo de los documentos que conforme al reglamento de la presente Ley sean remitidos para determinar la obtención de puntos para lograr la certificación notarial; de igual manera, ante el incumplimiento de la certificación deberá solicitar el inicio de procedimiento de responsabilidad notarial.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 154.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 La certificación notarial tendrá por objeto:
 
@@ -2273,9 +2273,9 @@ I. Mantener al notario público en permanente actualización, garantizando a la 
 
 II. Estimular la vida académica y profesional, y formar una cultura gremial entre los notarios.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### Artículo 155.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 Los notarios del Estado obtendrán la certificación notarial en cuanto a su actualización, a través de las siguientes opciones:
 

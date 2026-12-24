@@ -265,9 +265,9 @@ Las contribuciones y los aprovechamientos se regirán por este Código y, suplet
 
 Sólo podrá afectarse un ingreso fiscal a un fin especial, cuando así lo dispongan expresamente este Código y las demás leyes aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 27.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 El cobro de las contribuciones, productos o aprovechamientos se realizará en días y horas hábiles en los lugares que la autoridad fiscal designe para estos fines.
 
@@ -459,9 +459,9 @@ La falta de pago de un crédito fiscal en la fecha o dentro del plazo establecid
 
 Las contribuciones o aprovechamientos cuyo pago se haya omitido y que las autoridades fiscales determinen como consecuencia del ejercicio de sus facultades de comprobación, así como de los demás créditos fiscales, deberán pagarse o garantizarse, junto con sus accesorios, dentro de los quince días siguientes a aquél en que haya surtido efectos su notificación.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Los adeudos por contribuciones o accesorios podrán pagarse a plazos, en una sola exhibición o en parcialidades, previa autorización del Tesorero, a solicitud por escrito de los obligados. El plazo que al efecto se autorice no podrá ser mayor de doce meses.
 
@@ -961,9 +961,9 @@ I. Aquellos que, de conformidad con otras leyes, tengan obligación de guardar r
 
 II. Los que participen en tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 82.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 No se impondrán multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones de esa naturaleza o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito por hechos ajenos a la voluntad del infractor, circunstancia que éste deberá probar a satisfacción de la autoridad fiscal.
 
@@ -1447,9 +1447,9 @@ Para efectos de este impuesto, en los predios objeto de fraccionamiento, el nuev
 
 El Impuesto Predial se causará anualmente y se liquidará y pagará conforme a la tasa que sobre la base gravable autorice el Congreso en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 118.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 El pago del Impuesto Predial será semestral y se realizará dentro de los meses de enero y julio de cada año, en los lugares y medios de pago oficiales que establezca la autoridad fiscal.
 
@@ -1457,9 +1457,9 @@ El pago del Impuesto Predial será semestral y se realizará dentro de los meses
 
 Los sujetos de este impuesto que opten por el pago anual podrán efectuarlo entre los meses de enero y marzo, en una sola exhibición y, en este caso, obtendrán un descuento del veinte por ciento en el mes de enero, del diez por ciento en el mes de febrero y del cinco por ciento en el mes de marzo, incluidos quienes paguen la cuota mínima. Este plazo podrá prorrogarse hasta el día último del mes de marzo, por acuerdo del Cabildo, el que se comunicará al Congreso.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Están exentos del pago del Impuesto Predial, los bienes del dominio público de la Federación, del Estado y de los Municipios, salvo que tales bienes, total o parcialmente sean utilizados por entidades paraestatales, empresas productivas del estado o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
@@ -1467,9 +1467,9 @@ Están exentos del pago del Impuesto Predial, los bienes del dominio público de
 
 Cuando la Tesorería advierta que un inmueble ha salido del dominio público de la Federación, del Estado o de los Municipios, ordenará el cobro de los impuestos cuyo pago se hubiese omitido, incluidos los recargos, multas y accesorios que procedan.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 121.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 Los contribuyentes del impuesto predial que sean pensionados o jubilados y, en caso de fallecimiento de éstos, la viuda o concubina legalmente reconocida, tendrán derecho a un descuento el cual se establecerá de forma expresa en la Ley de Ingresos correspondientes al periodo fiscal aplicable.
 
@@ -1481,9 +1481,9 @@ El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento
 
 A este descuento no se podrá adicionar el previsto en el artículo 118 de este Código.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 122.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 El impuesto anual a pagar no podrá ser menor a cuatro salarios mínimos, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1575,9 +1575,9 @@ XV. La división de la copropiedad y la disolución de la sociedad conyugal, por
 
 Son sujetos de este impuesto, las personas físicas o morales que adquieran inmuebles ubicados dentro del territorio del Municipio, por alguna de las formas señaladas en el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O, 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 133.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O, 31 DE DICIEMBRE DE 2015*
 
 Será base gravable del Impuesto Sobre Traslación de Dominio de Bienes Inmuebles el valor que resulte más alto entre el valor de operación, el valor catastral y el catastral provisional, con base en las Tablas de Valores publicadas en la Gaceta Oficial, órgano del Gobierno del Estado, en términos de la Ley de Catastro del Estado de Veracruz de Ignacio de la Llave.
 
@@ -1601,9 +1601,9 @@ Cuando se trate de adquisición por causa de muerte, el valor del inmueble que s
 
 Cuando se adquiera sólo una porción del inmueble o el usufructo o la nuda propiedad, la base gravable que se considerará para el cálculo del impuesto, será el valor del inmueble en su totalidad que resulte más alto de los mencionados en el primer párrafo, al impuesto determinado se le aplicará la proporción correspondiente a la parte que fue adquirida y el resultado será el monto del impuesto a pagar.
 
-*REFORMADO; G.O, 20 DE DICIEMBRE DE 2006*
-
 ###### Artículo 134.
+
+*REFORMADO; G.O, 20 DE DICIEMBRE DE 2006*
 
 Para determinar la base del impuesto los contribuyentes o los fedatarios, ante quienes se hagan constar los actos objeto del mismo, deberán contar con el certificado de valor catastral o catastral provisional, actualizado a la fecha en que se hubiere realizado el acto generador del impuesto con base a las tablas de valores publicadas en la Gaceta Oficial órgano del gobierno del estado. En términos de la Ley número 42 de Catastro del Estado de Veracruz de Ignacio de la Llave.
 
@@ -1647,9 +1647,9 @@ Si en la declaración se oculta superficie de terreno o de las construcciones co
 
 El pago de este impuesto se realizará dentro de los treinta días siguientes a la fecha en que sean firmadas las escrituras públicas correspondientes o, cuando se trate de resoluciones administrativas o judiciales o de documentos otorgados fuera del Estado, dentro de los treinta días siguientes a la fecha en que causen ejecutoria o sean autorizados.
 
-*REFORMADO, PRIMER PÁRRAFO: G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 141.
+
+*REFORMADO, PRIMER PÁRRAFO: G.O. 31 DE DICIEMBRE DE 2015*
 
 No se causará este impuesto en las adquisiciones de bienes inmuebles adquiridos por parte de la Federación, de los Estados y de los Municipios, salvo que tales bienes sean utilizados, total o parcialmente, por entidades paraestatales, empresas productivas del Estado, o por particulares bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
@@ -1877,9 +1877,9 @@ Son sujetos de este impuesto las personas físicas o morales, ya sean propietari
 
 Este impuesto se causará mensualmente por cada establecimiento en que se celebren juegos permitidos.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 164.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 El impuesto señalado en el presente capítulo se causará y pagará conforme a las tarifas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -1921,9 +1921,9 @@ Son sujetos de esta contribución, quienes realicen los pagos a que se refiere e
 
 Es base de esta contribución el importe de los pagos por concepto de los impuestos, derechos y productos municipales.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 172.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Esta contribución se causará y pagará, aplicando a la base que corresponda y se establecerán en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -1941,15 +1941,15 @@ Es objeto de este impuesto la percepción de ingresos que obtengan los fracciona
 
 Son sujetos de este impuesto las personas físicas o morales que obtengan ingresos de acuerdo a lo establecido en el artículo anterior, siempre que el fraccionamiento se realice o surta sus efectos dentro del territorio del Municipio.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 176.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Será base gravable de este Impuesto el valor que resulte más alto entre el de operación, el valor catastral o catastral provisional y el del avalúo comercial.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 177.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Este impuesto se causará, liquidará y pagará aplicando a la base gravable determinada la tasa de dos punto cinco al millar.
 
@@ -2141,9 +2141,9 @@ IV. Por la colocación de anuncios comerciales en el interior o exterior de veh�
 
 #### CAPÍTULO III · DE LOS DERECHOS POR OBRAS MATERIALES
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 206.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Son objeto de este derecho los servicios que el Ayuntamiento preste, a solicitud o en rebeldía del usuario, por los conceptos siguientes:
 
@@ -2217,9 +2217,9 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 212.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Los derechos por obras materiales se describirán, causarán y pagarán, en salarios mínimos, conforme a las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -2327,9 +2327,9 @@ VI. Por uso de frigoríficos, después de transcurridas veinticuatro horas del i
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas o fosas.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 230.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Son sujetos de estos derechos las personas físicas o morales que soliciten la prestación de los servicios que señala el artículo anterior, quienes pagarán, en salarios mínimos, las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -2371,9 +2371,9 @@ II. Tratándose de establecimientos comerciales, industriales o prestadores de s
 
 III. Tratándose de empresas de espectáculos públicos, el pago se hará conforme a lo dispuesto por el artículo 149, fracción II, inciso h), de este Código.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 235.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Los derechos a que este Capítulo se refiere se causarán y pagarán de acuerdo a la periodicidad establecida en el artículo 234 del presente Código y de acuerdo a las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -2419,9 +2419,9 @@ En el caso de que no sea posible determinar el volumen de material extraído, es
 
 #### CAPÍTULO XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 242.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Son objeto de estos derechos los servicios prestados por la tesorería los que se describirán, causarán y pagarán de conformidad con lo establecido en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -2431,9 +2431,9 @@ Son sujetos de estos derechos las personas físicas o morales que soliciten los 
 
 #### CAPÍTULO XII · DE LOS DERECHOS POR LOS SERVICIOS DEL REGISTRO CIVIL
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 244.
+
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Son objeto de estos derechos los servicios de inscripción de actos del estado civil, la expedición de copias certificadas de las actas respectivas, las constancias diversas referentes al estado civil de las personas, así como los servicios extraordinarios de celebración de matrimonios a domicilio y los demás que señale la legislación en la materia.
 
@@ -2441,9 +2441,9 @@ Son objeto de estos derechos los servicios de inscripción de actos del estado c
 
 Son sujetos de estos derechos las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 246.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE DICIEMBRE DE 2015*
 
 Los derechos a que se refiere este Capítulo se causarán y pagarán, en salarios mínimos, de acuerdo a las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
@@ -2467,19 +2467,19 @@ Es objeto de estos derechos la ocupación de inmuebles del dominio público del 
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 
-*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 248.
 
-Los derechos por la ocupación de espacios, se describirán, calcularán y pagarán de conformidad con las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
+*REFORMADO, G.O. 31 DE DICIEMBRE DE 2015*
 
-*ADICIONADO, G.O. 31 DE DICIEMBRE DE 2015*
+Los derechos por la ocupación de espacios, se describirán, calcularán y pagarán de conformidad con las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
 #### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
 
 *ADICIONADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 ###### Artículo 248 bis.
+
+*ADICIONADO, G.O. 31 DE DICIEMBRE DE 2015*
 
 Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en salarios mínimos, los siguientes derechos:
 

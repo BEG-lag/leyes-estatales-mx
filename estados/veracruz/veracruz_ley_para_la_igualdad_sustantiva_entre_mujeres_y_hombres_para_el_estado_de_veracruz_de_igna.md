@@ -19,9 +19,9 @@ congress_last_reform: '2026-09-30'
 
 #### CAPÍTULO PRIMERO · Disposiciones Preliminares
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La presente Ley es de orden público e interés social y de observancia general en todo el territorio del Estado de Veracruz de Ignacio de la Llave. Tiene por objeto regular y garantizar el derecho a la igualdad sustantiva de oportunidades entre mujeres y hombres, promover el empoderamiento de las mujeres y proponer los lineamientos y mecanismos institucionales para eliminar la discriminación de la mujer, cualquiera que sea su circunstancia o condición, tanto en el ámbito público como en el privado.
 
@@ -29,15 +29,15 @@ La presente Ley es de orden público e interés social y de observancia general 
 
 El logro de la igualdad de oportunidades entre mujeres y hombres deberá hacerse a través de la ejecución de políticas públicas que contengan acciones afirmativas a favor de las mujeres, y con el establecimiento de mecanismos interinstitucionales que definan las facultades y obligaciones de las autoridades competentes en el Estado en el cumplimiento de esta Ley.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 3.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Los principios rectores de la presente ley son: la igualdad sustantiva entre mujeres y hombres, la equidad de género, la no discriminación por razón de sexo o género y los contenidos en la Constitución Política de los Estados Unidos Mexicanos, en los tratados e instrumentos internacionales suscritos por México, en las leyes generales aplicables y en la Constitución Política del Estado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 4.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio veracruzano, que, por su sexo o género, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o discapacidad, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad sustantiva que esta Ley tutela.
 
@@ -97,15 +97,15 @@ X. Transversalidad: La herramienta metodológica que permite incorporar la persp
 
 Del Principio de Igualdad y de No Discriminación por Sexo o Género
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La igualdad sustantiva entre mujeres y hombres implica la eliminación de toda forma de discriminación, directa o indirecta, que se genere por pertenecer a cualquier sexo o por estereotipos de género.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La discriminación de sexo o por estereotipo de género se define como toda distinción, exclusión o restricción que tenga por objeto o resultado menoscabar o anular el reconocimiento, goce o ejercicio de los derechos fundamentales reconocidos por el Estado Mexicano.
 
@@ -125,9 +125,9 @@ El Ejecutivo del Estado y los Ayuntamientos ejercerán sus atribuciones en mater
 
 El Ejecutivo del Estado y los Ayuntamientos establecerán las bases de coordinación para la integración y funcionamiento del Sistema Estatal.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 11.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Para efectos de la coordinación interinstitucional, el Gobierno del Estado, a través del Instituto Veracruzano de las Mujeres, podrá suscribir convenios con la finalidad de:
 
@@ -197,9 +197,9 @@ X. Atender al principio de paridad de género, en igualdad de condiciones, en lo
 
 De los Poderes del Estado
 
-*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
 
 Los Poderes Ejecutivo, Legislativo y Judicial deberán garantizar, en el ámbito de su competencia, el principio de igualdad entre mujeres y hombres en sus acciones y políticas públicas, de acuerdo a lo siguiente:
 
@@ -275,9 +275,9 @@ k) Implementar un sistema de tribunales móviles y asistencia jurídica gratuita
 
 IV. Las demás atribuciones que esta Ley y otros ordenamientos aplicables le confieran.
 
-*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 14 Bis.
+
+*ADICIONADO, G.O. 10 DE SEPTIEMBRE DE 2020*
 
 Corresponde al Instituto Veracruzano de las Mujeres:
 
@@ -341,9 +341,9 @@ De las Políticas en Materia de Igualdad Sustantiva entre Mujeres y Hombres
 
 Las políticas de igualdad que desarrollen la Administración Pública Estatal y Municipal y los órganos autónomos en el Estado, deberán establecer las acciones conducentes a lograr la igualdad sustantiva en los ámbitos económico, político, social y cultural.
 
-*REFORMADO, PRIMERO PÁRRAFO; G.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 17.
+
+*REFORMADO, PRIMERO PÁRRAFO; G.O. 10 DE SEPTIEMBRE DE 2020*
 
 Las políticas de igualdad que se desarrollen en todos los organismos públicos deberán considerar los siguientes lineamientos:
 
@@ -379,21 +379,21 @@ IX. Promover la eliminación de estereotipos establecidos en función del sexo.
 
 #### CAPÍTULO SEGUNDO · Del Sistema, el Programa y la Observancia
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El Sistema Estatal será el responsable de diseñar las políticas públicas en materia de igualdad sustantiva entre mujeres y hombres.
 
-*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
 
 El Sistema deberá elaborar el Programa, cuyo cumplimiento será obligatorio para todos los poderes y organismos públicos, incluidos los autónomos.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La Comisión Estatal de Derechos Humanos será la encargada de la observancia en el seguimiento, evaluación y monitoreo de las políticas estatales en materia de igualdad sustantiva entre mujeres y hombres.
 
@@ -407,9 +407,9 @@ En el diseño, elaboración, aplicación, evaluación y seguimiento de los instr
 
 Del Sistema Estatal para la Igualdad Sustantiva entre Mujeres y Hombres
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El Sistema es el conjunto orgánico y articulado de estructuras, relaciones funcionales, métodos y procedimientos que establecen los entes públicos del Estado entre sí, con las organizaciones de la sociedad civil, las instituciones académicas y de investigación, con el resto de las entidades federativas y con los municipios del Estado, a fin de efectuar acciones coordinadas, para garantizar la igualdad sustantiva entre mujeres y hombres.
 
@@ -473,9 +473,9 @@ XVI. Dos personas representantes del ámbito académico, con participación dest
 
 La Secretaria Técnica, cuando los temas a discusión lo ameriten, podrá invitar a autoridades y representantes de diversos sectores, a participar, con voz pero sin voto, en las sesiones del Sistema.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE SEPTIEMBRE 2020*
-
 ###### Artículo 24.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE SEPTIEMBRE 2020*
 
 El Sistema sesionará de manera ordinaria, al menos una vez cada tres meses, y podrá celebrar las reuniones extraordinarias que considere convenientes para dar cumplimiento a la presente Ley.
 
@@ -543,9 +543,9 @@ XII. Impulsar la participación de la sociedad civil en la promoción de la igua
 
 XIII. Las demás que se requieran para el cumplimiento de los objetivos de la presente Ley.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Los Ayuntamientos deberán integrar, dentro de los primeros treinta días en que inicien sus funciones, los Sistemas Municipales para la Igualdad sustantiva entre Mujeres y Hombres, mismos que se articularán con el Sistema Estatal, para el cumplimiento y logro de los objetivos de esta Ley.
 
@@ -585,9 +585,9 @@ De los Objetivos y Acciones en los Diferentes Ámbitos de las Políticas Estatal
 
 #### CAPÍTULO PRIMERO · De los Objetivos y Acciones en la Materia
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Las dependencias y entidades de la Administración Pública Estatal y Municipal, los poderes Legislativo y Judicial, los organismos autónomos y aquellos que sean de interés público, en el ámbito de sus respectivas competencias, están obligados a garantizar el derecho a la igualdad sustantiva entre mujeres y hombres; al efecto, promoverán:
 
@@ -617,9 +617,9 @@ El Instituto Veracruzano de las Mujeres, elaborará el Proyecto de Reglamento pa
 
 De la Igualdad sustantiva entre Mujeres y Hombres en el Ámbito Educativo
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Para lograr la igualdad sustantiva entre mujeres y hombres, el sistema educativo estatal deberá:
 
@@ -653,9 +653,9 @@ VIII. Fortalecer los mecanismos de apoyo para garantizar a las niñas y adolesce
 
 De la Igualdad sustantiva entre Mujeres y Hombres en el Ámbito Económico y Laboral
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Las políticas estatales tienen por objeto el fortalecimiento de la igualdad sustantiva en materia de:
 
@@ -743,9 +743,9 @@ VI. Fomentar la paridad de género en los procesos de selección, contratación 
 
 De la Igualdad Sustantiva entre Mujeres y Hombres en el Acceso y Pleno Disfrute de los Derechos Sociales
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 37.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Para lograr la igualdad sustantiva en el acceso a los derechos sociales y el pleno disfrute de éstos, son objetivos de las políticas estatales:
 
@@ -799,9 +799,9 @@ X. Fortalecer el apoyo institucional para garantizar el acceso de las mujeres in
 
 De la Igualdad Sustantiva entre Mujeres y Hombres en el Ámbito Civil
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Para lograr la igualdad sustantiva de mujeres y hombres en el ámbito civil, las autoridades garantizarán el logro de los siguientes objetivos:
 
@@ -837,21 +837,21 @@ IV. Promover la utilización de un lenguaje con perspectiva de igualdad entre g�
 
 De la Igualdad sustantiva entre Mujeres y Hombres en el Derecho a la Información y la Participación Social
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 41.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 El Ejecutivo del Estado y los Ayuntamientos, por conducto del Sistema y órganos afines a nivel municipal, promoverán la participación de la sociedad en la planeación, diseño, formulación, ejecución y evaluación de los programas e instrumentos de las políticas estatales de igualdad sustantiva.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Los convenios que en materia de igualdad sustantiva celebren el Ejecutivo del Estado y sus dependencias, así como los Ayuntamientos, con los sectores público, social y privado, podrán versar sobre todos los aspectos considerados en los instrumentos de política en materia de igualdad, así como coadyuvar en labores de vigilancia y demás acciones operativas previstas en esta Ley.
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 43.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 Toda persona tiene derecho a que las autoridades y servidores públicos competentes, previo cumplimiento de los requisitos que la ley de la materia establezca, pongan a su disposición la información que les solicite sobre políticas, instrumentos y normas relativas a la igualdad sustantiva entre mujeres y hombres.
 
@@ -867,9 +867,9 @@ De la Observancia y Responsabilidades en Materia de Igualdad sustantiva
 
 De la Observancia en Materia de Igualdad Sustantiva entre Mujeres y Hombres
 
-*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 30 DE SEPTIEMBRE DE 2026*
 
 La observancia de las políticas en materia de igualdad sustantiva entre mujeres y hombres, que está a cargo de la Comisión Estatal de Derechos Humanos, tiene por objeto la construcción de un sistema de información que permita conocer la situación que guarda la igualdad entre mujeres y hombres, y el efecto de las políticas públicas aplicadas en esta materia.
 
@@ -899,9 +899,9 @@ De acuerdo con lo establecido en su Ley, la Comisión Estatal de Derechos Humano
 
 #### CAPÍTULO SEGUNDO · De las Responsabilidades
 
-*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 47.
+
+*REFORMADO, G.O. 10 DE SEPTIEMBRE DE 2020*
 
 La violación a las disposiciones de esta Ley será sancionada de conformidad a lo dispuesto por la Ley de Responsabilidades Administrativas para el Estado de Veracruz de Ignacio de la Llave, o en su caso, por las leyes aplicables que regulen esta materia. Lo anterior, sin perjuicio de las penas que resulten, por la comisión de algún delito previsto en el Código Penal para el Estado.
 

@@ -17,9 +17,9 @@ congress_last_reform: '2019-08-01'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 21 DE ENERO DE 2016*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2016*
 
 La presente Ley es de orden público e interés social y tiene por objeto, fomentar la creación de las micro, pequeñas y medianas empresas, así como impulsar la creación de incubadoras de negocios en los centros de educación media superior y superior, que faciliten el establecimiento de empresas formales y competitivas, y brindar el apoyo para su viabilidad, productividad, competitividad y sustentabilidad, a través de una política que establezca, programas, acciones y objetivos.
 
@@ -229,9 +229,9 @@ h) Estudios de mercado en los cuales se refleje las potencialidades empresariale
 
 i) Listado de convenios con instituciones académicas, con proveedores y con cadenas comerciales por región.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2016*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2016*
 
 La Secretaría deberá promover la participación de los Ayuntamientos, así como de los sectores público, social y privado, a través de convenios o cualquier otro instrumento legal para:
 
@@ -297,9 +297,9 @@ V. Los criterios, mecanismos y procedimientos para dar seguimiento, a la evoluci
 
 Con el objeto de lograr la coordinación efectiva de los programas de fomento a las MIPYMES y lograr una mayor efectividad en la aplicación de los recursos, todos los convenios serán firmados por el titular del Poder Ejecutivo de manera directa con los municipios y los Sectores.
 
-*REFORMADO, P.O. 21 DE ENERO DE 2016*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 21 DE ENERO DE 2016*
 
 Para la ejecución de la política para el desarrollo de la competitividad de las MIPYMES, se deberán considerar los siguientes programas:
 

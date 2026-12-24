@@ -241,9 +241,9 @@ X. Registrar las infracciones señaladas en el artículo 52 de esta Ley, precisa
 
 XI. Informar a la autoridad encargada de la expedición de las licencias de conducir, al menos una vez al mes, de aquellas infracciones de vialidad o tránsito cometidas en contravención a esta Ley.
 
-*REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 9º.
+
+*REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
 
 La Secretaría de Seguridad y Protección Ciudadana, así como las autoridades de seguridad pública de los municipios, en el ámbito de su competencia, coadyuvarán con las autoridades estatales y municipales en vigilar el cumplimiento de esta Ley
 
@@ -373,9 +373,9 @@ Una vez reunidos los requisitos, las autoridades competentes tendrán un plazo d
 
 Tratándose de licencias temporales, el solicitante deberá cubrir los requisitos señalados en las fracciones I, II, IV y VII de este artículo, especificando la fecha y duración del evento o espectáculo a realizar; en los casos de licencia de degustación, el solicitante deberá cubrir los requisitos señalados en las fracciones I y II de este artículo.
 
-*REFORMADO, P.O. 08 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO, P.O. 08 DE JUNIO DE 2022*
 
 Presentada la solicitud y documentos señalados en el artículo anterior, la autoridad estatal o municipal, según sea el caso, dentro del término de treinta días hábiles, llevará a cabo una visita al establecimiento para verificar los datos proporcionados, notificándole con por lo menos cuarenta y ocho horas de anticipación al solicitante, para que se encuentre presente durante la verificación y firme de conformidad el acta respectiva. Las visitas de verificación deberán cumplir el procedimiento que establece el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -635,9 +635,9 @@ V. El inspector comunicará al interesado, haciéndolo constar en el acta, que e
 
 VI. Uno de los tantos legibles del acta se entregará al interesado; otro quedará en poder de la autoridad calificadora; y el original se remitirá a la Secretaría General de Gobierno, o al ayuntamiento, en su caso.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2022*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 26 DE MAYO DE 2022*
 
 Transcurrido el plazo a que hace referencia la fracción V del artículo anterior, la autoridad estatal, o municipal, según sea el caso, calificará el acto dentro del término de diez días hábiles, considerando la gravedad de la infracción, si la hubiese, las circunstancias que hubieran concurrido, si existe reincidencia, así como las pruebas y alegatos del interesado, en su caso, y dictará la resolución que proceda, debidamente fundada y motivada, notificándola al interesado para los efectos procedentes, en los términos previstos en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -667,9 +667,9 @@ Los ayuntamientos podrán convenir con asociaciones legalmente constituidas a fi
 
 #### CAPÍTULO XII · De las Prohibiciones
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2023*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2023*
 
 Se prohíbe estrictamente la entrada a niñas, niños y adolescentes a, bares, cervecerías, centros nocturnos, cabarets y pulquerías, debiendo el propietario o encargado, colocar un aviso en la parte más visible del interior y exterior del establecimiento, que señale esta prohibición. Se exceptúan los eventos en que no se vendan, consuman o suministren bebidas con contenido alcohólico.
 
@@ -699,9 +699,9 @@ En caso de incumplimiento a esta disposición, el trámite se cancelará y el so
 
 A los titulares y dependientes de los establecimientos a que se refiere la fracción IV del artículo 10 de esta Ley, además de las obligaciones que les impone la misma, les está prohibido suministrar o permitir el consumo de bebidas alcohólicas dentro de sus instalaciones, debiendo tener en lugares visibles del establecimiento, avisos que hagan saber al público de dicha prohibición, y en los que se advierta que quien consuma bebidas alcohólicas dentro del mismo, se hará acreedor a las sanciones que establecen esta Ley y las disposiciones relativas. Tendrán, además, avisos visibles al público, informando de las sanciones que se pueden aplicar a las personas que consuman bebidas alcohólicas en la vía pública.
 
-*REFORMADO, P.O. 04 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO, P.O. 04 DE SEPTIEMBRE DE 2024*
 
 Queda prohibido a los propietarios, o titulares de licencia, dependientes o encargados de los establecimientos a que se refiere el artículo 10 de esta Ley, vender o suministrar bebidas alcohólicas a personas en evidente estado de ebriedad, o que muestren signos claros y externos de dependencia alcohólica, o que estén bajo el efecto evidente de psicotrópicos, así como prestar los servicios en estado de ebriedad o con aliento alcohólico, o consumiendo bebidas alcohólicas o bajo el influjo de drogas, enervantes o cualquier otro psicotrópico.
 
@@ -735,41 +735,41 @@ X. Comercializar bebidas alcohólicas que contengan una proporción mayor al 55%
 
 Las infracciones a la presente Ley serán sancionadas por la autoridad estatal o municipal que hubiese conocido de ellas, con independencia de las que correspondan al orden penal.
 
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 Toda persona que consuma bebidas alcohólicas en la vía pública, dentro de vehículos automotores, o en establecimientos en los cuales la ley prohíbe su consumo, será sancionada con multa de veinte a doscientas veces el valor diario de la unidad de medida y actualización vigente en la fecha en que hubiese cometido la infracción. Tratándose de jornaleros o personas que perciban el salario mínimo como única fuente de ingresos, se estará a lo dispuesto por el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 Cuando el titular de la licencia o encargado del establecimiento, impida o dificulte la entrada de las autoridades encargadas de la aplicación de esta Ley, al interior de los establecimientos a que hace referencia el artículo 10 de este Ordenamiento, se aplicará multa de cien a cuatrocientas veces el valor diario de la unidad de medida y actualización vigente; y será puesto a disposición del Ministerio Público, solicitando desde luego su intervención, y sin perjuicio de las sanciones administrativas que le correspondan de acuerdo a lo establecido en esta Ley.
 
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 53.
 
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
+
 Cuando se compruebe que los titulares de las licencias o sus encargados, permiten el ejercicio de la prostitución en el establecimiento, además de la cancelación de la licencia, se les impondrá una multa de cien a cuatrocientas veces el valor diario de la unidad de medida y actualización vigente, independientemente de las penas que les imponga la autoridad judicial.
+
+###### ARTÍCULO 54.
 
 *REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 *REFORMADO, P.O. 27 DE FEBRERO DE 2023*
 
-###### ARTÍCULO 54.
-
 En caso de que la autoridad encuentre a niñas, niños y adolescentes dentro de los establecimientos en los que se les prohíba la entrada, a los titulares de la licencia se les impondrá una multa de cuatrocientas a ochocientas veces el valor diario de la unidad de medida y actualización vigente, independientemente de las penas que les imponga la autoridad judicial. Cuando se compruebe que los titulares de las licencias, o sus empleados o encargados venden, suministran o permiten el consumo de bebidas alcohólicas a niñas, niños y adolescentes, además de la cancelación de la licencia, se les impondrá una multa de quinientas a mil veces el valor diario de la unidad de medida y actualización vigente, y se dará aviso a la autoridad investigadora, a efecto de denunciar los delitos que resulten.
-
-*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
 
 ###### ARTÍCULO 55.
 
+*REFORMADO P.O. 02 DE OCTUBRE DE 2018*
+
 Toda persona que venda, distribuya o suministre bebidas alcohólicas sin licencia; o bebidas alcohólicas adulteradas, alteradas, contaminadas, o falsificadas, se le impondrá una multa de seiscientas a mil doscientas veces el valor diario de la unidad de medida y actualización vigente, sin perjuicio de las sanciones penales que correspondan.
 
-*REFORMADO, P.O. 04 DE SEPTIEMBRE DE 2024*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO, P.O. 04 DE SEPTIEMBRE DE 2024*
 
 El servidor público que reciba, exija o solicite compensaciones, gratificaciones, prebendas o emolumentos por expedir licencias, o por agilizar los trámites para la expedición de las mismas; el que omita la celebración de la visita de verificación o de inspección, la simule, o declare datos falsos que favorezcan al interesado en el acta de inspección, será suspendido temporalmente del puesto que desempeñe; y sancionado en los términos previstos por la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 

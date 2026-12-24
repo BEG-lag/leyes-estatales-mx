@@ -49,21 +49,21 @@ III.- PUENTES:
 
 Son todas aquellas construcciones de seis metros o más de claro, que sirven para salvar algún obstáculo o falla geográfica y den continuidad a un camino o carretera, o bien que su empleo sea necesario para la fluidez del tráfico y se clasifican según las categorías de los caminos en que se encuentren.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 2° BIS.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
 
 En la construcción de nuevas carreteras y autopistas, así como en ampliaciones de las ya existentes, se deberán prever pasos de fauna, y se deberán colocar reductores de velocidad en los puntos críticos.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 2° TER.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
 
 Cuando una vía de jurisdicción federal, o estatal corte un asentamiento humano urbano a nivel, y no existan libramientos, deberá considerarse la construcción de pasos peatonales seguros a nivel, para garantizar la permeabilidad entre las zonas urbanas.
 
-*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
-
 ###### ARTÍCULO 2° QUÁTER.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2024*
 
 Las vías interurbanas adentradas en zonas urbanas deberán considerar según su uso, el espacio adecuado para las personas que se trasladan a pie y en bicicleta, así como en su caso, espacio para circulación, ascenso y descenso del transporte público.
 
@@ -227,9 +227,9 @@ Dicha circunstancia sin que medie para lo anterior obligación por parte de la J
 
 El otorgamiento de un permiso no libera o exime al particular al cumplimiento de los requisitos o licencias que establezcan otras disposiciones legales.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2018*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2018*
 
 Los permisos que se otorguen, la Junta Estatal de Caminos estará obligada a preferir, en igualdad de circunstancias, a los potosinos; tratándose de sociedades mercantiles extranjeras será indispensable que estén constituidas conforme a las leyes mexicanas; dichos permisos no serán transferibles.
 
@@ -275,9 +275,9 @@ VII.- Cuando por utilidad pública se haga exigible la revocación.
 
 Los conceptos de pagos se fijarán por la Junta Estatal de Caminos con criterios de cuantía que no tiendan de ninguna manera a la desproporción ni al pago de derecho injustos sino que los mismos habrán de determinarse con el criterio menos lesivo para los particulares que hagan uso de las áreas del derecho de vía que se refiere esta ley.
 
-*REFORMADO, P.O. 11 DE JULIO DE 2018*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2018*
 
 Los cobros que por utilización de las áreas pertenecientes al Derecho de Vía a que se refiere esta Ley, se realizarán ante la Secretaría de Finanzas de Gobierno del Estado, previo recibo extendido al efecto por la Junta Estatal de Caminos.
 
@@ -323,15 +323,15 @@ Si el visitado no se encontrare en la primera búsqueda, se le dejará citatorio
 
 #### CAPITULO UNICO
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2017*
 
 A quienes sin permiso previamente otorgado obstruya o invada de cualquier manera el Derecho de Vía, se aplicará una sanción de una a cincuenta unidades de medida y actualización vigente, sin perjuicio de la obligación del particular a remover la instalación u objeto mueble del área invadida; o regularizar su situación solicitando el permiso correspondiente.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2017*
 
 A quien sin permiso previamente otorgado invada el Derecho de Vía mediante la ejecución de obras de carácter permanente dentro de éste, se le aplicará una sanción de una hasta trescientas unidades de medida y actualización vigente, lo anterior sin menoscabo de la obligación del particular a regularizar su situación o demoler a su costa la obra ejecutada.
 
@@ -341,9 +341,9 @@ A quien sin permiso previamente otorgado invada el Derecho de Vía mediante la e
 
 Cuando se invada el derecho de vía con objetos muebles éstos se encuentren abandonados, la Junta Estatal de Caminos considerará la peligrosidad que representen, pudiendo retirarlos procediendo, al aseguramiento previo inventario que al efecto se realice señalando el lugar donde será depositados.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2017*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 13 DE ABRIL DE 2017*
 
 A las personas que incurran en la omisión a que se refiere el artículo cuarto transitorio de esta Ley, se les impondrá una multa consistente de una a cincuenta unidades de medida y actualización vigente tomando en consideración el área que ocupen y la actividad que desempeñen.
 
@@ -369,9 +369,9 @@ Deberá contener asimismo, la expresión sencilla de los agravios que a su juici
 
 Recibido el recurso el Ejecutivo Estatal, radicará el expediente y se cerciorará de que se hayan satisfecho los requisitos establecidos en el artículo anterior, en caso contrario prevendrá el recurrente par que subsane la omisión de que se trate, lo que debe hacer en un término de cinco días hábiles, contados a partir de la notificación del acuerdo respectivo.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 45.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2023*
 
 Subsanada la omisión y, en su caso, previa calificación y desahogo de las probanzas aprobadas, dentro de los diez días hábiles siguientes al de radicación resolverá en definitiva lo conducente, confirmando, modificando o revocando el acuerdo o resolución recurrida; la resolución que se pronuncie podrá ser impugnada ante el Tribunal Estatal de Justicia Administrativa.
 

@@ -363,13 +363,13 @@ VII. Rendir, en las sesiones ordinarias del Consejo Estatal, un informe pormenor
 
 VIII. Las demás que se establezcan en la presente Ley y en otros ordenamientos aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
-
 ##### Sección Tercera · Del Centro Estatal de Prevención Social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE MAYO DE 2019*
 
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal es la instancia administrativa de la Comisión Ejecutiva, encargada de diseñar, desarrollar, concentrar, coordinar e instrumentar las políticas, lineamientos, programas y acciones en materia de prevención social de la violencia y la delincuencia en el Estado, y de participación ciudadana, que además de lo previsto en otras disposiciones, tendrá las siguientes atribuciones:
 
@@ -571,9 +571,9 @@ En la definición e implementación del Programa Estatal, se incentivará la par
 
 El Programa Estatal deberá guardar congruencia con el Plan Nacional de Desarrollo y los programas nacionales en materia de seguridad pública y para la prevención social de la violencia y la delincuencia, así como con el Plan Estatal de Desarrollo y el Programa Estatal de Seguridad Pública.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal estimulará la organización y participación de la ciudadanía para asegurar la intervención activa de la comunidad en las diferentes tareas que implica la implementación de las políticas de prevención social de la violencia y la delincuencia, así como reforzar la cultura de la legalidad.
 
@@ -607,17 +607,17 @@ XI. Cualquier otra política pública que se considere necesaria para cumplir co
 
 Las autoridades del Gobierno Estatal y de los gobiernos municipales, en el ámbito de sus respectivas atribuciones, deberán incluir a la prevención social de la violencia y la delincuencia en sus planes y programas de gobierno.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 Para la ejecución del Programa Estatal, el Centro Estatal elaborará un programa de trabajo anual que contenga objetivos específicos, prioridades temáticas y una lista de acciones y de medidas complementarias.
 
 ##### SECCIÓN ÚNICA · De la Evaluación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal evaluará semestralmente las acciones realizadas para ejecutar el Programa Anual y los resultados del año anterior, a fin de contar con un mecanismo de actualización permanente de las políticas, estrategias y líneas de acción referidas a la prevención social de la violencia y la delincuencia.
 
@@ -625,9 +625,9 @@ El resultado de la evaluación se remitirá al Consejo Estatal, quien lo hará p
 
 Para la evaluación de las acciones referidas en los programas, se convocará a los organismos públicos de derechos humanos, instituciones académicas, organizaciones de la sociedad civil, a los comités de participación y a los observatorios ciudadanos. Los resultados de las evaluaciones determinarán la continuidad de los programas.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal deberá coadyuvar con otras instancias gubernamentales o de la sociedad para el desarrollo de las evaluaciones respectivas.
 
@@ -651,9 +651,9 @@ La participación ciudadana y comunitaria tiene por objeto promover, difundir, i
 
 Corresponde a las autoridades estatales y de los municipios, así como al Consejo Estatal, como instancia de coordinación interinstitucional, promover la participación ciudadana y comunitaria.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 La participación ciudadana y comunitaria se hace efectiva a través de la actuación de las personas en las comunidades, en las redes vecinales, las organizaciones para la prevención social de la violencia y la delincuencia, observatorios ciudadanos y comités de participación, en el Centro Estatal o a través de cualquier otro mecanismo local o legal, creado en virtud de sus necesidades.
 
@@ -661,9 +661,9 @@ La participación ciudadana y comunitaria se hace efectiva a través de la actua
 
 Para el cumplimiento de sus objetivos y el desarrollo de sus actividades, las comunidades, las redes vecinales, las organizaciones para la prevención social de la violencia y la delincuencia, los observatorios ciudadanos y los comités de participación podrán suscribir con las autoridades estatales y/o municipales, acuerdos comunitarios, con el propósito de generar compromisos de acción tendientes a mejorar las condiciones de seguridad de sus comunidades.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 La coordinación entre los diferentes mecanismos y espacios de participación ciudadana, será un objetivo fundamental del Centro Estatal.
 
@@ -689,9 +689,9 @@ Los observatorios son órganos interdisciplinarios e intersectoriales, desde don
 
 El funcionamiento y organización de los observatorios será regulado por su propio reglamento.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 La Comisión Ejecutiva, por medio del Centro Estatal, implementará el número de observatorios que estime necesarios para contribuir a transformar, desde la sociedad civil, las condiciones de seguridad, justicia y legalidad en el Estado, a través de una labor de articulación y observación ciudadana.
 
@@ -701,9 +701,9 @@ La Comisión Ejecutiva, deberá proporcionar los recursos económicos para el so
 
 #### CAPÍTULO SÉPTIMO · DE LA CREACIÓN, CONSERVACIÓN Y MEJORAMIENTO DE ESPACIOS PÚBLICOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal se encargará de impulsar la creación, conservación y mejoramiento de espacios públicos con la participación ciudadana.
 
@@ -749,9 +749,9 @@ Los programas estatales o municipales, en materia de prevención social de la vi
 
 El gobierno del Estado y los municipios asignarán en sus respectivos presupuestos las previsiones necesarias para el diagnóstico, diseño, ejecución y evaluación de programas y acciones de prevención social de la violencia y la delincuencia, derivadas de la presente Ley.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2019*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2019*
 
 El Centro Estatal propondrá a la Comisión Ejecutiva, el desarrollo de mecanismos de financiamiento público para proyectos de la sociedad civil, de los municipios, de los observatorios ciudadanos, comités de participación o todos aquellos que tengan incidencia directa en temas prioritarios de prevención social de la violencia y la delincuencia, con base en los lineamientos que emita para tales efectos el Consejo Estatal, asegurando la coordinación de acciones con otras instancias, para evitar la duplicidad en el ejercicio de los recursos.
 

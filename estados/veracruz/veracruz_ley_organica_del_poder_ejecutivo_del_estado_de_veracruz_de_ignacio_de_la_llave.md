@@ -19,15 +19,15 @@ congress_last_reform: '2026-05-15'
 
 #### CAPÍTULO ÚNICO · Disposiciones generales
 
-*REFORMADO, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 18 DE MARZO DE 2003*
 
 La presente Ley es de observancia general para la Administración Pública del Estado de Veracruz de Ignacio de la Llave y tiene por objeto establecer las bases de la organización y funcionamiento de las dependencias centralizadas y entidades paraestatales en que se divide.
 
-*REFORMADO, G.O. 19 DE DIC’IEMBRE DE 2017*
-
 ###### Artículo 2.
+
+*REFORMADO, G.O. 19 DE DIC’IEMBRE DE 2017*
 
 Las Secretarías del Despacho, la Contraloría General y la Coordinación General de Comunicación Social, integran la Administración Pública Centralizada.
 
@@ -187,9 +187,9 @@ Las dependencias tendrán igual rango y entre ellas no habrá preeminencia algun
 
 Las atribuciones otorgadas al Gobernador, Secretarios de Despacho y demás Funcionarios y Servidores Públicos subalternos, serán ejercidas en todo el Estado, salvo disposición expresa en contrario.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 10.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 Al frente de cada dependencia habrá un titular que, para el despacho de los asuntos que le competan, se auxiliará con subsecretarios o sus equivalentes, directores generales, directores, subdirectores, jefes y subjefes de departamento, oficina, sección y mesa, y demás prestadores de servicios de apoyo técnico o asesoría, en términos de lo dispuesto por esta ley, cuando así lo señalen sus respectivos reglamentos interiores y lo determinen sus presupuestos.
 
@@ -479,15 +479,15 @@ XLIV. Coordinar y ejecutar programas especiales y acciones de protección y aten
 
 De la Secretaría de Seguridad Pública
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 18 Bis.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 La Secretaría de Seguridad Pública es la dependencia encargada de coordinar, dirigir y vigilar la política estatal en materia de seguridad pública, privada, policía y apoyo vial, tránsito, transporte, prevención y reinserción social, y los centros de internamiento especial para adolescentes, de conformidad con lo dispuesto por las leyes de la materia y demás disposiciones aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE MARZO DE 2021*
-
 ###### Artículo 18 Ter.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE MARZO DE 2021*
 
 Son Atribuciones DE LA PERSONA TITULAR DE LA Secretaría de Seguridad Pública, conforme a la distribución de competencias que establezca su Reglamento Interior, las siguientes:
 
@@ -601,9 +601,9 @@ XXVI. Se deroga
 
 De la Secretaría de Finanzas y Planeación
 
-*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 26 DE AGOSTO DE 2013*
 
 La Secretaría de Finanzas y Planeación es la dependencia responsable de coordinar la administración financiera y tributaria de la Hacienda Pública, de proyectar con la participación de las dependencias y entidades de la administración pública estatal, la planeación, programación, presupuestación y evaluación estratégica de los programas presupuestarios, en el marco del sistema de planeación democrática, y de difundir la información correspondiente, así como de llevar el control administrativo de los recursos humanos y materiales, y el control del ejercicio de los recursos financieros, de conformidad con lo dispuesto por esta Ley y demás disposiciones legales aplicables.
 
@@ -781,15 +781,15 @@ Coadyuvar en el ámbito de su competencia con la Secretaría de Medio Ambiente e
 
 De la Secretaría de Educación
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 21.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 La Secretaría de Educación es la dependencia responsable de coordinar la política educativa del Estado y organizar el Sistema Educativo Estatal en todos sus niveles y modalidades, en los términos que establece la Constitución Política del Estado y las leyes aplicables; así como de desarrollar, supervisar y coordinar los programas educativos, científicos y deportivos, a fin de promover, fomentar y procurar el progreso y el bienestar de la población de la Entidad.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 22.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 Son atribuciones del Secretario de Educación, conforme a la distribución de competencias que establezca su Reglamento Interior, las siguientes:
 
@@ -893,15 +893,15 @@ XXXVII. Proponer y ejecutar las políticas y programas del Estado en materia de 
 
 De la Secretaría de Trabajo, Previsión Social y Productividad
 
-*REFORMADO, G.O. 29 DE JUNIO DE 2005*
-
 ###### Artículo 22 Bis.
+
+*REFORMADO, G.O. 29 DE JUNIO DE 2005*
 
 La Secretaría de Trabajo, Previsión Social y Productividad es la dependencia responsable de conducir y coordinar la política laboral en el estado, y tendrá la competencia que en la materia le otorguen la Constitución Política de los Estados Unidos Mexicanos, la Ley Federal del Trabajo y demás disposiciones aplicables.
 
-*REFORMADO, G.O. 29 DE JUNIO DE 2005*
-
 ###### Artículo 22 Ter.
+
+*REFORMADO, G.O. 29 DE JUNIO DE 2005*
 
 Son atribuciones del secretario de Trabajo, Previsión Social y Productividad, conforme a la distribución de competencias que establezca su Reglamento Interior, las siguientes:
 
@@ -951,15 +951,15 @@ XXI. Impulsar y apoyar el desarrollo social, cultural y recreativo de los trabaj
 
 De la Secretaría de Desarrollo Económico y Portuario
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 La Secretaría de Desarrollo Económico y Portuario es la dependencia responsable de coordinar la política de desarrollo industrial, comercial y portuario de la entidad, así como de vigilar la aplicación y observancia de las disposiciones legales en estas materias.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 Son atribuciones del Secretario de Desarrollo Económico y Portuario, conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -1065,15 +1065,15 @@ XXXVI. Coordinar, supervisar, regular, vigilar y ejecutar las políticas en mate
 
 DE LA SECRETARÍA DE INFRAESTRUCTURA Y OBRAS PÚBLICAS
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 25.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 La Secretaría de Infraestructura y Obras Públicas es la dependencia responsable de coordinar, ejecutar, controlar y evaluar las políticas y programas sectoriales en materia de vías de comunicación de jurisdicción estatal y de ejecutar las obras públicas y los servicios relacionados con ellas de las dependencias y entidades del Poder Ejecutivo del Estado, de conformidad con las leyes aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
-
 ###### Artículo 26.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 26 DE AGOSTO DE 2013*
 
 Son atribuciones del Secretario de Infraestructura y Obras Públicas, conforme a la distribución de competencias que establezca su Reglamento Interior, las siguientes:
 
@@ -1227,15 +1227,15 @@ XXXVIII. Los demás que le atribuyan las leyes, reglamentos, decretos, convenios
 
 De la Secretaría de Desarrollo Social
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 La Secretaría de Desarrollo Social es la dependencia responsable de coordinar la política de desarrollo social para el combate a la pobreza, en particular en materia de asentamientos humanos, ordenamiento del desarrollo territorial regional y urbano y de vivienda, así como, presentar a la SIOP los proyectos y presupuestos de las obras de infraestructura social básica que requiera, para que ésta última sancione y ejecute las mismas; y de normar y coordinar la prestación de servicios de asistencia pública y social, incluyendo el Sistema Estatal de Desarrollo Humano y Familiar, en los términos de la normatividad que lo regule.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE DICIEMBRE DE 2010*
-
 ###### Artículo 28.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE DICIEMBRE DE 2010*
 
 Son atribuciones del Secretario de Desarrollo Social, conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -1371,15 +1371,15 @@ XXX. Coordinar y ejecutar programas especiales para la atención de los sectores
 
 De la Secretaría de Medio Ambiente
 
-*REFORMADO, G.O. 18 DE MAYO DE 2012*
-
 ###### Artículo 28 Bis.
+
+*REFORMADO, G.O. 18 DE MAYO DE 2012*
 
 La Secretaría de Medio Ambiente es la dependencia responsable de coordinar las políticas de preservación y restauración del equilibrio ecológico, forestal, cambio climático y protección del medio ambiente en el Estado.
 
-*ADICIONADO, G.O. 14 DE DICIEMBRE DE 2010*
-
 ###### Artículo 28 Ter.
+
+*ADICIONADO, G.O. 14 DE DICIEMBRE DE 2010*
 
 Son atribuciones del Secretario de Medio Ambiente, conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -1523,15 +1523,15 @@ XLV. Las demás que expresamente señalen esta Ley y demás ordenamientos aplica
 
 De la Secretaría de Desarrollo Agropecuario, Rural y Pesca
 
-*REFORMADO, G.O. 18 DE MAYO DE 2012*
-
 ###### Artículo 29.
+
+*REFORMADO, G.O. 18 DE MAYO DE 2012*
 
 La Secretaría de Desarrollo Agropecuario, Rural y Pesca es la dependencia responsable de coordinar las políticas públicas de desarrollo agrícola, ganadero y pesquero en la Entidad.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE MAYO DE 2012*
-
 ###### Artículo 30.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE MAYO DE 2012*
 
 Son atribuciones del Secretario de Desarrollo Agropecuario, Rural y Pesca conforme a la distribución de competencia que establezca su Reglamento Interior, las siguientes:
 
@@ -1693,15 +1693,15 @@ LV. Elaborar y presentar a la SIOP los proyectos y presupuestos de las obras com
 
 De la Secretaría de Salud
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 31.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 La Secretaría de Salud es la dependencia responsable de coordinar las políticas y programas de salud pública y seguridad social en la entidad.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2006*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 13 DE ENERO DE 2006*
 
 Son atribuciones del Secretario de Salud, conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -1757,15 +1757,15 @@ XVII. Proveer lo conducente en la vigilancia, acreditación y certificación de 
 
 De la Secretaría de Turismo
 
-*REFORMADO, G.O. 12 DE ENERO DE 2024*
-
 ###### Artículo 32 Bis.
+
+*REFORMADO, G.O. 12 DE ENERO DE 2024*
 
 La Secretaría de Turismo es la dependencia responsable de coordinar y ejecutar las políticas públicas y los programas de desarrollo y promoción del sector turístico en la Entidad; así como normar y conducir las políticas y programas en los procesos de sistematización, seguimiento y compilación de la información pública gubernamental.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2024*
-
 ###### Artículo 32 Ter.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 12 DE ENERO DE 2024*
 
 Son atribuciones de la persona que funja como titular de la Secretaría de Turismo conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -1879,9 +1879,9 @@ XXXVI. Elaborar y coordinar de manera conjunta con miembros del sector la creaci
 
 De la Secretaría de Protección Civil
 
-*ADICIONADO, G.O. 01 DE FEBRERO DE 2008*
-
 ###### Artículo 32 Quater.
+
+*ADICIONADO, G.O. 01 DE FEBRERO DE 2008*
 
 La Secretaría de Protección Civil es la dependencia responsable de la organización, coordinación y operación del Sistema de Protección Civil del Estado y tendrá la competencia que expresamente le confiere la Ley de Protección Civil y demás legislación aplicable.
 
@@ -1941,15 +1941,15 @@ XXIII. Las demás que la Ley le señale o le asignen el Gobernador del Estado y 
 
 DE LA SECRETARÍA DE CULTURA
 
-*REFORMADO, G.O. 7 DE NOVIEMBRE DE 2025*
-
 ###### Articulo 32 Sexies.
+
+*REFORMADO, G.O. 7 DE NOVIEMBRE DE 2025*
 
 La Secretaría de Cultura es la dependencia responsable de elaborar y conducir la política estatal en materia de Cultura, con la participación que corresponda a otras dependencias y entidades de la Administración Pública Estatal, así como a los municipios y la comunidad cultural en la Entidad.
 
-*REFORMADO, G.O. 7 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 32 Septies.
+
+*REFORMADO, G.O. 7 DE NOVIEMBRE DE 2025*
 
 Son atribuciones de la persona titular de la Secretaría de Cultura, de conformidad con lo dispuesto por esta Ley, las demás disposiciones legales aplicables y conforme a la distribución de competencias que establezca su reglamento interior, las siguientes:
 
@@ -2067,9 +2067,9 @@ XXX. Recibir, en atención a lo dispuesto por los artículos 4 de la Constituci�
 
 De la Contraloría General
 
-*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 33.
+
+*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2018*
 
 La Contraloría General es la dependencia responsable de la función de control y evaluación de la gestión gubernamental y desarrollo administrativo, así como de la inspección y vigilancia de los ingresos, gastos, recursos y obligaciones de las dependencias y entidades de la administración pública estatal, durante el ejercicio presupuestal correspondiente. Asimismo, contará con los recursos suficientes y necesarios, que deberán estar etiquetados dentro del presupuesto del Poder Ejecutivo, para el cumplimiento de sus funciones de prevención, detección, combate y sanción de la corrupción.
 
@@ -2211,9 +2211,9 @@ XL. Definir la política de gobierno digital, gobierno abierto y datos abiertos 
 
 XLI. Emitir el Código de Ética de los servidores públicos estatales, así como las Reglas de Integridad para el ejercicio de la función pública.
 
-*ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
 
 Los titulares de los órganos internos de control de las dependencias y entidades de la Administración Pública Estatal y de sus áreas de auditoría, quejas, investigación y sustanciación, serán responsables de mantener el control interno de la dependencia o entidad a la que se encuentren adscritos. Asimismo, tendrán como función apoyar la política de control interno y la toma de decisiones relativas al cumplimiento de los objetivos y políticas institucionales, así como al óptimo desempeño de servidores públicos y órganos, a la modernización continua y desarrollo eficiente de la gestión administrativa y al correcto manejo de los recursos públicos.
 
@@ -2245,15 +2245,15 @@ Derogado.
 
 De la Coordinación General de Comunicación Social
 
-*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 36.
+
+*REFORMADO, G.O. 6 DE OCTUBRE DE 2011*
 
 La Coordinación General de Comunicación Social es la dependencia responsable de coordinar la difusión informativa, publicitaria y promocional de las actividades, obras y servicios de la Administración Pública del Estado, a través de los distintos medios de comunicación o de manera directa.6
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
-
 ###### Artículo 37.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE OCTUBRE DE 2011*
 
 Son atribuciones del Director General de Comunicación Social, conforme a la distribución de competencias que establezca su Reglamento Interior, las siguientes:
 
@@ -2427,17 +2427,17 @@ La dependencia coordinadora del sector al que corresponda la empresa, en lo que 
 
 ##### SECCIÓN CUARTA · De los Fideicomisos Públicos
 
-*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 10 DE AGOSTO DE 2004*
 
 Son fideicomisos públicos las entidades creadas por ley o decreto del Congreso o por decreto del Titular del Ejecutivo, que se constituyan con recursos que conforman la Hacienda Pública del Estado y se organicen, de acuerdo a su normatividad interior, con el propósito de auxiliar al Ejecutivo en la realización de actividades prioritarias de interés público.
 
 Los Fideicomisos contarán con un Comité Técnico que será presidido por la persona que al efecto se designe en su Decreto Constitutivo o en el Contrato de Fideicomisos; la Secretaría de Finanzas y Planeación designará, al menos, un representante en cada Comité Técnico, quien tendrá voz y voto. Asimismo, los que lo requieran, se auxiliarán de una estructura administrativa para el cumplimiento de sus objetivos, sujeta a las disposiciones legales aplicables y a los lineamientos que al efecto expidan la Secretaría de Finanzas y Planeación y la Contraloría General.
 
-*ADICIONADO, G.O. 02 DE FEBRERO DE 2004*
-
 ###### Artículo 54 bis.
+
+*ADICIONADO, G.O. 02 DE FEBRERO DE 2004*
 
 Los fideicomiso públicos se ajustarán, en cuanto a su organización, funcionamiento y atribuciones, a las disposiciones que el presente capítulo establece para los Órganos de Gobierno, a las disposiciones normativas que emitan la Secretaría de Finanzas y Planeación y la Contraloría General, así como a los términos previstos en el propio contrato de constitución del fideicomiso.
 
@@ -2483,9 +2483,9 @@ III. Presentar al fideicomitente y al Comité Técnico la información contable 
 
 IV. Cumplir con los demás requerimientos que, de común acuerdo con el fideicomitente y el Comité Técnico, se fijen.
 
-*ADICIONADO, G.O. 02 DE FEBRERO DE 2004*
-
 ###### Artículo 57 bis.
+
+*ADICIONADO, G.O. 02 DE FEBRERO DE 2004*
 
 Los fideicomisos deberán proporcionar a la Secretaría de Finanzas y Planeación y a la Contraloría General del Estado, la información y datos que se les soliciten, así como la que les requiera su coordinadora de sector.
 

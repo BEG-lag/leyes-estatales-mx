@@ -83,9 +83,9 @@ III. Demás atribuciones que establece la Ley General de Responsabilidades Admin
 
 #### Capítulo II · De la Comisión Municipal de Entrega Recepción
 
-*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
 
 El periodo para la preparación de la transmisión del mando de los gobiernos municipales en el Estado de Colima, dará inicio 50 días hábiles antes de la instalación de los Ayuntamientos, mediante la constitución de la Comisión Municipal para la Transmisión del Mando de los Gobiernos Municipales, establecida coordinadamente por la Presidenta o Presidente Municipal en funciones y la Presidenta o Presidente Municipal electo de cada Ayuntamiento; se integrará por 6 personas de las cuales 3 serán representantes del Ayuntamiento entrante y 3 del saliente, incluyendo a la Presidenta o Presidente Municipal en funciones y la Presidenta o Presidente Municipal electo.
 
@@ -95,9 +95,9 @@ El Presidente Municipal electo podrá designar por escrito, a quien lo represent
 
 En el caso de la hipótesis señalada en la fracción I, párrafo quinto del artículo 90 de la Constitución Política del Estado Libre y Soberano de Colima, la integración de la Comisión que menciona el párrafo anterior, se hará por el Presidente Municipal en funciones y por el Presidente del Consejo Municipal.
 
-*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
 
 La Comisión Municipal conformará los grupos de trabajo que considere necesarios para eficientar el proceso de entrega-recepción de la administración municipal y paramunicipal.
 
@@ -137,9 +137,9 @@ Las personas titulares de las dependencias municipales y organismos paramunicipa
 
 La Comisión Municipal, conocerá además del grado de avance en la formulación de los documentos y acciones que se establecen en el artículo 33 de la Ley del Municipio Libre del Estado de Colima.
 
-*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
 
 La Comisión Municipal, declarará formalmente instalado el proceso de preparación de la transmisión del mando del gobierno municipal y procederá de inmediato a designar a los responsables e integrantes de los grupos de trabajo cuya conformación hubiere acordado, y a quienes citará a la segunda sesión de la Comisión Municipal, a celebrarse dentro de los siguientes 5 días hábiles, para la presentación y aprobación de los calendarios de actividades de los grupos de trabajo.
 
@@ -151,9 +151,9 @@ Los grupos de trabajo elaborarán un calendario de actividades que deberá ser a
 
 Los grupos de trabajo entregarán a la Comisión Municipal el reporte de sus acciones dentro del plazo previsto en los calendarios aprobados por la Comisión Municipal, y en todo caso, con la anticipación suficiente para que la Comisión Municipal disponga de los elementos para la elaboración del informe a que se refiere el artículo anterior.
 
-*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO DECRETO 473, P.O. 63, 27 JULIO 2024*
 
 La Comisión Municipal concluirá sus funciones a más tardar 3 días hábiles antes de la toma de posesión de las nuevas administraciones municipales y elaborará un informe detallado con el resultado de las acciones emprendidas, mismo que deberá ser entregado a la Presidenta o Presidente Municipal en funciones y a la electa o electo, quien deberá hacerlo del conocimiento de los demás miembros del nuevo Cabildo, en su primera sesión ordinaria.
 
@@ -339,9 +339,9 @@ En la comparecencia establecida en el artículo anterior, el órgano interno de 
 
 Una vez concluido el proceso de entrega-recepción, el representante del Órgano Superior de Auditoria y Fiscalización Gubernamental del Estado advierte una irregularidad, inmediatamente deberá dar vista al Órgano Interno de Control, de la misma forma deberá presentar denuncia antes las autoridades competentes, de conformidad con lo dispuesto por la Ley General de Responsabilidades Administrativas, independientemente de las posibles responsabilidades de tipo penal o civil en que, en su caso, hubiere incurrido con motivo del desempeño de su función.
 
-*ARTÍCULO ADICIONADO DECRETO 473, P.O. 63, 27 JULIO 2024*
-
 ###### ARTÍCULO 37.
+
+*ARTÍCULO ADICIONADO DECRETO 473, P.O. 63, 27 JULIO 2024*
 
 En atención en lo dispuesto por la Ley de Archivos del Estado de Colima, las personas servidoras públicas al concluir su empleo, cargo o comisión deberán garantizar la entrega de sus archivos a quien los sustituya, debiendo estar organizados y descritos de conformidad con los instrumentos de control y consulta archivísticos que identifiquen la función que les dio origen, en los términos de la Ley General de Archivos y la particular del Estado.
 

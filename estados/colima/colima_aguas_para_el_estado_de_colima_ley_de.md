@@ -19,9 +19,9 @@ congress_last_reform: '1995-07-22'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Las disposiciones de esta Ley son de orden público e interés social y regulan en el Estado de Colima los servicios públicos de agua potable y alcantarillado, los servicios de agua distintos al doméstico y de saneamiento.
 
@@ -79,9 +79,9 @@ IV. Organismos privados como concesionarios.
 
 Los organismos operadores, los concesionarios prestadores de servicios o contratistas deberán adoptar las medidas necesarias para alcanzar la autonomía financiera en la prestación de los servicios públicos, y establecer los mecanismos de control para que aquellos se realicen con eficiencia técnica y administrativa.
 
-*REFORMADA DECRETO 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005*
-
 ###### ARTICULO 3° Bis.
+
+*REFORMADA DECRETO 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005*
 
 Los servicios públicos objeto de esta Ley serán prestados en condiciones que aseguren su continuidad, regularidad, calidad y cobertura, de manera que se logre la satisfacción de las necesidades de los usuarios y la protección del medio ambiente.
 
@@ -127,9 +127,9 @@ VI. - Usuario, al propietario o poseedor de un predio que cuenta con los servici
 
 VII. Prestadores de servicios, a las empresas privadas o contratistas de obra a quienes se concesione la prestación de los servicios públicos o la ejecución de obras de infraestructura hidráulica para la prestación de los mismos.
 
-*REFORMADA SU DENOMINACION, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 #### CAPITULO II · SISTEMA ESTATAL DEL AGUA
+
+*REFORMADA SU DENOMINACION, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 ###### ARTICULO 5o.
 
@@ -163,9 +163,9 @@ XI. La corresponsabilidad de la administración pública estatal y municipal y d
 
 XII. Las acciones encaminadas a preservar el equilibrio ecológico y protección del ambiente con motivo de la realización de las actividades señaladas en las fracciones anteriores.
 
-*REFORMADO, P.O.20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO, P.O.20 DE SEPTIEMBRE DE 1997*
 
 La facultad de administración, operación y ejecución de políticas y acciones en materia de aguas de jurisdicción estatal y de sus bienes públicos corresponde al Ejecutivo del Estado. Dichas facultades y demás atribuciones que le confiere esta Ley, las ejercerá directamente o a través de la Comisión Estatal del Agua.
 
@@ -173,9 +173,9 @@ El Gobernador del Estado y los Ayuntamientos deberán coordinarse para su partic
 
 La administración descentralizada estatal y municipal participarán en dicho Sistema, en los términos previstos en la presente ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 7o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Es función de los Ayuntamientos:
 
@@ -195,9 +195,9 @@ VI. Las demás que le otorguen ésta u otras disposiciones legales.
 
 Las atribuciones anteriores se ejercerán a través de los organismos operadores municipales a que se refiere esta Ley.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Corresponde al Gobernador del Estado;
 
@@ -259,9 +259,9 @@ XXVII. Las demás que esta y otras leyes le confieran.
 
 Las atribuciones anteriores la podrá ejercer el Gobernador por si mismo o a través de la Comisión Estatal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 9.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Las autoridades estatales y municipales se podrán coordinar con las autoridades federales competentes, para el efecto de que el Sistema tome en consideración, en materia de agua potable, y de uso no doméstico, alcantarillado y saneamiento, los lineamientos emanados del Sistema Nacional de Planeación Democrática, así como para que el gobierno federal proporcione la asistencia técnica que se le solicite, en los proyectos de las obras en las materias a que se refiere este artículo, a fin de asegurar la compatibilidad de los sitios de entrega y recepción del agua en bloque, la eficiencia de la operación de las obras y el mejor aprovechamiento del agua, así como para el ejercicio de atribuciones que les correspondan.
 
@@ -293,15 +293,15 @@ V.- Agropecuario, los destinados a la actividad de siembra, cultivo, cosecha de 
 
 VI. Otros.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 11.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Con el objeto de reducir la contaminación y atender la degradación de la calidad original de las aguas dentro del sistema, las autoridades estatales y municipales, la Comisión Estatal y los organismos operadores a que se refiere esta ley, en el ámbito de su competencia promoverán el establecimiento de sistemas de potabilización y de tratamiento de aguas residuales y manejo de lodos, así como el fomento de sistemas alternos que sustituyan al alcantarillado sanitario, cuando éste no pueda construirse; y la realización de acciones necesarias para conseguir y mantener un adecuado nivel de calidad de las aguas.
 
-*REFORMADA DECRETO 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005*
-
 ###### ARTICULO 12.
+
+*REFORMADA DECRETO 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005*
 
 Para los efectos del artículo anterior, las autoridades y organismos a que el mismo se refiere, en coordinación con las autoridades federales competentes y atento a lo dispuesto por la Ley General del Equilibrio Ecológico y la Protección al Ambiente y la Ley Ambiental para el Desarrollo Sustentable del Estado de Colima, podrán:
 
@@ -333,9 +333,9 @@ VII. Cancelar las descargas provenientes de servicios o de industrias cuando no 
 
 Los usuarios de los servicios de agua y alcantarillado, deberán tener el permiso a que se refiere la fracción I, para poder efectuar la descarga de aguas residuales provenientes de actividades productivas, a los sistemas de drenaje o alcantarillado.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 12 Bis.
+
+*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 La Comisión Estatal y los Organismos Operadores, prestarán el auxilio y colaboración que le solicite el Gobierno Federal, a través de la Secretaría del Medio Ambiente, Recursos Naturales y Pesca, en la prevención , control, fiscalización e inspección de las actividades que se consideran altamente riesgosas, así como para el manejo y control de los materiales o residuos peligrosos que sean vertidos a los sistemas de drenaje o alcantarillado, conforme a la a la Ley General de Equilibrio Ecológico y Protección al Ambiente.
 
@@ -391,9 +391,9 @@ DE AGUA POTABLE, ALCANTARILLADO Y SANEAMIENTO
 
 ##### SECCION PRIMERA · DISPOSICIONES GENERALES
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTICULO 15.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 Los servicios públicos de agua potable, alcantarillado y saneamiento, así como la construcción y operación de la infraestructura hidráulica correspondiente, a cargo de los municipios, se prestarán y se realizarán por los organismos operadores respectivos, o en su defecto, por la Comisión Estatal, en los términos de la presente Ley.
 
@@ -409,23 +409,23 @@ Los organismos operadores municipales realizarán las obras públicas hidráulic
 
 Los organismos operadores municipales se podrán convertir en organismos operadores intermunicipales, en el caso previsto en el capítulo II del presente título.
 
-(REF. DEC. 289, P.O. 76, 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTICULO 18.
+
+(REF. DEC. 289, P.O. 76, 14 DE DICIEMBRE DEL 2005)
 
 En el caso previsto por el artículo 97 de la Ley del Municipio Libre; éste adecuará su estructura y operación para llevar a cabo la normatividad, asistencia: supervisión, control, evaluación e intervención que en apoyo al municipio se requiera, a fin de que la construcción, administración, operación, mantenimiento y desarrollo del sistema de agua potable y alcantarillado, incluyendo el saneamiento, se realice adecuadamente, de conformidad con las disposiciones legales aplicables; asimismo, seguirá ejerciendo los actos de autoridad a que se refiere la presente ley.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Los organismos operadores municipales contratarán directamente los créditos que se requieran y responderán de sus adeudos con su propio patrimonio y con los ingresos que perciban en los términos de la presente ley. La Comisión Estatal apoyará a dichos organismos en la gestión de líneas de crédito para aplicarlas en el cumplimiento de sus objetivos.
 
 ##### SECCION SEGUNDA · ATRIBUCIONES Y PATRIMONIO DE LOS ORGANISMOS
 
-(REF. PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997)
-
 ###### ARTICULO 20.
+
+(REF. PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997)
 
 Corresponderá a los organismos operadores municipales;
 
@@ -659,9 +659,9 @@ Los miembros del Consejo Consultivo designarán de entre ellos a un Presidente, 
 
 Los miembros del Consejo Consultivo durarán en su encargo tres años, pudiendo ser removidos en todo momento por causa justificada por las instituciones, organismos y agrupaciones que los hayan designado, informando de la causa al Consejo.
 
-(REF. DEC. 289, P.O. 76, 14 DIC. 2005)
-
 ###### ARTÍCULO 28.
+
+(REF. DEC. 289, P.O. 76, 14 DIC. 2005)
 
 El Consejo Consultivo tendrá por objeto hacer partícipe a los usuarios en la vigilancia de la operación del organismo y podrá:
 
@@ -803,9 +803,9 @@ Los organismos operadores intermunicipales tendrán los objetivos, atribuciones,
 
 El Director General del Organismo intermunicipal será designado por el Consejo de Administración, a propuesta del Gobernador del Estado, debiendo observarse los requisitos que señala la fracción III del artículo 24 de la presente ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 36.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 En el órgano de gobierno de los organismos operadores intermunicipales, concurrirán con el carácter de Presidente, el Gobernador; y como Vicepresidentes, los presidentes municipales de los ayuntamientos que hubieren celebrado el respectivo convenio. En este caso, se suprimirá la figura del representante del Gobierno del Estado, debiéndose incorporar al Secretario de Desarrollo Urbano.
 
@@ -823,23 +823,23 @@ Los Regidores se considerarán por cada uno de los ayuntamientos que comprenda c
 
 Lo dispuesto en este capítulo será independiente de que el Congreso del Estado resuelva lo conducente, cuando por causa de interés público o para la más eficiente prestación del servicio se requiera que cree un organismo intermunicipal, estableciendo su estructura y operación, en los términos de la presente Ley.
 
-*REFORMADA SU DENOMINACION, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 #### CAPITULO III · COMISION ESTATAL DEL AGUA DE COLIMA
+
+*REFORMADA SU DENOMINACION, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 ###### ARTÍCULO 38.
 
 Las disposiciones de este capítulo tienen por objeto estructurar la organización y funcionamiento de la Comisión Estatal.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 39.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 La Comisión Estatal es un organismo público descentralizado del Gobierno del Estado, con personalidad jurídica y patrimonio propio, con domicilio en la Ciudad de Colima, y tiene por objeto coordinar la planeación y presupuestación del sector hidráulico, aplicar en su caso, las políticas del Gobierno en la coordinación del Sistema; asesorar, auxiliar y prestar los servicios de apoyo y asistencia técnica a los organismos operadores municipales e intermunicipales; y prestar, previo acuerdo con el ayuntamiento respectivo y de manera transitoria los servicios de agua potable y alcantarillado en aquellos municipios en donde no existan organismos operadores que los presten, o el municipio no tenga todavía la capacidad para hacerse cargo de ellos, realizando en este caso sus funciones de autoridad administrativa, mediante el ejercicio de las atribuciones que le confiere la presente ley.
 
-*REFORMADO, P.O. 12 DE FEBRERO DEL 2000).*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 12 DE FEBRERO DEL 2000).*
 
 La Comisión tendrá a su cargo:
 
@@ -1045,9 +1045,9 @@ El Consejo de Administración, a través de su Presidente, nombrará y removerá
 
 El Comisario será designado por la Contraloría General del Estado y tendrá, en lo conducente, las atribuciones que se establecen en el artículo 30 de esta Ley.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 El Consejo Consultivo se integrará con los representantes de los sectores social y privado y de los usuarios de los servicios de agua y alcantarillado del Estado. En su integración y funcionamiento se aplicará en lo conducente lo dispuesto en los artículos 27 y 28 de la presente Ley, así como lo que señale al efecto el Reglamento Interior de la Comisión Estatal.
 
@@ -1055,13 +1055,13 @@ El Consejo Consultivo se integrará con los representantes de los sectores socia
 
 En lo no previsto en este capítulo, se aplicará en lo conducente, lo dispuesto en la presente Ley.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 21 DE DICIEMBRE DE 1996*
-
 #### CAPITULO IV · DE LA INTERVENCION A LOS ORGANISMOS OPERADORES
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 1996*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 21 DE DICIEMBRE DE 1996*
 
 ###### ARTICULO 46 BIS.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 1996*
 
 El titular del Poder Ejecutivo del Estado podrá decretar la intervención de los organismos operadores, designando un interventor responsable, en los siguientes casos:
 
@@ -1135,9 +1135,9 @@ Al establecerse los servicios de agua potable y alcantarillado en los lugares qu
 
 Los interesados en contratar los servicios de agua potable y alcantarillado deberán presentar sus solicitudes cumpliendo con los requisitos señalados por el organismo operador, en los plazos que se indican en esta Ley.
 
-*REFORMADO DECRETO 87, P.O. 22, SUP.1, 16 ABRIL 2016*
-
 ###### ARTÍCULO 51.
+
+*REFORMADO DECRETO 87, P.O. 22, SUP.1, 16 ABRIL 2016*
 
 Cada contratación del servicio comprenderá lo relativo a una toma de agua independiente y dos descargas, una de aguas negras y otra pluvial, por lo que estos sistemas deben estar separados; el organismo operador fijará las disposiciones a las que se sujetará el diámetro de las mismas.
 
@@ -1187,9 +1187,9 @@ La solicitud a que se refiere el artículo anterior será resuelta por el organi
 
 No deben existir derivaciones de tomas de agua o de descarga de alcantarillado. Cualquier excepción estará sujeta a la autorización del proyecto o control de su ejecución por el organismo operador, debiendo en todo caso contarse con las condiciones necesarias para que el mismo organismo operador pueda cobrar las cuotas o tarifas que le correspondan por el suministro de dicho servicio.
 
-*REFORMADO DECRETO 87, P.O. 22, SUP. 1, 16 ABRIL 2016*
-
 ###### ARTICULO 59.
+
+*REFORMADO DECRETO 87, P.O. 22, SUP. 1, 16 ABRIL 2016*
 
 En el caso de edificios o condominios que tengan como destino la instalación de departamentos, despachos, negocios o comercios independientes o similares, podrán contar, siempre que las condiciones físicas lo permitan, con las instalaciones adecuadas para la toma individual de agua potable y las conexiones de descarga de alcantarillado, autorizadas por la autoridad competente y el organismo operador, a fin de que estén en condiciones de prestar a cada usuario tales servicios.
 
@@ -1207,15 +1207,15 @@ Todo lo relacionado con los predios, giros o establecimientos; la forma en que o
 
 #### CAPITULO II · CORRESPONSABILIDAD DE LOS USUARIOS
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 63.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Todo usuario, tanto del sector público como del sector social o privado, está obligado al pago de los servicios de agua potable, alcantarillado y tratamiento de aguas residuales que preste el organismo operador, o en su caso, la Comisión Estatal, con base en las tarifas o cuotas autorizadas.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Los usuarios deberán pagar el importe de la tarifa o cuota dentro de los plazos que en cada caso señale el recibo correspondiente y en las oficinas que determine la comisión Estatal o el Organismo Operador respectivo.
 
@@ -1253,9 +1253,9 @@ El Gobierno del Estado y los ayuntamientos, coordinadamente con los organismos o
 
 Los Consejos Consultivos a que se refiere esta Ley, coadyuvarán con la autoridad respectiva en la elaboración, ejecución y evaluación de las campañas a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 70.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 En épocas de escasez de agua, comprobada o previsible, la Comisión Estatal o los Organismos Operadores podrán acordar condiciones de restricción en las zonas y durante el lapso que estimen necesario, previo aviso a los usuarios a través de los medios de comunicación disponibles.
 
@@ -1263,9 +1263,9 @@ Cuando la escasez de agua sea originada por negligencia o falta de previsión de
 
 #### CAPITULO III · CUOTAS Y TARIFAS
 
-(REF. DEC. 289 P.O. 76, 14 DE DIC. DEL 2005)
-
 ###### ARTICULO 71.
+
+(REF. DEC. 289 P.O. 76, 14 DE DIC. DEL 2005)
 
 Los usuarios de los servicios de agua potable, alcantarillado y saneamiento en los municipios del Estado de Colima, están obligados a pagar a los organismos operadores o a la Comisión Estatal cuando sea ésta quien preste los servicios, los derechos conforme a las cuotas o tarifas establecidos en la Ley que para el efecto expida el Congreso del Estado.
 
@@ -1279,17 +1279,17 @@ La recuperación del valor actualizado de las inversiones de infraestructura hid
 
 Se exceptúa de lo dispuesto en el párrafo anterior, cuando la recuperación de la inversión se esté efectuando a través de leyes de contribuciones de mejoras por obras públicas hidráulicas en el Estado o municipio, o una legislación fiscal similar.
 
-(REF. DEC. 289, P.O. 76, 14 DIC 2005)
-
 ###### ARTICULO 73.
+
+(REF. DEC. 289, P.O. 76, 14 DIC 2005)
 
 Los organismos operadores, con el apoyo de la Comisión Estatal, realizarán periódicamente estudios tendientes a determinar la necesidad de actualizar las tarifas y cuotas para el pago de los derechos por los servicios de agua potable, alcantarillado y saneamiento y en su caso formularán la solicitud debidamente justificada al Ayuntamiento respectivo, para que éste, de considerarlo pertinente, elabore y envíe la iniciativa al Congreso del Estado.
 
 En el caso de que los servicios de agua potable, alcantarillado y saneamiento se presten por parte de la Comisión Estatal o por un organismo operado por el Gobierno del Estado, la solicitud a que se refiere el párrafo anterior será turnada al Gobernador y será éste quien envíe la iniciativa correspondiente al Congreso del Estado.
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTÍCULO 74.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 Los derechos que están obligados a pagar los usuarios por la prestación de los servicios de agua potable, alcantarillado y saneamiento, se clasifican en:
 
@@ -1357,9 +1357,9 @@ Derogado (DEC. 289, P.O. 76, 14 DIC. 2005)
 
 Derogado (DEC. 289, P.O. 76, 14 DIC. 2005)
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTÍCULO 77.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 El uso distinto al contratado o la falta oportuna de pago faculta al organismo operador o al concesionario, en su caso, para reducir o suspender el servicio hasta que se regularice el usuario de acuerdo con las siguientes bases:
 
@@ -1379,9 +1379,9 @@ Lo anterior, independientemente de la aplicación de las sanciones previstas por
 
 El organismo operador, mediante el estudio socioeconómico correspondiente, otorgará facilidades para el pago de adeudos a personas de probada insuficiencia económica, a pensionados o jubilados que vivan exclusivamente de la pensión que reciban, así como a discapacitados que demuestren una situación económica precaria.
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTÍCULO 78.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 Los adeudos a cargo de los usuarios y a favor de los organismos operadores o de la Comisión Estatal, exclusivamente para efectos de cobro, conforme a esta Ley, tendrán el carácter de créditos fiscales, para cuya recuperación el organismo operador deberá ejercer oportunamente el procedimiento administrativo de ejecución.
 
@@ -1449,9 +1449,9 @@ La entrega del citatorio se hará constar por medio de acuse de recibo que firma
 
 En caso de resistencia a la práctica de la visita anunciada, ya sea de una manera franca o por medio de evasiva o aplazamientos injustificados, se levantará una acta de infracción.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 87.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 La Comisión Estatal o el Organismo Operador notificará nuevamente al infractor previniéndole para que, el día y la hora que al efecto se señale, permita realizar la inspección, con el apercibimiento que de negarse a ella, se le impondrá una nueva sanción administrativa, considerándolo como reincidente.
 
@@ -1467,17 +1467,17 @@ El usuario podrá enterar previamente por escrito al organismo operador de ausen
 
 Las visitas se limitarán exclusivamente al objeto indicado en la orden respectiva, salvo que se descubra accidentalmente flagrante infracción a las disposiciones de esta Ley, en cuyo caso el inspector lo hará constar en el acta respectiva.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 90.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Los usuarios están obligados a permitir el acceso al personal de la Comisión Estatal o del Organismo Operador, debidamente acreditados, al lugar o lugares en donde se encuentren instalados los medidores para que tomen lectura de éstos.
 
 El lecturista llenará un formato oficial, verificando que el número del medidor y el domicilio que se indique, sea el correspondiente y expresará la lectura del medidor o la clave de no lectura, en su caso.
 
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
-
 ###### ARTICULO 91.
+
+*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 1997*
 
 Corresponde en forma exclusiva a la Comisión Estatal y a los Organismos Operadores instalar y operar los aparatos medidores, así como verificar su funcionamiento y su retiro cuando hayan sufrido daños.
 
@@ -1499,9 +1499,9 @@ Con el dictamen emitido por el organismo operador o, en su defecto, por la Comis
 
 Si la descarga de albañal domiciliaria se destruye por causas imputables al usuario, propietario o poseedor de los predios, éstos deberán cubrir la obra necesaria para suplirla, de acuerdo a los costos vigentes en el momento de la sustitución.
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTICULO 96.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 Cuando no se pueda determinar el volumen de agua como consecuencia de la descompostura del medidor por causas no imputables al usuario, se determinará la cantidad a pagar en función del promedio de consumo de los tres bimestres anteriores.
 
@@ -1543,9 +1543,9 @@ V. Los medios indirectos de investigación económica o de cualquier otra clase.
 
 El organismo operador o, en su defecto, la Comisión Estatal, determinarán y exigirán el pago con base en la determinación estimativa del volumen.
 
-(REF. DEC. 289, P.O. 76, 14 DICIEMBRE 2005) (REF. DEC. 73, 20 FEB 2013)
-
 ###### ARTÍCULO 99.
+
+(REF. DEC. 289, P.O. 76, 14 DICIEMBRE 2005) (REF. DEC. 73, 20 FEB 2013)
 
 Quedan facultados los organismos operadores o, en su defecto, la Comisión Estatal, para impedir, obstruir o cerrar la posibilidad de descargar aguas residuales a las redes de drenaje y alcantarillado, a aquellos usuarios de actividades productivas que incumplan con el pago respectivo conforme a lo dispuesto en esta Ley, con excepción de los casos en que por razones de salud pública o seguridad no sea conveniente proceder conforme a lo anterior.
 
@@ -1605,9 +1605,9 @@ XVI.- Los usuarios que omitan el pago de los derechos por la prestación de los 
 
 XVII. El que en cualquier forma transgreda o incumpla lo dispuesto en esta Ley y su reglamento.
 
-(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
-
 ###### ARTÍCULO 101.
+
+(REF. DEC. 289, P.O. 76, DEL 14 DE DICIEMBRE DEL 2005)
 
 A quienes cometan las infracciones a que se refiere el artículo anterior se les impondrán las siguientes sanciones expresadas en días de salarios mínimo general de la zona económica a que corresponde el Estado de Colima:
 
@@ -1645,9 +1645,9 @@ Si una vez vencido el plazo concedido por los organismos operadores para subsana
 
 En caso de reincidencia el importe de la multa podrá ser hasta por dos veces del monto originalmente impuesto, sin exceder del doble del máximo permitido. En caso de segunda reincidencia se aplicará tres veces del monto originalmente impuesto, y así sucesivamente.
 
-(REF. DEC. 289, P.O. 76, 14 DIC. 2005)
-
 ###### ARTICULO 104.
+
+(REF. DEC. 289, P.O. 76, 14 DIC. 2005)
 
 En los casos de las fracciones II, V y XIV del artículo 100, el organismo operador procederá además a la clausura de la toma.
 

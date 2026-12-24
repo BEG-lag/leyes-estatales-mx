@@ -272,9 +272,9 @@ V. Designar a las personas titulares de los zoológicos, bioparques y acuarios, 
 
 VI. Las demás que le confiera esta Ley, su reglamento y ordenamientos jurídicos aplicables.
 
-*ADICIONADO P.O. EDICIÓN No. 54 ALCANCE I, VIERNES 05 DE JULIO DE 2024*
-
 ###### Artículo 9 Bis 1.
+
+*ADICIONADO P.O. EDICIÓN No. 54 ALCANCE I, VIERNES 05 DE JULIO DE 2024*
 
 Las personas titulares de los zoológicos, bioparques y acuarios dependientes de la administración pública estatal, además de los requisitos establecidos en la Ley Orgánica de la Administración Pública Estatal, deberán cumplir con los siguientes:
 
@@ -284,9 +284,9 @@ b) Contar con experiencia previa en manejo, cuidado, protección y conservación
 
 c) Demostrar conocimientos sobre el cuidado de animales, incluyendo sus necesidades nutricionales, médicas y adaptaciones conductuales, bajo un enfoque de bienestar animal y ético.
 
-*ADICIONADO P.O. EDICIÓN No. 54 ALCANCE I, VIERNES 05 DE JULIO DE 2024*
-
 ###### Artículo 9 Bis 2.
+
+*ADICIONADO P.O. EDICIÓN No. 54 ALCANCE I, VIERNES 05 DE JULIO DE 2024*
 
 Para la designación de las personas titulares de los zoológicos, bioparques y acuarios dependientes de la administración pública estatal, se seguirá el procedimiento siguiente:
 
@@ -838,15 +838,15 @@ La persona que realice cualquier acto de crueldad o infrinja las prohibiciones d
 
 #### Capítulo XI · De la cría, venta y exhibición de animales
 
-*REFORMADO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
-
 ###### Artículo 47.
+
+*REFORMADO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
 
 El Ejecutivo Estatal, en términos de la legislación que para el efecto emita, regulará los establecimientos mercantiles que se dediquen a la reproducción, crianza, albergue, exhibición, compraventa o adiestramiento de animales domésticos de compañía.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
 
 Toda persona física o moral que se dedique a la reproducción, crianza, albergue, exhibición, compraventa o adiestramiento de animales domésticos o de compañía, está obligada a contar con la autorización correspondiente y a valerse de los procedimientos más adecuados y disponer de todos los medios necesarios, a fin de que los animales reciban un trato digno y respetuoso y mantengan un estado de bienestar de acuerdo con los adelantos científicos en uso, cumpliendo con las normas oficiales mexicanas correspondientes.
 
@@ -864,9 +864,9 @@ Toda persona física o moral que se dedique al adiestramiento de perros de segur
 
 La propiedad o posesión de cualquier animal destinado a la cría, venta o exhibición, obliga a tomar las medidas necesarias para asegurar y mantener las condiciones preventivas y terapéuticas de salud adecuadas de cada especie, por lo que deberá contar con la asesoría de un Médico Veterinario Zootecnista.
 
-*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
-
 ###### Artículo 51.
+
+*REFORMADO PRIMER PÁRRAFO P.O. EDICIÓN No. 68 ALCANCE III, MARTES 26 DE AGOSTO DE 2025*
 
 Los establecimientos autorizados dedicados a la reproducción, crianza, albergue, exhibición, compraventa y adiestramiento de animales domésticos o de compañía deberán dar cumplimento a contar con lo siguiente:
 
@@ -1034,15 +1034,15 @@ IV. Presente constancia de esterilización del animal. De no hacerlo y en caso d
 
 Cuando los animales capturados porten placa de identificación o se pueda identificar a los propietarios o poseedores de cualquier otra forma, los responsables de su custodia están obligados a notificar al propietario de manera pronta y fehaciente la captura del animal. A partir de la notificación empezará a contar el término de siete días para que éste pueda ser recogido por su dueño. Si el animal capturado muestra síntomas de estar enfermo de gravedad y que la enfermedad puede transmitirse al ser humano, el animal será sacrificado previo aviso a su propietario.
 
-*REFORMADO, P.O. No. EDICIÓN EXTRAORDINARIA, 26 DE OCTUBRE DE 2019*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. No. EDICIÓN EXTRAORDINARIA, 26 DE OCTUBRE DE 2019*
 
 El animal que no sea reclamado dentro del término de siete días, podrá ser entregado a las asociaciones protectoras de animales que lo soliciten para su cuidado y adopción. Manteniendo su condición de adoptante hasta que se realice esta de forma plena para cumplir con los fines del bienestar animal y sinientes de esta Ley.
 
-*REFORMADO, P.O. No. EDICIÓN EXTRAORDINARIA, 26 DE OCTUBRE DE 2019*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. No. EDICIÓN EXTRAORDINARIA, 26 DE OCTUBRE DE 2019*
 
 Los animales que porten identificación y deambulen libremente por la vía pública sin la vigilancia de su propietario y sean capturados por segunda ocasión por el mismo motivo, deberán ser devueltos a sus dueños, pero aquellos que sean capturados por tercera ocasión por la misma razón serán entregados al dueño o al poseedor o a un alberge de adopción para ser adoptado al particular que lo solicite. Queda prohibido el sacrificio de estos. Se considerará maltrato animal el contemplado en el capítulo del Código Penal del Estado. La condición de ser candidato a ser adoptado se extingue al final de su vida en tanto esta no se produzca.
 

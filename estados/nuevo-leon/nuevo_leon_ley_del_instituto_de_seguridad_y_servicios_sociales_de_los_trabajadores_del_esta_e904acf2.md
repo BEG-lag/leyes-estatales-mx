@@ -25,9 +25,9 @@ La presente Ley es de orden público e interés social y tiene por objeto el est
 
 La organización y administración de los seguros y prestaciones que esta Ley establece en favor de las personas señaladas en el artículo anterior, estará a cargo del organismo público descentralizado denominado Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Nuevo León, cuyas siglas son ISSSTELEON, con personalidad jurídica, patrimonio y órganos de gobierno propios y con domicilio en la ciudad de Monterrey, capital del Estado.
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 2020*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 2020*
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -1015,9 +1015,9 @@ La muerte del servidor público por causas ajenas al trabajo, cualquiera que sea
 
 El derecho al pago de esta prestación económica se inicia a partir del día siguiente al de la muerte del servidor público, jubilado o pensionado.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 106.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2021*
 
 El orden para gozar de las pensiones por causa de muerte, será el siguiente:
 

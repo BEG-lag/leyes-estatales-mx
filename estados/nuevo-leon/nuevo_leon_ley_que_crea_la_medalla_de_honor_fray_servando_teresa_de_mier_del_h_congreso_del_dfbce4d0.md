@@ -48,9 +48,9 @@ VIII. Agrícola-Ganadero.
 
 IX. Persona Trabajadora de Base por su Lealtad Inquebrantable, Excelencia y Productividad.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 24 DE FEBRERO DE 2023*
 
 Para la categoría Social, Cultural y Educativa; La Comisión de Educación, Cultura y Deporte emitirá la convocatoria pública durante el mes de octubre dirigida a la sociedad en general, a los Poderes del Estado y a las instituciones académicas, organizaciones sociales, para llegarse de propuestas que por su destacada trayectoria puedan ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno por mayoría simple.
 
@@ -86,75 +86,75 @@ Una vez recibidas las propuestas por la Comisión de Educación, Cultura y Depor
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción “Medalla de Honor Fray Servando Teresa de Mier” del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 8.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La medalla “Fray Servando Teresa de Mier, categoría Social, Cultural y Educativa” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 9.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Mujeres se entregará como reconocimiento público con el propósito de reconocer y visibilizar las aportaciones y trayectoria en defensa de los derechos de las mujeres y su inclusión en todas las áreas de la vida.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 10.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Comisión para la Igualdad de Género emitirá Convocatoria pública durante el mes de febrero, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria puedan ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 11.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Comisión para la Igualdad de Género ésta procederá al análisis, estudio e investigación de las candidatas valorando su trayectoria, servicio y aportación a la comunidad o al Estado, y una vez realizada la ponderación anterior, la someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Mujeres” será entregada por el Presidente del Congreso del Estado en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 13.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una conta (sic) tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Mujeres del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 14.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Adulto Mayor se entregará para reconocer el alto compromiso social a personas u organizaciones de la sociedad civil que realicen trabajo voluntario y elaboren proyectos que impacten en la calidad de vida de la población adulta mayor.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 15.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Comisión de Salud y Atención a Grupos Vulnerables emitirá Convocatoria pública durante el mes de septiembre, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 16.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Comisión de Salud y Atención a Grupos Vulnerables, ésta procederá al análisis, estudio e investigación de los candidatos valorando su trayectoria, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Adulto Mayor” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 18.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Adulto Mayor del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 19.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Juvenil será entregada a jóvenes entre 12 a 29 años y su objetivo será reconocer las conductas o dedicación que sean un ejemplo de desarrollo humano, crecimiento profesional o buenas prácticas en el ámbito social y comunitario.
 
@@ -162,171 +162,171 @@ A(ADICIONADO, P.O. 24 DE FEBRERO DE 2023)
 
 rtículo 20.- La Comisión de Juventud emitirá Convocatoria pública durante el mes de septiembre, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 21.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Comisión de Juventud, ésta procederá al análisis, estudio e investigación de las candidatas valorando su trayectoria, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Juvenil” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 23.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Juvenil del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 24.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Periodismo será otorgará para reconocer el esfuerzo de aquellos que de profesión periodista contribuyen cotidianamente con la noble labor del periodismo en beneficio de la sociedad nuevoleonesa.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 25.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Comisión de Desarrollo Social, Derechos Humanos y Asuntos Indígenas emitirá Convocatoria pública durante el mes de diciembre, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 26.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Comisión de Desarrollo Social, Derechos Humanos y Asuntos Indígenas, ésta procederá al análisis, estudio e investigación de las candidatas valorando su trayectoria, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Periodismo” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 28.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Periodismo del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 29.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Medio Ambiente será entregada a mujeres, hombres, instituciones y organizaciones públicas y privadas, quienes con compromiso y entrega han realizado acciones, proyectos y/o programas ambientales trascendentes que contribuyen a la sustentabilidad en nuestro país.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 30.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Comisión de Medio Ambiente y Desarrollo Sustentable emitirá Convocatoria pública durante el mes de abril, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 31.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Comisión de Medio Ambiente y Desarrollo Sustentable, ésta procederá al análisis, estudio e investigación de las candidatos valorando su trayectoria, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Medio Ambiente” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 33.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Medio Ambiente del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 34.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La categoría Emprendedor será entregada a mujeres, hombres, cuyo objetivo reconocer a las ideas y modelos de negocios más innovadores impulsados por emprendedores del estado que busquen contribuir a la generación de riqueza en la entidad.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 35.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La Comisión de Economía, Emprendimiento y Turismo emitirá Convocatoria pública durante el mes de marzo, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 36.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 Una vez recibidas las propuestas por la Economía, Emprendimiento y Turismo, ésta procederá al análisis, estudio e investigación de las candidatas valorando su trayectoria, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*REFORMADO, P.O. 28 DE MARZO DE 2025*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 28 DE MARZO DE 2025*
 
 La medalla “Fray Servando Teresa de Mier, Categoría Emprendedor” será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
-
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 24 DE FEBRERO DE 2023*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Emprendedor del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La medalla "Fray Servando Teresa de Mier, Categoría Agrícola-Ganadero” será entregada a mujeres, hombres, instituciones y organizaciones públicas y privadas, quienes con compromiso y dedicación, hayan desarrollado acciones, proyectos y/o programas de gran relevancia que contribuyan al fortalecimiento, innovación y sostenibilidad del sector ganadero- agrícola en el Estado de Nuevo León.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La Comisión de Fomento al Campo, Energía y Desarrollo Rural emitirá Convocatoria pública durante el mes de septiembre dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas y organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 41.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 Una vez recibidas las propuestas por la Comisión de Fomento al Campo Energía y Desarrollo Rural, procederá al análisis, estudio e investigación de los candidatos valorando su trayectoria, investigación e innovación tecnológica, servicio y aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 42.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La medalla "Fray Servando Teresa de Mier, Categoría Agrícola-Ganadero será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 43.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Agrícola-Ganadero del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 44.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La categoría Persona Trabajadora de Base por su Lealtad Inquebrantable, Excelencia y Productividad será entregada a mujeres y hombres que se distingan en el ejercicio de sus actividades laborales o profesionales con una antigüedad laboral de 10 años en adelante, por su capacidad organizativa o por su eficiente y entusiasta entrega a su cotidiana labor, contribuyendo a mejorar la productividad en el área a la que estén adscritos y sean ejemplo estimulante para los demás trabajadores.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 45.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La Comisión de Trabajo y Previsión Social emitirá Convocatoria pública durante el mes de septiembre, dirigida a la sociedad en general, a los Poderes del Estado, a las instituciones académicas, a las cámaras empresariales, a los sindicatos y a las organizaciones sociales, para allegarse de propuestas que por su destacada trayectoria pueda ser acreedores a este reconocimiento, siendo esta aprobada por el Pleno del Congreso, por mayoría simple.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 46.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 Una vez recibidas las propuestas por la Comisión de Trabajo y Previsión Social, ésta procederá al análisis, estudio e investigación de las y los candidatos valorando su trayectoria de una antigüedad laboral de 10 años en adelante, por su eficiente y entusiasta servicio y su aportación a la comunidad o al Estado y una vez realizada la ponderación anterior, se someterá al Pleno para la aprobación de los candidatos que cumplan con los requisitos de la Convocatoria aprobada con anterioridad, para que de manera posterior el Pleno designe al candidato que será homenajeado.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 47.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La medalla "Fray Servando Teresa de Mier, Categoría Persona Trabajadora de Base por su Lealtad Inquebrantable, Excelencia y Productividad" será entregada por el Presidente del Congreso del Estado, en Sesión Solemne durante el mes de octubre de cada año.
 
-*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
-
 ###### Artículo 48.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2026*
 
 La presea consta de un diploma alusivo y un tejo de plata, pendiente de una cinta tricolor. En el anverso de la medalla aparece la efigie de Fray Servando Teresa de Mier, con la inscripción Categoría Persona Trabajadora de Base por su Lealtad Inquebrantable, Excelencia y Productividad del H. Congreso del Estado de Nuevo León y en el reverso, el Escudo de Nuevo León.
 

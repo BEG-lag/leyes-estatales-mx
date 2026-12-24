@@ -145,13 +145,13 @@ Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la Ley
 
 4\. El Instituto Estatal dispondrá lo necesario para asegurar el cumplimiento de las normas antes establecidas y de las demás dispuestas en esta Ley; asimismo, según le competa, impondrá las sanciones en caso de incumplimiento.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 ### TÍTULO SEGUNDO · DE LA PARTICIPACIÓN DE LAS CIUDADANAS Y LOS CIUDADANOS EN LAS ELECCIONES
 
 *Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 #### CAPÍTULO ÚNICO · DE LOS DERECHOS Y OBLIGACIONES DE LAS CIUDADANAS Y LOS CIUDADANOS \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 ###### ARTÍCULO 5.
 
@@ -225,9 +225,9 @@ ellos libre e individualmente. Ninguna ciudadana o ciudadano podrá estar afilia
 
 2\. Sólo podrán admitirse excusas para no desempeñar las funciones electorales, cuando se funden en causas justificadas o de fuerza mayor, las que el interesado comprobará a satisfacción del organismo electoral correspondiente.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 ### TÍTULO TERCERO · DE LAS ELECCIONES DE LOS INTEGRANTES DEL CONGRESO, DE
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 GOBERNADORA O GOBERNADOR Y DE LOS AYUNTAMIENTOS DEL ESTADO DE TABASCO
 
@@ -267,9 +267,9 @@ GOBERNADORA O GOBERNADOR Y DE LOS AYUNTAMIENTOS DEL ESTADO DE TABASCO
 
 2\. La persona titular del Poder Ejecutivo Local podrá nombrar y remover libremente a su gabinete, debiendo garantizar el principio de paridad de género en el mismo.
 
-*Adicionado P.O. Extraordinario 174 17-Agosto-2020*
-
 ###### ARTÍCULO 13 BIS.
+
+*Adicionado P.O. Extraordinario 174 17-Agosto-2020*
 
 1\. En la integración de los organismos autónomos se deberá observar principio de paridad de género.
 
@@ -1329,9 +1329,9 @@ II. Participarán del financiamiento público para actividades específicas como
 
 3\. Las cantidades a que se refiere la fracción I del párrafo anterior serán entregadas en la parte proporcional que corresponda a la anualidad, a partir de la fecha en que surta efectos el registro y tomando en cuenta el calendario presupuestal aprobado para el año.
 
-*Adicionado P.O. Extraordinario 174 17-Agosto-2020*
-
 ###### ARTÍCULO 72 BIS.
+
+*Adicionado P.O. Extraordinario 174 17-Agosto-2020*
 
 1\. Los partidos políticos podrán aplicar los recursos destinados para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, en los rubros siguientes:
 
@@ -1915,9 +1915,9 @@ alguno de los integrantes de la Junta Estatal Ejecutiva que al efecto designe la
 
 5\. La persona titular de la Secretaría Ejecutiva del Consejo Estatal apoyará las Comisiones para el cumplimiento de las actividades que le hayan asignado.
 
-*Reformado P.O. Extraordinário 167 26-Junio-2020*
-
 ###### ARTÍCULO 114.
+
+*Reformado P.O. Extraordinário 167 26-Junio-2020*
 
 1\. El Consejo Estatal girará instrucciones para que sean publicadas en el Periódico Oficial del Estado y en la página de Internet del Instituto Estatal, las resoluciones y acuerdos de carácter general que determine, así como los nombres de los integrantes de los Consejos Electorales Estatal y Distritales.
 
@@ -2077,9 +2077,9 @@ XL. Organizar el proceso electivo de las Personas Juzgadoras, su jornada elector
 
 5\. En el ámbito de su competencia, el Consejo Estatal podrá emitir los acuerdos, lineamientos y demás normativa que estime necesaria para la organización, desarrollo, cómputo y vigilancia, de los procesos electorales de las Personas Juzgadoras, garantizando el cumplimiento de las disposiciones constitucionales y legales aplicables a estos, observando los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad de género.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 #### CAPÍTULO TERCERO · DE LAS ATRIBUCIONES DE LA PRESIDENCIA DEL CONSEJO ESTATAL ELECTORAL
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 ###### ARTÍCULO 116.
 
@@ -2129,9 +2129,9 @@ XV. Ordenar, en su caso, la publicación en el Periódico Oficial del Estado de 
 
 XVI. Las demás que le confieran esta Ley y otros ordenamientos aplicables.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 #### CAPÍTULO CUARTO · DE LA SECRETARÍA EJECUTIVA DEL INSTITUTO ESTATAL Y DEL CONSEJO ESTATAL
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2645,9 +2645,9 @@ XI. Nombrar las Comisiones que sean necesarias para vigilar y organizar el adecu
 
 XII. Las demás que le confiera esta Ley.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 #### CAPÍTULO CUARTO · DE LAS ATRIBUCIONES DE LA PRESIDENCIA DE LOS CONSEJOS ELECTORALES DISTRITALES
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 ###### ARTÍCULO 131.
 
@@ -2739,67 +2739,67 @@ I. Recibir los originales de las actas e informes de los cómputos distritales c
 
 II. Estar presente en el cómputo de la elección de Diputadas y Diputados de Representación Proporcional en el Consejo Estatal.
 
-*Derogado P.O. Extraordinário 167 26-Junio-2020*
-
 ### TÍTULO CUARTO · SE DEROGA
 
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
 
 ###### ARTÍCULO 133.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 134.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 135.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 136.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 137.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 138.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 139.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 140.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
+
+Se deroga
 
 ###### ARTÍCULO 141.
 
-Se deroga
-
 *Derogado P.O. Extraordinário 167 26-Junio-2020*
 
+Se deroga
+
 ###### ARTÍCULO 142.
+
+*Derogado P.O. Extraordinário 167 26-Junio-2020*
 
 Se deroga
 
@@ -3133,9 +3133,9 @@ III. Se establezcan condiciones de equidad en el formato.
 
 ### TÍTULO SEGUNDO · DE LOS ACTOS PREPARATORIOS DE LA ELECCIÓN
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 #### CAPÍTULO PRIMERO · DE LOS PROCESOS DE SELECCIÓN DE CANDIDATAS Y CANDIDATOS A CARGOS DE ELECCIÓN POPULAR Y LAS PRECAMPAÑAS ELECTORALES
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 ###### ARTÍCULO 175.
 
@@ -3263,9 +3263,9 @@ precandidatos ante el Tribunal Electoral, una vez agotados los procedimientos in
 
 2\. En todo caso, el Instituto Estatal prestará al Instituto Nacional Electoral la colaboración que le sea requerida y realizará las acciones conducentes, en el ámbito de sus competencias, para el desarrollo de las acciones de fiscalización o, en su caso, para el cumplimiento de las resoluciones que se deriven de eventuales infracciones a la normatividad relativa.
 
-*Reformado P.O. Extraordinario 174 17-Agosto-2020*
-
 #### CAPÍTULO SEGUNDO · DEL PROCEDIMIENTO DE REGISTRO DE CANDIDATAS Y CANDIDATOS
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 ###### ARTÍCULO 185.
 
@@ -4417,9 +4417,9 @@ III. El de la votación de Presidentes Municipales y Regidores.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Derogado P.O. Extraordinário 167 26-Junio-2020*
-
 ###### ARTÍCULO 260.
+
+*Derogado P.O. Extraordinário 167 26-Junio-2020*
 
 Se deroga
 
@@ -5279,9 +5279,9 @@ XII. Los demás sujetos obligados en los términos de la presente Ley.
 
 Las quejas o denuncias por violencia política contra las mujeres en razón de género, se sustanciarán a través del Procedimiento Especial Sancionador.
 
-*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
-
 ###### Artículo 335 Bis.
+
+*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
 
 1\. La violencia política contra las mujeres en razón de género, dentro del proceso electoral o fuera de éste, constituye una infracción a la presente Ley por parte de los sujetos de responsabilidad señalados en el artículo 335 de esta Ley, y se manifiesta, entre otras, a través de las siguientes conductas:
 
@@ -5683,13 +5683,13 @@ V. Instrumental de actuaciones.
 
 1\. Para la resolución expedita de las quejas o denuncias y con el objeto de determinar en una sola resolución sobre dos o más de ellas, procederá decretar la acumulación por litispendencia, conexidad, o cuando exista vinculación de dos o más expedientes de procedimientos por que existan varias quejas o denuncias contra un mismo denunciado, respecto de una misma conducta y provengan de una misma causa.
 
-*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
-
 #### CAPÍTULO SEGUNDO BIS · DE LAS MEDIDAS CAUTELARES Y DE REPARACIÓN
 
 *Adicionado P.O. Extraordinário 174 17-Agosto-2020*
 
 ###### ARTÍCULO 354 BIS.
+
+*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
 
 1\. Las medidas cautelares que podrán ser ordenadas por infracciones que constituyan violencia política contra las mujeres en razón de género, son las siguientes:
 
@@ -5705,9 +5705,9 @@ e) Cualquier otra requerida para garantizar la igualdad y la protección de la m
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
-
 ###### ARTÍCULO 354 TER.
+
+*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
 
 1\. En la resolución de los procedimientos sancionadores, por violencia política en contra de las mujeres por razón de género, la autoridad electoral deberá considerar ordenar las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
@@ -5961,9 +5961,9 @@ IV. Concluido el desahogo de las pruebas, la Secretaría, concederá en forma su
 
 1\. Fuera de los procesos electorales la denuncia será presentada ante la Secretaría Ejecutiva del Instituto Estatal.
 
-*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
-
 ###### ARTÍCULO 366 BIS.
+
+*Adicionado P.O. Extraordinário 174 17-Agosto-2020*
 
 1\. En los procedimientos relacionados con violencia política contra las mujeres en razón de género, la Secretaría Ejecutiva ordenará en forma sucesiva iniciar el procedimiento, así como resolver sobre las medidas cautelares y de protección que fueren necesarias. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -6263,8 +6263,6 @@ XXIII. Las demás que le otorgue esta Ley o las leyes aplicables en la materia.
 
 4\. Durante el desahogo de los procedimientos administrativos tendentes, en su caso, al fincamiento de responsabilidades, los servidores públicos tendrán asegurado el ejercicio de las garantías constitucionales.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ## LIBRO NOVENO · DE LA INTEGRACIÓN DEL PODER JUDICIAL DEL ESTADO DE TABASCO
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
@@ -6279,13 +6277,15 @@ XXIII. Las demás que le otorgue esta Ley o las leyes aplicables en la materia.
 
 ###### ARTÍCULO 384.
 
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
+
 1\. Las personas Magistradas y Juezas integrantes del Poder Judicial del Estado y del Tribunal de Disciplina, serán electas por mayoría relativa y voto directo de la ciudadanía conforme a las bases, procedimientos, requisitos y periodos que establece la Constitución Local, la Ley General y esta Ley.
 
 2\. La elección ordinaria de las personas señaladas en el párrafo anterior, se llevará a cabo el primer domingo del mes de junio del año que corresponda de manera concurrente con los procesos electorales en que se renueve el Congreso del Estado.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 385.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El ámbito territorial electivo será determinado conforme a lo siguiente:
 
@@ -6297,8 +6297,6 @@ III. La elección de Juezas y Jueces civiles, familiares, mercantiles y laborale
 
 IV. La elección de las Juezas y los Jueces en materia penal, se realizará a nivel estatal. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ### TÍTULO SEGUNDO · DEL PROCESO ELECTORAL DE LAS PERSONAS JUZGADORAS
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
@@ -6309,11 +6307,13 @@ IV. La elección de las Juezas y los Jueces en materia penal, se realizará a ni
 
 ###### ARTÍCULO 386.
 
-1\. El proceso electoral de las personas juzgadoras del Poder Judicial es el conjunto de actos ordenados por la Constitución Local y esta Ley, realizado por las autoridades electorales, el Congreso del Estado, así como la ciudadanía, que tiene por objeto la renovación periódica de las personas juzgadoras que integran el Poder Judicial.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
+1\. El proceso electoral de las personas juzgadoras del Poder Judicial es el conjunto de actos ordenados por la Constitución Local y esta Ley, realizado por las autoridades electorales, el Congreso del Estado, así como la ciudadanía, que tiene por objeto la renovación periódica de las personas juzgadoras que integran el Poder Judicial.
+
 ###### ARTÍCULO 387.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Para los efectos de esta Ley, el proceso de elección de las personas juzgadoras del Poder Judicial comprende las siguientes etapas:
 
@@ -6347,13 +6347,13 @@ f) La entrega de constancias de mayoría y declaración de validez de la elecci�
 
 9\. En la solicitud de registro las personas candidatas deberán proporcionar un correo electrónico que funcionará como buzón electrónico a través del cual recibirán notificaciones personales de acuerdos y resoluciones emitidas por las autoridades electorales, en los términos de esta Ley, la Ley General del Sistema de Medios de Impugnación en Materia Electoral y la Ley de Medios de Impugnación en Materia Electoral del Estado de Tabasco.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 #### CAPÍTULO SEGUNDO · DE LA CONVOCATORIA Y POSTULACIÓN DE CANDIDATURAS
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 388.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 *Reformado P.O. 8764 “K” 2-Sep-2026*
 
@@ -6389,9 +6389,9 @@ Las personas juzgadoras que aspiren a un cargo de elección distinto al que oste
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 389.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Es derecho de la ciudadanía participar en igualdad de condiciones en los procesos de evaluación y selección de candidaturas para todos los cargos de elección del Poder Judicial. Dichos procesos serán públicos, abiertos, transparentes, inclusivos, accesibles y deberán garantizar la participación de todas las personas interesadas que cumplan con los requisitos, condiciones y términos que determine la Constitución Federal, la Constitución Local y esta Ley.
 
@@ -6461,9 +6461,9 @@ c) El Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de
 
 9\. Los listados aprobados en términos del párrafo anterior por el Comité de Evaluación serán remitidos al Congreso a más tardar el 1 de febrero del año de la elección que corresponda, en los términos establecidos en la convocatoria, acompañados de los expedientes que acrediten la elegibilidad e idoneidad de las personas postuladas. Las autoridades que no remitan postulaciones al término del plazo previsto en la convocatoria respectiva estarán impedidas para hacerlo posteriormente.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 390.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El Congreso integrará los listados y expedientes de las personas postuladas conforme al tipo de elección e incorporará a dichos listados a las personas juzgadoras que estén en funciones en los cargos señalados en los párrafos segundo y tercero del artículo 56 de la Constitución Local, exceptuando a aquellas que hayan manifestado ante el órgano legislativo la declinación de su candidatura dentro de los treinta días posteriores a la publicación de la convocatoria, y a quienes hayan sido postuladas para un cargo diverso al que ocupen.
 
@@ -6475,19 +6475,19 @@ c) El Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de
 
 3\. El Congreso estará impedido de pronunciarse sobre la elegibilidad o idoneidad de las postulaciones que les sean remitidas y se limitará a integrar y remitir los listados y sus expedientes al Instituto Estatal en los plazos que señale la convocatoria, a efecto de que organice el proceso electivo.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 391.
 
-1\. En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, el Comité de evaluación postulante podrá solicitar al Congreso su sustitución antes del inicio de la impresión de las boletas electorales, observando el procedimiento de insaculación pública sobre el listado de las personas finalistas que no fueron seleccionadas para la candidatura del cargo que se trate.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
+
+1\. En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, el Comité de evaluación postulante podrá solicitar al Congreso su sustitución antes del inicio de la impresión de las boletas electorales, observando el procedimiento de insaculación pública sobre el listado de las personas finalistas que no fueron seleccionadas para la candidatura del cargo que se trate.
 
 #### CAPÍTULO TERCERO · DE LA ORGANIZACIÓN DE LA ELECCIÓN
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 392.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El Instituto Nacional Electoral y el Instituto Estatal, en su respectivo ámbito de competencia, son las autoridades electorales responsable de la organización, desarrollo y cómputo de la elección de las personas juzgadoras del Poder Judicial del Estado.
 
@@ -6497,9 +6497,9 @@ c) El Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de
 
 4\. En el cumplimiento de sus atribuciones, el Instituto Estatal podrá emitir los acuerdos que sean necesarios para las etapas del proceso de elección de personas juzgadoras, garantizando la observancia de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad, así como la paridad de género.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 393.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Corresponde al Consejo Estatal:
 
@@ -6535,21 +6535,21 @@ XII. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establ
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ##### SECCIÓN PRIMERA · DE LA PROPAGANDA
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 394.
 
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
+
 1\. Durante el tiempo que comprendan las campañas electorales, las personas candidatas a cargos de elección del Poder Judicial podrán difundir su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada bajo el derecho al ejercicio de la libertad de expresión, siempre que no excedan o contravengan los parámetros constitucionales y legales aplicables.
 
 2\. Se entiende por propaganda al conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que difundan las personas candidatas durante el periodo de campaña.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 395.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Los partidos políticos y las personas servidoras públicas no podrán realizar ningún acto de proselitismo o manifestarse públicamente a favor o en contra de candidatura alguna. Queda prohibido el uso de recursos públicos para fines de promoción y propaganda relacionados con los procesos de elección de personas integrantes del Poder Judicial, de conformidad con lo dispuesto por los artículos 134 de la Constitución Federal y 56 párrafo séptimo de la Constitución Local.
 
@@ -6557,27 +6557,25 @@ XII. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establ
 
 3\. Las personas juzgadoras en funciones que sean candidatas a un cargo de elección deberán actuar con imparcialidad, objetividad y profesionalismo en los asuntos que conozcan, por lo que deberán abstenerse de utilizar los recursos materiales, humanos y financieros a su cargo con fines electorales.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 396.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Queda estrictamente prohibida la entrega de cualquier tipo de material en el que se oferte o entregue algún beneficio directo, indirecto, mediato o inmediato, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o interpósita persona. Dichas conductas serán sancionadas de conformidad con \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 la Ley General y esta Ley, y se presumirá como indicio de presión al electorado para obtener su voto.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 397.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. La difusión de propaganda electoral solo será impresa en papel, la cual deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente, atendiendo el periodo legal de las campañas y deberá suspenderse o retirarse tres días antes de la jornada electoral.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 398.
 
-1\. Las personas candidatas podrán hacer uso de redes sociales o medios digitales para promocionar sus candidaturas, siempre y cuando no impliquen erogaciones para potenciar o amplificar sus contenidos.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
+
+1\. Las personas candidatas podrán hacer uso de redes sociales o medios digitales para promocionar sus candidaturas, siempre y cuando no impliquen erogaciones para potenciar o amplificar sus contenidos.
 
 ##### SECCIÓN SEGUNDA · ENCUESTAS Y SONDEOS DE OPINÓN
 
@@ -6585,15 +6583,17 @@ la Ley General y esta Ley, y se presumirá como indicio de presión al electorad
 
 ###### ARTÍCULO 399.
 
-1\. Las personas físicas o jurídicas colectivas deberán observar las reglas, lineamientos y criterios que emita el Instituto Nacional Electoral respecto a las encuestas o sondeos de opinión en el marco del proceso de elección de las personas juzgadoras, de conformidad con el artículo 510 de la Ley General.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
+
+1\. Las personas físicas o jurídicas colectivas deberán observar las reglas, lineamientos y criterios que emita el Instituto Nacional Electoral respecto a las encuestas o sondeos de opinión en el marco del proceso de elección de las personas juzgadoras, de conformidad con el artículo 510 de la Ley General.
 
 ##### SECCIÓN TERCERA · DE LA ELECCIÓN POR DISTRITOS JUDICIALES
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 400.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. En el mes de diciembre del año previo al de la elección, el Órgano de Administración Judicial remitirá al Instituto Estatal la división del territorio estatal por distrito judicial, indicando el número y materia del Tribunal o Juzgados que tengan residencia en cada distrito judicial, y la sede de los juzgados regionales. En caso de que el Órgano de Administración Judicial no remita dicha información, el Instituto Estatal determinará lo conducente con la información pública que disponga.
 
@@ -6603,21 +6603,21 @@ la Ley General y esta Ley, y se presumirá como indicio de presión al electorad
 
 3\. El Consejo Estatal aprobará el plan de coordinación y llevará a cabo la instalación de los Consejos Distritales estrictamente indispensables para la realización de la elección que corresponda.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 401.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El Instituto Estatal instalará los Consejos Distritales que considere necesarios para encargarse de la organización y cómputo de la elección de personas juzgadoras.
 
 2\. Los referidos Consejos se instalarán y funcionarán conforme a lo dispuesto en la Ley y los acuerdos que al respeto emita el Consejo Estatal, el cual podrá determinar las medidas de racionalidad que considere necesarias para la integración de los Consejos Distritales, en términos del segundo párrafo del numeral 1, del artículo 127, de esta Ley.
-
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ##### SECCIÓN CUARTA · DE LAS BOLETAS Y MATERIALES ELECTORALES
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 402.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Para la emisión del voto, el Consejo Estatal determinará el modelo de las boletas electorales, la documentación del proceso de elección de las personas integrantes del Poder Judicial y los materiales que serán utilizados en ésta, tomando en cuenta las medidas de certeza que estime pertinentes y los lineamientos aprobados por el Instituto Nacional Electoral.
 
@@ -6627,9 +6627,9 @@ la Ley General y esta Ley, y se presumirá como indicio de presión al electorad
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 403.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 *Reformado P.O. 8764 “K” 2-Sep-2026*
 
@@ -6651,13 +6651,13 @@ b) Especialidad por materia a la que se postula cada persona candidata.
 
 2\. Las boletas estarán adheridas a un talón con folio, del cual serán desprendibles. La información que contenga el talón corresponderá al municipio, región o distrito judicial. El número de folio será progresivo.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ##### SECCIÓN QUINTA · DE LA OBSERVACIÓN ELECTORAL
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 404.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. La ciudadanía podrá ejercitar sus derechos como persona observadora electoral en términos de la Ley General y conforme a los acuerdos que al efecto emita el Consejo General del Instituto Nacional Electoral.
 
@@ -6665,17 +6665,15 @@ b) Especialidad por materia a la que se postula cada persona candidata.
 
 El Consejo Estatal desarrollará las actividades que se requieran para garantizar el derecho de la ciudadanía a realizar labores de observación electoral durante la elección de personas juzgadoras.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ##### SECCIÓN SEXTA · DEL ACCESO A LOS TIEMPOS EN RADIO Y TELEVISIÓN
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 405.
 
-1\. Para el acceso a los tiempos del Estado en radio y televisión, así como su monitoreo se estará a lo dispuesto en la Ley General y los lineamientos que emita el Instituto Nacional Electoral.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
+
+1\. Para el acceso a los tiempos del Estado en radio y televisión, así como su monitoreo se estará a lo dispuesto en la Ley General y los lineamientos que emita el Instituto Nacional Electoral.
 
 ##### SECCIÓN SÉPTIMA · DE LAS CAMPAÑAS ELECTORALES
 
@@ -6683,27 +6681,29 @@ El Consejo Estatal desarrollará las actividades que se requieran para garantiza
 
 ###### ARTÍCULO 406.
 
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
+
 1\. La campaña electoral, para los efectos de este Libro, es el conjunto de actividades llevadas a cabo por las personas candidatas a juzgadoras para la obtención del voto por parte de la ciudadanía.
 
 2\. Se entiende por actos de campaña las actividades que realicen las personas candidatas dirigidas al electorado para promover sus candidaturas, sujetas a las reglas de propaganda y a los límites dispuestos por la Constitución Federal, la Constitución Local y esta Ley.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 407.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Las personas candidatas podrán participar durante el periodo de campañas en entrevistas de carácter noticioso y foros de debate organizados y brindados gratuitamente por el sector público, privado o social en condiciones de equidad, observando al efecto las directrices y acuerdos que al efecto emitan el Instituto Nacional Electoral y la autoridad electoral local en el ámbito de su competencia, en observancia a lo dispuesto en esta Ley.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 408.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Las campañas electorales para la promoción de las candidaturas establecidas en este Libro tendrán una duración de hasta cuarenta y cinco días improrrogables.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 409.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Las personas candidatas podrán erogar recursos con la finalidad de cubrir gastos personales, viáticos y traslados dentro del ámbito territorial que corresponda a su candidatura dentro de los periodos de campaña respectivos.
 
@@ -6711,13 +6711,13 @@ El Consejo Estatal desarrollará las actividades que se requieran para garantiza
 
 3\. Queda prohibido que las personas candidatas, por sí o interpósita persona, hagan erogaciones de recursos públicos o privados para promocionar sus candidaturas.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ##### SECCIÓN OCTAVA · DE LA PROMOCIÓN DE LA PARTICIPACIÓN CIUDADANA
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 410.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El Consejo Estatal aprobará la metodología para la difusión y promoción de la participación ciudadana en el proceso de elección, privilegiando el uso de las tecnologías de la información y observando al efecto los principios de austeridad, eficacia y eficiencia del gasto público.
 
@@ -6737,17 +6737,15 @@ e) La información deberá estar disponible de manera clara, completa y accesibl
 
 4\. Para efectos de las actividades que realice el Instituto Estatal para la promoción de la participación ciudadana en el proceso de elección, se privilegiará el uso de medios electrónicos, entre ellos, la página de Internet del Instituto Estatal, medios electrónicos o digitales institucionales y periódicos de mayor circulación y cobertura en la entidad que corresponda, entre otros.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ##### SECCIÓN NOVENA · DE LA FISCALIZACIÓN
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 411.
 
-La fiscalización de las personas candidatas juzgadoras se realizará de acuerdo con lo que establezca la Ley General y los acuerdos y lineamientos del Consejo General del Instituto Nacional Electoral.
-
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
+
+La fiscalización de las personas candidatas juzgadoras se realizará de acuerdo con lo que establezca la Ley General y los acuerdos y lineamientos del Consejo General del Instituto Nacional Electoral.
 
 #### CAPÍTULO CUARTO · DE LA JORNADA ELECTORAL
 
@@ -6755,13 +6753,15 @@ La fiscalización de las personas candidatas juzgadoras se realizará de acuerdo
 
 ###### ARTÍCULO 412.
 
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
+
 *Reformado P.O. 8764 “K” 2-Sep-2026*
 
 1\. La jornada electoral inicia a las 8:00 horas del primer domingo de junio y se desarrollará en los términos establecidos en la Constitución Local, esta Ley y las demás disposiciones aplicables, debiéndose llenar al efecto la documentación que apruebe el Consejo Estatal por parte de las personas funcionarias de las mesas directivas de casilla, conforme a la estrategia de integración determinada por el Instituto Estatal.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 413.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 Para determinar la validez o nulidad de los votos, se observarán las reglas siguientes: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -6771,9 +6771,9 @@ b) El Instituto Estatal determinará la cantidad de votos válidos que pueda emi
 
 c) Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado alguna opción, o se realice de tal forma que no permita identificar el sentido de un voto.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 414.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 *Reformado P.O. 8764 “K” 2-Sep-2026*
 
@@ -6787,13 +6787,13 @@ c) Personas juzgadoras en materia penal; y
 
 d) Personas juzgadoras civiles, familiares, mercantiles y laborales.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 #### CAPÍTULO QUINTO · DE LOS CÓMPUTOS Y SUMATORIA
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 415.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Los Consejos Distritales realizarán el cómputo de las boletas o las actas que contengan las votaciones de las elecciones de personas juzgadoras, a partir de la llegada del primer paquete y concluirá hasta que se reciba y compute el último paquete.
 
@@ -6801,21 +6801,21 @@ d) Personas juzgadoras civiles, familiares, mercantiles y laborales.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 416.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Concluidos los cómputos de cada elección, el Consejo Distrital emitirá a cada candidatura ganadora una Constancia de Resultados, misma que contendrá los votos obtenidos dentro del Consejo Distrital respectivo.
 
 2\. Una vez que se hayan computado la totalidad de las elecciones por parte de los Consejos Distritales se remitirán al Consejo Estatal para que proceda a realizar la sumatoria por tipo de elección.
-
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 #### CAPÍTULO SEXTO · DE LA ASIGNACIÓN DE CARGOS, ENTREGA DE CONSTANCIAS DE MAYORIA Y DLECARACIÓN DE VALIDEZ DE LA ELECCIÓN
 
 *Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 ###### ARTÍCULO 417.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Una vez que el Consejo Estatal realice la sumatoria final, procederá a asignar los cargos por materia de especialización entre las candidaturas que hayan obtenido el mayor número de votos, observando la paridad de género, y publicará los resultados de la elección.
 
@@ -6825,15 +6825,15 @@ d) Personas juzgadoras civiles, familiares, mercantiles y laborales.
 
 4\. El resguardo de los paquetes electorales se realizará conforme a lo dispuesto en esta Ley.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 418.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. El Tribunal Electoral resolverá las impugnaciones que se hayan presentado contra las constancias de mayoría y declaración de validez, tres días antes de que el Congreso instale el primer periodo ordinario de sesiones del año de la elección que corresponda.
 
-*Adicionado P.O. 8595 “G” 18-Enero-2025*
-
 ###### ARTÍCULO 419.
+
+*Adicionado P.O. 8595 “G” 18-Enero-2025*
 
 1\. Las personas juzgadoras electas deberán tomar protesta ante el Congreso el día en que se instale el primer periodo ordinario de sesiones del año de la elección que corresponda. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

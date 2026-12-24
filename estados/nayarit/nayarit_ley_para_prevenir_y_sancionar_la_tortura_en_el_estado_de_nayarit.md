@@ -67,9 +67,9 @@ d) Todos los que participen en la comisión del delito de tortura, ya sea en su 
 
 Para todos los efectos legales se califica como grave el delito de tortura a que se refiere el artículo 3 de esta Ley.
 
-*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 A quien cometa el delito de tortura se le sancionará con pena privativa de libertad de dos a diez años y multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización considerada en términos de la ley reglamentaria del artículo 26, Apartado B, párrafo sexto, de la Constitución Política de los Estados Unidos Mexicanos, e inhabilitación para el desempeño de cualquier cargo, empleo, comisión o servicio público, hasta por dos tantos del lapso de privación de libertad impuesta.
 
@@ -141,9 +141,9 @@ En el momento que lo solicite cualquier detenido o reo deberá ser reconocido po
 
 La solicitud de reconocimiento médico puede formularla el defensor o persona de confianza del detenido o reo, la Comisión de la Defensa de los Derechos Humanos para el Estado de Nayarit, o un tercero.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2011*
 
 El responsable del delito previsto en esta ley estará obligado a cubrir los gastos de asesoría legal, atención médica, psiquiátrica y hospitalaria, gastos funerarios, de rehabilitación o de cualquier otra índole erogados por la víctima, sus familiares o terceros, como consecuencia del delito.
 
@@ -177,9 +177,9 @@ El agente del ministerio público que en ejercicio de sus funciones tenga conoci
 
 Los servidores públicos que participen en la custodia y tratamiento de toda persona sometida a investigación, arresto, detención o prisión, deberán asegurar la plena protección de su salud e integridad física y en particular tomarán medidas inmediatas para proporcionarle atención médica cuando sea necesario.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2011*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2011*
 
 Ninguna declaración que haya sido obtenida mediante tortura podrá invocarse como prueba en un proceso penal, salvo que la misma se ofrezca en contra de funcionario o servidor público acusado de tortura, a efecto de acreditar que dicha declaración fue dada bajo presión.
 

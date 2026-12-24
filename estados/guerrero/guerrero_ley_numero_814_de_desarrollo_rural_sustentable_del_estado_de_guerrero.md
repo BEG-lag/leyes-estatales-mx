@@ -564,9 +564,9 @@ Para efectos de representación y operación, los sistemas productos elegirán e
 
 #### CAPÍTULO I · DEL ORDENAMIENTO ECOLÓGICO TERRITORIAL Y EL MANEJO SUSTENTABLE DE LOS RECURSOS NATURALES
 
-*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE I, VIERNES 09 DE JUNIO DE 2023*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE I, VIERNES 09 DE JUNIO DE 2023*
 
 La sustentabilidad será el criterio fundamental en el fomento a las actividades agropecuarias, forestales, pesqueras y acuícolas. Quienes hagan uso productivo de los recursos naturales, deberán seleccionar técnicas y actividades agropecuarias que garanticen la conservación o incremento de la productividad, sin deteriorarlos y de acuerdo con la aptitud y potencial natural de los territorios y las condiciones socioeconómicas y culturales de los productores. En el caso del uso de tierras para agricultura se deberá considerar la aplicación de prácticas preferentemente agroecológicas, que reduzcan los procesos erosivos del suelo y de mejoramiento de los mismos a través, de rotación, intercalamiento o asociación de cultivos; cuando el uso sea pecuario se deberá de asegurar la incorporación de las prácticas de uso eficiente del pastoreo, así como, se deberán observar las recomendaciones oficiales sobre carga animal o, en su caso, justificar una dotación mayor de ganado; y para la silvicultura, se deberá establecer un plan de aprovechamiento y reforestación.
 
@@ -754,9 +754,9 @@ VIII. Establecer un programa estatal de bancos de maíz como una reserva técnic
 
 IX. Se impulsará la siembra con alta densidad de plantas por hectárea, en zonas de alto potencial productivo, asegurando a la vez una adecuada fertilidad del suelo.
 
-*ADICIONADO P.O. EDICIÓN NÚMERO 92 ALCANCE I, DE FECHA VIERNES 15 DE NOVIEMBRE DE 2019) DECRETO NÚMERO 257*
-
 ###### Artículo 60 Bis.
+
+*ADICIONADO P.O. EDICIÓN NÚMERO 92 ALCANCE I, DE FECHA VIERNES 15 DE NOVIEMBRE DE 2019) DECRETO NÚMERO 257*
 
 Para los fines de ésta Ley, el Ejecutivo Estatal a través de la Secretaría y los Ayuntamientos a través de sus Comisiones de Desarrollo Rural, serán los encargados de coordinar mecanismos de protección, producción y fomento de maíz nativos y criollos, conformación de Consejos Locales de Productores y guardianes del Maíz nativo, con el objeto de la preservación y conservación de las semillas de Maíz nativas y criollas, para lo cual
 
@@ -934,9 +934,9 @@ Además, apoyará la realización de estudios de mercado y la promoción de prod
 
 #### CAPÍTULO III · DEL FINANCIAMIENTO, SEGURO Y AHORRO RURAL
 
-*REFORMADO P.O. EDICIÓN NÚMERO 92 ALCANCE I, DE FECHA VIERNES 15 DE NOVIEMBRE DE 2019) DECRETO NÚMERO 256*
-
 ###### Artículo 91.
+
+*REFORMADO P.O. EDICIÓN NÚMERO 92 ALCANCE I, DE FECHA VIERNES 15 DE NOVIEMBRE DE 2019) DECRETO NÚMERO 256*
 
 El Gobierno del estado promoverá ante el sistema financiero, que las actividades y agentes económicos del medio rural accedan al financiamiento para el desarrollo productivo sustentable, mediante sistemas, esquemas y tratamientos que faciliten, amplíen y fortalezcan el uso del crédito, sobre todo a productores y comunidades de mayor rezago económico y social, tomando en consideración los criterios de equidad de género, para disminuir la brecha en el acceso al financiamiento de hombres y mujeres en el sector rural.
 

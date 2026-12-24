@@ -19,9 +19,9 @@ congress_last_reform: '2026-12-03'
 
 #### Capítulo Único
 
-*REFORMADO P.O. 12 DE JULIO DE 2018*
-
 ###### ARTÍCULO 1º.
+
+*REFORMADO P.O. 12 DE JULIO DE 2018*
 
 La presente Ley es de orden público, interés social, y observancia general en el Estado y Municipios de San Luis Potosí. Su objeto es generar un ambiente de seguridad y orden en la comunidad escolar y su entorno, como base para el desarrollo de las actividades educativas y de los estudiantes, a través de la cultura de la paz, la prevención de la violencia y la reconstrucción del tejido social con programas y acciones específicos en la materia.
 
@@ -157,9 +157,9 @@ VI. Detectar, diagnosticar, prevenir y atender las conductas, hechos y circunsta
 
 VII. Considerar cuatro niveles de prevención dirigidos a la población en general; niñas, niños, adolescentes y jóvenes en riesgo elevado de violencia, y a quienes ya han participado de actividades consideradas como violentas.
 
-*REFORMADO P.O. 17 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO P.O. 17 DE SEPTIEMBRE DE 2015*
 
 Además de las leyes federales y convenciones internacionales ratificadas por México, relacionadas con los derechos humanos de los jóvenes, adolescentes, niñas y niños, en lo no previsto por esta Ley, serán de aplicación supletoria:
 
@@ -279,11 +279,11 @@ III. Orientar las políticas de prevención escolar de manera transversal, a fin
 
 IV. Las demás atribuciones que conforme a ésta y las demás disposiciones legales aplicables le correspondan.
 
+###### ARTÍCULO 10.
+
 *REFORMADO P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
 
 *REFORMADO P.O. 03 DICIEMBRE 2026*
-
-###### ARTÍCULO 10.
 
 Corresponde a la persona titular de la Secretaría de Seguridad y Protección Ciudadana:
 
@@ -299,9 +299,9 @@ III. Auxiliar en las revisiones a que se refiere el artículo 33 de esta Ley, cu
 
 IV. Las demás atribuciones que sean necesarias a fin de cumplir el objeto de la presente Ley, expresado en el artículo 2º de la misma.
 
-*REFORMADO P.O. 17 DE MAYO DE 2023*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 17 DE MAYO DE 2023*
 
 Corresponde a la persona Titular de la Fiscalía General del Estado;
 
@@ -311,9 +311,9 @@ II. Coordinarse y auxiliarse de las autoridades y entidades auxiliares previstas
 
 III. Ejercer las demás atribuciones que conforme a esta Ley y demás disposiciones legales aplicables le competan.
 
-*REFORMADO P.O. 17 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 17 DE SEPTIEMBRE DE 2015*
 
 Corresponde al Procurador de Protección de la Familia, Niñas, Niños, Adolescentes, y la Mujer;
 
@@ -335,9 +335,9 @@ V. Crear un banco de datos correspondiente al censo de violencia escolar present
 
 VI. Las demás atribuciones que conforme a esta Ley y otras disposiciones aplicables le correspondan.
 
-*REFORMADO P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
 
 Corresponde a la Persona Titular de la Secretaría de Educación de Gobierno del Estado:
 
@@ -373,9 +373,9 @@ XII. Establecer la impartición de capacitaciones constantes en las que se inclu
 
 XIII. Las demás atribuciones que conforme a esta Ley y otras disposiciones aplicables le correspondan.
 
-*REFORMADA P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
-
 ###### ARTÍCULO 14.
+
+*REFORMADA P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
 
 Corresponde a la Persona Titular de la Secretaría de Cultura, en coordinación con la Secretaría de Educación:
 
@@ -399,9 +399,9 @@ IX. Difundir y promover las culturas étnicas en los centros educativos del Esta
 
 X. Las demás atribuciones que conforme a esta Ley y otras disposiciones aplicables le correspondan.
 
-*REFORMADA P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
-
 ###### ARTÍCULO 15.
+
+*REFORMADA P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
 
 Corresponde a la Persona Titular de la Secretaría de Salud, en coordinación con la Secretaría de Educación:
 
@@ -417,13 +417,13 @@ V. Procurar, en materia de prevención de la farmacodependencia, la coordinació
 
 VI. Ejercer las demás atribuciones que esta Ley y demás disposiciones legales aplicables le competan, de manera coordinada con las dependencias idóneas de los órdenes de gobierno estatal y municipal.
 
+###### ARTÍCULO 16.
+
 *REFORMADO P.O. 17 DE SEPTIEMBRE DE 2015*
 
 *REFORMADO P.O. 11 DE JULIO DE 2020*
 
 *REFORMADA P.O. DEL 12 DE JUNIO DE 2026. DC. 0556*
-
-###### ARTÍCULO 16.
 
 Corresponde a la Persona Titular de la Dirección General de la Coordinación Estatal de Protección Civil;
 
@@ -555,9 +555,9 @@ X. Representantes magisteriales de las secciones sindicales en el Estado, y
 
 XI Quien ocupe la titularidad de la Comisión Estatal de Derechos Humanos, o la persona integrante de dicha Comisión que éste designe.
 
-*REFORMADA P.O.12 DE JUNIO DE 2026. DC. 0556*
-
 ###### ARTÍCULO 22.
+
+*REFORMADA P.O.12 DE JUNIO DE 2026. DC. 0556*
 
 La persona titular de la presidencia del Consejo Estatal podrá invitar a los servidores públicos, representantes de los Comités de Prevención y Seguridad Escolar, especialistas en la materia y miembros de la sociedad civil, que de conformidad con los temas a tratar resulte necesario.
 
@@ -603,9 +603,9 @@ XIII. Las demás atribuciones que conforme a esta Ley y otras disposiciones apli
 
 Los comités de prevención y seguridad escolar son instancias de apoyo de las autoridades encargadas de aplicar la presente Ley, que interactúan con las distintas autoridades previstas en la misma, a través de su representante.
 
-*REFORMADA P.O. 16 DE MAYO DE 2015*
-
 ###### ARTÍCULO 25.
+
+*REFORMADA P.O. 16 DE MAYO DE 2015*
 
 En todas las instituciones educativas que integren el Sistema Educativo Estatal, se Constituirá un Comité de Prevención y Seguridad Escolar.
 

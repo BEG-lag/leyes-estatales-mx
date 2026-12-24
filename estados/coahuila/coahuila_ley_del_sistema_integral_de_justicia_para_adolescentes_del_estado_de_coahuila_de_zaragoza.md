@@ -192,9 +192,9 @@ PRINCIPIO DE INMEDIACIÓN. Toda audiencia se desarrollará íntegramente con la 
 
 En ningún caso, el juez podrá delegar en persona alguna la admisión, el desahogo o la valoración de las pruebas, ni la emisión y explicación de la sentencia respectiva.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 PRINCIPIO DE IGUALDAD ANTE LA LEY. Los derechos y garantías reconocidos en esta ley se aplicarán a todos los adolescentes sin discriminación alguna por razones de origen étnico o nacional, género, edad, situación de discapacidad, condición social o de salud, religión, opinión, preferencia, estado civil o por cualquier otro motivo análogo ya sea propio o de sus padres, familiares u otras personas responsables o que los tengan bajo su cuidado.
 
@@ -2772,9 +2772,9 @@ Si el adolescente no cumpliere con el apercibimiento judicial que se le haga, el
 
 #### CAPÍTULO CUARTO · DE LA EJECUCIÓN DE LAS MEDIDAS EN LOS CENTROS DE INTERNACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MARZO DE 2020*
-
 ###### ARTÍCULO 248.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MARZO DE 2020*
 
 CENTROS DE INTERNACIÓN. La Dirección contará con los centros de internación que sean necesarios para lograr la adecuada clasificación y tratamiento diferenciado de adolescentes, o, en su caso, dispondrá de áreas especializadas en los centros penitenciarios cuando el sujeto de la medida cumpla dieciocho años de edad.
 
@@ -2936,9 +2936,9 @@ DERECHO DE LAS MADRES ADOLESCENTES. Las madres adolescentes que cumplan una medi
 
 En el caso de mujeres internas embarazadas, se procurará que el parto se realice en un centro hospitalario o asistencial ajeno al centro de internación; pero si el niño naciera en éste, deberá brindarse la atención necesaria tanto a la madre como al menor y no deberá constar aquella circunstancia en su acta de nacimiento. En su caso las actas de nacimiento de los niños nacidos en los centros de internación señalarán como domicilio el del padre, o en su defecto el que tenía la adolescente antes de su internación en el centro.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### Artículo 265 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 DERECHOS RELATIVOS A LA HIGIENE MENSTRUAL. Las autoridades penitenciarias deberán promover, a las mujeres sujetas a medidas privativas de la libertad provisional o de internación, el goce de todos los derechos relativos a su higiene menstrual, incluidos el acceso a:
 
@@ -2982,9 +2982,9 @@ III. Elevada posibilidad de reincidencia, y
 
 IV. Alteraciones importantes del comportamiento previo a la comisión de la conducta tipificada como delito.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 271.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE AGOSTO DE 2016*
 
 PROCEDER EN LOS CASOS DE TRASTORNO MENTAL O DEDISCAPACIDAD INTELECTUAL. En cualquier momento en que el Ministerio Público o el juez competente tenga conocimiento de que el adolescente presenta trastorno mental, discapacidad intelectual, o discapacidad física, inmediatamente ordenarán su atención en una institución acorde a sus necesidades, ya sea en instituciones públicas o privadas o, en su caso, entregado a sus padres, representantes legales, encargados o a quienes ejerzan la patria potestad, a fin de que el adolescente sea internado o tratado de acuerdo al problema que presente. Lo anterior previa audiencia en la que escuchará a las partes, pudiendo en su caso éstas, presentar pruebas que sustenten o desvirtúen dicho padecimiento.
 

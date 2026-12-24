@@ -311,9 +311,9 @@ VII. Promover la participación de la comunidad y de instituciones académicas, 
 
 VIII. Las demás que establezcan la Ley General en materia de Delitos Electorales y otras disposiciones aplicables.
 
-*ADICIONADO EN SU TOTALIDAD P.O. 7822 SPTO. B 23-AGOSTO-2017*
-
 ###### ARTÍCULO 13-B.
+
+*ADICIONADO EN SU TOTALIDAD P.O. 7822 SPTO. B 23-AGOSTO-2017*
 
 De la Fiscalía Especializada en Combate a la Corrupción
 
@@ -395,9 +395,9 @@ XII. Proponer políticas para la prevención de las conductas previstas en la Le
 
 XIII. Las demás que dispongan la Ley General de la materia, esta Ley y otras disposiciones aplicables.
 
-*Adicionado P.O. 8688 “J” 10-DIC-2025*
-
 ###### Artículo 13-F.
+
+*Adicionado P.O. 8688 “J” 10-DIC-2025*
 
 De la Fiscalía Especializada de Violencias de Género Contra las Mujeres.
 
@@ -409,9 +409,9 @@ Para efectos del párrafo anterior, deberá entenderse por debida diligencia el 
 
 Asimismo, promoverá la cultura de respeto a los derechos humanos de las mujeres.
 
-*Adicionado P.O. 8688 “J” 10-DIC-2025*
-
 ###### Artículo 13-G.
+
+*Adicionado P.O. 8688 “J” 10-DIC-2025*
 
 De las atribuciones de la Fiscalía Especializada de Violencias de Género Contra las Mujeres.
 
@@ -443,9 +443,9 @@ XII. Implementar planes y programas destinados a detectar la comisión de los he
 
 XIII. Las demás que disponga el Fiscal General, la presente Ley, el Reglamento y otros ordenamientos relativos a la materia.
 
-*ADICIONADO P.O. 8710 “O” 25-FEB-2026*
-
 ###### ARTÍCULO 13 H.
+
+*ADICIONADO P.O. 8710 “O” 25-FEB-2026*
 
 De la Fiscalía Especializada en Materia del Delito de Extorsión.
 
@@ -453,9 +453,9 @@ De conformidad con lo establecido en la Ley General para Prevenir, Investigar y 
 
 El personal que integre la Fiscalía Especializada a que se refiere este artículo deberá haber sido capacitado y evaluado, así como contar con los certificados y la especialización requerida en materia de extorsión, de conformidad con los criterios que establezca el Sistema Nacional de Seguridad Pública.
 
-*ADICIONADO P.O. 8710 “O” 25-FEB-2026*
-
 ###### ARTÍCULO 13 I.
+
+*ADICIONADO P.O. 8710 “O” 25-FEB-2026*
 
 De las atribuciones de la Fiscalía Especializada en Materia del Delito de Extorsión.
 
@@ -541,9 +541,9 @@ Direcciones Administrativas
 
 Las Direcciones Administrativas de la Fiscalía General se encargarán de atender y desahogar los asuntos de orden administrativo relacionados con los recursos humanos, financieros y materiales; así como del cumplimiento de las normas relativas a las adquisiciones, arrendamientos y prestación de servicios; y de obras públicas; transparencia y acceso a la información pública, comunicación social y representación legal de la Fiscalía General, entre otras.
 
-*Adicionado P.O. 8723 “L” 11-ABRIL-2026*
-
 ###### Artículo 19 A.
+
+*Adicionado P.O. 8723 “L” 11-ABRIL-2026*
 
 El Centro de Justicia para las Mujeres en el Estado de Tabasco.
 
@@ -551,9 +551,9 @@ El Centro de Justicia para las Mujeres en el Estado de Tabasco es la unidad admi
 
 La organización, estructura, funcionamiento y mecanismos de coordinación interinstitucional del Centro de Justicia para las Mujeres en el Estado de Tabasco se establecerán en el Reglamento Interior de la Fiscalía General del Estado y demás instrumentos jurídicos y administrativos correspondientes.
 
-*Adicionado P.O. 8723 “L” 11-ABRIL-2026*
-
 ###### Artículo 19 B.
+
+*Adicionado P.O. 8723 “L” 11-ABRIL-2026*
 
 El Centro de Justicia para las Mujeres en el Estado de Tabasco tendrá las atribuciones generales siguientes:
 

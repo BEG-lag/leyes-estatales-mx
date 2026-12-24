@@ -979,9 +979,9 @@ XXII. En general, todos aquellos actos u omisiones que impliquen una contravenci
 
 Con el propósito de hacer respetar las disposiciones de la Ley General, la presente Ley, su reglamento y demás disposiciones legales aplicables, la Secretaría en coadyuvancia con los diferentes órdenes de gobierno y de conformidad a los convenios que suscriba con la federación, promoverá la imposición de las sanciones a que haya lugar con motivo de su incumplimiento.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### Artículo 82.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 Las violaciones o el incumplimiento de esta Ley y su Reglamento, se sancionarán con:
 
@@ -1189,8 +1189,6 @@ No se tomarán en cuenta en la resolución del recurso, hechos, documentos o ale
 
 La Secretaría, resolverá en definitiva lo conducente en un término no mayor de 10 días hábiles contados a partir de la fecha que el expediente quede integrado, la resolución del recurso se notificará al interesado de acuerdo a lo establecido en esta Ley.
 
-*DEROGADA P.O. 8125 SPTO. C 18-JULIO-2020*
-
 ### TÍTULO X · SE DEROGA
 
 *DEROGADA P.O. 8125 SPTO. C 18-JULIO-2020*
@@ -1200,6 +1198,8 @@ La Secretaría, resolverá en definitiva lo conducente en un término no mayor d
 *DEROGADA P.O. 8125 SPTO. C 18-JULIO-2020*
 
 ###### ARTÍCULO 105.
+
+*DEROGADA P.O. 8125 SPTO. C 18-JULIO-2020*
 
 Se deroga.
 

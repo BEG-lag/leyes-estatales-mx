@@ -163,9 +163,9 @@ En el diseño de las acciones y herramientas para la búsqueda e investigación 
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
-
 ###### Artículo 12.
+
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 076 DE FECHA 10 DE DICIEMBRE DE 2025*
 
 Se autoriza el acceso regulado a datos biométricos, imágenes satelitales, videovigilancia y herramientas de reconocimiento facial para la búsqueda e identificación humana, bajo supervisión judicial y con pleno respeto a derechos humanos, dentro de la investigación, persecución, procesamiento y sanción de los delitos de desaparición forzada de personas, de desaparición cometida por particulares, siendo aplicables las disposiciones señaladas en la Ley General, el Código Nacional de Procedimientos Penales y demás leyes aplicables.
 
@@ -915,19 +915,19 @@ La Comisión Ejecutiva Estatal debe proporcionar las medidas de ayuda, asistenci
 
 Cuando durante la búsqueda o investigación, resulte ser competencia de las autoridades Federales, las Víctimas deben seguir recibiendo las medidas de ayuda, asistencia y atención por la Comisión Ejecutiva Estatal, en tanto se establece el mecanismo de atención a Víctimas del fuero que corresponda.
 
-(SE DEROGA MEDIANTE P. O. NÚMERO 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
-
 #### CAPÍTULO III · Se Deroga
 
-(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+(SE DEROGA MEDIANTE P. O. NÚMERO 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
 ###### Artículo 74.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
+Se Deroga
+
 ###### Artículo 75.
+
+(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
 Se Deroga (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
@@ -935,45 +935,45 @@ Se Deroga (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
 Se Deroga
 
-(SE DEROGA MEDIANTE P. O. NÚM.142 DE FECHA 04 DE NOVIEMBRE DE 2026)
-
 ###### Artículo 77.
 
-Se Deroga
+(SE DEROGA MEDIANTE P. O. NÚM.142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
-(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+Se Deroga
 
 ###### Artículo 78.
 
-Se Deroga
+(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
-(SE DEROGA MEDIANTE P. O. NÚMERO 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+Se Deroga
 
 ###### Artículo 79.
 
-Se Deroga
+(SE DEROGA MEDIANTE P. O. NÚMERO 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
-(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+Se Deroga
 
 ###### Artículo 80.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+
+Se Deroga
 
 ###### Artículo 81.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
+
+Se Deroga
 
 ###### Artículo 82.
 
-Se Deroga
-
 (SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
+Se Deroga
+
 ###### Artículo 83.
+
+(SE DEROGA MEDIANTE P. O. NÚM. 142 DE FECHA 04 DE NOVIEMBRE DE 2026)
 
 Se Deroga
 

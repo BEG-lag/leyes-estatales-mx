@@ -19,9 +19,9 @@ congress_last_reform: '2017-05-31'
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 1.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 La presente Ley es de orden público e interés social y tiene por objeto prevenir y erradicar el acoso escolar, así como generar un ambiente de seguridad y orden en las instituciones educativas públicas y privadas del Estado, sobre la base de que un ambiente libre de violencia es fundamental para respetar los derechos humanos, consolidar la democracia y garantizar los principios de equidad y no discriminación, la dignidad humana y la paz entre los educandos. Todo alumno tiene derecho a un ambiente escolar seguro, libre de acoso y violencia.
 
@@ -53,9 +53,9 @@ VIII. Propiciar, en el ambiente escolar, el desarrollo de una cultura de protecc
 
 IX. Regular la creación y funcionamiento de los Centros de Mediación Escolar en las Instituciones Educativas del Estado.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 3 Bis.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Son principios conforme a los cuales las autoridades plantearán, ejecutarán, darán seguimiento y evaluarán sus acciones para garantizar un ambiente libre de violencia y acoso escolar, en las instituciones educativas y su entorno:
 
@@ -159,9 +159,9 @@ El Poder Ejecutivo del Estado, a través de la Secretaría, ejercerá sus atribu
 
 En las atribuciones que esta Ley les otorga para prevenir o intervenir en casos de acoso escolar, según su respectivo ámbito de competencia, colaborarán las autoridades previstas en su Título Quinto.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 8 DE ENERO DE 2016*
 
 En materia de acoso escolar, se consideran autoridades:
 
@@ -237,9 +237,9 @@ XVI. Elaborar un acta de hechos, cuando se presenten conductas que configuren ac
 
 XVII. Derivar hacia personal capacitado los casos de violencia y acoso escolar que se presenten en un centro educativo.
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 9.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 Las escuelas deberán manejar un expediente único de cada alumno, que contendrá información socioeconómica, desempeño escolar, así como cualquier otra documentación referente al alumno. En su caso, al expediente de la víctima y del agresor, le será agregada una copia del acta a que se refiere el artículo anterior.
 
@@ -301,9 +301,9 @@ Cuando lo solicite el padre o tutor de la víctima de acoso o violencia escolar 
 
 La Secretaría elaborará el Plan de Prevención del Acoso Escolar. Dicho Plan deberá elaborarse con una amplia consulta con autoridades, personal escolar directivo, personal especializado, padres de familia o tutores y educandos, en la que se establezca un período para recibir comentarios públicos.
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 El plan de prevención del acoso escolar será de cumplimiento obligatorio y se revisará, evaluará y actualizará cada año.
 
@@ -363,9 +363,9 @@ Las escuelas deberán generar actividades de capacitación u orientación al per
 
 La Secretaría elaborará, a través de un proceso amplio de consulta, el Plan de Intervención en Casos de Acoso Escolar. El Plan de Intervención será armónico con el Plan de Prevención del Acoso Escolar y deberá consultarse con autoridades, personal escolar directivo, personal especializado, padres de familia o tutores, y educandos, durante un período para recibir comentarios públicos.
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 El plan de intervención en casos de acoso escolar será de cumplimiento obligatorio y se revisará, evaluará y actualizará cada año.
 
@@ -411,9 +411,9 @@ La capacitación permanente y de manera anual del personal escolar, de conformid
 
 Cada Director escolar será responsable de la ejecución y supervisión del Plan de Intervención en Casos de Acoso Escolar.
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 Cualquier integrante del personal escolar informará de inmediato al Director de la escuela sobre cualquier caso de acoso escolar o represalia del cual haya sido testigo o tenga noticia, para que éste sin demora realice una investigación de los hechos.
 
@@ -503,37 +503,37 @@ IV. La implementación de sanciones; y
 
 V. En todos los casos, el informe reservará los datos personales de los involucrados en el acoso, de conformidad con las leyes de la materia.
 
-*REFORMADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 42.
+
+*REFORMADO, G.O. 8 DE ENERO DE 2016*
 
 Los directores de las escuelas presentarán un informe anual a la Secretaría sobre los incidentes de acoso y violencia escolar, a efecto de que sean considerados en el Registro Estatal para el Control del Acoso Escolar.
 
-*ADICIONADO, CAPÍTULO VII, G.O. 13 DE MARZO DE 2015*
-
 #### CAPÍTULO VII · DE LOS CENTROS DE MEDIACIÓN ESCOLAR
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
+*ADICIONADO, CAPÍTULO VII, G.O. 13 DE MARZO DE 2015*
 
 ###### Artículo 42 A.
 
-Las instituciones escolares, sean públicas o privadas, contarán con un Centro de Mediación Escolar para la resolución pacífica de hechos que constituyan acoso escolar.
-
 *ADICIONADO, G.O. 13 DE MARZO DE 2015*
+
+Las instituciones escolares, sean públicas o privadas, contarán con un Centro de Mediación Escolar para la resolución pacífica de hechos que constituyan acoso escolar.
 
 ###### Artículo 42 B.
 
-Los Centros de Mediación Escolar se integrarán con el Director o Directora de la Institución educativa, un representante de la Sociedad de Padres de Familia y un representante de los maestros, quienes deberán ser capacitados como mediadores por la Secretaría.
-
 *ADICIONADO, G.O. 13 DE MARZO DE 2015*
+
+Los Centros de Mediación Escolar se integrarán con el Director o Directora de la Institución educativa, un representante de la Sociedad de Padres de Familia y un representante de los maestros, quienes deberán ser capacitados como mediadores por la Secretaría.
 
 ###### Artículo 42 C.
 
-Los Centros de Mediación Escolar deberán capacitarse anualmente o cuando así lo determine la Secretaría.
-
 *ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
+Los Centros de Mediación Escolar deberán capacitarse anualmente o cuando así lo determine la Secretaría.
+
 ###### Artículo 42 D.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 El Director de la Institución Educativa, que fungirá como encargado del Centro de Mediación Escolar, tendrá las siguientes facultades y obligaciones:
 
@@ -549,27 +549,27 @@ V. Mantener permanentemente la capacitación correspondiente al Centro de Mediac
 
 VI. Llevar la estadística de los casos de acoso escolar, e informar trimestralmente al Registro Estatal para el Control de Acoso Escolar, para su compilación e informe anual a que se refiere la Ley.
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 42 E.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 Los Centros de Mediación Escolar estarán obligados a guardar reserva sobre la información de que dispongan acerca de las circunstancias personales y familiares del alumno, que surgiere de los casos en los que intervengan.
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 42 F.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 La Secretaría de Educación llevará un registro de las Instituciones que cuenten con Centros de Mediación Escolar.
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 42 G.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 Serán nulos aquellos procedimientos iniciados en los que alguna de las partes demuestre la existencia de un acuerdo previo y su cumplimiento.
 
-*ADICIONADO, G.O. 13 DE MARZO DE 2015*
-
 ###### Artículo 42 H.
+
+*ADICIONADO, G.O. 13 DE MARZO DE 2015*
 
 Los procedimientos de Mediación Escolar deberán regirse por los siguientes principios:
 
@@ -593,9 +593,9 @@ Cualquier persona tendrá acceso a la información obtenida a través del Regist
 
 La Secretaría garantizará el libre, pleno y permanente acceso a la información contenida en el Registro para el Control del Acoso Escolar y será la responsable de publicarlo en su portal de transparencia y acceso a la información.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 En los procedimientos para aplicar sanciones o medidas disciplinarias, se tomarán las medidas necesarias para que al menos uno de los padres o tutores se encuentre presente. En cada procedimiento se garantizará el derecho de la niña o niño a ser escuchado; así, se estimularán:
 
@@ -633,9 +633,9 @@ IV. Transferencia a otra escuela: Baja definitiva de la escuela donde se encuent
 
 Los directores escolares o su designado serán los responsables de aplicar, previa investigación, la sanción correspondiente.
 
-*REFORMADO, G.O. 31 DE MAYO DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, G.O. 31 DE MAYO DE 2017*
 
 Cuando la gravedad de la conducta de acoso escolar tuviere consecuencias penales, y el presunto autor o cómplice sea mayor de doce años y menor de dieciocho años de edad, se procederá conforme al Plan de Intervención; y de inmediato, se dará parte a la autoridad competente para proceder conforme a lo dispuesto por la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.
 
@@ -677,21 +677,21 @@ III. Inhabilitación para desempeñarse en cualquier cargo del personal escolar 
 
 En contra de las resoluciones de las autoridades educativas dictadas con fundamento en las disposiciones de esta Ley y demás derivadas de ésta, podrá interponerse el recurso administrativo de revisión previsto en la Ley de Educación para el Estado de Veracruz de Ignacio de la Llave.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ### TÍTULO QUINTO · DE LA PREVENCIÓN Y LA SEGURIDAD ESCOLAR
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 #### CAPÍTULO ÚNICO
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 50.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 El Poder Ejecutivo del Estado y los Ayuntamientos, conforme su ámbito de competencia, adoptarán las medidas y acciones de prevención y seguridad escolar, con la participación de los sectores público, privado y social, a fin de generar un ambiente de seguridad y orden en la comunidad escolar y su entorno, como base para el desarrollo de las actividades educativas.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 51.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Las autoridades deberán, en su ámbito de competencia:
 
@@ -703,9 +703,9 @@ III. Fomentar la creación de vínculos permanentes entre quienes interactúan e
 
 IV. Establecer mecanismos para diagnosticar, prevenir y sancionar el acoso escolar, violencia de género, discriminación y, en general, cualquier acto que atente contra los derechos humanos y la dignidad de los estudiantes, dentro y fuera de las instituciones educativas.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 52.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Los programas y acciones en materia de prevención y seguridad tenderán a:
 
@@ -723,9 +723,9 @@ VI. Detectar, diagnosticar y atender las conductas, hechos y circunstancias espe
 
 VII. Considerar niveles de prevención dirigidos a la población en general, y en especial a niñas, niños y jóvenes en riesgo elevado de sufrir violencia o de realizarla.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 53.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Gobernador del Estado corresponde, en la materia de esta ley:
 
@@ -735,9 +735,9 @@ II. Celebrar convenios de coordinación y ejecución; y
 
 III. Orientar de manera transversal las políticas de prevención escolar, a fin de que, dentro de los propios programas de las instituciones estatales, se consoliden acciones y apliquen recursos para la reducción de factores de riesgo.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 54.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Secretario de Educación corresponde, en la materia de esta ley:
 
@@ -763,9 +763,9 @@ X. Alentar el interés familiar y comunitario en la protección de los alumnos e
 
 XI. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 55.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Secretario de Salud, en coordinación con la Secretaría de Educación, le corresponde en el ámbito de las escuelas:
 
@@ -777,9 +777,9 @@ III. Orientar en materia de nutrición, salud mental, bucal, planificación fami
 
 IV. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 56.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Secretario de Seguridad Pública corresponde:
 
@@ -791,9 +791,9 @@ III. Auxiliar en las revisiones que le solicite el Director de un centro educati
 
 IV. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 57.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Secretario de Turismo y Cultura, en coordinación con la Secretaría de Educación, en las escuelas le corresponde:
 
@@ -813,9 +813,9 @@ VII. Apoyar las manifestaciones positivas de las tradiciones de las diversas reg
 
 VIII. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 58.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Fiscal General del Estado, en el ámbito de las escuelas, le corresponde:
 
@@ -823,9 +823,9 @@ I. Coordinarse con las autoridades competentes para la atención de los hechos p
 
 II. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 59.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Secretario de Protección Civil corresponde en el ámbito escolar:
 
@@ -841,9 +841,9 @@ V. En los planteles de educación superior, promover el desarrollo de planes y p
 
 VI. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 60.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 A los Ayuntamientos corresponde:
 
@@ -865,9 +865,9 @@ VIII. Impulsar la participación de la comunidad en los programas y acciones que
 
 IX. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 61.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Al Director de cada centro educativo corresponde:
 
@@ -921,15 +921,15 @@ XI. Informar a la autoridad competente sobre establecimientos comerciales que pu
 
 XII. Las demás que esta Ley y otras disposiciones le confieran.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 62.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 Los integrantes de la comunidad escolar harán del conocimiento del Director del plantel cualquier deterioro del inmueble o sus instalaciones, que pudiere poner en riesgo la salud o integridad física de la propia comunidad.
 
-*ADICIONADO, G.O. 8 DE ENERO DE 2016*
-
 ###### Artículo 63.
+
+*ADICIONADO, G.O. 8 DE ENERO DE 2016*
 
 El director del plantel educativo, los maestros y los padres de familia, conjuntamente, establecerán estrategias de revisión continua de las pertenencias de los alumnos, con el fin de detectar la posesión de sustancias u objetos prohibidos, y tomar las medidas procedentes, en coordinación con las autoridades competentes.
 

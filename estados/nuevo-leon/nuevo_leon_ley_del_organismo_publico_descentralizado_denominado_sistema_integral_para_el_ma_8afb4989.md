@@ -17,15 +17,15 @@ congress_last_reform: '2010-12-24'
 
 #### CAPÍTULO I · DE LA NATURALEZA Y OBJETO
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2005*
 
 Se crea el Organismo Público Descentralizado denominado Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, con personalidad jurídica y patrimonio propios, que tendrá su domicilio en la ciudad de Monterrey, Nuevo León y podrá ser trasladado a cualquiera de los Municipios del Estado, por acuerdo del Consejo Directivo.
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 17 DE AGOSTO DE 2005*
 
 Este Organismo tendrá por objeto prestar los servicios de acopio, recepción, transporte, almacenaje, aprovechamiento, reciclaje, transformación, procesamiento, comercialización, disposición final y en su caso, confinamiento de todo tipo de desechos sólidos, incluyendo residuos de manejo especial y peligroso, siempre y cuando obtenga la autorización de la autoridad competente y se cumpla con las normas y disposiciones federales en cada caso, así como sus subproductos, de cualquier Municipio de la entidad, Estado de la República Mexicana, y en general, a cualquier persona física o moral, pública o privada, nacional siempre y cuando esten establecidas en el Estado. El Organismo podrá prestar y recibir servicios de asesoría técnica y de investigación científica nacional o del extranjero.
 
@@ -77,9 +77,9 @@ XI.- Las demás que le señalen las normas jurídicas aplicables.
 
 #### CAPITULO III · PATRIMONIO
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 4.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 El patrimonio del Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos se integrará con:
 
@@ -103,29 +103,29 @@ IV.- Los créditos, donaciones y demás liberalidades que se obtengan a su favor
 
 V.- Los demás bienes y derechos que se adquieran por cualquier título legal.
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 5.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 El pago de las cuotas y tarifas por los servicios que preste el Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, no será objeto de exención de ninguna clase, ya se trate de personas físicas o morales, empresas particulares, dependencias o entidades públicas del Gobierno Federal, Estatal o Municipal, instituciones de servicio o asistencia pública o privada. Los adeudos que se deriven por la prestación de los servicios que preste el Organismo tienen la naturaleza de crédito fiscal. La Secretaría de Finanzas y Tesorería General del Estado auxiliará al Organismo en su recuperación, a través del procedimiento económico coactivo, con independencia de las gestiones de cobranza administrativa que previamente pueda realizar éste.
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 6.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 El Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, como entidad de la Administración Pública Paraestatal, gozará respecto a su patrimonio de las franquicias, prerrogativas y privilegios concedidos a los fondos y bienes del Estado.
 
 #### CAPITULO IV · DIRECCION Y ADMINISTRACIÓN
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 7.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 La dirección y administración del Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, estará a cargo de un Consejo Directivo y un Director General quien contará con la estructura administrativa y operativa que se establezca en el Reglamento Interior del Sistema y con las unidades que sean creadas por acuerdo del Consejo Directivo.
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 8.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 El Consejo Directivo del Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, estará integrado por:
 
@@ -179,9 +179,9 @@ Los representantes del sector obrero y de la iniciativa privada serán invitados
 
 A cada uno de los integrantes del Consejo Directivo deberá nombrársele un suplente.
 
-*REFORMADO, P.O. 16 DE OCTUBRE DE 2000*
-
 ###### ARTICULO 9.
+
+*REFORMADO, P.O. 16 DE OCTUBRE DE 2000*
 
 El Gobernador del Estado designará y removerá al Comisario del Sistema y su suplente en los términos que señala la Ley de Administración Financiera para el Estado de Nuevo León.
 
@@ -189,9 +189,9 @@ El Gobernador del Estado designará y removerá al Comisario del Sistema y su su
 
 Los. cargos que desempeñen los miembros del Consejo Directivo serán honoríficos.
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 11.
+
+*REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
 El Consejo Directivo será la máxima autoridad del Organismo y tendrá las siguientes facultades:
 
@@ -253,9 +253,9 @@ XIV.- Celebrar convenios y contratos de asociación y coinversión, con personas
 
 XV.- Todas las inherentes para el adecuado funcionamiento del Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos y las demás que le establezcan las normas jurídicas aplicables.
 
-*REFORMADO, P.O. 16 DE OCTUBRE DE 2000*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 16 DE OCTUBRE DE 2000*
 
 El Consejo Directivo celebrará una sesión ordinaria trimestral y las extraordinarias que sean necesarias, mismas que deberán ser convocadas por el Presidente, o por el Secretario a solicitud de aquél, o bien por el Director General, cuando menos con un día de anticipación a la fecha de su celebración.
 
@@ -279,9 +279,9 @@ II.- En general, realizar todos aquellos actos que sean necesarios para el funci
 
 El. Comisario tendrá a su cargo la vigilancia de las operaciones del Sistema.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
 
 El Director General del Sistema será nombrado y removido libremente por el Gobernador del Estado, y tendrá las siguientes facultades:
 
@@ -327,9 +327,9 @@ XIV.- Las demás que le establezcan las normas jurídicas aplicables o las que l
 
 #### CAPITULO V · PREVENCIONES GENERALES.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 17.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
 
 Las cuotas y tarifas que se cobren, así como los descuentos generales que se otorguen por los servicios que preste el Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, serán aquellos que proponga el Consejo Directivo y que apruebe el Ejecutivo del Estado, los cuales se deberán publicar en el Periódico Oficial del Estado.
 
@@ -337,9 +337,9 @@ Las cuotas y tarifas que se cobren, así como los descuentos generales que se ot
 
 (DEROGADO, P.O. 9 DE SEPTIEMBRE DE 1988)
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
-
 ###### ARTICULO 19.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE AGOSTO DE 2005*
 
 El Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, podrá restringir, más no suspender, la prestación de sus servicios, salvo casos fortuitos o de fuerza mayor, dejando a salvo los derechos que correspondan a los servidores públicos que en él laboren.
 

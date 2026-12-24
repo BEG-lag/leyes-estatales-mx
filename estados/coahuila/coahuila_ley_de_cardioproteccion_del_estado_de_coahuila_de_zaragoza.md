@@ -44,9 +44,9 @@ Para efectos de esta Ley se entiende por:
 
 El Sistema Integral para la Atención de los Eventos por Muerte Súbita es el mecanismo con el que se llevará a cabo la identificación, notificación y supervisión de las áreas cardioprotegidas, conforme al Reglamento que expida la Secretaría de Salud.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2026*
-
 ###### ARTÍCULO 3 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2026*
 
 La Secretaría de Salud podrá celebrar convenios con las autoridades federales y municipales, y con los sectores social y privado, a fin de coadyuvar y procurar el incremento del mejoramiento de la salud cardiovascular de la población, con el fin de contribuir a dar cumplimiento al objeto de esta ley.
 
@@ -86,9 +86,9 @@ Los administradores de los inmuebles y los responsables de los eventos públicos
 
 3\. Promover la capacitación, perfeccionamiento y actualización constante de su personal, sobre el manejo de los desfibriladores automáticos externos, resucitación cardiopulmonar y primeros auxilios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE AGOSTO DE 2020*
-
 ###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE AGOSTO DE 2020*
 
 Los desfibriladores automáticos externos deberán situarse en lugares de fácil acceso y adecuadamente señalizados, colocando sus instrucciones en idioma español de manera clara y visible, así como material ilustrativo, tanto de su manejo, como de la técnica de resucitación pulmonar, de tal forma que se facilite su uso a cualquier persona, estos dispositivos deberán estar adecuadamente protegidos para su mayor seguridad y conservación.
 

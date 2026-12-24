@@ -23,15 +23,15 @@ congress_last_reform: '2013-12-20'
 
 Esta ley tiene por objeto la protección de los derechos de los hombres y mujeres de las comunidades y pueblos indígenas en el Estado de Tlaxcala.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Esta ley garantiza el derecho a la libre determinación de las comunidades y pueblos indígenas en un marco constitucional de autonomía que asegure la unidad en lo cultural, económico, político y social, correspondiéndole al Gobierno del Estado, a la Comisión de Derechos y Cultura Indígena del Congreso del Estado y a los ayuntamientos a través de la Comisión Municipal de asuntos indígenas, el rescate, conservación y desarrollo de su cultura, así como el impulso de su desarrollo integral.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Para los efectos de interpretación de la presente ley, se entenderá por:
 
@@ -75,9 +75,9 @@ La conciencia de identidad, así como sus características culturales, sociales,
 
 Además de los derechos que otorgan las constituciones federal y local, en el Estado toda persona indígena gozará de los derechos consignados en esta ley.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Las dependencias y entidades de la administración pública estatal y municipal, así como los poderes Legislativo y Judicial, y los organismos públicos autónomos, están obligados a brindar la asesoría y atención especializada necesaria a los indígenas que realicen algún trámite referente a los servicios y funciones que realizan.
 
@@ -107,9 +107,9 @@ VII. La corresponsabilidad de los miembros de la familia, Estado y sociedad para
 
 VIII. La tutela plena e igualitaria de sus derechos fundamentales.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Para la interpretación de esta ley se favorecerá el derecho de las personas, comunidades y pueblos indígenas a la autonomía y libre determinación en un marco que asegure el respeto a su identidad, conforme a lo que establece el artículo 2. de la Constitución Política de los Estados Unidos Mexicanos, la Declaración Universal de los Derechos Humanos, el Convenio 169 de la Organización Internacional del Trabajo sobre Pueblos Indígenas y Tribales en Países independientes, el Pacto Internacional de Derechos Civiles y Políticos, la Convención Americana sobre Derechos Humanos, la Declaración de las Naciones Unidas sobre los derechos de los Pueblos Indígenas, los instrumentos internacionales suscritos y ratificados por el Estado Mexicano en la materia y la interpretación de los mismos que hayan realizado los órganos internacionales especializados, así como la jurisprudencia o tesis emitidas por los tribunales federales y locales.
 
@@ -123,9 +123,9 @@ En el caso de que cualquier disposición de esta ley o de los tratados internaci
 
 #### Capítulo I · Del Titular del Ejecutivo
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Le corresponde al Ejecutivo Estatal, a través de sus dependencias y entidades:
 
@@ -177,15 +177,15 @@ El titular del Ejecutivo, a través de la Dirección de Pueblos Indígenas, ser�
 
 La contravención a lo establecido en este articulo será sancionado en términos de lo que establece la Ley de Fiscalización para el Estado de Tlaxcala y sus Municipios.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 La Dirección, mediante consulta popular, a los pueblos indígenas identificará y analizará la problemática, necesidades y propuestas de las comunidades indígenas, a fin de proponer al Ejecutivo las políticas públicas, planear, programar y ejecutar acciones que busquen el desarrollo integral de las comunidades indígenas; manteniendo trato directo con sus representantes o autoridades.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 La Dirección de Pueblos Indígenas, en el ámbito de su competencia, tendrá las facultades y obligaciones siguientes:
 
@@ -269,13 +269,13 @@ Se reconoce el día nueve de agosto como el Día Internacional de las Poblacione
 
 Durante la Semana Estatal de la Cultura Indígena se realizarán actividades donde se muestren las artes visuales, literatura, composición e interpretación musical, danza, teatro, medicina tradicional y otras manifestaciones encaminadas a fomentar y difundir las tradiciones culturales de los pueblos indígenas.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
-
 #### Capítulo II · Del Poder Legislativo
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 16 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Para la aplicación de la presente Ley, el Poder Legislativo, a través de la Comisión de Derechos y Cultura Indígena, tendrá las siguientes obligaciones:
 
@@ -293,9 +293,9 @@ VI. Contribuir con la Dirección de Pueblos Indígenas en la participación de l
 
 VII. Las demás que señale esta Ley y las disposiciones legales aplicables en el Estado.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 #### Capítulo III · De los Ayuntamientos
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 17.
 
@@ -315,15 +315,15 @@ VI. Garantizar a las personas indígenas el derecho a los servicios de salud, ed
 
 VII. Las demás que señale esta ley y las disposiciones legales aplicables en el Estado.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Los ayuntamientos, que en su jurisdicción territorial habiten personas indígenas, deberán crear una Comisión de Asuntos Indígenas en los términos que señale la legislación aplicable presidida por un indígena elegido por los propios pueblos y comunidades indígenas, conforme a su disponibilidad presupuestal.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 La Comisión de Asuntos Indígenas que establezcan los ayuntamientos, tendrá las facultades que señala el artículo 13 de esta Ley en el ámbito de su competencia.
 
@@ -331,9 +331,9 @@ La Comisión de Asuntos Indígenas que establezcan los ayuntamientos, tendrá la
 
 #### Capítulo I · De la Educación
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 En materia de educación se otorgaran a las personas indígenas los derechos siguientes:
 
@@ -499,87 +499,87 @@ Los gobiernos estatal y municipal garantizarán la participación de la mujer in
 
 La autoridad competente, para observación y vigilancia del desarrollo de los procesos que por usos y costumbres hagan los pueblos indígenas respecto de la elección o nombramiento de sus autoridades internas, será el Instituto Electoral de Tlaxcala.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
-
 ### TÍTULO QUINTO · DE LA PROTECCIÓN A LOS INDÍGENAS
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
 
 #### Capítulo I · De las Lenguas Indígenas
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 36.
 
-Las lenguas indígenas son parte integrante del patrimonio cultural del Estado, como una de las principales expresiones de su composición pluricultural.
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
+Las lenguas indígenas son parte integrante del patrimonio cultural del Estado, como una de las principales expresiones de su composición pluricultural.
 
 #### Capítulo II · De la Protección de los Derechos Laborales
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 37.
 
-El Estado reconoce y respeta el derecho de los indígenas que transiten o sean residentes, a acceder al empleo, al ascenso y a la remuneración igual al valor del trabajo, por las entidades públicas y los particulares.
-
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
+El Estado reconoce y respeta el derecho de los indígenas que transiten o sean residentes, a acceder al empleo, al ascenso y a la remuneración igual al valor del trabajo, por las entidades públicas y los particulares.
+
 ###### Artículo 38.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 El Ejecutivo del Estado, a través de las dependencias y entidades correspondientes, promoverá programas de capacitación laboral y empleo en las comunidades indígenas del Estado.
 
 Los programas deberán basarse en el entorno económico, las condiciones sociales y culturales y las necesidades concretas de los pueblos interesados.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 39.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 Cualquier persona podrá denunciar, ante las autoridades competentes, los casos que lleguen a su conocimiento en que los trabajadores indígenas laboren en condiciones discriminatorias, desiguales o peligrosas para su salud e integridad física o que sean sometidos a jornadas laborales excesivas, además de los casos en que exista coacción en su contratación laboral, pago en especie o, en general, violación a sus derecho laborales y humanos, observando los tratados internacionales en la materia.
 
 Las autoridades estatales y municipales tendrán la obligación de formular las denuncias a que se refiere el presente artículo.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
 ###### Artículo 40.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 El Estado y los municipios, a fin de proteger el desarrollo de los menores de edad, llevarán a cabo servicio de orientación social encaminados a concientizar a los integrantes de las comunidades indígenas, para que el trabajo que desempeñen los niños, en el seno de la familia, no sea excesivo, que perjudique su salud o les impida continuar con su educación, de igual forma no se permite utilizar el trabajo de las mujeres durante el Estado de gestación o el de lactancia, en labores que pongan en peligro su salud.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
-
 #### Capítulo III · De las Mujeres, Niños y Adultos Mayores Indígenas.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 41.
 
-El Estado garantizará la igualdad de oportunidades entre la mujer y el hombre indígena, velará por el cuidado y protección de las mujeres, niños y ancianos de las comunidades indígenas del Estado preservando sus tradiciones, y propiciará información, capacitación, difusión y el diálogo, para que las comunidades indígenas permitan la participación plena de las mujeres en la vida política, económica, social y cultural.
-
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El Estado garantizará la igualdad de oportunidades entre la mujer y el hombre indígena, velará por el cuidado y protección de las mujeres, niños y ancianos de las comunidades indígenas del Estado preservando sus tradiciones, y propiciará información, capacitación, difusión y el diálogo, para que las comunidades indígenas permitan la participación plena de las mujeres en la vida política, económica, social y cultural.
 
 ###### Artículo 42.
 
-El Estado garantizará el cumplimiento de los derechos individuales de los niños y niñas indígenas a la vida, la integridad, la libertad y la seguridad de sus personas, en los términos de la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y la Constitución Política del Estado Libre y Soberano de Tlaxcala.
-
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El Estado garantizará el cumplimiento de los derechos individuales de los niños y niñas indígenas a la vida, la integridad, la libertad y la seguridad de sus personas, en los términos de la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y la Constitución Política del Estado Libre y Soberano de Tlaxcala.
 
 ###### Artículo 43.
 
-El Estado velará por la salud, bienestar, de los adultos mayores, incorporándolos a los programas sociales dirigidos a este sector.
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
+El Estado velará por la salud, bienestar, de los adultos mayores, incorporándolos a los programas sociales dirigidos a este sector.
 
 #### Capítulo IV · Atención a los Indígenas Migrantes
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE DICIEMBRE DE 2013*
 
 ###### Artículo 44.
 
-El Estado y los municipios a través de las instancias competentes, así como de la sociedad garantizarán la protección, la atención específica y el respeto a los derechos de los pueblos y las comunidades indígenas provenientes de otras entidades, que residen temporal o permanentemente en el territorio del Estado.
-
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
+El Estado y los municipios a través de las instancias competentes, así como de la sociedad garantizarán la protección, la atención específica y el respeto a los derechos de los pueblos y las comunidades indígenas provenientes de otras entidades, que residen temporal o permanentemente en el territorio del Estado.
+
 ###### Artículo 45.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
 
 El Estado y los municipios implementarán acciones y programas, a fin de promover el desarrollo humano integral de los indígenas migrantes.
 

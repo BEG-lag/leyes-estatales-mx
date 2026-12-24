@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO ÚNICO · GENERALIDADES
 
-*REFORMADO,P.O. 18 DE OCTUBRE DE 2014*
-
 ###### Artículo 1.
+
+*REFORMADO,P.O. 18 DE OCTUBRE DE 2014*
 
 La presente Ley es de orden público y de observancia general en el Estado de Nayarit; tiene por objeto regular y garantizar la igualdad sustantiva de oportunidades y trato entre mujeres y hombres en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el sexo, mediante la implementación de los mecanismos institucionales, políticas públicas, programas y acciones correspondientes.
 
@@ -94,9 +94,9 @@ XIII. Programa para la Igualdad. - El Programa Estatal de Derechos Humanos para 
 
 XIV. Transversalidad.- Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 4.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 30 DE MARZO DE 2021*
 
 : Son componentes de la igualdad sustantiva:
 
@@ -108,9 +108,9 @@ III. La igualdad salarial, y
 
 IV. La igualdad entre los géneros.
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 Son principios rectores de la presente Ley:
 
@@ -140,9 +140,9 @@ DEL ESTADO DE NAYARIT
 
 Se crea el Consejo de Igualdad entre Mujeres y Hombres del Estado de Nayarit, como un órgano normativo de planeación, sostenibilidad, seguimiento, evaluación y monitoreo de las políticas públicas, los mecanismos institucionales y de aceleramiento que incidan en las tareas y acciones en materia de igualdad sustantiva.
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 El Consejo se integrará por:
 
@@ -236,15 +236,15 @@ XII. Las demás que sean necesarias para cumplir los objetivos de la Ley y del R
 
 #### CAPÍTULO ÚNICO · OBJETIVOS DE LA POLÍTICA DE IGUALDAD
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MARZO DE 2021*
-
 ##### SECCIÓN PRIMERA · OBJETIVO, ÁMBITOS DE OPERACIÓN Y ESTRATEGIAS DE
+
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MARZO DE 2021*
 
 LA POLÍTICA DE IGUALDAD
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2026*
 
 La Política de Igualdad tendrá como objetivo establecer las acciones conducentes para lograr la igualdad sustantiva en los ámbitos económico, educativo, político, social, familiar, de cuidados, de salud, laboral y cultural. Para ello se deberán de considerar los siguientes lineamientos:
 
@@ -724,9 +724,9 @@ II. Que se institucionalice al interior del Poder Judicial la perspectiva de gé
 
 #### CAPÍTULO QUINTO · LOS MUNICIPIOS Y LA POLÍTICA DE IGUALDAD
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MARZO DE 2021*
 
 De conformidad con lo dispuesto en la presente Ley sin perjuicio de lo señalado en la Ley Municipal para el Estado de Nayarit, corresponde a los Municipios:
 
@@ -746,29 +746,29 @@ VI. Desarrollar mecanismos especiales para impulsar la participación igualitari
 
 VII. Las demás que sean necesarias para cumplir con los objetivos establecidos por la presente Ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MARZO DE 2021*
-
 ### TÍTULO QUINTO · DE LA OBSERVANCIA EN MATERIA DE IGUALDAD
 
 *REFORMADA SU DENOMINACIÓN, P.O. 30 DE MARZO DE 2021*
 
 #### CAPÍTULO ÚNICO · LA OBSERVANCIA
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
+*REFORMADA SU DENOMINACIÓN, P.O. 30 DE MARZO DE 2021*
 
 ###### Artículo 28.
 
-La observancia es un instrumento garante de la equidad de género y tiene por objeto la construcción de un sistema de información con capacidad para conocer la situación que guarda la igualdad entre mujeres y hombres, y el efecto de las políticas públicas aplicadas.
-
 *REFORMADO, P.O. 30 DE MARZO DE 2021*
+
+La observancia es un instrumento garante de la equidad de género y tiene por objeto la construcción de un sistema de información con capacidad para conocer la situación que guarda la igualdad entre mujeres y hombres, y el efecto de las políticas públicas aplicadas.
 
 ###### Artículo 29.
 
-La observancia, seguimiento, evaluación y monitoreo de la Política de Igualdad, estará a cargo de la Comisión, la que actuará en el marco de sus atribuciones en términos de su normatividad y la presente Ley.
-
 *REFORMADO, P.O. 30 DE MARZO DE 2021*
 
+La observancia, seguimiento, evaluación y monitoreo de la Política de Igualdad, estará a cargo de la Comisión, la que actuará en el marco de sus atribuciones en términos de su normatividad y la presente Ley.
+
 ###### Artículo 30.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 La observancia en materia de igualdad entre mujeres y hombres consistirá en:
 
@@ -784,9 +784,9 @@ IV. Hacer del conocimiento al Consejo y a las autoridades competentes las violac
 
 #### CAPÍTULO PRIMERO · PROGRAMA ESTATAL PARA GARANTIZAR LA IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 El Programa para la Igualdad será propuesto por el Instituto y tomará en cuenta las necesidades de los Municipios y de acuerdo a sus particularidades en materia financiera, económica, social y cultural. Además, guardará congruencia con el Programa Nacional para la Igualdad entre Mujeres y Hombres, el Gran Plan Estatal de Desarrollo y el Programa de Gobierno en términos de la Ley de Planeación del Estado de Nayarit y prever la coordinación con los tres órdenes de gobierno.
 
@@ -800,9 +800,9 @@ Los informes anuales del Poder Ejecutivo Estatal deberán contener el estado que
 
 #### CAPÍTULO SEGUNDO · DERECHO A LA INFORMACIÓN EN MATERIA DE IGUALDAD
 
-*REFORMADO, P.O. 30 DE MARZO DE 2021*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 30 DE MARZO DE 2021*
 
 El Estado garantizará la máxima publicidad de la información en materia de igualdad de género conforme a la Constitución Política del Estado Libre y Soberano de Nayarit, y a las leyes de la materia.
 

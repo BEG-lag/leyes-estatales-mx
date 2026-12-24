@@ -24,9 +24,9 @@ Esta ley es de orden público y de observancia obligatoria en el territorio del 
 
 Asimismo, establece el marco jurídico de la organización y funcionamiento de los organismos electorales; los derechos, obligaciones y prerrogativas de los partidos políticos; las disposiciones normativas relacionadas al ejercicio de los derechos y obligaciones de los ciudadanos en materia electoral; las actividades permanentes de estudios electorales y acciones para el fomento, capacitación y fortalecimiento cívico y político de la población.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 La aplicación de esta ley corresponde a los organismos electorales establecidos por este ordenamiento, en sus respectivos ámbitos de competencia. La intervención de los Poderes Legislativo y Ejecutivo se ajustará a lo previsto en esta ley.
 
@@ -168,9 +168,9 @@ DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
 #### CAPÍTULO IV · Requisitos de Elegibilidad
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Son elegibles para los cargos de Gobernador, Diputados al Congreso del Estado y miembros de los Ayuntamientos, las y los ciudadanos del Estado que teniendo la calidad de electores reúnan los requisitos que establecen la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen, así como sujetarse a los procedimientos establecidos en el presente ordenamiento; así como, no estar condenado o condenada por el delito de violencia política en razón de género, ni haber sido sancionado o sancionada vía administrativa por ejercer violencia política en razón de género.
 
@@ -192,9 +192,9 @@ del Congreso y Ayuntamientos
 
 #### CAPÍTULO I · De las Elecciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las elecciones serán ordinarias y extraordinarias. Las primeras se celebrarán el primer domingo de junio del año que corresponda para elegir:
 
@@ -236,19 +236,19 @@ El Consejo Local Electoral y los Consejos Municipales, en ningún caso, podrán 
 
 En el caso de elecciones extraordinarias, el Congreso ajustará los plazos, conforme a la fecha señalada para las elecciones, en la convocatoria respectiva.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2023*
-
 #### CAPÍTULO I BIS · La garantía del derecho a ser votados de las personas de grupos en situación de vulnerabilidad en el Congreso del Estado y en los Ayuntamientos
 
 *ADICIONADO, P.O. 5 DE OCTUBRE DE 2023*
 
 ###### Artículo 20 Bis.
 
-Para garantizar el derecho a ser votados de las personas de los pueblos y comunidades indígenas, personas migrantes, personas con discapacidad, personas de la diversidad sexual y otros grupos vulnerables en el Congreso del Estado y en lo que corresponda a los Ayuntamientos de los municipios del Estado, los partidos políticos, y en su caso las coaliciones electorales, deberán registrar candidaturas a diputaciones de mayoría relativa y representación proporcional, así como para los diferentes cargos del Ayuntamiento, en los términos previstos en la presente Ley.
-
 *ADICIONADO, P.O. 5 DE OCTUBRE DE 2023*
 
+Para garantizar el derecho a ser votados de las personas de los pueblos y comunidades indígenas, personas migrantes, personas con discapacidad, personas de la diversidad sexual y otros grupos vulnerables en el Congreso del Estado y en lo que corresponda a los Ayuntamientos de los municipios del Estado, los partidos políticos, y en su caso las coaliciones electorales, deberán registrar candidaturas a diputaciones de mayoría relativa y representación proporcional, así como para los diferentes cargos del Ayuntamiento, en los términos previstos en la presente Ley.
+
 ###### Artículo 20 Ter.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2023*
 
 El Consejo Local Electoral del Instituto Estatal Electoral deberá emitir los lineamientos con los cuales se instrumente lo previsto en el presente capítulo. Estos deberán contemplar cuando menos lo siguiente:
 
@@ -316,9 +316,9 @@ Integración del Congreso y de las Fórmulas de Asignación
 
 *REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
 
 Para la elección de los Diputados bajo el principio de Representación Proporcional, se constituirá una sola circunscripción electoral en el Estado. Por lo cual, se establecen las siguientes bases.
 
@@ -356,9 +356,9 @@ III. Ningún partido político podrá contar con más de dieciocho diputados por
 
 En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la legislatura que exceda en ocho puntos su porcentaje de votación obtenida. Esta base no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. Asimismo, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 En la aplicación de las normas de este capítulo deberá atenderse a los siguientes conceptos:
 
@@ -372,9 +372,9 @@ Votación efectiva: La que resulte de deducir de la votación válida emitida, l
 
 Votación ajustada: Es la resultante de deducir de la votación efectiva, la votación de aquellos partidos políticos que se ubiquen en sobre representación en la asignación de diputados de representación proporcional, o bien que mediante sus triunfos electorales obtengan la totalidad de los dieciocho distritos electorales.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 22 Bis.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
 
 La distribución de las diputaciones de representación proporcional se hará de conformidad con las fórmulas de porcentaje mínimo, cociente electoral y resto mayor, que se aplicarán conforme a las bases siguientes:
 
@@ -402,9 +402,9 @@ La expedición de las Constancias de Validez y Asignación, se llevará a cabo a
 
 #### CAPÍTULO III · De la Integración de los Ayuntamientos
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
 
 Los Ayuntamientos de los municipios del Estado de Nayarit, se elegirán cada tres años y se integrarán por una Presidenta o Presidente Municipal, una Sindicatura y el siguiente número de Regidurías:
 
@@ -426,9 +426,9 @@ En el registro de las candidaturas a los cargos de Presidente o Presidenta, regi
 
 Las candidaturas, tanto de mayoría relativa como de representación proporcional, que se registren por fórmulas, deberán integrarse por personas del mismo género, con excepción de que la fórmula la encabece el género masculino, en su caso, la suplente podrá ser de género femenino, pero no viceversa.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 La elección de los integrantes de los Ayuntamientos de la Entidad, se realizará de la siguiente manera:
 
@@ -470,9 +470,9 @@ La demarcación territorial para la elección de regidores a que se refiere el p
 
 Si el candidato propietario electo se encontrare ausente o imposibilitado, se llamará al suplente y si este también lo estuviera, al propietario de la siguiente fórmula de candidatos del mismo género que aparezca en la lista registrada por el partido político respectivo y así sucesivamente. Igual procedimiento se seguirá estando en funciones.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Para la elección de Regidores de Representación Proporcional, la circunscripción plurinominal corresponde al total de la demarcación del territorio municipal respectivo.
 
@@ -518,15 +518,15 @@ V. La elección de diputados por el sistema de representación proporcional, se 
 
 VI. La elección de regidores por el principio de representación proporcional, se efectuará mediante listas de fórmulas de candidatos en una sola circunscripción electoral que comprenderá todo el territorio municipal que corresponda.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El ámbito territorial de los distritos electorales uninominales será aprobado conforme a lo establecido en el artículo 41 de la Constitución Federal.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las demarcaciones municipales electorales correspondientes a cada uno de los municipios de la entidad, serán aprobadas por la autoridad electoral competente, con base en las reglas que la misma emita.
 
@@ -550,9 +550,9 @@ En ningún caso se admitirán criterios que tengan como resultado que alguno de 
 
 Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos en los términos que establecen la Constitución General de la República, la Constitución del Estado y la presente ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las organizaciones de ciudadanos que pretendan constituirse en partido político local deberán obtener su registro ante el Instituto Estatal Electoral.
 
@@ -634,9 +634,9 @@ IX. Las sanciones aplicables a los miembros y dirigentes que infrinjan las dispo
 
 X. Los procedimientos específicos que prevean la liquidación del partido en caso de disolución.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Para obtener su registro como partido político estatal, los interesados deberán acreditar:
 
@@ -664,9 +664,9 @@ El costo de las certificaciones requeridas será con cargo al presupuesto del In
 
 En caso de que la organización interesada no presente su solicitud de registro en el plazo previsto en esta ley, dejará de tener efecto la notificación formulada.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Una vez realizados los actos señalados en el artículo anterior, la organización de ciudadanos interesada, procederá a lo siguiente:
 
@@ -702,9 +702,9 @@ IV. Para los efectos de lo dispuesto en esta ley, se deberá verificar que no ex
 
 En el caso de que un ciudadano aparezca en más de un padrón de afiliados de partidos políticos, el Instituto, dará vista a los partidos políticos involucrados para que manifiesten lo que a su derecho convenga; de subsistir la doble afiliación, el Instituto requerirá al ciudadano para que se manifieste al respecto y, en caso de que no se manifieste, subsistirá la más reciente.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Instituto elaborará el proyecto de dictamen y dentro del plazo de sesenta días contados a partir de que tenga conocimiento de la presentación de la solicitud de registro, resolverá lo conducente.
 
@@ -856,9 +856,9 @@ Los ciudadanos, organizaciones civiles, partidos políticos y coaliciones podrá
 
 Los dirigentes y los representantes de los partidos políticos son responsables civil y penalmente, por los actos que realicen en el ejercicio de sus funciones.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO III · De las Prerrogativas y del Financiamiento
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 de los Partidos Políticos y Candidatos Independientes
 
@@ -892,9 +892,9 @@ DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
 DEROGADO, P.O. 7 DE OCTUBRE DE 2020
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Instituto Estatal Electoral, en forma independiente a las demás prerrogativas otorgadas a los partidos políticos por esta ley, llevará a cabo en el mes de enero de cada año, la distribución del financiamiento público en apoyo a las actividades ordinarias y específicas y en el año de la elección, para aquellas tendientes a la obtención del sufragio, entre todos los partidos políticos ante él registrados, así como a los candidatos independientes cuando corresponda, de la siguiente manera:
 
@@ -954,9 +954,9 @@ Los candidatos independientes que no utilicen la totalidad del financiamiento p�
 
 Los candidatos independientes estarán sujetos a la fiscalización en los mismos términos y normas que los partidos políticos.
 
-*REFORMADO [PRIMER PÁRRAFO], P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 48.
+
+*REFORMADO [PRIMER PÁRRAFO], P.O. 7 DE OCTUBRE DE 2020*
 
 No podrán realizar aportaciones o donativos a los partidos políticos en dinero o en especie, por sí o por interpósita persona y bajo ninguna circunstancia:
 
@@ -982,9 +982,9 @@ Las aportaciones que se entreguen a los partidos políticos o candidatos indepen
 
 Quedan prohibidas las aportaciones anónimas. Cuando los partidos políticos o candidatos independientes las reciban, se harán acreedores a las sanciones previstas en esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Los partidos políticos ni candidatos independientes podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades.
 
@@ -1018,9 +1018,9 @@ Para obtener financiamiento por rendimientos financieros, los partidos político
 
 Los fondos y fideicomisos que constituyan, serán manejados a través de las operaciones bancarias y financieras que cada partido político considere conveniente. Con excepción de la adquisición de acciones bursátiles, los rendimientos financieros obtenidos a través de esta modalidad, deberán destinarse exclusivamente para el cumplimiento de los objetivos del partido político.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El financiamiento privado se ajustará a los siguientes límites anuales:
 
@@ -1068,9 +1068,9 @@ Los bienes que sean adquiridos por los partidos políticos con registro local po
 
 de Selección de Candidatos y Campañas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
 
 Los límites máximos de erogaciones de los partidos políticos, coaliciones y sus candidatos que realicen durante el desarrollo de los procesos internos de selección de candidatos y las campañas políticas electorales, se determinarán por parte del Consejo Local Electoral a más tardar el día último del mes de enero del año de la elección, de acuerdo con lo siguiente:
 
@@ -1102,27 +1102,27 @@ DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
 Las erogaciones que se realicen en proselitismo dentro de los procesos internos de selección de candidatos, correrán a cargo de los precandidatos y sus simpatizantes, en tanto que, a los partidos políticos o coaliciones, les corresponderá exclusivamente lo referente a los gastos operativos, los cuales se contabilizarán como gastos ordinarios correspondientes a la anualidad respectiva.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
-
 #### CAPÍTULO V · De las Coaliciones, Fusiones, Frentes y Candidaturas Comunes
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE OCTUBRE DE 2020*
 
 ###### Artículo 64.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Se entiende por coalición, la alianza o unión transitoria de dos o más partidos políticos para participar con fines electorales.
 
 Las coaliciones, se constituirán y regirán por lo establecido al efecto en el artículo 41 de la Constitución Federal, las normas generales aplicables y esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Podrán celebrarse convenios de coalición entre dos o más partidos políticos nacionales o estatales, para postular candidatos.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 La candidatura común es la unión de dos o más partidos políticos, sin mediar coalición, para registrar al mismo candidato, fórmula de Diputaciones o Regidurías o planilla de Presidencias y Sindicaturas Municipales, sujetándose a las siguientes reglas:
 
@@ -1140,9 +1140,9 @@ V. Los gastos de campaña de las candidaturas comunes, no deberán exceder el to
 
 Los partidos políticos que postulen candidaturas en común deberán suscribir un convenio firmado, el cual deberá presentarse para su registro ante el Consejo Local del Instituto Estatal Electoral de Nayarit, a más tardar en la fecha en que se inicie la etapa de precampaña de la elección de que se trate. Dicho convenio podrá ser modificado hasta un día antes del inicio del periodo de registro de candidaturas correspondiente.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 El convenio de candidatura común deberá contener:
 
@@ -1164,9 +1164,9 @@ VII. Indicar los porcentajes de aportaciones de cada uno de los partidos para ga
 
 Al convenio de candidatura común deberá anexarse las actas que acrediten que los órganos directivos de los partidos aprobaron de conformidad con sus estatutos, la firma del convenio de candidatura común para la elección que corresponda.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 El Consejo Local Electoral dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá resolver lo conducente sobre la procedencia del mismo, publicando su resolución en el Periódico Oficial del Gobierno del Estado.
 
@@ -1222,9 +1222,9 @@ IV. Forma en que los partidos políticos ejercerán en común sus prerrogativas.
 
 El convenio deberá presentarse ante el Instituto Estatal Electoral, el que resolverá si se reúnen los requisitos.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Los partidos políticos nacionales y locales de nuevo registro no podrán postular en candidatura común, hasta después de haber participado en un proceso electoral local, postulando candidaturas en forma directa y sin coaliciones.
 
@@ -1272,9 +1272,9 @@ Tratándose de la pérdida de un partido de carácter nacional, en el ámbito lo
 
 #### CAPÍTULO I · Disposiciones preliminares
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
 
 La organización, preparación, desarrollo y vigilancia de los procesos electorales locales, es una función pública del Estado que se ejerce a través de un organismo público local electoral dotado de autonomía, con personalidad jurídica, patrimonio propio, independiente en sus decisiones y funcionamiento, y profesional en su desempeño, denominado Instituto Estatal Electoral, cuya integración y funciones se determinan en la Constitución Federal y Local, así como en las leyes generales y locales de la materia.
 
@@ -1288,9 +1288,9 @@ Corresponde exclusivamente al Estado a través de los Poderes Legislativo y Ejec
 
 De igual forma le corresponde desarrollar en el Estado las actividades en materia de educación cívica, los procesos de consulta pública, y mecanismos de participación ciudadana en términos de lo previsto en la Ley General de instituciones y Procedimientos Electorales y en las disposiciones relativas y aplicables.
 
-*REFORMADO, P.O. 7 DE OCTUBREDE 2020*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 7 DE OCTUBREDE 2020*
 
 El Instituto Estatal Electoral de Nayarit tiene a su cargo los siguientes fines y atribuciones:
 
@@ -1362,9 +1362,9 @@ V. Órgano Interno de Control.
 
 #### CAPÍTULO II · Del Consejo Local Electoral y de su Presidencia
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Consejo Local Electoral residirá en la Ciudad de Tepic, en el ámbito de sus atribuciones, es el órgano de dirección superior y se integra por un Consejero Presidente y seis consejeros electorales, con derecho a voz y voto; el Secretario General y los representantes de los partidos políticos y en su caso, de los candidatos independientes, concurrirán a las sesiones sólo con derecho a voz; cada partido político y candidato independiente contarán con un representante propietario y un suplente en dicho órgano.
 
@@ -1376,9 +1376,9 @@ El Consejo Local Electoral será de carácter permanente y sesionará a convocat
 
 DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 85.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2016*
 
 El consejero presidente y los consejeros electorales del Consejo Local Electoral, rendirán la protesta respectiva de conformidad con las disposiciones aplicables.
 
@@ -1550,9 +1550,9 @@ XXXVII. Las demás que le señale esta ley y otras disposiciones legales aplicab
 
 y del Secretario General
 
-*REFORMADO, P.O 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O 28 DE SEPTIEMBRE DE 2026*
 
 La Presidencia del Instituto Estatal Electoral recaerá en la persona Consejera que ocupe la Presidencia del Consejo Local Electoral, quien tendrá, para el ejercicio de sus funciones, las siguientes atribuciones:
 
@@ -1720,9 +1720,9 @@ XIX. Preparar el proyecto de dictamen de asignación de Diputados por el princip
 
 XX. Las demás que le sean conferidas por el Consejo, el Consejero Presidente o le señale ésta u otras disposiciones legales.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Para ser Secretaria o Secretario General del Instituto Estatal Electoral, se requiere:
 
@@ -1752,9 +1752,9 @@ Contar con título que acredite haber cursado la Licenciatura en Derecho de por 
 
 Así como los requisitos previstos por el Reglamento de Elecciones para la designación de las Secretarías Generales de los Organismos Públicos Locales Electorales.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 89 Bis.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Las personas consejeras electorales del Consejo Local Electoral, tendrán las atribuciones y obligaciones siguientes:
 
@@ -1788,9 +1788,9 @@ Queda prohibida la contratación o financiamiento con recursos públicos de segu
 
 #### CAPÍTULO V · De la Junta Estatal Ejecutiva
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 La Junta Estatal Ejecutiva es el órgano directivo y técnico del Instituto Estatal Electoral; será presidida por la persona titular de la Presidencia del Instituto y se integrará por las personas titulares de la Secretaría General y de las Direcciones.
 
@@ -1852,9 +1852,9 @@ Para los efectos anteriores, el o los integrantes de la Junta que correspondan, 
 
 #### CAPÍTULO VI · De las Direcciones del Instituto
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las Direcciones del Instituto Estatal Electoral atenderán lo relativo a organización y capacitación electoral, educación cívica y fomento de la cultura democrática, jurídico y administración.
 
@@ -1926,9 +1926,9 @@ k. Acordar con el Consejero Presidente los asuntos de su competencia, y
 
 l. Las demás que le confiere esta ley.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Las personas titulares de las Direcciones del Instituto Estatal Electoral deberán cumplir los siguientes requisitos:
 
@@ -2028,9 +2028,9 @@ De igual forma el proceso de designación de Consejeros Electorales Municipales,
 
 El Presidente y los Consejeros Municipales tendrán voz y voto. El Secretario y los representantes de los partidos políticos y candidatos independientes únicamente derecho a voz.
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 94.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 7 DE OCTUBRE DE 2020*
 
 Para ser Presidente o Secretario de los Consejos Municipales Electorales, al igual que sus respectivos suplentes, preferentemente deberán tener el grado de licenciatura y como mínimo nivel medio superior. Se preferirá a quienes cuenten con estudios de educación superior.
 
@@ -2050,9 +2050,9 @@ IV. Tener como mínimo veinticinco años de edad al momento de la designación.
 
 *DEROGADO [ÚLTIMO PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Los Consejos Municipales Electorales deberán iniciar su funcionamiento a más tardar en la primera quincena de febrero del año de la elección.
 
@@ -2202,23 +2202,23 @@ XI. Las demás que le confiera esta ley, el Consejo Municipal Electoral y su Pre
 
 #### CAPÍTULO IX · De las Mesas Directivas de Casilla
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 100.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las mesas directivas de casilla son los órganos que tienen a su cargo la recepción, escrutinio y cómputo de los votos sufragados en las secciones electorales y cuyos integrantes serán designados y actuarán en los términos de las disposiciones aplicables.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO X · Del Órgano Interno de Control
 
-*ADICIONADA, P.O. 5 DE OCTUBRE DE 2016*
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
 
 ##### Sección Única · Del Titular del Órgano Interno de Control y sus Facultades
 
-*REFORMADO, P.O. 8 DE OCTUBRE DE 2025*
+*ADICIONADA, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 101.
+
+*REFORMADO, P.O. 8 DE OCTUBRE DE 2025*
 
 El Instituto Estatal Electoral de Nayarit contará con un Órgano Interno de Control, dotado con autonomía técnica y de gestión, para decidir sobre su funcionamiento y resoluciones; encargado de prevenir, corregir, investigar y calificar actos y omisiones que pudieran constituir responsabilidades administrativas de personas servidoras públicas del Instituto y de particulares vinculados con faltas no graves; para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa de Nayarit; revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos a cargo del Instituto; así como la fiscalización de los ingresos y egresos del Instituto.
 
@@ -2250,9 +2250,9 @@ VI.- No ser o haber sido dirigente de partido político nacional, estatal o muni
 
 VII.- No haber ejercido ministerio de algún culto religioso, en los tres años anteriores a su designación.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 102.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Órgano Interno de Control tendrá las atribuciones siguientes:
 
@@ -2336,9 +2336,9 @@ XXXI. Compulsar y certificar, por conducto de su titular, los documentos que obr
 
 XXXII. Las demás que le otorgue la constitución federal, la del Estado, esta y las demás leyes aplicables en la materia.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 103.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Titular del Órgano Interno de Control podrá ser sancionado por las siguientes causas graves de responsabilidad administrativa:
 
@@ -2350,9 +2350,9 @@ III. Sustraer, destruir, ocultar o utilizar indebidamente la documentación e in
 
 IV. Conducirse con parcialidad en los procedimientos de supervisión e imposición de sanciones a que se refiere esta ley.
 
-*REFORMADO, P.O. 8 DE OCTUBRE DE 2025*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 8 DE OCTUBRE DE 2025*
 
 El Órgano Interno de Control para el cumplimiento de sus funciones contará al menos con las unidades administrativas de auditoría y fiscalización, autoridad investigadora, substanciadora y resolutora, así como un abogado defensor de oficio.
 
@@ -2362,15 +2362,15 @@ El Órgano Interno de Control para el cumplimiento de sus funciones contará al 
 
 Las personas servidoras públicas adscritas al Órgano Interno de Control y, en su caso, las personas profesionales contratadas para la práctica de auditorías, serán nombradas y removidas libremente por su titular de acuerdo con lo establecido en esta ley, y deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades, así como de sus actuaciones y observaciones.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Los órganos, áreas ejecutivas y servidores públicos del Instituto estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones legales.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Si transcurrido el plazo establecido por el Órgano Interno de Control, el órgano o área fiscalizada, sin causa justificada, no presenta el informe o documentos que se le soliciten, el Órgano Interno de Control procederá a fincar las responsabilidades que correspondan conforme a derecho.
 
@@ -2380,13 +2380,13 @@ El Órgano Interno de Control, además de imponer la sanción respectiva, requer
 
 Durante el desahogo de los procedimientos administrativos tendientes, en su caso, al fincamiento de responsabilidades, los servidores públicos tendrán asegurado el ejercicio de los derechos fundamentales establecidos en la Constitución Federal y la Local, y podrán interponer el juicio respectivo para dirimir los conflictos o diferencias laborales.
 
-*REFORMADA SU NUMERACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO XI · Disposiciones Comunes
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
+*REFORMADA SU NUMERACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 107.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Los integrantes del Consejo Local Electoral y los Consejos Municipales Electorales, deberán rendir la protesta de guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen, cumplir con las normas contenidas en esta ley y desempeñar leal y patrióticamente la función que se les ha encomendado.
 
@@ -2396,25 +2396,25 @@ Los presidentes y los consejeros de los órganos municipales, lo harán ante un 
 
 El secretario y los representantes de los partidos políticos y candidatos independientes, ante el presidente del órgano electoral que corresponda.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Una vez designadas las presidencias de los consejos municipales electorales, los partidos políticos deberán acreditar a sus representantes a efecto de que estén presentes en la sesión de instalación; en todo caso contarán con diez días posteriores a la instalación del Consejo Municipal Electoral correspondiente.
 
 Vencido este plazo los partidos que no acrediten oportunamente, no formarán parte del organismo electoral respectivo.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Cuando el representante propietario o en su caso, el suplente, no asistan sin causa justificada a las sesiones del órgano electoral ante el cual se encuentran acreditados, el mismo órgano electoral, al registrar la segunda falta de algún representante, comunicará el hecho a la dirigencia partidaria o al candidato independiente que corresponda a efecto de que de inmediato garantice su asistencia.
 
 Los Consejos Municipales Electorales notificarán por escrito al Consejo Local Electoral de las resoluciones tomadas al respecto.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las sesiones del Consejo Local Electoral y de los Consejos Municipales Electorales serán públicas y los acuerdos se tomarán por mayoría de votos.
 
@@ -2428,9 +2428,9 @@ Para que los Consejos puedan sesionar, será necesario que estén presentes la m
 
 En todos los casos las resoluciones se tomarán por mayoría de votos y en caso de empate el Presidente tendrá voto de calidad.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 112.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 En caso de ausencia temporal del Presidente del Consejo Local Electoral, entrará en funciones el consejero electoral que determine la mayoría.
 
@@ -2438,9 +2438,9 @@ Tratándose del Presidente de un Consejo Municipal, fungirá el suplente y en au
 
 Las ausencias de los Consejeros Municipales propietarios a las sesiones serán cubiertas por los Consejeros suplentes comunes en forma indistinta.
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 113.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
 
 Los concurrentes a las sesiones de los órganos electorales, guardarán el debido orden en el recinto donde se celebren.
 
@@ -2464,15 +2464,15 @@ Los Consejos Municipales Electorales, dentro de las cuarenta y ocho horas siguie
 
 En idéntica forma procederán respecto de las subsecuentes sesiones.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 ### TÍTULO SEXTO · De la Coordinación con el Instituto Nacional Electoral
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 #### CAPÍTULO ÚNICO · De los Convenios de Colaboración
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 116.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El Instituto Estatal Electoral por medio de su Consejero Presidente, celebrará a más tardar el día 31 de diciembre del año anterior al de la elección, los convenios y anexos técnicos con el Instituto Nacional Electoral, necesarios para el desarrollo del proceso local electoral.
 
@@ -2484,9 +2484,9 @@ La firma del convenio de coordinación y colaboración con el Instituto Nacional
 
 #### CAPÍTULO I · Del Proceso Electoral y sus Etapas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 117.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
 
 El proceso electoral es el conjunto de actos ordenados por la Constitución Política de los Estados Unidos Mexicanos, la Particular del Estado y las leyes de la materia, realizados por las autoridades electorales, los partidos políticos y la ciudadanía, que tienen por objeto la renovación periódica y democrática de los integrantes de los poderes Legislativo y Ejecutivo, así como de los ayuntamientos de la entidad. En dichos procesos debe cumplirse el principio de paridad, así como promover la inclusión de grupos en situación de vulnerabilidad.
 
@@ -2576,9 +2576,9 @@ Los partidos políticos y precandidatos que no realicen precampañas, tendrán d
 
 #### CAPÍTULO III · Del Registro de Candidatos
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 123.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Tienen derecho a solicitar el registro de candidatos o candidatas a cargos de elección popular, los partidos políticos o coaliciones acreditados ante el Instituto Estatal Electoral, así como los ciudadanos de manera independiente, en los términos y condiciones establecidos en esta ley.
 
@@ -2588,9 +2588,9 @@ Para el registro de candidatos o candidatas a todo cargo de elección popular, e
 
 La plataforma electoral deberá presentarse para su registro ante el Instituto Estatal Electoral, en los términos y plazos que para cada cargo determine la autoridad electoral en la reglamentación atinente. Del registro se expedirá la constancia correspondiente.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2013*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2013*
 
 Las solicitudes de registro de las candidaturas, deberán sujetarse a las siguientes reglas:
 
@@ -2766,9 +2766,9 @@ I. Para el registro de candidatos a Gobernador del Estado, el día 63 anterior a
 
 II. Para el registro de candidatos a integrantes de los ayuntamientos y a Diputados por ambos principios, el día 33 anterior al día de la jornada electoral.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Dentro de los plazos establecidos por el artículo 125 de la presente ley, los partidos políticos y coaliciones podrán sustituir libremente a los candidatos cuyo registro hubiesen solicitado. Concluidos aquellos, el consejo electoral correspondiente, sólo hará sustitución de candidatos por causa de muerte, inhabilitación o incapacidad acreditada y certificada por institución pública o bien por renuncia voluntaria y expresamente ratificada ante el órgano electoral competente, lo que tendrá por objeto la cancelación de su registro, para efecto de la sustitución correspondiente.
 
@@ -2796,15 +2796,15 @@ Las campañas electorales darán inicio a partir de la autorización del registr
 
 El día de la elección y los tres que antecedan, no se permitirá la celebración de mítines, reuniones públicas ni cualquier otro acto de propaganda político-electoral.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 En la propaganda política o electoral se privilegiará la difusión de la ideología, principios, propuestas de los partidos o candidatos, el respeto a las instituciones o la promoción de la participación ciudadana para el ejercicio del poder público. Las autoridades garantizarán el derecho de reunión y el orden público en los actos de proselitismo político.
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 134.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
 
 Se prohíbe a los partidos políticos, simpatizantes, militantes, candidatos o cualquier persona, realizar expresiones que calumnien a las personas o realizar actos de violencia política de género.
 
@@ -2838,9 +2838,9 @@ La propaganda que durante la campaña, difundan los partidos políticos, las coa
 
 Cuando a través de opiniones personales, difundidas por los medios de comunicación colectiva, se cause daño a la imagen y fama pública de un partido político, coalición o de sus candidatos, deberá prestarse en estos, la obligación de que el agraviado tenga derecho de réplica en el mismo espacio y horario y por tiempo equivalente al utilizado en la difusión de las opiniones. Esta aclaración se tramitará a petición de parte interesada por conducto del Instituto.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 138.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 La propaganda que los partidos políticos, las coaliciones y los candidatos realicen en la vía pública por cualquier medio, se sujetará a lo previsto por esta ley, así como a las disposiciones administrativas contenidas en los Reglamentos y Bandos Municipales.
 
@@ -2996,13 +2996,13 @@ XXI. Discapacidad: es la consecuencia de la presencia de una deficiencia o limit
 
 XXII. Diversidad Sexual: hace referencia a todas las posibilidades de asumir, expresar y vivir la sexualidad, así como de asumir identidades y preferencias sexuales, distintas en cada cultura y persona. Es el reconocimiento de que todos los cuerpos, todas las sensaciones y todos los deseos tienen derecho a existir y manifestarse sin más límites que el respeto a los derechos de las otras personas.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO V · De los Actos Anticipados de Precampaña o Campaña
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 144.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Se prohíbe realizar actos anticipados de precampaña o campaña a quienes aspiren a obtener un cargo de elección popular por parte de algún partido político, coalición o de manera independiente.
 
@@ -3014,9 +3014,9 @@ Quien impugne por actos anticipados de campaña, deberá reunir y presentar los 
 
 #### CAPÍTULO VI · De la Ubicación de las Casillas y Mesas Directivas
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 145.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 En cada sección electoral se instalará una casilla donde funcionará la mesa directiva respectiva, para recibir la votación de los ciudadanos residentes en la misma, la cual para su ubicación e integración se sujetará a lo que establece la ley de la materia.
 
@@ -3040,9 +3040,9 @@ DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
 DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
-*DEROGADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO VII
+
+*DEROGADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 151.
 
@@ -3070,9 +3070,9 @@ DEROGADO, P.O. 5 DE OCTUBRE DE 2016
 
 #### CAPÍTULO VIII · De la Documentación y Material Electoral
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 157.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
 
 Para la emisión del voto, el Consejo Local Electoral ordenará, atendiendo en su caso los criterios y lineamientos del Instituto Nacional Electoral, la impresión de las boletas electorales, las cuales contendrán:
 
@@ -3124,9 +3124,9 @@ En caso de cancelación o sustitución de uno o más candidatos, las boletas que
 
 Para la elección de Diputados y Regidores por el principio de Representación Proporcional, se utilizará la misma boleta de la elección de Mayoría Relativa respectiva. Cuando el partido político no registre candidatos por el sistema de mayoría relativa en algún distrito o demarcación municipal, el rectángulo indicará: “voto válido para representación proporcional”.
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 161.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 A más tardar quince días antes de la elección deberán estar en poder de los Consejos Municipales Electorales las boletas para la votación, las que serán selladas al reverso por el Secretario del Consejo, el cual será apoyado por los Capacitadores y Supervisores Electorales del Instituto Nacional Electoral, en términos de lo dispuesto por el Reglamento de Elecciones.
 
@@ -3174,9 +3174,9 @@ XI. Formato del acta de la jornada electoral.
 
 A los presidentes de mesas directivas de las casillas especiales les será entregada la documentación y materiales a que se refieren las fracciones anteriores, con excepción de la lista nominal de electores con fotografía, en su caso recibirán los medios informáticos necesarios para verificar que los electores que acudan a votar se encuentren inscritos en la lista nominal de electores que corresponde al domicilio consignado en su credencial para votar. El número de boletas que reciban no será superior a 1,500.
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016]*
-
 ###### Artículo 163.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016]*
 
 Los formatos de actas para la jornada electoral y resultados electorales de cada elección deberán contener:
 
@@ -3230,15 +3230,15 @@ Las actas de jornada electoral y de resultados electorales deberán elaborarse e
 
 ##### SECCIÓN PRIMERA · Sistema de seguridad de las elecciones
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 La realización de encuestas y sondeos de opinión sobre asuntos electorales, se sujetará a lo establecido por la Constitución Federal y las leyes correspondientes.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 165.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Ninguna autoridad puede durante la jornada electoral aprehender a los integrantes de las mesas directivas de casilla, a los representantes de los partidos políticos, o a un elector, sino hasta después de que haya votado, salvo los casos de flagrante delito o de orden expresa del Presidente de la mesa directiva de casilla respectivo.
 
@@ -3250,9 +3250,9 @@ El día de la elección, sólo pueden portar armas los miembros uniformados de l
 
 El día de la elección y el anterior, se prohíbe la venta de bebidas embriagantes. Quien infrinja esta disposición será sancionado en los términos de la ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 168.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 El día de la elección los juzgados, las oficinas del Ministerio Público y los despachos de los Notarios Públicos, se mantendrán abiertos y presentes sus titulares y empleados, para cumplir con sus funciones. Su servicio será gratuito.
 
@@ -3294,9 +3294,9 @@ A los infractores que no acaten sus órdenes, los mandará detener por medio de 
 
 El Presidente de la mesa directiva suspenderá la votación en caso de que alguna persona trate de intervenir con violencia, para alterar el orden. Cuando lo considere conveniente, dispondrá que se reanude la votación, dejando constancia de los hechos en el acta de la jornada electoral correspondiente.
 
-*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 174.
+
+*REFORMADO [PRIMER PÁRRAFO] P.O. 5 DE OCTUBRE DE 2016*
 
 El Secretario de la casilla deberá recibir los documentos que contengan impugnaciones, así como los que sirvan para hacer valer la protesta con las pruebas documentales que presenten los representantes de los partidos, sin que pueda mediar discusión sobre su admisión. Estos escritos se presentarán por duplicado al concluir el escrutinio y cómputo, distribuyéndose de la siguiente manera:
 
@@ -3360,9 +3360,9 @@ III. Se advierta, al momento de la instalación, que éste se pretende realizar 
 
 IV. Las condiciones del local no permitan asegurar la libertad o el secreto del voto o el fácil acceso de los electores, o bien no se ofrezcan condiciones que garanticen la realización de las operaciones electorales o para resguardar de las inclemencias del tiempo a los funcionarios de la mesa, a los votantes y a la documentación, siendo en este caso necesario que los funcionarios y representantes presentes acuerden reubicar la casilla.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 178.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 En los casos de cambio de ubicación de la casilla por causa justificada, y con la conformidad expresa de los representantes ante la mesa directiva o representantes generales, en su caso, se deberá cumplir con el requisito de que el nuevo sitio estará comprendido en la misma sección y el lugar adecuado más próximo, debiéndose dejar aviso de la nueva ubicación en el exterior del lugar original, haciendo constar en el acta de la jornada la causa justificada para la instalación en un sitio distinto, la cual deberá ser firmada por los integrantes de la mesa y representantes.
 
@@ -3370,9 +3370,9 @@ En los casos de cambio de ubicación de la casilla por causa justificada, y con 
 
 Instalada la casilla, sus miembros no deberán retirarse hasta la clausura de la misma, salvo caso fortuito o de fuerza mayor.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 180.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Mientras se reciba la votación en la casilla, permanecerán en ella únicamente sus integrantes, los representantes y los ciudadanos pendientes de votar.
 
@@ -3428,9 +3428,9 @@ I. Si el elector está impedido físicamente o no sabe leer ni escribir, de requ
 
 II. Si el elector pertenece a las fuerzas armadas o a la policía, debe presentarse a votar individualmente, sin armas y sin vigilancia o mando superior alguno.
 
-*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 185 Bis.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
 
 En las casillas especiales para recibir la votación de los electores que transitoriamente se encuentren fuera de su sección se aplicarán, en lo procedente, las reglas establecidas en los artículos anteriores y las siguientes:
 
@@ -3456,9 +3456,9 @@ Clausura de las Casillas
 
 A las dieciocho horas se cerrará la votación, o antes si ya hubiesen votado todos los electores inscritos en la lista nominal correspondiente. Si a la hora señalada, aún se encontraran en la casilla electores sin votar, continuará recibiéndose la votación hasta que los presentes hayan sufragado.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 187.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Cerrada la votación, se anotará en el acta de la jornada la hora de cierre, con anotación de los representantes de los partidos políticos y candidatos independientes.
 
@@ -3550,9 +3550,9 @@ En ningún caso se sumarán a los votos nulos las boletas sobrantes que fueron i
 
 VIII. El Presidente de la mesa directiva declarará los resultados de la votación y los fijará en el exterior de la casilla, los que serán firmados por éste y los representantes que así deseen hacerlo.
 
-*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 190 BIS.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
 
 El escrutinio y cómputo en elecciones concurrentes, y en caso de casilla única, se realizará conforme a las reglas siguientes:
 
@@ -3576,9 +3576,9 @@ Tratándose de partidos coaligados o en candidatura común, si apareciera cruzad
 
 Se levantará un acta de escrutinio y cómputo para cada elección y se integrarán los paquetes electorales en términos de lo dispuesto por la Ley General de Instituciones y Procedimientos Electorales.
 
-*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 190 Ter.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Para realizar el cómputo y escrutinio del voto de los residentes en el extranjero para la elección de Gobernador, el Instituto Estatal Electoral se sujetará a lo dispuesto por el Libro Sexto, relativo al Voto de los Mexicanos Residentes en el Extranjero, de la Ley General de Instituciones y Procedimientos Electorales.
 
@@ -3606,9 +3606,9 @@ En forma adicional a los sobres referidos, por fuera del paquete electoral se fi
 
 #### CAPÍTULO V · Del Envío y Recepción de los Paquetes Electorales
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 192.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 La entrega de los paquetes electorales se realizará en términos del análisis de viabilidad, aprobación, ejecución y seguimiento de los mecanismos de recolección de los paquetes electorales, que apruebe el Instituto Nacional Electoral a través de sus juntas y consejos distritales, conforme a lo dispuesto en el Reglamento de Elecciones.
 
@@ -3634,9 +3634,9 @@ II. Dentro de las siguientes doce horas, cuando se trate de casillas urbanas fue
 
 III. Dentro de las siguientes veinticuatro horas, cuando se trate de casillas ubicadas en la zona rural.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 194.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2020*
 
 Los Consejos Municipales Electorales con anticipación a la jornada podrán determinar la ampliación de los plazos, para aquellas casillas en que así se justifique, cuya determinación deberá ser notificada inmediatamente a la junta local ejecutiva del Instituto Nacional Electoral.
 
@@ -3676,9 +3676,9 @@ V. Los Consejeros y representantes acreditados ante el Consejo contarán con los
 
 Para el mejor conocimiento de los ciudadanos, concluido el plazo a que se refiere la entrega de paquetes y expedientes electorales, el Presidente deberá fijar en el exterior del local del Consejo los resultados preliminares de las elecciones.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 195 Bis.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
 
 En el presente Título, se atenderán de ser el caso, las reglas, lineamientos, criterios y formatos que para tales efectos emita el Instituto Nacional Electoral en el ejercicio de sus atribuciones.
 
@@ -3890,9 +3890,9 @@ Los Presidentes de los Consejos Municipales Electorales, conservarán en su pode
 
 De igual manera, tomarán las medidas necesarias para el depósito, en el lugar acordado para el efecto, de los sobres conteniendo las boletas de los votos válidos, votos anulados y las que se hubiesen inutilizado hasta la conclusión del proceso electoral, y en un término de tres meses de concluido, se procederá a su destrucción.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2013*
-
 ###### Artículo 206.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2013*
 
 Las sesiones de cómputo municipal, se realizarán sucesiva e ininterrumpidamente hasta su conclusión. Podrán decretarse hasta tres recesos, los cuales no se extenderán por más de ocho horas, cada uno de ellos. En todo caso, los Consejos Municipales Electorales deberán concluir sus trabajos en un plazo máximo de setenta y dos horas a partir del momento de la instalación; en el caso de tener que realizar el recuento de votos, el consejo municipal podrá determinar la ampliación del plazo.
 
@@ -3904,9 +3904,9 @@ Los Presidentes de los Consejos Municipales Electorales, autorizarán respectiva
 
 Las sesiones de cómputo municipal, al instalarse, darán inicio con la elaboración de un acta circunstanciada.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO II · Del Cómputo Estatal y Declaración de Validez
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 de las Elecciones de Gobernador y Diputados
 
@@ -4060,9 +4060,9 @@ De igual manera, el Presidente tomará las medidas necesarias para el depósito,
 
 #### CAPÍTULO III · Del recuento total de votos
 
-*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
-
 ###### Artículo 213.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2020*
 
 Cuando se den los supuestos a que se refieren las fracciones II, III y IV del artículo 197 en relación a lo establecido por los artículos 199, 200 y 209 de esta ley, en más del veinte por ciento de las casillas electorales que comprendan los cómputos a que se refieren cada uno de los mencionados preceptos, se procederá al recuento total de la votación que se computa, siempre y cuando la diferencia entre el primero y segundo lugar sea igual o menor al dos por ciento.
 
@@ -4098,17 +4098,17 @@ c) Al mayor porcentaje se le restará el que le sigue en magnitud y la diferenci
 
 Cuando el Consejo Local Electoral ordene el recuento total de votos de alguna elección, se continuará con el desarrollo de la sesión de cómputo hasta su conclusión; una vez realizada por parte de los Consejos Municipales Electorales, la totalidad de los cómputos ordenados, el Consejero Presidente del Consejo Local Electoral, convocará con una anticipación no menor a veinticuatro horas, a sesión extraordinaria del Consejo para efectuar los cómputos definitivos y proceder con los actos que correspondan en los términos de la presente ley.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
-
 ### TÍTULO DÉCIMO · Del Régimen Sancionador Electoral
 
-*REFORMADA SU NUMERACIÓN Y ADICIONADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 #### CAPÍTULO I · De los sujetos, conductas sancionables y sanciones
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
+*REFORMADA SU NUMERACIÓN Y ADICIONADA SU DENOMINACIÓN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 216.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Son sujetos de responsabilidad por infracciones cometidas a las disposiciones electorales contenidas en esta ley:
 
@@ -4138,9 +4138,9 @@ Cuando el Instituto tenga conocimiento de que un extranjero pretenda inmiscuirse
 
 En el caso de infracciones cometidas por los observadores electorales o las organizaciones de observadores electorales se estará a lo previsto en la Ley General de Instituciones y Procedimientos Electorales.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 217.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de los partidos políticos a la presente Ley:
 
@@ -4174,9 +4174,9 @@ XI. La omisión o el incumplimiento de la obligación de borrar y retirar su pro
 
 XII. La comisión de cualquier otra falta de las previstas en esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de los aspirantes, precandidatos o candidatos a cargos de elección popular a la presente ley:
 
@@ -4202,9 +4202,9 @@ VII. La omisión o el incumplimiento de la obligación de borrar y retirar su pr
 
 VIII. El incumplimiento de cualquiera de las disposiciones contenidas en esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 219.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de los aspirantes y candidatos independientes a cargos de elección popular a la presente ley:
 
@@ -4246,9 +4246,9 @@ XV. La omisión o el incumplimiento de la obligación de borrar y retirar su pro
 
 XVI. El incumplimiento de cualquiera de las disposiciones contenidas en esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 220.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de los ciudadanos, de los dirigentes y afiliados a partidos políticos, o en su caso de cualquier persona física o moral, a la presente Ley:
 
@@ -4272,9 +4272,9 @@ IV. El incumplimiento a las resoluciones o acuerdos emitidos por los órganos de
 
 V. El incumplimiento de cualquiera de las disposiciones contenidas en esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 221.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de las autoridades o los servidores públicos, según sea el caso, de cualquiera de los poderes del Estado y de los municipios, órganos autónomos locales, y cualquier otro ente público a la presente ley:
 
@@ -4302,15 +4302,15 @@ VIII. El incumplimiento a las resoluciones o acuerdos emitidos por los órganos 
 
 IX. El incumplimiento de cualquiera de las disposiciones contenidas en esta ley.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 222.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de los notarios públicos, a la presente ley, el incumplimiento de las obligaciones de mantener abiertas sus oficinas el día de la elección y de atender las solicitudes que les hagan las autoridades electorales, los funcionarios de casilla, los ciudadanos y los representantes de partidos políticos y candidatos, para dar fe de hechos o certificar documentos concernientes a la elección.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 223.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de las organizaciones de ciudadanos que pretendan constituir partidos políticos estatales a la presente ley:
 
@@ -4320,9 +4320,9 @@ II. Permitir que en la creación del partido político intervengan organizacione
 
 Realizar o promover la afiliación colectiva de ciudadanos a la organización o al partido para el que se pretenda registro.
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 224.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Constituyen infracciones de las organizaciones sindicales, laborales o patronales, o de cualquier otra agrupación con objeto social diferente a la creación de partidos políticos, así como de sus integrantes o dirigentes, cuando actúen o se ostenten con tal carácter, o cuando dispongan de los recursos patrimoniales de su organización, a la presente ley:
 
@@ -4330,9 +4330,9 @@ I. Intervenir en la creación y registro de un partido político estatal o en ac
 
 II. El incumplimiento, en lo conducente, de cualquiera de las disposiciones contenidas en esta Ley.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 225.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Las infracciones señaladas en los artículos anteriores serán sancionadas conforme a lo siguiente:
 
@@ -4412,9 +4412,9 @@ b) Con suspensión, destitución del cargo, inhabilitación para obtener algún 
 
 VIII. Respecto de los notarios públicos, el Consejo Local integrará un expediente que se remitirá a la autoridad competente, para que proceda en los términos de la legislación aplicable; estos últimos deberán comunicar al instituto, dentro del plazo de un mes, las medidas que haya adoptado y las sanciones impuestas. En todo caso, la autoridad competente ordenará las medidas cautelares a fin de que la conducta infractora cese de inmediato.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
-
 ###### Artículo 226.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2016*
 
 Para la individualización de las sanciones a que se refiere este Título, una vez acreditada la existencia de una infracción y su imputación, la autoridad electoral deberá tomar en cuenta las circunstancias que rodean la contravención de la norma administrativa, entre otras, las siguientes:
 
@@ -4450,9 +4450,9 @@ Los recursos obtenidos por la aplicación de sanciones económicas derivadas de 
 
 I. Una vez recaudado los recursos correspondientes, el Instituto o la autoridad hacendaria, en su caso, remitirán los montos en un plazo no mayor a 30 días hábiles, se realizará la trasferencia de los montos correspondientes a la Junta de Gobierno del Consejo de Ciencia y Tecnología del Estado de Nayarit.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO II · Del Procedimiento Administrativo Sancionador
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 227.
 
@@ -4564,9 +4564,9 @@ En el caso de existir imposibilidad material para compulsar las copias simples q
 
 Para la resolución expedita de las quejas o denuncias y con el objeto de determinar en una sola resolución sobre dos o más de ellas, procederá decretar la acumulación por litispendencia, conexidad, o cuando exista vinculación de dos o más expedientes de procedimientos por que existan varias quejas o denuncias contra un mismo denunciado, respecto de una misma conducta y provengan de una misma causa.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO III · Del Procedimiento Ordinario Sancionador
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 232.
 
@@ -4674,9 +4674,9 @@ El Secretario del Consejo Local o municipal correspondiente podrá solicitar a l
 
 Las diligencias que se realicen en el curso de la investigación deberán ser efectuadas por la Dirección Jurídica del Instituto Estatal o en su caso el Secretario del Consejo Municipal correspondiente, a través del servidor público que se designe.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 239.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Dirección Jurídica del Instituto Estatal o en su caso, la persona titular de la Secretaría del Consejo Municipal correspondiente, pondrá el expediente a la vista de las partes para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, procederá a elaborar el proyecto de resolución correspondiente, en un término no mayor a diez días contados a partir del desahogo de la última vista. Vencido el plazo antes mencionado. se podrá ampliar mediante acuerdo en el que se señalen las causas que lo motiven; la ampliación no podrá exceder de diez días
 
@@ -4724,9 +4724,9 @@ El consejero electoral que disienta de la mayoría podrá formular voto particul
 
 En el desahogo de los puntos del orden del día en que el consejo electoral correspondiente, deba resolver sobre los proyectos de resolución relativos a quejas o denuncias, éstos se agruparán y votarán en un solo acto, salvo que alguno de sus integrantes proponga su discusión por separado.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
-
 #### CAPÍTULO IV · Del Procedimiento Especial Sancionador
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 5 DE OCTUBRE DE 2016*
 
 ###### Artículo 241.
 
@@ -4860,15 +4860,15 @@ I. Declarar la inexistencia de la violación objeto de la queja o denuncia y, en
 
 II. Imponer las sanciones que resulten procedentes en términos de lo dispuesto en esta ley.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
-
 ### TÍTULO DÉCIMO PRIMERO · De las Candidaturas Independientes
+
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
 
 #### CAPÍTULO I · Aspectos Generales
 
-*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 252.
+
+*REFORMADO, P.O. 5 DE OCTUBRE DE 2023*
 
 El derecho de la ciudadanía de solicitar su registro, de manera independiente a los partidos políticos, será libre de discriminación alguna por razón de género, étnico, discapacidad, de la diversidad sexual y otros grupos vulnerables, debiendo sujetarse a los requisitos, condiciones y términos establecidos en la Constitución Local y en la presente Ley.
 
@@ -4886,9 +4886,9 @@ IV. Regidurías para la integración de Ayuntamientos por el principio de mayor�
 
 No procederá en ningún caso, el registro de aspirantes a una candidatura independiente por el principio de representación proporcional.
 
-*FE DE ERRATAS, P.O. 8 DE OCTUBRE DE 2020*
-
 ###### Artículo 254.
+
+*FE DE ERRATAS, P.O. 8 DE OCTUBRE DE 2020*
 
 Tratándose de candidaturas independientes, la fórmula de propietario y suplente a una diputación, deberá estar integrada por candidatos y candidatas del mismo género, excepto cuando la fórmula sea presidida por masculino, se podrá registrar suplente del género femenino y en ningún caso a la inversa.
 
@@ -4912,9 +4912,9 @@ IV. Del registro de Candidaturas Independientes.
 
 #### CAPÍTULO III · De la Convocatoria
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
-
 ###### Artículo 257.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE OCTUBRE DE 2023*
 
 El Consejo Local Electoral emitirá la Convocatoria dirigida a la ciudadanía nayarita interesada en postularse a una Candidatura Independiente, procurando la participación de la población indígena, personas con discapacidad, personas de la diversidad sexual y otros grupos vulnerables, debiendo señalar los cargos de elección popular a los que pueden aspirar, los requisitos que deben cumplir, la documentación comprobatoria requerida, los plazos para recabar el apoyo ciudadano correspondiente, los topes de gastos que pueden erogar y los formatos para ello.
 
@@ -5256,9 +5256,9 @@ En caso de que los referidos representantes falten a las sesiones a las que fuer
 
 Las y los candidatos independientes podrán sustituir en todo tiempo a sus representantes en los órganos electorales.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
-
 ### TÍTULO DÉCIMO SEGUNDO · Del Voto de las y los Ciudadanos Nayaritas Residentes en el Extranjero
+
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
 
 #### CAPÍTULO I · Derecho al Voto en el Extranjero
 
@@ -5340,9 +5340,9 @@ El Instituto Estatal Electoral en coordinación con otros organismos públicos y
 
 Son aplicables las disposiciones de esta ley, en todo lo que no contravenga a la Ley General de Instituciones y Procedimientos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral y las demás leyes aplicables.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
-
 ### TÍTULO DÉCIMO TERCERO · De la Violencia Política
+
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O 7 DE OCTUBRE DE 2020*
 
 #### CAPÍTULO I · De la Violencia Política por Razones de Género
 

@@ -1205,9 +1205,9 @@ I. Realicen pesca de consumo doméstico, en temporada de veda, o con artes de pe
 
 II. Realicen actividades de acuacultura o pesca didáctica, sin contar con el permiso respectivo. La amonestación servirá de apoyo para determinar la multa a los reincidentes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 111.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
 La imposición de las multas señaladas en la fracción II del artículo 107 de esta Ley se determinará con el equivalente en Unidad de Medida y Actualización vigente:
 

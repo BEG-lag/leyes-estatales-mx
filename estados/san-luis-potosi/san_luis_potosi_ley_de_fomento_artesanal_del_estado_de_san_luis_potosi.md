@@ -217,9 +217,9 @@ Las relaciones laborales entre la Casa y sus trabajadores, se regirán por lo di
 
 #### CAPITULO I · Generalidades
 
-*REFORMADO, P.O. 07 DE OCTUBRE DE 2014*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 07 DE OCTUBRE DE 2014*
 
 La Casa contará con un Consejo Consultivo para el Desarrollo Artesanal del Estado, integrado por representantes de artesanos de comunidades indígenas, organizaciones de artesanos de la Entidad y demás miembros de las comunidades académica, cultural y artística vinculadas con la actividad artesanal.
 
@@ -409,9 +409,9 @@ XI. PINTURA POPULAR, y
 
 XII. Aquellas otras que por recomendación del Consejo y aprobación de la Junta de Gobierno del organismo, se determinen.
 
-*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
-
 ###### ARTICULO 30.
+
+*REFORMADO P.O. 23 DE NOVIEMBRE DE 2026*
 
 La Casa organizará anualmente el Concurso de la Artesanía Potosina, además podrá llevar la entrega de reconocimiento público y certificado artesanal potosino en las diferentes ramas de la producción artesanal, que tendrá como objetivo reconocer a las artesanas y artesanos del Estado así como impulsar principalmente, la adopción de mejores niveles de calidad en la producción artesanal.
 
@@ -569,11 +569,11 @@ III. Promover y desarrollar la obra artesanal de las comunidades como reconocimi
 
 IV. Promover y propiciar la creación de museos de artesanías o comunitarios, a través de organizaciones no gubernamentales y sociedad civil en general; y apoyar en los ya existentes la preservación, difusión y promoción de las piezas artesanales de las culturas del Estado.
 
+###### ARTICULO 42.
+
 *ADICIONADO, P.O. 24 DE MAYO DE 2018*
 
 *REFORMADO P.O. 14 DE OCTUBRE DE 2025*
-
-###### ARTICULO 42.
 
 Los ayuntamientos, en el ejercicio de sus atribuciones y en cumplimiento de las disposiciones legales aplicables a través del Departamento de Cultura Municipal o su equivalente, fortalecerán, preservarán, incentivarán y promoverán el desarrollo artesanal del municipio, destinando los recursos necesarios para tal efecto, con ello aumentar la producción y comercialización de las obras artesanales, en el mercado local, regional, estatal, nacional e internacional, promoviendo e instrumentando conjuntamente con los tres niveles de gobierno la suscripción de acuerdos y convenios de colaboración interinstitucional, así como programas necesarios para estos fines, en coordinación con las autoridades competentes en la materia.
 

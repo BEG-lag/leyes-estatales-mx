@@ -37,9 +37,9 @@ IV. Los Ayuntamientos de los municipios del Estado, así como la Administración
 
 La Gaceta Oficial se editará en la ciudad de Xalapa-Enríquez, aún cuando sus talleres se ubiquen en otro municipio, y se repartirá ampliamente en el territorio del estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
-
 ###### Artículo 4.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
 
 La Gaceta Oficial se editará de lunes a viernes con un tiraje suficiente de ejemplares para garantizar su distribución gratuita en términos de la presente Ley además destinarla a la venta particular.
 
@@ -151,21 +151,21 @@ Los instrumentos que deban ser publicados se presentarán en la Secretaría de G
 
 La Secretaría de Gobierno turnará a la Editora de Gobierno del Estado, para su publicación en la siguiente edición de la Gaceta Oficial, a más tardar a las diecinueve horas del día de su recepción, los instrumentos que señala el artículo 7 de esta Ley.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
 
 El secretario de Gobierno cuidará que la Gaceta Oficial sea distribuida y entregada gratuitamente en cantidad suficiente, a los Poderes del Estado, así como a los Ayuntamientos de los Municipios y a los Organismos Autónomos de Estado, para estar en posibilidad de cumplir y hacer cumplir las normas de observancia general.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
 
 Para efectos del artículo anterior, el Secretario de Gobierno procurará que se distribuya y entregue el Diario Oficial de la Federación, en cumplimiento del artículo 8 de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales.
 
-*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
-
 ###### Artículo 19.
+
+*REFORMADO, G.O. 5 DE AGOSTO DE 2005*
 
 Para la venta de la Gaceta Oficial, la autoridad competente fijará el precio por ejemplar para el público en general. Así mismo, instrumentará lo necesario para expenderla en las oficinas de Hacienda del Estado.
 

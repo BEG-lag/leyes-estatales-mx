@@ -73,9 +73,9 @@ De las necesidades del servicio
 
 Por necesidades del servicio se entiende, el conjunto de circunstancias o condiciones por las cuales, para cumplir con un deber legal y satisfacer el interés público se justifica disponer, en cualquier momento, de los recursos humanos, materiales y financieros, con la finalidad de hacer frente de manera oportuna, contundente, eficaz y eficiente a los objetivos de la Institución.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2016*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 26 DE OCTUBRE DE 2016*
 
 Atribuciones y obligaciones de Fuerza Civil
 
@@ -271,9 +271,9 @@ IV. Tener reconocida capacidad y probidad, no haber sido sentenciado por delito 
 
 V. Comprobar una experiencia mínima de cinco años en labores vinculadas con la seguridad pública.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Atribuciones y obligaciones del Comisario General
 
@@ -353,9 +353,9 @@ XXIX. Expedir certificaciones de los documentos existentes en el archivo a su ca
 
 XXX.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones Ayudantía General
 
@@ -383,9 +383,9 @@ VII. Suscribir los documentos relativos al ejercicio de sus atribuciones y aquel
 
 VIII.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Inspección General y Asuntos Internos
 
@@ -395,9 +395,9 @@ La Inspección General y Asuntos Internos es un órgano autónomo en sus funcion
 
 La Inspección General y Asuntos Internos será el órgano responsable del ejercicio disciplinario de la Institución.
 
-*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones de la Inspección General y Asuntos Internos
 
@@ -433,9 +433,9 @@ XIV.- Expedir certificaciones de los documentos existentes en el archivo a su ca
 
 XV.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones del Estado Mayor
 
@@ -479,9 +479,9 @@ XIII. Suscribir la documentación necesaria para el ejercicio de sus funciones y
 
 XIV.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De la Atribuciones y Obligaciones de la Sección I de Personal
 
@@ -519,9 +519,9 @@ XIII. Informar y coordinarse con las áreas correspondientes de la Secretaría s
 
 XIV.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De la Atribuciones y Obligaciones de la Sección II de Inteligencia.
 
@@ -589,9 +589,9 @@ XXVI. Recabar, mantener actualizado y disponible el registro y archivo de las ac
 
 XXVII.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones de la Sección III de Operaciones
 
@@ -669,9 +669,9 @@ XXI. Recabar, mantener actualizado y disponible el registro y archivo de las act
 
 XXII.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones de la Sección IV de Logística y Abastecimientos
 
@@ -709,9 +709,9 @@ XIII. Llevar el control y actualización del archivo a su cargo; y
 
 XIV.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 De las Atribuciones y Obligaciones de la Sección V Jurídica
 
@@ -747,9 +747,9 @@ XII. Informar y coordinarse con el área correspondiente de la Secretaría sobre
 
 XIII.- Las demás que establezca esta Ley, su Reglamento e instrumentos normativos aplicables.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Unidades Operativas
 
@@ -757,17 +757,17 @@ La base de las operaciones e intervenciones policiales que despliega Fuerza Civi
 
 Las Unidades Operativas constituyen el estado de fuerza de la Institución y ejercen las atribuciones en materia policial, de conformidad con la normatividad aplicable.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Función de las Unidades Operativas
 
 Las funciones de las Unidades Operativas son la prevención, reacción e investigación de los delitos y faltas administrativas en los términos que señalan las leyes y reglamentos. El Estado Mayor proveerá por conducto del Comisario General la información requerida para realizar de manera efectiva las misiones que le sean encomendadas.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Grupos de Servicio
 
@@ -775,9 +775,9 @@ Para satisfacer de manera inmediata las necesidades de las Unidades Operativas, 
 
 Los Grupos de Servicio constituyen la vinculación con las Secciones del Estado Mayor y las Unidades Operativas. Los Grupos de Servicio apoyan a las Unidades Operativas en el cumplimiento de sus funciones y misiones que le sean encomendadas, a través de apoyo administrativo y logístico.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Clasificación de las Unidades Operativas
 
@@ -787,9 +787,9 @@ I. Los pequeños Grupos son: Escuadra, Pelotón, Sección y Compañía; y
 
 II. Los grandes Grupos son: Grupo, Agrupamiento y Unidad; además, se componen por las unidades de servicios que se requieran.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Organización de las Unidades Operativas
 
@@ -821,9 +821,9 @@ VI.- Pelotón: es la unidad operativa que con carácter intermedio que ejecuta l
 
 VII.- Escuadra: es la unidad operativa de atención directa y primera en las operaciones policiales. Se integra por cuatro elementos y su mando.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 02 DE DICIEMBRE DE 2015*
-
 #### CAPÍTULO III · DEL NOMBRAMIENTO Y EJERCICIO DEL MANDO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 02 DE DICIEMBRE DE 2015*
 
 ###### Artículo 25.
 
@@ -841,9 +841,9 @@ Del Mando
 
 Se entenderá por mando a la autoridad ejercida por un superior jerárquico de la Institución en servicio activo, sobre sus inferiores o iguales en jerarquía, cuando éstos se encuentren subordinados a él en razón de su categoría, de su cargo o de su comisión.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Nombramiento y Ejercicio del Mando.
 
@@ -855,9 +855,9 @@ II.- El Mando Superior de la Institución corresponde al Secretario de conformid
 
 III.- El Mando Directo de la Institución corresponde al Comisario General de la Institución Policial Estatal Fuerza Civil de conformidad con la Ley. A propuesta del Titular del Estado Mayor, el Comisario nombrará a los Titulares de las Secciones del Estado Mayor, de los Mandos Operativos y Administrativos de la Institución no referidos en las fracciones que anteceden y en lo general formalizará los nombramientos de los cargos operativos emitidos por los titulares de las unidades superiores jerárquicas.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2015*
 
 Grupos de Asignaciones Especiales
 
@@ -877,9 +877,9 @@ De la Carrera Policial
 
 La Carrera Policial es el sistema de carácter obligatorio y permanente, conforme al cual se establecen los lineamientos que definen los procedimientos de Planeación, Ingreso, Profesionalización, Permanencia y Promoción, así como el procedimiento de Separación y Terminación de la Carrera Policial de los Integrantes, mismo que se establece en la Ley, Reglamento de Desarrollo Policial del Estado y demás normatividad aplicable.
 
-*ADICIONADO, P.O. 15 DE ABRILDE 2026*
-
 ###### Artículo 29 BIS.
+
+*ADICIONADO, P.O. 15 DE ABRILDE 2026*
 
 No podrá negarse el ingreso, profesionalización, permanencia o promoción en la carrera policial, por la única razón de que el aspirante porte tatuajes o perforaciones.
 

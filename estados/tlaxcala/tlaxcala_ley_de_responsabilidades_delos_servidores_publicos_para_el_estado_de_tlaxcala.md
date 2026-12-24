@@ -99,9 +99,9 @@ VII. Código de Procedimientos Penales: El Código de Procedimientos Penales del
 
 La referencia o remisión a artículos de esta ley que se hagan en la misma, se hará señalando el número del artículo correspondiente.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Días hábiles.
 
@@ -113,17 +113,17 @@ Autonomía de los procedimientos.
 
 Los procedimientos para la imposición de las sanciones a que se refiere esta ley se desarrollarán autónomamente en relación con cualquier otro procedimiento que tenga por objeto sancionar o investigar la conducta del servidor público, sin perjuicio de la tramitación conjunta de los procedimientos de juicio político y de declaración de procedencia de causa y desafuero.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Independencia de responsabilidades.
 
 La responsabilidad política a que se refiere esta ley es independiente de las responsabilidades administrativa, penal o civil en que incurra un servidor público.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2018*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 12 DE ABRIL DE 2018*
 
 Notificación de la resolución.
 
@@ -339,9 +339,9 @@ Turno del expediente.
 
 Una vez ratificada la denuncia, la Secretaría Parlamentaria dará cuenta del expediente a la Mesa Directiva, la que propondrá al Pleno se forme una Comisión Especial, a la que se le turne el expediente para que en forma coadyuvante con el denunciante reúnan y aporten los medios de prueba que acrediten plena responsabilidad política o no del servidor público enjuiciado.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2009*
-
 ###### Artículo 25 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2009*
 
 La Comisión Especial cantará con un plazo de quince días hábiles a partir de que se le turne el expediente respectivo para los efectos del artículo anterior.
 
@@ -671,13 +671,13 @@ Declaratoria de procedencia por delitos federales.
 
 En los casos en que la Cámara de Diputados del Congreso de la Unión, en términos del artículo 111 de la Constitución Política de los Estados Unidos Mexicanos, remita al Congreso declaratoria para proceder penalmente, por la comisión de delitos federales, en contra del Ejecutivo, diputados locales o magistrados del Tribunal Superior de Justicia, el Congreso procederá en los términos de lo establecido en los artículos 49 al 55 de esta ley, salvo que el Pleno del Congreso dé efectos de dictamen a la declaratoria de procedencia de la Cámara de Diputados del Congreso de la Unión, caso en el que se procederá a señalar día y hora para la celebración de la sesión privada en la que se someterá al Pleno dicha declaratoria de procedencia y se estará a lo establecido en los artículos 52 al 56 de esta ley.
 
-*DEROGADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
-
 ### TÍTULO CUARTO · RESPONSABILIDAD ADMINISTRATIVA
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
+*DEROGADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 #### Capítulo I · Sujetos y Causas
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 58.
 
@@ -711,9 +711,9 @@ En los casos en que la Cámara de Diputados del Congreso de la Unión, en térmi
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
-
 #### Capítulo II · Sanciones
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 66.
 
@@ -727,9 +727,9 @@ En los casos en que la Cámara de Diputados del Congreso de la Unión, en térmi
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
-
 #### Capítulo III · Procedimiento de Responsabilidad Administrativa y Aplicación de Sanciones Administrativas
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 69.
 
@@ -759,13 +759,13 @@ En los casos en que la Cámara de Diputados del Congreso de la Unión, en térmi
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-*DEROGADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
-
 ### TÍTULO QUINTO · Registro de la Situación Patrimonial de los Servidores Públicos
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
+*DEROGADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 #### Capítulo Único
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 76.
 

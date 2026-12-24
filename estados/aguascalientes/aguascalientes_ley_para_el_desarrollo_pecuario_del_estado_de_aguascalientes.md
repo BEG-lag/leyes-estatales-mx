@@ -679,9 +679,9 @@ Como forma de acreditación de la propiedad del ganado, el uso de la señal de s
 
 Mediante acuerdo del Titular de la Secretaría, que deberá publicarse en el Periódico Oficial del Estado, podrán delimitarse regiones donde será obligatorio el uso de la señal de sangre o tatuaje, estipulándose en el propio acuerdo las razones o motivos que determinan su procedencia. Dichos acuerdos mantendrán su vigencia hasta en tanto sean revocados por el propio Titular de la Secretaría en las mismas condiciones de su creación, es decir, estipulándose las razones de su revocación y publicándose en el Periódico Oficial del Gobierno del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE AGOSTO DE 2023*
 
 Todas las personas ganaderas del Estado tienen la obligación de aplicar a su ganado los dispositivos de identificación establecidos por esta Ley, debiendo completar la documentación respectiva dentro de los diez primeros meses del nacimiento de los animales, o en el momento de su movilización si esta sucede antes de dicho plazo.
 
@@ -877,9 +877,9 @@ En caso de que durante la realización de una corrida o vela se detecte ganado q
 
 De las corridas o velas se levantará un acta circunstanciada que el inspector deberá remitir a la Secretaría a la brevedad posible.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
 
 Todas las personas ganaderas del Estado tienen la obligación de remitir a la Secretaría, en la fecha que ésta lo indique y en los formatos proporcionados por el inspector, un inventario del ganado de su propiedad, el cual deberá encontrarse avalado por el inspector de la zona ganadera correspondiente y la Organización Pecuaria local respectiva.
 
@@ -1099,9 +1099,9 @@ XXV. Intervenir como conciliadores en la invasión de especies pecuarias en pred
 
 XXVI. Sujetarse a lo dispuesto en esta Ley y su reglamento, al momento de practicar las visitas de inspección.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 7 DE AGOSTO DE 2023*
 
 La Secretaría, en situaciones de emergencia o creación y actualización de censos pecuarios, instruirá a las Organizaciones Pecuarias del Estado para el nombramiento de inspectores auxiliares voluntarios de entre las mismas personas ganaderas, quienes no percibirán sueldo y no tendrá más facultades, que las de inspección de documentación del ganado en tránsito en el Estado, y esto no implique relación laboral alguna.
 
@@ -1673,13 +1673,13 @@ La Secretaría podrá crear comités donde participen los avicultores en todas l
 
 La Secretaría otorgará los servicios de certificación de calidad y origen de los productos avícolas de conformidad con las disposiciones reglamentarias que deriven de la presente Ley.
 
-*DEROGADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 #### CAPÍTULO IV · De la Apicultura
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
+*DEROGADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ##### SECCIÓN PRIMERA · De las Generalidades Apícolas
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### Artículo 172.
 
@@ -1709,9 +1709,9 @@ La Secretaría otorgará los servicios de certificación de calidad y origen de 
 
 (DEROGADO, P.O. 12 DE ENERO DE 2026)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 ##### SECCIÓN SEGUNDA · De la Sanidad Apícola
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### Artículo 179.
 
@@ -1725,9 +1725,9 @@ La Secretaría otorgará los servicios de certificación de calidad y origen de 
 
 (DEROGADO, P.O. 12 DE ENERO DE 2026)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 ##### SECCIÓN TERCERA · De la Comercialización Apícola
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### Artículo 182.
 
@@ -1741,9 +1741,9 @@ La Secretaría otorgará los servicios de certificación de calidad y origen de 
 
 (DEROGADO, P.O. 12 DE ENERO DE 2026)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 ##### SECCIÓN CUARTA · De la Instalación de los Apiarios
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### Artículo 185.
 
@@ -1765,9 +1765,9 @@ La Secretaría otorgará los servicios de certificación de calidad y origen de 
 
 (DEROGADO, P.O. 12 DE ENERO DE 2026)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
-
 ##### SECCIÓN QUINTA · De la Inspección y Movilización de Apiarios, Colmenas, Productos y Subproductos Apícolas
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 12 DE ENERO DE 2026*
 
 ###### Artículo 190.
 
@@ -1785,21 +1785,21 @@ La Secretaría otorgará los servicios de certificación de calidad y origen de 
 
 (DEROGADO, P.O. 12 DE ENERO DE 2026)
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE ENERO DE 2024*
-
 #### CAPÍTULO V · De la Industria de la Leche
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2024*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 15 DE ENERO DE 2024*
 
 ###### Artículo 193 Bis.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2024*
 
 La industria lechera en el Estado estará conformada por las personas productoras, sean personas físicas o morales legalmente constituidas, que en determinadas superficies de terreno edificadas y equipadas, sean propias, poseídas o arrendadas, denominadas ranchos, establos lecheros o granjas lecheras, se dediquen a la explotación de razas de ganado lechero y produzcan o industrialicen la leche y sus derivados.
 
 La Secretaría fomentará el establecimiento de establos productores de leche, granjas agropecuarias, plantas pasteurizadoras y la realización de cuencas lecheras; asimismo, organizará e integrará a los productores de leche a las necesidades de la planificación agropecuaria.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2024*
-
 ###### Artículo 193 Ter.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2024*
 
 La Secretaría, en materia de desarrollo de la industria lechera en el Estado, tendrá a su cargo:
 
@@ -1811,15 +1811,15 @@ III. Difundir los adelantos científicos y tecnológicos que contribuyan al desa
 
 IV. Promover la participación de las personas productoras en los programas y acciones que se impulsen para el desarrollo de la industria de la leche en el Estado.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2024*
-
 ###### Artículo 193. Quater.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2024*
 
 Los establecimientos o empresas destinados a la producción de leche deberán registrarse en la Secretaría. El registro será gratuito y los requisitos a que se sujeten los fijará la misma Secretaría.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2024*
-
 ###### Artículo 193. Quinquies.
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2024*
 
 Las industrias lecheras y las plantas pasteurizadoras deberán contar con instalaciones y equipos higiénicos, de acuerdo con las Leyes, Normas Oficiales Mexicanas y a las normas técnicas aplicables.
 

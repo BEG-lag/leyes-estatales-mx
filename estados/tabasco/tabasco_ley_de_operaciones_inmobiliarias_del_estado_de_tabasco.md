@@ -285,9 +285,9 @@ IV. Suspensión de la licencia respectiva e inscripción en el Registro, en su c
 
 V. Cancelación de la licencia respectiva y de la inscripción en el Registro.
 
-*Reformada P.O. 7808, de fecha 05-Julio-2017*
-
 ###### ARTÍCULO 18.
+
+*Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 A las personas físicas que se ostenten como Agentes Inmobiliarios con licencia estatal y que realicen operaciones inmobiliarias sin que cuenten con la Licencia respectiva se les aplicará la sanción consistente en multa de hasta por 600 veces el valor diario de la Unidad de Medida y Actualización, según el caso particular y tomando en cuenta las circunstancias previstas en el artículo 19 de esta Ley.
 

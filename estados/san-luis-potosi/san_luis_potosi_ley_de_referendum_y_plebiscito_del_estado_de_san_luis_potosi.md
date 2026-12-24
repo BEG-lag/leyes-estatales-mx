@@ -35,9 +35,9 @@ Los gastos que se originen con la implementación del referéndum, y el plebisci
 
 #### CAPITULO II · Del Referéndum
 
-*REFORMADO, P.O. 24 DE MAYO DE 2014*
-
 ###### ARTICULO 4°.
+
+*REFORMADO, P.O. 24 DE MAYO DE 2014*
 
 Para los efectos de la presente Ley, el referéndum es el instrumento de participación participativa mediante el cual la ciudadanía ejerce el derecho para expresar su afirmativa o negativa respecto de los actos de gobierno, reformas, adiciones o derogaciones a la Constitución Política del Estado, y las leyes secundarias que expida el Congreso del Estado, que sean sometidas a su consideración.
 
@@ -179,11 +179,11 @@ II. Autorizar la enajenación a particulares, de los bienes inmuebles municipale
 
 III. Solicitar al Congreso del Estado, en los términos de la ley de la materia, la incorporación o desafectación de un bien del dominio público y su cambio de destino.
 
+###### ARTICULO 15.
+
 *REFORMADO, P.O. 15 DE OCTUBRE DE 2011*
 
 *REFORMADO, P.O. 24 DE MAYO DE 2014*
-
-###### ARTICULO 15.
 
 El plebiscito que se realice de conformidad con lo previsto en la presente Ley, tendrá carácter obligatorio para las autoridades que lo hayan promovido.
 

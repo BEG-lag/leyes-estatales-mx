@@ -17,9 +17,9 @@ congress_last_reform: '2026-07-08'
 
 #### Capítulo I · Disposiciones Generales
 
-*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 1.
+
+*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Naturaleza y objeto de la Ley
 
@@ -83,9 +83,9 @@ Supletoriedad de la Ley
 
 En lo no previsto en la presente Ley, se aplicarán de manera supletoria la Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato, el Código Territorial para el Estado y los Municipios de Guanajuato, la Ley para la Gestión Integral de Residuos del Estado y los Municipios de Guanajuato, la Ley de Desarrollo Forestal Sustentable para el Estado y los Municipios de Guanajuato, la Ley de Protección Civil para el Estado de Guanajuato, la Ley de Planeación para el Estado de Guanajuato, la Ley de Fomento y Desarrollo Agrícola para el Estado de Guanajuato y demás ordenamientos vigentes en la materia.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Glosario
 
@@ -299,9 +299,9 @@ VIII. Promover que la política del estado en materia de cambio climático contr
 
 IX. Las demás que establezcan la presente Ley y las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Secretaría
 
@@ -389,9 +389,9 @@ XXXIII. Las demás que establezcan la presente Ley y las disposiciones jurídica
 
 Facultades del Instituto responsable de la innovación
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2020*
 
 Corresponde al Instituto responsable de la innovación en el estado de Guanajuato:
 
@@ -447,9 +447,9 @@ VII. Seguros y mecanismos financieros de prevención y atención ante impactos d
 
 Facultades de la Secretaría de Seguridad Pública
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Corresponde a la Secretaría de Seguridad Pública, a través de la Coordinación Estatal de Protección Civil:
 
@@ -563,9 +563,9 @@ II. Participar y realizar campañas de educación e información para sensibiliz
 
 III. Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Secretaría de Salud
 
@@ -577,9 +577,9 @@ II. Elaborar diagnósticos y estudios de enfermedades emergentes originadas por 
 
 III. Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Procuraduría Ambiental y de Ordenamiento Territorial
 
@@ -589,9 +589,9 @@ I. vigilar, en el ámbito de su competencia, el cumplimiento de la presente Ley,
 
 II. Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
-*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 17 bis.
+
+*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Secretaría de Infraestructura, Conectividad y Movilidad
 
@@ -607,9 +607,9 @@ IV. Diseñar la red de infraestructura verde en el Estado; y
 
 V. Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
-*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 17 ter.
+
+*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Secretaría de Finanzas, Inversión y Administración
 
@@ -627,9 +627,9 @@ V. Coordinar el análisis y determinación del presupuesto estatal en cambio cli
 
 VI. Lo demás que establezca la presente Ley y demás disposiciones.
 
-*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 17 quater.
+
+*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de la Secretaría de Turismo
 
@@ -641,9 +641,9 @@ II. Formular, dirigir, implementar y evaluar en coordinación con las dependenci
 
 III. Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
-*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 17 quinquies.
+
+*ADICIONADA, P.O. 07 DE JUNIO DE 2024*
 
 Facultades del Instituto para las Mujeres Guanajuatenses
 
@@ -721,9 +721,9 @@ XII. Proveer información de las medidas de mitigación y adaptación a través 
 
 XIII. Las demás que les señalen esta Ley y las disposiciones jurídicas aplicables.
 
-*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 19.
+
+*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Facultades de los ayuntamientos
 
@@ -897,9 +897,9 @@ III. Coordinar los esfuerzos del Estado y los municipios para la realización de
 
 IV. Promover la concurrencia, vinculación y congruencia de los programas, acciones e inversiones del gobierno estatal y de los municipios, con el Programa Estatal y la Estrategia Nacional.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Integración
 
@@ -909,9 +909,9 @@ I. La Comisión; y
 
 II. El Observatorio Ciudadano.
 
-*SECCIÓN DEROGADA, P.O. 07 DE JUJNIO DE 2024*
-
 ##### Sección Segunda · Consejo Estatal de Cambio Climático
+
+*SECCIÓN DEROGADA, P.O. 07 DE JUJNIO DE 2024*
 
 ###### Artículo 24.
 
@@ -929,21 +929,21 @@ DEROGADO, P.O. 07 DE JUJNIO DE 2024.
 
 DEROGADO, P.O. 07 DE JUJNIO DE 2024.
 
-*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUJNIO DE 2024*
-
 ##### Sección Tercera · Comisión Estatal de Cambio Climático
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
+*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUJNIO DE 2024*
 
 ###### Artículo 28.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Comisión Intersecretarial
 
 La Comisión es el órgano rector del Sistema Estatal, encargado de coordinar y dar seguimiento a que las dependencias y entidades de la Administración Pública Estatal impulsen, promuevan, planifiquen y ejecuten acciones transversales y articuladas de mitigación y adaptación del cambio climático para lograr un desarrollo regional sustentable en el Estado.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 La Comisión se integrará por las personas titulares y representantes de:
 
@@ -993,25 +993,25 @@ XXII. Dos representantes de universidades públicas y privadas del estado.
 
 La Comisión contará con una Secretaría Técnica que será nombrada por la Presidencia y que tendrá derecho a voz, pero sin voto.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Derecho a voz y voto
 
 Las personas integrantes de la Comisión asistirán a las sesiones y ejercerán su derecho a voz y voto. Cada titular nombrará a su respectivo suplente para el caso de ausencia, lo que deberá comunicar por escrito a la Presidencia.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Carácter honorífico de los cargos
 
 Los cargos de las personas integrantes de la Comisión serán honoríficos, por lo que no percibirán retribución, emolumento o compensación alguna por su desempeño.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Atribuciones de la Comisión Intersecretarial
 
@@ -1083,9 +1083,9 @@ XXXII. Realizar por conducto de la Secretaría las consultas públicas que consi
 
 XXXIII. Las demás que se establezcan en esta Ley y en las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Organización y funcionamiento de la Comisión Intersecretarial
 
@@ -1103,9 +1103,9 @@ Reuniones
 
 La Presidencia a través de la Secretaría Técnica de la Comisión deberá convocar a sus integrantes por lo menos a dos reuniones al año, y en forma extraordinaria, cuando la naturaleza de algún asunto de su competencia así lo exija.
 
-*PRIMER PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 35.
+
+*PRIMER PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Grupos de trabajo
 
@@ -1113,9 +1113,9 @@ La Comisión podrá acordar el establecimiento de grupos de trabajo de carácter
 
 La operación de los grupos de trabajo quedará sujeta a lo establecido en el reglamento interior, donde se señalarán los objetivos, atribuciones, integrantes y funcionamiento.
 
-*SECCIÓN DEROGADA, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Cuarta · Consejo Estatal de Energía
+
+*SECCIÓN DEROGADA, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 36.
 
@@ -1123,17 +1123,17 @@ DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
 ##### Sección Quinta · Observatorio Ciudadano
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Naturaleza
 
 El Observatorio Ciudadano es el órgano de consulta y evaluación del Sistema Estatal de Cambio Climático y de seguimiento a los indicadores e información relativa al cambio climático.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Integración
 
@@ -1145,17 +1145,17 @@ En la integración del observatorio ciudadano se observarán los principios señ
 
 Se renovará cada dos años mediante el procedimiento establecido en su Reglamento Interior.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Cargo honorífico de los miembros
 
 Las personas integrantes del Observatorio Ciudadano ejercerán su cargo de manera honorífica por lo que no recibirán retribución, emolumento o compensación alguna en el desempeño de sus funciones.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Atribuciones
 
@@ -1191,9 +1191,9 @@ XIV. Realizar en coordinación con la Comisión las consultas públicas que cons
 
 XV. Las demás que le confieran las disposiciones legales y reglamentarias aplicables.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Auxilio de grupo de trabajo
 
@@ -1201,9 +1201,9 @@ El Observatorio Ciudadano para el desarrollo de sus funciones será auxiliado po
 
 #### Capítulo V · Política Estatal de Cambio Climático
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Principios
 
@@ -1255,9 +1255,9 @@ XXII. Soluciones Basadas en la Naturaleza, para implementar enfoques alternativo
 
 ##### Sección Primera · Adaptación
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Política estatal de adaptación
 
@@ -1279,9 +1279,9 @@ VII. Facilitar la creación de mecanismos e instrumentos financieros a escala es
 
 VIII. Impulsar las soluciones climáticas fundamentadas en la Estrategia Estatal de Biodiversidad y en el Programa Estatal.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Materias de la política estatal de adaptación
 
@@ -1313,9 +1313,9 @@ XII. Residuos; y
 
 XIII. Las demás que las autoridades estimen prioritarias.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Acciones de adaptación
 
@@ -1435,9 +1435,9 @@ XXVI. Los programas y mecanismos de concesiones sostenibles en áreas con infrae
 
 ##### Sección Segunda · Mitigación
 
-*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 48.
+
+*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Política estatal de mitigación
 
@@ -1445,9 +1445,9 @@ La política estatal de mitigación deberá conducirse a través del Presupuesto
 
 Esta política deberá establecer programas, acciones, instrumentos económicos, de política y regulatorios para el logro gradual de metas de reducción y compensación de emisiones específicas, por sectores y actividades tomando como referencia los escenarios que se establezcan en los instrumentos previstos por la presente Ley.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 48 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Instrumentación de la política estatal de mitigación
 
@@ -1491,9 +1491,9 @@ XIII. Promover la participación de los sectores social, público y privado en e
 
 DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 51.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Disposiciones de mitigación
 
@@ -1603,9 +1603,9 @@ Para todas las acciones de mitigación del cambio climático, se deberá conside
 
 #### Capítulo VI · Planeación
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 53.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Instrumentos de planeación
 
@@ -1619,9 +1619,9 @@ III. El Programa de Diversificación y Eficiencia Energética; y
 
 IV. Los programas municipales de Acción Climática.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 53 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Instrumentos de política climática
 
@@ -1659,21 +1659,21 @@ I. La proyección en mediano y largo plazo, conforme se determine en el Plan Est
 
 II. La proyección de los periodos constitucionales que correspondan a las administraciones estatal y municipales, para los programas correspondientes.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Contenido de los instrumentos
 
 El Programa Estatal y los Programas Municipales de Acción Climática deberán contener, por lo menos, un diagnóstico general sobre la problemática que buscan atender, los objetivos específicos y su contribución al logro de los objetivos de los instrumentos de los cuales se desprenden, las estrategias y líneas de acción que permitan alcanzar los objetivos del programa, así como los indicadores de desempeño y metas que permitan su monitoreo, evaluación y eventual actualización, además de lo que se indique en el reglamento de la presente Ley.
 
-*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Primera · Programa Estatal de Acción Climática
 
-*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
+*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 56.
+
+*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Programa Estatal
 
@@ -1683,9 +1683,9 @@ La Estrategia Estatal contendrá los objetivos y prioridades para fomentar, prom
 
 La Estrategia Estatal tendrá una visión a mediano y largo plazo, la cual deberá ser congruente con el Plan Estatal de Desarrollo.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Procedimiento para su elaboración
 
@@ -1699,9 +1699,9 @@ Las acciones de mitigación y adaptación que se incluyan en el Programa Estatal
 
 DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Contenido
 
@@ -1763,17 +1763,17 @@ VIII. Indicadores y su metadato para el seguimiento periódico en relación al d
 
 IX. Los demás que determinen la Secretaría y la Comisión.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 59 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Seguimiento del Programa
 
 La Secretaría desarrollará el Sistema de Seguimiento del Programa, en el que integrará la información correspondiente a los indicadores para el monitoreo, medición, reporte, verificación y evaluación de las medidas de mitigación y adaptación previstas en el Programa Estatal.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Sistema de Seguimiento
 
@@ -1785,25 +1785,25 @@ II. Establecer indicadores precisos para evaluar y monitorear las acciones seña
 
 III. Desarrollar una base de datos con la información de las medidas en el que las dependencias y entidades de la administración pública estatal y los municipios, puedan reportar los avances de sus actividades relacionadas con el cambio climático.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 60 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Difusión del Sistema de Seguimiento
 
 Los resultados del Sistema de Seguimiento, serán accesibles a toda persona a través de las plataformas y medios electrónicos de Gobierno del Estado, observándose las disposiciones en materia de transparencia y acceso a la información pública así mismo la información que se genere a través del sistema de seguimiento será oficial y de uso obligatorio para el Estado y sus municipios conforme a lo establecido en la Ley del Sistema Nacional de Información Estadística y Geográfica.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 60 ter.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Evaluaciones
 
 El sistema contará con un proceso cíclico de evaluaciones que permitan conocer su pertinencia, desempeño y resultados, así mismo las propuestas de evaluaciones a las políticas en materia de cambio climático, serán parte del Sistema de Evaluación del Estado de Guanajuato.
 
-*SECCIÓN DEROGADA, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Segunda · Programa Estatal de Cambio Climático
+
+*SECCIÓN DEROGADA, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 61.
 
@@ -1813,13 +1813,13 @@ DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
 DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
-*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Tercera · Programas Municipales de Acción Climática
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
+*SECCIÓN REFORMADA EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 63.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Programas municipales
 
@@ -1835,9 +1835,9 @@ Los Programas Municipales de Acción Climática deben ser actualizados cada tres
 
 La estrategia para la implementación de los programas municipales debe registrarse ante la Secretaría y actualizarse cada tres años, como requisito para obtener apoyo técnico.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2018*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2018*
 
 Apoyo y asesoría a municipios
 
@@ -1991,9 +1991,9 @@ V. Agricultura, silvicultura, y otros usos de la tierra (AFOLU); y
 
 VI. Aquellos que se determinen por las instancias competentes.
 
-*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 DUODECIES, 64 TERDECIES, 64 QUATERDECIES, 64 QUINDECIES Y 64 SEXDECIES, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Novena · Balance Estatal de Energía
+
+*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 DUODECIES, 64 TERDECIES, 64 QUATERDECIES, 64 QUINDECIES Y 64 SEXDECIES, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 64 duodecies.
 
@@ -2037,9 +2037,9 @@ Utilización
 
 La Secretaría podrá utilizar la información del Balance Estatal de Energía como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética así como de la Plataforma de Información Ambiental.
 
-*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 SEPTENDECIES, 64 OCTODECIES, 64 NOVODECIES, 64 VICIES Y 64 UNVECIES, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Décima · Prospectiva de Oferta y Demanda Energética Estatal
+
+*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 SEPTENDECIES, 64 OCTODECIES, 64 NOVODECIES, 64 VICIES Y 64 UNVECIES, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 64 septendecies.
 
@@ -2077,9 +2077,9 @@ Uso
 
 La Secretaría podrá utilizar la información de la Prospectiva de Oferta y Demanda Energética Estatal como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma de Información Ambiental.
 
-*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 DUOVICIES, 64 TERVICIES, 64 QUATERVICIES, 64 QUINVICIES Y 64 SEXVICIES, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Undécima · Potencial de Energías Renovables del Estado
+
+*SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 DUOVICIES, 64 TERVICIES, 64 QUATERVICIES, 64 QUINVICIES Y 64 SEXVICIES, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 64 duovicies.
 
@@ -2121,45 +2121,45 @@ Uso
 
 La Secretaría podrá utilizar la información derivada del Potencial de Energías Renovables del Estado como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma Ambiental.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo VII · Plataforma de Información Ambiental
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 65.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Objeto de la Plataforma
 
 Este instrumento tiene como objeto centralizar la información utilizada de forma estructurada con metadatos unificados, para que cuando se requiera actualizar la información correspondiente a planeación territorial, protección de los recursos naturales, prevención y control cambio climático y calidad del aire, sea posible de manera única realizar la tarea y que de ahí se derive en todas las herramientas que lo utilizan.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 65 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Integración de información
 
 La información de los instrumentos de planeación de la Ley deberá ser actualizada en la plataforma de información ambiental con la periodicidad determinada en el reglamento.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 65 ter.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Sujetos responsables
 
 La integración de la información de los instrumentos a la Plataforma de información ambiental es responsabilidad de la Secretaría, pero la Secretaría puede solicitar a las dependencias correspondientes la inclusión de información relevante para la materia ambiental.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 66.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Carácter de la información
 
 La información incluida en la Plataforma de Información Ambiental observara lo establecido en la legislación en materia de transparencia y acceso a la información pública.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Indicadores
 
@@ -2185,9 +2185,9 @@ IX. El comportamiento del efecto isla de calor en las ciudades y asentamientos h
 
 X. La reducción de emisiones de gases y compuestos de efecto invernadero.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Informes
 
@@ -2199,15 +2199,15 @@ La Secretaría en los informes formulará las especificaciones sobre las accione
 
 DEROGADO, P.O. 07 DE JUNIO DE 2024.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 20249*
-
 #### Capítulo VIII · Inventario Estatal de Emisiones de Gases y Compuestos de Efecto Invernadero
+
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 20249*
 
 Inventario Estatal
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría deberá formular y adoptar metodologías y establecer líneas de coordinación con la federación y los ayuntamientos para la elaboración, actualización y publicación del Inventario Estatal.
 
@@ -2249,9 +2249,9 @@ III. Establecer los criterios para el control y aseguramiento de la calidad para
 
 IV. Seleccionar y aplicar la metodología de cálculo de conformidad con las establecidas por las instancias internacionales competentes.
 
-*REFORMADA, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 72.
+
+*REFORMADA, P.O. 07 DE JUNIO DE 2024*
 
 Actualización del Inventario Estatal
 
@@ -2259,9 +2259,9 @@ El Inventario Estatal se actualizará cada dos años y la Secretaría publicará
 
 #### Capítulo IX · Registro Estatal de Emisiones y Reducciones de Gases de Efecto Invernadero
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Registro Estatal
 
@@ -2277,15 +2277,15 @@ III. La que proporcionen los Ayuntamientos y las dependencias y entidades munici
 
 Reporte de las Fuentes Emisoras
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 74.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las fuentes emisoras de competencia estatal están obligadas a reportar sus emisiones a la Secretaría, de acuerdo a las disposiciones de esta Ley y demás ordenamientos que de ella se deriven.
 
-*PÁRRAFO DEROGADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 75.
+
+*PÁRRAFO DEROGADO, P.O. 07 DE JUNIO DE 2024*
 
 Elementos para la integración del Registro Estatal
 
@@ -2309,9 +2309,9 @@ Obligaciones de las personas
 
 Las personas físicas y morales responsables de las fuentes sujetas a reporte están obligadas a proporcionar la información, datos y documentos necesarios sobre sus emisiones directas e indirectas para la integración del Registro Estatal.
 
-*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 77.
+
+*PÁRRAFO REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Información sobre emisiones
 
@@ -2319,9 +2319,9 @@ Las personas físicas o morales que lleven a cabo proyectos o actividades que te
 
 La información de los proyectos o actividades a que se refiere el párrafo anterior deberá incluir, entre otros elementos, las transacciones en el comercio de emisiones, ya sea nacional o internacional de reducciones o absorciones certificadas, expresadas en toneladas métricas y en toneladas de bióxido de carbono equivalente y la fecha en que se hubieran verificado las operaciones correspondientes; los recursos obtenidos y la fuente de financiamiento respectiva.
 
-*CAPITULO DEROGADO, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo X · Fondo para el Cambio Climático
+
+*CAPITULO DEROGADO, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 78.
 
@@ -2373,17 +2373,17 @@ Son instrumentos financieros los créditos, las fianzas, los seguros de responsa
 
 Son instrumentos de mercado las concesiones, autorizaciones, licencias y permisos que corresponden a volúmenes preestablecidos de emisiones, o bien, que incentiven la realización de acciones de reducción de emisiones.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 85 bis.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Mecanismos de internalización
 
 Para mitigar las emisiones de gases y compuestos de efecto invernadero, fortalecer la resiliencia y capacidad adaptativa, y reducir la vulnerabilidad, la política estatal de cambio climático establecerá mecanismos orientados a internalizar gradualmente el costo relacionado con las externalidades ambientales negativas derivadas de las actividades productivas, en aplicación de los principios establecidos en esta Ley.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 85 ter.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Asignación de recursos
 
@@ -2403,9 +2403,9 @@ III. En general, aquellas actividades relacionadas con la adaptación al cambio 
 
 #### Capítulo XII · Evaluación
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Autoridades para evaluar
 
@@ -2413,9 +2413,9 @@ La evaluación de la política estatal de cambio climático se realizará de for
 
 El Programa Estatal se revisará por la Secretaría y la Comisión, por lo menos cada tres años.
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 Elementos a evaluar
 
@@ -2423,9 +2423,9 @@ Para la definición de los elementos a evaluar se contará con la participación
 
 Las evaluaciones se realizarán por un externo y podrán ser del tipo diseño, desempeño, procesos, resultados, diagnóstico o cualquier otra, en función de los objetivos propios de la política estatal de cambio climático.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Resultados de las evaluaciones
 
@@ -2449,17 +2449,17 @@ II. Se desarrollen nuevos conocimientos científicos y técnicos relevantes; y
 
 III. Lo requieran las políticas en materia de medio ambiente, economía, energías renovables, transporte sustentable, salud, vivienda, seguridad agroalimentaria e hídrica, protección civil, gestión integral de riesgos, desarrollo social u otras que se relacionen con la adaptación o mitigación.
 
-*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
-
 #### Capítulo XIII · Inspección y Vigilancia, Medidas de Seguridad y Sanciones y
+
+*CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 
 Acceso a la Información y Participación Social
 
 ##### Sección Primera · Inspección y Vigilancia
 
-*REFORMADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 07 DE JUNIO DE 2024*
 
 De fuentes emisoras
 
@@ -2505,21 +2505,21 @@ Sanciones administrativas
 
 Las violaciones a los preceptos de esta Ley, sus reglamentos y las disposiciones que de ella emanen, serán sancionadas administrativamente por la Procuraduría Ambiental y de Ordenamiento Territorial del Estado de Guanajuato en los términos de la Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato, considerándose además para su imposición que sean acordes con el daño ambiental ocasionado y con el beneficio económico obtenido por la violación a la legislación ambiental vigente.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 97.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Responsabilidades de los Servidores Públicos
 
 Los servidores públicos encargados de la aplicación y vigilancia del cumplimiento de esta Ley se harán acreedores a las sanciones administrativas aplicables en caso de incumplimiento de sus disposiciones, de acuerdo con lo dispuesto en la Ley de Responsabilidades Administrativas para el Estado de Guanajuato.
 
-*SECCIÓN ADICIONADA, P.O. 07 DE JUNIO DE 2024*
-
 ##### Sección Cuarta · Acceso a la Información y Participación Social
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
+*SECCIÓN ADICIONADA, P.O. 07 DE JUNIO DE 2024*
 
 ###### Artículo 98.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Derecho de acceso a la información
 
@@ -2529,9 +2529,9 @@ Toda persona tendrá derecho a que los sujetos obligados por la ley pongan a su 
 
 El Ejecutivo del Estado y los ayuntamientos a través de la Plataforma de Información Ambiental pondrán a disposición del público la información ambiental relevante para sus funciones de manera sistemática, proactiva, oportuna, regular, accesible y comprensible, y que actualicen periódicamente esta información y alienten la desagregación y descentralización de la información ambiental a nivel estatal y local.
 
-*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
-
 ###### Artículo 99.
+
+*ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 
 Participación social
 

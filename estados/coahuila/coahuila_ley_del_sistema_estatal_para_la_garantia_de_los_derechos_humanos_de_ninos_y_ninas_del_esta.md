@@ -30,9 +30,9 @@ pending_reforms:
 
 #### CAPÍTULO PRIMERO · Disposiciones Generales
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La presente Ley es de orden público, interés social y de observación obligatoria en el Estado de Coahuila de Zaragoza, tiene como objeto:
 
@@ -46,9 +46,9 @@ IV. Establecer los principios rectores y criterios que orientarán la política 
 
 V. Establecer las bases generales para la participación de los sectores privado y social en las acciones tendentes a garantizar la protección y el ejercicio de los derechos de niños, niñas y adolescentes, así como a prevenir su vulneración.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Para garantizar la protección de los derechos de niños, niñas y adolescentes, las autoridades realizarán las acciones y tomarán medidas, debiendo observar, además de los establecidos en la Ley General de los Derechos de Niñas, Niños y Adolescentes, como mínimo los siguientes principios rectores:
 
@@ -82,9 +82,9 @@ X. Interdisciplinariedad: Consiste en el diseño de políticas públicas tomando
 
 XI. Transparencia y rendición de cuentas.
 
-*REFORMADO, SE ENUMERAN POR FRACCIONES, P.O. 25 DE ABRIL DE 2017) (REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 3.
+
+*REFORMADO, SE ENUMERAN POR FRACCIONES, P.O. 25 DE ABRIL DE 2017) (REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Para los efectos de esta ley, se entenderá por:
 
@@ -134,13 +134,13 @@ XXI. Situación extraordinaria: Conjunto de factores o circunstancias que impide
 
 XXII. Victimización secundaria: Conjunto de hechos o el hecho en que un individuo es víctima de violencia interpersonal en dos o más momentos separados en el tiempo, y realizada por al menos dos perpetradores diferentes; la victimización producida no como resultado directo de un acto delictivo en el cual el niño, la niña o el adolescente estuvo presente, sino por la respuesta de las instituciones y personas individuales en relación con la víctima.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
-
 #### CAPÍTULO SEGUNDO · De los derechos de niños, niñas y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
 
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2024) (REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Las niñas, los niños y adolescentes son personas titulares de los derechos humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte y la Ley General, entre los que se encuentran, de manera enunciativa más no limitativa, los siguientes:
 
@@ -230,19 +230,19 @@ XXIII. Al derecho a la verdad en los casos en que sean familiares de una persona
 
 Para sus efectos, aplicación e interpretación se estará a lo establecido en los términos de la Ley General.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 4 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2015*
 
 Quienes ejercen la patria potestad, tutela o guarda y custodia, así como de las demás personas que por razón de sus funciones o actividades tengan bajo su cuidado niños, niñas o adolescentes, en proporción a su responsabilidad y, cuando sean instituciones públicas, conforme a su ámbito de competencia tendrán las obligaciones establecidas en la Ley general, el presente ordenamiento y demás disposiciones aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
-
 #### CAPÍTULO TERCERO · De niños, niñas y adolescentes en circunstancias especiales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
 
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Las autoridades estatales y municipales, a través del Consejo, deberán garantizar a niños, niñas y adolescentes:
 
@@ -284,15 +284,15 @@ En cuanto al programa interinstitucional de defensa y protección de migrantes y
 
 #### CAPÍTULO CUARTO · Del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 El Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas es el mecanismo transversal de la administración pública, creado para coordinar e implementar políticas públicas a favor de los derechos de niños, niñas y adolescentes del Estado de Coahuila de Zaragoza.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2015*
 
 El Sistema se integra por las dependencias y entidades de la Administración Pública Estatal y Municipal así como por organizaciones de la sociedad civil que actúen dentro del Estado que tengan la obligación o facultad de garantizar los derechos humanos de niños, niñas y adolescentes debiendo observar como mínimo los principios rectores establecidos en la presente Ley.
 
@@ -360,9 +360,9 @@ Formarán parte del Consejo con derecho a voz y voto, cinco personas representan
 
 Cuando las organizaciones de la sociedad civil propongan a más de tres personas, las dependencias y entidades que integran el Consejo harán la designación de los representantes mediante el voto de la mayoría.
 
-*ADICIONADO, P.O. 23 DE ENERO DE 2018*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 23 DE ENERO DE 2018*
 
 En atención del interés superior de la infancia, el Estado y los municipios en el ámbito de su competencia, deberán fomentar la adopción de medidas educativas y preventivas destinadas a asegurar el ejercicio de los derechos de las niñas, niños y adolescentes y a prevenir las situaciones de riesgo que menoscaben su desarrollo.
 
@@ -478,9 +478,9 @@ IV. Firmar las actas del Consejo y;
 
 V. Representar al Consejo en eventos, reuniones y asuntos que sean relevantes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 La Secretaría Ejecutiva tendrá las facultades siguientes:
 
@@ -558,9 +558,9 @@ VII. Podrán asistir a las sesiones que celebre el Consejo, previa invitación, 
 
 VIII. La Secretaría Ejecutiva del Consejo, deberá vigilar la ejecución y dar seguimiento a los acuerdos sin demora y sin esperar a que se apruebe el acta de donde provenga el acuerdo.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Se establecerá un Sistema Municipal para la Garantía de los Derechos Humanos de Niños, Niñas y Adolescentes, con la finalidad de coordinar e implementar las políticas públicas a favor de los derechos de niños, niñas y adolescentes, así como las acciones de difusión, promoción y la prevención de vulneración de los mismos, en el ámbito de su competencia.
 
@@ -574,19 +574,19 @@ El Sistema para el Desarrollo Integral de la Familia Municipal fungirá como Sec
 
 Las funciones de dichos Consejos se ajustarán a lo preceptuado en los artículos 10, 11, 12, 13 y 14 en lo que resulten aplicables al ámbito municipal apegándose a los lineamientos generales, objetivos, medidas, estrategias y acciones que se desprendan del Plan Estatal de Desarrollo.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 17 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2015*
 
 Las autoridades estatales y municipales coadyuvarán para el cumplimiento de los objetivos de la Ley General, de conformidad con las obligaciones previstas en el referido ordenamiento, esta Ley y demás disposiciones legales aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
-
 #### CAPÍTULO QUINTO · De la política pública para la Garantía de los Derechos Humanos de Niños, Niñas y Adolescentes.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
 
 ###### Artículo 18.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 El Consejo a través de su Presidencia incorporará dentro del Plan Estatal de Desarrollo, lo referente a los objetivos y estrategias que mediante políticas públicas transversales e integrales se implementarán en el Estado de Coahuila de Zaragoza para garantizar los derechos humanos de niños, niñas y adolescentes.
 
@@ -594,33 +594,33 @@ Dichas políticas públicas garantizarán el ejercicio de los derechos de niños
 
 El Consejo deberá establecer medidas y acciones para promover y fortalecer los derechos humanos de niños, niñas y adolescentes, así como consolidar una cultura de respeto y protección de los mismos.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 19 DE MAYO DE 2015*
 
 El Consejo deberá elaborar y ejecutar el Programa Estatal de Protección de Niños, Niñas y Adolescentes, el cual preverá acciones de mediano y largo alcance, así como políticas, objetivos, estrategias y líneas de acción prioritarias en materia de ejercicio, respeto, promoción y protección integral de niños, niñas y adolescentes.
 
 El Programa Estatal de Protección de Niños, Niñas y Adolescentes, deberá alinearse al Plan Estatal de Desarrollo y al Programa Nacional de Protección de Niños, Niñas y Adolescentes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría Ejecutiva, con la finalidad de lograr la transversalidad de las políticas públicas, supervisará que los programas que las dependencias y entidades públicas generen a favor de niños, niñas y adolescentes, observen el Plan Estatal de Desarrollo, las disposiciones de esta ley, así como las recomendaciones de organismos autónomos e internacionales con facultades para ello. De igual manera, velará porque se observe el cumplimiento de las obligaciones internacionales a nivel estatal y municipal.
 
 #### CAPÍTULO SEXTO · De la Procuraduría para Niños, Niñas y la Familia.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2023) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría para Niños, Niñas y la Familia es un organismo público descentralizado de la Administración Pública Estatal, sectorizado a la Secretaría de Gobierno, con personalidad jurídica y patrimonio propio, que tiene por objeto promover y proteger los derechos de niños, niñas y adolescentes.
 
 Tendrá su domicilio en la ciudad de Saltillo, Coahuila de Zaragoza, sin perjuicio de que establezca las representaciones que considere necesarias en las diversas regiones y municipios de la entidad y, que faciliten el cumplimiento de su objeto.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El patrimonio de la Procuraduría, se constituirá por:
 
@@ -642,9 +642,9 @@ Los servicios que presta la Procuraduría son gratuitos. En los procedimientos p
 
 Para los efectos de este artículo, el principio de publicidad se refiere a la divulgación, por cualquier medio, de las actuaciones de la Procuraduría conforme a la Ley de la materia.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría estará integrada por:
 
@@ -668,15 +668,15 @@ IX. Áreas de medicina, de adopción, psicología y psiquiatría, jurídica, med
 
 X. El demás personal técnico y administrativo necesario.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23-A.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La administración y la dirección de la Procuraduría estarán a cargo del Órgano de Gobierno y del Procurador o Procuradora, de conformidad con lo dispuesto en esta Ley, el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23-B.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Órgano de Gobierno de la Procuraduría estará integrado de la siguiente manera:
 
@@ -716,9 +716,9 @@ Las sesiones serán válidas cuando el quórum se integre con la mitad más uno 
 
 Las votaciones para los acuerdos del Órgano de Gobierno se tomarán por mayoría de votos de los miembros presentes. En caso de empate, el Presidente tendrá voto de calidad.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23-C.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Presidente del Órgano de Gobierno tendrá las facultades siguientes:
 
@@ -732,9 +732,9 @@ IV. En general, realizar todos aquellos actos que fueren necesarios para el mejo
 
 V. Las demás que le confiera el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23-D.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Secretario Técnico del Órgano de Gobierno tendrá las facultades siguientes:
 
@@ -752,9 +752,9 @@ VI. Redactar las comunicaciones oficiales y someterlas a la aprobación del Pres
 
 VII. Las demás que le confiera el Órgano de Gobierno, el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 23-E.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los vocales del Órgano de Gobierno tendrán las facultades siguientes:
 
@@ -766,17 +766,17 @@ III. Emitir las opiniones que les sean solicitadas; y
 
 IV. Las demás que les confiera el Órgano de Gobierno, el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Procurador o Procuradora será designado por la persona titular del Poder Ejecutivo, de conformidad con lo previsto en la Ley de Entidades Paraestatales del Estado de Coahuila de Zaragoza.
 
 El Procurador o Procuradora ejercerá las facultades enunciadas en esta Ley y el reglamento interior de la Procuraduría y distribuirá las que corresponda al personal a su cargo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las personas a que se refiere el artículo 23 fracciones I y V del presente ordenamiento deberán satisfacer, por lo menos, los siguientes requisitos:
 
@@ -790,15 +790,15 @@ III. Ser de reconocida honorabilidad; y
 
 IV. Tener experiencia en materia de procuración de justicia o defensa de derechos de niños, niñas y adolescentes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Quienes estén a cargo de las Subprocuradurías Regionales y Procuradurías Municipales ejercerán las mismas facultades que el Procurador o Procuradora, siempre que sean compatibles con su cargo, pero en todo caso estarán sujetos a las instrucciones que reciban del mismo.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría tendrá las facultades y obligaciones siguientes:
 
@@ -878,17 +878,17 @@ XXXI. Aplicar medidas de apremio y sanciones administrativas cuando procedan; y
 
 XXXII. Las demás que se deriven de los ordenamientos aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Las actuaciones practicadas por el Procurador o Procuradora y los titulares de las Subprocuradurías Regionales y Procuradurías Municipales, en ejercicio de sus facultades, tendrán el valor que se le otorga a los testimonios investidos de fe pública.
 
 El personal de la Procuraduría está obligado a guardar absoluta discreción y reserva acerca de los asuntos que en ella se traten.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Órgano de Gobierno de la Procuraduría tendrá las facultades y obligaciones siguientes:
 
@@ -920,9 +920,9 @@ XIII. Establecer los lineamientos que debe cumplir la Procuraduría en materia d
 
 XIV. Las demás que le otorgue el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Procurador o Procuradora tendrá las facultades y obligaciones siguientes:
 
@@ -992,17 +992,17 @@ XX. Ejecutar los acuerdos que dicte el Órgano de Gobierno; y
 
 XXI. Las demás que le confiera el Órgano de Gobierno, esta Ley, el reglamento interior de la Procuraduría y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría contará con una Comisaría para la vigilancia y supervisión de la entidad, cuyo titular será designado por la Secretaría de Fiscalización y Rendición de Cuentas, en los términos de las disposiciones aplicables.
 
 Las facultades de la persona titular de la Comisaría se establecerán en el reglamento interior de la Procuraduría.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 31-A.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría contará con un Órgano Interno de Control, cuyo titular ejercerá las facultades a que se refiere la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza y demás disposiciones aplicables en la materia.
 
@@ -1012,21 +1012,21 @@ Las funciones de la Procuraduría, son de interés público, por lo que en el de
 
 #### CAPÍTULO SÉPTIMO · Del Cuerpo Especializado de Seguridad Pública
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría en su actuar se apoyará del Cuerpo Especializado de Seguridad Pública, área adscrita a esta entidad que se crea fundamentalmente para prevenir e investigar las afectaciones a derechos de niños, niñas y adolescentes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los miembros del Cuerpo Especializado de Seguridad Pública actuarán bajo el mando directo del Procurador o Procuradora y bajo la coordinación del Consejo Estatal de Seguridad Pública.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Los requisitos de ingreso y permanencia para ser miembro del Cuerpo Especializado de Seguridad Pública serán los mismos que se establecen en el artículo 474 de la Ley de Procuración de Justicia del Estado de Coahuila de Zaragoza salvo lo referente al grado de estudios y la especialización para el tratamiento de hechos relacionados con niños, niñas y adolescentes, para lo cual será necesario:
 
@@ -1038,39 +1038,39 @@ II. Haber cursado y aprobado el curso de especialización respectivo.
 
 Además se deben satisfacer los requisitos que se desprendan de la Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los miembros del Cuerpo Especializado de Seguridad Pública serán nombrados y removidos por el Procurador o Procuradora, de conformidad con las disposiciones del servicio profesional de carrera regulado en la Ley de Procuración de Justicia del Estado de Coahuila de Zaragoza, la Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza y demás disposiciones aplicables, siempre que se encuentren dentro de dicho régimen; en caso contrario podrán ser nombrados y removidos libremente por el Procurador o Procuradora.
 
 El Centro de Profesionalización, Acreditación, Certificación y Carrera dependiente de la Fiscalía General del Estado, así como el Instituto Superior de Estudios de Seguridad Pública del Estado de la Secretaría de Seguridad Pública, serán los responsables de establecer y operar el Servicio Profesional de Carrera Policial de la Procuraduría para Niños, Niñas y la Familia, para lo cual se tomarán las medidas o celebrarán los convenios de colaboración que sean necesarios.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Procurador o Procuradora planeará y determinará la distribución y organización del personal de seguridad pública a su cargo.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
-
 #### CAPÍTULO OCTAVO · De los Defensores de los derechos de niños, niñas y adolescentes.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
 
 ###### Artículo 38.
 
-Los Defensores de los derechos de niños, niñas y adolescentes, dependientes de la Procuraduría, tienen a su cargo la función de promover, proteger y defender los derechos humanos reconocidos en nuestro sistema jurídico.
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+Los Defensores de los derechos de niños, niñas y adolescentes, dependientes de la Procuraduría, tienen a su cargo la función de promover, proteger y defender los derechos humanos reconocidos en nuestro sistema jurídico.
 
 ###### Artículo 39.
 
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+
 Los Defensores podrán ser nombrados y removidos libremente por el Procurador o Procuradora.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Para ser Defensor de los derechos de niños, niñas y adolescentes se requiere:
 
@@ -1136,25 +1136,25 @@ Los servicios brindados por los Defensores serán gratuitos, quedando prohibida 
 
 Todas las personas, las dependencias y entidades estatales y municipales y las organizaciones de la sociedad civil están obligadas a colaborar con los Defensores cuando sean requeridos, previo mandamiento escrito debidamente fundado y motivado. Todo aquel que desobedezca u obstaculice el ejercicio de las facultades de los Defensores serán sujetos de sanción administrativa o penal, según corresponda en cada caso concreto.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
-
 #### CAPÍTULO NOVENO · De las medidas especiales de protección y restitución de derechos.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2015*
 
 ###### Artículo 44.
 
-El Estado a través de la presente ley regula medidas especiales de protección y restitución de derechos de carácter administrativo y no afectan de ningún modo las medidas de carácter judicial existentes, sino que tienen el fin primordial de prevenir o sustraer a niños, niñas y adolescentes del riesgo, amenaza o afectación restricción o vulneración de cualquiera de sus derechos de manera inmediata y transitoria mediante resolución administrativa, entretanto se recibe la protección judicial necesaria.
-
 *REFORMADO, P.O. 19 DE MAYO DE 2015*
+
+El Estado a través de la presente ley regula medidas especiales de protección y restitución de derechos de carácter administrativo y no afectan de ningún modo las medidas de carácter judicial existentes, sino que tienen el fin primordial de prevenir o sustraer a niños, niñas y adolescentes del riesgo, amenaza o afectación restricción o vulneración de cualquiera de sus derechos de manera inmediata y transitoria mediante resolución administrativa, entretanto se recibe la protección judicial necesaria.
 
 ###### Artículo 45.
 
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
+
 La autoridad competente puede imponer una o más medidas especiales de protección y restitución en un sólo caso siempre que se encuentre justificado y sirva para proteger o garantizar los derechos del niño, niña o adolescente.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Son autoridades competentes para disponer las medidas especiales de protección y restitución de derechos de carácter administrativo, el Procurador o Procuradora y los titulares de las Subprocuradurías Regionales y de las Procuradurías Municipales.
 
@@ -1166,15 +1166,15 @@ Quien sea titular de la Procuraduría podrá disponer de las medidas especiales 
 
 En caso de concurrencia, resolverá la autoridad que haya prevenido en el conocimiento de los hechos que justifican la medida especial de protección.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Cuando cualquiera de las Procuradurías Municipales conozca de un hecho que resulte de trascendencia e interés público, la Procuraduría de oficio o a petición de la primera podrá solicitar que le remitan las constancias existentes para que previa valoración determine si ejercerá la facultad de atracción para conocer directamente del asunto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 La Subprocuradurías Regionales y las Procuradurías Municipales tienen la responsabilidad de hacer el seguimiento de las medidas especiales de protección y restitución que hayan ordenado, revisar su aplicación y evaluar su efectividad durante su vigencia, en relación con la finalidad que se tuvo al momento de decretarlas.
 
@@ -1196,9 +1196,9 @@ III. El Sistema para el Desarrollo Integral de la Familia del Estado de Coahuila
 
 IV. Cualquier persona o entidad que tenga conocimiento de una situación de riesgo, amenaza o afectación de derechos de niños, niñas o adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 El reporte que para tales efectos levante la Procuraduría, consignará la conducta denunciada, las circunstancias de su realización y, cuando sea posible, el nombre, edad, domicilio, vínculos familiares o de otro tipo existente entre las personas involucradas, así como todos aquellos datos que consideren necesarios para diagnosticar la situación de sus derechos.
 
@@ -1212,47 +1212,47 @@ Una vez recibido el reporte, la Procuraduría ordenará de manera inmediata las 
 
 En caso de no ser competente para conocer de la misma, se canalizará ante la autoridad correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 52.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría por si o a través de los Defensores podrá girar citatorios, realizar investigaciones e implementar las acciones necesarias para constatar los hechos denunciados, detectados o recibidos, para lo cual se apoyará del cuerpo especializado de seguridad pública y/o de las autoridades competentes.
 
 La Procuraduría deberá levantar acta circunstanciada de las diligencias que lleve a cabo para la investigación de cada uno de los casos, y recabará las pruebas fehacientes que fueren necesarias para dar cumplimiento a lo dispuesto en esta ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 53.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Una vez que se tenga información sobre un posible riesgo, amenaza, afectación restricción o vulneración de los derechos de un niño, niña, o adolescente, se podrá solicitar al personal del cuerpo especializado de seguridad pública que realicen la investigación que sea necesaria para diagnosticar la situación de sus derechos.
 
 Así mismo, cuando sea necesario, se solicitará a los departamentos de trabajo social, psicología y psiquiatría la práctica de los exámenes que se estimen necesarios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría podrá, por acuerdo del Procurador o Procuradora o, en su caso, de quienes ocupen las Subprocuradurías Regionales o Procuradurías Municipales, separar preventivamente al niño, niña, o adolescente de la situación considerada como de riesgo, amenaza o afectación restricción o vulneración y, en su caso, de su hogar o de quien ejerza la patria potestad, tutela, guarda y custodia legal o de hecho, cuando aparezcan motivos fundados que hagan presumir la existencia de un peligro inminente e inmediato a su integridad física o mental, aun cuando no se hayan concluido las investigaciones a que se refiere el artículo anterior.
 
 Al llevar a cabo la medida a que se refiere este artículo, la Procuraduría deberá comparecer ante las autoridades judiciales correspondientes, acompañando las constancias respectivas, en un plazo que no excederá de setenta y dos horas, a efecto de que dicha medida sea ratificada, se dicten las medidas judiciales que resulten aplicables o se resuelva lo conducente.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 El Estado, a través de los encargados de los centros con que el DIF cuente para ello, ejercerá la guarda y custodia de niños, niñas y adolescentes en los centros de asistencia pública o privada, así como con familias de acogimiento pre–adoptivas que determine para tal efecto, privilegiando cuando esto sea posible que los hermanos queden juntos, en tanto no se resuelva en definitiva la situación jurídica.
 
 El personal de la Procuraduría realizará visitas periódicas a los lugares a que se refiere el párrafo que antecede, a efecto de vigilar la atención y cuidados que se brinden a niños, niñas y adolescentes, pudiendo llevar a cabo las acciones conducentes a su protección y salvaguarda.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Toda persona o institución que tenga bajo su custodia o cuidado a niños, niñas y adolescentes que hayan sido sustraídos de situaciones de riesgo, amenaza, afectación, restricción o vulneración de sus derechos, deberán permitir el contacto del personal de la Procuraduría con los mismos y deberán presentarlos para las entrevistas y diligencias que deban llevarse a cabo, bajo apercibimiento de que en caso de no cumplir con lo anterior se hará el retiro de la persona, sin perjuicio de las demás responsabilidades administrativas, civiles y penales en que pueda incurrir.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Para la investigación de la situación de riesgo, amenaza, afectación, restricción o vulneración, la Procuraduría realizará todas las acciones conducentes para el esclarecimiento del caso, pudiendo solicitar, tratándose de notoria urgencia y bajo su responsabilidad, el auxilio de la fuerza pública para la seguridad en la práctica de sus diligencias cuando el cuerpo especializado de seguridad pública a su cargo no sea suficiente.
 
@@ -1260,9 +1260,9 @@ Para la investigación de la situación de riesgo, amenaza, afectación, restric
 
 En caso de oposición de particulares para que se lleve a cabo una medida de protección y ante la imposibilidad de aplicarla, la Procuraduría denunciará los hechos ante el Ministerio Público y solicitará al Juez competente las acciones de protección necesarias, en términos de las disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 59.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría procederá a solicitar a la autoridad judicial competente la pérdida o suspensión de la patria potestad, si la situación de riesgo, amenaza o afectación restricción o vulneración persiste durante los noventa días posteriores a la ratificación de la medida o de haberse dictado la medida judicial que haya resultado aplicable. En caso contrario se procurará la reintegración de la familia estableciendo el modo en que ésta deberá realizarse y las obligaciones a cargo de las personas responsables de los niños, niñas y adolescentes.
 
@@ -1276,23 +1276,23 @@ Determinada la imposibilidad de reintegrar al niño, niña o adolescente, y habi
 
 La Procuraduría, con independencia de las medidas urgentes que lleve a cabo, deberá solicitar a la autoridad judicial competente que de vista al Ministerio Público de hechos posiblemente constitutivos de delito o bien, presentará la denuncia correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 61.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 A fin de garantizar el derecho de un niño o niña expósito a ser inscrito inmediatamente después de ser encontrado, el derecho a un nombre y a adquirir una nacionalidad conforme al artículo 7 de la Ley de Nacionalidad, la Procuraduría solicitará ante la autoridad competente que el Registro Civil realice el registro provisional conforme a lo establecido en la legislación de la materia.
 
 La omisión del registro provisional que se menciona en este artículo por la autoridad que tenga la obligación de solicitarlo o realizarlo acarrea la responsabilidad administrativa que corresponda por negligencia.
 
-*REFORMADO, P.O. 6 DE DICIEMBRE DE 2016) (REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 6 DE DICIEMBRE DE 2016) (REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Los directores y el personal encargado de los centros de salud, educativos, albergues, guarderías, estancias infantiles o cualquier otro sitio donde permanezcan, se atienda o se le preste algún servicio a niños, niñas o adolescentes, sean públicos o privados, están obligados a reportar a la Procuraduría para los Niños, Niñas y la Familia, cualquier condición o circunstancia de la cual pudiera derivar la sospecha de que exista una situación de riesgo, amenaza o bien denunciar cualquier afectación de los derechos de los mismos.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría una vez que reciba a un niño, niña o adolescente que por las circunstancias especiales en las que se encontraba se determina que no se trata de expósito y no sea posible determinar su identidad, recabará la información necesaria para identificarlo.
 
@@ -1340,15 +1340,15 @@ VIII. Las pruebas con que cuenta la Procuraduría; y
 
 IX. Las demás que establezca la legislación civil aplicable.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 65.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Sin perjuicio de lo anterior, la Procuraduría tendrá la facultad de nombrar un hogar sustituto: de forma temporal conforme a la legislación civil vigente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Una vez recibido y admitido el inicio del procedimiento no contencioso, el Juez ordenará, siempre que sea posible y conducente, realizar una búsqueda en la base de datos del Registro Civil o cualquier otra institución pública u organización de la sociedad civil dentro del Estado, que pudiera proporcionar información para determinar la identidad del niño, niña o adolescente, o para localizar a su familia.
 
@@ -1358,15 +1358,15 @@ También ordenará al Registro Civil que realice el registro provisional. Este r
 
 Una vez que se determine y acredite documentalmente la identidad de los padres o familiares, la Procuraduría realizará la investigación pertinente para evaluar si la reintegración a la familia es lo más benéfico, evitando poner en peligro su integridad física o mental.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Si durante la tramitación del procedimiento comparece una persona que se identifica como familiar distinto a los padres y se presume que estos últimos han incurrido en un hecho que amerita la pérdida o suspensión de la patria potestad, previa investigación de la Procuraduría, deberá estarse a lo dispuesto en la legislación civil respecto a la tutela, la guarda y la custodia.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Si transcurridos 90 días naturales contados desde el inicio del procedimiento no contencioso y habiendo agotado todos los mecanismos legales a su alcance, no se tuviere noticia alguna sobre la identidad del niño, niña, adolescente, o su familia el Juez ordenará su inscripción definitiva en el Registro Civil y otorgará la tutela a favor de la Procuraduría conforme a la legislación civil del Estado.
 
@@ -1374,15 +1374,15 @@ Si transcurridos 90 días naturales contados desde el inicio del procedimiento n
 
 Si como resultado de la investigación se determina únicamente la identidad pero no la ubicación de los padres o familiares, se podrá solicitar la declaración de suspensión o pérdida de la patria potestad de quienes en los registros aparezcan como sus padres según corresponda, salvo que existan elementos de prueba que hagan presumir una posible afectación a derechos en materia familiar.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Cuando la Procuraduría, el DIF o alguna organización de la sociedad civil adquieran la guarda y custodia definitiva de un niño, niña o adolescente y obtengan datos sobre sus padres o familiares, la Procuraduría en su calidad de tutor podrá exigirles el pago de alimentos ante la autoridad judicial.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 El Procurador o Procuradora y los titulares de las Subprocuradurías Regionales y las Procuradurías Municipales tienen la facultad de realizar labores de inspección y vigilancia por sí o a través del personal que designe para tal efecto sin necesidad de previo aviso en instituciones públicas o privadas que brinden acogimiento residencial a niños, niñas, o adolescentes para verificar el cumplimiento de la presente Ley.
 
@@ -1404,15 +1404,15 @@ IV. Permitido el acceso, la institución debe asignar a una persona que servirá
 
 V. Concluida la inspección se entregará copia del acta que se levante a la persona asignada y a partir de ese momento la Procuraduría tiene un plazo de diez días para emitir una resolución que confirme el apego de la institución a la normatividad aplicable, emitir las recomendaciones que estime pertinentes o actuar conforme a las disposiciones legales aplicables.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 74.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Cualquier persona que tenga conocimiento de que un niño, niña o adolescente sufre maltrato o violencia familiar, deberá informar inmediatamente a la Procuraduría, la cual, bajo su responsabilidad realizará las actuaciones que estime necesarias para asegurarse de la existencia o no de vulneración o restricción a sus derechos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Tales actuaciones podrán realizarse en el hogar, escuela o en el lugar donde sea posible localizar al niño, niña, adolescente, sus padres o la persona que lo tenga a su cargo, a través del personal de la Procuraduría y podrán consistir en:
 
@@ -1426,9 +1426,9 @@ III. Examen médico; y
 
 IV. Examen psicológico o psiquiátrico.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Si se acredita la posible existencia de vulneración o restricción a sus derechos, la Procuraduría decretará:
 
@@ -1440,9 +1440,9 @@ II. La separación provisional o preventiva del seno familiar cuando la persona 
 
 III. La orden de alejamiento temporal de la persona posiblemente generadora de violencia o la prohibición de acercarse a determinado lugar cuando por la conducta de la persona generadora de violencia se corra el peligro de sufrir cualquier tipo de daño a la integridad física o mental de quien sea receptor de violencia.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Hecho lo anterior y sin demora la Procuraduría a través de su Procurador o Procuradora, de la Subprocuraduría Regional o Procuraduría Municipal correspondiente actuará conforme a lo dispuesto en la legislación aplicable.
 
@@ -1450,41 +1450,41 @@ Hecho lo anterior y sin demora la Procuraduría a través de su Procurador o Pro
 
 El Juez sin perjuicio de las normas aplicables a cada caso concreto por su jurisdicción podrá mantener las medidas especiales de protección decretadas por la Procuraduría.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 El derecho a la filiación de niños, niñas y adolescentes deberá ser garantizado por la Procuraduría, o por su madre o padre, según sea el caso mediante la acción de investigación de la paternidad o la maternidad conforme a las disposiciones de la legislación civil del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 El niño, niña o adolescente que, de acuerdo a su desarrollo y madurez intelectual, manifieste interés en conocer la identidad de su padre o madre biológicos podrá solicitar el auxilio de la Procuraduría para que, si existe un principio de prueba, promueva la acción correspondiente sin que sea necesaria la mediación de otra persona salvo en los casos de adopción. Las madres solteras o adolescentes gozarán del mismo derecho a la asistencia de la Procuraduría para realizar la investigación o desconocimiento de la paternidad o de la maternidad.
 
 La Procuraduría podrá servirse del cuerpo especializado de seguridad pública para realizar la investigación que considere útil y solicitar que se realicen las pruebas necesarias para conocer la verdad sobre la identidad del padre o madre, previo a ejercer la acción correspondiente.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 El Registro Civil tendrá la obligación de informar a la Procuraduría las inscripciones de nacimientos de hijos monoparentales, la cual podrá realizar las investigaciones e iniciar los procedimientos pertinentes que garanticen el derecho de niños, niñas y adolescentes a conocer su filiación y su origen, en la medida de lo posible y siempre que ello sea acorde con el interés superior de la niñez.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Los niños, niñas o adolescentes que por su situación social o por su filiación corran el riesgo de pertenecer a la delincuencia organizada y requieran de auxilio recibirán el apoyo y protección necesarios por parte de la Procuraduría.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría en conjunto con el cuerpo especializado de seguridad pública creará los mecanismos de investigación, necesarios y eficaces, para identificar oportunamente y prevenir conductas tipificadas como delito, que pudieran ser cometidas por niños, niñas, adolescentes, o en su agravio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 84.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría siempre que decrete las medidas especiales de protección y restitución que estime necesarias para proteger los derechos humanos de niños, niñas, y adolescentes, deberá satisfacer los siguientes requisitos:
 
@@ -1542,15 +1542,15 @@ Lo anterior con independencia de que la Procuraduría pueda realizar las investi
 
 #### CAPÍTULO DÉCIMO PRIMERO · De los Medios Alternos de Solución de Controversias
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 93.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Procuraduría a través del personal a su cargo que cuente con conocimientos suficientes en la materia o mediante el auxilio del Centro de Medios Alternos de Solución de Controversias del Poder Judicial y de la Fiscalía General del Estado brindará en sus instalaciones el servicio público de mediación y conciliación para que las partes sometidas a su competencia puedan solucionar sus controversias sin recurrir a instancias judiciales o para terminar con un proceso judicial siempre que esté permitido por las leyes aplicables.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Para dotar de eficacia jurídica a los convenios celebrados ante la Procuraduría se estará a lo dispuesto en el artículo 28 de la Ley de Medios Alternos de Solución de Controversias para el Estado de Coahuila de Zaragoza.
 
@@ -1558,9 +1558,9 @@ Para dotar de eficacia jurídica a los convenios celebrados ante la Procuradurí
 
 La mediación y la conciliación familiar constituyen la vía preferente para resolver de manera extrajudicial los conflictos sobre derechos y obligaciones en materia familiar y que no se trate de violencia familiar o abuso sexual en cualquiera de sus modalidades.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 96.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Las actuaciones que tengan lugar en la Procuraduría, relativas a la aplicación de medios alternos de solución de controversias serán confidenciales y no podrán ser utilizadas como medio de prueba en otros juicios, excepción hecha de los acuerdos y resoluciones que se adopten, ni los mediadores o conciliadores podrán ser compelidos a declarar como testigos.
 
@@ -1606,9 +1606,9 @@ Una vez que las partes lleguen a una conciliación, se celebrará el convenio co
 
 Cuando alguna de las partes incumpla con las obligaciones y deberes establecidos en los convenios la otra, podrá acudir ante la autoridad jurisdiccional respectiva para su ejecución, quien deberá proceder sin mayores requisitos, salvo que el convenio sea contrario a derecho.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Se otorga a la Procuraduría la facultad, de oficio o a petición de parte, de solicitar la inscripción de personas en el Registro Estatal de Deudores Alimentarios Morosos cuando hayan dejado de cumplir sus obligaciones alimentarios por un periodo de tres meses consecutivos o no en el transcurso de un año, contraídas mediante la celebración de convenios de mediación o conciliación celebrados ante ella.
 
@@ -1620,27 +1620,27 @@ La cancelación de la inscripción, únicamente será procedente si el deudor al
 
 #### CAPÍTULO DÉCIMO SEGUNDO · De la participación de la Procuraduría en los procesos de adopción
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020*
 
 En el proceso administrativo de adopción, la Procuraduría deberá integrar el expediente conforme a lo establecido en la Ley de Adopciones y Acogimiento Familiar para el Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 Una vez integrado el expediente, las Subprocuradurías Regionales lo remitirán al área de adopciones de la Procuraduría de las Niñas, Niños y la Familia, quien validará y registrará su solicitud de adopción.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2020) (REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría iniciará el procedimiento judicial de adopción de conformidad a lo previsto en la legislación familiar aplicable, una vez que se hayan agotado y satisfecho los requisitos legales que se desprenden de la Ley para la Familia de Coahuila de Zaragoza, la Ley de Asistencia Social y Protección de Derechos del Estado de Coahuila de Zaragoza, la Ley de Adopciones y Acogimiento Familiar para el Estado de Coahuila de Zaragoza y demás ordenamientos legales aplicables.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 108.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2015*
 
 La Procuraduría, una vez concluido el procedimiento judicial, realizará el seguimiento que establece la legislación civil aplicable, con la finalidad de verificar que el niño, niña o adolescente, ha logrado su integración plena a su nuevo núcleo familiar.
 
@@ -1650,9 +1650,9 @@ La Procuraduría, una vez concluido el procedimiento judicial, realizará el seg
 
 Los servidores públicos que incumplan o interfieran en el cumplimiento de lo dispuesto en la presente ley, serán sancionados conforme a la Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila de Zaragoza, sin perjuicio de lo establecido en la legislación civil y penal aplicable según sea el caso concreto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
-
 ###### Artículo 110.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MAYO DE 2015*
 
 Los padres, tutores o cualquier otra persona que infrinja de modo alguno las disposiciones de esta ley, incumpla con las obligaciones establecidas en la Ley General respecto de quienes ejercen la patria potestad, tutela o guarda y custodia de niños, niñas y adolescentes, con independencia de las sanciones que prevean otras leyes, podrá hacerse acreedores, según la gravedad de la infracción a:
 

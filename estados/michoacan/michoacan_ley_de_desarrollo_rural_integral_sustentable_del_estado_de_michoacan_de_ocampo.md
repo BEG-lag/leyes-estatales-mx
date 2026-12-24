@@ -75,9 +75,9 @@ Esta Ley es de observancia general y sus disposiciones son de carácter público
 
 Para los beneficios de esta Ley en el ámbito estatal, son sujetos, los ejidos, comunidades indígenas y las organizaciones o asociaciones de carácter nacional, estatal, regional, distrital, municipal y localidades de pobladores del medio rural que se constituyan o estén constituidas de conformidad con las leyes vigentes y, en general, toda persona física o moral que, de manera individual o colectiva, realice preponderantemente actividades en el medio rural.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2022*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2022*
 
 El Titular del Poder Ejecutivo del Estado propiciará la coordinación con los órdenes de gobierno para impulsar políticas públicas y programas en el medio rural que serán considerados prioritarios para el desarrollo de la entidad, privilegiando incentivos para proyectos que mejoren la productividad del sector, fomenten el autoempleo y la consolidación organizativa en redes de valor de los pequeños productores y que estarán orientados a las acciones siguientes:
 
@@ -265,9 +265,9 @@ II. La Secretaría de Desarrollo Rural y Agroalimentario; y,
 
 III. Los gobiernos municipales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE DICIEMBRE DE 2016*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE DICIEMBRE DE 2016*
 
 Son autoridades concurrentes para efectos de esta Ley y su Reglamento, en el ámbito de sus respectivas competencias:
 
@@ -341,9 +341,9 @@ VI. Consejo Estatal de Ecología; y,
 
 VII. Las que acrediten y autorice el Consejo Estatal.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE AGOSTO DE 2014*
-
 ###### Artículo 9.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE AGOSTO DE 2014*
 
 Son atribuciones del Titular del Poder Ejecutivo entre otras:
 
@@ -375,9 +375,9 @@ X. Contribuir al fomento y conservación de la biodiversidad, al mejoramiento de
 
 XI. Las demás que le otorguen la presente Ley, reglamentos; normatividad aplicable en materia rural.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 El Consejo Estatal será presidido por el Titular del Poder Ejecutivo del Estado, el Secretario Ejecutivo será el titular de la Secretaría de Desarrollo Rural y Agroalimentario y podrá invitarse como Secretario Técnico, al Delegado en el Estado, de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación. Su integración deberá ser representativa de la composición económica y social de la Entidad y el Presidente de la Comisión de Desarrollo Rural como representante de la legislatura local será miembro permanente, todos ellos con carácter honorífico. Para la integración del consejo estatal se atenderá lo estipulado en el Capítulo III de la Ley de Desarrollo Rural Sustentable, más las exigencias propias del Estado.
 
@@ -405,9 +405,9 @@ IX. Aprobar los proyectos y asignación de apoyos que establezcan las reglas de 
 
 X. Opinar sobre controversias y actuar como instancia recursiva entre particulares y entre éstos y la autoridad.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE OCTUBRE DE 2018*
 
 Compete a la Secretaría de Desarrollo Rural y Agroalimentario, las atribuciones siguientes:
 
@@ -523,9 +523,9 @@ El desarrollo rural estará fincado sobre la base de la planeación democrática
 
 Para planear, acordar, instrumentar, dar seguimiento y evaluar la política de Estado, la Secretaría tomará como base los acuerdos que implemente el Consejo Estatal como órgano concurrente, así como los planteamientos que realicen los Consejos Distritales, Municipales y Locales.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2013*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2013*
 
 La sustentabilidad será criterio rector en el fomento a las actividades productivas, a fin de lograr el uso racional de los recursos naturales, su preservación y mejoramiento, al igual que la viabilidad económica de la producción, mediante procesos productivos socialmente democráticos, participativos justos y ambientalmente apegados a la normatividad vigente.
 
@@ -549,9 +549,9 @@ Para agilizar y transparentar el impulso del desarrollo rural, se descentralizan
 
 Para inducir y fomentar el crecimiento de las actividades productivas en el medio rural, el Titular del Poder Ejecutivo Estatal y los ayuntamientos, en el ámbito de sus competencias, a propuesta del Consejo Estatal, otorgarán estímulos a la inversión, con carácter temporal a toda empresa e industria que a partir de la entrada en vigencia de esta Ley, se instale en las comunidades consideradas como rurales, genere empleos, infraestructura productiva, propicie un incremento sustantivo en producción, industrialización y comercialización de productos del campo.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2010*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2010*
 
 En lo referente a fondos e inversión, planes, programas y proyectos de mejora, que en materia Federal, Estatal o Municipal se encuentren debidamente destinados al desarrollo rural integral sustentable de los municipios, éstos deberán ser conocidos, estudiados y analizados por el Consejo Municipal para su operación.
 
@@ -563,15 +563,15 @@ La rectoría de la planeación estatal corresponde al Ejecutivo Estatal y a los 
 
 La planeación del desarrollo rural corresponde al Consejo Estatal y a los pobladores rurales, en general, en el marco de las disposiciones de la Ley de Planeación del Estado de Michoacán y demás normatividad aplicable.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 La planeación para el desarrollo rural tomará en cuenta las demandas, necesidades y aspiraciones de los productores rurales, jornaleros agrícolas, familias, núcleos sociales y organizaciones económicas, entre otros, como eje de la planeación del sector rural.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 La base de la planeación del desarrollo rural, la constituyen los Comités de Desarrollo Rural, quienes participarán en la integración del Plan de Desarrollo Rural Municipal. La representación municipal presentará sus propuestas para ser incluidas en programas de desarrollo rural regional y éstas a su vez, deberán ser consideradas en el Programa Estatal de Desarrollo Rural.
 
@@ -701,9 +701,9 @@ Los productores individualmente u organizados, podrán suscribir con el Gobierno
 
 El Ejecutivo apoyará a los productores en la formulación de sus Planes de Manejo de Tierras y en la gestión de los Contratos de Aprovechamiento de Tierras, mediante los programas de capacitación y asistencia técnica disponibles.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2016*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2016*
 
 La presente Ley es concordante con la Ley Federal de Desarrollo Rural Sustentable en el señalamiento de atención prioritaria a regiones con menor grado de desarrollo, grupos poblacionales marginados, jóvenes, mujeres, adultos mayores, jornaleros agrícolas, personas con discapacidad e indígenas y, consecuentemente, deberá prever el gasto para estos rubros.
 
@@ -719,23 +719,23 @@ El Gobierno Estatal mantendrá la coordinación con el Gobierno Federal para amp
 
 (DEROGADO, P.O. 19 DE AGOSTO DE 2014)
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 38 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2018*
 
 Se fomentará la participación de los municipios en el desarrollo rural, y el papel de los distritos de desarrollo rural, impulsando la simplificación administrativa de la Secretaría y la delegación de funciones para la atención expedita a productores rurales y jornaleros agrícolas, mediante la creación de la ventanilla única de atención municipal, la cual deberá contar con la información actualizada referente a los programas y acciones destinadas a este sector.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2014*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 2014*
 
 Las Delegaciones regionales de Desarrollo Rural, serán la base de la organización territorial y administrativa de la Administración Pública Estatal y Municipal en el sector rural, así como para la concertación con las organizaciones de productores y los sectores social y privado, para la gestión de Programas Especiales Concurrentes y los Programas que se deriven.
 
 Las Delegaciones regionales de Desarrollo Rural, coadyuvarán en el fortalecimiento de la gestión municipal del desarrollo rural, impulsarán la creación de ventanillas únicas de atención municipal; asimismo promoverán la creación y el fortalecimiento de los Consejos Municipales, en su caso locales en el área de su circunscripción y apoyarán la formulación del programa municipal de desarrollo rural.
 
-*ADICIONADO, P.O. 19 DE AGOSTO DE 2014*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 19 DE AGOSTO DE 2014*
 
 Las Delegaciones Regionales, darán atención expedita en los municipios a los productores, demarcando el territorio en regiones del Estado, procurando la coincidencia con las cuencas hídricas y en las regiones con población indígena se considerará esta composición respetando los usos y costumbres.
 
@@ -823,9 +823,9 @@ VII. Los demás necesarios.
 
 La responsabilidad operativa del Sistema Estatal de Financiamiento Rural, podrá ser delegada a una institución bancaria y de servicios financieros, autorizada legalmente, con estructura que garantice su funcionamiento y la adecuada administración de los recursos, en concordancia con el artículo 21 de esta Ley.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 La responsabilidad administrativa del Sistema Estatal de Financiamiento Rural funcionará de manera autónoma con la vigilancia de la Secretaría, el Consejo Estatal y asesoría de la Secretaría de Finanzas y Administración, el área de planeación del Gobierno Estatal y la Secretaría de Contraloría.
 
@@ -857,9 +857,9 @@ Para apoyar a los pobladores rurales, el sistema financiero costeará la formula
 
 Ante la necesidad de formular estudios y proyectos para la adquisición de financiamiento, y tomando en cuenta lo conveniente de la vinculación de las instituciones de educación media superior y superior con las actividades rurales, serán válidos los trabajos que éstas realicen en bien de los pobladores rurales, respetando la metodología que para tal propósito defina la Secretaría.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 La Secretaría dará prioridad en la inversión presupuestal en los siguientes aspectos:
 
@@ -903,15 +903,15 @@ VII. Las condiciones de organización de los productores para atender de manera 
 
 VIII. La determinación de necesidades de productos y establecimiento de los cultivos más significativos en el Estado.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2010*
-
 ###### Artículo 56 Bis.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2010*
 
 La Secretaría en coordinación con las autoridades competentes en materia de cambio de uso de suelo, deberá prever la obligación a que se destine el veinte por ciento de la superficie para la plantación de especies forestales nativas, una vez otorgada la autorización con el fin de contribuir a la recuperación del equilibrio ecológico.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 57.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 Prevista la demanda de los diversos productos señalados en el artículo anterior, la Secretaría coordinará las acciones para las superficies a sembrar de cada cultivo, según aptitud productiva por cada región del Estado, incentivando y consensuado con los productores la regulación de las superficies de siembra y plantaciones agrícolas.
 
@@ -981,9 +981,9 @@ La Secretaría, en términos de lo dispuesto en el artículo 2° de la Ley de Ga
 
 De igual forma procurará el fomento de la investigación pecuaria y la divulgación de los resultados que se obtengan.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2014*
-
 ###### Artículo 71.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 2014*
 
 Para efectos del artículo anterior, corresponde al Ejecutivo del Estado, a través de la Secretaría, planear, fomentar, promover y coordinar las actividades pecuarias, así como las relacionadas con productos y subproductos, considerados como básicos y estratégicos.
 
@@ -1083,9 +1083,9 @@ Los gobiernos Federal, Estatal y Municipal, cuando así lo convengan con los pro
 
 El Ejecutivo Estatal, a través de las dependencias y entidades competentes y con la participación del Consejo Estatal, establecerá las medidas de regulación y fomento, conducentes a la asignación de la carga de ganado adecuada a la capacidad de las tierras de pastoreo y al mejoramiento de su condición, de acuerdo con la tecnología disponible y las recomendaciones técnicas respectivas, que propicien la conservación o incremento de la productividad, de acuerdo con la aptitud de las tierras y las condiciones socioeconómicas de los productores.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 94.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 El Gobierno Estatal aplicará los programas de fomento de manera que se estimule a los productores de bienes y servicios para la adopción de tecnologías de producción que optimicen el uso del agua y la energía e incrementen la productividad sustentable, a través de la introducción de prácticas sustentables en los Planes de Manejo de Tierras, sobre los que se basen los Contratos de Aprovechamiento de Tierras previstos en el artículo 53 de la Ley de Desarrollo Rural Sustentable y en el artículo 91 de esta Ley.
 
@@ -1097,9 +1097,9 @@ Las dependencias y entidades del Gobierno Estatal, en coordinación con los ayun
 
 El Ejecutivo, con la participación del Consejo Estatal, dependencias y entidades competentes, establecerá las medidas necesarias para garantizar la integridad del patrimonio de la biodiversidad, incluidos los organismos generados en condiciones naturales y bajo cultivo por los productores, así como la defensa de los derechos de propiedad intelectual de las comunidades indígenas y campesinos.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2010*
-
 ###### Artículo 96 Bis.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2010*
 
 La Secretaría, realizará el empadronamiento anual de las tierras destinadas a cultivos agrícolas, señalando su ubicación a través del Sistema de Posicionamiento Global (GPS), con la finalidad de conocer el volumen, destino de la producción y los cultivos agrícolas del Estado.
 
@@ -1373,9 +1373,9 @@ VII. Las demás materias que impulsen el desarrollo rural integral sustentable.
 
 #### Capítulo I · Del Desarrollo Social
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 124.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 El Ejecutivo del Estado, a través de las Secretarías de Desarrollo Social y Humano y de Desarrollo Rural y Agroalimentario, dará atención prioritaria, mediante acciones de política social, a las personas, comunidades y organizaciones que enfrenten menor desarrollo o discapacidad y vulnerables, de conformidad con los estudios que elaboren para el efecto, la Federación y el Estado.
 
@@ -1409,21 +1409,21 @@ DE 2023)
 
 #### Capítulo II · De la Agricultura Familiar
 
-*ADICIONADO, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 130 Bis.
+
+*ADICIONADO, P.O. 25 DE JULIO DE 2023*
 
 La Secretaría fomentará la creación, preservación, promoción y desarrollo de la agricultura familiar rural como una estrategia para lograr la seguridad alimentaria del Estado, promoviendo una política pública enfocada en la participación organizada de autoridades en colaboración con las familias de tradición rural para lograr la creación, restauración y desarrollo de su economía, a través de la implementación de la agricultura y ganadería orgánica mediante los huertos de traspatio a través de pequeñas granjas familiares de traspatio y con la aplicación de abonos orgánicos.
 
-*ADICIONADO, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 130 Ter.
+
+*ADICIONADO, P.O. 25 DE JULIO DE 2023*
 
 Desarrollar la agricultura familiar a través del uso de conocimientos, tecnología y buenas prácticas, respetando la cultura, las tradiciones y los hábitos de las comunidades agrícolas, considerando como una estrategia necesaria para procurar el bienestar social de las unidades de producción familiar y reducir la pobreza del sector rural, al mismo tiempo que se contribuye al ejercicio pleno del derecho humano a una alimentación adecuada y suficiente, al desarrollo integral de las personas, familias y comunidades, al sostenimiento de las pautas culturales y recursos naturales de cada región del Estado.
 
-*ADICIONADO, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 130 Quater.
+
+*ADICIONADO, P.O. 25 DE JULIO DE 2023*
 
 La Secretaría coordinará las acciones, así como las relaciones interinstitucionales con las dependencias, en el ámbito de sus respectivas competencias, estando facultada para realizar la suscripción de los convenios e instrumentos jurídicos necesarios, además:
 
@@ -1445,17 +1445,17 @@ VI. Promoverá la participación de los agricultores familiares en ferias locale
 
 Se dará prioridad a las unidades de producción familiar, a las personas, familias y comunidades en situación de mayor vulnerabilidad que practiquen la agricultura familiar.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 #### Capítulo III · De los Trabajadores y Jornaleros Agrícolas
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 ###### Artículo 131.
 
 El Desarrollo Rural en su aspecto social, tiene como principio la protección de los trabajadores rurales, en general, y a los jornaleros agrícolas y migratorios, en particular, bajo los principios de salvaguardar su integridad, el combate a la pobreza y el desarrollo de esquemas socioproductivos para la generación del empleo.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2020*
-
 ###### Artículo 132.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2020*
 
 El Consejo Estatal hará lo necesario para que, mediante acuerdos y convenios con dependencias y organismos de los tres órdenes de gobierno y los trabajadores del medio rural, se instrumente el Programa Estatal de Apoyo para los Jornaleros Agrícolas y sus Familias, el cual contendrá un presupuesto anual de manera específica Agrícolas y sus Familias, el cual contendrá un presupuesto anual de manera específica para este fin, con los siguientes objetivos:
 
@@ -1481,15 +1481,15 @@ X. Propiciar la investigación, análisis y estudio sobre las condiciones de los
 
 XI. Mejorar la coordinación interinstitucional entre las dependencias de la administración centralizada.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
-
 ###### Artículo 133.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2018*
 
 Los trabajadores y los jornaleros agrícolas serán considerados grupos sociales vulnerables, por lo que tendrán prioridad en el otorgamiento de apoyos diferenciados por parte del Ejecutivo del Estado y de los gobiernos municipales, para propiciar mejoras de desarrollo.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Bis.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 Son derechos de los jornaleros agrícolas los siguientes:
 
@@ -1529,27 +1529,27 @@ VIII. Ser beneficiarios del Programa Estatal de Apoyo para los Jornaleros Agríc
 
 La mujer que sea jornalera agrícola tendrá derecho a gozar de su incapacidad por maternidad, conservando su salario íntegro, así como su empleo, durante la misma.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Ter.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 El Ejecutivo del Estado y los gobiernos municipales, atenderán las condiciones necesarias a los centros de desarrollo infantil, que cuenten con asistencia psicológica y nutricional culturalmente adecuada para las niñas y niños hijos de los trabajadores agrícolas; así como apoyos en la misma índole para madres gestantes.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Quater.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 La Secretaría dará prioridad a los productores agrícolas que incentiven y respeten los derechos de los jornaleros agrícolas, con incentivos fiscales, apoyos productivos y financiamientos para capacitación, así como dotación de equipo agrícola.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Quinquies.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 La Secretaría dará prioridad en el acceso a apoyos productivos y financiamientos para capacitación a los productores agrícolas que incentiven y respeten los derechos de los jornaleros agrícolas.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Sexies.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 El Ejecutivo del Estado a través de la Dirección del Trabajo y Previsión Social realizará de manera permanente supervisiones e inspecciones para que el productor agrícola garantice a los jornaleros agrícolas; condiciones mínimas, como:
 
@@ -1573,21 +1573,21 @@ IV. Cuando requieran ser traslados, sea en condiciones seguras y en distancias p
 
 V. La no contratación de niñas o niños, conforme a lo establecido en la Ley Federal del Trabajo.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Septies.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 Se apoyará a los jornaleros agrícolas en la obtención y regularización de documentos de identidad, ante el registro civil y otras instancias que les permita tener identidad y certeza jurídica.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Octies.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 La Comisión Estatal de los Derechos Humanos a través de sus visitadurías regionales, vigilará permanentemente el respeto de los derechos de los jornaleros agrícolas, brincando asesoría gratuita y atendiendo cualquier queja de violación a los mismos.
 
-*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
-
 ###### Artículo 133 Nonies.
+
+*REFORMADA SU NÚMERACIÓN, P.O. 25 DE JULIO DE 2023*
 
 El Consejo Estatal será quien evalúe anualmente los alcances y logros del Programa Estatal de Apoyo para los Jornaleros Agrícolas y sus Familias, lo cual también deberá ser informado a la Comisión de Desarrollo Rural y a la Comisión de Migración del Congreso del Estado.
 
@@ -1607,9 +1607,9 @@ Bajo el principio de equidad y para disminuir las asimetrías, la Secretaría, c
 
 #### Capítulo Único · De la Denuncia Popular
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
-
 ###### Artículo 137.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE AGOSTO DE 2019*
 
 Toda persona podrá denunciar ante las siguientes instancias: Coordinación de Contraloría, Fiscalía General del Estado, Comisión Forestal del Estado, Fiscalía General de la República, Procuraduría Federal de Protección al Ambiente, Secretaría de Salud, Comisiones Nacional y Estatal de Derechos Humanos y ante cualquier otra dependencia u autoridad competente, todo hecho, acto u omisión que:
 

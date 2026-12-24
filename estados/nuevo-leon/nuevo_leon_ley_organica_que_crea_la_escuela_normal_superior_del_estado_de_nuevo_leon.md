@@ -32,9 +32,9 @@ LEY ORGANICA QUE CREA LA ESCUELA NORMAL SUPERIOR DEL ESTADO DE NUEVO LEON
 
 Se crea una Institución Educativa que se denominará Escuela Normal Superior del Estado de Nuevo León.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO SEGUNDO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 Esta Institución dependerá directamente del Ejecutivo del Estado y tendrá como finalidades:
 
@@ -50,15 +50,15 @@ d).- Auspiciar actividades de desenvolvimiento cultural y de mejoramiento del si
 
 La Escuela Normal Superior del Estado de Nuevo León estará organizada por especialidades, de acuerdo con las materias que se impartan en los Planteles de Segunda Enseñanza y Normal.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO CUARTO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 El plantel impartirá Cursos Regulares con plan de estudios de cuatro años, y Cursos Intensivos con plan de seis años.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO QUINTO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 Las Especialidades que se impartirán, sin perjuicio de crear las que sean necesarias, serán las siguientes:
 
@@ -84,9 +84,9 @@ Actividades tecnológicas.
 
 Orientación Vocacional.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO SEXTO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 La Escuela Normal Superior admitirá como alumnos:
 
@@ -96,15 +96,15 @@ b).- A bachilleres que hubieren cursado un año de preparación pedagógica en e
 
 c).- A profesionistas universitarios o técnicos de nivel terciario.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO SÉPTIMO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 El personal directivo de esta institución estará integrado por el Director, el Sub-Director Secretario de los Cursos Regulares, el Sub-Director Secretario de los Cursos Intensivos y el Jefe de Laboratorio de Psicopedagogía.
 
-*REFORMADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO OCTAVO.
+
+*REFORMADO, P.O. 3 JUNIO DE 1967*
 
 Habrá un Consejo Técnico que estará presidido por el Director de la Escuela e integrado por los Sub-Directores Secretarios, el Jefe del Laboratorio de Psicopedagogía, los Jefes de Colegio y representación estudiantil de un alumno por cada Especialidad. Para los Cursos Intensivos se organizará un Consejo Técnico con igual estructura.
 
@@ -124,21 +124,21 @@ Para ocupar las plazas vacantes o de nueva creación en los Planteles de Enseña
 
 Anualmente se fijará en el Presupuesto de Egresos la partida suficiente para el funcionamiento de esta Institución.
 
-*ADICIONADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO DECIMO TERCERO.
+
+*ADICIONADO, P.O. 3 JUNIO DE 1967*
 
 La Escuela Normal Superior otorgará a los alumnos que terminen los estudios correspondientes y cumplan con los requisitos que fija el Reglamento, el grado de Maestro en la Especialidad que hayan cursado.
 
-*ADICIONADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO DECIMO CUARTO.
+
+*ADICIONADO, P.O. 3 JUNIO DE 1967*
 
 Las personas que realicen estudios aislados o cursos especiales de orden cultural o pedagógico, pero sin ser consideradas como alumnos regulares del plantel, podrán recibir diplomas o certificados.
 
-*ADICIONADO, P.O. 3 JUNIO DE 1967*
-
 ###### ARTICULO DECIMO QUINTO.
+
+*ADICIONADO, P.O. 3 JUNIO DE 1967*
 
 El personal docente, administrativo y de intendencia de la Escuela Normal Superior gozará de las prestaciones que el Estado otorga a todo trabajador de la enseñanza a su servicio.
 

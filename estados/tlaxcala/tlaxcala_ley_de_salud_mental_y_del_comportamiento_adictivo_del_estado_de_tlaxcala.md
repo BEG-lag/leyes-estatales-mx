@@ -29,17 +29,17 @@ III. Definir los mecanismos y lineamientos para promover la participación de la
 
 IV. Las demás que señalen otras leyes y disposiciones aplicables en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Toda persona tiene derecho a gozar del más alto nivel posible de salud mental, sin discriminación por motivos de origen étnico o nacional, el color de piel, la cultura, sexo, preferencias sexuales, expresión de género, edad, condición de discapacidad, condición social, económica, de salud o jurídica, religión, apariencia física, características genéticas, situación migratoria, embarazo, lengua o idioma, opiniones, identidad, afinidad política, estado civil, antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
 Las instituciones públicas, sociales y privadas, en el ámbito de sus respectivas competencias, tienen la obligación de garantizar el acceso a este derecho con perspectiva de género y estricto respeto a los derechos humanos consagrados en la Constitución Política de los Estados Unidos Mexicanos, Tratados Internacionales y Constitución Política del Estado Libre y Soberano de Tlaxcala.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Para efectos de la presente Ley de Salud Mental, se entenderá por:
 
@@ -167,9 +167,9 @@ XIII. Recibir un trato digno y con respeto a sus derechos humanos, por parte de 
 
 XIV. A que no se divulgue a terceros por alguno de los medios de comunicación existentes, la atención brindada por el personal de salud mental en las diversas instituciones que presten el servicio, cuando no medie su autorización expresa o por persona distinta facultada para ello, salvo disposición contraria en esta Ley de Salud Mental y demás ordenamientos jurídicos aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Las personas, niñas, niños y adolescentes que padezcan algún trastorno mental y del comportamiento adictivo tienen los siguientes derechos:
 
@@ -211,9 +211,9 @@ c) Recibir un tratamiento personalizado en un ambiente apto con resguardo de su 
 
 d) Recibir atención médica por un profesional de salud mental especializado.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Corresponde al gobierno generar acciones encaminadas a la atención de la salud mental y del comportamiento adictivo; así como presupuestar de manera progresiva de acuerdo a las necesidades para la prevención y atención integral, acorde a las recomendaciones de organismos internacionales en salud, a fin de garantizar la estimación y previsión de fondos suficientes para los gastos operativos, la readecuación de los servicios y la construcción e implementación de la infraestructura existente y la necesaria.
 
@@ -287,17 +287,17 @@ II. Atención oportuna de especialidad por medio de Unidad de Especialidades Mé
 
 III. Atención especializada en centros de internamiento de la salud mental y del comportamiento adictivo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 odos los profesionistas prestadores de servicios de atención a la salud mental y del comportamiento adictivo del sector público, social y privado, participarán y coadyuvarán con las instancias involucradas en el diseño, operación y seguimiento de programas de educación para la salud mental que contemplen la prevención y detección temprana de los trastornos mentales y del comportamiento adictivo, mismos que serán dirigidos a los centros educativos y a la población en general.
 
 #### CAPÍTULO II · DE LAS ACCIONES DEL GOBIERNO ESTATAL PARA LA ATENCIÓN DE LA SALUD MENTAL Y DEL COMPORTAMIENTO ADICTIVO
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Gobierno del Estado desarrollará acciones para la promoción, prevención, evaluación, diagnóstico, tratamiento, rehabilitación y seguimiento en materia de salud mental y del comportamiento adictivo con carácter prioritario, el cual se basará en el conocimiento de las causas de las alteraciones de la conducta desde una visión integral, con pleno respeto a los derechos humanos con perspectiva de género.
 
@@ -375,23 +375,23 @@ II. Elaborar y aplicar programas relacionados con salud mental y del comportamie
 
 III. Proporcionar material informativo básico en salud mental y del comportamiento adictivo a los padres, madres o personas tutoras con la finalidad de identificar algún tipo de trastorno en el menor y, en su caso, aplicar las medidas preventivas en un primer momento.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 La Secretaría de Educación deberá coordinar y supervisar a las Instituciones de educación pública y privada, a efecto de que se apliquen las acciones señaladas en la presente Ley de Salud Mental, su Reglamento y las demás leyes en la materia.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Estado en materia de salud mental deberá procurar el interés superior de la niñez, de conformidad con la ley en la materia.
 
 La persona titular del Poder Ejecutivo incluirá en el Presupuesto de Egresos considerando la suficiencia presupuestaria, los recursos necesarios a fin de cubrir los gastos operativos para garantizar este Derecho.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Ter.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 En los centros escolares del sector público o privado, a fin de proveer la atención oportuna al desarrollo de niñas, niños y adolescentes, se realizarán tamizajes de salud mental y, en su caso, la canalización correspondiente a los centros especializados.
 
@@ -399,15 +399,15 @@ El tamizaje referido en el párrafo anterior, deberá ser realizado por especial
 
 Si derivado del Tamizaje de Salud Mental, se advirtiera la necesidad de atención a alguno de las o los alumnos, la Autoridad Educativa deberá actuar conforme a un protocolo a seguir, aprobado por la Secretaría, la Secretaría de Educación y la Procuraduría para la Protección de Niñas, Niños y Adolescentes.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Quater.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Los servicios de atención a la salud mental proporcionados a niñas, niños y adolescentes deberán ser brindados por profesionales de la salud; y tendrán por objeto su reintegración familiar y social, teniendo como bases para su logro la rehabilitación, la integralidad de los servicios sanitarios, la educación, la capacitación, la preparación para el empleo y el esparcimiento; siempre en un ámbito de respeto a sus derechos humanos y con perspectiva de género.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Quinquies.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 La Secretaría de Educación deberá garantizar que existan las mejores condiciones de salud mental para las niñas, niños y adolescentes que se encuentren en el sistema educativo estatal, para lo cual contará con las atribuciones siguientes:
 
@@ -419,9 +419,9 @@ III. Reportar cualquier indicio de trastorno en la salud mental de los educandos
 
 IV. Diseñar y ejecutar un Plan de Salud Mental tendiente a detectar tempranamente las señales de advertencia sobre conflictos de salud mental y de adicciones en todos los planteles educativos, públicos o privados, de educación inicial y básica.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 18 Sexies.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Todos los servicios de atención a la salud mental brindados a niñas niños y adolescentes, deberán realizarse en presencia de la madre, padre o tutor, desde el comienzo del tratamiento hasta conclusión de la rehabilitación.
 
@@ -429,9 +429,9 @@ Cuando el profesional de la salud advierta que la niña, niño o adolescente est
 
 #### CAPÍTULO IV · DEL CONSEJO DE SALUD MENTAL Y DEL COMPORTAMIENTO ADICTIVO PARA EL ESTADO DE TLAXCALA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal es el órgano encargado del análisis, diseño e implementación, vigilancia, asesoría y evaluación de planes, programas y proyectos en materia de salud mental y atención del comportamiento adictivo en el Estado.
 
@@ -649,13 +649,13 @@ VI. Mantener la confidencialidad y protección de los datos e información de lo
 
 VII. Las demás que le confiera la presente Ley de Salud Mental y el Reglamento.
 
-*REFORMADA SU DENOMINACION, P.O. 18 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO VI · DEL INTERNAMIENTO Y REHABILITACIÓN PSICOSOCIAL
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADA SU DENOMINACION, P.O. 18 DE DICIEMBRE DE 2025*
 
 ###### Artículo 34.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Para efectos del presente Capítulo, el internamiento es la reclusión de una persona con un trastorno mental y del comportamiento adictivo severo en alguna de las instituciones del sector público, privado donde el equipo interdisciplinario realiza una evaluación y determina la inviabilidad de tratamiento ambulatorio; cuando se requiera el internamiento es prioritaria la pronta rehabilitación y reintegración social de la persona.
 
@@ -721,9 +721,9 @@ V. Autorización de la persona internada, en su caso, de su familiar o represent
 
 Dentro de los quince días naturales de ingresada la persona usuaria y posteriormente cada treinta días naturales, será evaluada por el equipo de salud mental del establecimiento; el profesional médico especialista en psiquiatría certificará la evolución y asentará en la historia clínica su valoración sobre la continuidad de tratamiento hospitalario o ambulatorio.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Toda institución de carácter privado, cada treinta días naturales, deberá realizar y remitir al área de salud mental de la Secretaría, un informe que contenga el nombre de las personas internadas, las causas de su internamiento y el avance que tengan en su rehabilitación, de conformidad con la presente Ley de Salud Mental, su Reglamento y demás leyes en la materia.
 
@@ -731,9 +731,9 @@ Toda institución de carácter privado, cada treinta días naturales, deberá re
 
 Para el caso de que la persona usuaria sea candidata para continuar su tratamiento ambulatorio, el profesional médico especializado en psiquiatría, deberá realizar tal manifestación por escrito, debiendo contar con el aval y certificación del director del establecimiento. Dicho procedimiento se deberá de notificar a la Secretaría.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
 
 En el caso de la atención en Villas de transición, para fortalecer los servicios especializados de salud mental, la adecuada rehabilitación y reintegración social de las personas usuarias, el Estado deberá crear Villas de transición; estas ofrecerán servicios de hospitalización media de puertas abiertas: evaluación, diagnóstico, tratamiento y rehabilitación integral en materia de salud mental de forma permanente, de acuerdo a la normatividad aplicable vigente y a lo dispuesto en la política nacional de salud mental hasta un máximo de noventa días. Para el adecuado funcionamiento de estos servicios se deberá garantizar:
 
@@ -753,9 +753,9 @@ VII. La supervisión periódica por un equipo de expertos y representantes de or
 
 VIII. La evaluación periódica por el comité de ética de la Secretaría de Salud.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2025*
-
 #### CAPÍTULO VII · DE LOS PROYECTOS PRIORITARIOS: PROTOCOLO DE SALUD MENTAL Y DEL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE DICIEMBRE DE 2025*
 
 COMPORTAMIENTO ADICTIVO FRENTE A UNA EMERGENCIA DE SALUD PÚBLICA O
 
@@ -763,9 +763,9 @@ DESASTRE NATURAL Y PROTOCOLO DE PREVENCIÓN Y ATENCIÓN A LA CONDUCTA
 
 SUICIDA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 El Consejo Estatal es el órgano que mandatará y difundirá para su aplicación en las instituciones públicas y privadas, el protocolo de salud mental y del comportamiento adictivo frente a una emergencia de salud pública o desastre natural y el protocolo de prevención y atención a la conducta suicida para efectos de organización, operación, vigilancia y evaluación. Los protocolos estarán contenidos dentro del Reglamento.
 
@@ -785,9 +785,9 @@ IV. Protocolo de investigación sobre actores de riesgo de la conducta suicida: 
 
 Sera responsabilidad del Consejo Estatal generar una evaluación y propuestas de mejora a partir del impacto del protocolo de prevención y atención a la conducta suicida y vincular con instancias pertinentes para aumentar el impacto del protocolo.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Las instituciones deberán aplicar las estrategias de salud mental y atención al comportamiento adictivo frente a una emergencia de salud pública o desastre natural, contemplando las siguientes:
 
@@ -805,9 +805,9 @@ III. Estrategia de atención especializada a personas con trastorno mental por u
 
 IV. Fortalecimiento institucional.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 Será responsabilidad del Consejo Estatal generar una evaluación y propuestas de mejora a partir del impacto del protocolo de salud mental y de atención al comportamiento adictivo frente a una emergencia de salud pública o desastre natural.
 

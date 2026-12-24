@@ -135,9 +135,9 @@ El gasto para las adquisiciones, arrendamiento de bienes muebles y contratación
 
 #### Capítulo I · De la Integración del Comité
 
-*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 6.
+
+*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
 
 Para determinar las acciones tendentes a la optimización de recursos que se destinen a las adquisiciones, arrendamiento de bienes muebles y contratación de servicios, así como a la observancia de esta Ley y demás disposiciones aplicables, los Sujetos Obligados constituirán un órgano colegiado que se denominará Comité de Adquisiciones, Arrendamiento de Bienes Muebles y Contratación de Servicios, el cual estará integrado y funcionará de acuerdo a lo señalado en el presente ordenamiento y los reglamentos respectivos, conforme a las bases siguientes:
 
@@ -181,9 +181,9 @@ En auxilio de las funciones del Comité, previo acuerdo razonado y fundado del m
 
 El Comité podrá determinar la disolución de los Subcomités instalados, cuando medien causas justificadas que a juicio del propio Comité así lo amerite.
 
-(Se deroga mediante P.O Num. 122 de fecha 19 de Agosto de 2020)
-
 ###### Artículo 8.
+
+(Se deroga mediante P.O Num. 122 de fecha 19 de Agosto de 2020)
 
 Se Deroga
 
@@ -323,9 +323,9 @@ Los servidores públicos que autoricen actos en contravención a lo dispuesto en
 
 #### Capítulo I · Generalidades
 
-*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 18.
+
+*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
 
 Las contrataciones en materia de adquisiciones, arrendamiento de bienes muebles y prestación de servicios, se llevarán a cabo a través de las modalidades siguientes:
 
@@ -355,9 +355,9 @@ En las licitaciones estatales por Convocatoria Pública y Restringidas podrán p
 
 Tratándose de licitaciones públicas nacionales en las que participen de manera individual micro, pequeñas y medianas empresas estatales o nacionales, no se aplicará la modalidad de Ofertas Subsecuentes de Descuento.
 
-*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 19.
+
+*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
 
 Se podrá convocar, licitar, adjudicar y contratar adquisiciones, arrendamiento de bienes muebles y prestación de servicios, solamente cuando se cuente con saldo disponible dentro del calendario del presupuesto anual autorizado en cada partida presupuestal.
 
@@ -383,9 +383,9 @@ Las adquisiciones, arrendamiento de bienes muebles y contratación de servicios,
 
 El Órgano Interno de Control en la persona de su Titular o el suplente que designe, estará presente en todas las etapas del procedimiento de licitación.
 
-*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 23.
+
+*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
 
 El Órgano Interno de Control del Poder Ejecutivo, en el ámbito de su competencia, autorizará la presentación de propuestas a través de medios electrónicos de comunicación, para lo cual en sustitución de la firma autógrafa, se emplearán los medios de identificación electrónica que establezca el Instituto de Ciencia, Tecnología e Innovación del Estado de Chiapas, los cuales producirán los mismos efectos que las leyes otorgan a los documentos correspondientes, y en consecuencia tendrán el mismo valor probatorio.
 
@@ -581,9 +581,9 @@ XVI. Quienes no se encuentren al corriente en sus obligaciones fiscales estatale
 
 XVII. Las demás que por cualquier causa se encuentren impedidas para ello por las disposiciones legales correspondientes.
 
-*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 33.
+
+*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
 
 La Convocante, siempre que ello no tenga por objeto limitar el número de participantes, podrá modificar los plazos y otros aspectos establecidos en la convocatoria o en las bases de licitación, cuando menos con cinco días hábiles de anticipación a la fecha señalada para la presentación y apertura de propuestas, siempre que:
 
@@ -601,9 +601,9 @@ Cualquier modificación a las bases de la licitación, derivada del resultado de
 
 El fallo que emita el Comité o Subcomité, se dará a conocer a cada uno de los participantes al concluir el procedimiento correspondiente, salvo que esto no fuere factible, deberá hacerlo dentro de un término que no podrá exceder de veinte días hábiles.
 
-*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 35.
+
+*Reforma Públicada mediante P.O Num. 122 de fecha 19 de Agosto de 2020*
 
 Quienes participen en las licitaciones o celebren los contratos a que se refiere esta Ley, deberán garantizar lo siguiente:
 
@@ -629,9 +629,9 @@ Los Poderes Legislativo y Judicial, así como los Organismos Autónomos emitirá
 
 ##### Sección Primera · De la Licitación por Convocatoria Pública
 
-*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 37.
+
+*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
 
 En la Licitación por Convocatoria Pública descrita en el artículo 18 fracción I de la Ley, el acto de presentación y apertura de propuestas será público y se llevará a cabo en dos etapas denominadas técnica y económica, pudiéndose realizar de manera electrónica, presencial o mixta, según sea el caso, en el lugar, fecha y hora que se estipulen en las bases de la licitación.
 
@@ -741,9 +741,9 @@ El Comité o Subcomité, cuando considere conveniente, podrá distribuir la adju
 
 ##### Sección Segunda · De la Licitación Restringida
 
-*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 45.
+
+*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
 
 En la Licitación Restringida descrita en el artículo 18 fracción II de la Ley, el acto de presentación y apertura de propuestas se llevará a cabo en dos etapas denominadas técnica y económica, celebradas en un solo evento, pudiéndose realizar de manera electrónica, presencial o mixta, según sea el caso, en el lugar, fecha y hora que se estipulen en las bases de la licitación.
 
@@ -887,9 +887,9 @@ Cuando los proveedores demuestren la existencia de causas justificadas o de situ
 
 Cualquier modificación a los contratos, deberá formalizarse por escrito por parte de los Organismos Requirentes, previa autorización del Comité; los instrumentos legales respectivos, serán suscritos por el servidor público que lo haya hecho en el contrato o quien lo sustituya o este facultado para ello.
 
-*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
-
 ###### Artículo 62.
+
+*Reforma Publicada mediante P.O Núm. 122 de fecha 19 de Agosto de 2020*
 
 Los Organismos Requirentes, si así conviene al interés del Estado, podrán directamente con el proveedor o prestador de servicios ganador del proceso de licitación, realizar cambios en las condiciones de pago y tiempos de entrega establecidos en el contrato o pedido, dejando constancia en éstos. Cuando se trate de especificaciones, precios y cualquier otra condición que implique otorgar condiciones más ventajosas a un proveedor, comparada con las establecidas originalmente, deberá abstenerse de realizar modificación alguna.
 
@@ -967,9 +967,9 @@ En caso de presentarse los supuestos de suspensión administrativa o rescisión 
 
 #### Capítulo V · Del Padrón de Proveedores
 
-*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
-
 ###### Artículo 73.
+
+*REFORMA PUBLICADA MEDIANTE P.O NÚM. 080 DE FECHA 30 DE DICIEMBRE DE 2025*
 
 La Oficialía integrará y administrará el Padrón de Proveedores del Poder Ejecutivo del Estado, y clasificará a las personas físicas y morales inscritas en el mismo, de acuerdo con su actividad, capacidad técnica y ubicación.
 

@@ -347,9 +347,9 @@ II. Los contribuyentes determinarán y enterarán el impuesto en forma bimestral
 
 Los sujetos obligados que opten por el procedimiento señalado en este artículo quedarán exentos del cumplimiento de las obligaciones señaladas en las fracciones II y IV del artículo 12 de la presente Ley.
 
-(SE ADICIONA UNA SECCIÓN III AL CAPÍTULO PRIMERO DEL TÍTULO SEGUNDO CON UN ARTÍCULO 17-A, P.O. 27 DE DICIEMBRE DE 2024)
-
 ##### Sección III · Destino del Impuesto Sobre Nóminas
+
+(SE ADICIONA UNA SECCIÓN III AL CAPÍTULO PRIMERO DEL TÍTULO SEGUNDO CON UN ARTÍCULO 17-A, P.O. 27 DE DICIEMBRE DE 2024)
 
 ###### Artículo 17-A.
 
@@ -685,9 +685,9 @@ II. Llevar los libros, registros, documentación que establezcan las leyes fisca
 
 III. Presentar sus declaraciones provisionales y anual.
 
-*ÚLTIMO PÁRRAFO DEROGADO P.O. 31-12-2021*
-
 ###### Artículo 37-A.
+
+*ÚLTIMO PÁRRAFO DEROGADO P.O. 31-12-2021*
 
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2020*
 
@@ -751,9 +751,9 @@ Las obligaciones establecidas en las fracciones III, IV y V de este artículo, d
 
 El SATEG podrá incorporar al Registro Estatal de Contribuyentes, a los sujetos obligados en los términos de los artículos 37-A y el presente artículo, que tenga registrados el Servicio de Administración Tributaria, en términos de la colaboración en la materia.
 
-*Sección Adicionada con los artículos que la integran P.O. 31-12-2021*
-
 ##### Sección IV Bis · Régimen Simplificado de Confianza
+
+*Sección Adicionada con los artículos que la integran P.O. 31-12-2021*
 
 ###### Artículo 37-C.
 
@@ -993,9 +993,9 @@ Condición para registro o inscripción, baja o modificación en el padrón vehi
 
 La autoridad fiscal correspondiente no autorizará ningún registro o inscripción, baja o modificación en el padrón vehicular, cuando no se hubiera cubierto previamente este impuesto.
 
-(SE ADICIONA LA SECCIÓN I, DENOMINADA «IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
-
 #### Capítulo Cuarto · Impuesto sobre Loterías, Rifas, Sorteos y Concursos y Juegos y Sorteos con Apuestas
+
+(SE ADICIONA LA SECCIÓN I, DENOMINADA «IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
 
 ##### Sección I · Impuesto sobre Loterías, Rifas, Sorteos y Concursos
 
@@ -1019,9 +1019,9 @@ Este impuesto se determinará de acuerdo con la tasa del 6 por ciento, sobre la 
 
 Los organismos descentralizados, sus sucursales o expendios autorizados, a que se refiere el artículo 49 de esta Ley, retendrán el impuesto causado y lo enterarán al SATEG, mediante declaración mensual en el formato autorizado, que deberán presentar dentro de los quince días del mes siguiente a aquél al que corresponda el pago en la que se señalarán los datos relativos a la identificación de los premios pagados y el impuesto retenido en el territorio del Estado.
 
-(SE ADICIONA UNA SECCIÓN II DENOMINADA «IMPUESTO SOBRE JUEGOS Y SORTEOS CON APUESTAS», INTEGRADA CON LOS ARTÍCULOS 51-A, 51-B, 51-C, 51-D, 51-E Y 51-F AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
-
 ##### Sección II · Impuesto sobre Juegos y Sorteos con Apuestas
+
+(SE ADICIONA UNA SECCIÓN II DENOMINADA «IMPUESTO SOBRE JUEGOS Y SORTEOS CON APUESTAS», INTEGRADA CON LOS ARTÍCULOS 51-A, 51-B, 51-C, 51-D, 51-E Y 51-F AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
 
 ###### Artículo 51-A.
 
@@ -1983,9 +1983,9 @@ IV. Presentar declaraciones provisionales mensuales y declaración anual; y
 
 V. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
-*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
-
 ##### Sección IV · Impuesto para Remediación Ambiental por
+
+*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
 
 el Depósito de Residuos
 

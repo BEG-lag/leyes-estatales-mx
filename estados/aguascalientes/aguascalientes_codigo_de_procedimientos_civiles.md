@@ -3991,9 +3991,9 @@ Concluido el desahogo de las pruebas admitidas, se oirán alegatos y se dictará
 
 En contra de la sentencia que se dicte en el procedimiento previsto en este Capítulo, procede el recurso de apelación.
 
-*REFORMADA SU NUMERACIÓN, P.O. 12 DE FEBRERO DE 2004*
-
 #### CAPITULO VII · Interdictos
+
+*REFORMADA SU NUMERACIÓN, P.O. 12 DE FEBRERO DE 2004*
 
 ###### Artículo 578.
 

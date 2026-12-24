@@ -282,9 +282,9 @@ VIII. Las personas dedicadas a la creación, promoción y gestión cultural.
 
 La Secretaría fomentará y promoverá la participación de los michoacanos en la vida cultural de las comunidades, el disfrute de los bienes y servicios culturales y la colaboración en el progreso científico y artístico, como fuente de creatividad y componente central de un desarrollo autodeterminado, incluyente, corresponsable, integral y sustentable.
 
-*REFORMADO, P.O. 18 DE MARZO DE 2016*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 18 DE MARZO DE 2016*
 
 Se establecerán acciones que eviten toda discriminación cultural motivada por origen étnico o nacional, género, idioma, edad, discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias u orientación sexual, estado civil o cualquier otra circunstancia o condición que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades.
 
@@ -456,9 +456,9 @@ VI. El mantenimiento, conservación y equipamiento de la infraestructura cultura
 
 La Secretaría impulsará una cultura cívica que fortalezca la participación de la ciudadanía en la elaboración, aplicación y evaluación del Programa de conformidad con lo dispuesto por la normatividad aplicable en la materia. La participación ciudadana será voluntaria y honorífica.
 
-*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2010*
 
 Se instituye el Consejo Consultivo Estatal de Planeación Cultural como un órgano colegiado de consulta de la Secretaría, con participación ciudadana, para la formulación de propuestas y la evaluación de los programas de fomento y promoción del desarrollo cultural estatal.
 
@@ -502,9 +502,9 @@ V. Fortalecer los vínculos del desarrollo cultural con la educación, la cienci
 
 VI. Colaborar con la Secretaría en la evaluación del Programa y en el seguimiento de sus acciones.
 
-*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 22 DE NOVIEMBRE DE 2010*
 
 El Presidente del Consejo lo instalará dentro de los noventa días siguientes a su designación y sesionará al menos tres veces al año de manera ordinaria y de manera extraordinaria cada vez que el Presidente o la mayoría de sus miembros lo soliciten por escrito.
 
@@ -544,13 +544,13 @@ VII. El impulso al desarrollo, mantenimiento y conservación de la infraestructu
 
 Los ayuntamientos podrán promover, en coordinación con la Secretaría, mecanismos para la capacitación, la certificación académica de competencias y la profesionalización de su personal, y de los promotores y gestores culturales.
 
-*REFORMADA SU DENOMINACION, P.O. 22 DE NOVIEMBRE DE 2010*
-
 #### CAPÍTULO QUINTO · DEL OBSERVATORIO DE DESARROLLO CULTURAL
 
-*REFORMADO PRIMER PARRAFO, P.O. 22 DE NOVIEMBRE DE 2010*
+*REFORMADA SU DENOMINACION, P.O. 22 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 40.
+
+*REFORMADO PRIMER PARRAFO, P.O. 22 DE NOVIEMBRE DE 2010*
 
 Corresponde a la Secretaría crear el Observatorio con las atribuciones siguientes:
 
@@ -596,9 +596,9 @@ Para el fortalecimiento del nivel de sensibilización, iniciación y formación 
 
 El fideicomiso denominado Fondo Estatal para la Promoción Cultural es el instrumento financiero de la Secretaría para administrar los donativos, herencias y legados que le sean otorgados por personas físicas o morales, nacionales o extranjeras, con el objeto de sufragar una o más de las actividades y acciones incorporados en el Programa, especialmente para el otorgamiento de apoyo financiero, técnico y logístico al desarrollo cultural y artístico, el financiamiento de los programas considerados en la presente Ley, la preservación del patrimonio cultural y el otorgamiento de subsidios y recursos de coinversión a las micro y pequeña industrias creativas.
 
-*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 48.
+
+*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2010*
 
 Para la operación del Observatorio, este Fondo recabará aportaciones de las instituciones de educación superior y donativos de empresas, organizaciones y fundaciones nacionales e internaciones, de la sociedad civil, de la iniciativa privada y dependencias federales.
 

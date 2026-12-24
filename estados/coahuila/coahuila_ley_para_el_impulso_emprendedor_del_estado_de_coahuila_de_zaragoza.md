@@ -330,9 +330,9 @@ XIII. Proponer acciones para impulsar la adecuada protección y explotación de 
 
 XIV. Las demás que se establezcan en otras disposiciones jurídicas y en las Reglas de Organización y Funcionamiento que expida el propio Consejo General Ciudadano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020*
 
 El Consejo General Ciudadano sesionará cuatro veces al año en forma.
 
@@ -342,9 +342,9 @@ Las resoluciones del Consejo General Ciudadano se tomarán por mayoría de los m
 
 El Consejo General Ciudadano podrá crear comités especiales que considere necesarios para atender los asuntos que el mismo Consejo determine relacionados con el ejercicio de sus atribuciones. Estos comités serán coordinados por el Secretario Ejecutivo y en ellos podrán participar miembros de la comunidad científica, tecnológica y de los sectores social y privado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2020*
 
 Se crea un Comité Financiero integrado por los representantes de la Secretaría de Finanzas, quien fungirá como coordinador, de Economía y de la Secretaría de Educación, con la finalidad de:
 
@@ -390,9 +390,9 @@ VII. Realizar las demás actividades que le encomiende el Consejo General Ciudad
 
 #### CAPÍTULO III · DEL PROGRAMA ESTRATÉGICO PARA EL FOMENTO DE LA CULTURA EMPRENDEDORA Y EL IMPULSO A EMPRENDEDORES
 
-*REFORMADA, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 16.
+
+*REFORMADA, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 26 DE JUNIO DE 2020*
 
 El Programa Estratégico será formulado, aprobado, revisado, actualizado y evaluado por el Consejo General Ciudadano, en los términos de esta Ley y deberá considerar dentro de su alcance aspectos socioeconómicos, académicos, tecnológicos, científicos, de financiamiento, bajo un enfoque de género que garantice la igualdad sustantiva en el acceso a éste, para entidades de apoyo a emprendedores y a empresas de reciente creación.
 
@@ -530,17 +530,17 @@ En todos los casos, los informes anuales a que se refiere este Artículo serán 
 
 El Programa Estratégico, así como sus actualizaciones, aprobadas por el Consejo General Ciudadano, deberán ser remitidas al Titular del Ejecutivo del Estado, para que en los términos de la Ley aplicable proceda a su publicación en el Periódico Oficial del Estado.
 
-*REFORMADO SU DENOMINACIÓN, P.O. 29 DE ENERO DE 2021*
-
 #### CAPÍTULO IV · DE LA DIRECCIÓN GENERAL PARA LA MICRO,
+
+*REFORMADO SU DENOMINACIÓN, P.O. 29 DE ENERO DE 2021*
 
 PEQUEÑA Y MEDIANA EMPRESA DE LA SECRETARÍA DE ECONÓMIA.
 
 ##### SECCIÓN PRIMERA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE ENERO DE 2021*
 
 La Dirección General para la Micro, Pequeña y Mediana Empresa, además de las facultades y obligaciones que se señalan en el artículo 24 del Reglamento Interior de la Secretaría de Economía, tendrá a su cargo las siguientes facultades:
 
@@ -616,9 +616,9 @@ II. Otros fondos que constituyan el Gobierno del Estado con dependencias y entid
 
 Los fondos de participación extranjera a que se refiere la última fracción de este artículo serán constituidos en términos la Ley de Inversión Extranjera.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2020*
 
 Para lograr los objetivos y fines de esta Ley, se contará con la partida que sea designada para tal fin dentro del presupuesto asignado por el Estado. Estos recursos se aplicarán a la realización de los proyectos contenidos en el Programa Estratégico, asignándose en proporción igualitaria a proyectos presentados por mujeres que, por hombres, y a través de los fondos a que se refiere el artículo anterior.
 
@@ -682,9 +682,9 @@ b) Las prioridades a apoyar; y
 
 c) Los términos de referencia de los proyectos y la forma de aplicación de apoyos de la subcuenta correspondiente.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 28 bis.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 En la aplicación del Fondo Estatal se deben considerar y razonar las decisiones de los apoyos en base a los siguientes criterios:
 
@@ -714,9 +714,9 @@ IX. Apoyar a las incubadoras, aceleradoras y talleres especializados a través d
 
 X. Promover la generación de proyectos específicamente dirigidos a la mejora de la calidad de vida de las personas con discapacidad.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 28 bis 1.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 La Secretaría de Economía, con la aprobación del Consejo General Ciudadano, generará una serie de estímulos y programas, en el marco de la política integral de apoyo a las micro, pequeñas y medianas empresas que facilite el financiamiento y otorgamiento de créditos para el fortalecimiento y desarrollo de la micro, pequeña y mediana empresa.
 
@@ -734,9 +734,9 @@ Los recursos de estos fondos se ejercerán conforme a las reglas de operación e
 
 Los fondos de participación extranjera a que se refiere este artículo serán constituidos en términos de la Ley de Inversión Extranjera.
 
-*REFORMADO, P.O. 29 DE ENERO DE 2021*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2021*
 
 En los comités técnicos y de administración de los fondos que surjan en base a lo establecido en esta Ley, o sus equivalentes, participarán representantes de las Secretarías de Finanzas, de Economía, de Educación y de la Dirección General para las Micro, Pequeñas y Medianas Empresas.
 

@@ -19,29 +19,29 @@ congress_last_reform: '2026-10-26'
 
 #### CAPÍTULO ÚNICO · Del Objeto y Sujetos de la Ley
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 1°.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 La presente Ley es de orden e interés público y de observancia general en todo el Estado, establece los medios y mecanismos para el acceso, participación y disfrute de las actividades, bienes y servicios que presta el Estado en materia de cultura y, en general, para el ejercicio de los derechos culturales, la difusión, promoción y desarrollo de las actividades artísticas.
 
 Corresponde su aplicación e interpretación en el ámbito administrativo al Instituto Cultural de Aguascalientes, a quien en lo sucesivo se le denominará como el Instituto.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 Son sujetos de la presente Ley los habitantes del Estado y las personas físicas o morales cuya actividad consiste en la conservación, promoción, difusión, acrecentamiento y desarrollo del patrimonio y de las estructuras culturales; la creación, producción, ejecución, interpretación y difusión de obras artísticas o artesanales de las diversas disciplinas del quehacer humano; el establecimiento y el funcionamiento de espacios con vocación cultural; y quienes realizan labores materiales, técnicas o de gestión y de apoyo a estas actividades, o contribuyen a que la población pueda expresarse de un modo individual o colectivo en espacios de referencia cultural que en lo sucesivo se les denominará productores artísticos y promotores culturales.
 
 ### TÍTULO SEGUNDO · BASES PARA EL DESARROLLO CULTURAL Y ARTÍSTICO
 
-*REFORMADA SU DENOMINACIÓN, P.O. 8 DE AGOSTO DE 2016*
-
 #### CAPÍTULO I · De los Derechos Culturales
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE AGOSTO DE 2016*
 
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 Toda persona tiene derecho a participar libremente en la vida cultural y artística de la comunidad, a disfrutar de las actividades, bienes y servicios culturales y a participar en su desarrollo y defensa.
 
@@ -65,9 +65,9 @@ VII. Conocer, apreciar, desarrollar y expresarse a través de los lenguajes art�
 
 VIII. Organizarse y asociarse para la realización de festividades y cualesquiera otras manifestaciones culturales de carácter popular.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
-
 ###### Artículo 4°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2020*
 
 La cultura es una de las expresiones fundamentales de la vida pública de una sociedad y sus habitantes. El Estado, en participación con la sociedad, tiene la misión de fortalecer los procesos de creación, expresión, inversión, producción, preservación, fomento y consumo de la cultura a través de mecanismos dirigidos a la sociedad para la difusión de actividades, bienes y servicios culturales.
 
@@ -115,9 +115,9 @@ XI. El interés superior de la niñez.
 
 Se entiende por cultura al conjunto de rasgos distintivos, de índole espiritual, material, intelectual y emocional, que caracterizan a una sociedad o a un grupo social y generan un sentido de pertenencia colectiva, que se refleja y expresa a través de una diversidad de manifestaciones, y por diversidad cultural la multiplicidad de formas, medios y técnicas por las que se expresan y transmiten las culturas de los grupos y la sociedad.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 4° Bis.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 Todas las manifestaciones culturales de los Aguascalentenses serán respetadas en condiciones de igualdad, en el marco de respeto a los derechos humanos.
 
@@ -131,17 +131,17 @@ III. El acceso, como beneficiarios, a las políticas, programas y otros derechos
 
 IV. La obtención de estímulos, subvenciones y créditos adecuados a su productividad, de conformidad con los medios y mecanismos establecidos en la Ley, su reglamento, convocatorias, lineamientos, y/o en los demás ordenamientos que resulten aplicables, así como a la suficiencia presupuestaria.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Estado garantizará el ejercicio de los derechos culturales de la población Aguascalentense y los productores artísticos y promotores culturales; regulará el acceso y disfrute de las actividades, bienes y servicios que presta el Estado en la materia, bajo los principios rectores de la política cultural.
 
 #### CAPÍTULO II · De la Política Cultural
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 La política cultural es un mecanismo de transformación social integrado por lineamientos estratégicos y programas que dan dirección a la intervención del Estado y la vinculación con los productores artísticos y promotores culturales, las empresas de la industria cultural relativas al fomento y promoción del desarrollo cultural, que se sujetará a los siguientes lineamientos:
 
@@ -181,9 +181,9 @@ XIII. Establecerá las bases para el diseño, implementación y fomento de la pa
 
 XIV. Promoverá la participación equitativa de mujeres creadoras, artistas, promotoras y gestoras culturales en programas, exposiciones, eventos, publicaciones, convocatorias y en toda actividad de difusión cultural que se desarrolle en el Estado, favoreciendo en todo momento la visibilidad y representación de las mujeres en las distintas disciplinas artísticas y culturales.
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 El Estado promoverá los medios para la difusión y desarrollo de la cultura, atendiendo a la diversidad cultural en todas sus manifestaciones y expresiones con pleno respeto a la libertad creativa estableciendo entre otras acciones, aquellas que fomenten y promuevan los siguientes aspectos:
 
@@ -209,9 +209,9 @@ X. El acceso universal a la cultura para aprovechar los recursos de las tecnolog
 
 XI. La inclusión de personas y grupos en situación de discapacidad, en condiciones de vulnerabilidad o violencia en cualquiera de sus manifestaciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 8°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Toda persona tiene el derecho al acceso y participación en las manifestaciones culturales, las cuales serán entendidas para los efectos de esta Ley como los elementos materiales e inmateriales pretéritos y actuales, inherentes a la historia, arte, tradiciones, prácticas y conocimientos que identifican a los grupos, pueblos y comunidades que integran el Estado; así como aquellos elementos que las personas, de manera individual o colectiva, reconocen como propios por el valor y significado que les aporta en términos de su identidad, formación, integridad y dignidad cultural, y a las que tienen el pleno derecho de acceder, participar, practicar y disfrutar de manera activa y creativa. Es deber del Estado incentivar una mayor participación de las personas, grupos sociales, estableciendo los mecanismos para acceder a los bienes culturales en vinculación y coordinación con instituciones culturales públicas y privadas.
 
@@ -231,9 +231,9 @@ IV. Los habitantes del Estado.
 
 El pluralismo y la libertad de expresión son conceptos básicos en el desarrollo de la cultura y las artes, basamento de la libertad creativa.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 Es prioridad el apoyo a la creación, producción artística e innovación en el Estado, por lo que le corresponde financiar proyectos de industrias culturales así como propiciar las bases para la auto sustentabilidad y desarrollo de las mismas de conformidad con la presente Ley.
 
@@ -241,9 +241,9 @@ Es prioridad el apoyo a la creación, producción artística e innovación en el
 
 La educación artística es el medio a través del cual se enriquece y fortalece la vida cultural del Estado.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 La política cultural del Estado es pública y se debe diseñar, formular, planificar, ejecutar, instrumentar, seguir y evaluar conforme a las estrategias y acciones para atender los siguientes rubros:
 
@@ -273,9 +273,9 @@ XII. Comúnicación y difusión.
 
 #### CAPÍTULO III · De la Educación Artística
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 La educación artística es el motor de la cultura y libertad creativa que contribuye a desarrollar una educación que integra las facultades físicas, intelectuales y creativas del individuo y hace posible el desarrollo de relaciones más dinámicas y fructíferas entre la educación, la cultura y las artes.
 
@@ -289,9 +289,9 @@ El Estado tiene la obligación de contribuir a la preparación de ciudadanos apt
 
 Asimismo, se deberán identificar, estimular y encauzar vocaciones artísticas para su adecuado desarrollo.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Instituto promoverá que en el sistema educativo del Estado se realicen las actividades necesarias para fomentar los valores culturales y artísticos, así como despertar el aprecio y respeto por dichos valores.
 
@@ -299,9 +299,9 @@ Por lo que en coordinación, el Instituto como órgano rector en materia de cult
 
 #### CAPÍTULO IV · Del Patrimonio Cultural e Histórico
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 Para efectos de la presente Ley, el patrimonio cultural se entiende como el conjunto de bienes de dominio público o privado, tangibles e intangibles, que forman parte de la identidad y estilo de vida de los aguascalentenses y que sean declarados por el Estado en los distintos niveles de gobierno de conformidad con las disposiciones de la Ley aplicable.
 
@@ -309,9 +309,9 @@ Para efectos de la presente Ley, el patrimonio cultural se entiende como el conj
 
 El Instituto, coadyuvará a la defensa del patrimonio cultural, municipal, regional, estatal y nacional, vigilando la preservación de los bienes que lo integran.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2026*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2026*
 
 A través del Instituto Cultural de Aguascalientes, el Estado promoverá la investigación, preservación, documentación, difusión, así como el reconocimiento social y cultural del patrimonio relacionado con la historia, aportaciones y expresiones culturales de las mujeres, impulsando acciones orientadas a visibilizar sus expresiones artísticas, saberes tradicionales, prácticas culturales y contribuciones al desarrollo cultural del Estado.
 
@@ -319,15 +319,15 @@ A través del Instituto Cultural de Aguascalientes, el Estado promoverá la inve
 
 #### CAPÍTULO I · Definiciones y Bases de Coordinación y Colaboración
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Sistema Estatal de Cultura es la integración de los recursos del Estado para promover el desarrollo y difusión de la cultura y las artes en el Estado así como las políticas culturales, los instrumentos aplicables del Sistema Estatal de Planeación Democrática en materia de cultura, planes y programas anuales y los mecanismos de participación. El Instituto será el responsable de coordinar al Sistema Estatal de Cultura.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Instituto deberá integrar un mecanismo de coordinación con las dependencias y entidades de la administración pública en sus diversos niveles y los productores artísticos y promotores culturales del Estado de Aguascalientes que tengan relación con el objeto y contenido de la presente Ley.
 
@@ -605,9 +605,9 @@ Los acuerdos tomados por la Junta Directiva tendrán el carácter de definitivos
 
 A las sesiones de la Junta Directiva podrán asistir como invitados a participar con voz pero sin voto, a distinguidas personalidades en el aspecto de la cultura, así como funcionarios y directivos de Organismos o Instituciones Culturales del Estado, que serán invitados por el Presidente o el Director General; también podrán asistir con el mismo carácter algún integrante de los Ayuntamientos, cuando en la sesión respectiva se trate lo concerniente a alguna función o actividad relacionada con el municipio a que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2016*
 
 El Director General es el órgano ejecutor de las propuestas, política, acuerdos, planes y programas y será nombrado o removido por el Gobernador del Estado; el cargo deberá recaer en la persona que reúna los siguientes requisitos:
 
@@ -869,9 +869,9 @@ Las Asociaciones Civiles, Patronatos y Sociedades de Amigos, son organizaciones 
 
 A través del Instituto, dichas organizaciones tendrán la facultad de coadyuvar en el fortalecimiento de la cultura y las artes en el Estado.
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Instituto apoyará las actividades de personas físicas, morales o agrupaciones que se proponen la ejecución de uno o varios proyectos, obras o actividades culturales con fines de rentabilidad económica o social, entendidas éstas como empresas de la industria cultural, por medio de reconocimientos, otorgando capacitación, espacios, entre otros, de conformidad con los medios y mecanismos establecidos en la Ley, su reglamento, convocatorias, lineamientos, y/o en los demás ordenamientos que resulten aplicables, así como a la suficiencia presupuestaria.
 
@@ -887,19 +887,19 @@ Se reconoce a las industrias culturales su doble papel como factor de desarrollo
 
 De manera conjunta, el Instituto y las industrias culturales promoverán acciones de entendimiento, coordinación y emprendimiento en el sector privado para estimular la inversión en los sectores de cultura y artes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE AGOSTO DE 2016*
-
 #### CAPÍTULO IV BIS · Del Macro Espacio para la Cultura y las Artes
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE AGOSTO DE 2016*
 
 ###### Artículo 73 Bis.
 
-Se crea el Macro Espacio para la Cultura y las Artes, como un gran laboratorio interdisciplinario, vinculado a la ciudad, a la academia, a las diferentes esferas del saber, un espacio de intercambio de ideas sobre la cultura y los valores de la sociedad contemporánea que promueve la investigación, la producción, la educación y formación, la difusión de la creación y el pensamiento contemporáneo en todas sus manifestaciones, favoreciendo el encuentro entre creadores y público de todos los sectores de la sociedad, como un espacio plural y abierto a la participación, para crear, reflexionar, aprender y disfrutar, que contará con la infraestructura adecuada.
-
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
+Se crea el Macro Espacio para la Cultura y las Artes, como un gran laboratorio interdisciplinario, vinculado a la ciudad, a la academia, a las diferentes esferas del saber, un espacio de intercambio de ideas sobre la cultura y los valores de la sociedad contemporánea que promueve la investigación, la producción, la educación y formación, la difusión de la creación y el pensamiento contemporáneo en todas sus manifestaciones, favoreciendo el encuentro entre creadores y público de todos los sectores de la sociedad, como un espacio plural y abierto a la participación, para crear, reflexionar, aprender y disfrutar, que contará con la infraestructura adecuada.
+
 ###### Artículo 73 Ter.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Macro Espacio para la Cultura y las Artes tendrá los siguientes elementos de vinculación y expresión:
 
@@ -911,9 +911,9 @@ III. Sala de Conciertos de la Orquesta Sinfónica de Aguascalientes; y
 
 IV. Así como todo aquel proyecto que sea incorporado a las instalaciones mencionadas y se vincule con el objeto del Macro Espacio para la Cultura y las Artes de acuerdo al Reglamento Interior.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 73 Quáter.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Museo Espacio tiene como misión incorporarse al circuito del arte internacional, con la finalidad de convertirse en una importante plataforma de lanzamiento para artistas y jóvenes talentos nacionales, aumentando el conocimiento, comprensión, entendimiento y apreciación del arte en todas sus dimensiones desde la perspectiva de un pensamiento contemporáneo. Los objetivos que perseguirá serán los siguientes:
 
@@ -935,9 +935,9 @@ VIII. Propiciar nuevas aproximaciones a la historia del arte y la práctica art�
 
 IX. Involucrar nuevas audiencias.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 73 Quinquies.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Instituto contará con un Consejo Asesor del Museo Espacio, el cual funcionará de conformidad con las disposiciones administrativas reglamentarias que para tal efecto expida la Junta Directiva del Instituto, el cual estará integrado por:
 
@@ -957,9 +957,9 @@ La invitación a los integrantes señalados de las fracciones V y VI serán real
 
 Asimismo, serán invitados especiales con derecho a voz pero no (sic) voto aquellas personas que por sus conocimientos y experiencia sean necesarios para la atención de asuntos de interés, así como aquellos que hayan ocupado el cargo de Director General del Instituto.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 73 Sexies.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Consejo Asesor del Museo Espacio tendrá las siguientes atribuciones:
 
@@ -975,9 +975,9 @@ V. Emitir dictamen sobre el acervo existente, respecto de su valor artístico, e
 
 El Consejo Asesor sesionará de manera ordinaria dos veces al año, y de manera extraordinaria cuando sea convocado por el Presidente, las decisiones serán tomadas por mayoría. El presidente del Consejo tendrá voto de calidad en caso de empate y funcionará de acuerdo con el reglamento interior.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 73 Septies.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 El Taller Nacional de Gráfica es un espacio dedicado a la enseñanza, producción y experimentación de las artes gráficas, a través de sus programas académicos y abiertos, propiciando la participación de grandes maestros que contribuyan a enriquecer a los usuarios y artistas en formación, y acceder a su saber y experiencia, cuya misión es posicionarse como un espacio de referencia en estas disciplinas a nivel nacional e internacional, el cual cumplirá con los siguientes objetivos:
 
@@ -995,9 +995,9 @@ VI. Otorgar servicios de impresión de placas, impresión de proyectos digitales
 
 VII. Difundir el quehacer gráfico a través de recorridos, exposiciones, ferias, conferencias, charlas, programas especiales, entre otros.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
-
 ###### Artículo 73 Octies.
+
+*ADICIONADO, P.O. 8 DE AGOSTO DE 2016*
 
 La sala de conciertos de la Orquesta Sinfónica de Aguascalientes cumplirá con los siguientes objetivos:
 

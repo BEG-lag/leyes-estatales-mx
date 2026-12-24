@@ -2681,9 +2681,9 @@ XXVIII. Disponer o apropiarse en beneficio propio o de terceros de bienes ajenos
 
 XXIX. Las demás que se establezcan en las disposiciones aplicables.
 
-*CAPÍTULO ADICIONADO MEDIANTE DECRETO 252, P.O. 21, SUPL. 2, 14 MARZO 2026*
-
 #### CAPITULO IX · PRESCRIPCIÓN
+
+*CAPÍTULO ADICIONADO MEDIANTE DECRETO 252, P.O. 21, SUPL. 2, 14 MARZO 2026*
 
 *ARTÍCULO COMPLETO REFORMADO DECRETO 252, P.O. 21, SUPL. 2, 14 MARZO 2026*
 

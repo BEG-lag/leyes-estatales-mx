@@ -45,9 +45,9 @@ III. Entes públicos: salvo mención expresa en contrario, los poderes judicial,
 
 IV. Salario: Al salario mínimo general vigente en el Estado de Aguascalientes.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 3º.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 La interpretación de las disposiciones de este ordenamiento para efectos administrativos, corresponderá a cada entidad o dependencia y, para efectos jurisdiccionales, al Tribunal de Justicia Administrativa del Estado de Aguascalientes.
 
@@ -55,9 +55,9 @@ La interpretación de las disposiciones de este ordenamiento para efectos admini
 
 Los daños y perjuicios personales y materiales que constituyan la lesión patrimonial reclamada, deberán de ser reales, valuables en dinero, directamente relacionados con una o varias personas y desiguales a los que pudieran afectar al común de la población.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE MARZO DE 2018*
-
 ###### Artículo 5°.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE MARZO DE 2018*
 
 El Presupuesto de Egresos del Gobierno del Estado incluirá el monto de las partidas que, en términos de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, deberá destinarse para cubrir las responsabilidades patrimoniales del Estado.
 
@@ -87,21 +87,21 @@ Una vez determinada la indemnización, deberá pagarse en moneda nacional de acu
 
 Los reclamantes afectados podrán celebrar convenio con los entes públicos, a fin de dar por concluida la controversia, mediante la fijación y el pago de la indemnización que las partes acuerden. Para la validez de dicho convenio se requerirá, según sea el caso, la aprobación por parte de la contraloría interna o del órgano de vigilancia correspondiente.
 
-*REFORMADO, P.O. 26 DE MARZO DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE MARZO DE 2018*
 
 Las indemnizaciones corresponderán a la reparación integral del daño económico y personal.
 
-*REFORMADO, P.O. 26 DE MARZO DE 2018*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 26 DE MARZO DE 2018*
 
 El monto de la indemnización por daños económicos: materiales, financieros, administrativos, presupuestales, patrimoniales o fiscales se calculará de acuerdo a los criterios establecidos por el Código Civil, el Código Fiscal del Estado de Aguascalientes y demás disposiciones aplicables, debiéndose tomar en consideración los valores comerciales o de mercado, así como los indicadores de la inflación que emite el Banco de México, para el cálculo de la actualización respectiva.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE MARZO DE 2018*
-
 ###### Artículo 12.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE MARZO DE 2018*
 
 Los montos de las indemnizaciones en el caso de daños personales, laborales, morales o psíquicos se calcularán de la siguiente forma:
 
@@ -135,9 +135,9 @@ La cuantificación de la indemnización se calculará de acuerdo a la fecha en q
 
 Las indemnizaciones deberán cubrirse en su totalidad de conformidad con los términos y condiciones dispuestos por esta Ley y a las que ella remita. En los casos de haberse celebrado contrato de seguro contra la responsabilidad patrimonial, ante la eventual producción de daños y perjuicios que sean consecuencia de la actividad administrativa del Estado, la suma asegurada se destinará a cubrir el monto equivalente a la reparación integral o equitativa, según el caso. De ser ésta insuficiente, el Estado continuará obligado a resarcir la diferencia respectiva. El pago de cantidades líquidas por concepto de impuestos relativos al pago de las indemnizaciones preceptuadas en los seguros, corresponde a los entes y no podrá disminuirse de la indemnización.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Las indemnizaciones fijadas por el Tribunal de Justicia Administrativa del Estado de Aguascalientes que excedan del monto máximo presupuestado en un ejercicio fiscal determinado, serán cubiertas en el siguiente ejercicio fiscal, según el orden de registro a que se refiere el artículo 17 de la presente Ley, sin perjuicio del pago de intereses por demora que como compensación financiera se calculen en los términos de esta Ley, el Código Fiscal del Estado o, en su caso, el ordenamiento fiscal municipal que corresponda.
 
@@ -155,9 +155,9 @@ Las resoluciones o sentencias firmes dictadas en términos de la presente Ley, d
 
 Los procedimientos de responsabilidad patrimonial del Estado se iniciarán por reclamación de la parte interesada.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 La parte interesada deberá presentar indistintamente su reclamación ante el ente público estatal presuntamente responsable o bien ante el Tribunal de Justicia Administrativa del Estado de Aguascalientes, conforme a la Ley del Procedimiento Contencioso Administrativo.
 
@@ -201,9 +201,9 @@ Las resoluciones administrativas que se dicten con motivo de los reclamos que pr
 
 Además de lo previsto en el párrafo anterior, las resoluciones administrativas contendrán la valoración del daño causado, así como el monto en dinero o en especie de la indemnización, fundando y motivando de manera detallada los criterios utilizados para tal cuantificación.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Las resoluciones de la autoridad administrativa que nieguen la indemnización o que no satisfagan al interesado, podrán impugnarse ante el Tribunal de Justicia Administrativa del Estado de Aguascalientes, conforme a las leyes de la materia.
 
@@ -217,9 +217,9 @@ El procedimiento de responsabilidad patrimonial del Estado por la vía contencio
 
 Los actos administrativos afectados de nulidad por sí mismos no presuponen indemnización.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 Las resoluciones dictadas por el Tribunal de Justicia Administrativa del Estado de Aguascalientes no admiten recurso alguno y causarán estado y serán ejecutables siguiendo las reglas que se establecen en la Ley del Procedimiento Contencioso Administrativo vigente.
 
@@ -257,9 +257,9 @@ En el supuesto de que las reclamaciones deriven de hechos o actos dañosos produ
 
 En caso contrario, cuando la lesión reclamada haya sido ocasionada por la actividad del concesionario y no se derive de una determinación impuesta por el concesionante, la reparación correrá a cargo del concesionario.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2024*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 13 DE MAYO DE 2024*
 
 En los casos de concurrencia de dos o más dependencias o entidades en la producción de las lesiones patrimoniales reclamadas o cuando se suponga concurrencia de agentes causantes de la lesión patrimonial y éstas no lleguen a un acuerdo o convenio, deberá de someterse el problema a la determinación del Tribunal de Justicia Administrativa del Estado de Aguascalientes.
 
@@ -279,21 +279,21 @@ El plazo de prescripción previsto en este Artículo, se interrumpirá al inicia
 
 #### CAPÍTULO VIII · Del Derecho del Estado de Repetir Contra los Servidores Públicos
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los entes públicos podrán repetir de los servidores públicos el pago de la indemnización cubierta a los particulares en los términos de la presente Ley cuando, previa substanciación de los procedimientos de responsabilidad administrativa disciplinaria previstas en la Ley General de Responsabilidades Administrativas y en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes. El monto que se le exija al servidor público por este concepto formará parte de la sanción económica que se le aplique.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Los servidores públicos podrán impugnar las resoluciones administrativas por las cuales se les imponga la obligación de resarcir los daños y perjuicios que hayan pagado los entes públicos estatales con motivo de las reclamaciones de indemnización respectivas, conforme a lo previsto en la Ley General de Responsabilidades Administrativas y en la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 Las cantidades que se obtengan con motivo de las sanciones económicas que las autoridades competentes impongan a los servidores públicos, en términos de lo dispuesto por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, se aplicarán, según corresponda, al monto de los recursos previstos para cubrir las obligaciones indemnizatorias derivadas de la responsabilidad patrimonial del Estado.
 

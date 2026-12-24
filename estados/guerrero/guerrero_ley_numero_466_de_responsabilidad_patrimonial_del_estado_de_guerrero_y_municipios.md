@@ -160,9 +160,9 @@ IV.- El monto de la cantidad a indemnizar se actualizará al tiempo en que haya 
 
 V. La actualización del pago se hará de conformidad con lo dispuesto por el Código Fiscal del Estado. si el deudor es la Administración Pública estatal. Si el deudor es la Administración Pública municipal, la actualización se hará de acuerdo con las reglas establecidas en el Código de Hacienda Municipal.
 
-*ADICIONADO, P.O. EDICIÓN No. 85 ALCANCE II, VIERNES 23 DE OCTUBRE DE 2026*
-
 ###### Artículo 11 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 85 ALCANCE II, VIERNES 23 DE OCTUBRE DE 2026*
 
 Los entes públicos podrán contratar un seguro por responsabilidad patrimonial a efecto de hacer frente al pago de las indemnizaciones a que se refiere esta Ley.
 

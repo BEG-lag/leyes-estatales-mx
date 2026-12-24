@@ -259,9 +259,9 @@ El patrimonio de los organismos públicos descentralizados se integrará con las
 
 Se crea la Comisión Estatal de Agua Potable y Saneamiento, como organismo de carácter interinstitucional que tiene por objeto coadyuvar con el Ejecutivo del Estado y los Municipios en el análisis, discusión y definición de políticas que conformarán los planes y programas que en los términos de esta Ley regularán la prestación de los servicios públicos de agua potable y saneamiento en la Entidad.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 La Comisión Estatal de Agua Potable y Saneamiento estará integrada por:
 
@@ -357,9 +357,9 @@ I. Constituir organizaciones de vecinos para promover la construcción, conserva
 
 II. Participar como concesionarios o prestadores de servicios, para la construcción, operación, administración, conservación y mantenimiento de las obras hidráulicas.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
-
 ###### ARTICULO 26 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2022*
 
 El Organismo Operador dentro de los costos de operación, deberá incluir la realización de campañas permanentes que realizará de forma masiva, directa y especializada, en torno al cuidado del agua y al uso adecuado del drenaje sanitario, que serán consideradas de interés público y actualizadas anualmente.
 
@@ -399,9 +399,9 @@ En ningún caso el propietario o poseedor del predio podrá realizar por sí mis
 
 Independientemente de los casos en que conforme a la Ley o este ordenamiento proceda la suspensión o supresión de una toma de agua o de una descarga, el propietario o poseedor podrá solicitar la suspensión o supresión respectiva, expresando las causas en que se funden las mismas, observando lo establecido en el Artículo 27 de esta Ley.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2019*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2019*
 
 Las personas físicas o morales, fraccionadoras o urbanizadoras deberán tramitar ante el organismo operador el dictamen de factibilidad para la conexión a la red general de agua potable y drenaje sanitario. Para obtener lo factibilidad es indispensable que en el proyecto ejecutivo urbanístico contenga el diseño de los sistemas de retención/detención o retención/detención/infiltración, previniendo que el escurrimiento de agua en condiciones naturales disminuya. La estructura de regulación, señalada en el citado proyecto, debe de garantizar que las obras de urbanización no generen ningún impacto pluvial, por lo que dicho volumen de regulación estará definido por lo diferencia entre los volúmenes de escurrimiento directo del predio urbanizado contra el predio sin urbanizar.
 
@@ -693,9 +693,9 @@ XIII. El que utilice el servicio de los hidrantes públicos para destinarlo a us
 
 Lo anterior sin perjuicio de que las infracciones antes señaladas puedan constituir un delito, en cuyo caso se estará a las sanciones penales relativas, además de la reparación del daño causado, considerándose en su caso, el pago de los servicios utilizados.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Las infracciones a que se refiere el Artículo anterior serán sancionadas administrativamente a juicio del organismo operador respectivo, con multas en su equivalente a Unidades de Medida y Actualización, conforme a lo siguiente, sin perjuicio de lo que establezcan otras disposiciones jurídicas aplicables:
 
@@ -743,13 +743,13 @@ Las sanciones que correspondan por las infracciones previstas en esta Ley se imp
 
 En los términos de esta Ley, y para efectos de cobro, las multas a que se refiere el presente Artículo tendrán carácter fiscal; para su recuperación se observará lo dispuesto en el Artículo 45 de esta ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE OCTUBRE DE 2023*
-
 #### CAPITULO XII BIS · DEL TRATAMIENTO DE AGUAS RESIDUALES Y SU REÚSO
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE OCTUBRE DE 2023*
 
 ###### ARTICULO 61 BIS.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Corresponde al Organismo Público denominado "Servicios de Agua y Drenaje de Monterrey", I.P.D., a través de las diversas unidades administrativas de la Institución, en coordinación con dependencias y entidades correspondientes, los siguientes servicios:
 
@@ -769,51 +769,51 @@ VII. Fomentar la difusión de los beneficios del uso de agua residual tratada y 
 
 VIII. Las que expresamente se le otorguen por esta Ley y demás disposiciones que resulten aplicables.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 1.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Corresponde a los Organismos encargados del servicio público de agua potable y saneamiento realizar el tratamiento de aguas residuales, así como a los particulares en los términos previstos en la presente Ley. El tratamiento de aguas residuales deberá cumplir con las disposiciones contenidas en las Normas Oficiales Mexicanas y las normas ambientales del Estado.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 2.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 La Secretaría de Medio Ambiente del Estado, en coordinación con los Organismos encargados del servicio público de agua potable y saneamiento, llevarán un inventario de las descargas de aguas residuales que se vierten en sistemas de drenaje y alcantarillado de su competencia, así como los permisos de descarga que en su caso se otorguen.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 3.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Corresponde a los usuarios no domésticos que efectúen descargas de aguas residuales a las redes de drenaje y alcantarillado, cumplir con lo estipulado en las Normas Oficiales Mexicanas correspondientes y con las normas ambientales del Estado.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 4.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Se prohíbe descargar a los cuerpos de agua, a las redes de drenaje y alcantarillado, así como a los ecosistemas acuáticos en el territorio del Estado, residuos sólidos urbanos, de manejo especial o peligrosos, conforme a las disposiciones de esta Ley, de las normas ambientales del Estado y demás que resulten aplicables.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 5.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 En los sistemas de tratamiento de aguas residuales particulares, invariablemente se deberán considerar y realizar los proyectos para el manejo y disposición final de lodos, en los términos de las disposiciones respectivas. Asimismo, se deberán construir las trampas de sólidos y las desnatadoras de grasas que se requieran para cumplir con las condiciones especiales de descarga que determine el Organismo prestador del servicio.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 6.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 La Secretaría de Medio Ambiente del Estado, conjunta o separadamente con el Organismo Operador del servicio público de agua potable y saneamiento, promoverán la difusión entre la población, de programas y acciones de control y prevención para evitar la contaminación, el ahorro y el uso eficiente del agua potable, así como el reúso de las aguas residuales procedentes de las plantas de tratamiento si su calidad así lo permite de acuerdo con la normatividad aplicable.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTICULO 61 BIS 7.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Los Organismos encargados del servicio público de agua potable y saneamiento, desarrollaran infraestructura mediante inversiones públicas o privadas que permita a los ciudadanos el aprovechamiento de las aguas residuales tratadas, donde así se justifique técnica, económica y ambientalmente.
 
-*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 61 BIS 8.
+
+*ADICIONADO, P.O. 11 DE OCTUBRE DE 2023*
 
 Es obligatorio utilizar agua residual tratada, previa solicitud de factibilidad del servicio solicitada al organismo operador, donde exista la infraestructura necesaria y la calidad del agua se encuentre dentro de los límites establecidos por las Normas Oficiales Mexicanas aplicables, en los casos siguientes:
 

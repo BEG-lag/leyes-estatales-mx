@@ -208,9 +208,9 @@ Asimismo, podrá participar en las sesiones del Consejo, con voz y sin voto, cua
 
 La Presidenta o el Presidente del Consejo podrá invitar a las personas servidoras públicas de dependencias o entidades de los gobiernos estatal o federal, así como a especialistas en materia de Gobierno Digital y de Tecnologías de la Información, para que participen en puntos específicos del orden del día de las sesiones, con voz pero sin voto.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 El Consejo deberá sesionar cuando menos dos veces al año en forma ordinaria y en forma extraordinaria cuando la trascendencia del asunto lo requiera. En ambos casos, deberá convocarse por la Presidenta o el Presidente del Consejo o por la mayoría de las personas integrantes del Consejo.
 
@@ -304,9 +304,9 @@ XIV. Las demás que le confieran la presente Ley, el Reglamento y demás disposi
 
 ##### SECCIÓN PRIMERA · DE LA AGENDA DIGITAL
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 La Agenda Digital contiene los lineamientos estratégicos para la aplicación y conducción de las políticas y las acciones de los sujetos de la presente Ley en materia de Gobierno Digital, a través del uso y aprovechamiento de las Tecnologías de la Información, la cual se formulará conforme a las disposiciones de la presente Ley, el Plan Estatal de Desarrollo, el Plan Estratégico y los Programas de Gobierno.
 
@@ -482,9 +482,9 @@ III. Las demás que les otorguen esta Ley u otros ordenamientos jurídicos.
 
 ##### SECCIÓN PRIMERA · DE LOS PROGRAMAS DE TRABAJO
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los sujetos a que se refiere esta Ley deberán elaborar anualmente sus Programas de Trabajo en materia de Tecnologías de la Información, alineados a la Agenda Digital y presentar a la Secretaria o al Secretario Ejecutivo, durante el mes de noviembre de cada año, su programa de trabajo que planean ejecutar el siguiente ejercicio fiscal, y deberán reportar de manera trimestral sus avances a la Secretaria Ejecutiva o al Secretario Ejecutivo del Consejo.
 
@@ -518,23 +518,23 @@ Una vez aprobado el Programa Estatal de Tecnologías de la Información, deberá
 
 El Reporte de Avance del Programa Estatal de Tecnologías de la Información deberá contener el porcentaje de avance, inversión y cumplimiento de los proyectos y acciones en materia de Tecnologías de la Información y Comunicaciones, y cualquier otra información que sea requerida por el Consejo.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 La Secretaria Ejecutiva o el Secretario Ejecutivo deberá presentar al Consejo, un informe concentrado de los reportes de avance de los Programas de Trabajo en materia de Tecnologías de la Información y Comunicaciones.
 
 ##### SECCIÓN SEGUNDA · DE LA EVALUACIÓN DE TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIONES
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 A partir del informe de la Secretaria Ejecutiva o del Secretario Ejecutivo, el Consejo Estatal evaluará los avances que tengan los sujetos de la Ley en materia de Tecnologías de la Información, emitiendo las recomendaciones necesarias para cumplir con los objetivos de la Agenda Digital y otros instrumentos aplicables en la materia.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Con base en las recomendaciones a que se refiere el artículo anterior, la Presidenta o el Presidente del Consejo instruirá a la Secretaria Ejecutiva o al Secretario Ejecutivo la articulación de las acciones de mejora tecnológica y en su caso, el ajuste a los Estándares de Tecnologías de la Información y Comunicaciones.
 
@@ -546,23 +546,23 @@ Con base en las recomendaciones a que se refiere el artículo anterior, la Presi
 
 Para hacer posible la interoperabilidad de sistemas en la gestión gubernamental en el Estado de Nayarit, los sujetos de la Ley atenderán las normas y directrices tecnológicas que emita el Consejo en materia de homologación de datos, estandarización de la información y operación de plataformas tecnológicas comunes; asimismo desarrollarán metodologías de planificación específicas, que incluyan la evaluación y monitoreo, para generar estrategias de gestión como parte del proceso de formación y mejora continua.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los sujetos de la Ley designarán un área responsable del diseño, planeación y ejecución de políticas en materia de tecnologías de la información, que dentro de sus funciones tendrá la facultad de observar la aplicación del marco jurídico administrativo en la materia, y la planeación estratégica para el aprovechamiento de las tecnologías de la información, orientado a procesos y con un enfoque a las personas usuarias que impulse el Gobierno Digital
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 33.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los sujetos de la Ley, en el ámbito de sus respectivas competencias, propiciarán la capacitación de las personas servidoras públicas a su cargo en materia de Tecnologías de la Información.
 
 ##### SECCIÓN SEGUNDA · DE LA INCLUSIÓN DIGITAL
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los sujetos de la Ley establecerán estrategias de inclusión digital para las personas usuarias, reduciendo la brecha digital y eliminando las barreras existentes para el acceso a los servicios electrónicos, en concordancia con la Agenda Digital y los Estándares en materia de tecnologías de la información que establezca el Consejo.
 
@@ -592,9 +592,9 @@ Los sujetos de la Ley alentarán, por medio de todas las acciones e instancias p
 
 Los sujetos de la Ley deberán instalar una Unidad de la Defensa del Usuario de Gobierno Digital, responsable de salvaguardar los derechos del usuario del Gobierno Digital para fortalecer las habilidades de apropiación de tecnología y promover el desarrollo de la cultura digital.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Para facilitar el acceso de las personas usuarias a la información, trámites y servicios que brindan los sujetos de la Ley, estos deberán, en su caso:
 
@@ -650,9 +650,9 @@ Los sujetos de la Ley elaborarán e implementarán políticas que propicien la i
 
 #### CAPÍTULO NOVENO · DE LA DIGITALIZACIÓN Y ENVÍO DE DOCUMENTOS PARA REALIZAR SOLICITUDES DE TRÁMITES Y SERVICIOS
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los sujetos de la Ley estarán obligados a tener un módulo de digitalización y envió de documentos electrónicos en al menos una de sus oficinas para dar servicio a las personas usuarias para fortalecer las habilidades de apropiación de tecnología y promover el desarrollo de la cultura digital.
 
@@ -684,9 +684,9 @@ VIII. Los demás que establezca esta Ley y su Reglamento.
 
 Los documentos electrónicos tendrán la misma validez jurídica que aquellos que se hubiesen entregado físicamente, conforme a los lineamientos emitidos por el Consejo.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Los costos derivados del servicio que presten los módulos de digitalización y envío de documentos por medios electrónicos, serán cubiertos por las personas usuarias, de acuerdo a los tabuladores que se establezcan en las leyes respectivas.
 
@@ -706,9 +706,9 @@ Para los efectos de la presente Ley, se deberán atender a las disposiciones que
 
 Los datos personales proporcionados por los sujetos de la Ley deberán ser protegidos en términos de la Ley General de Protección de Datos Personales en Posesión de sujetos Obligados y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Nayarit. Para ello, el Consejo deberá incluir en los Estándares en materia de Tecnologías de la Información, medidas tecnológicas y protocolos que otorguen seguridad a los registros y repositorios electrónicos, a fin de evitar la pérdida, alteración, distorsión o el uso, acceso o tratamiento no autorizado de datos personales.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Las personas servidoras públicas de los sujetos de la Ley serán directamente responsables del manejo, disposición, protección y seguridad de los datos personales que se proporcionen para la realización de los trámites y servicios digitales, por lo que no los podrán ceder a terceros, salvo autorización expresa en contrario.
 
@@ -716,9 +716,9 @@ Las disposiciones establecidas en este capítulo serán complementarias y deber�
 
 #### CAPÍTULO DÉCIMO CUARTO · RESPONSABILIDADES Y SANCIONES
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 55.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2026*
 
 Las personas servidoras públicas que infrinjan las disposiciones de esta Ley serán sancionados conforme lo determina la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Nayarit.
 

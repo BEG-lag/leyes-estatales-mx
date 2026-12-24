@@ -125,9 +125,9 @@ XXIII. Coordinar las acciones de todos los programas de deporte que a nivel esta
 
 XXIV. Las demás que le otorguen esta ley, su reglamento, y demás normas aplicables.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 9.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 El Consejo del Sistema Estatal del Deporte se integrará de la siguiente manera:
 
@@ -171,27 +171,27 @@ IV. Contar con experiencia y conocimiento en administración deportiva.
 
 El Presidente del Consejo del Sistema Estatal del Deporte, durará en su cargo seis años.
 
-*DEROGADO MEDIANTE P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 12.
 
-Se deroga.
-
 *DEROGADO MEDIANTE P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
+
+Se deroga.
 
 ###### Artículo 13.
 
-Se deroga.
-
 *DEROGADO MEDIANTE P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
+
+Se deroga.
 
 ###### Artículo 14.
 
-Se deroga.
-
 *DEROGADO MEDIANTE P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
+Se deroga.
+
 ###### Artículo 15.
+
+*DEROGADO MEDIANTE P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 Se deroga.
 
@@ -247,9 +247,9 @@ Los Comités Municipales del Deporte serán constituidos por acuerdo del cabildo
 
 Los Comités Municipales del Deporte administrarán las cuotas de recuperación por inscripción de los equipos u organismos deportivos que participen en campeonatos o torneos, para cubrir los gastos de los mismos; en caso de existir algún remanente, se destinará para el mantenimiento de las instalaciones deportivas.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 21.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 Los Comités Municipales del Deporte expedirán su estatuto interno con sujeción a lo establecido en esta Ley y su reglamento, previa autorización de la Secretaría de la Juventud, Recreación y Deporte.
 
@@ -257,15 +257,15 @@ Asimismo, deberán rendir al Presidente Municipal un informe bimestral económic
 
 Además, los Comités Municipales presentarán un informe general de sus actividades a la Secretaría de la Juventud, Recreación y Deporte.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 22.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 La incorporación de las entidades municipales al Sistema Estatal del Deporte, se realizará por medio de la Secretaría de la Juventud, Recreación y Deporte, dentro del Programa de Comités Municipales del Deporte, celebrando los convenios de coordinación respectivos.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 23.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 Cada Comité Municipal del Deporte deberá solicitar su incorporación a la Secretaría de la Juventud, Recreación y Deporte y al Sistema Estatal del Deporte, con solicitud por escrito anexando el acta de cabildo respectiva.
 
@@ -383,17 +383,17 @@ II. Reconocer en sus estatutos y reglamentos el arbitraje del órgano correspond
 
 Los organismos y personas físicas o morales dedicados al deporte profesional no podrán afiliar a su estructura a un deportista aficionado, sin su solicitud, ni sin la autorización de la asociación y federación deportiva correspondiente.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 37.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 La afiliación de un deportista aficionado a una organización profesional implicará una retribución convencional al deportista y a la Secretaría de la Juventud, Recreación y Deporte.
 
 #### Capítulo VI · De los Fomentos y Estímulos al Deporte
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 38.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 El Ejecutivo del Estado propondrá, en su presupuesto anual del año fiscal que corresponda, al Congreso del Estado, la partida para el cumplimiento del Programa Estatal del Deporte. Los recursos serán ejercidos por medio de la Secretaría de la Juventud, Recreación y Deporte.
 
@@ -477,9 +477,9 @@ IV. Asistencia deportiva y médica.
 
 V. Gestoría en asuntos deportivos previstos en esta ley o en su reglamento.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 45.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 Los apoyos se otorgarán de acuerdo con las bases que establezca el Consejo del Sistema Estatal del Deporte, por conducto de la Secretaría de la Juventud, Recreación y Deporte, de acuerdo con los procedimientos que señale el reglamento respectivo.
 
@@ -497,9 +497,9 @@ Los planes de capacitación deberán incluir programas que fomenten la enseñanz
 
 #### Capítulo VII · Del Programa Operativo Estatal del Deporte
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 48.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 El Programa Operativo Estatal del Deporte será formulado por la Secretaría de la Juventud, Recreación y Deporte y aprobado por el Consejo del Sistema Estatal del Deporte, tomando en cuenta las disposiciones correspondientes de la legislación federal. Tendrá carácter de instrumento rector de las actividades deportivas del Sistema Estatal del Deporte.
 
@@ -591,15 +591,15 @@ Tendrán acceso a las instalaciones deportivas todos los deportistas que la requ
 
 En la construcción de instalaciones deportivas, deberán tomarse en cuenta las especificaciones técnicas y arquitectónicas que sean necesarias para el deporte infantil y demás poblaciones especiales. Asimismo, en la rehabilitación de los espacios deberán realizarse las modificaciones necesarias de acceso y servicios para el deporte adaptado.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 58.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 La autoridad estatal o municipal, conforme a su competencia, podrá clausurar cualquier instalación deportiva que no cumpla con las condiciones de seguridad a sus usuarios, previo dictamen de la autoridad de protección civil y con opinión de la Secretaría de la Juventud, Recreación y Deporte. En todo caso, la autoridad que dicte la clausura, deberá tomar las medidas conducentes a su rehabilitación o reposición para el mismo fin deportivo, procurando que el cambio sea por un bien igual o de mayor calidad.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 59.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 Las instalaciones deportivas pertenecientes al Gobierno del Estado estarán bajo la administración de la Secretaría de la Juventud, Recreación y Deporte, que garantizará su utilización y mantenimiento. Los recursos que de ellas se obtengan serán administrados por la misma Dependencia.
 
@@ -617,9 +617,9 @@ Los Centros de Alto Rendimiento serán administrados por la Secretaría de la Ju
 
 Se entiende por doping el uso de sustancias, grupos farmacológicos o métodos prohibidos en el ámbito deportivo y por antidoping las acciones tendentes a evitar y detectar su consumo.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 62.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 El Sistema Estatal del Deporte, a través de la Secretaría de la Juventud, Recreación y Deporte y del Comité Estatal Contra el Uso de Sustancias Prohibidas, normará los criterios de evaluación para evitar el doping en el deporte estatal.
 
@@ -739,9 +739,9 @@ Contra las resoluciones de las autoridades y organismos deportivos que impongan 
 
 Las resoluciones que impongan sanciones, agotada la reconsideración, podrán impugnarse con el recurso de inconformidad que se tramitará ante la Comisión Resolutiva de Inconformidades.
 
-*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
-
 ###### Artículo 72.
+
+*REFORMA PUBLICADA EN EL P.O. NÚM. 003 TOMO III, DE FECHA 24 DE DICIEMBRE DE 2012).*
 
 El Consejo del Sistema Estatal del Deporte del Estado, a través de su presidente, expedirá el Reglamento de las Sanciones y Recursos establecidos en esta ley.
 

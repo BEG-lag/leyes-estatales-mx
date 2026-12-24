@@ -342,9 +342,9 @@ VI. Informar y promover la salud integral de las personas jóvenes
 
 #### CAPITULO X · DERECHO A LA SALUD
 
-*REFORMADO P.O. 01 DICIEMBRE 2026*
-
 ###### ARTICULO 26.
+
+*REFORMADO P.O. 01 DICIEMBRE 2026*
 
 Las personas jóvenes tienen derecho a la salud integral, tanto física como mental, y de calidad. Se entiende por salud un estado completo de bienestar físico, mental y social.
 
@@ -360,9 +360,9 @@ Las autoridades competentes deberán diseñar, implementar y actualizar periódi
 
 El Estado y los municipios implementarán programas de prevención del suicidio en las personas jóvenes, para la identificación temprana de conductas de riesgo o ideación suicida.
 
-*ADICIONADO P.O. 01 DICIEMBRE 2026*
-
 ###### ARTÍCULO 26 BIS.
+
+*ADICIONADO P.O. 01 DICIEMBRE 2026*
 
 Las autoridades competentes deberán promover campañas permanentes de información, prevención, sensibilización, reducción del estigma y combate a la discriminación.
 
@@ -650,9 +650,9 @@ El consejo ciudadano actuará de forma colegiada bajo la dirección de un presid
 
 XI. Las demás que le otorgue esta Ley y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 49 BIS.
+
+*ADICIONADO, P.O. 25 DE OCTUBRE DE 2023*
 
 El Consejo Municipal es el órgano de consulta que instrumenta e impulsa una política de juventud que permita incorporar a las y los jóvenes en el desarrollo integral del Municipio, y tiene por objeto:
 
@@ -844,9 +844,9 @@ II. Promover el derecho de acceso a la información entre las personas jóvenes,
 
 III. Las demás que le otorgue esta Ley y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O.06 DE MARZO DE 2021*
-
 ###### ARTÍCULO 65 BIS.
+
+*ADICIONADO, P.O.06 DE MARZO DE 2021*
 
 En materia de juventud, corresponde al Poder Legislativo del Estado, realizar el Parlamento de las y los Jóvenes del Estado de San Luis Potosí, que se constituye en un mecanismo de participación ciudadana, que fomenta la cultura de la participación política y social de mujeres y hombres jóvenes para el conocimiento directo de sus necesidades, y la conformación y seguimiento de una agenda legislativa propia de la juventud.
 
@@ -1218,9 +1218,9 @@ XXI. Las demás que le asigne este ordenamiento, la Junta Directiva y otras disp
 
 #### CAPITULO IV · DEL CONSEJO DE PARTICIPACION JUVENIL, EVALUACION Y SEGUIMIENTO
 
-*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
 
 El Consejo de Participación Juvenil, Evaluación y Seguimiento es un órgano colegiado, ciudadano, plural, e incluyente, conformado por jóvenes que residan en el Estado, encargado de representar a la juventud en el diseño y revisión de las políticas públicas en el Estado, con el fin de mejorarlas.
 
@@ -1248,11 +1248,11 @@ VI. Coadyuvar con la Dirección General en el fomento de la participación y el 
 
 VII. Trabajar coordinadamente con los Consejos Municipales para recabar opiniones respecto de las políticas públicas implementadas en materia de juventud, para informar, recomendar y proponer un continuo mejoramiento a la Dirección General y a la Junta Directiva.
 
+###### ARTÍCULO 80.
+
 *REFORMADO, P.O.19 DE OCTUBRE DE 2013*
 
 *REFORMADO, P.O. 25 DE OCTUBRE DE 2023*
-
-###### ARTÍCULO 80.
 
 Para ser integrante del Consejo se requiere:
 

@@ -381,9 +381,9 @@ V. Se realicen en animales criados preferentemente para tal fin.
 
 Queda prohibido vender, alquilar, prestar o donar animales para que se realicen experimentos en ellos.
 
-*Adicionada P.O. 8505 “I”, de fecha 09-marzo-2024*
-
 ###### Artículo 28 Bis.
+
+*Adicionada P.O. 8505 “I”, de fecha 09-marzo-2024*
 
 Se prohíbe utilizar animales para trabajo, transporte o carga por encima de sus capacidades físicas y estado de salud. En su caso, se les debe proteger con arnés o equipo necesario para evitar molestias o lesiones.
 
@@ -471,9 +471,9 @@ IV.- Arresto administrativo hasta por treinta y seis horas; y
 
 V.- Decomiso temporal o definitivo del animal.
 
-*Adicionada P.O. 8505 “I”, de fecha 09-marzo-2024*
-
 ###### Artículo 37 Bis.
+
+*Adicionada P.O. 8505 “I”, de fecha 09-marzo-2024*
 
 Los animales decomisados serán resguardados y cuidados de conformidad con lo que instruya la autoridad competente.
 
@@ -513,9 +513,9 @@ II. Por causa de notoria improcedencia o sobreseimiento.
 
 #### CAPÍTULO OCTAVO · DE LOS MEDIOS DE IMPUGNACIÓN
 
-*Reformada P.O. 8505 “I”, de fecha 09-marzo-2024*
-
 ###### Artículo 41.
+
+*Reformada P.O. 8505 “I”, de fecha 09-marzo-2024*
 
 Las resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, sus reglamentos y demás disposiciones jurídicas aplicables, podrán ser impugnadas ante el Tribunal de Justicia Administrativa del Estado de Tabasco, mediante el medio de impugnación establecido en la Ley de Justicia Administrativa del Estado de Tabasco.
 

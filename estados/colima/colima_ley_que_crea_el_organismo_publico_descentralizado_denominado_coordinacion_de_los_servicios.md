@@ -23,9 +23,9 @@ Se crea la Coordinación de los Servicios Educativos del Estado de Colima, con c
 
 Para los efectos de esta Ley, el término LA CSEEC se entenderá referido a la Coordinación de los Servicios Educativos del Estado de Colima.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 2.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 LA CSEEC tendrá a su cargo las atribuciones siguientes:
 
@@ -59,9 +59,9 @@ IX. Celebrar todos los actos jurídicos necesarios para la consecución de las a
 
 X. Recibir y administrar, con el carácter de propios todos los ingresos percibidos como contraprestación por los servicios a su cargo proporcionados.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 3.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 Serán órganos de gobierno de LA CSEEC:
 
@@ -69,9 +69,9 @@ I. El Consejo Directivo;
 
 II. La Dirección General;
 
-*REFORMADO, P.O. 23 DE MAYO DE 1998*
-
 ###### ARTICULO 4.
+
+*REFORMADO, P.O. 23 DE MAYO DE 1998*
 
 El Consejo Directivo estará integrado por:
 
@@ -95,9 +95,9 @@ IV. Una Secretaría Técnica, que será ocupada por la persona Titular Direcció
 
 Cada uno de los integrantes del Consejo Directivo designará a una persona suplente que será quien le sustituya en caso en que no le sea posible asistir. El o la suplente de la persona Titular del Poder Ejecutivo del Estado será uno de los Vocales, en cuyo caso, el Vocal que supla la ausencia referida, será sustituido, a su vez, por su suplente. Los integrantes del Consejo Directivo, propietarios y suplentes, tendrán el carácter de honorífico, por lo que no contarán con retribución alguna.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 5.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 El Consejo Directivo celebrará sesiones ordinarias cuando menos una vez al año y extraordinarias cuando sea convocado por la persona Titular Secretaría Técnica, previo acuerdo de la persona Titular de la Presidencia del Consejo.
 
@@ -109,15 +109,15 @@ El Consejo Directivo sesionará válidamente de manera presencial o a distancia 
 
 El Consejo Directivo podrá convocar y celebrar sus sesiones, de conformidad a lo establecido en el reglamento interior de LA CSEEС.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 6.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 El Consejo Directivo ejercerá las atribuciones a cargo de LA CSEEC, señaladas en el artículo 2, fracciones I, V, VI y IX, de esta Ley y las demás que señalen en el Reglamento interior de LA CSEEC.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 7.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 La Dirección General estará a cargo de una persona titular, quien podrá ser nombrada y removida libremente por la persona titular del Poder Ejecutivo del Estado.
 
@@ -129,9 +129,9 @@ La Dirección General fungirá en la Secretaría Técnica del Consejo Directivo 
 
 Tendrá amplias facultades para pleitos y cobranzas, actos de administración y de dominio, aún de aquellas que requieran de autorización especial según otras disposiciones jurídicas, pudiendo celebrar todos los actos jurídicos necesarios para la consecución de las atribuciones conferidas, así como suscribir toda clase de promociones, documentos e instrumentos jurídicos, y podrá delegar dichas facultades al servidor público que designe, en los términos dispuestos en el Reglamento Interior de LA CSEEС.
 
-*ADICIONADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 7 BIS.
+
+*ADICIONADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 Para ocupar la titularidad o el encargo de la Dirección General deberán cumplirse los siguientes requisitos:
 
@@ -143,9 +143,9 @@ III. Poseer título de profesor o profesora normalista, licenciatura en administ
 
 IV. No estar en servicio activo en el ejército nacional.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 8.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 La persona Titular de la Dirección General será el área ejecutora de los acuerdos del Consejo Directivo y tendrá a su cargo las funciones siguientes:
 
@@ -179,15 +179,15 @@ VII. Dirigir, coordinar, evaluar y controlar las actividades a cargo de LA CSEE�
 
 VIII. Las demás que le señale el Consejo Directivo.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 9.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 LA CSEEC tendrá la estructura administrativa que determine Consejo Directivo, mediante el reglamento interior correspondiente.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 10.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 LA CSEEC contará con un Consejo Consultivo, que estará integrado por:
 
@@ -207,9 +207,9 @@ IV. Tres representantes del H. Congreso del Estado, que serán los integrantes d
 
 V. Un representante de cada uno de los Ayuntamientos.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 11.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 Las relaciones laborales entre LA CSEEC y las personas trabajadoras de base a su servicio, se regirán por el Reglamento de las Condiciones Generales de Trabajo de la Secretaría de Educación Pública, por el Convenio suscrito por el Gobierno Estatal y el Sindicato Nacional de Trabajadores de la Educación y por las disposiciones aplicables de la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del apartado B del artículo 123 Constitucional. En cuanto a las prestaciones de carácter social y económico será aplicable lo establecido en el convenio suscrito entre los gobiernos Federal y Estatal para la ejecución del Acuerdo Nacional para la Modernización de la Educación Básica, así como en el Convenio celebrado entre el Gobierno del Estado y el Sindicato Nacional de Trabajadores de la Educación.
 
@@ -223,9 +223,9 @@ Los conflictos laborales que se presenten entre LA CSEEC con las personas trabaj
 
 Los derechos y prestaciones que en materia de seguridad social disfruten actualmente trabajadores, seguirán siendo prestados por los organismos federales correspondientes.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 13.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 El patrimonio de LA CSEEC se integrará con:
 
@@ -243,9 +243,9 @@ VI. Las acciones, derechos o productos que adquiera por cualquier título legal;
 
 VII. Los demás bienes, servicios, derechos y aprovechamientos que le fijen las leyes o reglamentos o que provengan de otros fondos o aportaciones.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 14.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 Los bienes muebles e inmuebles de LA CSEEC gozarán de las franquicias y prerrogativas concedidas respecto a los fondos y bienes del Gobierno del Estado.
 
@@ -253,9 +253,9 @@ Los bienes muebles e inmuebles de LA CSEEC gozarán de las franquicias y prerrog
 
 Dichos bienes, así como los actos y contratos que celebre LA CSEEC cumplimiento de su objeto, estarán igualmente exentos de toda clase contribuciones, impuestos y derechos estatales.
 
-*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
-
 ###### ARTICULO 15.
+
+*REFORMADO DECRETO 264, P.O. 33, SUPL. 3, 18 ABRIL 2026*
 
 El CSEEC contará con un Órgano Interno de Control, que se integrará de conformidad a los criterios, lineamientos o disposiciones administrativas emitidos por la Contraloría General del Estado, sujetándose en su funcionamiento y operatividad a lo establecido en la Ley General de Responsabilidades Administrativas, la Ley Orgánica del Poder Ejecutivo y de la Administración Pública del Estado de Colima, los lineamientos que al respecto sean emitidos por la Contraloría General del Estado y en la demás normatividad aplicable en la materia.
 

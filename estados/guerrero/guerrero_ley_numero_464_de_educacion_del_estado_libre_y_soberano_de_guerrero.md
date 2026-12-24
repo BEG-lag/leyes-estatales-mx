@@ -814,9 +814,9 @@ La autoridad educativa estatal publicará en el Periódico Oficial del Gobierno 
 
 Las madres y padres de familia, tutoras o tutores serán corresponsables en el proceso educativo de sus hijas, hijos o pupilos menores de dieciocho años para lo cual, además de cumplir con su obligación de hacerlos asistir a los servicios educativos, apoyarán su aprendizaje, y revisarán su progreso, desempeño y conducta, velando siempre por su bienestar y desarrollo.
 
-*REFORMADO, P.O. EDICIÓN No. 61 ALCANCE I, VIERNES 01 DE AGOSTO DE 2025*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. EDICIÓN No. 61 ALCANCE I, VIERNES 01 DE AGOSTO DE 2025*
 
 Las autoridades educativas estatal y municipal en el ámbito de su competencia, desarrollará actividades de información y orientación para las familias de los educandos en relación con prácticas de crianza enmarcadas en el ejercicio de los valores, los derechos de la niñez, buenos hábitos de salud, educación sexual integral, gestión menstrual, la importancia de una hidratación saludable, alimentación nutritiva, práctica de la actividad física, disciplina positiva, prevención de la violencia, igualdad de género, uso responsable de las tecnologías de la información, comunicación, lectura, conocimiento y aprendizaje digital y otros temas que permitan a madres y padres de familia, tutoras y tutores, proporcionar una mejor atención a sus hijas, hijos o pupilos.
 
@@ -896,17 +896,17 @@ Las autoridades educativas federal, estatal y municipal ofrecerán servicios de 
 
 #### Capítulo II · Fomento de estilos de vida saludables en el entorno escolar
 
-*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
-
 ###### Artículo 77.
+
+*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
 
 Las autoridades educativas estatal y municipal en el ámbito de su competencia, aplicarán y vigilarán el cumplimiento de los lineamientos que emita la autoridad educativa federal sobre la preparación, expendio y distribución de alimentos y bebidas dentro de los planteles escolares públicos y privados.
 
 Las autoridades educativas estatal y municipal realizarán acciones de vigilancia para que en los alimentos y bebidas que se ofrezcan al interior de las escuelas cumplan con el valor nutritivo y la higiene adecuados para la salud de las y los educandos, garantizando el cumplimiento de los criterios nutrimentales establecidos por la Secretaría de Salud federal y estatal, así como su evaluación periódica.
 
-*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
-
 ###### Artículo 78.
+
+*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
 
 Queda prohibida la distribución y comercialización de alimentos que no favorezcan la salud de los educandos, así como las bebidas energizantes, dentro de las tiendas y cooperativas escolares.
 
@@ -916,9 +916,9 @@ Deberán establecer disposiciones de carácter general que regulen el expendio d
 
 Las autoridades educativas estatal y municipal establecerán una coordinación con la Secretaría de Salud, desarrollarán estrategias para verificar que, en las escuelas públicas y privadas de nivel básico, medio superior y superior, los alimentos que se expendan o proporcionen contengan un adecuado índice de valor nutricional.
 
-*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
-
 ###### Artículo 79.
+
+*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
 
 Las autoridades educativas estatal y municipal coadyuvarán con la autoridad federal en el establecimiento de las bases para fomentar estilos de vida saludables que prevengan, atiendan y contrarresten, el sobrepeso y la obesidad entre los educandos, así como la promoción de la activación física, el deporte escolar, la educación física, y los buenos hábitos nutricionales.
 
@@ -926,9 +926,9 @@ En materia de la promoción de la salud escolar, las autoridades educativas obse
 
 Las autoridades competentes, fomentarán la educación física en las instituciones educativas de nivel básico, la cual podrá practicarse hasta sesenta minutos diarios para maximizar el sano desarrollo de las y los educandos, fortaleciendo los hábitos saludables, el deporte educativo y la recreación, previendo de manera progresiva, los recursos humanos y financieros necesarios.
 
-*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
-
 ###### Artículo 80.
+
+*REFORMADO P.O. EDICIÓN No. 49 ALCANCE II, MARTES 16 DE JUNIO DE 2026*
 
 Las cooperativas que funcionen con o sin la participación de la comunidad educativa, fomentarán estilos de vida saludables y de alimentación en las y los educandos, su operación será con apego a los lineamientos que establezca la autoridad educativa federal y a las demás disposiciones aplicables, evitando el conflicto de intereses.
 
@@ -946,9 +946,9 @@ Las maestras y maestros, el personal que labora en los planteles educativos y la
 
 Cuando exista ausentismo de uno o más educandos por cinco días consecutivos o siete acumulados en un mes, sin que exista justificación por escrito de madres o padres de familia, tutoras o tutores, las autoridades escolares de las escuelas públicas y privadas de la educación básica informarán a la autoridad educativa estatal, la cual emitirá una Alerta Temprana y será remitida a las Defensorías Municipales para la Protección de Niñas, Niños y Adolescentes o similares para los efectos correspondientes.
 
-*REFORMADO PÁRRAFO PRIMERO P.O. EDICIÓN No. 13 ALCANCE I, DE FECHA VIERNES 13 DE FEBRERO DE 2026*
-
 ###### Artículo 82.
+
+*REFORMADO PÁRRAFO PRIMERO P.O. EDICIÓN No. 13 ALCANCE I, DE FECHA VIERNES 13 DE FEBRERO DE 2026*
 
 Las autoridades educativas en el ámbito de su competencia, promoverán la cultura de la paz y no violencia para generar una convivencia democrática basada en la igualdad de derechos, el respeto a la dignidad de las personas, de los derechos humanos y para una vida libre de violencia. Realizarán acciones que favorezcan el sentido de comunidad y solidaridad, donde se involucren los educandos, las maestras y maestros, madres y padres de familia, tutoras y tutores, así como el personal de apoyo y asistencia a la educación, y con funciones directivas o de supervisión para prevenir y atender cualquier tipo de violencia en contra de las niñas, niños y adolescentes que se ejerza en el entorno escolar.
 
@@ -980,9 +980,9 @@ X. Restringir el uso de teléfonos celulares, tabletas electrónicas o cualquier
 
 XI.- Las autoridades educativas fomentarán las artes, el deporte y la cultura, por lo que queda prohibido en las instituciones educativas del Estado la reproducción de música, imágenes y videos que promuevan la hipersexualización de la infancia y la apología del delito.
 
-*ADICIONADO, P.O. EDICIÓN No. 39 ALCANCE II, VIERNES 15 DE MAYO DE 2026*
-
 ###### Artículo 82 Bis.
+
+*ADICIONADO, P.O. EDICIÓN No. 39 ALCANCE II, VIERNES 15 DE MAYO DE 2026*
 
 Será la Secretaría de Educación Guerrero y las instituciones escolares públicas y privadas, quienes deberán implementar políticas públicas, protocolos y programas permanentes para la prevención, detección, atención y erradicación del acoso escolar en todos los niveles educativos.
 
@@ -1010,15 +1010,15 @@ paz, el respeto y la no violencia.
 
 La Secretaría de Educación Guerrero elaborará un protocolo estatal para la prevención y atención del acoso escolar, mismo que deberá ser adoptado por todos los planteles educativos del Sistema Educativo Estatal.
 
-*REFORMADO, P.O. EDICIÓN No. 54 ALCANCE III, MARTES 07 DE JULIO DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. EDICIÓN No. 54 ALCANCE III, MARTES 07 DE JULIO DE 2026*
 
 Las autoridades educativas en el ámbito de sus respectivas competencias, emitirán protocolos de actuación que sean necesarios para el cumplimiento del artículo 82 de esta Ley. Entre los protocolos que emita, deberán encontrarse para la prevención y atención de las violencias que se generen en el entorno escolar, familiar o comunitario contra cualquier persona integrante de la comunidad educativa, para su detección oportuna y para la atención de incidentes que se presenten en el plantel educativo. A su vez, determinarán los mecanismos para la mediación escolar y resolución pacífica de controversias que se presenten entre cualquier persona integrante de la comunidad educativa y que no sea constitutivo de delito.
 
-*ADICIONADO, P.O. EDICIÓN No. 54 ALCANCE III, MARTES 07 DE JULIO DE 2026*
-
 ###### ARTÍCULO 83 BIS.
+
+*ADICIONADO, P.O. EDICIÓN No. 54 ALCANCE III, MARTES 07 DE JULIO DE 2026*
 
 Para alcanzar la inclusión e Igualdad de Género en la educación, todas las dependencias educativas públicas y privadas del Estado, de nivel básico, medio superior y superior, deberán contar con personal de enlace de igualdad de género, quienes se coordinaran con las personas titulares de las Unidades Multidisciplinarias de Igualdad de Género de las delegaciones regionales, subsistemas y de la Autoridad educativa estatal, para prevenir y atender las conductas de violencia a las presuntas víctimas de estas, de acuerdo a los Protocolos de prevención y actuación con perspectiva de género.
 

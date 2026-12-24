@@ -199,9 +199,9 @@ La Secretaría deberá realizar las adecuaciones presupuestales a fin de lograr 
 
 #### Capítulo II · De los Municipios
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2021*
 
 Los municipios, a través de sus Sistemas de Desarrollo Integral de la Familia, llevarán a cabo programas dirigidos a las personas sujetas de asistencia social que requieran atención a su salud mental con supervisión de la Secretaría, y contarán preferentemente con un profesional especializado en psicología.
 
@@ -319,19 +319,19 @@ VI. El protocolo que deberán seguir en caso de que cualquier usuario deba ser r
 
 Una vez que se cumpla con todos los requisitos señalados, se encontraran en condiciones de acceder al reconocimiento ante la Comisión Nacional contra las Adicciones, siguiendo un tratamiento de calidad.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 07 DE FEBRERO DE 2024*
-
 #### Capítulo V Bis · Del suicidio
 
-*ADICIONADO, P.O. 07 DE FEBRERO DE 2024*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 07 DE FEBRERO DE 2024*
 
 ###### ARTÍCULO 23 Bis.
 
-Toda persona que haya realizado intento de suicidio, así como su red de apoyo, tiene derecho a acceder a servicios de salud especializados. En todas las etapas del proceso de atención deberá garantizarse la confidencialidad de su información.
-
 *ADICIONADO, P.O. 07 DE FEBRERO DE 2024*
 
+Toda persona que haya realizado intento de suicidio, así como su red de apoyo, tiene derecho a acceder a servicios de salud especializados. En todas las etapas del proceso de atención deberá garantizarse la confidencialidad de su información.
+
 ###### ARTÍCULO 23 Ter.
+
+*ADICIONADO, P.O. 07 DE FEBRERO DE 2024*
 
 La Secretaría de Salud fomentará el diseño y la implementación de los modelos de atención en la etapa de posvención, a fin de brindar asistencia y acompañamiento a la red de apoyo de la persona que se suicidó.
 

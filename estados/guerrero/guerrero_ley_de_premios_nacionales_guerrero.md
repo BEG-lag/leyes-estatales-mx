@@ -108,9 +108,9 @@ El Premio Nacional Guerrero en Sector Social de la Economía podrá conferirse a
 
 El Premio Nacional Guerrero en Turismo se podrá otorgar a personas físicas o morales que hayan dado impulso al turismo en su carácter de actividad económica dominante.
 
-*ADICIONADO, P.O. No. 33-ALCANCE, DE FECHA MARTES 21 DE ABRIL DE 1992*
-
 ###### ARTICULO 14 Bis.
+
+*ADICIONADO, P.O. No. 33-ALCANCE, DE FECHA MARTES 21 DE ABRIL DE 1992*
 
 El Premio Nacional Guerrero en Cultura se podrá otorgar a personas físicas o morales, destacadas en alguna área de la cultura, cuando hayan impulsado ésta en beneficio del pueblo y Estado de Guerrero.
 

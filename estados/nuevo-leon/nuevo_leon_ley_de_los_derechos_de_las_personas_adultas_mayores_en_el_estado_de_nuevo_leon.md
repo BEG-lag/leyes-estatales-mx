@@ -19,9 +19,9 @@ congress_last_reform: '2025-09-29'
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 16 DE ENERO DE 2023*
-
 ###### Artículo 1°.
+
+*REFORMADO, P.O. 16 DE ENERO DE 2023*
 
 La presente Ley es de orden público, interés social y de observancia general en el Estado de Nuevo León. Tiene por objeto garantizar el ejercicio de los derechos de las Personas Adultas Mayores, así como establecer los principios, las bases y disposiciones para su cumplimiento.
 
@@ -105,9 +105,9 @@ e) Pensionados: cuando en virtud de un sistema de seguridad social, tengan otorg
 
 Xl.- Violencia contra las Personas Adultas Mayores: Cualquier acción u omisión que le cause daño o sufrimiento, psicoemocional, físico, sexual, patrimonial o económico.
 
-*ADICIONADO, P.O. 03 DE MAYO DE 2019*
-
 ###### Artículo 3° Bis.
+
+*ADICIONADO, P.O. 03 DE MAYO DE 2019*
 
 Los tipos de violencia contra las Personas Adultas Mayores son:
 
@@ -163,9 +163,9 @@ VI. Igualdad Sustantiva: Es el acceso al mismo trato y oportunidades para el rec
 
 #### CAPÍTULO II · DE LOS DERECHOS
 
-*REFORMADO, P.O. 19 DE MARZO DE 2025*
-
 ###### Artículo 5º.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2025*
 
 En los términos del artículo 1º de esta Ley, se reconocen los siguientes derechos de las Personas Adultas Mayores:
 
@@ -429,9 +429,9 @@ XIll.- Las demás que le confieran otros ordenamientos jurídicos.
 
 DE LA SECRETARÍA DE DESARROLLO SOCIAL
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 Conforme lo dispone la Secretaría de Igualdad e Inclusión, le corresponde a ésta, en lo referente a las Personas Adultas Mayores:
 
@@ -523,9 +523,9 @@ El Consejo diseñará programas culturales para efectuar concursos en los que pa
 
 DE NUEVO LEÓN
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La Corporación para el Desarrollo Turístico de Nuevo León, en coordinación con el Instituto, promoverán actividades de recreación y turísticas diseñadas para personas adultas mayores, instrumentando las acciones necesarias a fin de que en parques, jardines, kioscos, plazas públicas, teatros al aire libre y demás lugares públicos destinados a la recreación se cuente con los espacios y actividades que faciliten la integración de las personas adultas mayores.
 
@@ -533,19 +533,19 @@ La Corporación para el Desarrollo Turístico de Nuevo León, en coordinación c
 
 Para garantizar el derecho a la recreación y turismo, la Corporación para el Desarrollo Turístico de Nuevo León, difundirá permanentemente a través de los medios masivos de comunicación, las actividades, que se realicen a favor de las Personas Adultas Mayores.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 #### CAPÍTULO VI · DE LA SECRETARÍA DEL TRABAJO
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
+*REFORMADA SU DENOMINACIÓN, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 ###### Artículo 19.
 
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
+
 La Secretaría del Trabajo, en coordinación con la Secretaría de Economía, la Secretaría de Igualdad e Inclusión y el Instituto, deberán implementar los programas necesarios para promover el empleo de las personas adultas mayores, tanto en el sector público como privado, atendiendo a su profesión u oficio y a su experiencia y conocimientos teóricos y prácticos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 La Secretaría del Trabajo y la Secretaría de Economía en coordinación con el Instituto, impulsará programas de autoempleo para las personas adultas mayores, de acuerdo a su profesión u oficio, a través de apoyos financieros, de capacitación y la creación de redes de producción, distribución y comercialización.
 
@@ -599,9 +599,9 @@ XVI. Establecer programas de apoyo a las familias para que la falta de recursos 
 
 XVII. Las demás que le confieran otros ordenamientos jurídicos.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 19 DE ENERO DE 2018*
-
 ### TÍTULO QUINTO · DEL INSTITUTO ESTATAL DE LAS PERSONAS ADULTAS MAYORES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE ENERO DE 2018*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 19 DE ENERO DE 2018*
 
@@ -609,21 +609,21 @@ DE 2018)
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 Se crea el Instituto Estatal de las Personas Adultas Mayores como un organismo público descentralizado de la Administración Pública Estatal, con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión para el cumplimiento de sus atribuciones, objetivos y fines, con domicilio legal en la ciudad de Monterrey, Nuevo León, debiendo contar con las oficinas que sean necesarias en el Estado para el cumplimiento de su objeto.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 El Instituto tiene por objeto ejecutar, coordinar y promover las políticas públicas, programas, acciones y estrategias, encaminados a procurar el desarrollo integral de las personas adultas mayores.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 Para el cumplimiento de su objeto el Instituto tendrá las siguientes facultades:
 
@@ -741,13 +741,13 @@ XXVIII. Difundir el valor de la vejez y las ventajas del envejecimiento activo y
 
 XXIX. Las demás que establezca esta ley o que sean necesarias para el cumplimiento del objeto del Instituto, y las que establezcan otros ordenamientos jurídicos.
 
-*ADICIONADO CON ALGUNOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
-
 #### CAPÍTULO II · DE LOS ÓRGANOS DE GOBIERNO, ADMINISTRACIÓN Y CONTROL
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
+*ADICIONADO CON ALGUNOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
 
 ###### Artículo 25.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 El Instituto contará con la siguiente estructura orgánica:
 
@@ -757,9 +757,9 @@ II. La Dirección General.
 
 El Instituto contará con las unidades administrativas y el personal necesario para el desempeño de sus funciones, con base en el presupuesto asignado, previa aprobación de la Junta de Gobierno, y tendrán las atribuciones señaladas en el reglamento interior que emita el Titular del Poder Ejecutivo del Estado.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La Junta de Gobierno es el máximo órgano de gobierno del Instituto y estará integrado por los siguientes miembros:
 
@@ -781,45 +781,45 @@ VII. El Director General del Sistema para el Desarrollo Integral de la Familia d
 
 Quienes contarán con derecho a voz y voto, exceptuando el Director General del Instituto, cuando rinda sus informes financieros.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La participación de los miembros de la Junta de Gobierno será de carácter honorífico.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 Cada miembro de la Junta de Gobierno podrá designar a un suplente para que, debidamente acreditado, cubra sus ausencias temporales. La designación del suplente deberá recaer en una misma persona a fin de garantizar la continuidad de los trabajos. Las ausencias del Presidente serán suplidas por el Secretario General de Gobierno.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La Junta de Gobierno sesionará de manera ordinaria cuando menos, dos veces al año. Las reuniones serán convocadas por su Presidente, a través del Secretario, con 5 días hábiles de anticipación a la sesión. Las sesiones extraordinarias se podrán convocar en cualquier momento por el Presidente, con 24 horas de antelación.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30.
+
+*REFORMADO, P.O. 19 DE ENERO DE 2018*
 
 La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, entre los cuales deberá estar el Presidente o su Suplente. Sus resoluciones se tomarán por el voto de la mayoría de los miembros presentes. EI Presidente o su Suplente tendrá voto de calidad y de cada sesión se deberá levantar un acta.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 A las sesiones de la Junta de Gobierno asistirá con derecho de voz, pero sin voto, el titular del órgano interno de control y el Presidente del Consejo Técnico Consultivo de Participación Ciudadana para las Personas Adultas Mayores.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 1.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Director General podrá invitar a representantes del sector público, privado o social, en los casos en los que por la naturaleza y fines de los asuntos a deliberar sea necesario escuchar su opinión. Estos invitados tendrán derecho a voz únicamente en las sesiones correspondientes.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 2.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 La Junta de Gobierno tendrá las siguientes atribuciones:
 
@@ -841,9 +841,9 @@ VIII. Otorgar, revocar y sustituir poderes generales y especiales para actos de 
 
 IX. Las demás que se establezcan en la presente Ley y otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 3.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Corresponde al Presidente de la Junta de Gobierno:
 
@@ -857,15 +857,15 @@ IV. Someter a votación los asuntos tratados; y
 
 V. Las demás que se establezcan en la presente Ley y otras disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 4.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Director General será la máxima autoridad administrativa del Instituto y fungirá como su representante legal. Su designación será realizada directamente por el Titular del Poder Ejecutivo del Estado.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 5.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Para ser Director General del Instituto se requiere:
 
@@ -881,9 +881,9 @@ V. Tener por lo menos cuarenta y cinco años al día de su designación; y
 
 VI. Contar con título profesional.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 6.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 EI Director General del Instituto tendrá las siguientes atribuciones:
 
@@ -909,19 +909,19 @@ X. Las demás que se establezcan en la presente Ley y otras disposiciones juríd
 
 En relación a las fracciones V, VI, VII y VIII del presente artículo, éstas deberán contar con la opinión del Consejo Técnico Consultivo de Participación Ciudadana para las Personas Adultas Mayores.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 7.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Las acciones de fiscalización interna del Instituto se realizarán conforme a los términos y condiciones que establezca la legislación aplicable.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
-
 #### CAPÍTULO III · DEL PATRIMONIO DEL INSTITUTO
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
 
 ###### Artículo 30 bis 8.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 EI Patrimonio del Instituto se integrará por:
 
@@ -935,21 +935,21 @@ IV. Los bienes muebles e inmuebles de su propiedad y los que adquiera por cualqu
 
 V. Las utilidades, intereses, dividendos, rendimientos, derechos y en general, todo ingreso que adquiera por cualquier título legal.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
-
 ###### Artículo 30 bis 9.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 Los bienes inmuebles que forman parte del patrimonio del Instituto serán inembargables, inalienables e imprescriptibles y su uso, destino y disposición, se ajustará a las prescripciones de la Ley de Administración Financiera para el Estado de Nuevo León.
 
 EI Instituto destinará la totalidad de sus activos exclusivamente al cumplimiento de sus fines.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE ENERO DE 2018*
-
 #### CAPÍTULO IV · DEL CONSEJO TÉCNICO CONSULTIVO DE PARTICIPACIÓN CIUDADANA PARA LAS PERSONAS ADULTAS MAYORES
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2018*
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE ENERO DE 2018*
 
 ###### Artículo 30 bis 10.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2018*
 
 El Instituto contará con un Consejo Técnico Consultivo de Participación Ciudadana para las Personas Adultas Mayores, cuya integración se hará conforme a las directrices señaladas en la Ley de Participación Ciudadana, y será un órgano de asesoría, opinión, propuesta, seguimiento y evaluación de los programas, proyectos y acciones del Instituto.
 
@@ -979,9 +979,9 @@ Las Personas Adultas Mayores, tendrán derecho a obtener tarifas preferenciales 
 
 Las tarifas preferenciales a las que las Personas Adultas Mayores tienen derecho, no podrán ser aumentadas por el Poder Ejecutivo del Estado hasta que transcurra por lo menos un periodo de seis años contados a partir de la última modificación.
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2022*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2022*
 
 El Instituto de Movilidad y Accesibilidad de Nuevo León, promoverá la celebración de convenios de colaboración con los concesionarios para que las unidades de transporte público se adapten a las necesidades de las Personas Adultas Mayores.
 
@@ -991,9 +991,9 @@ El Instituto de Movilidad y Accesibilidad de Nuevo León, promoverá la celebrac
 
 La Administración Pública del Estado y de los Municipios, a través de sus órganos correspondientes, implementará programas de protección al patrimonio de la población de Personas Adultas Mayores, de tal manera que éstas se beneficien al adquirir bienes o al utilizar servicios y que además estén debidamente informadas para hacer valer este derecho.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 La Administración Pública del Estado a través de la Secretaría de Igualdad e Inclusión y los Municipios promoverán la celebración de convenios con la iniciativa privada y el sector social a fin de que se instrumenten campañas de promociones y descuentos en bienes y servicios que beneficien a las Personas Adultas Mayores.
 
@@ -1001,9 +1001,9 @@ La Administración Pública del Estado a través de la Secretaría de Igualdad e
 
 La Administración Pública Estatal y Municipal, de conformidad con las disposiciones jurídicas aplicables, podrá promover e instrumentar descuentos en el pago de derechos por los servicios que otorga, cuando el usuario de los mismos sea una Persona Adulta Mayor.
 
-*ADICIONADO, P.O. 28 DE MARZO DE 2022*
-
 ###### Artículo 38 Bis.
+
+*ADICIONADO, P.O. 28 DE MARZO DE 2022*
 
 La Administración Pública del Estado y de los Municipios a través de sus órganos correspondientes fomentarán programas permanentes para que las personas Adultas Mayores realicen su testamento pudiendo promover e instrumentar descuentos.
 
@@ -1017,15 +1017,15 @@ Las Secretarías y demás Dependencias que integran las Administración Pública
 
 Para ello, deberán adecuarse espacios e implementarse mecanismos que, durante el tiempo de espera, garanticen su descanso como: sillas, bancas, sillones, sillas de ruedas; así como mecanismos para la atención inmediata, e instalación de ventanillas preferentes o filas especiales que deberán estar adecuadamente señaladas para su fácil identificación y acceso, debiéndose de implementar acciones o estrategias que garanticen que por cada persona menor de sesenta años que se atienda, se le dé preferencia de atención a cuando menos dos Personas Adultas Mayores.
 
-*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 22 DE NOVIEMBRE DE 2016*
 
 La atención preferencial, es un beneficio que sólo podrá otorgarse para realizar trámites personales. Es intransferible, y las personas adultas mayores deberán presentar una identificación oficial vigente.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 La Secretaría de Igualdad e Inclusión del Estado de Nuevo León, promoverá la celebración de convenios de concertación con la iniciativa privada, a fin de que la atención preferencial para las Personas Adultas Mayores, también sea proporcionado en instituciones bancarias, tiendas de autoservicio y otras empresas mercantiles.
 
@@ -1033,9 +1033,9 @@ La Secretaría de Igualdad e Inclusión del Estado de Nuevo León, promoverá la
 
 #### CAPÍTULO ÚNICO · DE LA ASISTENCIA SOCIAL
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2022*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2022*
 
 Toda persona que tenga conocimiento de que una Persona Adulta Mayor se encuentre en situación de riesgo o desamparo dará aviso a la Procuraduría de la Defensa del Adulto Mayor para que ésta a su vez solicite que se apliquen de inmediato las medidas necesarias para su protección y atención.
 
@@ -1043,9 +1043,9 @@ Toda persona que tenga conocimiento de que una Persona Adulta Mayor se encuentre
 
 En todo momento las instituciones públicas, privadas y sociales deberán garantizar y observar el total e irrestricto respeto a los derechos de las Personas Adultas Mayores que esta Ley consagra.
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 43.
+
+*REFORMADA, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las instituciones públicas, privadas y sociales que presten servicios de asistencia social a las Personas Adultas Mayores, deberán contar con personal especializado y capacitado, para tal efecto.
 
@@ -1173,17 +1173,17 @@ II. Auxilio de la fuerza pública;
 
 III. Cateo y arresto hasta por 36 horas.
 
-*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ### TÍTULO DÉCIMO
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE SEPTIEMBRE DE 2025*
+*ADICIONADO CON EL CAPÍTULO Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 #### CAPITULO I · DE LOS CENTROS DE ATENCIÓN GERONTOLÓGICA Y GERIÁTRICA
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 ###### Artículo 57.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 Los Municipios, así como el Estado, implementaran estrategias dirigidas a promover el establecimiento de centros de atención gerontológica y geriátrica para efecto de brindar a dicho grupo etario, como los siguientes:
 
@@ -1205,15 +1205,15 @@ VIII. Bolsa de trabajo; y
 
 IX. Actividades recreativas y de esparcimiento.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 58.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 Los Centros podrán celebrar convenios de coordinación y colaboración con dependencias y entidades públicas, instituciones privadas, así como con organizaciones de la sociedad civil, con el objeto de llevar a cabo las acciones previstas en la presente Ley.
 
-*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
-
 ###### Articulo 59.
+
+*ADICIONADO, P.O. 29 DE SEPTIEMBRE DE 2025*
 
 Los Centros serán son espacios exclusivos para adultos mayores correspondiente a un grupo etario de entre sesenta años en adelante, el reglamento interior establecerá los mecanismos para tener acceso a los mismos, y deberán ajustarse a lo establecido en esta Ley y demás disposiciones aplicables.
 

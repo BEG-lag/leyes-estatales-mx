@@ -213,13 +213,13 @@ LIV. Asegurar el principio de libertad de cátedra y libre investigación, aline
 
 LV. Las demás que le señale la Ley que la crea, en su Reglamento Interior y las demás disposiciones normativas e instrumentos aplicables.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 20 DE ABRIL DE 2026*
-
 #### CAPITULO III · Patrimonio de la Universidad, Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
+*REFORMADA SU DENOMINACIÓN, P.O. 20 DE ABRIL DE 2026*
 
 ##### Sección Primera · Patrimonio de la Universidad
+
+*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
 
 ###### Artículo 12.
 
@@ -255,21 +255,21 @@ Los ingresos que obtenga la Universidad por concepto de colegiaturas y cuotas de
 
 El ejercicio de los recursos de la Universidad se ajustará siempre a los criterios de racionalidad y disciplina presupuestal y al cumplimiento de las disposiciones legales aplicables en la materia.
 
-*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 20 DE ABRIL DE 2026*
-
 ##### Sección Segunda · Infraestructura y Equipamiento de sus Bienes
 
-*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 20 DE ABRIL DE 2026*
 
 ###### Artículo 16 A.
+
+*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
 
 Dentro de la infraestructura mínima con la que cuente la Universidad se encontrará una sala de lactancia privada e higiénica en términos de las normas oficiales mexicanas, para que las madres de la comunidad universitaria puedan extraer y conservar su leche materna.
 
 Dicha sala de lactancia deberá tener un espacio mínimo de cinco metros cuadrados, contar con al menos cuatro conexiones eléctricas, así como estar ubicada en un lugar de fácil acceso, en su caso, preferentemente en pisos inferiores.
 
-*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
-
 ###### Artículo 16 B.
+
+*ADICIONADA, P.O. 20 DE ABRIL DE 2026*
 
 Dentro del equipamiento mínimo con el que cuente la sala de lactancia a que se refiere el artículo anterior, se encontrará aquel que garantice la privacidad de las usuarias, y una adecuada iluminación y ventilación; así como que esté provisto por lo menos de:
 

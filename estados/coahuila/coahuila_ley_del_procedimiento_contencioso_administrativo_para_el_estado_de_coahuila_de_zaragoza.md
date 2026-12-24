@@ -20,9 +20,9 @@ audit_date: '2026-12-19'
 
 Los juicios que se promuevan ante el Tribunal de Justicia Administrativa de Coahuila de Zaragoza se substanciarán y resolverán conforme a la presente Ley. A falta de disposición expresa, y en cuanto no se oponga a lo prescrito por la misma, se estará a lo que dispongan el Código Procesal Civil para el Estado de Coahuila de Zaragoza y el Código Fiscal para el Estado de Coahuila de Zaragoza, en lo que resulte aplicable, y siempre que sus disposiciones, no contravengan a las que regulan el procedimiento contencioso administrativo estatal que establece esta Ley.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 ###### Artículo 1 Bis.
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 Para los efectos de esta ley se entenderá:
 
@@ -932,9 +932,9 @@ Los Magistrados podrán proponer la interrupción de una jurisprudencia, cuando 
 
 Las Salas Unitarias están obligadas a aplicar la jurisprudencia del Tribunal de Justicia Administrativa de Coahuila de Zaragoza, salvo que esta contravenga la jurisprudencia del Poder Judicial de la Federación.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 #### CAPÍTULO XIV · DEL JUICIO CONTENCIOSO ADMINISTRATIVO SUMARIO
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 ###### Artículo 104.
 
@@ -1032,9 +1032,9 @@ III. Cuando se advierta que no se actualizan las causas de procedencia del Juici
 
 IV. Cuando el demandante no se obligue en forma expresa a presentar testigos y peritos.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 #### CAPITULO XV · DEL PROCEDIMIENTO DE CONCILIACIÓN DEL JUICIO CONTENCIOSO
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 ADMINISTRATIVO SUMARIO.
 
@@ -1078,9 +1078,9 @@ El incumplimiento del convenio conciliatorio declarado legal y válido, deja en 
 
 En caso de incumplimiento del convenio conciliatorio declarado legal y valido por la autoridad vinculada a su cumplimiento, el demandante podrá por una sola vez, acudir en queja ante el Magistrado que haya conocido del asunto, en términos del Capítulo XI de esta ley, que será aplicable al incumplimiento del convenio conciliatorio declarado legal y valido.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2020*
-
 #### CAPITULO XVI · DEL TRÁMITE DEL JUICIO EN LÍNEA
+
+*ADICIONADO, P.O. 10 DE ENERO DE 2020*
 
 ###### Artículo 121.
 

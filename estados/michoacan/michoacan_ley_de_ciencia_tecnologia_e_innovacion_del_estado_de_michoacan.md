@@ -204,9 +204,9 @@ VII. Las organizaciones no gubernamentales, cuyas actividades se relacionen con 
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*DEROGADO POR EL ARTÍCULO OCTAVO TRANSITORIO DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE MICHOACÁN DE OCAMPO, P.O. 29 DE SEPTIEMBRE DE 2015*
-
 #### CAPÍTULO I
+
+*DEROGADO POR EL ARTÍCULO OCTAVO TRANSITORIO DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE MICHOACÁN DE OCAMPO, P.O. 29 DE SEPTIEMBRE DE 2015*
 
 ###### ARTÍCULO 7.
 
@@ -780,9 +780,9 @@ En caso de disolución del Fideicomiso, su patrimonio pasará a formar parte del
 
 #### CAPÍTULO IV · FONDOS ESTATALES DE CIENCIA, TECNOLOGÍA E INNOVACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 El Fideicomiso tendrá tres fondos especiales, a través de los cuales se financiarán todos los programas y proyectos establecidos por el CECTI, cuyos montos se asignarán según lo apruebe el Consejo, de acuerdo a los lineamientos que establezca el Programa Estatal de Ciencia, Tecnología e Innovación. Los fondos serán:
 
@@ -812,9 +812,9 @@ Una vez que el CECTI cierre las convocatorias y obtenga las solicitudes de los s
 
 El CECTI podrá asimismo proponer alguna problemática que no haya sido solicitada por los sectores y que por su trascendencia sea relevante para el Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 El CECTI definirá los proyectos de ciencia, tecnología e innovación que sean susceptibles de ser financiados por medio del Fideicomiso de acuerdo al Programa Estatal de Ciencia, Tecnología e Innovación y, a los siguientes parámetros:
 
@@ -828,9 +828,9 @@ IV. Se dará preferencia a los proyectos que tengan una vocación productiva y d
 
 #### CAPÍTULO II · CONVOCATORIA A LOS CI E IES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 Una vez que el Consejo defina las líneas de acción en que deberán ser enmarcados los proyectos a ser financiados, el Director General lanzará una convocatoria por cada problemática propuesta que haya sido aprobada por el Consejo, misma que será turnada a los CI e IES, la cual contendrá en sus bases al menos:
 
@@ -846,9 +846,9 @@ V. Cantidad económica a destinar para resolver el problema; y,
 
 VI. Plazos en que el Fideicomiso hará entrega del recurso asignado.
 
-*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2012*
 
 Las convocatorias serán publicadas en el Periódico Oficial, y en al menos 2 diarios de mayor circulación estatal y en la página electrónica del CECTI. Las convocatorias tendrán una duración de un mes, terminado este plazo, si hubiera problemáticas que no fueron del interés de ningún CI o IES, la convocatoria para ese problema específico se declarará desierta sin posibilidad de ser financiada en el año en curso.
 
@@ -890,9 +890,9 @@ j. El proyecto de presupuesto del proyecto.
 
 #### CAPÍTULO IV · PREFERENCIAS E INFORMES
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REFORMADO Y REUBICADO ANTES SEGUNDO PÁRRAFO], P.O. 6 DE SEPTIEMBRE DE 2012*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REFORMADO Y REUBICADO ANTES SEGUNDO PÁRRAFO], P.O. 6 DE SEPTIEMBRE DE 2012*
 
 En caso de que más de un CI o IES se interese por resolver alguna problemática enunciada en las Convocatorias, el Consejo definirá al ganador del proyecto con base en las siguientes preferencias:
 
@@ -1108,9 +1108,9 @@ Estos registros deberán publicarse una vez aprobados por el Consejo.
 
 El Consejo tomará en consideración de los investigadores o empresas, su registro para el otorgamiento de becas, recursos y estímulos fiscales.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 73 BIS.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 El CECTI, en el ámbito de su competencia, coadyuvará con el CONACYT en la estrategia nacional que tiene como finalidad ampliar, consolidar y facilitar el acceso a la información científica, tecnológica y de innovación nacional e internacional a texto completo, en formatos digitales.
 
@@ -1120,9 +1120,9 @@ Por acceso abierto se entenderá el acceso a través de una plataforma digital y
 
 Corresponderá al CECTI establecer los lineamientos para garantizar el acceso a la información científica, tecnológica y de innovación, en los términos del presente capítulo.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 73 TER.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Los investigadores, tecnólogos, académicos y estudiantes de maestría, doctorado y posdoctorado, cuya actividad de investigación sea financiada con recursos públicos estatales o que hayan utilizado infraestructura pública en su realización, por decisión personal podrán autorizar expresamente el depósito de una copia de la versión final aceptada para publicar en acceso abierto, comprobando que han cumplido con el proceso de aprobación respectivo, lo anterior bajo los términos que al efecto establezca el CECTI.
 
@@ -1204,9 +1204,9 @@ Con el objeto de vincular la investigación con la educación, los CI e IES, pro
 
 La investigación apoyará el desarrollo económico integral del Estado en beneficio de su población en general. Para este objeto, el CECTI promoverá la vinculación permanente de las instituciones que desarrollan investigación científica y tecnológica con los procesos productivos, comerciales y financieros del Estado, mediante la gestión de recursos para apoyar la modernización, innovación y desarrollo tecnológico de dichos procesos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 El CECTI, las instituciones de educación superior y las entidades de la administración pública estatal que de acuerdo con su instrumento de creación tengan como objeto predominante realizar actividades de investigación científica y tecnológica y efectivamente lo realicen, promoverán la vinculación permanente de las instituciones que desarrollan investigación científica y tecnológica con el sector productivo del Estado, bajo diversos mecanismos y acciones que sean pertinentes, a través de figuras como las Unidades de Vinculación, Transferencia de Tecnología y Conocimiento, de igual manera apoyará mediante asesoría, la creación de micro, pequeña y mediana empresa de base tecnológica entre otras.
 
@@ -1218,9 +1218,9 @@ Estas Unidades de Vinculación, Transferencia de Tecnología y Conocimiento podr
 
 Las unidades a que se refiere este artículo, en ningún caso podrán financiar su gasto de operación con recursos públicos. Los recursos públicos que, en términos de esta Ley, reciban las unidades deberán destinarse exclusivamente a generar y ejecutar proyectos en materia de desarrollo tecnológico e innovación y promover su vinculación con los sectores productivos y de servicios.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 86 BIS.
+
+*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Los centros públicos de investigación, las instituciones de educación superior y las entidades de la administración pública del Estado que de acuerdo con su instrumento de creación tengan como objeto predominante realizar actividades de investigación científica y tecnológica y efectivamente lo realicen, promoverán conjuntamente con los sectores público y privado la conformación de asociaciones estratégicas, alianzas tecnológicas, consorcios, unidades de vinculación y transferencia de conocimiento, nuevas empresas privadas de base tecnológica, y redes regionales de innovación en las cuales se procurará la incorporación de desarrollos tecnológicos e innovaciones realizadas en dichos centros, entidades e instituciones, así como de los investigadores, académicos y personal especializado adscritos al centro, institución o entidad, que participen en la parte sustantiva del proyecto.
 
@@ -1238,9 +1238,9 @@ Los órganos de gobierno o equivalente también determinarán lo relativo a los 
 
 Para promover la comercialización de los derechos de propiedad intelectual e industrial de las instituciones, centros y entidades, los órganos de gobierno o equivalente aprobarán los lineamientos que permitan otorgar a los investigadores, académicos y personal especializado, que los haya generado hasta setenta por ciento de las regalías que se generen.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2015*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2015*
 
 Para la creación y operación de los instrumentos de apoyo a que se refiere esta Ley, se dará prioridad a los proyectos cuyo propósito sea promover la modernización e innovación tecnológica, vinculados con empresas o entidades usuarias de la tecnología, con especial atención a la micro, pequeña y mediana empresa o vinculados con el sector social.
 

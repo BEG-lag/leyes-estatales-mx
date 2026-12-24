@@ -21,9 +21,9 @@ congress_last_reform: '2019-08-28'
 
 La presente Ley es de orden e interés público y observancia general en todo el Estado, correspondiendo su aplicación en el ámbito administrativo al Ejecutivo Estatal, por conducto de la Comisión Estatal de Cultura Física y Deporte.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 1° Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 El ejercicio y desarrollo del derecho a la cultura física y al deporte tienen como base los siguientes principios:
 
@@ -53,9 +53,9 @@ XI. Proteger la dignidad, integridad, salud y seguridad de los deportistas, así
 
 XII. La existencia de una adecuada cooperación a nivel Estatal y municipal es necesaria para el desarrollo equilibrado y universal de la cultura física y el deporte.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 2º.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Esta Ley y su Reglamento tiene como finalidad regular el deporte social, estudiantil, de alto rendimiento así como el deporte profesional en su modalidad de espectáculo público; además, de establecer la obligación del Ejecutivo del Estado de fomentar, promover, organizar y conducir la política estatal en la materia, de conformidad con el Programa Operativo Estatal. Asimismo, servir como instrumento para promover y organizar la participación de la población del Estado en las actividades deportivas.
 
@@ -179,15 +179,15 @@ X. Evento Deportivo Masivo: Sin importar el número de personas que se encuentre
 
 XI. Evento Deportivo con fines de espectáculo: Cualquier evento deportivo en el que se condicione el acceso de los aficionados o espectadores al pago de una tarifa para presenciarlo.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 El Ejecutivo del Estado y los Ayuntamientos, deben considerar dentro de sus programas de gobierno las acciones y recursos que fomenten la Cultura Física y el Deporte en el ámbito de su competencia, de conformidad con las bases de coordinación previstas en esta Ley, su Reglamento y demás ordenamientos legales aplicables. Los recursos que se destinen para el desarrollo de la Cultura Física y el Deporte deberán atender, preferentemente, los programas del Deporte Social y el Deporte Estudiantil Popular, debiendo ser consensuados anualmente con CONDE.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La participación en el Sistema Estatal de Cultura Física y Deporte es obligatoria para las dependencias y entidades de la Administración Pública Estatal. Los municipios deberán coordinarse dentro del Sistema, en los términos de esta ley.
 
@@ -205,21 +205,21 @@ Para la creación y funcionamiento de los centros de enseñanza y práctica depo
 
 ### Título Segundo · Del Sistema Estatal de Cultura Física y Deporte
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 9°.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Para la eficaz y eficiente promoción, fomento y estímulo de la cultura física y de la práctica del deporte en todas sus manifestaciones existe un SIECFIDE que tiene como objeto asesorar en la elaboración del Programa Estatal de Cultura Física y Deporte, coordinar, dar seguimiento permanente, evaluar los programas, acciones así como los procedimientos que formen parte de la ejecución de las políticas públicas para promover, fomentar y estimular la cultura física y la práctica del deporte, tomando en consideración el desarrollo de la estructura e infraestructura deportiva, los recursos humanos y financieros vinculados a la cultura física y al deporte en el Estado.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Todas las personas físicas que residan en el Estado y que practiquen alguna disciplina deportiva, podrán formar parte del SIECFIDE y con ello estarán en condiciones de obtener las facilidades y beneficios que en materia de cultura física y deporte otorgue el Ejecutivo Estatal a través de la CECUFID.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 El SIECFIDE es un órgano colegiado que estará integrado por las Dependencias, Organismos e Instituciones públicas y privadas, Sociedades, Asociaciones y Consejos Estatales del Deporte Estudiantil reconocidos por esta Ley, que en sus respectivos ámbitos de actuación tienen como objetivo generar las acciones, financiamientos y programas necesarios para la coordinación, fomento, ejecución, apoyo, promoción, difusión y desarrollo de la activación física, la cultura física y el deporte, así como el óptimo aprovechamiento de los recursos humanos, financieros y materiales. Se consideran integrantes del Sistema Estatal de Cultura Física y Deporte, entre otros:
 
@@ -233,15 +233,15 @@ IV. Las Asociaciones Deportivas Estatales; y,
 
 V. Las Asociaciones, Sociedades y Organizaciones que estén reconocidas en los términos de esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 El SIECFIDE deberá sesionar en pleno cuando menos dos veces en cada año natural y cuatro veces al año por medio del Consejo Directivo o cuantas veces requieran el ejercicio de sus atribuciones, a efecto de fijar la política operativa y de instrumentación en materia de cultura física y deporte y dar cumplimiento al Programa, la CECUFID tiene la responsabilidad de integrar a dicho Programa los acuerdos del SIECFIDE.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 El SIECFIDE tendrá las atribuciones siguientes:
 
@@ -261,9 +261,9 @@ IV. Promover mecanismos de integración interinstitucional y sectorial para fome
 
 V. Las demás que le otorgue esta Ley u otros ordenamientos legales.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 El funcionamiento y requisitos de integración del SIECFIDE estarán regulados en los términos de lo dispuesto en la presente Ley y su Reglamento.
 
@@ -625,9 +625,9 @@ Los Municipios, de acuerdo a sus condiciones financieras, promoverán la creaci�
 
 El Consejo Municipal del Deporte, otorgará los registros a las Asociaciones, Sociedades y Organizaciones que los integren dentro de su ámbito de competencia, verificando que cumplan con los requisitos establecidos por el SIECFIDE el registro a que se refiere el párrafo anterior, será requisito indispensable para su integración al respectivo Sistema.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los órganos responsables en los Municipios de la cultura física y el deporte, se regirán por sus propios ordenamientos, sin contravenir lo dispuesto por la presente Ley, cumpliendo en todo momento con cada una de las obligaciones que como miembros del SIECFIDE les corresponde.
 
@@ -665,9 +665,9 @@ VI. Establecer procedimientos de promoción en materia de cultura física y depo
 
 VII. Promover los mecanismos y acciones encaminados a prevenir y erradicar la violencia en eventos deportivos en cualquiera de sus modalidades y garantizar el desarrollo pacífico de los mismos, resguardando los recintos donde se celebren los espectáculos y sus inmediaciones, de tal manera que proporcionen seguridad a las personas y a los bienes patrimoniales, en coordinación con las autoridades de Seguridad Pública, Privada y de Protección Civil correspondientes.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 29 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La coordinación y colaboración entre el Estado y los municipios, respecto a la seguridad y prevención de la violencia en los eventos deportivos masivos o con fines de espectáculo, sin perjuicio de lo dispuesto por la Ley del Sistema Estatal de Seguridad Pública del Estado de Michoacán de Ocampo será subsidiaria y se sujetará a lo siguiente:
 
@@ -701,9 +701,9 @@ La coordinación a que se refiere el artículo anterior, se realizará a través
 
 ##### Sección Cuarta · De la Comisión Estatal de Apelación y Arbitraje del Deporte
 
-*REFORMADO, P.O. 6 DE JULIO DE 2007*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2007*
 
 La CEAAD es un órgano colegiado honorario, con plena competencia para dictar sus acuerdos y laudos, cuyo objeto es mediar o fungir como árbitro en las controversias que pudieran suscitarse entre deportistas, entrenadores y directivos, en los términos establecidos en esta Ley.
 
@@ -735,9 +735,9 @@ V. Elaborar y proponer el Reglamento interno; y,
 
 VI. Las demás que establezca la presente Ley y otras disposiciones aplicables.
 
-((REFORMADO, P.O. 6 DE JULIO DE 2007)
-
 ###### Artículo 33.
+
+((REFORMADO, P.O. 6 DE JULIO DE 2007)
 
 La CEAAD, funcionará en Pleno para el cabal desempeño de sus funciones.
 
@@ -745,21 +745,21 @@ El Pleno se integra con el Presidente y los miembros.
 
 El Pleno de la CEAAD, requerirá para la celebración de sus sesiones la mayoría de sus miembros.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2007*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2007*
 
 Las resoluciones definitivas emitidas por la CEAAD no admitirán recurso alguno en el ámbito deportivo.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2007*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2007*
 
 En ausencia del Presidente, en cualquiera de las sesiones asumirá sus funciones, alguno de los miembros.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2007*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 6 DE JULIO DE 2007*
 
 El Pleno de la CEAAD elaborará el proyecto de Reglamento Interno para su funcionamiento y lo propondrá al Sistema Estatal de Cultura Física y Deporte, para su aprobación.
 
@@ -767,9 +767,9 @@ El Pleno de la CEAAD elaborará el proyecto de Reglamento Interno para su funcio
 
 ##### Sección Primera · De las Asociaciones y Sociedades Deportivas
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 37.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Serán registradas por la CECUFlD en el SIECFlDE como Asociaciones Deportivas, las personas morales, cualquiera que sea su estructura, denominación y naturaleza jurídica, que conforme a su objeto social promuevan, practiquen o contribuyan al desarrollo del deporte sin fines preponderantemente económicos.
 
@@ -877,9 +877,9 @@ Las Asociaciones Deportivas Estatales serán las únicas facultadas para convoca
 
 Para la realización de competiciones deportivas oficiales nacionales dentro del territorio estatal, las Asociaciones Deportivas Estatales tienen la obligación de registrarlas ante la CECUFID, respetando en todo momento el procedimiento y requisitos que para tal efecto prevea la Ley y su Reglamento.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Las Asociaciones, Sociedades y Organizaciones Deportivas Estatales, para ser sujetos de los apoyos y estímulos que en su caso acuerde el Ejecutivo Estatal, deberán estar registradas como tales por la CECUFlD, cumplir con lo previsto en la presente Ley, el Programa Estatal de Cultura Física y Deporte, con las obligaciones que se les imponga como integrantes del SIECFlDE, las derivadas del estatuto de la CECUFlD y demás disposiciones aplicables en materia presupuestaria, incluyendo el Decreto de Presupuesto de Egresos del Gobierno del Estado de Michoacán de Ocampo, que anualmente expida el Congreso del Estado.
 
@@ -943,9 +943,9 @@ IX. Establecer las reglas bajo las cuales deberán sus asociados llevar a cabo s
 
 Se entiende como deporte profesional: las actividades de promoción, organización, desarrollo o participación en materia deportiva que se realicen con fines de lucro.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Los Juegos Tradicionales y Autóctonos; y, la Charrería, serán considerados como parte del patrimonio cultural deportivo del Estado de Michoacán; por lo que el Estado y los Municipios en el ámbito de sus respectivas competencias deberán preservarlos, apoyarlos, promoverlos, fomentarlos y estimularlos, celebrando convenios de coordinación y colaboración entre ellos y con las Asociaciones Deportivas Estatales y Municipales; de conformidad con la Ley General de Cultura Física y Deporte.
 
@@ -953,17 +953,17 @@ Los Juegos Tradicionales y Autóctonos; y, la Charrería, serán considerados co
 
 Los deportistas que participen dentro del deporte profesional, se regirán por lo establecido en la Ley Federal del Trabajo y demás ordenamientos que les sean aplicables.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La CECUFID promoverá la constitución de comisiones Estatales de Deporte Profesional, quienes se integrarán al SIECFlDE de acuerdo a lo establecido en el Reglamento de esta Ley. El Deporte profesional no será beneficiario de recursos financieros del erario público, pero gozará del derecho de uso de la infraestructura Deportiva Pública cuando éste no interfiera con el desarrollo de los programas de Deporte Estudiantil y Deporte Social.
 
 ### Título Cuarto · De la Cultura Física y el Deporte
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los titulares de las dependencias de la Administración Pública Estatal, tendrán la obligación de promover y fomentar la práctica de actividades físicas o deportivas entre sus trabajadores, con el objetivo de contribuir al control del sobrepeso y la obesidad, el mejoramiento de su estado físico y mental, y facilitar su plena integración en el desarrollo social y cultural.
 
@@ -973,9 +973,9 @@ Igualmente, impulsarán la adopción de disposiciones y acuerdos tendientes a fa
 
 La CECUFID en coordinación con la SEE y los municipios, dentro del ámbito de su competencia, planificará y promocionará el uso óptimo de las instalaciones deportivas de carácter público, para promover y fomentar entre la población en general la práctica de actividades físicas y deportivas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 61 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La cultura física deberá ser promovida, fomentada y estimulada en todos los niveles y grados de educación y enseñanza del Estado como factor fundamental del desarrollo armónico e integral del ser humano.
 
@@ -1007,9 +1007,9 @@ Es de interés público la construcción, remodelación, ampliación, adecuació
 
 La planificación y construcción de instalaciones de cultura física y deporte financiadas con recursos provenientes del erario público, deberá realizarse tomando en cuenta las especificaciones técnicas de los deportes y actividades que se proyecta desarrollar, así como los requerimientos de construcción y seguridad determinados en la norma correspondiente que para tal efecto expida la dependencia en la materia, para el uso normal de las mismas por parte de personas con alguna discapacidad física, garantizando en todo momento que se favorezca su utilización multifuncional, teniendo en cuenta las diferentes disciplinas deportivas, la máxima disponibilidad de horario y los distintos niveles de práctica de los ciudadanos. Estas instalaciones deberán ser puestas a disposición de la comunidad para su uso público.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Los integrantes del SlECFlDE promoverán acciones para el uso óptimo de las instalaciones públicas.
 
@@ -1033,9 +1033,9 @@ En los términos de los convenios de coordinación y colaboración respectivos, 
 
 La CECUFID podrá solicitar a las autoridades correspondientes que se suspenda total o parcialmente el uso de cualquier instalación que no cumpla con los requisitos mínimos de operación señalados en las normas oficiales, cumpliendo el procedimiento que para ese propósito prevea el Reglamento de esta Ley.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Las instalaciones destinadas a la activación física, a la cultura física, al deporte y en las que se celebren eventos o espectáculos deportivos deberán proyectarse, construirse, operarse y administrarse en el marco de la normatividad aplicable, a fin de garantizar la integridad y seguridad de los asistentes y participantes, privilegiando la sana y pacífica convivencia, de manera que impidan o limiten al máximo las posibles manifestaciones de violencia, discriminación y cualquier otra conducta antisocial.
 
@@ -1043,17 +1043,17 @@ Las instalaciones destinadas a la activación física, a la cultura física, al 
 
 La CECUFID promoverá ante las diversas instancias de gobierno la utilización concertada de laboratorios, centros de salud, parques, plazas y demás espacios o instalaciones públicas en apoyo a la cultura física y el deporte.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 En el uso de las instalaciones a que se refiere este Capítulo, con fines de espectáculo, deberán tomarse las providencias necesarias que determine la presente Ley y la Comisión Especial.
 
 Asimismo, deberán respetarse los programas y calendarios previamente establecidos, así como acreditar por parte de los organizadores, ante la Comisión Especial, que se cuenta con póliza de seguro vigente que cubra la reparación de los daños a personas y bienes que pudieran ocasionarse, cuando así se acredite su responsabilidad y que sea (sic) sujetos de ser asegurados.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 70 Bis.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Para la celebración de eventos deportivos masivos o con fines de espectáculo, las instalaciones en que pretendan realizarse, independientemente del origen de los fondos con que hayan sido construidas, deberán contar con el equipamiento de seguridad y protección civil que establezcan las leyes y demás ordenamientos aplicables.
 
@@ -1065,9 +1065,9 @@ Las autoridades municipales, o las correspondientes del Estado, serán competent
 
 La CECUFID promoverá, coordinará e impulsará en coordinación con la SEE y el sector social y privado, la enseñanza, investigación, difusión del desarrollo tecnológico, la aplicación de los conocimientos científicos en materia de cultura física y deporte, así como la construcción de centros de enseñanza y capacitación de estas actividades.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 72.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 En el desarrollo de la investigación y conocimientos científicos, deberán participar los integrantes del SIECFIDE, quienes podrán asesorarse de universidades públicas, privadas, instituciones de educación media superior y superior, asociaciones y colegios de profesionistas del Estado, de acuerdo a los lineamientos que para este fin se establezcan en el Reglamento de la presente Ley.
 
@@ -1085,15 +1085,15 @@ La CECUFID, conjuntamente con las Asociaciones Deportivas Estatales, promoverá 
 
 La CECUFID promoverá en coordinación con la SEE y demás instituciones académicas, públicas o privadas, el desarrollo e investigación en las áreas de medicina, jurídico administrativas y demás ciencias aplicadas a la cultura física y el deporte.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 La CECUFID coordinará las acciones necesarias a fin de que los integrantes del SIECFIDE obtengan los beneficios que por el desarrollo e investigación en estas ciencias se adquieran.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Las autoridades Estatales y Municipales promoverán los mecanismos de concertación con las instituciones públicas o privadas que integren el sector salud, con la finalidad de que los deportistas integrantes del SIECFIDE cuenten con atención médica básica.
 
@@ -1241,9 +1241,9 @@ Los recursos económicos del Fondo deberán ser destinados únicamente para el d
 
 Se declara de interés público, la prohibición del consumo, uso y distribución de sustancias farmacológicas potencialmente peligrosas para la salud y métodos no reglamentarios destinados a aumentar artificialmente las capacidades físicas de los deportistas o a modificar el resultado de las competiciones.
 
-*REFORMADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 28 DE MAYO DE 2015*
 
 Se entenderá por dopaje en el deporte la administración a los deportistas o a los animales que estos utilicen en su disciplina, así como su uso deliberado o inadvertido de una sustancia prohibida o de un método no reglamentario; enunciado en la lista vigente de la Agencia Mundial Antidopaje, misma que será publicada por la CONADE anualmente para efectos del conocimiento público.
 
@@ -1281,9 +1281,9 @@ Las autoridades de la administración pública estatal y municipales, en el ámb
 
 El Comité Nacional Antidopaje, será la instancia responsable de homologar a los laboratorios antidopaje en el ámbito estatal y, en su caso, convalidar a aquellos que cuenten con el reconocimiento internacional por parte del Comité Olímpico Internacional y/o la Agencia Mundial Antidopaje.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### Capítulo VII · De la Prevención y Erradicación de la Violencia en el Deporte
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### Artículo 100.
 
@@ -1299,9 +1299,9 @@ Con estricto respeto a los procedimientos previstos en otras leyes u ordenamient
 
 La CECUFID, podrá asesorar en la materia, dentro del ámbito de su competencia, a los organizadores de eventos deportivos cuando así lo requieran.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 A.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Para efectos de esta Ley, por actos o conductas violentas o que incitan a la violencia en el deporte se entienden los siguientes:
 
@@ -1319,9 +1319,9 @@ VI. La facilitación de medios técnicos, económicos, materiales o tecnológico
 
 VII. Las que establezca la presente Ley, su Reglamento, el Código de Conducta de cada disciplina y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 B.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Se constituye la Comisión Especial Contra la Violencia en el Deporte del Estado de Michoacán que será la encargada de elaborar y conducir las políticas generales contra la violencia en el deporte.
 
@@ -1335,9 +1335,9 @@ La coordinación y operación de los trabajos de la Comisión Especial, estarán
 
 La Comisión Especial del Estado en Coordinación con la Nacional elaborará un Programa Anual de Trabajo para la Prevención y Erradicación de la Violencia en Eventos Deportivos.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 C.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Las atribuciones de dicha Comisión Especial además de las que se establezcan en el reglamento respectivo, son:
 
@@ -1365,9 +1365,9 @@ XI. Informar a las autoridades competentes sobre los riesgos de los eventos depo
 
 XII. Las demás que se establezcan en esta Ley, su Reglamento y demás ordenamientos aplicables.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 D.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Dentro de los lineamientos que emita la Comisión Especial a que se refiere el artículo anterior, deberán regularse lo concerniente al acceso a los eventos deportivos, considerando las siguientes medidas:
 
@@ -1381,9 +1381,9 @@ IV. El establecimiento de espacios determinados, de modo permanente o transitori
 
 V. El ingreso de bebidas alcohólicas, estupefacientes, psicotrópicos, estimulantes o sustancias análogas; así como de personas que se encuentren bajo los efectos de las mismas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 E.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Quienes en su carácter de asistentes acudan a la celebración de un evento deportivo deberán:
 
@@ -1393,29 +1393,29 @@ II. Cumplir con las indicaciones señaladas por el organizador, mismas que deber
 
 Con estricto respeto a las disposiciones y procedimientos previstos en las leyes u ordenamientos en materia de responsabilidades administrativas, civiles y penales aplicables de carácter federal, estatal y municipal, los asistentes que cometan actos que generen violencia u otras acciones sancionables al interior o en las inmediaciones de los (sic) instalaciones destinadas a la realización de la cultura física, el deporte y en las que se celebren eventos deportivos en cualquiera de sus modalidades, serán sujetos a la aplicación de la sanción correspondiente conforme a los ordenamientos referidos por la autoridad competente.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 F.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los deportistas, entrenadores, técnicos, directivos y demás personas, en el ámbito de la disciplina deportiva, deberán actuar conforme a las disposiciones y lineamientos que para prevenir y erradicar la violencia en el deporte emita la Comisión Especial, así como los establecidos en las disposiciones reglamentarias y estatutarias emitidas por las Asociaciones Deportivas Nacionales, Estatales y Municipales respectivas.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 G.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Los integrantes del Sistema Estatal de cultura Física y Deporte, revisarán continuamente sus disposiciones reglamentarias y estatutarias a fin de promover y contribuir a controlar los factores que puedan provocar estallidos de violencia por parte de deportistas y espectadores.
 
 Asimismo, brindarán las facilidades y ayuda necesaria a las autoridades responsables de la aplicación de las disposiciones y lineamientos correspondientes para la prevención de la violencia en el deporte, a fin de conseguir su correcta y adecuada implementación.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 102 H.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 La aplicación de las disposiciones previstas en este Capítulo, se realizará sin perjuicio de dar cumplimiento a otros ordenamientos que en materia de espectáculos públicos dicte el Estado y los Municipios.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
-
 #### Capítulo VIII · De las Infracciones, Sanciones y Delitos
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE MAYO DE 2015*
 
 ###### Artículo 103.
 
@@ -1445,9 +1445,9 @@ III. A los directivos, jueces, árbitros y organizadores de competiciones deport
 
 Contra las resoluciones de los organismos deportivos que impongan sanciones técnico deportivas, procede el recurso de apelación, el cual tiene por objeto impugnar las resoluciones emitidas y se promoverá ante la CEAAD en los términos que se establezca en el Reglamento correspondiente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2015*
 
 Para la aplicación de sanciones por faltas a estatutos y reglamentos, los organismos deportivos que pertenecen al SIECFIDE habrán de considerar obligatoriamente lo siguiente:
 
@@ -1537,9 +1537,9 @@ c) Multa de 10 a 90 veces el valor diario de la Unidad de Medida y Actualizació
 
 d) Restricción de uno a cinco años del acceso a eventos deportivos masivos o con fines de espectáculo.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 110 A.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Comete el delito de violencia en eventos deportivos, el espectador o cualquier otra persona que sin ser juez, jugador o parte del cuerpo técnico de los equipos contendientes en eventos deportivos masivos o de espectáculo y encontrándose en el interior de los recintos donde se celebre el evento, en sus instalaciones anexas, en sus inmediaciones o en los medios de transporte organizados para acudir a los mismos, realice por sí mismo o incitando a otros, cualquiera de las siguientes conductas:
 
@@ -1573,9 +1573,9 @@ Las personas que, directa o indirectamente, realicen las conductas previstas en 
 
 En las conductas no sancionadas por esta Ley, se estará a lo que establece el Código Penal Federal y el Código Penal del Estado.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2015*
-
 ###### Artículo 110 B.
+
+*ADICIONADO, P.O. 28 DE MAYO DE 2015*
 
 Para los efectos establecidos en este Capítulo, el Estado a través del Sistema Estatal de Seguridad Pública del Estado conformará el padrón de personas sancionadas con suspensión del derecho de asistir a eventos deportivos, en el cual quedarán inscritas las personas a quienes se les imponga como sanción la prohibición temporal de asistencia a eventos deportivos masivos o con fines de espectáculo. Este padrón formará parte del banco de datos del Sistema Estatal de Seguridad Pública, la información en él contenida será confidencial y su acceso estará disponible únicamente para las autoridades de la materia, quienes no podrán usarla para otro fin distinto a hacer efectivas las sanciones de prohibición de asistir a eventos deportivos masivos o con fines de espectáculo.
 

@@ -35,9 +35,9 @@ II. Regular la planeación, gestión y preservación de las aguas sujetas a las 
 
 III. Regular la prestación del servicio de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales; así como el uso, tratamiento, aprovechamiento, destinación y disposición de las aguas pluviales por los municipios, de acuerdo con el artículo 115 de la Constitución General de la República.
 
-*REFORMADO P.O. 23 DE FEBRERO DE 2012*
-
 ###### ARTICULO 3º.
+
+*REFORMADO P.O. 23 DE FEBRERO DE 2012*
 
 Para efectos de la presente Ley se entiende por:
 
@@ -833,27 +833,27 @@ Para el cumplimiento del Programa Estatal Hídrico deberá formularse el respect
 
 El Ejecutivo del Estado será quien apruebe el Programa Estatal Hídrico y sus programas operativos anuales, a propuesta de la Comisión.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 #### CAPITULO IV · Consejo Hídrico Estatal
 
 *REFORMADO P.O. 22 DE JULIO DE 2011*
 
 ###### ARTICULO 29.
 
-La elaboración, seguimiento, evaluación y actualización de la programación hídrica en el Estado, se llevará a cabo por parte de la Comisión, con la participación ciudadana a través del Consejo Hídrico Estatal.
-
 *REFORMADO P.O. 22 DE JULIO DE 2011*
+
+La elaboración, seguimiento, evaluación y actualización de la programación hídrica en el Estado, se llevará a cabo por parte de la Comisión, con la participación ciudadana a través del Consejo Hídrico Estatal.
 
 ###### ARTICULO 30.
 
+*REFORMADO P.O. 22 DE JULIO DE 2011*
+
 El Consejo Hídrico Estatal será un órgano colegiado de participación ciudadana, conformado por los representantes de los usuarios de aguas, las organizaciones de la sociedad y la Comisión.
+
+###### ARTICULO 31.
 
 *REFORMADO P.O. 22 DE JULIO DE 2011*
 
 *REFORMADO P.O. 05 DE JULIO DE 2017*
-
-###### ARTICULO 31.
 
 En la conformación del Consejo Hídrico Estatal se procurará contar con la representación de los siguientes sectores:
 
@@ -873,9 +873,9 @@ VII. Comunidades indígenas.
 
 Los miembros del Consejo, no perciben emolumento alguno por su labor.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 32.
+
+*REFORMADO P.O. 22 DE JULIO DE 2011*
 
 El Consejo Hídrico Estatal tendrá las siguientes atribuciones:
 
@@ -897,13 +897,13 @@ VIII. Colaborar con la Comisión a efecto de promover modificaciones a la ley, r
 
 Cuando así lo considere conveniente el Consejo Hídrico Estatal, podrá invitar a sus sesiones a las dependencias y entidades de la administración pública que estén involucradas en materia de agua y protección al ambiente.
 
+###### ARTÍCULO 33.
+
 *REFORMADO P.O. 22 DE JULIO DE 2011*
 
 *REFORMADO P.O. 05 DE JULIO DE 2017*
 
 *REFORMADO P.O. 25 DE FEBRERO DE 2022*
-
-###### ARTÍCULO 33.
 
 Para la elección y designación de las personas que integrarán el Consejo Hídrico Estatal, el Congreso del Estado, a través de la Comisión del Agua, emitirá convocatoria pública en el primer periodo ordinario en que se instale cada legislatura.
 
@@ -911,9 +911,9 @@ Para la elección y designación de las personas que integrarán el Consejo Híd
 
 La convocatoria deberá exhortar a las organizaciones, asociaciones, instituciones y público en general, involucrados en el tema hídrico, a participar en el procedimiento de elección; dicha convocatoria deberá reflejar de forma clara y precisa los requisitos necesarios a cumplir por quien aspire a integrar el Consejo. La Comisión Legislativa del Agua elaborará el dictamen correspondiente con elementos que justifiquen de forma clara y precisa, bajo los principios de paridad de género, legalidad y transparencia, la elección de los aspirantes a fin de presentar ante el Pleno a las personas señaladas, para, en su caso, integrarse el Consejo Hídrico Estatal.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
-
 ###### ARTÍCULO 33 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
 
 Las personas que aspiren a integrar el Consejo Hídrico Estatal, deberán cumplir con los requisitos previstos en la Convocatoria Pública que emita el Congreso del Estado, mismos que cuando menos deberán ser los siguientes:
 
@@ -943,9 +943,9 @@ b) Tener sentencia condenatoria que haya causado estado por delitos: contra la l
 
 c) Ser deudor alimentario moroso o en caso de serlo, demostrar que ha pagado en su totalidad los adeudos alimenticios.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 34.
+
+*REFORMADO P.O. 22 DE JULIO DE 2011*
 
 El Consejo Hídrico Estatal estará integrado por:
 
@@ -955,9 +955,9 @@ II. Una Secretaría, y
 
 III. Cinco Vocalías.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 35.
+
+*REFORMADO P.O. 22 DE JULIO DE 2011*
 
 El Consejo Hídrico Estatal se reunirá por lo menos una vez cada cuatro meses para la celebración de sesiones ordinarias y cuantas veces fuere convocado por su Presidente o por la mayoría de sus integrantes.
 
@@ -965,9 +965,9 @@ Para la celebración de las sesiones del Consejo, la convocatoria correspondient
 
 La Comisión proporcionará al Consejo los elementos indispensables para que esté en condiciones de sesionar.
 
-*ADICIONADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 35 BIS.
+
+*ADICIONADO P.O. 22 DE JULIO DE 2011*
 
 Las sesiones del Consejo se desarrollarán en el siguiente orden:
 
@@ -985,11 +985,11 @@ VI. Asuntos generales, y
 
 VII. Clausura.
 
+###### ARTICULO 35 TER.
+
 *ADICIONADO P.O. 22 DE JULIO DE 2011*
 
 *REFORMADO P.O. 05 DE JULIO DE 2017*
-
-###### ARTICULO 35 TER.
 
 El Congreso del Estado elegirá a las personas que fungirán como consejeros titulares y suplentes. Para el caso de los suplentes, la Comisión Legislativa del Agua elaborará una lista de las personas idóneas a ocupar dicho cargo.
 
@@ -999,9 +999,9 @@ Las y los consejeros serán designados por el Congreso del Estado, y durarán tr
 
 Los miembros del Consejo tendrán derecho a voz y voto en la toma de acuerdos, respecto a los asuntos que se traten, los que deberán ser votados por la mitad más uno de las personas que integren.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 36.
+
+*REFORMADO P.O. 22 DE JULIO DE 2011*
 
 La persona quien presida el Consejo tendrá las siguientes facultades:
 
@@ -1019,9 +1019,9 @@ VI. Asistir con voz y voto a las sesiones de la Junta de Gobierno de la Comisió
 
 VII. Rendir para la aprobación en su caso, a los miembros del Consejo un informe de actividades al término de su ejercicio.
 
-*ADICIONADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 36 BIS.
+
+*ADICIONADO P.O. 22 DE JULIO DE 2011*
 
 Son funciones de los miembros del Consejo:
 
@@ -1033,9 +1033,9 @@ III. Participar en las acciones que hayan sido acordadas por el Consejo, y
 
 IV. Rendir un informe al Presidente de los resultados de las gestiones que les hubieren sido comisionadas.
 
-*REFORMADO P.O. 22 DE JULIO DE 2011*
-
 ###### ARTICULO 37.
+
+*REFORMADO P.O. 22 DE JULIO DE 2011*
 
 El Consejo Hídrico Estatal podrá establecerse a nivel estatal y por cada una de las regiones económicas del Estado, en los términos que para el efecto señale su reglamento interior.
 
@@ -1167,9 +1167,9 @@ Para expedir la declaratoria respectiva se realizarán o referirán, los estudio
 
 Además de lo señalado en el párrafo anterior, el reglamento que para tal efecto se expida, establecerá el contenido de los estudios técnicos, el procedimiento para la elaboración y publicación de la declaratoria, así como su contenido.
 
-*REFORMADO P.O. 21 DE MAYO DE 2011*
-
 ###### ARTICULO 55.
+
+*REFORMADO P.O. 21 DE MAYO DE 2011*
 
 Las declaratorias deberán publicarse en el Periódico Oficial del Estado y un extracto de las mismas, que comprenderá además de la descripción general y las características de la corriente o depósito de aguas estatales, los cauces, vasos y zonas estatales, en alguno de los diarios de mayor circulación en el Estado; y se notificarán a las personas propietarias y poseedoras de los predios afectados, en forma personal, cuando conocieren sus domicilios.
 
@@ -1371,9 +1371,9 @@ III. Industrial, y
 
 IV. Los demás que determinen las autoridades del agua.
 
-*ADICIONADO EN P.O. DEL EDO. EL 18 DE DICIEMBRE DE 2025*
-
 ###### ARTÍCULO 76 BIS.
+
+*ADICIONADO EN P.O. DEL EDO. EL 18 DE DICIEMBRE DE 2025*
 
 La responsabilidad prevista en el párrafo segundo del artículo 76 de esta Ley para el Municipio, y cuando fuera el caso, en conjunto con el Organismo Operador respectivo, de tratar el agua residual generado por su sistema previo a su descarga a los cuerpos receptores, deberá hacerse con base en lo dispuesto por los artículos 117 y 123 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; 85, 88 BIS fracción II, 88 BIS I párrafo tercero y 91 BIS párrafo segundo de la Ley de Aguas Nacionales; y 85 de la Ley Ambiental del Estado de San Luis Potosí; así como por la Norma Oficial Mexicana NOM001-SEMARNAT-2021, que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la nación, y con criterios técnicos, ambientales y sociales.
 
@@ -1427,9 +1427,9 @@ Las autoridades estatales y municipales podrán solicitar al gobierno federal as
 
 #### CAPITULO II · De la Prestación de los Servicios por los ayuntamientos
 
-*REFORMADO P.O. 30 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO P.O. 30 DE JUNIO DE 2015*
 
 Cuando los servicios públicos de agua potable, alcantarillado sanitario, alcantarillado pluvial, tratamiento y disposición de aguas residuales sean prestados de forma centralizada por los ayuntamientos, éstos tendrán a su cargo:
 
@@ -1511,9 +1511,9 @@ En los casos en los que los municipios presten de forma centralizada los servici
 
 Los municipios podrán destinar los ingresos obtenidos por la prestación de los servicios públicos establecidos en la presente Ley, exclusivamente a hacer eficiente la administración y operación de los sistemas, y a ampliar la infraestructura hidráulica correspondiente, en ese orden de prioridad.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
-
 ###### ARTÍCULO 80 BIS.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 04 DE JULIO DE 2025*
 
 Cuando los servicios públicos de agua potable, alcantarillado sanitario, alcantarillado pluvial, tratamiento y disposición de aguas residuales sean prestados de forma centralizada por los ayuntamientos, la Dirección de Agua Potable y Conexos o equivalente, en el primer mes de ejercicio de la Administración Municipal integrarán el respectivo Consejo Consultivo en los términos, objetivos y funciones previstas en la sección quinta del Capítulo IV del Título Quinto de esta Ley.
 
@@ -1551,17 +1551,17 @@ III. La Comisión de Vigilancia.
 
 La integración y funcionamiento de los comités de agua rurales, se hará conforme a lo establecido en el reglamento que para tal efecto expida el ayuntamiento.
 
-*REFORMADO P.O. 07 DE MARZO DE 2017*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO P.O. 07 DE MARZO DE 2017*
 
 Las cuotas y tarifas serán las que apruebe el Ayuntamiento responsable del Comité, conforme a las metodologías señaladas en la Ley, y deberán responder a los costos de operación y funcionamiento del comité, así como al mantenimiento, rehabilitación, mejoramiento y expansión de la infraestructura hidráulica.
 
 El Ayuntamiento deberá incluir en su proyecto de ley de ingresos respectiva, las cuotas y tarifas correspondientes.
 
-*ADICIONADO P.O. 07 DE MARZO DE 2017*
-
 ###### ARTÍCULO 83 BIS.
+
+*ADICIONADO P.O. 07 DE MARZO DE 2017*
 
 Los ingresos obtenidos serán destinados exclusivamente a hacer más eficiente la operación y el funcionamiento del comité de agua rural, así como a la ampliación y mejoramiento de la infraestructura hidráulica del mismo.
 
@@ -1809,9 +1809,9 @@ La Junta se reunirá por lo menos una vez cada tres meses, y cuantas veces fuere
 
 Los organismos operadores descentralizados deberán de contar con un Director General, que será designado por la Junta de Gobierno, a propuesta del presidente.
 
-*REFORMADO P.O. 13 DE SEPTIEMBRE DE 2012*
-
 ###### ARTICULO 99.
+
+*REFORMADO P.O. 13 DE SEPTIEMBRE DE 2012*
 
 Para ser titular de la Dirección General del organismo operador se requiere:
 
@@ -1911,9 +1911,9 @@ XXVIII. Las demás que le señalen la Junta de Gobierno, esta Ley y el Reglament
 
 ##### Sección Cuarta · Del Organo de Vigilancia
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 101.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Los organismos operadores deben contar con un órgano de vigilancia denominado Contraloría Interna.
 
@@ -1963,11 +1963,11 @@ XIV. Vigilar y calificar el seguimiento de denuncia ciudadana contra los servido
 
 XV. Las demás que le señalen las disposiciones legales y reglamentarias aplicables.
 
+###### ARTÍCULO 101 BIS.
+
 *ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 *REFORMADO P.O. 20 DE AGOSTO DE 2020*
-
-###### ARTÍCULO 101 BIS.
 
 Para ser designado Contralor Interno del organismo operador de agua, se deberán reunir los siguientes requisitos:
 
@@ -1983,17 +1983,17 @@ V. No desempeñar o haber desempeñado algún cargo de dirección en un partido 
 
 VI. No ser pariente consanguíneo o por afinidad hasta el cuarto grado de los integrantes de la Junta de Gobierno.
 
-*ADICIONADO P.O. 01 DE JULIO DE 2022*
-
 ###### ARTÍCULO 101. TER.
+
+*ADICIONADO P.O. 01 DE JULIO DE 2022*
 
 Las contralorías internas de los organismos operadores de agua potable y conexos contarán con áreas, investigadora; y substanciadora; correspondiendo a la primera, la investigación de faltas administrativas; y a la segunda, dirigir y conducir el procedimiento de responsabilidades administrativas, desde la admisión del informe de presunta responsabilidad administrativa, y hasta la conclusión de la audiencia inicial, en los términos de la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
 Las personas encargadas de las áreas: investigadora; y substanciadora, serán designadas como lo establece el párrafo segundo del artículo 101 de esta Ley.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 102.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 En los organismos operadores intermunicipales, la propuesta del Contralor Interno la hará el ayuntamiento del municipio que cuente con el mayor número de habitantes.
 
@@ -2005,15 +2005,15 @@ En caso de que los organismos operadores no tengan contraloría interna, el órg
 
 ##### Sección Quinta · Del Consejo Consultivo de los organismos operadores Descentralizados
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 103.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 El Consejo Consultivo es un órgano colegiado y de carácter honorífico, perteneciente al organismo operador; estará conformado por las personas usuarias de los servicios, doméstico, comercial y de servicios, e industrial, debiendo, en su caso, estar representadas las organizaciones de los sectores social y privado del municipio o municipios que se trate.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104.
+
+*REFORMADO, P.O. 20 DE OCTUBRE DE 2011*
 
 El Consejo Consultivo tiene como objeto:
 
@@ -2029,9 +2029,9 @@ V. Promover entre los usuarios el uso eficiente del agua y el cumplimiento de su
 
 VI. Las demás que le señale el Reglamento Interior del organismo.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104 BIS.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Los representantes de los usuarios comerciales e industriales del Consejo Consultivo, deberán pertenecer a instituciones, asociaciones, cámaras, colegios de profesionistas u organizaciones sólidas, debidamente acreditadas, y tener conocimientos en materia de agua o temas relacionados estrechamente con ésta; en tanto que los representantes de los usuarios domésticos deberán ser personas comprometidas en atender la problemática del uso del agua y su conservación, buscando preferentemente un perfil adecuado al tema hídrico. Para la constitución del Consejo Consultivo, el ayuntamiento que se trate, emitirá la convocatoria pública dirigida a todas las personas usuarias del servicio domestico, comercial y de servicios, e industrial, con los siguientes requisitos, en su caso:
 
@@ -2047,9 +2047,9 @@ El Consejo Consultivo se integrará de la siguiente manera: con hasta 5 miembros
 
 Cada miembro propietario contará con su respectivo suplente.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104 TER.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Las personas integrantes del Consejo Consultivo designarán por mayoría de votos de entre sus integrantes, a quien presida el mismo, y tres representantes, quienes deberán representar a las personas usuarias de los servicios domésticos, comerciales y de servicios, y los industriales, los cuales representarán al Consejo Consultivo en la Junta de Gobierno del Organismo; igualmente se designará a una persona vicepresidenta quien suplirá al Presidente en sus ausencias.
 
@@ -2059,9 +2059,9 @@ Las personas integrantes del Consejo Consultivo durarán tres años en su encarg
 
 No podrán formar parte del Consejo Consultivo, personas funcionarios o empleadas del organismo operador que se trate, o servidores públicos.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104. CUATER.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Las personas integrantes del Consejo Consultivo podrán ser removidas en los siguientes casos:
 
@@ -2071,9 +2071,9 @@ II. Por renuncia al cargo conferido.
 
 En lo previsto en el párrafo que antecede, la Junta de Gobierno calificara la solicitud de remoción que le presente el consejo consultivo y en la siguiente sesión de la Junta de Gobierno, se procederá a desechar o aprobar la solicitud según corresponda; en caso de ser aprobada esa solicitud, entrara en funciones el suplente y se informará al ayuntamiento, a la cámara o asociación, según corresponda, para que designen a otro suplente.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104. QUINQUE.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 El Consejo Consultivo sesionará por lo menos una vez cada tres meses en forma ordinaria, y extraordinaria cuantas veces fuere convocada por su Presidente, o a solicitud de la mayoría de sus miembros, o de la Junta de Gobierno. Funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar su Presidente. Los acuerdos y resoluciones de este Consejo se tomarán por mayoría de votos de los asistentes; en caso de empate, la persona que presida tendrá voto de calidad.
 
@@ -2083,9 +2083,9 @@ De toda sesión se levantará el acta correspondiente; para tales efectos de ent
 
 El organismo operador descentralizado proporcionará los elementos necesarios para que se integre el Consejo Consultivo, y cuidará que sesione en la forma y términos descritos.
 
-*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 104 SEXTIES.
+
+*ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
 Los cargos de las personas integrantes del Consejo Consultivo serán honoríficos, por lo que en ningún caso tendrán derecho a remuneración alguna.
 
@@ -2125,21 +2125,21 @@ VII. Las suplencias, y
 
 VIII. Lo demás que se considere necesario para el correcto desempeño del organismo operador, en cumplimiento de las disposiciones de esta Ley.
 
-*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN P.O. 01 DE JUNIO DE 2023*
-
 ##### Sección Séptima · Del Consejo Potosino de Organismos Operadores Descentralizados de Agua
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
+*ADICIONADA CON LOS ARTICULOS QUE LO INTEGRAN P.O. 01 DE JUNIO DE 2023*
 
 ###### ARTÍCULO 107 BIS.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 El consejo potosino de organismos operadores descentralizados de agua es un órgano colegiado y de carácter honorífico, conformado por los directores generales de los organismos operadores descentralizados de agua en la Entidad.
 
 A sus reuniones que tenga el consejo se podrá invitar al director general de la comisión estatal del agua, al director local de la comisión nacional del agua en la Entidad y a cualquier otro servidor público que consideren pertinente y oportuno.
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 107 TER.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 El consejo potosino de organismos operadores descentralizados de agua tiene como objetivos:
 
@@ -2147,9 +2147,9 @@ I. Servir como un espacio de diálogo, enfocado a compartir experiencias en el s
 
 II. Promover la comunicación y, en lo aplicable, la coordinación entre organismos operadores descentralizados de agua en lo relativo a la prestación del servicio de agua potable.
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 107 QUÁTER.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 Los integrantes del consejo potosino de organismos operadores descentralizados de agua, designarán por mayoría de votos de entre los directores generales de los organismos, a un presidente, dos secretarios y cuatro vocales.
 
@@ -2157,21 +2157,21 @@ El presidente y los cargos a que se refiere el párrafo anterior, durarán tres 
 
 Los cargos de las personas integrantes del consejo serán honoríficos, por lo que en ningún caso tendrán derecho a remuneración alguna.
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 107 QUINQUE.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 El consejo potosino de organismos operadores descentralizados de agua sesionará por lo menos una vez cada tres meses en forma ordinaria, y podrá sesionar de forma extraordinaria mediante convocatoria de su presidente, o a solicitud de la mayoría de sus miembros.
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 107 SEXTIES.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 Las sesiones del consejo potosino de organismos operadores descentralizados de agua se considerarán válidas siempre que cuenten con la concurrencia de la mayoría de sus miembros, y esté presente su presidente. Los acuerdos y resoluciones del consejo se tomarán por mayoría de votos de los asistentes; en caso de empate, la persona que presida tendrá voto de calidad. Los acuerdos y resoluciones del consejo no serán vinculantes.
 
-*ADICIONADO P.O. 01 DE JUNIO DE 2023*
-
 ###### ARTÍCULO 107 SEPTIES.
+
+*ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
 Lo no previsto en esta Ley, relativo consejo potosino de organismos operadores descentralizados de agua se establecerá en el Reglamento de la misma.
 
@@ -2233,9 +2233,9 @@ Cuando los sectores social o privado posean más del cincuenta por ciento de las
 
 ##### Sección Tercera · De las Concesiones
 
-*REFORMADO P.O. 26 DE ABRIL DE 2012*
-
 ###### ARTICULO 114.
+
+*REFORMADO P.O. 26 DE ABRIL DE 2012*
 
 Para la prestación de los servicios públicos de agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales, por parte de los particulares, se requerirá de concesión previa autorización del Congreso del Estado.
 
@@ -2245,15 +2245,15 @@ En igualdad de circunstancias se preferirá a las empresas potosinas en la asign
 
 En caso de existir organismo operador en el municipio que pretenda otorgar una concesión, éste presentará opinión técnica para justificar la imposibilidad de prestar el servicio público de agua potable, alcantarillado y saneamiento; ésta debe ser avalada por la Junta de Gobierno del mismo.
 
-*REFORMADO P.O. 26 DE ABRIL DE 2012*
-
 ###### ARTICULO 115.
+
+*REFORMADO P.O. 26 DE ABRIL DE 2012*
 
 Las concesiones se otorgarán por el ayuntamiento que se trate, previa licitación pública y autorización del Congreso del Estado.
 
-*REFORMADO P.O. 26 DE ABRIL DE 2012*
-
 ###### ARTICULO 116.
+
+*REFORMADO P.O. 26 DE ABRIL DE 2012*
 
 Previo al otorgamiento de las concesiones, el ayuntamiento está obligado a:
 
@@ -2485,9 +2485,9 @@ Dos o más municipios podrán celebrar convenios para el otorgamiento de las con
 
 Los particulares podrán realizar el tratamiento de sus aguas residuales que se generen en la operación de la actividad correspondiente, previa su descarga al alcantarillado, sin necesidad de obtener concesión o celebrar los contratos a que se refiere este Capítulo.
 
-*REFORMADO P.O. 20 DE AGOSTO DE 2020*
-
 ###### ARTÍCULO 132.
+
+*REFORMADO P.O. 20 DE AGOSTO DE 2020*
 
 Las controversias que se susciten con motivo de la interpretación y aplicación de las concesiones, convenios y contratos a que se refiere este Capítulo, serán resueltos por el Tribunal Estatal de Justicia Administrativa de San Luis Potosí.
 
@@ -2533,9 +2533,9 @@ Podrán operar sistemas de abastecimiento de agua potable y desalojo de aguas re
 
 Al establecerse los servicios públicos en los lugares que carecen de ellos, se hará del conocimiento de los interesados por medio de publicaciones en el Periódico Oficial del Estado y en el diario de mayor circulación de la localidad, pudiendo también utilizarse cualesquiera otras formas de notificación, a fin de que los interesados tengan conocimiento de la existencia de los servicios públicos.
 
-*REFORMADO P.O. 30 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 140.
+
+*REFORMADO P.O. 30 DE JUNIO DE 2015*
 
 A cada predio o establecimiento le corresponderá una toma de agua independiente, y dos descargas, una de aguas residuales, y otra de aguas pluviales, ésta última siempre y cuando exista alcantarillado pluvial sobre la vialidad; en caso contrario, el ayuntamiento o el prestador de los servicios, fijará las especificaciones a las que se sujetará el proyecto para el manejo de los escurrimientos pluviales para cada caso.
 
@@ -2573,9 +2573,9 @@ Los usuarios deberán ser enterados en la firma del contrato respectivo, de la o
 
 En el caso de los medidores para las descargas de usuarios de los servicios comercial e industrial, el costo de la instalación y reposición será a cargo del usuario.
 
-*REFORMADO P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 143.
+
+*REFORMADO P.O. 20 DE OCTUBRE DE 2011*
 
 Es obligación del prestador de servicios públicos, la instalación de aparatos de micromedición; además, de dispositivos o mecanismos expulsores de aire de las tuberías de conducción de agua, para verificar la medición exacta del consumo de agua del servicio público para todos los usuarios.
 
@@ -2583,15 +2583,15 @@ Es obligación del prestador de servicios públicos, la instalación de aparatos
 
 Para realizar lo establecido en el párrafo anterior, las tomas deberán estar individualizadas para cada usuario, e instalarse en la entrada de los predios, establecimientos, viviendas, y en cada departamento; así como los medidores en lugares accesibles, junto a dicha entrada, con libre acceso al personal del prestador de los servicios públicos, en forma tal que se puedan llevar a cabo sin dificultad las lecturas de consumo, las pruebas de funcionamiento de los aparatos y, cuando sea necesario, el cambio de los medidores.
 
-*REFORMADO P.O. 31 DE MARZO DE 2022*
-
 ###### ARTÍCULO 144.
+
+*REFORMADO P.O. 31 DE MARZO DE 2022*
 
 Los aparatos medidores y su instalación, para la verificación del consumo de agua del servicio público, serán suministrados a los usuarios por el prestador de servicios a la firma del contrato. Quedando prohibido que los usuarios instalen de forma unilateral algún medidor, incluyendo los de descargas.
 
-*REFORMADO P.O. 31 DE MARZO DE 2022*
-
 ###### ARTÍCULO 145.
+
+*REFORMADO P.O. 31 DE MARZO DE 2022*
 
 Es obligación del prestador de servicios instalar medidores que cumpla con las disposiciones legal es y normas oficiales aplicables, con el que se cubrirán las necesidades de instalación y medición que se requieran en el domicilio del usuario.
 
@@ -2605,9 +2605,9 @@ En los casos en que con motivo de la instalación de la toma o las descargas se 
 
 Cuando el prestador de servicios no cumpla con la obligación establecida en este precepto en el plazo señalado, el ayuntamiento deberá hacer la reparación del pavimento, la guarnición o la banqueta, según sea el caso, con cargo al prestador de los servicios.
 
-*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 146 BIS.
+
+*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
 
 Las fugas que se presenten en la red pública de distribución de agua potable o en el tramo comprendido hasta el punto de conexión ubicado en el límite exterior del predio del usuario, serán responsabilidad de la o del prestador de los servicios.
 
@@ -2615,9 +2615,9 @@ Las fugas que se presenten en la red pública de distribución de agua potable o
 
 En tales casos, la o el prestador deberá realizar la localización y reparación correspondiente, incluyendo la mano de obra, materiales y equipos necesarios, así como la reposición y reparación de pavimentos, banquetas u otros bienes de infraestructura pública que resulten afectados con motivo de los trabajos realizados.
 
-*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 146 TER.
+
+*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
 
 Las fugas que se presenten en las instalaciones hidráulicas ubicadas al interior del predio serán responsabilidad de la o del propietario o de la o el poseedor del mismo, quien deberá realizar su reparación inmediata por conducto de la o del usuario o a través de quien legalmente corresponda.
 
@@ -2631,9 +2631,9 @@ Cualquier modificación que se pretenda hacer al inmueble o establecimiento, que
 
 En ningún caso el propietario o poseedor del predio o establecimiento podrá operar por sí mismo el cambio del sistema, instalación, supresión o conexión de los servicios públicos.
 
-*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTÍCULO 147 BIS.
+
+*ADICIONADO P.O. DEL 14 DE MAYO DE 2026*
 
 Procederá la suspensión de una toma de agua o de una descarga en los siguientes casos:
 
@@ -2645,9 +2645,9 @@ I. Cuando la o el titular del contrato solicite por escrito la cancelación defi
 
 II. Cuando se acredite fehacientemente que ha cesado la causa que dio origen a su instalación o autorización.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 148.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 Independientemente de los casos en que conforme a la ley proceda la suspensión o supresión de una toma de agua o de una descarga, la o el usuario podrá solicitar la suspensión o supresión respectiva, expresando las causas en que funde su solicitud, siempre y cuando no afecten intereses de terceros.
 
@@ -2655,9 +2655,9 @@ Independientemente de los casos en que conforme a la ley proceda la suspensión 
 
 La solicitud a que se refiere el artículo anterior, será resuelta por el prestador de los servicios en un término de diez días hábiles a partir de su presentación. De ser favorable el acuerdo, éste debe cumplirse dentro de los cinco días hábiles siguientes a la fecha de su notificación, corriendo por cuenta del solicitante todos los gastos inherentes a la suspensión o supresión.
 
-*REFORMADO P.O. 31 DE MARZO DE 2022*
-
 ###### ARTÍCULO 150.
+
+*REFORMADO P.O. 31 DE MARZO DE 2022*
 
 Las derivaciones de toma de agua o de descargas a alcantarillado, serán única y exclusivamente autorizadas por el prestador del servicio, sólo podrán ser ejecutadas por mismo conforme a las especificaciones y materiales suficientes para cubrir las necesidades de los usuarios, previamente cobrando las cuotas y tarifas que correspondan por la ejecución de dichos servicios.
 
@@ -2757,9 +2757,9 @@ En municipios que tengan registros mayores a cuarenta mil tomas, o donde se encu
 
 El prestador de los servicios no podrá emitir la carta de factibilidad si previamente el interesado no ha realizado el pago de las cuotas de conexión, o no ha celebrado el convenio precisado en el párrafo que antecede.
 
-*ADICIONADO P.O. 07 DE OCTUBRE DE 2014*
-
 ###### ARTÍCULO 159 BIS.
+
+*ADICIONADO P.O. 07 DE OCTUBRE DE 2014*
 
 En caso de que las solicitudes de factibilidad no excedan de nueve tomas por inmueble, el desarrollador deberá celebrar contrato de prestación de servicios ante el ayuntamiento u organismo operador, que equivale a la carta de factibilidad, para cuyo caso le aplicarán las cuotas y tarifas vigentes para la incorporación de nuevos fraccionamientos o desarrollos urbanos, debiendo cumplir con los requisitos que al efecto se le fijen por los ordenamientos correspondientes para la contratación.
 
@@ -2773,9 +2773,9 @@ Procederá la cancelación de la factibilidad, en caso de incumplimiento a los c
 
 El prestador de servicios no podrá autorizar la conexión a las redes de agua potable y de drenaje sanitario y pluvial de los nuevos centros de población, cuando existan adeudos pendientes por concepto de cuotas de conexión.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 162.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 Los fraccionadores o urbanizadores deberán construir por su cuenta, las instalaciones y conexiones de agua potable y alcantarillado necesarias, de conformidad con el proyecto autorizado por la autoridad competente, contemplando medidas de uso eficiente del servicio mediante la utilización de aparatos ahorradores en los términos y características que señale la o el prestador de servicios, así como instalar las tomas domiciliarias a cada predio, incluyendo el medidor correspondiente.
 
@@ -2817,9 +2817,9 @@ d) Los establecimientos dedicados al lavado de autos.
 
 e) Las instituciones públicas o privadas; y negociaciones que se dediquen al servicio de lavandería, o que presten de manera adicional este servicio a sus usuarios o clientes.
 
-*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 17 DE JULIO DE 2025*
-
 ###### ARTÍCULO 163 BIS.
+
+*ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 17 DE JULIO DE 2025*
 
 Los prestadores de servicios incorporarán sistemas de recirculación y ecotecnias para el ahorro y reúso del agua, mismos que deberán ser eficientes, seguros y compatibles con la infraestructura hidráulica existente, y vayan de acuerdo con las especificaciones de la normativa Federal y Estatal aplicable; para tal efecto, la Comisión Estatal del Agua emitirá lineamientos para facilitar su implementación. Los prestadores de servicios podrán fijar criterios con base en los lineamientos referidos en el párrafo anterior de este artículo, para la ejecución más efectiva de los sistemas aludidos.
 
@@ -2939,11 +2939,11 @@ III. Cuotas fijas; se aplicarán de manera extraordinaria y exclusivamente en lo
 
 El prestador de los servicios podrá determinar una estructura tarifaria, que tome en cuenta el tipo y nivel socioeconómico o la capacidad de pago de los diferentes estratos de usuarios. De tal forma que permita establecer criterios de equidad en el costo de dichos servicios. La estructura tarifaria deberá diseñarse de manera que de su aplicación resulten los mismos ingresos, que si se aplicaran las tarifas medias.
 
+###### ARTÍCULO 171 BIS.
+
 *ADICIONADO P.O. 14 DE AGOSTO DE 2014*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
-
-###### ARTÍCULO 171 BIS.
 
 Los ayuntamientos y los organismos operadores establecerán anualmente estímulos fiscales en beneficio: de las personas con discapacidad; de las personas adultas mayores; y de las mujeres que siendo madres solteras asuman en su totalidad el sustento económico de su hogar, así como el de sus hijas e hijos menores de edad, y que se encuentren en estado de desventaja social conforme a las disposiciones de la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí; estímulos de los que disfrutarán, según corresponda, y hasta por el cincuenta por ciento de los derechos causados.
 
@@ -2993,9 +2993,9 @@ El Congreso del Estado podrá requerir a la Comisión, cuando lo considere neces
 
 No podrán existir exenciones, ni condonaciones respecto de las cuotas y tarifas para el servicio público urbano, y su pago es independiente del cumplimiento a lo dispuesto en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y demás ordenamientos aplicables.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 178.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 Los adeudos a cargo de las o los usuarios y en favor de los municipios, organismos operadores municipales, intermunicipales o, en su defecto, de la Comisión, derivados del cobro de cuotas y tarifas por la prestación de los servicios públicos, tendrán el carácter de créditos fiscales, en los términos y para los efectos que se precisan en el Código Fiscal del Estado.
 
@@ -3005,9 +3005,9 @@ Los prestadores de los servicios a excepción de los concesionarios, exigirán e
 
 Los prestadores de los servicios públicos a que se refiere el párrafo anterior, podrán autorizar el pago diferido o en parcialidades de los créditos fiscales a cargo de los usuarios, en los términos que al efecto establece el propio Código Fiscal del Estado, siempre y cuando el plazo no exceda de doce meses.
 
-*REFORMADO P.O. 30 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 180.
+
+*REFORMADO P.O. 30 DE JUNIO DE 2015*
 
 Con independencia de lo dispuesto en el artículo anterior, la falta de pago en dos ocasiones consecutivas o acumuladas, faculta al prestador de los servicios para suspender los servicios públicos hasta que regularice su pago siempre y cuando se acredite la notificación que haya otorgado al usuario el término de tres días para realizar el pago; empero, cuando el servicio sea para uso doméstico, únicamente se podrá restringir el suministro a la cantidad necesaria para satisfacer los requerimientos básicos de consumo humano, respetando en todo momento los parámetros constitucionales e internacionales.
 
@@ -3025,9 +3025,9 @@ No se aplicará la suspensión del servicio en los domicilios donde habiten lact
 
 *DEROGADO P.O. 07 DE MAYO DE 2016*
 
-*ADICIONADO P.O. 07 DE MAYO DE 2016*
-
 ###### ARTÍCULO 180. BIS.
+
+*ADICIONADO P.O. 07 DE MAYO DE 2016*
 
 Queda prohibido al prestador de los servicios suspender o limitar el servicio público de drenaje, agua potable o alcantarillado, de manera temporal o definitiva, por falta de pago en las escuelas públicas de educación básica obligatoria.
 
@@ -3049,13 +3049,13 @@ En los lugares en donde no haya medidores o mientras éstos no se instalen, los 
 
 Cuando no sea posible medir el consumo debido a la destrucción total o parcial del medidor respectivo, el prestador de los servicios podrá optar por determinar los cargos en función de los consumos anteriores en los términos del artículo 228 de esta Ley, independientemente de los cargos a cubrir por la reposición del medidor.
 
+###### ARTÍCULO 183.
+
 *REFORMADA P.O. 30 DE DICIEMBRE DE 2010*
 
 *REFORMADO P.O. 20 DE SEPTIEMBRE DE 2012*
 
 *REFORMADO P.O. 31 DE MARZO DE 2022*
-
-###### ARTÍCULO 183.
 
 Toda persona usuaria está obligada al pago mensual o bimestral de los servicios públicos de agua potable, alcantarillado y saneamiento, con base en las cuotas o tarifas fijadas en los términos de la presente Ley, según lo determine el prestador del servicio.
 
@@ -3129,9 +3129,9 @@ XI. Constituir personas morales a las que se pudiera otorgar en concesión, o co
 
 XII. Participar, a través de los consejos consultivos, en la planeación, programación, administración, operación, supervisión o vigilancia del prestador de los servicios, en los términos de la presente Ley.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 189.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 En épocas de escasez de agua, comprobada o previsible, derivada de caso fortuito, fuerza mayor o condiciones extraordinarias que afecten la disponibilidad del recurso, la o el prestador de los servicios podrá implementar medidas temporales de restricción en las zonas resulten afectadas y durante el tiempo estrictamente necesario, previo aviso oportuno a las o los usuarios, a través de los medios de comunicación disponibles.
 
@@ -3161,15 +3161,15 @@ V. Procurar un entorno educativo que difunda los beneficios del uso eficiente y 
 
 Los centros o instituciones educativas de competencia del Estado, así como las asociaciones o instituciones legalmente constituidas, en coordinación con las autoridades en materia de agua, establecerán mecanismos orientados a fomentar una cultura de manejo integral del agua, que considere a los recursos hídricos como finitos, vulnerables e indispensables.
 
-*ADICIONADO P.O. 04 DE NOVIEMBRE DE 2010*
-
 ###### ARTICULO 190 BIS.
+
+*ADICIONADO P.O. 04 DE NOVIEMBRE DE 2010*
 
 Para efectos de esta Ley se entiende por Cultura del Agua, al conjunto de creencias, conductas y estrategias comunitarias para el uso del agua, que sean reflejadas mediante políticas públicas, conforme a las condiciones socio-demográficas de las diferentes regiones del Estado, destinadas al uso y aprovechamiento racional y sostenible, realizadas por las autoridades competentes de aplicar este Ordenamiento.
 
-*REFORMADO P.O. 20 DE OCTUBRE DE 2011*
-
 ###### ARTICULO 191.
+
+*REFORMADO P.O. 20 DE OCTUBRE DE 2011*
 
 Los organismos operadores descentralizados, anualmente formularán y ejecutarán el Programa Operativo Anual, el cual deberá de ser aprobado por el ayuntamiento correspondiente, evaluado y vigilado por el Contralor Interno y deberá comprender:
 
@@ -3269,9 +3269,9 @@ Los inspectores deberán acreditar su personalidad y exhibir la orden escrita qu
 
 El proceso de inspección y verificación de aguas sujetas a las disposiciones del Estado, se realizará en los términos que señale el reglamento de esta Ley.
 
-*REFORMADO P.O. 01 DE JULIO DE 2022*
-
 ###### ARTÍCULO 205.
+
+*REFORMADO P.O. 01 DE JULIO DE 2022*
 
 Los resultados de la inspección y verificación de las descargas de aguas residuales, producirán todos los efectos legales y podrán servir de base para que la Comisión y las demás dependencias y entidades estatales competentes, apliquen las sanciones previstas en esta Ley. El proceso que se instaure para la supervisión, vigilancia y fiscalización de las disposiciones contenidas en este Capítulo, se realizará en los términos que prevean los reglamentos de esta Ley y demás disposiciones contenidas en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
@@ -3497,9 +3497,9 @@ Con el dictamen emitido por quien realice la visita correspondiente, se reparar�
 
 El propietario o poseedor del predio pagará los gastos que origine la reparación o sustitución.
 
-*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
-
 ###### ARTICULO 225.
+
+*REFORMADO P.O. DEL 14 DE MAYO DE 2026*
 
 Cuando no se pueda determinar el volumen de agua potable consumida como consecuencia de la descompostura del medido, por causas no imputables a la o el usuario o debido a la destrucción total o parcial del medidor la cuota o tarifa de agua se pagará conforme al artículo 228 de esta Ley.
 
@@ -3719,9 +3719,9 @@ Transcurrido dicho plazo, la autoridad competente dictará la resolución que co
 
 #### CAPITULO V · De los Recursos Administrativos
 
-*REFORMADO P.O. 25 DE FEBRERO DE 2022*
-
 ###### ARTÍCULO 241.
+
+*REFORMADO P.O. 25 DE FEBRERO DE 2022*
 
 Contra los actos y resoluciones dictados por los ayuntamientos, los organismos operadores descentralizados, los concesionarios y, en su caso, la Comisión, procederán los medios de defensa previstos en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 

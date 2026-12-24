@@ -270,9 +270,9 @@ Los Titulares de las Dependencias a que se refiere esta Ley, no podrán desempe�
 
 Los Titulares de las Dependencias del Poder Ejecutivo estarán obligados a coordinar entre sí sus actividades y proporcionarse los informes, datos y la cooperación técnica que requieran en el desempeño de sus atribuciones. Así mismo, estarán obligados a atender las instrucciones de la persona titular del Poder Ejecutivo del Estado en materia de coordinación gubernamental.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2023*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2023*
 
 Al tomar posesión del cargo, las personas titulares de las Dependencias mencionadas en esta Ley realizarán un inventario sobre los bienes que se encuentren en ellas, debiendo registrarlo ante la Secretaría de Finanzas, y la Secretaría de Administración, según corresponda, quienes se encargarán de verificar su exactitud.
 
@@ -1570,9 +1570,9 @@ X. Coordinar, supervisar, evaluar el Centro de Contacto Digital y los Centros Es
 
 XI. Ejercer las atribuciones y facultades que le señalen las demás leyes, reglamentos y ordenamientos de carácter general, así como las derivadas de convenios, contratos o cualquier otro tipo de acuerdo, sin perjuicio de las atribuciones de otras dependencias.
 
-*DEROGADA, P.O. 15 DE DICIEMBRE DE 2025*
-
 ##### Sección Décimo Sexta · (derogada)
+
+*DEROGADA, P.O. 15 DE DICIEMBRE DE 2025*
 
 ##### Sección Décimo Séptima · Coordinación General Ejecutiva de Gabinete
 

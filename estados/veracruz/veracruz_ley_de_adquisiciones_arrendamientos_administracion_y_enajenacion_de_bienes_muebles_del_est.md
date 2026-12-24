@@ -19,9 +19,9 @@ congress_last_reform: '2025-02-04'
 
 #### CAPÍTULO ÚNICO · Disposiciones generales
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 1º.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 La presente Ley es de orden público y tiene por objeto reglamentar la aplicación de los artículos 134 de la Constitución Política de los Estados Unidos Mexicanos y 72 párrafo cuarto de la Constitución Política del Estado de Veracruz en materia a lo relativo a la planeación, programación, adquisición, almacenaje, enajenación, baja y control de bienes muebles, así como la contratación de arrendamientos y servicios relacionados con aquéllos que, para desarrollar sus atribuciones, requieran:
 
@@ -129,9 +129,9 @@ XVIII. Unidad Administrativa: El área administrativa responsable de establecer,
 
 XIX. UMA: A la Unidad de Medida y Actualización que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las Entidades Federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 3°.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Para los efectos de esta Ley, se entenderá por adquisiciones, almacenaje, arrendamientos, servicios y enajenaciones de los Entes públicos, lo siguiente:
 
@@ -151,9 +151,9 @@ IV. Enajenaciones: Las que se realicen respecto de activos de su propiedad; y
 
 V. Servicios: Los que se presten sobre bienes directamente de su propiedad o arrendados, referidos a la instalación, conservación, mantenimiento y reparación, así como al procesamiento de datos, maquila y otros análogos a los enunciados.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 4°.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Cada Ente Público integrará un comité con sus representantes y con los de la iniciativa privada, el cual tendrá las atribuciones siguientes:
 
@@ -171,9 +171,9 @@ VI. Elaborar y aprobar el manual que rija su integración y funcionamiento.
 
 En el caso de los ayuntamientos, las atribuciones conferidas al comité serán ejercidas por sus respectivos cabildos.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 5°.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán establecer subcomités, en los que intervendrán sus áreas administrativas y sus Órganos Internos de Control, se integrarán en número impar y en ellos podrán participar los sectores representativos de la industria y del comercio del Estado, así como de los municipios.
 
@@ -207,15 +207,15 @@ VIII bis. Determinar los montos para la invitación a cuando menos tres proveedo
 
 IX. Las demás que les confieran éste y otros ordenamientos.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 7°.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán establecer comisiones de licitación, que se encargarán de los procedimientos de contratación.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 8°.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos no financiarán a los proveedores.
 
@@ -231,17 +231,17 @@ El objeto y monto de las contrataciones se apegarán a lo previsto en el presupu
 
 En los contratos se pactará preferentemente la condición de precio fijo; tratándose de bienes o servicios a precios oficiales, o sujetos a variaciones del tipo de cambio, se reconocerán los incrementos o decrementos autorizados.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos, a través de sus unidades administrativas, podrán realizar compras consolidadas.
 
 Cada Ente Público llevará un registro de los servidores públicos que participen en las contrataciones públicas para su integración a la Plataforma Digital Nacional.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 12.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 En lo no previsto en esta Ley, se aplicará supletoriamente el Código Civil y del Código de Procedimientos Administrativos, ambos para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -249,9 +249,9 @@ En lo no previsto en esta Ley, se aplicará supletoriamente el Código Civil y d
 
 #### CAPÍTULO ÚNICO · Planeación, Programación y Presupuestación
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 13.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos planearán las contrataciones que pretendan efectuar, tomando en consideración lo siguiente:
 
@@ -263,9 +263,9 @@ III. Las directrices que se establezcan para la presupuestación del gasto públ
 
 IV. Las demás disposiciones que regulen la ejecución de las actividades y la celebración de las operaciones previstas en esta Ley.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 14.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Las distintas áreas que integran los Entes Públicos elaborarán sus programas anuales de adquisiciones, arrendamientos y servicios, según sea el caso, los que serán consolidados para su publicación.
 
@@ -289,21 +289,21 @@ VI. Los requerimientos de conservación, mantenimiento preventivo y restauració
 
 VII. Las demás previsiones que deban tomarse en cuenta, según la naturaleza y características de las adquisiciones, arrendamientos o servicios.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 A fin de obtener las mejores condiciones en cuanto a precio, calidad y oportunidad y de apoyar en condiciones de competencia a las áreas prioritarias del desarrollo en el Estado, los programas anuales referidos en el artículo anterior, servirán de base a la Unidad Administrativa en cada Ente Público para planear, programar y licitar públicamente las compras y la contratación de servicios en forma consolidada.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 17.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Cada Ente Público, a más tardar en la primera quincena de marzo de cada año, publicará la relación de requerimientos, derivados del programa anual de adquisiciones consolidado, de bienes muebles y servicios de sus distintas áreas, con la estimación de cantidades o volúmenes y los períodos aproximados de compra o contratación. La publicación a que se refiere el párrafo anterior, no implicará obligación alguna de contratación y podrá ser adicionada, modificada, suspendida o cancelada, sin responsabilidad alguna para el Ente Público.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 18.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos que requieran contratar o realizar estudios o proyectos, primero verificarán si en sus archivos o en los de las dependencias o entidades afines, existen estudios o proyectos sobre la materia. De contar con éstos, luego de comprobarse que el estudio o proyecto localizado satisface los requerimientos, no procederá otra contratación.
 
@@ -321,13 +321,13 @@ Ninguna convocatoria será publicada, si antes no se verifica la suficiencia de 
 
 ### TÍTULO TERCERO
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO PRIMERO · Padrón de Proveedores
 
-*REFORMADO PRIMER PARRAFO, G.O. 25 DE NOVIEMBRE DE 2003) (F. DE E., G.O. 8 DE DICIEMBRE DE 2003*
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 22.
+
+*REFORMADO PRIMER PARRAFO, G.O. 25 DE NOVIEMBRE DE 2003) (F. DE E., G.O. 8 DE DICIEMBRE DE 2003*
 
 Para que una persona física o moral sea registrada en el padrón de proveedores deberá cumplir y entregar los documentos siguientes:
 
@@ -375,19 +375,19 @@ e) La demás información que la unidad administrativa determine mediante dispos
 
 Cumplidos que sean los requisitos del artículo anterior, se otorgará el registro al proveedor en el padrón respectivo, asignándole el número correspondiente. La referencia de dicho numeral tendrá por satisfechos los requisitos señalados a los proveedores en la convocatoria, excepto aquellos en que se exijan características específicas. El registro y su renovación anual serán gratuitos.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 24.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 El Ente Público, de manera fundada, motivada, respetando el derecho de audiencia y de conformidad con el Título Quinto de esta Ley, podrá cancelar los registros. Dicha cancelación se notificará a los demás Entes Públicos.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO SEGUNDO · DE LOS SERVIDORES PÚBLICOS
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 25.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los servidores públicos que participen en las contrataciones gubernamentales deberán:
 
@@ -401,15 +401,15 @@ IV. Verificar que las manifestaciones señaladas en la fracción anterior conste
 
 V. En caso de que el contratista sea persona moral, dichas manifestaciones deberán presentarse respecto a los socios o accionistas que ejerzan control sobre la sociedad.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los servidores públicos de cada uno de los Entes Públicos que en el ejercicio de sus funciones tengan conocimiento de infracciones a la presente Ley o a las disposiciones que de ella deriven, deberán comunicarlo a las autoridades que resulten competentes.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25 Ter.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los servidores públicos de cada uno de los Entes Públicos deberán abstenerse de:
 
@@ -435,9 +435,9 @@ X. Exigir cualquier tipo de prestación que violente los principios de legalidad
 
 XI. Recibir productos o servicios, diferentes, de menor calidad o en menor cantidad de los señalados en los pedidos o contratos.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 25 Quater.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La contravención a lo dispuesto en el artículo anterior será sancionada en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Veracruz de Ignacio de la Llave, con independencia de aquellas responsabilidades de orden civil o penal a que haya lugar.
 
@@ -445,9 +445,9 @@ La contravención a lo dispuesto en el artículo anterior será sancionada en t�
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 26.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos, bajo su estricta responsabilidad, efectuarán sus contrataciones conforme a alguno de los procedimientos siguientes:
 
@@ -459,9 +459,9 @@ II. Invitación a cuando menos tres proveedores; y
 
 III. Adjudicación directa
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 Las dependencias, organismos y entidades señaladas en el artículo 1 de esta Ley se sujetarán, en los procedimientos de contratación, a los montos y modalidades que establezcan sus subcomités.
 
@@ -469,9 +469,9 @@ A más tardar en el mes de marzo de cada ejercicio fiscal las dependencias, orga
 
 Los montos que establezcan los subcomités se considerarán sin tomar en cuenta los impuestos que causen las contrataciones.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 28.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán celebrar contratos abiertos respecto de bienes o servicios recurrentes, debiendo establecer, de acuerdo a su presupuesto, los mínimos y máximos a contratar, determinando la fecha de pago, que no podrá exceder de treinta días naturales siguientes a su entrega.
 
@@ -489,9 +489,9 @@ II. Nacionales: en las que participan únicamente personas físicas o morales de
 
 III. Internacionales: cuando en ellas participan personas físicas o morales de cualquier nacionalidad y los bienes que se pretenden adquirir sean de origen nacional o extranjero.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 En las licitaciones públicas, en aquellos casos que determine el Órgano Interno de Control del ente público, atendiendo al impacto que la contratación tenga en sus programas sustantivos, participarán testigos sociales.
 
@@ -507,9 +507,9 @@ En caso de que el testigo social detecte irregularidades en los procedimientos d
 
 Se podrá exceptuar la participación de los testigos sociales en aquéllos casos en que los procedimientos de contrataciones contengan información clasificada como reservada que pongan en riesgo la seguridad pública, en los términos de las disposiciones legales aplicables.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 30.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Sólo se efectuarán licitaciones de carácter internacional, cuando resulte obligatorio conforme a lo establecido en los Tratados Internacionales o que, previa investigación de mercado realizada por el Ente Público, se declare que no existe oferta en cantidad y calidad aceptables de proveedores nacionales; o cuando el precio sea menor, en igual o superior condición de calidad de los bienes.
 
@@ -553,9 +553,9 @@ V. Notificación del fallo: en un plazo de hasta cinco días hábiles a partir d
 
 #### CAPÍTULO III · Convocatorias y Bases
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 36.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Las unidades administrativas publicarán la convocatoria en la Gaceta Oficial del Estado y en uno de los diarios de mayor circulación estatal, así como en los medios electrónicos que tengan establecidos los Entes Públicos.
 
@@ -589,9 +589,9 @@ IX. Porcentajes de anticipos que en su caso se vayan a otorgar; y
 
 X. Los demás datos que sean necesarios a criterio de la convocante.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 38.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Si conforme a las características especiales de la licitación no existen en el país los bienes o servicios a contratar y el Ente Público tiene conocimiento que existen en el extranjero proveedores específicos, se les invitará a participar en la misma enviándoles copia de la convocatoria a través de sus representaciones diplomáticas acreditadas en el país o por cualquier otro medio.
 
@@ -653,9 +653,9 @@ Cualquier modificación a las bases de la licitación, derivada de la junta de a
 
 #### CAPÍTULO IV · Presentación y Apertura de las Proposiciones
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 41.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los proveedores que cumplan con lo establecido en la convocatoria y las bases de licitación podrán presentar al Ente Público sus proposiciones técnicas y económicas.
 
@@ -665,9 +665,9 @@ Las proposiciones se presentarán por escrito en papel membretado del licitante,
 
 La proposición técnica contendrá los documentos solicitados en las bases, así como copia de la identificación oficial del representante legal de la persona moral o persona física participante, y carta en que declare conocer las disposiciones de esta Ley.
 
-*REFORMADO, PRIMER PARRAFO, G.O. 25 DE NOVIEMBRE DE 2003*
-
 ###### Artículo 43.
+
+*REFORMADO, PRIMER PARRAFO, G.O. 25 DE NOVIEMBRE DE 2003*
 
 La presentación y apertura de las proposiciones se efectuará en un solo evento de la forma siguiente:
 
@@ -687,15 +687,15 @@ VI. Se procederá al cierre del acta, que firmarán los intervenientes, junto co
 
 VII. Terminado el procedimiento anterior, se turnará el expediente al área que corresponda, para la emisión del dictamen técnico respectivo; emitido éste, la comisión de licitación o mesa de trabajo procederá a formular el dictamen técnico económico.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 44.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 El Ente Público notificará el fallo a los licitantes, por escrito y con acuse de recibo, a través de correo certificado o cualquier medio electrónico, en los términos del Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, PRIMER PÁRRAFO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 45.
+
+*REFORMADO, PRIMER PÁRRAFO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos no podrán recibir propuestas o celebrar contratación alguna, con las personas físicas o morales que se mencionan:
 
@@ -737,23 +737,23 @@ XII. Las que por sí o a través de empresas del mismo grupo, elaboren dictámen
 
 XIII. Las demás que por cualquier causa se encuentren impedidas por disposición de la ley.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 45 Bis.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Las dependencias y entidades podrán utilizar el abastecimiento simultáneo a efecto de distribuir entre dos o más proveedores las partidas de bienes o servicios, cuando así lo hayan establecido en la convocatoria a la licitación, siempre que con ello no restrinjan la libre participación.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 46.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Queda prohibido a los licitantes concertar posturas. Los Órganos Internos de Control de los Entes Públicos vigilarán el cumplimiento de las disposiciones de la Ley Federal de Competencia Económica y pondrán en conocimiento de la Comisión Federal de Competencia toda posible irregularidad; vigilarán, asimismo, la Ley Federal de Metrología y Normalización, específicamente en lo relativo a normas oficiales mexicanas o normas mexicanas.
 
 #### CAPÍTULO V · Declaración de Desierto, Fallo y Excepciones a la Licitación Pública
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 47.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 El Ente Público, a través de la Unidad Administrativa, podrá declarar desierto el procedimiento de contratación, cuando:
 
@@ -773,9 +773,9 @@ VI. Se presente caso fortuito o fuerza mayor.
 
 El fallo beneficiará al licitante que cumpla con los requisitos de la convocatoria y las bases respectivas, y que además haya presentado las mejores condiciones en cuanto a precio, calidad y tiempo de entrega.
 
-*REFORMADO, G.O. 12 DE AGOSTO DE 2005*
-
 ###### Artículo 49.
+
+*REFORMADO, G.O. 12 DE AGOSTO DE 2005*
 
 Los proveedores con residencia y domicilio fiscal en el Estado y en el Municipios de que se trate, tendrán preferencia para ser adjudicatarios, y se les permitirá un precio hasta 5% mayor que las cotizaciones foráneas.
 
@@ -803,15 +803,15 @@ Si la segunda convocatoria se declara desierta, se procederá a la adjudicación
 
 En caso de que una licitación sea declarada parcialmente desierta, respecto a una o varias partidas no adjudicadas, se estará a los montos establecidos en esta Ley.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 54.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 Cuando por razones de seguridad de los Entes Públicos no sea conveniente proceder a una licitación pública, se podrá optar por la invitación a cuando menos tres proveedores o incluso por la adjudicación directa, siempre y cuando lo solicite la Unidad Administrativa de manera fundada y razonada al Subcomité y éste lo autorice.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 55.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán celebrar contrataciones, a través de adjudicación directa, previa autorización del Subcomité y sin necesidad de efectuar el procedimiento establecido en el artículo 35 de esta Ley, siempre que el área usuaria emita un dictamen de procedencia, que funde y motive esta determinación, cuando:
 
@@ -849,47 +849,47 @@ XIV. Los Entes Públicos se adhieran a un proceso de licitación celebrado por o
 
 #### CAPÍTULO VI · Licitación Simplificada y Adjudicación Directa
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 56.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 Para proceder a una invitación a cuando menos tres proveedores, el Ente Público invitará a sus proveedores registrados, a quienes les hará llegar la información a que se refiere el artículo siguiente.
 
 Los proveedores con residencia y domicilio fiscal en el Estado y en el municipio de que se trate, que se encuentren registrados en el padrón correspondiente de los entes públicos, tendrán preferencia para ser adjudicatarios, y se les permitirá un precio hasta 5% mayor que el de las cotizaciones foráneas.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 57.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 La invitación que por escrito haga llegar el Ente Público a los proveedores contendrá las bases que especificarán, como mínimo, los datos de la convocante, la cantidad, descripción de los bienes o servicios requeridos mediante un anexo técnico, de ser necesario, plazo, lugar de entrega, condiciones de pago, sanción en caso de no sostener su proposición, el pedido o contrato, lugar, fecha y hora para el acto de recepción y apertura de proposiciones, fecha para la emisión del fallo que estará sustentado en un dictamen técnico económico que al efecto emita la comisión de licitación.
 
 El fallo de la invitación a cuando menos tres participantes, si no es posible emitirlo en el acto de recepción y apertura de proposiciones, deberá notificarse por escrito en un plazo máximo de tres días hábiles.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 58.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 La invitación a cuando menos tres proveedores se realizará en una sola etapa, de conformidad con el procedimiento señalado en el artículo 43 de esta Ley con o sin la presencia de los participantes, pero invariablemente se contará con la participación del Órgano Interno de Control. Sólo se admitirá una proposición por participante. En caso de que se presentara sólo una de ellas, la unidad procederá a realizar una investigación de mercado para determinar la conveniencia de adjudicar el contrato al licitante único. Si se declara desierta la invitación a cuando menos tres proveedores, el Ente Público podrá adjudicarlo directamente.
 
 En caso de que se presentara sólo una de ellas, la unidad procederá a realizar una investigación de mercado para determinar la conveniencia de adjudicar el contrato al participante único. Si se declara desierta la invitación a cuando menos tres proveedores, el Ente Público podrá adjudicarlo directamente.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 59.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 Las adjudicaciones directas sólo se realizarán con los proveedores previamente registrados en el padrón de los entes públicos. Los que tengan residencia y domicilio fiscal en el Estado y en el municipio de que se trate tendrán preferencia para ser adjudicatarios. En casos justificados, se podrán celebrar contratos con proveedores primarios o fabricantes que otorguen las mejores condiciones al Estado.
 
 #### CAPÍTULO VII · Formalización del Contrato
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
-
 ###### Artículo 60.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2025*
 
 Artículo 60. Las adjudicaciones directas derivadas de los supuestos del artículo 55 de la presente Ley y las invitaciones a cuando menos tres proveedores, estarán a lo dispuesto al presupuesto de egresos y se formalizarán mediante contrato.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 61.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los contratos que celebren los Entes Públicos contendrán:
 
@@ -927,9 +927,9 @@ XIV. Causas de rescisión; y
 
 XV. Su fundamentación legal.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 62.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos pactarán pena convencional a cargo del proveedor por atraso en la entrega de los bienes o de la prestación del servicio, la que no excederá del monto de la fianza del cumplimiento del contrato y que será cuantificada en relación a los bienes o servicios no entregados o prestados de manera oportuna.
 
@@ -951,9 +951,9 @@ II. Para el cumplimiento de los contratos, cuando menos el diez por ciento sobre
 
 En las operaciones financiadas con cargo total o parcial a recursos estatales que se efectúen al amparo de esta Ley, las garantías se constituirán a favor del Gobierno del Estado de Veracruz de Ignacio de la Llave; las operaciones que los Ayuntamientos efectúen con cargo exclusivo a los recursos que manejen como propios, deberán constituirse a favor de la Tesorería Municipal correspondiente.
 
-*REFORMNADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 65.
+
+*REFORMNADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán pactar con sus proveedores la ampliación de los contratos mediante el adendum correspondiente, siempre y cuando no represente más del veinte por ciento del monto total de la partida presupuestal que se amplié y que el proveedor sostenga en la ampliación el precio pactado originalmente.
 
@@ -981,9 +981,9 @@ Las contrataciones realizadas fuera de los procedimientos aquí previstos, será
 
 También incurrirá en responsabilidad, quien autorice o efectúe operaciones parciales con el fin de no celebrar una licitación pública.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 68.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los subcomités no autorizarán condiciones desfavorables para el patrimonio del Ente Público, tal como autorizar modificaciones a los precios, anticipos o pagos predeterminados.
 
@@ -991,15 +991,15 @@ Los subcomités no autorizarán condiciones desfavorables para el patrimonio del
 
 Las infracciones cometidas por los servidores públicos que intervengan en los procedimientos previstos en la presente Ley, serán sancionadas por la autoridad competente y de conformidad con el procedimiento legalmente establecido.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 70.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Incurrirá en responsabilidad el servidor público que no comunique a su superior jerárquico las infracciones a la presente Ley, de las cuales tenga conocimiento, y podrá ser sancionado de conformidad con la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Veracruz de Ignacio de la Llave.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 71.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Serán sancionados conforme a lo dispuesto por la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado de Veracruz de Ignacio de la Llave, los licitantes o proveedores que infrinjan la presente Ley.
 
@@ -1039,9 +1039,9 @@ I. Multa de cien a mil UMAS; y
 
 II. Prohibición para participar en los procesos de licitación durante dos años.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 74.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Al proveedor que, en forma reiterada, infrinja las disposiciones de esta Ley, se le cancelará su registro de manera definitiva en el padrón de proveedores, haciéndolo del conocimiento de los demás Entes Públicos y debiéndose incorporar dicha información a la Plataforma Digital Nacional en el sistema correspondiente.
 
@@ -1049,9 +1049,9 @@ Al proveedor que, en forma reiterada, infrinja las disposiciones de esta Ley, se
 
 Las sanciones de prohibición general o cancelación definitiva serán sin perjuicio de las económicas que procedan.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Para fijar las sanciones a los proveedores o licitantes, el Ente Público, por conducto de su Órgano Interno de Control, aplicará el siguiente procedimiento:
 
@@ -1073,9 +1073,9 @@ V. Hecho lo anterior, el órgano de control interno pronunciará la resolución 
 
 Para aplicar las sanciones, el órgano de control interno evaluará los antecedentes documentales del proveedor, considerando la gravedad de la infracción, los precedentes en la materia y las demás circunstancias que en el caso concurran.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 78.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 De no ser cubiertas, en el término de cinco días hábiles siguientes a su requerimiento, las sanciones económicas impuestas, así como los reintegros de anticipos o pagos hechos a los proveedores, una vez fijados en cantidad líquida, se constituirán en créditos fiscales a favor del Ente Público agraviado.
 
@@ -1083,9 +1083,9 @@ De no ser cubiertas, en el término de cinco días hábiles siguientes a su requ
 
 #### CAPÍTULO I · Rescisión Administrativa de los Contratos
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 79.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Para que el Ente Público ejerza la rescisión administrativa, deberá agotar previamente el siguiente procedimiento:
 
@@ -1099,9 +1099,9 @@ III. El Ente Público, a través de su unidad jurídica o su equivalente, una ve
 
 IV. La resolución se notificará por escrito al proveedor dentro de los tres días hábiles siguientes, por cualquier medio que permita dejar constancia de la misma.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 80.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 En tratándose de incumplimiento del contrato, el Ente Público podrá optar por demandar su cumplimiento o la rescisión y el resarcimiento de daños y perjuicios.
 
@@ -1115,9 +1115,9 @@ Cuando proceda la rescisión, se harán efectivas las garantías o fianzas otorg
 
 Los actos o resoluciones definitivos dictados dentro del procedimiento de contratación podrán ser impugnados por el proveedor agraviado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 83.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 El recurso de revocación se sustanciará conforme a lo establecido en el Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave, con las modificaciones siguientes:
 
@@ -1131,9 +1131,9 @@ IV. Se admitirán toda clase de pruebas, excepto la confesional y aquellas que a
 
 V. El órgano de control interno resolverá en un término de cinco días hábiles siguientes a la fecha de interposición del recurso.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 84.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La resolución del recurso de revocación podrá ser impugnada ante el Tribunal Estatal de Justicia Administrativa.
 
@@ -1141,17 +1141,17 @@ La resolución del recurso de revocación podrá ser impugnada ante el Tribunal 
 
 #### CAPÍTULO ÚNICO · Almacenes y Control de Inventarios
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 85.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los bienes muebles que se adquieran y que por su naturaleza y costo deban constituir el activo fijo del Ente Público, serán objeto de registro en inventario y contabilidad.
 
 Los Entes Públicos determinarán los bienes muebles que deban ser asegurados.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 86.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos expedirán manuales de procedimientos para el control de sus bienes muebles y manejo de almacenes y, a efecto de mantener actualizados los inventarios y resguardos, los revisarán físicamente, cuando menos cada seis meses.
 
@@ -1181,9 +1181,9 @@ II. El resguardo, que tiene por objeto controlar la asignación de los bienes mu
 
 III. El registro total para los bienes de consumo.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 89.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La clasificación de los bienes muebles se hará en el catálogo correspondiente que establezca el Ente Público.
 
@@ -1193,9 +1193,9 @@ Ningún bien mueble se entregará a servidor público alguno, previo paso por el
 
 Los bienes muebles adquiridos o producidos para su comercialización, así como aquellos que sean sometidos a procesos productivos, estarán sujetos a registro de entrada y salida en almacén y a verificación física, con la periodicidad que permita su mejor control.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 91.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Si los bienes carecen de la documentación que acrediten su legítima propiedad, el titular de la Unidad Administrativa, cuando proceda, tramitará su reposición en los términos establecidos por las disposiciones legales aplicables, o elaborará el acta administrativa correspondiente a fin de hacer constar que pertenecen al Ente Público y que figuran en sus inventarios.
 
@@ -1225,9 +1225,9 @@ Los servidores públicos que tengan bienes muebles bajo su custodia, resguardo o
 
 #### CAPÍTULO ÚNICO · Procedimiento de Enajenación y Baja de Bienes Muebles
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 94.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos dispondrán de sus bienes muebles inventariados; cuando proceda su enajenación se contará previamente con la autorización del Congreso del Estado o de la Diputación Permanente en los términos de la legislación aplicable.
 
@@ -1235,9 +1235,9 @@ Los Entes Públicos dispondrán de sus bienes muebles inventariados; cuando proc
 
 Los bienes muebles de las instituciones que se encuentren inventariados podrán darse de baja mediante aprobación del subcomité y previo dictamen técnico sobre el estado material de los mismos.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 96.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 La enajenación onerosa de bienes muebles cuyo valor exceda el equivalente de quinientas UMAS, se hará mediante el procedimiento de subasta pública o restringida.
 
@@ -1245,9 +1245,9 @@ La enajenación onerosa de bienes muebles cuyo valor exceda el equivalente de qu
 
 Las proposiciones que presenten los interesados serán, cuando menos, las del precio base establecido en la convocatoria; en caso contrario, se descalificarán.
 
-*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 98.
+
+*REFORMADO, G.O. 26 DE DICIEMBRE DE 2017*
 
 El precio base de la venta será el del avalúo, el cual deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y que deberá consignar, al menos, el valor comercial y el de realización inmediata; la convocatoria a postores se publicará por una sola vez en la Gaceta Oficial y en un diario de mayor circulación en el lugar de ubicación de los bienes.
 
@@ -1261,9 +1261,9 @@ II. La unidad administrativa seguirá el orden progresivo de la relación de los
 
 III. A quien haya formulado la postura más alta se le adjudicará el bien subastado.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 100.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos, a través de su Subcomité, podrán restringir la subasta, en los casos siguientes:
 
@@ -1287,15 +1287,15 @@ Los avalúos, tendrán una vigencia de ciento ochenta días naturales, contados 
 
 En el caso de que los bienes subastados no se adjudiquen, la unidad administrativa realizará un análisis de costo-beneficio, con la finalidad de reducir el precio base de venta hasta en un veinte por ciento, previa autorización del subcomité, y convocará a una nueva subasta.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 103.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Realizada la nueva subasta, si la venta no se efectúa, los bienes serán donados a alguna institución de beneficencia, educativa, cultural, núcleos agrarios o entre los mismos Entes Públicos, siempre que sus directivos no tengan relación familiar o de negocios con funcionarios de mandos medios y superiores, de conformidad con lo dispuesto por el artículo 45 fracción I del de esta Ley.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 104.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán donar a asociaciones civiles, de beneficencia pública o privada, educativas, culturales, núcleos agrarios o entre los mismos Entes Públicos los bienes dados de baja, siempre y cuando su valor no exceda el equivalente a cinco mil UMAS.
 
@@ -1307,9 +1307,9 @@ La baja o enajenación de los bienes deberá contabilizarse y registrarse en los
 
 Cuando los bienes se hubieren extraviado o robado y medie denuncia penal o acta administrativa, según corresponda, se procederá a su baja provisional, transcurridos cinco años sin que sean recuperados se procederá a su baja definitiva.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 107.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Cuando los Entes Públicos tengan el dictamen de que sus bienes han perdido parcial o totalmente su funcionalidad, se procederá a su enajenación o baja conforme a lo dispuesto en esta Ley
 
@@ -1317,9 +1317,9 @@ Cuando los Entes Públicos tengan el dictamen de que sus bienes han perdido parc
 
 Si alguna de las partes del bien dado de baja es aprovechable, se le asignará el lugar en que se utilizará, elaborando su registro; de no ser así, ingresará al almacén.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 109.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Los Entes Públicos podrán destruir los bienes muebles de su propiedad, cuando:
 
@@ -1329,9 +1329,9 @@ II. Se agoten los procedimientos para su enajenación o donación de acuerdo a l
 
 III. Por disposición legal se ordene su destrucción.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 110.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Los bienes adquiridos o producidos por los Entes Públicos, destinados a programas que contemplen su comercialización o donación no requerirán de la autorización del Congreso del Estado.
 

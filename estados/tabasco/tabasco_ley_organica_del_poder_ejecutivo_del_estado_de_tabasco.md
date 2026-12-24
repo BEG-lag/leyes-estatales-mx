@@ -21,9 +21,9 @@ congress_last_reform: '2026-10-22'
 
 Esta Ley es de orden público y tiene por objeto regular y organizar a la Administración Pública del Estado de Tabasco, cuya naturaleza es centralizada y paraestatal.
 
-*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
-
 ###### Artículo 2.
+
+*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
 La Administración Pública centralizada se integra por la Oficina de la Gubernatura, las Secretarías y sus órganos desconcentrados, la Consejería Jurídica del Poder Ejecutivo del Estado y las demás unidades administrativas que refieran las normas.
 
@@ -217,9 +217,9 @@ XXIII. Las demás que le encomiende la persona titular del Poder Ejecutivo, y la
 
 Las personas titulares de las Dependencias y Entidades a que se refiere esta Ley, no podrán desempeñar ningún otro puesto, empleo, cargo o comisión, salvo los relacionados con la docencia e investigación y aquellos que, por estar directamente relacionados con las funciones que les correspondan, sean expresamente autorizados por el Gobernador o Gobernadora y que no constituyan conflicto de interés, conforme a las leyes correspondientes.
 
-*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
 Al tomar posesión del cargo o separarse de éste, las personas titulares de las Dependencias y Entidades deberán realizar el proceso de entrega recepción, conforme a la normatividad aplicable, con la participación de sus Órganos Internos de Control, de la Secretaría Anticorrupción y Buen Gobierno y la Secretaría de Administración y Finanzas, como Dependencias Globalizadoras.
 
@@ -287,17 +287,17 @@ XV. Consejería Jurídica del Poder Ejecutivo del Estado.
 
 Se deroga.
 
+###### Artículo 20.
+
 *DEROGADO P.O. 8779 “J” 24-OCT-2026*
 
 *REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
-###### Artículo 20.
-
 Se deroga.
 
-*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
-
 ###### Artículo 21.
+
+*REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
 A la Oficina de la Gubernatura le corresponde el despacho de las siguientes atribuciones:
 
@@ -1297,9 +1297,9 @@ XXXVI. En coordinación con la Secretaría de Administración y Finanzas, defini
 
 XXXVII. Las demás que se prevean en otras disposiciones y las que le sean encomendadas por la persona titular del Poder Ejecutivo del Estado.
 
-*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
-
 ###### Artículo 30.
+
+*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
 A la Secretaría Anticorrupción y Buen Gobierno le corresponde el despacho de las siguientes atribuciones:
 
@@ -1905,9 +1905,9 @@ Las Entidades gozarán de autonomía de gestión para el cumplimiento de sus pro
 
 La persona titular del Poder Ejecutivo podrá disponer de manera directa o solicitar al Congreso del Estado, la creación, fusión o liquidación de empresas de participación estatal o la constitución y liquidación de fideicomisos.
 
-*REFORMADO P.O. 8636 “L” 11-JUNIO-2025*
-
 ###### Artículo 41.
+
+*REFORMADO P.O. 8636 “L” 11-JUNIO-2025*
 
 Son organismos públicos descentralizados las Entidades creadas por ley, decreto o acuerdo, con personalidad jurídica y patrimonio propio, cualquiera que sea la estructura legal que adopten. La ley, decreto o acuerdo de creación deberá precisar su objeto, la fuente de recursos para integrar su patrimonio, la conformación del órgano de gobierno y la forma de nombrar a la persona titular y sus funciones.
 
@@ -1917,9 +1917,9 @@ Las universidades y demás instituciones de educación superior a las que la Ley
 
 Cuando algún organismo descentralizado deje de cumplir sus fines u objeto, o su funcionamiento no resulte ya conveniente desde el punto de vista económico o del interés público, la Secretaría de Administración y Finanzas, atendiendo la opinión de la dependencia coordinadora del sector que corresponda, propondrá a la persona titular del Poder Ejecutivo la disolución, liquidación o extinción de aquél. Asimismo, podrá proponer su fusión, cuando su actividad combinada redunde en un incremento de eficiencia y productividad.
 
-*REFORMADO EN SU TOTALIDAD P.O. 8636 “L” 11-JUNIO-2025*
-
 ###### Artículo 43.
+
+*REFORMADO EN SU TOTALIDAD P.O. 8636 “L” 11-JUNIO-2025*
 
 Son empresas de participación estatal mayoritaria las sociedades de cualquier naturaleza en que se satisfaga alguno de los siguientes requisitos:
 
@@ -1955,9 +1955,9 @@ Los fideicomisos contarán, en su caso, con una estructura orgánica análoga a 
 
 La persona titular del Poder Ejecutivo deberá determinar la forma de integración del respectivo comité técnico. La Secretaría de Administración y Finanzas designará a sus representantes ante los órganos de gobierno de los mismos.
 
-*REFORMADO P.O. 8636 “L” 11-JUNIO-2025*
-
 ###### Artículo 48.
+
+*REFORMADO P.O. 8636 “L” 11-JUNIO-2025*
 
 La persona titular del Poder Ejecutivo deberá precisar, en su caso, las facultades especiales del Comité Técnico en los contratos de los fideicomisos públicos, indicando cuales asuntos requieren de la aprobación del mismo, para el ejercicio de acciones y derechos que correspondan a la institución fiduciaria, entendiéndose que las facultades del citado cuerpo colegiado constituyen limitaciones para ésta.
 

@@ -22,27 +22,27 @@ numbering_gaps:
 
 #### CAPITULO UNICO · DISPOSICIONES GENERALES
 
+###### Artículo 1.
+
 *REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 *REFORMADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
-
-###### Artículo 1.
 
 Esta Ley tiene por objeto reglamentar el Título Séptimo de la Constitución Política del Estado de Tabasco, en lo relativo a la instauración de juicio político.
 
 En el caso de las responsabilidades en que incurran los servidores públicos del Estado por faltas administrativas y los particulares vinculados con las mismas, se aplicarán la Ley General de Responsabilidades Administrativas y la Ley de Justicia Administrativa del Estado de Tabasco.
 
+###### Artículo 2.
+
 *REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 *REFORMADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
-###### Artículo 2.
-
 Son sujetos de esta Ley, los Servidores Públicos mencionados en los artículos 68, párrafos primero y segundo, de la Constitución Política del Estado Libre y Soberano de Tabasco, a quienes serán aplicables los procedimientos y sanciones señalados en dichos numerales.
 
-*REFORMADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
-
 ###### Artículo 3.
+
+*REFORMADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
 Las autoridades competentes para aplicar la presente Ley serán:
 
@@ -50,17 +50,17 @@ I. La Cámara de Diputados del Congreso del Estado; y
 
 II. El Tribunal Superior de Justicia del Poder Judicial del Estado.
 
+###### Artículo 4.
+
 *REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 *REFORMADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
-###### Artículo 4.
-
 No podrán imponerse dos veces por una sola conducta, sanciones de la misma naturaleza.
 
-*REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ### TITULO SEGUNDO · PROCEDIMIENTO ANTE EL CONGRESO DEL ESTADO EN MATERÍA DE JUICIO POLITICO
+
+*REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 #### CAPITULO I · SUJETOS, CAUSAS DE JUICIO POLITICO Y SANCIONES
 
@@ -112,9 +112,9 @@ Las sanciones respectivas se aplicarán en un plazo no mayor de un año a partir
 
 Corresponde a la Cámara de Diputados instruir el procedimiento relativo al Juicio Político, actuando como órgano de acusación y al Tribunal Superior de Justicia fungir como Jurado de sentencia.
 
-*REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 Al proponer la Junta de Coordinación Política de la Cámara de Diputados la integración de las comisiones ordinarias para el despacho de los asuntos, propondrá también la integración de una comisión para substanciar los procedimientos consignados en la presente Ley y en los términos de su reglamento.
 
@@ -126,9 +126,9 @@ En pleno, el Tribunal Superior de Justicia propondrá la integración de un grup
 
 En cada sección se designará como presidente al de mayor edad y será secretario sin voto, el mas joven.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 12.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 Cualquier ciudadano bajo su más estricta responsabilidad y mediante la presentación de elementos de prueba podrá formular por escrito denuncia ante la Cámara de Diputados por las conductas a que se refiere el artículo 7. Presentada la denuncia y ratificada dentro de los cinco días siguientes naturales se turnará con la documentación que la acompañe, en su caso, a la Comisión Ordinaria de Gobernación y Puntos Constitucionales, para que dictaminen si la conducta atribuida corresponde a las enumeradas por aquellos preceptos y si el inculpado está comprendido entre los servidores públicos a que se refiere el artículo 2, así como si la denuncia es procedente y por lo tanto amerita la incoación del procedimiento.
 
@@ -140,9 +140,9 @@ Una vez acreditados estos elementos, la denuncia se turnará a la Comisión Ordi
 
 Las denuncias anónimas no producirán ningún efecto.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 13.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 La Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, practicará todas las diligencias necesarias para comprobación de la conducta o hechos materia de aquella, estableciendo las características y circunstancias del caso, precisando la intervención que haya tenido el servidor público denunciado.
 
@@ -150,9 +150,9 @@ La Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglam
 
 Dentro de los tres días siguientes naturales a la ratificación de la denuncia, la Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, informará al denunciado sobre el motivo de la denuncia haciéndole saber su garantía de defensa y que deberá, a su elección, comparecer o informar por escrito, dentro de los siete días naturales siguientes a la notificación.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 14.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 La Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, abrirá un período de pruebas de treinta días naturales, dentro del cual recibirá las pruebas que ofrezcan el denunciante y el servidor público, así como las que la propia sección estime necesarias.
 
@@ -164,15 +164,15 @@ Si al concluir al plazo señalado no hubiese sido posible recibir las pruebas of
 
 Terminada la instrucción del procedimiento se pondrá el expediente a la vista del denunciante por un plazo de tres días naturales y por otros tanto a la del servidor público y sus defensores a fin de que tome los datos que requieran para formular alegatos, que deberán presentar por escrito dentro de los seis días naturales, siguientes a la conclusión del segundo plazo mencionado.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 16.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 Transcurrido el plazo para la presentación de alegatos, se hayan o no entregado a estos, la Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, formulará sus conclusiones en vista de las constancias del procedimiento. Para este efecto analizará clara y metódicamente la conducta o los hechos imputados y hará las consideraciones jurídicas que procedan para justificar, en su caso, la conclusión o la continuación del procedimiento.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 17.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 Si de las constancias del procedimiento se desprende la inocencia del encausado, las conclusiones de la Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, terminarán proponiendo que se declare que no da lugar a proceder en su contra por la conducta materia de la denuncia que dio origen al procedimiento.
 
@@ -188,15 +188,15 @@ IV. Que en caso de ser aprobadas las conclusiones, se envié la declaración cor
 
 De igual manera deberán asentarse en las conclusiones las circunstancias que hubieren en los hechos.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 18.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 Una vez emitidas las conclusiones a que se refieren los artículos precedentes, la Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias, las entregará a la Secretaría de Asuntos Parlamentarios de la Cámara de Diputados para que dé cuenta al Presidente de la Mesa Directiva, quien anunciará que dicha cámara debe reunirse y resolver sobre la denuncia, dentro de los días naturales siguientes, lo que hará saber la Secretaría de Asuntos Parlamentarios al denunciante y al servidor público denunciado para que se presenten, asistido el segundo de su defensor a fin de que aleguen lo que convenga a sus derechos.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 19.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 La Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias deberá practicar todas las diligencias y formular sus conclusiones hasta entregarlas al secretario de la Cámara, conforme a los artículos anteriores, dentro de un plazo de sesenta días naturales, contados desde el día siguiente a la fecha en que se le haya turnado la denuncia a no ser que por causa razonable y fundada se encuentre impedida para hacerlo. En este caso podrá solicitar de la Cámara que se amplíe el plazo por el tiempo indispensable para perfeccionar la instrucción.
 
@@ -204,9 +204,9 @@ El nuevo plazo que se concede no excederá de quince días.
 
 Los plazos a que se refiere este artículo se entienden comprendidos dentro del período ordinario de sesiones de la Cámara, o bien dentro del siguiente ordinario o extraordinario que se convoque.
 
-*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
-
 ###### Artículo 20.
+
+*REFORMADO P.O. NO. 8309 23-ABRIL-2022*
 
 El día señalado conforme al artículo 18, la Cámara de Diputados se erigirá en un órgano de acusación previa declaración de su presidente; enseguida la secretaría dará lectura pública a las constancias procedimentales de estas, o a una síntesis que contenga los puntos sustanciales de éstas, así como a las conclusiones de la Comisión Ordinaria Instructora de la Cámara, Justicia y Gran Jurado, Reglamento y Prácticas Parlamentarias. Acto continuo se concederá la palabra al denunciante y enseguida al servidor público o a su defensor o a ambos si así lo solicitaren, para que aleguen lo que convenga a sus derechos.
 
@@ -242,51 +242,51 @@ II. Acto continuo, se concederá la palabra a la comisión de Diputados, al serv
 
 III. Retirados el servidor público y su defensor y permaneciendo los Diputados en la sesión se procederá a discutir y a votar las conclusiones y aprobados que sean los puntos de acuerdo que en ellas se contengan, el presidente hará la declaratoria que corresponda.
 
-*DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 #### CAPITULO III · Se deroga
 
 *DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 ###### Artículo 25.
 
-Se deroga
-
 *DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
+
+Se deroga
 
 ###### Artículo 26.
 
-Se deroga.
-
 *DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
+
+Se deroga.
 
 ###### Artículo 27.
 
-Se deroga
-
 *DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
+
+Se deroga
 
 ###### Artículo 28.
 
-Se deroga.
-
 *DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
+
+Se deroga.
 
 ###### Artículo 29.
 
+*DEROGADO P.O. NO. 8011 SPTO I 15-JUNIO-2019*
+
 Se deroga.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 #### CAPITULO IV · DISPOSICIONES COMUNES DEL TÍTULO SEGUNDO
+
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 ###### Artículo 30.
 
 Las declaraciones y resoluciones definitivas de los jurados de acusación y sentencia son inatacables.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 31.
+
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 La Cámara enviará a la sección instructora las denuncias o acusaciones que se le presenten.
 
@@ -318,9 +318,9 @@ Presentada la excusa o la recusación, se calificará dentro de los tres días n
 
 En el incidente se escucharán al promovente y al recusado y se recibirán las pruebas correspondientes. La Cámara y el Tribunal calificarán en los casos de excusa o recusación.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 36.
+
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 Tanto el denunciado como el denunciante podrán solicitar de las oficinas o establecimientos públicos, las copias certificadas de documentos que pretenden ofrecer como prueba ante la sección respectiva.
 
@@ -334,9 +334,9 @@ Por su parte, las secciones, la Cámara o el Tribunal solicitaran las copias cer
 
 Las secciones, la Cámara y el Tribunal podrán solicitar, por o si o a instancia de los interesados, los documentos o expedientes originales ya concluidos, y las autoridades de quienes se soliciten tendrán la obligación de remitirlos. En caso de incumplimiento, se aplicará la corrección dispuesta en el articulo anterior. Dictada la resolución definitiva en el procedimiento de los documentos y expedientes mencionados deberán ser devueltos a la oficina de su procedencia, pudiendo dejarse copia certificada de las constancias que las secciones, la Cámara y el Tribunal estimen pertinentes.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 38.
+
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 La Cámara de Diputados y el Tribunal Superior de Justicia no podrá erigirse en órgano de acusación o jurado de sentencia, sin que antes se compruebe fehacientemente que el servidor público y su defensor, así como el denunciante han sido debidamente citados.
 
@@ -352,9 +352,9 @@ En todo lo no previsto por esta Ley, en las discusiones y votaciones se observar
 
 En el juicio político al que se refiere esta ley, todos los acuerdos y determinaciones de la Cámara y del Tribunal se tomarán en sesión pública, excepto en la que se presenta la acusación o cuando las buenas costumbres o el interés general exijan que la audiencia sea secreta.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 42.
+
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
 Cuando en el curso del procedimiento a un servidor público de los mencionados en el artículo 68 de la Constitución Local se presentare nueva denuncia en su contra, se procederá respecto a ella con arreglo a esta Ley hasta agotar la instrucción de los diversos procedimientos, procurando, de ser posible, la acumulación procesal.
 
@@ -368,13 +368,11 @@ Las secciones, la Cámara y el Tribunal podrán disponer las medidas de apercibi
 
 Las declaraciones o resoluciones aprobadas por la Cámara y el Tribunal con arreglo a esta Ley, se comunicarán a la dependencia a que pertenezca el acusado salvo que fuere la misma Cámara que hubiese dictado la declaración o resolución o al tribunal y en todo caso al ejecutivo para su conocimiento y efectos legales y para su publicación en el Periódico Oficial del estado.
 
-*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
-
 ###### Artículo 45.
 
-En todas las cuestiones relativas al procedimiento no previsto en esta Ley, así como en la apreciación y valoración de las pruebas, se observarán las disposiciones del Código Nacional de Procedimientos Penales; asimismo se atenderán en lo conducente, las del Código Penal.
+*Reformado P.O. NO. 8011 SPTO I 15-JUNIO-2019*
 
-*DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+En todas las cuestiones relativas al procedimiento no previsto en esta Ley, así como en la apreciación y valoración de las pruebas, se observarán las disposiciones del Código Nacional de Procedimientos Penales; asimismo se atenderán en lo conducente, las del Código Penal.
 
 ### TITULO TERCERO · Se Deroga
 
@@ -386,21 +384,21 @@ En todas las cuestiones relativas al procedimiento no previsto en esta Ley, así
 
 ###### Artículo 46.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 47.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 48.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 #### CAPITULO II · Se deroga
 
@@ -408,185 +406,185 @@ Se deroga
 
 ###### Artículo 49.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 50.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 51.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 52.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 53.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 54.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 55.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 56.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 57.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 58.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 59.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 60.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 61.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 62.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 63.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 64.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 65.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 66.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 67.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 68.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 69.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 70.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 71.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 72.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 73.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 74.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 75.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 76.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 77.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
+Se deroga
+
 ###### Artículo 78.
+
+*DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
 Se deroga
 
 ### TITULO IV
-
-*DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
 #### CAPITULO UNICO · REGISTRO PATRIMONIAL DE LOS SERVIDORES PUBLICOS
 
@@ -594,65 +592,67 @@ Se deroga
 
 ###### Artículo 79.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 80.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 82.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 83.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 84.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 85.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 86.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 87.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 88.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
+
+Se deroga
 
 ###### Artículo 89.
 
-Se deroga
-
 *DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
+Se deroga
+
 ###### Artículo 90.
+
+*DEROGADO P.O. NO. 7811 SPTO B 15-JULIO-2017*
 
 Se deroga
 

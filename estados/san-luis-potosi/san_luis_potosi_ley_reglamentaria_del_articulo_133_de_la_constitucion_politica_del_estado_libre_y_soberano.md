@@ -17,9 +17,9 @@ congress_last_reform: '2024-03-18'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. 26 DE JUNIO DE 2012*
-
 ###### ARTICULO 1º.
+
+*REFORMADO P.O. 26 DE JUNIO DE 2012*
 
 La presente Ley es de orden público y de interés social; y tiene como objeto establecer las bases para determinar las remuneraciones de los servidores públicos que presten servicios en cualquier institución pública, en cumplimiento de lo establecido por los artículos, 127 de la Constitución Política de los Estados Unidos Mexicanos; y 133 de la Constitución Política del Estado Libre y Soberano de San Luis Potosí.
 
@@ -217,9 +217,9 @@ VI. Las políticas para la asignación de percepciones variables como, bonos, co
 
 El Manual deberá remitirse a más tardar al tercer día de concluido, a la Dirección del Periódico Oficial del Estado, para su publicación.
 
-*REFORMADO P.O. 18 DE MARZO DE 2024*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 18 DE MARZO DE 2024*
 
 Las instituciones públicas incluirán en la cuenta pública que deben rendir anualmente ante el Instituto de Fiscalización Superior del Estado de San Luis Potosí, un capítulo donde se exprese en forma detallada el destino de la partida signada originalmente para el pago de las remuneraciones de los servidores públicos.
 
@@ -229,9 +229,9 @@ Las instituciones públicas incluirán en la cuenta pública que deben rendir an
 
 Las remuneraciones y sus tabuladores serán públicos; deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo, como en especie.
 
-*REFORMADO P.O. 19 DE JULIO DE 2023*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO P.O. 19 DE JULIO DE 2023*
 
 Para efectos de la definición y sanción de las responsabilidades administrativas de los funcionarios públicos, que dieren lugar a cualquier violación de las normas de esta Ley, serán aplicables las previstas en la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, sin perjuicio de la responsabilidad penal resultante.
 

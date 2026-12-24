@@ -19,9 +19,9 @@ congress_last_reform: '2013-09-07'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 148, P.O. 2 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 1o.
+
+*REFORMADO DECRETO 148, P.O. 2 DE NOVIEMBRE DE 2019*
 
 La presente Ley es de orden público e interés social y tiene por objeto crear la Procuraduría de la Defensa del Adulto Mayor, como un órgano dependiente del Instituto para la Atención al Adulto Mayor.
 
@@ -29,15 +29,15 @@ La presente Ley es de orden público e interés social y tiene por objeto crear 
 
 La Procuraduría de la Defensa del Adulto Mayor tendrá como objeto la atención a las personas adultas mayores, en situación de riesgo y desamparo, coadyuvando con el Sistema para el Desarrollo Integral de la Familia del Estado de Colima.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 3o.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La Procuraduría de la defensa del Adulto Mayor tendrá su domicilio legal en la Ciudad de Colima, Colima. Para los fines de cobertura de atención a los adultos mayores, se instalarán oficinas en los municipios de Tecomán y Manzanillo, sin perjuicio de instalarse en otros municipios del Estado, según la necesidad operativa y bajo la disponibilidad presupuestaria.
 
-*REFORMADO DECRETO 148, P.O. 2 DE NOVIEMBRE DE 2019*
-
 ###### Artículo 4o.
+
+*REFORMADO DECRETO 148, P.O. 2 DE NOVIEMBRE DE 2019*
 
 Para los efectos de esta ley, además de las definiciones que se contienen en la Ley para la Protección a los Adultos Mayores del Estado de Colima, Ley de Asistencia Social y el Reglamento de los Comités de Consulta y Participación del Bienestar Social de los Adultos Mayores, se entenderá por:
 
@@ -97,9 +97,9 @@ XV. Riesgo personal: Aquel que afecta a circunstancias de la persona, tales como
 
 A falta de disposición expresa en esta Ley, se aplicará en forma supletoria, los Tratados y Convenciones Internacionales suscritos por el Estado Mexicano y aprobados por el Senado de la República, la legislación Civil y Procesal Civil, vigente en el Estado.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 6o.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Para el desempeño de las funciones de la Procuraduría, se consideran autoridades auxiliares, las Autoridades Estatales y Municipales las cuales darán a la persona Titular de la Procuraduría la intervención y auxilio que le corresponda en los asuntos relacionados con éstos, quien podrá aportar pruebas, recomendaciones y/o solicitudes ante ellos, así como ante el Juez o Jueza o Agente del Ministerio Público, para mejor proveer.
 
@@ -241,9 +241,9 @@ XXX. Expedir y certificar copias de los documentos que sean parte de los expedie
 
 XXXI. Las demás que le confieran esta Ley y otros ordenamientos legales.
 
-*ARTÍCULO ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 8 Bis.
+
+*ARTÍCULO ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Las actuaciones practicadas por el Procurador o Procuradora, en ejercicio de sus facultades, tendrán el valor que se le otorga a los testimonios investidos de fe pública.
 
@@ -263,9 +263,9 @@ El Procurador o Procuradora; quien será la persona responsable directa.
 
 Para el cumplimiento de sus funciones jurídicas, de investigación y vigilancia, podrá apoyarse en los profesionistas en Derecho, Pasantías, Trabajo Social y Psicología con que cuenta el Instituto, conforme a la estructura señalada en el Reglamento de esta Ley.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 10.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 El Procurador o Procuradora será nombrado y removido libremente por la persona Titular del Poder Ejecutivo del Estado.
 
@@ -289,9 +289,9 @@ III. Tener la Licenciatura en Derecho, con conocimientos y experiencia acreditab
 
 IV. Gozar de buena reputación y no haber sido condenado por delito intencional que amerite pena privativa de libertad y no encontrarse inhabilitado para ocupar puestos públicos en el Gobierno del Estado de Colima.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 12.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La persona titular de la Procuraduría tendrá las siguientes atribuciones:
 
@@ -313,15 +313,15 @@ VI. En general, realizar todos aquellos actos que sean necesarios para el funcio
 
 VII. Las demás que determine el Reglamento de la presente Ley.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 13.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La actuación de la Procuraduría estará sujeta a la vigilancia de la persona Titular de la Dirección del Instituto.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 14.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Durante el desempeño de su cargo, el Procurador o Procuradora estará impedido para desempeñar cualquier otro puesto público o privado, salvo los de carácter docente, honorífico y los de causa propia, que no interfiera con el desarrollo de sus funciones.
 
@@ -333,9 +333,9 @@ La Procuraduría deberá promover la más amplia difusión de sus funciones y se
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 16.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La Procuraduría, dentro del ámbito de su competencia, iniciará sus actuaciones a instancia de la parte interesada; o de oficio en aquellos casos en que la persona Titular de la Procuraduría así lo determine, de conformidad con la legislación aplicable.
 
@@ -343,15 +343,15 @@ La Procuraduría, dentro del ámbito de su competencia, iniciará sus actuacione
 
 Los procedimientos de la Procuraduría se regirán por los principios de inmediatez, concertación, legalidad, transparencia e imparcialidad, salvaguardando el legítimo interés de toda persona para solicitar la defensa y protección de su derecho a gozar de un ambiente adecuado para su desarrollo, salud y bienestar; asimismo, procurará en la medida de lo posible, el contacto directo con quejosos, denunciantes y autoridades para evitar la dilación de las comunicaciones escritas.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 18.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Corresponderá a la Procuraduría, realizar las investigaciones que estén dirigidas a conocer de los casos de abandono, desamparo, marginación, abuso, explotación y maltrato que afecten a las personas adultas mayores, ejecutando las medidas necesarias para su adecuada protección.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 19.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Para determinar si la persona adulta mayor ha sido víctima de abandono, desamparo, marginación, abuso, explotación o maltrato la Procuraduría se auxiliará, en su caso, con la práctica de los exámenes médicos o psicológicos necesarios que de manera institucional se soliciten a la Secretaría de Salud del Gobierno del Estado.
 
@@ -359,17 +359,17 @@ Para determinar si la persona adulta mayor ha sido víctima de abandono, desampa
 
 Para la investigación de los hechos denunciados, la Procuraduría realizará todas las acciones conducentes al esclarecimiento del caso y solicitará, cuando lo considere necesario y bajo su responsabilidad, el auxilio de la fuerza pública para la seguridad en la práctica de sus diligencias.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 21.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La Procuraduría podrá iniciar investigaciones de oficio relacionadas con cualquier hecho, acto u omisión que atente contra los derechos de las personas adultas mayores.
 
 #### CAPITULO II · DE LA DENUNCIA Y SU PROCESO
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 22.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Toda persona o institución que tenga conocimiento de que la persona adulta mayor se encuentre en cualquiera de las situaciones de violación a sus derechos mencionados en la presente ley, deberá comunicarlo en forma inmediata a la Procuraduría, sin perjuicio del derecho que corresponde a la persona adulta mayor de hacerlo personalmente.
 
@@ -377,15 +377,15 @@ Toda persona o institución que tenga conocimiento de que la persona adulta mayo
 
 Las Direcciones y personal de las instituciones de salud pública o privada, ante cualquier indicio de violencia o abuso cometido hacia las personas adultas mayores, tienen la obligación de denunciarlo ante las autoridades competentes. Igual obligación tendrán las autoridades y personal que labore en estancias de día o permanentes.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 23.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Recibida la denuncia que presente cualquier persona o autoridad, incluyendo la Comisión Estatal de Derechos Humanos; la Procuraduría acordará sobre su admisión. En el supuesto de rechazo se informará a la persona interesada sobre las razones que motivaron el mismo.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 24.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Una vez admita la denuncia, se procederá a investigar los actos, hechos u omisiones, solicitados por la persona denunciante.
 
@@ -411,21 +411,21 @@ V. Las pruebas que en su caso ofrezca el denunciante.
 
 La Procuraduría, en cualquier momento, podrá recabar, ampliar u ordenar el perfeccionamiento de las pruebas que considere necesarias para brindar la mayor protección a la persona adulta mayor. De la misma, practicará todas las diligencias necesarias para la comprobación de la conducta o hecho materia de aquella; estableciendo las características y circunstancias del caso.
 
-*ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 25 BIS.
+
+*ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 En caso de que se remita una Denuncia por una Autoridad u organismo por medio de oficio, ésta deberá acompañar todo aquello que integre el expediente o reporte realizado para poder dar inicio a su investigación, debiendo especificar con qué fin se remite y de no hacerlo se considerará como informativo.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 26.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Cuando la denuncia se interponga en forma verbal, directa o Vía Telefónica la persona encargada de su recepción deberá redactar el acta correspondiente, cumpliendo mínimamente con los requisitos establecidos en el artículo 25 de esta Ley.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 27.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Si la denuncia presentada fuera competencia de otra autoridad, se acusará recibo al denunciante y la turnará de manera inmediata a la instancia competente, notificándole de tal hecho al denunciante.
 
@@ -433,9 +433,9 @@ Si la denuncia presentada fuera competencia de otra autoridad, se acusará recib
 
 La Procuraduría, una vez teniendo conocimiento de los hechos denunciados, contara con un plazo no mayor a 48 horas para dar inicio con la investigación correspondiente. Y de forma inmediata cuando la gravedad de los hechos denunciados lo amerite, a efecto de determinar una medida de protección a la víctima.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 29.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Efectuada la investigación y que de los hechos se desprenda pruebas indiciarias de violaciones a los derechos de una persona adulta mayor, se citará al probable responsable, para que en un plazo no mayor de diez días, contados a partir del día siguiente a aquél en que le sea notificada la denuncia, comparezca a contestar por escrito lo que a su derecho convenga, ofreciendo las pruebas que estime convenientes y formulando sus alegatos. La notificación se le hará en forma personal, por medio de un oficio, en el que se indicará la infracción que se le impute y los actos constitutivos de la misma.
 
@@ -443,27 +443,27 @@ Efectuada la investigación y que de los hechos se desprenda pruebas indiciarias
 
 De no comparecer a la citación referida en el párrafo anterior, y de existir constancia de haber sido notificado, se citará una vez más y de no comparecer nuevamente se tendrá por perdido su derecho y como ciertos los hechos denunciados.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 30.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Transcurrido el término señalado en el artículo anterior, si el presunto infractor hubiese ofrecido pruebas, la Procuraduría fijará un plazo que no excederá de 15 días para que las mismas sean recibidas o perfeccionadas. Después de este término, no se admitirán más pruebas con excepción de las supervenientes.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 31.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Concluido el período de recepción de pruebas o el término indicado en el artículo 30, en el supuesto de que el presunto responsable no comparezca o no ofrezca pruebas y terminada la investigación, la Procuraduría emitirá resolución en un término no mayor de 15 días, determinando la aplicación de la sanción que corresponda al presunto responsable, de conformidad con el artículo 53 de esta Ley, así como las medidas de protección para la víctima.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 32.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Los términos y plazos que refiere este Capítulo, se computarán en días hábiles. En lo no previsto en el presente Capítulo se aplicará supletoriamente el Código Nacional de Procedimientos Civiles y Familiares.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 33.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 En el caso de que la trasgresión constituya un hecho punible, la Procuraduría lo hará del conocimiento de la Fiscalía General del Estado, a efecto de que realice la investigación correspondiente.
 
@@ -483,13 +483,13 @@ En los asuntos que no impliquen la comisión de delito, surgidos entre la person
 
 De conformidad con el artículo anterior, la Procuraduría recomendará a los descendientes o responsables de las personas adultas mayores, su inserción en algún programa de capacitación y orientación, a fin de que la familia y la persona mayor superen las condiciones determinantes del conflicto u otros problemas.
 
-*ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 #### CAPÍTULO II BIS · DE LAS CONSTANCIAS DE ABANDONO
 
-*ARTÍCULO ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
+*ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 ###### Artículo 36 BIS.
+
+*ARTÍCULO ADICIONADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 La Procuraduría expedirá constancias de abandono de las personas Adultas Mayores, cuando existan los siguientes requisitos:
 
@@ -509,9 +509,9 @@ Dicha constancia se emitirá siempre y cuando la persona adulta mayor no proporc
 
 Las medidas de protección, tiene por objeto salvaguardar la seguridad e integridad de las personas adultas mayores, mediante la aplicación de las medidas previstas en los diferentes ordenamientos aplicables.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 38.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Como medidas de protección, se solicitará al Ministerio Público, al Juez o Jueza competente separar preventivamente a la persona adulta mayor de su hogar.
 
@@ -519,9 +519,9 @@ Como medidas de protección, se solicitará al Ministerio Público, al Juez o Ju
 
 Cuando a criterio de la Procuraduría existan motivos fundados que hagan presumir un peligro inmediato e inminente a su salud o seguridad, determinará de manera preventiva la medida de protección.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 39.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Para los efectos del artículo anterior, la Procuraduría gestionará la custodia de las personas adultas mayores con apoyo de los Sistemas para el Desarrollo Integral de la Familia del Estado y de los Municipios, así como con la Dirección General de Defensoría de Oficio del Estado, hasta en tanto se resuelva la situación que originó la ejecución de esta medida.
 
@@ -529,9 +529,9 @@ Para los efectos del artículo anterior, la Procuraduría gestionará la custodi
 
 En caso de oposición de personas con o sin algún vínculo de parentesco, para que se ejecute una medida de protección a una persona adulta mayor o de investigación de un posible caso de abandono, abuso, explotación o maltrato, además de lo anterior, la Procuraduría podrá aplicar las sanciones contempladas en la presente Ley a quienes se opongan.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 41.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Además de cumplimiento de las disposiciones aplicables a las medidas de protección vigentes en otros ordenamientos, cuando haya de aplicarse la medida de separación preventiva, deberá tomarse en cuenta la opinión de la persona adulta mayor, a fin de determinar el lugar en que se le ubicará, ya sea en una institución o con algún particular, verificando que en dicho lugar cuente con lo necesario para su atención y cuidado. En caso de imposibilidad física y/o mental de la persona adulta mayor, quedará a criterio de la persona titular de la Procuraduría.
 
@@ -669,9 +669,9 @@ XIV. A quien niegue o condicione el servicio de atención médica a las personas
 
 XV. En general, cualquier violación o infracción a las disposiciones de esta Ley o de otras leyes relacionadas con la protección a las personas mayores.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 51.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 De igual forma se harán acreedores a las sanciones previstas en este Capítulo aquellos particulares que transgredan los principios y disposiciones que consagra la presente Ley, así como las personas servidoras públicas en el Estado de Colima que no den cumplimiento a las disposiciones que de ella emanan o de otras leyes relacionadas con la protección a las personas mayores.
 
@@ -701,9 +701,9 @@ V. Suspensión hasta por tres meses para operar la concesión o permiso para la 
 
 Las instituciones del sector social o privado donde se prestan servicios de atención a las personas adultas mayores, serán responsables solidarios de las multas que se apliquen con motivo de las infracciones cometidas en sus instalaciones por el personal a su cargo.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 54.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Los servidores de la Administración Pública Estatal o Municipal que en ejercicio de sus funciones o con motivo de ellas, contravengan las disposiciones del presente ordenamiento, serán sancionados de conformidad a lo establecido en la Ley General de Responsabilidades Administrativas.
 
@@ -737,9 +737,9 @@ III. Las condiciones socioeconómicas del infractor; y
 
 IV. Si la conducta del infractor implica reincidencia o contumacia.
 
-*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
-
 ###### Artículo 60.
+
+*REFORMADO DECRETO 476, P.O. 74, 24 AGOSTO 2024*
 
 Independientemente de las sanciones que correspondan, ya sea administrativa, civil o penal, la Procuraduría podrá aplicar a las personas titulares de la fuente de trabajo, funcionarios o funcionarias públicas o cualquier otra persona que viole o amenace con violar los derechos de las personas adultas mayores, lo siguiente:
 

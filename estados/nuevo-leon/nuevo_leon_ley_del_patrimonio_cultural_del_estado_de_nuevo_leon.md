@@ -153,9 +153,9 @@ El Sector Educativo, las Juntas de Protección y Conservación y los Institutos 
 
 Los Ayuntamientos promoverán la formación de asociaciones civiles y juntas vecinales, así como la organización de representantes de los sectores más significativos de la población, como órganos auxiliares para impedir el deterioro o destrucción del patrimonio y promover su enriquecimiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La Secretaría de Cultura cuidará de que el pueblo tenga acceso al disfrute de los bienes culturales del Estado que puedan ser objeto de exposiciones o se encuentren en museos, bibliotecas o cualquier establecimiento público.
 
@@ -275,27 +275,27 @@ V.- La elaboración de normas técnicas en los asuntos de su competencia; y
 
 VI.- Los demás que le encomienden las disposiciones legales.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 24o.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Podrá haber un Comité Técnico de protección en cada una de las cabeceras de los Municipios, integrado cuando menos por seis personas designadas por el Gobernador, observando el principio de paridad de género, entendidas en urbanismo, arte, historia, arquitectura y en conservación y restauración de monumentos.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE DICIEMBRE DE 2020*
-
 #### CAPÍTULO V BIS · DEL COMITÉ CIENTÍFICO DE GRABADOS INUSUALES
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 24o Bis.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 Se crea el Comité Científico de Grabados Inusuales, como un órgano técnico del Consejo para la Cultura y las Artes de Nuevo León, especializado en ciencias de la tierra, con el fin de promover el estudio y registro como patrimonio estatal de grabados inusuales de rocas caliza con valor histórico que contengan carbonato de calcio.”
 
 *N. de E. La porción normativa entrecomillada fue declarada inválida en sesión celebrada en fecha 27 de febrero de 2023, por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, al resolver la Controversia Constitucional 13/2021.*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 24o Bis 1.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 El Comité Científico de Grabados Inusuales será de carácter honorifico y estará integrado por cinco ciudadanos nombrados por el Consejo para la Cultura y las Artes de Nuevo León, previa convocatoria pública, nombrando a un presidente, un secretario, y tres vocales, de los cuales uno de ellos deberá ser nombrado a propuesta del Instituto Nacional de Antropología e Historia, y quienes deberán reunir los siguientes requisitos:
 
@@ -309,9 +309,9 @@ IV. Ser avalado mediante una carta de recomendación por una institución acadé
 
 *N. de E. La porción normativa entrecomillada fue declarada inválida en sesión celebrada en fecha 27 de febrero de 2023, por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, al resolver la Controversia Constitucional 13/2021.*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 24o Bis 2.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 Son facultades del Comité Científico de Grabados Inusuales:
 
@@ -337,9 +337,9 @@ Previamente, de acuerdo con el procedimiento administrativo establecido en el re
 
 La declaratoria se pronunciará dentro de los 30 días siguientes a la expiración del término de que trata el párrafo anterior.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 26o.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 Los bienes muebles, inmuebles, recursos naturales declarados adscritos al patrimonio cultural, estarán sujetos a la protección jurídica del Estado, únicamente en lo que respecta a su valor cultural, sin importar quienes sean sus propietarios o poseedores.
 
@@ -375,9 +375,9 @@ Los propietarios o poseedores de bienes adscritos al patrimonio cultural están 
 
 El Estado tomará por su cuenta esos trabajos cuando su propietario esté imposibilitado económicamente y sean inaplazables.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### ARTICULO 31o.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Corresponde a la Junta de Protección y Conservación o en su defecto a la Secretaría de Movilidad y Planeación Urbana del Estado, vigilar y cuidar que la conservación, restauración, adaptación o modificación de un bien adscrito al patrimonio cultural, se ejecute de acuerdo con lo ordenado o autorizado.
 
@@ -385,9 +385,9 @@ Corresponde a la Junta de Protección y Conservación o en su defecto a la Secre
 
 El Titular del Ejecutivo, mediante decreto y previa opinión de la Junta que corresponda, podrá excluir o retirar bien de la adscripción al patrimonio cultural del Estado, a solicitud de parte o de oficio, cuando hubiere razón fundada para ello.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2022*
-
 ###### ARTICULO 33o.
+
+*REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
 Cuando en un bien adscrito al patrimonio cultural se ejecuten obras sin autorización o se viole lo ordenado o autorizado, la Secretaría de Movilidad y Planeación Urbana, por sí misma o a instancia de la Junta ordenará, de proceder así, su suspensión y la demolición de lo hecho y si fuere necesario, la restauración o reconstrucción del bien, en los siguientes supuestos:
 
@@ -405,9 +405,9 @@ En los casos del artículo anterior, serán solidaria y mancomunadamente respons
 
 #### CAPITULO VII · REPRODUCCIONES:
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La reproducción de bienes adscritos al patrimonio cultural requiere el consentimiento por escrito del propietario de la dependencia de la Secretaría de Cultura del estado.
 
@@ -431,9 +431,9 @@ Toda reproducción de bien cultural se hará previo juicio del Comité Técnico 
 
 #### CAPITULO VIII · INTERCAMBIO
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 40o.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 Los bienes que haya sido motivo de declaratoria de adscripción, solamente podrán salir del territorio del Estado por corto plazo y con fines de intercambio cultural, mediante autorización expresa del Gobernador y previo informe de la Junta de Protección y Conservación apoyada por la opinión del Comité Técnico de Protección, “o en su caso del Comité Científico de Grabados Inusuales para los efectos de lo establecido en el Capítulo V Bis de la presente Ley. Se exceptúan de lo anterior, los fósiles regulados por la legislación federal aplicable a la materia”.
 
@@ -525,9 +525,9 @@ La declaratoria de que un bien inmueble queda adscrito al Patrimonio Cultural, d
 
 Las personas físicas o morales, deberán inscribir en el Registro del Patrimonio Cultural, los bienes culturales de su propiedad.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 57o Bis.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2020*
 
 Para la solicitud de inscripción de los bienes históricos del artículo 4, fracción III Bis, se hará de oficio y se requerirá de la opinión sobre la factibilidad por parte del Comité Científico de Grabados Inusuales. Se exceptúan de lo anterior, los fósiles regulados por la legislación federal aplicable a la materia.”
 
@@ -559,17 +559,17 @@ Las partes que intervengan en actos traslativos de dominio de bienes muebles ads
 
 Son aplicables en lo conducente a la inscripción de declaratorias de zonas protegidas, las disposiciones de este capítulo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La Secretaría de Cultura del Estado o la Junta de Protección y Conservación, correspondiente, en su caso, formularán los inventarios y catálogos de los bienes adscritos al patrimonio cultural o que se encuentren dentro de la zona protegida.
 
 Para este efecto los encargados de los Registros Públicos de la Propiedad, deben enviarle de inmediato copias de los asientos registrales a que se refiere el artículo 55 de esta Ley.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 Deberán anexarse a las declaratorias de adscripción de bienes culturales o de zonas protegidas, los inventarios y catálogos respectivos, de los cuales la Secretaría de Cultura del Estado llevará un registro.
 
@@ -583,15 +583,15 @@ La declaración de bienes culturales se hará mediante decreto del Ejecutivo del
 
 La protección de los valores culturales a que se refiere esta Ley, comprende las acciones de investigar, rescatar, actualizar, preservar y difundir su conocimiento, tanto por las autoridades y órganos de apoyo, como por los particulares interesados.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 Las acciones a que se refiere el artículo anterior, estarán a cargo de la Secretaría de Cultura del Estado, de los órganos de apoyo y de los particulares interesados, y su finalidad será considerar los valores culturales del Estado como factor de integración de sus habitantes y expansión de la propia civilización.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
 La Secretaría de Cultura del Estado, elaborará un catálogo que contenga la descripción de las tradiciones, costumbres, trajes típicos o cualquiera otra manifestación, que por sus características merezca ser adscrita al Patrimonio Cultural.
 
@@ -601,9 +601,9 @@ La Secretaría de Cultura del Estado, elaborará un catálogo que contenga la de
 
 La imposición de sanciones administrativas compete al Ayuntamiento respectivo, con independencia de las que en su caso determine la autoridad judicial.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 70o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Las fallas administrativas se sancionarán con multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de ordenar que el infractor cumpla con la obligación que es a su cargo conforme a la Ley y su reglamento.
 
@@ -621,27 +621,27 @@ IV.- El incumplimiento de disposiciones administrativas dadas por autoridades co
 
 V.- Toda contravención a esta Ley y su reglamento, que no esté considerado como delito.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 72o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se impondrá prisión de dos a cinco años y multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización, al que en contra de la prohibición de la Ley o de la autoridad a quien corresponda, dada por escrito y notificada personalmente al interesado, realice u ordene trabajos de construcción de cualquier índole, incluso de restauración, que cause daño en un bien adscrito al patrimonio Cultural.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 73o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se impondrá prisión de uno a siete años y multa de cinco a cincuenta veces el valor diario de la Unidad de Medida y Actualización, al que exporte o transmita a extranjeros bienes adscritos al Patrimonio Cultural del Estado.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 74o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Independientemente de las sanciones previstas en el Código Penal, se impondrá prisión de seis meses a seis años y multa de cinco a cincuenta veces el valor diario de la Unidad de Medida y Actualización, al que destruya un bien adscrito al Patrimonio Cultural.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 75o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Se impondrá prisión de seis meses a seis años y multa de cinco a cincuenta veces el valor diario de la Unidad de Medida y Actualización, al que se apodere de un bien mueble o inmueble ajeno, inscrito en el Registro o Catálogo de Bienes Adscritos al Patrimonio Cultural, sin perjuicio de las sanciones que le sean aplicables por los delitos que le resulten conforme al Código Penal.
 
@@ -653,9 +653,9 @@ Para resolver sobre la reincidencia y habitualidad se estará a los principios d
 
 La graduación de las sanciones a que esta Ley se refiere se hará tomando en cuenta la educación, las costumbres y la conducta del sujeto, sus condiciones económicas y los motivos y circunstancias que le impulsaron a delinquir.
 
-*REFORMADO, P.O. 02 DE DICIEMBRE DE 2024*
-
 ###### ARTICULO 77o.
+
+*REFORMADO, P.O. 02 DE DICIEMBRE DE 2024*
 
 Corresponde a la Fiscalía General de Justicia del Estado de Nuevo León, el ejercicio de las acciones que de acuerdo con sus facultades se deriven de la aplicación de esta Ley.
 
@@ -671,9 +671,9 @@ Los bienes asegurados se entregarán para su custodia a la Junta de Protección 
 
 Cuando un giro se establezca sin contar con la autorización correspondiente, prevista en la presente Ley, la Junta procederá a dar parte a las autoridades competentes, para que las mismas obren en consecuencia.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
-
 ###### ARTICULO 80o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
 Todas las sanciones pecuniarias que imponga el Municipio a los infractores de esta Ley por faltas administrativas se fijarán por "cuotas", entendiendo por tales el equivalente al valor diario de la Unidad de Medida y Actualización en el momento de la sanción.
 
@@ -689,39 +689,39 @@ I.- Los propietarios de los inmuebles involucrados en las citadas violaciones; y
 
 II.- Quienes ordenen o hayan ordenado las acciones constitutivas de la violación.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE MAYO DE 2018*
-
 #### CAPÍTULO XIII · DEL FONDO
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2018*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE MAYO DE 2018*
 
 ###### ARTÍCULO 83o.
 
-El obierno del Estado, a través de la Secretaria de Finanzas y Tesorería General del Estado, constituirá un fondo en la Ley de Egresos de cada año, cuyo objeto será la protección, conservación, restauración y recuperación del patrimonio histórico y cultural del Estado.
-
 *ADICIONADO, P.O. 11 DE MAYO DE 2018*
+
+El obierno del Estado, a través de la Secretaria de Finanzas y Tesorería General del Estado, constituirá un fondo en la Ley de Egresos de cada año, cuyo objeto será la protección, conservación, restauración y recuperación del patrimonio histórico y cultural del Estado.
 
 ###### ARTÍCULO 84o.
 
-El Fondo en mención se manejará a través de un Fideicomiso, mismo que será presidido por el Presidente de CONARTE, el cual tendrá la facultad de recibir ingresos de Fundaciones y particulares para enriquecer las acciones de conservación, recuperación y mantenimiento.
-
 *ADICIONADO, P.O. 11 DE MAYO DE 2018*
 
+El Fondo en mención se manejará a través de un Fideicomiso, mismo que será presidido por el Presidente de CONARTE, el cual tendrá la facultad de recibir ingresos de Fundaciones y particulares para enriquecer las acciones de conservación, recuperación y mantenimiento.
+
 ###### ARTÍCULO 85o.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2018*
 
 El Comité Técnico del Fideicomiso administrará el fondo a que refiere el artículo anterior para ello cada año lanzará una Convocatoria Pública, para establecer las obras a las que se les asignará el recurso.
 
 En la Convocatoria se establecerán el lugar y la fecha de recepción de las solicitudes, además de las bases y requisitos que deberán de acreditar para la ejecución de las obras de protección, restauración, conservación y recuperación del patrimonio histórico y cultural del Estado.
 
-*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 86o.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El comité a que refiere el artículo anterior estar integrado por un presidente que será el titular de CONARTE, un secretario técnico que será un servidor público designado por este último y seis vocales que serán los titulares o quien ellos designen de la Secretaría de Finanzas y Tesorería General del Estado, la Secretaría de Movilidad y Planeación Urbana y la Secretaría de Educación, así como tres ciudadanos que serán propuestos por el Gobernador del Estado y que deberán de ser de reconocida trayectoria dentro del ámbito histórico, artístico y cultural del Estado de Nuevo León.
 
-*ADICIONADO, P.O. 11 DE MAYO DE 2018*
-
 ###### ARTÍCULO 87o.
+
+*ADICIONADO, P.O. 11 DE MAYO DE 2018*
 
 Los recursos que integran el fondo se asignarán de conformidad con los criterios y bases siguientes:
 

@@ -261,9 +261,9 @@ VI. Expedir su reglamento interno; y,
 
 VII. Las demás que le señale la ley.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 4 DE DICIEMBRE DE 2020*
 
 La Secretaría de Desarrollo Social y Humano será la encargada de coordinar a las dependencias y entidades para la realización de las actividades a que se refiere la presente ley, sin perjuicio de las atribuciones que las demás leyes otorguen a otras autoridades, así mismo, será el vínculo o intermediario con la Comisión de Fomento y Fortalecimiento a las Actividades de las Organizaciones de la Sociedad Civil.
 
@@ -355,9 +355,9 @@ XIII. Reconocer públicamente las acciones que lleven a cabo las organizaciones 
 
 XIV. Los demás que establezca el Reglamento de esta ley y otras disposiciones legales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
-
 ###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE DICIEMBRE DE 2020*
 
 Los módulos para el trámite de inscripción deberán ser operados únicamente por la Secretaría de Desarrollo Social y Humano. Para ser inscritas en el Registro, las organizaciones deberán cumplir con los siguientes requisitos:
 

@@ -111,9 +111,9 @@ b) Los edictos deberán contener un resumen de la resolución por notificar.
 
 Las notificaciones personales surtirán sus efectos el día hábil siguiente al que hubieren sido practicadas y las efectuadas por edictos el día hábil siguiente al de la última publicación.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 5.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Exención.
 
@@ -121,9 +121,9 @@ Las publicaciones en el Periódico Oficial del Estado, así como las anotaciones
 
 #### CAPÍTULO SEGUNDO · DEL SERVICIO ESTATAL DE ADMINISTRACIÓN
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 6.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Servicio Estatal de Administración.
 
@@ -137,9 +137,9 @@ En el Reglamento de la presente Ley se desarrollarán los sistemas de control y 
 
 Lo anterior, sin demérito de los instrumentos de índole reglamentaria o administrativa que en uso de sus respectivas atribuciones emitan los entes públicos que correspondan.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 7.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Integración del Órgano de Gobierno del Servicio Estatal de Administración.
 
@@ -193,9 +193,9 @@ Sesiones.
 
 El Órgano de Gobierno sesionará cuando menos cada tres meses en forma ordinaria, y de manera extraordinaria cuando así resulte necesario. Sus reuniones serán válidas con la presencia de por lo menos cuatro de sus integrantes. Las resoluciones se tomarán por mayoría de votos presentes. El Presidente tendrá voto de calidad para el caso de empate.
 
-*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 8 Bis.
+
+*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 El Secretario Técnico tendrá las siguientes atribuciones:
 
@@ -263,17 +263,17 @@ XIV. Autorizar al Titular, para que bajo su más estricta responsabilidad, reali
 
 XV. Las demás que sean necesarias para el cumplimiento de sus funciones.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 10.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Nombramiento del Titular.
 
 El Titular será nombrado por el Gobernador del Estado, a propuesta del titular de la Secretaría.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 11.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Requisitos.
 
@@ -299,9 +299,9 @@ IV. Contar, preferentemente, con estudios profesionales de Licenciatura en Conta
 
 V. Las demás que determine el artículo 11 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 12.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Atribuciones.
 
@@ -355,25 +355,25 @@ XVII. Disponer de los recursos que provengan de aprovechamientos obtenidos de la
 
 XVIII. Las demás que le correspondan de conformidad con las leyes, el Reglamento, el Estatuto Orgánico y demás disposiciones legales aplicables.
 
-*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 12 Bis.
+
+*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 De la estructura orgánica del Servicio Estatal de Administración.
 
 El Estatuto Orgánico del Servicio Estatal de Administración normará las bases para la organización y funcionamiento de las unidades administrativas que lo integren.
 
-*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 12 Ter.
+
+*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 De las relaciones laborales.
 
 Las relaciones laborales entre el Servicio Estatal de Administración y sus trabajadores se regularán por la Ley de los Trabajadores al Servicio del Estado de Tabasco, las Condiciones Generales de Trabajo y las disposiciones que expida el Órgano de Gobierno del Servicio Estatal de Administración, y demás ordenamientos jurídicos aplicables, según corresponda.
 
-*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 12 Quater.
+
+*Adicionada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Del Órgano Interno de Control del Servicio Estatal de Administración.
 
@@ -753,9 +753,9 @@ Cuando los aprovechamientos se deriven de bienes abandonados en el transcurso de
 
 En el caso de los recursos derivados de la enajenación de bienes declarados en abandono o decomisados en procedimientos administrativos, serán destinados a la operación y mejora del Servicio Estatal de Administración.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 51.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Coordinación de actividades.
 
@@ -827,9 +827,9 @@ Para el caso de la fracción I de este artículo, la prohibición se extenderá 
 
 #### CAPÍTULO DÉCIMO SEGUNDO · DEL RECURSO DE INCONFORMIDAD
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 60.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Condiciones de interposición.
 
@@ -843,9 +843,9 @@ Medios de prueba.
 
 Los recurrentes acompañarán su escrito de las pruebas documentales que apoyen su inconformidad o señalarán los lugares donde la autoridad pueda recabarlas, si son de aquellas que no pueden allegarse por sí mismos.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 62.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Desahogo de pruebas.
 
@@ -853,9 +853,9 @@ Desahogo de pruebas.
 
 Si se ofrecen pruebas que ameriten desahogo, se concederá al recurrente un plazo no menor de diez ni mayor de treinta días naturales para tal efecto. La Secretaría podrá allegarse de los elementos de convicción que considere necesarios. En lo no previsto en esta Ley en materia de pruebas, se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Tabasco.
 
-*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
-
 ###### Artículo 63.
+
+*Reformada P.O. 8057 Suplemento Ñ 23-Nov-2019*
 
 Resolución.
 

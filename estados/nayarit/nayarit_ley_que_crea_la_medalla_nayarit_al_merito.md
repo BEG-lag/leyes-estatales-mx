@@ -85,9 +85,9 @@ La Medalla Nayarit al Mérito Profesional se conferirá por destacar de manera p
 
 La Medalla Nayarit al Mérito Cultural y Artístico llevará el nombre “Emilia Ortiz”, misma que se otorgará a quien destaque por sus acciones, producciones o trabajos docentes, de investigación o de divulgación del arte y la cultura.
 
-*ADICIONADO, P.O. 22 DE OCTUBRE DE 2019*
-
 ###### ARTÍCULO 11 BIS.
+
+*ADICIONADO, P.O. 22 DE OCTUBRE DE 2019*
 
 La Medalla Nayarit al Mérito en Ciencia, Tecnología e Innovación llevará el nombre "Luis Ernesto Miramontes Cárdenas", misma que se otorgará a quien por sus acciones, producciones o trabajos docentes de investigación o de divulgación, haya contribuido al progreso de la ciencia, la tecnología o la innovación.
 

@@ -113,9 +113,9 @@ Cuando una autoridad requiera de datos o declaraciones que pueda proporcionar o 
 
 Pérdida del cargo de magistrado y remoción de jueces
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2018*
 
 Los magistrados perderán el cargo en los supuestos del artículo 86 de la Constitución Política para el Estado de Guanajuato.
 
@@ -129,9 +129,9 @@ No podrán formar parte de un mismo órgano jurisdiccional o dependencia adminis
 
 Prohibición para el ejercicio del cargo
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los jueces, secretarios, jefes de unidad de causa y gestión, encargados de sala, actuarios y demás personal de apoyo, no podrán desempeñar su función en el trámite de asuntos en los que intervenga como abogado quien esté unido a ellos por vínculo matrimonial o tuvieren parentesco de cualquier tipo dentro del segundo grado.
 
@@ -175,9 +175,9 @@ Los magistrados supernumerarios formarán parte del Pleno del Supremo Tribunal d
 
 Atribuciones
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 17.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
 
 Son atribuciones del Pleno del Supremo Tribunal de Justicia, además de las señaladas en el artículo 88 de la Constitución Política para el Estado de Guanajuato, las siguientes:
 
@@ -343,9 +343,9 @@ II. Por renuncia aceptada por el Pleno del Supremo Tribunal de Justicia.
 
 Integración y organización
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 27.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
 
 El Consejo del Poder Judicial se integrará por cinco consejeros en los términos del artículo 82 de la Constitución Política para el Estado de Guanajuato y funcionará en Pleno para tomar sus decisiones.
 
@@ -355,9 +355,9 @@ Por acuerdo del Consejo del Poder Judicial se podrán establecer las comisiones 
 
 Atribuciones
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 28.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE ABRIL DE 2018*
 
 Son atribuciones del Consejo del Poder Judicial, además de las señaladas en el artículo 89 de la Constitución Política para el Estado de Guanajuato, las siguientes:
 
@@ -813,9 +813,9 @@ IV. Las demás que le asignen las leyes o reglamentos.
 
 Atribuciones del presidente de sala colegiada
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Son atribuciones del presidente de la sala colegiada de segunda instancia:
 
@@ -845,9 +845,9 @@ IX. Las demás que le asignen las leyes o reglamentos.
 
 Atribuciones de los magistrados de salas colegiadas de segunda instancia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 57.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Son atribuciones de los magistrados de las salas colegiadas de segunda instancia, las siguientes:
 
@@ -1333,9 +1333,9 @@ En contra de la resolución que decida la remoción del juez procederá el recur
 
 Manifestación de ser reelecto
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2018*
 
 Los magistrados que tengan la intención de ser reelectos, deberán manifestar bajo protesta de decir verdad, un año antes del término del cargo y mediante escrito, que es su voluntad ser reelecto conforme a lo dispuesto por el artículo 86 de la Constitución Política para el Estado de Guanajuato y la presente Ley. La omisión será considerada como la no aceptación para ser reelecto.
 
@@ -1465,9 +1465,9 @@ Los juzgados contarán con el personal que determine el Consejo del Poder Judici
 
 Personal de los juzgados regionales
 
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 101.
+
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Los juzgados regionales que apliquen el sistema penal acusatorio y oral contarán con el número de jueces, sedes y bases que determine el Consejo del Poder Judicial. Además, contarán con una Unidad de Gestión Judicial para su administración, funcionamiento y para la gestión de las causas.
 
@@ -1479,9 +1479,9 @@ Dicha Unidad se compone de las Unidades de Causa y Gestión, de la Sala y de Ate
 
 Los juzgados regionales que apliquen el sistema de justicia laboral contarán con el número de jueces y demás personal de acuerdo con los requerimientos de ley y las necesidades del servicio que determine el Consejo del Poder Judicial; contando con las atribuciones que los reglamentos y manuales que para el efecto emita el Consejo.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 101-Bis.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Funcionamiento de los tribunales de enjuiciamiento
 
@@ -1679,9 +1679,9 @@ XI. Las demás que le asignen las leyes o reglamentos.
 
 Atribuciones del tribunal de enjuiciamiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Son atribuciones de los jueces del tribunal de enjuiciamiento:
 
@@ -1711,9 +1711,9 @@ VII. Las demás que le asignen las leyes o reglamentos.
 
 Atribuciones del presidente del tribunal del juicio oral
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 115.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Son atribuciones del presidente del tribunal de enjuiciamiento:
 
@@ -1971,9 +1971,9 @@ VI. Las demás que le señale esta Ley y el reglamento interior del Supremo Trib
 
 Atribuciones de los secretarios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2020*
-
 ###### Artículo 129.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2020*
 
 Los secretarios de acuerdos o de instrucción de los órganos jurisdiccionales tendrán además de las atribuciones que les señalan los códigos de procedimientos o las leyes respectivas, las siguientes:
 
@@ -2177,9 +2177,9 @@ El ingreso a la carrera judicial será en la categoría de actuario y se produci
 
 Categoría para concursar para el cargo de magistrado
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 146.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2018*
 
 En los concursos de oposición para la plaza de magistrado, únicamente podrán participar los jueces de partido que reúnan los requisitos exigidos por el artículo 85 de la Constitución Política para el Estado de Guanajuato.
 
@@ -2273,9 +2273,9 @@ VII. En el caso de que ninguno de los aspirantes obtuviera calificación aprobat
 
 VIII. De todo lo anterior se levantará acta y el presidente del jurado declarará quien o quienes hayan resultado aprobados y se procederá a la realización de los trámites respectivos.
 
-*REFORMADO SU ACÁPITE, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 152.
+
+*REFORMADO SU ACÁPITE, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Prueba práctica para jueces de partido, jefes de unidad de causa y gestión, y encargados de sala del sistema penal acusatorio y oral
 
@@ -3131,9 +3131,9 @@ Para efectos de sanción, se considerará como una sola falta la conducta cometi
 
 Supuestos de separación de magistrados y consejeros
 
-*REFORMADO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 20 DE ABRIL DE 2018*
 
 La separación de magistrados y consejeros sólo procederá en los términos y en la forma a que se refieren los artículos 63, 82, 86, 124 y 126 de la Constitución Política para el Estado de Guanajuato.
 
@@ -3225,9 +3225,9 @@ Los servidores públicos del Poder Judicial asignados a estas oficinas harán co
 
 Multa por queja o denuncia maliciosa
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 226.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Si el Pleno del Supremo Tribunal de Justicia o el Consejo del Poder Judicial estimaren que la queja o denuncia fue interpuesta maliciosamente, se impondrá al promovente o a su representante o abogado, o a ambos, una multa de treinta a ciento veinte veces la Unidad de Medida y Actualización diaria vigente al momento de interponerse.
 
@@ -3619,9 +3619,9 @@ Supletoriedad
 
 Será aplicable supletoriamente el Código de Procedimientos Civiles para el Estado de Guanajuato, en la tramitación del recurso administrativo de revisión.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ### TÍTULO DECIMOSEGUNDO · CONFLICTOS LABORALES, EXCITATIVA DE JUSTICIA Y QUEJA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
 
 #### Capítulo I · Conflictos Laborales entre el Poder Judicial y sus Servidores
 
@@ -3695,9 +3695,9 @@ P.O. 28 DE NOVIEMBRE DE 2014)
 
 Código Nacional de Procedimientos Penales
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 278.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Interposición de la queja
 
@@ -3705,9 +3705,9 @@ La queja prevista por el artículo 135 del Código Nacional de Procedimientos Pe
 
 La queja podrá interponerse ante el órgano jurisdiccional de primera instancia omiso o directamente ante el Consejo del Poder Judicial.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 279.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Trámite de la queja presentada ante el Consejo del Poder Judicial
 
@@ -3717,9 +3717,9 @@ Transcurrido el plazo para la rendición del informe, con éste o sin él, el Co
 
 En ningún caso, el Consejo podrá ordenar al Órgano jurisdiccional los términos y condiciones en que deberá subsanarse la omisión, debiéndose limitar su resolución a que se realice el acto omitido.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 280.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Trámite de la queja presentada ante el órgano jurisdiccional omiso
 
@@ -3733,15 +3733,15 @@ P.O. 28 DE NOVIEMBRE DE 2014)
 
 ### TÍTULO DECIMOTERCERO · INDEMNIZACIÓN EN CASO DE RECONOCIMIENTO DE INOCENCIA
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE NOVIEMBRE DE 2014*
-
 #### Capítulo Único
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 28 DE NOVIEMBRE DE 2014*
 
 De la indemnización en caso de reconocimiento de inocencia a que se refiere el Código Nacional de Procedimientos Penales y de revisión de sentencia a que se refiere la Ley del Proceso Penal para el Estado de Guanajuato y el Código de Procedimientos Penales para el Estado de Guanajuato
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 281.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Derecho del sentenciado a ser indemnizado
 
@@ -3751,9 +3751,9 @@ La multa pagada injustamente será devuelta con actualización.
 
 En su resolución, la sala deberá establecer la conducta que hubiere propiciado el error judicial.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 282.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Supuestos en los que no procede la indemnización
 
@@ -3761,25 +3761,25 @@ No procederá la indemnización cuando la sentencia condenatoria sobre la que se
 
 Bases para el cálculo de la indemnización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 283.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 La indemnización se calculará con base en el promedio diario de los ingresos percibidos por el sentenciado durante el mes anterior a la privación injustificada de su libertad o al indebido internamiento o inhabilitación, pero esa base diaria no podrá exceder de veinte veces la Unidad de Medida y Actualización diaria vigente al momento en que haya iniciado la medida injustamente padecida, con los incrementos que haya habido durante el periodo correspondiente. Cuando se desconozca el promedio diario de ingresos, la base para el cálculo será la Unidad de Medida y Actualización diaria vigente en el momento en que se inició la injusta privación de libertad o inhabilitación, tomando en cuenta también sus incrementos.
 
 Para los efectos de la determinación de la indemnización, se computará el tiempo que, el que tiene derecho a la indemnización, haya sido sujeto a una medida restrictiva o privativa de la libertad.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 284.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Titular de la obligación indemnizatoria
 
 Corresponde al Poder Judicial del Estado la obligación de indemnizar al sentenciado, con independencia del derecho a repetir en contra de quien intencionalmente haya provocado el error judicial o haya incurrido negligentemente en él.
 
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
-
 ###### Artículo 285.
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
 Legitimación para recibir la indemnización en caso de muerte del sentenciado injustamente
 

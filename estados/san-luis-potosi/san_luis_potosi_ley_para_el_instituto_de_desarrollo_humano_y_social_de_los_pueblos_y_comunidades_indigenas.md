@@ -447,19 +447,19 @@ El Instituto queda sujeto a las reglas de contabilidad, presupuesto y gasto púb
 
 Las relaciones laborales entre el personal y el Instituto, se regirán por la Ley de los Trabajadores al Servicio de las Instituciones Públicas del Estado de San Luis Potosí.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 05 DE SEPTIEMBRE DE 2015*
-
 #### Capítulo IX · De la Auditoría Social de Municipios con Presencia Indígena
 
-*ADICIONADO P.O. 05 DE SEPTIEMBRE DE 2015*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 05 DE SEPTIEMBRE DE 2015*
 
 ###### ARTÍCULO 34.
 
-La Auditoría Social de Municipios con Presencia Indígena, será un órgano ciudadano que dependerá directamente del Consejo Consultivo del Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas.
-
 *ADICIONADO P.O. 05 DE SEPTIEMBRE DE 2015*
 
+La Auditoría Social de Municipios con Presencia Indígena, será un órgano ciudadano que dependerá directamente del Consejo Consultivo del Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas.
+
 ###### ARTÍCULO 35.
+
+*ADICIONADO P.O. 05 DE SEPTIEMBRE DE 2015*
 
 Son funciones de la Auditoría Social de Municipios con presencia Indígena:
 

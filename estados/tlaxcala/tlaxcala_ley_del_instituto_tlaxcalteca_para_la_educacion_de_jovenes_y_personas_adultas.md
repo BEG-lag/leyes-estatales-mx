@@ -19,17 +19,17 @@ congress_last_reform: '2025-11-13'
 
 Se crea el Instituto Tlaxcalteca para la Educación de Jóvenes y Personas Adultas, como Organismo Público Descentralizado de la Administración Pública del Estado de Tlaxcala, dotado de personalidad jurídica y patrimonio propio, cuyo domicilio principal estará ubicado en la Ciudad de Tlaxcala.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto Tlaxcalteca para la Educación de Jóvenes y Personas Adultas, en adelante el Instituto, tendrá por objeto prestar los servicios de alfabetización, educación básica, media superior y superior, la formación y certificación de habilidades para el trabajo, mediante contenidos curriculares que atiendan las necesidades educativas específicas de ese sector de la población, apoyada en la solidaridad social, orientado a personas mayores de 15 años de edad.
 
 La educación de jóvenes y personas adultas, formará parte del Sistema Educativo Nacional y deberá cumplir con los planes y programas de estudio que rigen esta modalidad educativa no escolarizada, en congruencia con la normatividad establecida por el Instituto Nacional para la Educación de los Adultos.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto Tlaxcalteca para la Educación de Jóvenes y Personas Adultas para el cumplimiento de su objeto, tendrá las atribuciones siguientes:
 
@@ -69,9 +69,9 @@ XVII. Las demás que le encomiende esta Ley y demás leyes en la materia que res
 
 #### Capítulo Segundo · Del Patrimonio.
 
-*REFORMADO PRIMER PÁRRAFO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 4.
+
+*REFORMADO PRIMER PÁRRAFO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El patrimonio del Instituto se integrará por:
 
@@ -91,17 +91,17 @@ VII.- Los fideicomisos en los que se le señale como fideicomisario; y
 
 VIII.- Los demás bienes, derechos y recursos que adquiera por cualquier otro título legal.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 5.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Los fondos que reciba el Instituto, serán destinados exclusivamente al cumplimiento de su objeto y se depositarán en una o varias instituciones de crédito, cuyas cuentas e inversiones serán manejadas conforme a las disposiciones que les sean aplicables o que determine la Junta Directiva de este Instituto.
 
 #### Capítulo Tercero · De la Administración.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto contará con los órganos de gobierno y administración siguientes:
 
@@ -109,9 +109,9 @@ I. Junta Directiva, y
 
 II. Dirección General.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La Junta Directiva, es el órgano superior del Instituto y se integrará de la manera siguiente:
 
@@ -137,9 +137,9 @@ Cada vocalía podrá designar mediante escrito a su respectiva persona suplente,
 
 Podrán ser invitadas a las sesiones personas que guarden relación con el objeto del Instituto.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Corresponde a la Junta Directiva:
 
@@ -179,9 +179,9 @@ XVII. Otorgar y revocar poderes en los términos y condiciones que el Instituto 
 
 XVIII. Las demás que señalen la Ley de la materia y el Reglamento Interior del Instituto.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La Presidencia de la Junta Directiva tendrá las atribuciones siguientes:
 
@@ -195,9 +195,9 @@ IV. Resolver bajo su más estricta responsabilidad, aquellos asuntos de los que 
 
 V. Las demás que determinen otras disposiciones legales aplicables.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las vocalías tendrán las facultades y obligaciones siguientes:
 
@@ -213,9 +213,9 @@ V. Firmar las actas de las sesiones a las que asistieren, y
 
 VI. Desempeñar las atribuciones que les señale el Reglamento Interior del Instituto u otras disposiciones legales aplicables.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La Secretaría Técnica tendrá las atribuciones siguientes:
 
@@ -227,35 +227,35 @@ III. Dar seguimiento a los acuerdos y medidas adoptadas por la Junta Directiva e
 
 IV. Cumplir con las demás actividades o acuerdos que la propia Junta Directiva o la Presidencia le encomienden específicamente.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La Junta Directiva celebrará, por lo menos, una sesión trimestralmente y las demás que sean necesarias en cualquier tiempo, a fin de que se cumplan adecuadamente los objetivos del Instituto.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las sesiones de la Junta Directiva serán válidas cuando el quórum se integre con la mitad más uno de sus miembros, siempre que estuviere presente la persona titular de la Presidencia.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las resoluciones de la Junta Directiva se tomarán por mayoría de votos de sus integrantes presentes. La persona titular de la Presidencia tendrá voto de calidad en caso de
 
 empate.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto contará con una persona titular de la Dirección General designada y removida por la persona titular del Poder Ejecutivo, a propuesta en terna de la Junta Directiva, quien durará en su encargo cuatro años, quien podrá ser ratificada hasta por un periodo más.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La persona titular de la Dirección General deberá reunir los requisitos siguientes:
 
@@ -267,15 +267,15 @@ III. Poseer título profesional de nivel Licenciatura como mínimo, y
 
 IV. Tener experiencia docente, académica o administrativa.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La persona titular de la Dirección General actuará como representante legal del Instituto, de conformidad con los poderes que la Junta Directiva determine.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La persona titular de la Dirección General tendrá las facultades y obligaciones siguientes:
 
@@ -323,53 +323,53 @@ XXI. Las demás que le señalen la Ley de la materia, el Reglamento Interior del
 
 Sin perjuicio de lo anterior, la Dirección General deberá cumplir en lo conducente con lo dispuesto por la Ley de las Entidades Paraestatales del Estado de Tlaxcala.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto contará con Unidades Técnicas y Administrativas Centrales que tendrán a su cargo la aplicación de la normatividad, evaluación y control de sus actividades, mediante autorización de la Junta Directiva y cuyas funciones se establecerán en el Reglamento Interior.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 La organización, atribuciones y funciones de las Delegaciones y Coordinaciones, cuyo establecimiento haya sido autorizado por la Junta Directiva, se determinarán en el Reglamento Interior del Instituto, al frente de cada una de ellas habrá una persona delegada o coordinadora, según el caso, que será designada por la propia Junta, a propuesta de la Dirección General.
 
 #### Capítulo Cuarto · Del Patronato.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTICULO 21.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Instituto contará con un Patronato Pro-Educación que tendrá como objeto consolidar e incrementar el patrimonio del mismo, para el cabal cumplimiento de sus objetivos.
 
 El Patronato estará integrado por cinco miembros que serán nombrados y removidos libremente por la Junta Directiva.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 El Patronato se regirá conforme a lo dispuesto en sus estatutos.
 
 #### Capítulo Quinto · De los Organos de Vigilancia y de Control Interno.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Para la vigilancia y el control interno del Instituto, se estará a lo dispuesto en la Ley Orgánica de la Administración Pública del Estado de Tlaxcala y demás disposiciones aplicables.
 
 #### Capítulo Sexto · Del Régimen de Trabajo y de la Seguridad Social.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las relaciones de trabajo entre el Instituto y el personal se regirán por la Ley Federal de Trabajo o la Ley Laboral de los Servidores Públicos del Estado de Tlaxcala y sus Municipios, atendiendo la naturaleza de sus funciones o carácter del nombramiento.
 
-*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. 13 DE NOVIEMBRE DE 2025*
 
 Las y los trabajadores del Instituto Nacional para la Educación de los Adultos, que sean sujetos de transferencia al Instituto, continuarán incorporados al régimen obligatorio de seguridad social en los términos de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, conforme a lo previsto en el Convenio de Coordinación que para la Descentralización de los Servicios de Educación para Adultos, suscribieron con fecha 9 de agosto del año 2000, el Ejecutivo Federal por conducto de la Secretaría de Educación Pública, el Ejecutivo del Estado y el Instituto Nacional para la Educación de los Adultos, con la participación de la Federación de Sindicatos de Trabajadores al Servicio del Estado y el Sindicato Único de Trabajadores del Instituto Nacional para la Educación de los Adultos.
 

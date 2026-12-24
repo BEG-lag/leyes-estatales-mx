@@ -730,9 +730,9 @@ II. La implementación en su caso, de acciones para prevenir y combatir los deli
 
 III. Las que le otorguen el Fiscal General, la Constitución General, la Constitución del Estado, esta ley, su reglamento y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
 
 Deberes y atribuciones de la Fiscalía Especializada en la Investigación de Delitos de Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 

@@ -42,9 +42,9 @@ V. El Poder Judicial del Estado de Coahuila de Zaragoza.
 
 Las autoridades señaladas en este artículo, observarán y aplicarán los criterios y procedimientos previstos en esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De la interpretación de la Ley
 
@@ -162,9 +162,9 @@ XLII. Secretaría de Infraestructura: La Secretaría de Infraestructura, Desarro
 
 XLIII. La Secretaría de Inversión Pública Productiva: La Dependencia, que a nivel Estatal fungirá como entidad pública interesada para los efectos de la presente Ley y su Reglamento.
 
-*ADICIONADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 6 BIS.
+
+*ADICIONADO, P.O. 19 DE MARZO DE 2021*
 
 Procesos de pre-inversión de entidades estatales
 
@@ -200,9 +200,9 @@ III. Aquellas cuya fuente de pago al desarrollador proviene de una combinación 
 
 ##### SECCIÓN PRIMERA · DE LAS AUTORIDADES EN MATERIA DE ASOCIACIONES PÚBLICO PRIVADAS
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De las autoridades en materia de asociaciones público privadas
 
@@ -630,9 +630,9 @@ El Ejecutivo Estatal y los municipios deberán presentar informes trimestrales a
 
 Del fondo para análisis y preparación de proyectos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 La Secretaría creará un fondo para los análisis y preparación de los proyectos, de conformidad con la suficiencia presupuestaria disponible y en estricto cumplimiento a las disposiciones normativas del gasto público estatal aplicables y, que será administrado por la Secretaría de Inversión Pública Productiva y la Secretaría conforme a lo que se disponga en el Reglamento y a lo establecido en los lineamientos técnicos y financieros según corresponda.
 
@@ -690,9 +690,9 @@ XIV. Los demás que indiquen, en su caso, los lineamientos técnicos, los lineam
 
 El dictamen de viabilidad deberá publicarse en CompraNet y en la página de internet oficial de la Secretaría de Inversión Pública Productiva, y en su caso, del ayuntamiento correspondiente, dentro de los cinco días hábiles siguientes a la fecha en que haya sido emitido.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De la solicitud a la Secretaría de Inversión Pública Productiva
 
@@ -706,9 +706,9 @@ III. Justificación y conveniencia; y
 
 IV. Alineación con el Plan Estatal de Desarrollo.
 
-*ADICIONADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 47 BIS.
+
+*ADICIONADO, P.O. 19 DE MARZO DE 2021*
 
 De la integración del expediente y su validación
 
@@ -770,9 +770,9 @@ El Comité de Proyectos y el Comité Municipal de Proyectos definirán la viabil
 
 El dictamen de viabilidad contendrá la declaración de haberse revisado el resumen ejecutivo a que se refiere el artículo 47 BIS fracción III de esta Ley, así como el pronunciamiento sobre la viabilidad del proyecto en cuestión.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 Del registro del proyecto
 
@@ -878,9 +878,9 @@ La viabilidad del proyecto presentado mediante una propuesta no solicitada, debe
 
 De la aclaración o información adicional de las propuestas no solicitadas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 58.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 Durante el plazo de análisis de las propuestas no solicitadas, se podrá requerir por escrito al promotor de las mismas, aclaraciones, información adicional, o realizar análisis complementarios, por parte de la Secretaría de Inversión Pública Productiva, de la Secretaría, del Comité de Proyectos, del Comité Municipal de Proyectos o de la entidad pública, estableciendo el plazo en que deberá atender el requerimiento respectivo considerando los límites establecidos en el artículo 54 de esta Ley.
 
@@ -964,9 +964,9 @@ La presentación de una propuesta no solicitada, tiene naturaleza de una declara
 
 De la validación de los proyectos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 La Secretaría de Inversión Pública Productiva, deberá remitir el expediente integrado que contenga los análisis a que se refiere el artículo 46 de esta Ley a la Secretaría de Infraestructura, a la Secretaría y, en su caso, al COPLADEC, conforme a lo señalado en el artículo 47 BIS de esta Ley.
 
@@ -992,9 +992,9 @@ Una vez que la Secretaría de Infraestructura y la Secretaría hayan validado la
 
 Del dictamen de viabilidad del Comité de Proyectos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 70.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 La Secretaría de Inversión Pública Productiva, conforme al procedimiento señalado en el Reglamento, remitirá el resumen ejecutivo del proyecto, a que se refiere el artículo 47 BIS, fracción III, al Comité de Proyectos a través de su Secretario Técnico para su análisis y, en su caso, emisión del dictamen de viabilidad.
 
@@ -1036,9 +1036,9 @@ El Reglamento de esta Ley señalará los elementos a considerar para la emisión
 
 Del registro de proyectos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 73.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 La entidad pública interesada en llevar a cabo un proyecto remitirá el expediente respectivo a la Secretaría de Inversión Pública Productiva para la integración del registro de cartera de proyectos, conforme al siguiente proceso:
 
@@ -1082,9 +1082,9 @@ Dentro de esta clasificación deberán identificarse los proyectos que correspon
 
 De la publicación del registro de cartera de proyectos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE MARZO DE 2021*
 
 La Secretaría de Inversión Pública Productiva y la Tesorería Municipal abrirán en su portal de internet una sección relativa a los proyectos que integran el registro de la cartera de proyectos de asociación público privada, donde publicarán de manera sistemática, conforme al proceso señalado en el artículo 73, la información siguiente:
 
@@ -1504,9 +1504,9 @@ En casos de urgencia o en los que se ponga en riesgo la seguridad de los usuario
 
 ##### SECCIÓN PRIMERA · DE LAS GENERALIDADES DE LA ADJUDICACIÓN DE LOS PROYECTOS
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 111.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De la encargada del procedimiento de adjudicación
 
@@ -1584,9 +1584,9 @@ A todos los actos del procedimiento de adjudicación, la convocante podrá invit
 
 ##### SECCIÓN SEGUNDA · DEL CONCURSO
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 119.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De las características del concurso
 
@@ -2174,9 +2174,9 @@ Del resguardo de la información del proyecto
 
 Las entidades públicas conservarán en forma ordenada y sistemática toda la documentación e información electrónica, comprobatoria de los actos y contratos materia del presente ordenamiento, cuando menos por un lapso de cinco años, contados a partir de la fecha de terminación del contrato; excepto la documentación contable, en cuyo caso se estará a lo previsto por las disposiciones aplicables.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 176.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 De la integración de información en el registro de cartera de proyectos
 
@@ -2184,9 +2184,9 @@ Las entidades públicas deberán remitir a la Secretaría de Inversión Pública
 
 De la publicación del registro
 
-*REFORMADO, P.O. 19 DE MARZO DE 2021*
-
 ###### Artículo 177.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2021*
 
 La Secretaría de Inversión Pública Productiva coordinará y publicará el registro a que se refieren los artículos 75 y 76 para efectos estadísticos con la información relativa a los proyectos.
 

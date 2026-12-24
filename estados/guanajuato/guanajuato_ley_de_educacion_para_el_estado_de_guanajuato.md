@@ -1231,17 +1231,17 @@ adultas y formación para el trabajo
 
 ##### Sección I · Educación Especial
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Derecho a la educación especial
 
 En la aplicación de esta Ley, se garantizará el derecho a la educación especial, dirigida a los educandos que tienen condiciones especiales o que enfrenten barreras para el aprendizaje y la participación.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Propósito de la Educación Especial
 
@@ -1255,9 +1255,9 @@ De igual forma, comprenderá los servicios y programas que brinden orientación 
 
 Las autoridades educativas, atendiendo a la demanda de estos servicios, establecerán de manera creciente centros de servicios de educación especial o sus equivalentes, con la infraestructura física educativa y recursos necesarios en cada municipio. Asimismo, fortalecerán la educación especial y la educación inicial.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Inclusión de las personas con discapacidad
 
@@ -1267,9 +1267,9 @@ El Estado garantizará a las personas con discapacidad, competencias que les per
 
 Así mismo, se promoverá la implementación del modelo de educación dual para personas con discapacidad, garantizando medidas en favor de la accesibilidad y los ajustes razonables
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Obligaciones en materia de educación especial
 
@@ -1291,49 +1291,49 @@ VII. Realizar acciones que tiendan a no impedir la inscripción de personas con 
 
 VIII. Las demás previstas en la Ley General de Educación y demás normatividad aplicable.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Atención en planteles de educación básica y media superior
 
 Tratándose de personas con discapacidad y con trastornos generalizados del desarrollo, se favorecerá su atención en los planteles de educación básica y media superior, sin que esto cancele su posibilidad de acceder a las diversas modalidades de educación especial atendiendo a sus necesidades.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Ajustes razonables
 
 Las instituciones educativas públicas o particulares realizarán ajustes razonables y aplicarán métodos, técnicas, materiales específicos y las medidas de apoyo necesarias para garantizar la satisfacción de las necesidades básicas de aprendizaje de los educandos y el máximo desarrollo de su potencial para la autónoma integración a la vida social y productiva.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Formación y capacitación de maestros en educación especial
 
 La formación continua y capacitación de las maestras y maestros promoverá la educación especial y desarrollará las competencias necesarias para la adecuada atención de los educandos.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Enfoques de la educación especial
 
 La educación especial incorporará los enfoques de inclusión e igualdad sustantiva en las escuelas de educación básica y media superior que atiendan a educandos con discapacidad, con trastornos generalizados del desarrollo, o bien aptitudes sobresalientes, considerando la capacitación y orientación a los padres de familia, personal docente, directivo y de apoyo de las escuelas regulares.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 85.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Observancia de la normatividad aplicable
 
 La prestación de los servicios educativos a las personas con discapacidad, y trastornos generalizados del desarrollo, atenderá además de lo dispuesto por la legislación en materia educativa, a las disposiciones en materia de accesibilidad señaladas en la Ley General para la Inclusión de las Personas con Discapacidad; la Ley de Inclusión para las Personas con Discapacidad en el Estado de Guanajuato; la Ley General de los Derechos de Niñas, Niños y Adolescentes; la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista; la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato; y demás normativa aplicable.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Centros de Atención Múltiple
 
@@ -1341,9 +1341,9 @@ Los Centros de Atención Múltiple, prestarán servicios de educación especial,
 
 Asimismo, las autoridades educativas promoverán y facilitarán la continuidad de los estudios en los tipos de educación media superior y superior.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Garantía de la educación inclusiva
 
@@ -1363,9 +1363,9 @@ V. Las demás que establezcan la Ley General de Educación y la presente Ley.
 
 ##### Sección II · Educación Indígena
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Derechos educativos, culturales y lingüísticos
 
@@ -1373,17 +1373,17 @@ El Estado garantizará el ejercicio de los derechos educativos, culturales y lin
 
 La educación indígena debe atender las necesidades educativas de las personas, pueblos y comunidades indígenas con pertinencia cultural y lingüística; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de las culturas.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 89.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Realización de consultas
 
 Las autoridades educativas consultarán de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, cada vez que prevea medidas en materia educativa, relacionadas con los pueblos y comunidades indígenas o afromexicanas, respetando su autodeterminación en los términos del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos y de la Constitución Política para el Estado de Guanajuato.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 90.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Educación Indígena
 
@@ -1393,9 +1393,9 @@ Las autoridades educativas garantizarán que esta educación sea bilingüe e int
 
 La prestación de la educación indígena atenderá además de lo dispuesto por la legislación en materia educativa, a lo señalado por la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, la Ley para la Protección de los Pueblos y Comunidades Indígenas en el Estado de Guanajuato y demás disposiciones normativas.
 
-*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
-
 ###### Artículo 91.
+
+*REFORMADO, P.O. 20 DE ABRIL DEL 2023*
 
 Obligaciones en materia de educación indígena
 
@@ -2027,9 +2027,9 @@ Además, colaborarán con las autoridades educativas y escolares, para que sus h
 
 Orientación para las familias de los educandos
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 En el ámbito de sus respectivas competencias, las autoridades educativas de la Entidad desarrollarán actividades de información y orientación para las familias de los educandos en relación con prácticas de crianza enmarcadas en el ejercicio de los valores, los derechos de la niñez, vínculo afectivo, buenos hábitos de salud, la importancia de una hidratación saludable, alimentación nutritiva, práctica de la actividad física, disciplina positiva, prevención de la violencia, educación sexual integral y reproductiva, prevención del embarazo infantil y adolescente, uso responsable de las tecnologías de la información, comunicación, lectura, conocimiento y aprendizaje digital y otros temas que permitan a los padres de familia, proporcionar una mejor atención y educación a sus hijas, hijos o pupilos.
 
@@ -2063,9 +2063,9 @@ XI. Manifestar, de ser el caso, su inconformidad ante las autoridades educativas
 
 XII. Las demás que se desprendan de las disposiciones aplicables.
 
-*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2024*
-
 ###### Artículo 162.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2024*
 
 Obligaciones de los padres de familia
 
@@ -2299,9 +2299,9 @@ Supervisión y control del servicio social
 
 Las instituciones educativas, los organismos del sector público y privado, así como los demás involucrados en la prestación del servicio social, son responsables en el ámbito de su competencia de la supervisión y control de los programas y actividades que se desarrollen para su cumplimiento.
 
-*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 185 bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Programas de servicio social bajo un enfoque inclusivo
 
@@ -2539,9 +2539,9 @@ La infraestructura física educativa de la Entidad deberá cumplir con las carac
 
 Las autoridades educativas y escolares promoverán la participación de los sectores público, social y privado, para optimizar y elevar la calidad de la infraestructura física educativa, en los términos que señalan las disposiciones jurídicas de la materia.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 214.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Sistema Nacional de información de la infraestructura física educativa
 
@@ -2571,9 +2571,9 @@ La comunidad educativa es corresponsable para el cuidado y conservación de la i
 
 Planeación financiera y administrativa para la infraestructura física educativa
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 218.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Las autoridades educativas, y la SOP en el ámbito de sus respectivas competencias, deberán desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
@@ -2597,9 +2597,9 @@ Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamien
 
 Concurrencia en la infraestructura física educativa
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
-
 ###### Artículo 220.
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2025*
 
 Corresponde a la Secretaría, en el ámbito de su competencia, por conducto de la SOP, promover ante los ayuntamientos y sectores público, social y privado, la concurrencia en: la construcción, equipamiento, mantenimiento, rehabilitación, reforzamiento, reconstrucción y rehabilitación de inmuebles e instalaciones destinados al servicio público educativo.
 
@@ -2929,9 +2929,9 @@ Derivado de las acciones de vigilancia, si las autoridades respectivas identific
 
 Modos de vigilancia
 
-*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE 2025*
-
 ###### Artículo 257.
+
+*PÁRRAFO REFORMADO, P.O. 30 DE OCTUBRE 2025*
 
 Las visitas de vigilancia se llevarán a cabo en días y horas hábiles. Para tal efecto, se considerarán días inhábiles los establecidos en la Ley Federal del Trabajo y aquellos que se establezcan en el calendario oficial emitido por la Secretaría de Finanzas y demás que se determinen por la autoridad competente.
 

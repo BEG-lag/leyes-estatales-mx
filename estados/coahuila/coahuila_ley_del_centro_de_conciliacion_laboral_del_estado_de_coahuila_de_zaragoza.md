@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 Las disposiciones contenidas en la presente ley son de orden público, interés general y observancia obligatoria en todo el Estado y tienen como propósito establecer la organización y funcionamiento del Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza, en términos de lo dispuesto en los artículos 123, apartado A, fracción XX, segundo párrafo de la Constitución Política de los Estados Unidos Mexicanos, 590-E y 590-F de la Ley Federal del Trabajo y demás disposiciones legales aplicables.
 
@@ -28,15 +28,15 @@ Se crea el Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza, c
 
 El Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza, tiene por objeto prestar el servicio público de conciliación para la pronta y eficaz solución de los conflictos derivados de una relación laboral entre trabajadores y empleadores en el orden local, tendiente a conseguir un equilibrio entre los factores de la producción.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 El Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza tendrá su domicilio legal en la ciudad de Saltillo, y establecerá delegaciones en el territorio del Estado que se consideren necesarios para el cumplimiento de su objeto, las cuales contarán con una competencia territorial.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 El Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza, contará con los servidores públicos que requiera para el cumplimiento de sus funciones y sus atribuciones estarán contenidas en esta ley, en su reglamento interior y demás disposiciones aplicables.
 
@@ -46,9 +46,9 @@ Se considerarán trabajadores de confianza todos los servidores públicos de man
 
 El Servicio Profesional incorporará la perspectiva de género, el enfoque de derechos humanos, así como los mecanismos necesarios de gestión, promoción y compensación orientados a la jerarquización del empleo y la carrera pública.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -72,17 +72,17 @@ IX. SEFIRC: La Secretaría de Fiscalización y Rendición de Cuentas.
 
 X. Secretaría: La Secretaría del Trabajo del Estado de Coahuila de Zaragoza.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 5.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 En la operación del Centro prevalecerán los principios de certeza, independencia, legalidad, imparcialidad, confiabilidad, eficacia, objetividad, profesionalismo, transparencia, máxima publicidad y perspectiva de género.
 
 #### CAPÍTULO SEGUNDO · DE LAS ATRIBUCIONES DEL CENTRO
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 6.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 El Centro tiene las siguientes atribuciones:
 
@@ -154,9 +154,9 @@ Cuando la Junta de Gobierno así lo determine, se convocará a los organismos em
 
 *DEROGADO, TERCER PÁRRAFO, P.O. 9 DE JULIO DE 2021*
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 9.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 Los integrantes de la Junta de Gobierno podrán ser suplidos en las sesiones. Los suplentes serán designados por los integrantes propietarios para cubrir sus ausencias temporales, y estos deberán tener cuanto menos el nivel de director o su equivalente.
 
@@ -180,9 +180,9 @@ La Junta de Gobierno sesionará válidamente contando con la presencia del titul
 
 A las sesiones de la Junta de Gobierno podrá asistir el titular del Ejecutivo del Estado, a quien le corresponderá, en su caso, presidir la sesión con todas las atribuciones del titular de la Presidencia y éste tendrá el carácter de vocal.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 Las convocatorias y el orden del día se comunicarán por escrito especificando el asunto a tratar; se harán con al menos diez días de anticipación tratándose de sesión ordinaria y de un día si se trata de sesión extraordinaria, indicando en cada caso, lugar, fecha y hora en que se celebrará la sesión, remitiendo la documentación correspondiente,
 
@@ -192,9 +192,9 @@ Serán consideradas extraordinarias aquellas sesiones donde se traten asuntos qu
 
 El presidente podrá invitar a las sesiones a personas que tengan conocimientos o experiencia en los asuntos a tratar, quienes solo tendrán derecho a voz.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 La convocatoria a las sesiones deberá contener, como mínimo, los siguientes elementos:
 
@@ -210,9 +210,9 @@ V. El proyecto de orden del día propuesto por el Presidente de la Junta de Gobi
 
 VI. La información y los documentos, de forma adjunta, necesarios para el análisis de los puntos a tratar en la sesión, los cuales se distribuirán en medios impresos, electrónicos o magnéticos, según lo disponga el Presidente de la Junta de Gobierno o lo solicite cualquiera de los integrantes. En aquellos casos en que los temas a tratar en el orden del día de la sesión demanden una cantidad importante de documentación y por tanto, no sea posible acompañar a la convocatoria los anexos necesarios para la discusión de estos asuntos, así como la información y documentación relacionada, el Secretario Técnico pondrá a disposición de los integrantes toda la información y documentación necesaria a partir de la fecha de emisión de la convocatoria para que puedan ser consultados en un portal o sitio web o herramienta tecnológica que al efecto se proporcione, facilitando su acceso mediante claves de seguridad, lo cual se señalará en la propia convocatoria, debiendo justificar tales circunstancias. En tal caso, los integrantes podrán solicitar copia de esos anexos en cualquier momento.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 La Junta de Gobierno tendrá las siguientes atribuciones:
 
@@ -264,9 +264,9 @@ IV. Firmar conjuntamente con la o el Secretario Técnico la correspondencia y la
 
 V. Las demás dispuestas por la Ley Federal del Trabajo, la Ley de Entidades Paraestatales del Estado de Coahuila de Zaragoza, sus reglamentos y otras disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 9 DE JULIO DE 2021*
-
 ###### Artículo 15.
+
+*REFORMADO, P.O. 9 DE JULIO DE 2021*
 
 La persona Titular de la Secretaria Técnica de la Junta de Gobierno contará con las siguientes facultades:
 

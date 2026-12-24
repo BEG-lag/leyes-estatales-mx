@@ -17,15 +17,15 @@ congress_last_reform: '2026-11-05'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 1.
+
+*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
 
 Las disposiciones de esta Ley son de orden público y de observancia general en el Estado de Veracruz de Ignacio de la Llave, y tienen por objeto normar el funcionamiento y coordinación que en materia catastral compete a los Gobiernos Estatal y Municipales.
 
-*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 2.
+
+*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
 
 En el Estado de Veracruz de Ignacio de la Llave, son autoridades catastrales el Gobierno Estatal y los Gobiernos Municipales, los cuales ejercerán sus respectivas atribuciones de conformidad con lo dispuesto por la Ley Orgánica del Poder Ejecutivo, la Ley Orgánica del Municipio Libre, el Código de Procedimientos Administrativos para el Estado, esta Ley y demás disposiciones legales y reglamentarias aplicables.
 
@@ -343,9 +343,9 @@ Los propietarios o poseedores de bienes inmuebles solicitarán el registro de é
 
 Asimismo, deberán manifestar cualquier modificación realizada por concepto de nuevas construcciones, reconstrucciones, remodelaciones, demoliciones, así como del estado ruinoso de ellas, en el plazo que no excederá de treinta días contado a partir de la terminación de las obras.
 
-*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
-
 ###### Artículo 9.
+
+*REFORMADO POR ARTICULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NUMERO 547, G.O. 18 DE MARZO DE 2003*
 
 Los propietarios o poseedores, sus representantes, los inquilinos, administradores o cualquier otra persona encargada de un bien inmueble, están obligados a proporcionar a las autoridades catastrales o a los servidores públicos debidamente autorizados para ese efecto, los datos, documentos e informes que se les soliciten. De igual manera, permitirán el acceso al interior de los mismos y deberán proporcionar todas las facilidades para el levantamiento catastral. Para estos efectos, la autoridad catastral cumplirá con los requisitos y formalidades previstos en el Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -665,9 +665,9 @@ VII. Lo valores unitarios de las construcciones podrán presentarse en el format
 
 VIII. Los demás que establezca el Reglamento.
 
-*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 51.
+
+*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
 
 Los ayuntamientos deberán presentar al Congreso las propuestas de Tablas de Valores entre el uno y el treinta de abril del año anterior a aquél para el cual se proponen.
 

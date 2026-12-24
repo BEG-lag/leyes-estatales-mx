@@ -23,15 +23,15 @@ congress_last_reform: '2016-12-29'
 
 La presente Ley es reglamentaria del artículo 129 de la Constitución Política del Estado Libre y Soberano de Michoacán, en cuanto se refiere a la obligación del poder público de garantizar el desarrollo integral estatal, mediante el fomento del crecimiento económico, por lo que sus disposiciones son de orden público e interés social y tiene por objeto establecer las bases y procedimientos para la constitución, organización y funcionamiento de las Organizaciones Agrícolas en el Estado.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 2°.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 La interpretación y aplicación de las disposiciones contenidas en este ordenamiento, en la esfera administrativa, corresponderá al Ejecutivo Estatal a través de la Secretaría de Desarrollo Rural.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 3°.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -125,9 +125,9 @@ V. Vigilar el funcionamiento de las organizaciones agrícolas y aplicar en su ca
 
 VI. Las demás que le confieran esta Ley y su Reglamento.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 5°.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 El Estado considerará a las asociaciones agrícolas y a la unión agrícola estatal, como organismos de consulta y colaboración en función de lo establecido en la Ley de Desarrollo Rural Integral Sustentable del Estado de Michoacán de Ocampo y, en consecuencia, están obligadas a proporcionar los informes técnicos administrativos que les solicite la Secretaría.
 
@@ -135,9 +135,9 @@ El Estado considerará a las asociaciones agrícolas y a la unión agrícola est
 
 #### CAPITULO I · DE LAS ASOCIACIONES AGRICOLAS
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 6°.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 Las asociaciones agrícolas, son organizaciones con personalidad jurídica y patrimonio propio y con responsabilidad limitada o ilimitada, para el cumplimiento de sus fines, que deberán constituirse ante notario público, por diez o más productores, a fin de promover el desarrollo rural integral sustentable, así como la protección de los intereses económicos de sus agremiados.
 
@@ -161,9 +161,9 @@ V. Coadyuvar con las autoridades competentes para llevar a cabo programas de cap
 
 VI. Las demás que establezcan esta Ley y otras disposiciones jurídicas aplicables.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 8°.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 Los productores agrícolas agrupados en asociaciones agrícolas de carácter municipal o regional, ya sean mixtas o por sistema-producto, de conformidad con el Reglamento de esta Ley, tendrán los siguientes derechos y obligaciones:
 
@@ -183,9 +183,9 @@ Para los efectos legales que correspondan, las asociaciones agrícolas y la Uni�
 
 #### CAPITULO II · DE LA UNION AGRICOLA ESTATAL
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 La Unión Agrícola Estatal que se constituya de conformidad con esta Ley, se integrará por diez o más asociaciones agrícolas que se encuentren funcionando en el Estado, pudiendo formar parte de la misma, asociaciones agrícolas mixtas y de sistemas-producto, ya sean municipales o regionales, tendrán personalidad jurídica y patrimonio propio.
 
@@ -237,9 +237,9 @@ XV. Identificar y denunciar ante las autoridades competentes las tierras de prod
 
 XVI. Las demás que establezca esta Ley, su Reglamento y las demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 13.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 Las asociaciones agrícolas afiliadas a la Unión Agrícola Estatal tendrán los siguientes derechos:
 
@@ -307,9 +307,9 @@ En caso de extinción, la Asamblea General designará un Comité de liquidación
 
 Extinguida la Unión Agrícola Estatal, los bienes que queden como remanente se destinarán como donativo a las escuelas o instituciones de enseñanza e investigación agrícola pertenecientes al sistema educativo del Estado.
 
-*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2007*
 
 La Unión Agrícola Estatal constituirá el Centro Estatal para el Desarrollo Agrícola de Michoacán, mismo que estará vinculado al Centro de Agronegocios, al Centro Estatal de Capacitación y todos aquellos organismos que se derivan de la Ley de Desarrollo Rural Integral Sustentable del Estado de Michoacán de Ocampo, que tendrá como objetivo principal coordinar con los sectores público y privados el fomento de la comercialización de los productos agrícolas en las mejores condiciones, tanto en el mercado nacional como en el internacional.
 
@@ -357,9 +357,9 @@ El costo de los servicios que proporcionen el Centro Estatal para el Desarrollo 
 
 #### CAPITULO UNICO · DE LAS SANCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 Las sanciones por violaciones a la presente Ley serán aplicadas por la Secretaría, las que consistirán en amonestación o multa de diez hasta doscientas veces el valor diario de la Unidad de Medida y Actualización, de acuerdo a la gravedad de la falta y conforme al procedimiento previsto en el Reglamento de esta Ley.
 

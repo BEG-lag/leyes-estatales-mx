@@ -91,9 +91,9 @@ La información a que se hace referencia en el artículo anterior, deberá ser e
 
 #### Capítulo Tercero
 
-*DEROGADA, [denominación del Título] P.O. 15 DE JULIO DE 2025*
-
 ###### Artículo 10.
+
+*DEROGADA, [denominación del Título] P.O. 15 DE JULIO DE 2025*
 
 (DEROGADO, P.O. 15 DE JULIO DE 2025)
 
@@ -125,9 +125,9 @@ La falta de respuesta, interés o negativa del servidor público de ser evaluado
 
 De actualizarse el supuesto del artículo anterior, el Congreso deberá realizar los trámites legales conducentes para designar a quien deba cubrir la vacante que en su momento se genere.
 
-*REFORMADO, P.O. 15 DE JULIO DE 2025*
-
 ###### Artículo 17.
+
+*REFORMADO, P.O. 15 DE JULIO DE 2025*
 
 En el supuesto de que el servidor público aspire a la ratificación en el cargo, el Congreso previa evaluación del desempeño deberá pronunciarse al respecto a más tardar quince días naturales antes de la conclusión del encargo. De no resolver en el término previsto sin causa justificada, se entenderá que emite dictamen de ratificación.
 

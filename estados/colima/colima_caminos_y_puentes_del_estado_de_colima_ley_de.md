@@ -17,9 +17,9 @@ congress_last_reform: '2015-08-08'
 
 #### CAPÍTULO I · DEL ÁMBITO DE LA APLICACIÓN DE LA LEY
 
-*REFORMADO, DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La presente Ley es de orden público e interés social y tiene por objeto regular la construcción, operación, explotación, conservación y mantenimiento de los caminos y puentes de jurisdicción estatal.
 
@@ -385,9 +385,9 @@ X. Las demás que se establecen en el Reglamento de la Ley y el Reglamento Inter
 
 CAMINOS Y PUENTES
 
-*ARTÍCULO REFORMADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 7.
+
+*ARTÍCULO REFORMADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La Secretaría podrá llevar a cabo directamente la construcción, operación, explotación, conservación y mantenimiento de las vías de comunicación terrestres, mismas que son de utilidad pública e interés social, o podrá otorgar concesiones para tales efectos.
 
@@ -467,9 +467,9 @@ La Secretaría considerando la importancia del camino, la continuidad de la vía
 
 Asimismo la Secretaría podrá convenir con la federación o con los municipios del Estado, la construcción, conservación, reconstrucción y ampliación de tramos federales, estatales o municipales, en su caso.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 17 BIS.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La persona titular del Poder Ejecutivo podrá otorgar concesiones para construir, mantener, conservar y explotar caminos y puentes a los particulares o municipios, conforme al procedimiento establecido en la presente Ley; así como para mantener, conservar y explotar caminos estatales construidos o adquiridos por cualquier título por el Gobierno Estatal. En este último caso, las concesiones no podrán ser por plazos mayores a 20 años. La Secretaría garantizará, cuando haya vías alternas, la operación de una libre de peaje.
 
@@ -561,13 +561,13 @@ Las personas que deseen poner anuncios en inmuebles de su propiedad colindantes 
 
 Los ingresos por concepto de reparación del daño, utilización del derecho de vía y de multas que se impongan en términos de la presente Ley, serán destinados para cubrir gastos de reparación de la infraestructura pública dañada, así como la operación e inversión en tecnología y programas vinculados al sistema carretero del Estado.
 
-*REFORMADA SU DENOMINACIÓN DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 #### CAPÍTULO IV · DE LOS PERMISOS Y CONCESIONES
 
-*ADICIONADA DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
+*REFORMADA SU DENOMINACIÓN DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 ##### SECCIÓN I · DE LOS PERMISOS
+
+*ADICIONADA DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 ###### ARTÍCULO 34.
 
@@ -757,13 +757,13 @@ La persona titular de un permiso que hubiere sido revocado, estará imposibilita
 
 Los conceptos de pago se fijarán por la Secretaría, con criterios de cuantía que no tiendan de ninguna manera a la desproporción ni al pago de derechos injustos, sino que los mismos habrán de determinarse de acuerdo a lo señalado en el Reglamento de la presente ley, que contemplará el criterio menos lesivo para los particulares que hagan uso de las áreas del derecho de vía a que se refiere esta ley.
 
-*ADICIONADA DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ##### SECCIÓN II · DE LAS CONCESIONES
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
+*ADICIONADA DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 ###### ARTÍCULO 42 BIS.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Se requiere concesión para construir, operar, explotar, conservar y mantener los caminos y puentes de jurisdicción estatal.
 
@@ -777,9 +777,9 @@ Para otorgar las concesiones a las que el presente artículo se refiere, la Secr
 
 El otorgamiento de las concesiones es atribución de la persona Titular del Poder Ejecutivo del Estado de Colima, pudiendo esta delegar dicha atribución en favor de la persona titular de la Secretaría de Infraestructura, Desarrollo Urbano y Movilidad, exclusivamente, quien no podrá delegar la facultad delegada en su favor.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 1.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Para el otorgamiento de los títulos de concesión o la resolución de las prórrogas a que se refiere la presente Ley, la Secretaría deberá tramitar ante la Secretaría de Planeación, Finanzas y Administración, en términos del Reglamento de esta Ley, lo siguiente:
 
@@ -795,9 +795,9 @@ II. El registro en la cartera de programas y proyectos de inversión, en términ
 
 III. La determinación de las contraprestaciones que la persona concesionaria deba cubrir al Gobierno Estatal, en términos de las disposiciones jurídicas aplicables. Para efectos de esta fracción, la Secretaría deberá presentar a la Secretaría de Planeación, Finanzas y Administración la propuesta de dichas contraprestaciones.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 2.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Las concesiones a que se refiere este capítulo se otorgarán mediante concurso público, conforme a lo siguiente:
 
@@ -817,27 +817,27 @@ VI. La Secretaría, con base en el análisis comparativo de las proposiciones ad
 
 VII. No se otorgará la concesión cuando ninguna de las proposiciones presentadas cumpla con las bases del concurso o por caso fortuito o fuerza mayor. En este caso, se declarará desierto el concurso y se procederá a expedir una nueva convocatoria.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 3.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La Secretaría estará facultada para establecer modalidades en la explotación de caminos y puentes, sólo por el tiempo que resulte estrictamente necesario, de conformidad con el reglamento respectivo.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 4.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La Secretaría podrá autorizar, dentro de un plazo de 60 días naturales, contado a partir de la presentación de la solicitud, la cesión de los derechos y obligaciones establecidos en las concesiones o permisos, siempre que éstos hubieren estado vigentes por un lapso no menor a 3 años; que el cedente haya cumplido con todas sus obligaciones; y que el cesionario reúna los mismos requisitos que se tuvieron en cuenta para el otorgamiento de la concesión o permiso respectivos.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 5.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 En ningún caso se podrá ceder, hipotecar, ni en manera alguna gravar o enajenar la concesión, los derechos en ésta conferidos, los caminos y puentes, así como los bienes afectos a los mismos, a ningún Gobierno o Estado extranjeros.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 6.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 El título de concesión deberá contener, por lo menos:
 
@@ -859,9 +859,9 @@ VIII. Las contraprestaciones que deban pagarse al Gobierno del Estado de Colima,
 
 IX. Las causas de revocación y terminación.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 7.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Las concesiones terminan por:
 
@@ -885,9 +885,9 @@ IX. Las causas previstas en el título de concesión.
 
 La terminación de la concesión no exime a su titular de las responsabilidades contraídas, durante su vigencia, con el Gobierno del Estado de Colima y con terceros.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 8.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 La Secretaría podrá revocar las concesiones, si el concesionario:
 
@@ -917,15 +917,15 @@ Para el procedimiento de revocación se deberá observar el cumplimiento del pro
 
 El titular de una concesión que hubiere sido revocada, estará imposibilitado para obtener otro nuevo dentro de un plazo de 5 años, contado a partir de que hubiere quedado firme la resolución de respectiva.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 9.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Cumplido el término de la concesión, y en su caso, de la prórroga que se hubiere otorgado, la vía general de comunicación con los derechos de vía, pasarán al dominio del Estado de Colima, sin costo alguno y libre de gravamen.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 42 BIS 10.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Las concesiones y permisos a que se refiere esta Ley se ajustarán a las disposiciones en materia de competencia económica.
 
@@ -1103,43 +1103,43 @@ El que sin haber obtenido permiso, opere o aproveche el derecho de vía, perder�
 
 Ahora bien, en el caso de que dichas obras, objetos o instalaciones representen un peligro inminente que impida el libre tránsito, causando daños y perjuicios a cualquier persona física o moral, la Secretaría procederá al aseguramiento inmediato de las obras, objetos e instalaciones, y aplicará las sanciones previstas en el Capítulo VIII de la presente Ley.
 
-*REFORMADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Las sanciones previstas en esta Ley, se aplicarán sin perjuicio de la responsabilidad penal, civil o administrativa que resulte, ni de que, cuando proceda, la Secretaría revoque la concesión o permiso.
 
 #### CAPÍTULO VIII · DE LAS SANCIONES
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 A quien sin permiso previamente otorgado obstruya o invada de cualquier manera el derecho de vía, se le impondrá una sanción de cincuenta a quinientas unidades de medida y actualización, y en caso de que lo amerite, tendrá que cubrir financieramente las pérdidas que se ocasionen a la Secretaría o terceros, sin perjuicio de la obligación del particular a remover la instalación u objeto mueble del área invadida, en un tiempo perentorio de hasta 5 días hábiles, contados a partir de la notificación por parte de la Secretaría, o en el caso que proceda, la regularizar su situación.
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 A quien sin permiso previamente otorgado invada el derecho de vía mediante la ejecución de obras de carácter permanente dentro de éste, se le aplicará una sanción de trescientas a ochocientas unidades de medida y actualización, y en caso de que lo amerite, tendrá que cubrir financieramente las pérdidas que se ocasionen a la Secretaría o terceros; lo anterior sin menoscabo de la obligación del particular de demoler a su costa la obra ejecutada, en un tiempo perentorio de hasta 5 días hábiles, contados a partir de la notificación por parte de la Secretaría, o en el caso que proceda, la regularizar su situación.
 
 Si el particular hace caso omiso de remover la instalación que obstruya o invada el derecho de vía o de regularizar su situación, aparte de la sanción que establece el párrafo anterior, la Secretaría podrá retirarlos y asegurarlos previo inventario a costa del particular
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 Cuando se invada el derecho de vía con objetos muebles que se encuentren abandonados y que representen peligro al libre tránsito, la Secretaría considerando la peligrosidad que representen, podrá retirarlos y asegurarlos previo inventario que al efecto se realice, señalando el lugar donde serán depositados; y el infractor se hará acreedor a una multa 50 a 500 unidades de medida y actualización, y en caso de que lo amerite, tendrá que cubrir financieramente las pérdidas que se ocasionen a la Secretaría o terceros.
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 A quien dañe las carreteras y sus accesorios que se encuentran dentro de la Red Estatal de Carreteras descritas en el artículo 3 de esta Ley o aquellas que estén en proceso de construcción, ya sea por causas de negligencia, falta de pericia o del debido manejo, se le hará un avalúo de los daños ocasionados al patrimonio de la Secretaría por parte de la Dirección, mismo que tendrá que cubrir financieramente dentro de los 5 días hábiles siguientes al hecho, además que se hará acreedor a una multa de cincuenta a ciento cincuenta unidades de medida y actualización.
 
-*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO, DECRETO 133, P.O. 73, SUPL. 3, 22 NOV 2016*
 
 A quien sin permiso previamente otorgado instale señales o anuncios publicitarios dentro del derecho de vía, se le aplicará una sanción de cincuenta a trescientas unidades de medida y actualización, sin perjuicio de la obligación del particular a remover la instalación u objeto mueble del área invadida o regularizar su situación, en caso que proceda.
 
@@ -1151,23 +1151,23 @@ En caso de que el particular haga caso omiso de los supuestos establecidos en el
 
 Las multas, gastos y costos, a que se refiere esta Ley, se podrán constituir en créditos fiscales y su pago podrá ser exigido por las autoridades fiscales del Estado, en términos del Código Fiscal del Estado de Colima.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 69.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 En caso de reincidencia, la Secretaría podrá imponer una multa equivalente hasta el doble de las cuantías señaladas, salvo las excepciones o casos específicos previstos en esta Ley.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 70.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 El que sin haber previamente obtenido concesión o permiso de la Secretaría opere o explote caminos, puentes o paraderos, perderá en beneficio del Estado, las obras ejecutadas y las instalaciones establecidas.
 
 Una vez que la Secretaría tenga conocimiento de ello, procederá al aseguramiento de las obras ejecutadas y las instalaciones establecidas poniéndolas bajo la guarda de un interventor, previo inventario que al respecto se formule. Posteriormente al aseguramiento, se concederá un plazo de 10 días hábiles al presunto infractor para que presente las pruebas y defensas que estime pertinentes en su caso; pasado dicho término, la Secretaría dictará la resolución fundada y motivada que corresponda.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 71.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Al imponer las sanciones a que se refiere este Título, la Secretaría deberá considerar:
 
@@ -1177,9 +1177,9 @@ II. Los daños causados; y
 
 III. La reincidencia.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 72.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Salvo que la concesión establezca otro procedimiento particular, para declarar la revocación de las concesiones y permisos, suspensión de servicios y la imposición de las sanciones previstas en esta Ley, se estará a lo siguiente:
 
@@ -1189,9 +1189,9 @@ II. Presentadas las pruebas y defensas o vencido el plazo señalado en la fracci
 
 El Reglamento preverá las infracciones que corresponda en violación de la presente Ley.
 
-*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
-
 ###### ARTÍCULO 73.
+
+*ARTÍCULO ADICIONADO DECRETO 259, P.O. 10, SUPL. 2, 04 MARZO 2023*
 
 Contra las resoluciones dictadas con fundamento en esta Ley y sus reglamentos, se podrá interponer recurso de revisión conforme a lo dispuesto en la Ley de Procedimiento Administrativo del Estado de Colima y sus municipios.
 

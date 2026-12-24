@@ -17,15 +17,15 @@ congress_last_reform: '2010-12-24'
 
 #### CAPITULO I · DE LA NATURALEZA Y DEL OBJETO
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 1o.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 Se crea el Organismo Público Descentralizado Denominado "Red Estatal de Autopistas de Nuevo León", con personalidad jurídica y patrimonio propios, el cual, como parte integrante de la Administración Pública del Estado, tendrá a su cargo en forma exclusiva la planeación, proyección, promoción, conservación, construcción, explotación, administración y operación de todo el sistema Estatal de Autopistas de Cuota del Estado.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 El Organismo tendrá por objeto planear, proyectar, promover, conservar, construir, explotar, administrar y operar todas las autopistas de cuota que se establezcan en el territorio del Estado, cuya realización se lleve a cabo con recursos mayoritariamente estatales, o de aquellas respecto de las cuales cualquiera de las actividades antes mencionadas, le sean encomendadas por cualquier título legal.
 
@@ -179,9 +179,9 @@ VII. Las demás que establezcan las disposiciones jurídicas aplicables.
 
 Para el eficaz y eficiente despacho de los asuntos que le sean encomendados, el Director general se auxiliará de las unidades administrativas y del personal necesario para el ejercicio de sus atribuciones en los términos de la fracción III del artículo que antecede de esta Ley, de la Ley Orgánica de la Administración Pública y de las demás disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Para llevar a cabo las labores de vigilancia de la operación del organismo, habrá un Comisario designado por el Ejecutivo Estatal a propuesta de la Contraloría y Transparencia Gubernamental en los términos del artículo 33 Fracción VI de la Ley Orgánica de la Administración Pública del Estado de Nuevo León y las demás disposiciones jurídicas aplicables.
 
@@ -211,9 +211,9 @@ IV.- Las instalaciones, construcciones, maquinaria y demás activos que forman p
 
 V. Los créditos, donaciones y demás bienes muebles e inmuebles y derechos que adquiera por cualquier título legal.
 
-*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
-
 ###### ARTICULO 16o.
+
+*REFORMADO, P.O. 03 DE SEPTIEMBRE DE 2004*
 
 Excepto por lo dispuesto en el párrafo siguiente, las cuotas y tarifas que establezca el consejo de administración del ente paraestatal, por concepto del uso y aprovechamiento de los servicios de las autopistas estatales, que deba recaudar este organismo, se someterán a la aprobación definitiva del Ejecutivo del Estado.
 
@@ -221,9 +221,9 @@ Excepto por lo dispuesto en el párrafo siguiente, las cuotas y tarifas que esta
 
 En caso de que las cuotas de peaje y/o el derecho a percibirlas, se hayan afectado con fundamento en lo dispuesto por el Artículo 17 de esta Ley, el fiduciario o el organismo administrador de los recursos, podrán ser los que autoricen las modificaciones a las cuotas y tarifas, en la medida en que sea necesario para el cumplimiento de las obligaciones financieras derivadas de la afectación.
 
-*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2004*
-
 ###### ARTICULO 17o.
+
+*REFORMADO, P.O. 15 DE NOVIEMBRE DE 2004*
 
 Los recursos que perciba el organismo, se destinarán principalmente a cubrir sus costos de administración y operación, a la conservación de las autopistas que le sean propias y de aquellas cuyo mantenimiento, operación o administración le correspondan, y sus excedentes a la promoción, construcción, mejoramiento y ampliación de la red de autopistas del Estado; así como para fortalecer las finanzas públicas de éste.
 

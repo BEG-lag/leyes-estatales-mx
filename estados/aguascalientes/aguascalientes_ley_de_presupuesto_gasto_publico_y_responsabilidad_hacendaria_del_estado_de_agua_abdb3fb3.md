@@ -406,9 +406,9 @@ El Consejo de Armonización Contable del Estado de Aguascalientes, de acuerdo co
 
 #### CAPÍTULO I · De la Programación y Presupuestación del Gasto Público
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 7°.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 El proceso de programación y presupuestación tiene como finalidad orientar el Gasto Público hacia los objetivos, metas y estrategias contenidos en los planes de desarrollo y los programas que de éstos se derivan, debiendo incluir los principios de igualdad sustantiva y perspectiva de género y garantizando con ello el uso eficiente de los recursos públicos, en cada uno de los Programas Presupuestarios que desarrollen los Ejecutores de Gasto.
 
@@ -420,9 +420,9 @@ La Programación es la fase donde se definen, ordenan y jerarquizan los Programa
 
 La Presupuestación es la fase de asignación de los recursos financieros, humanos y materiales, para su aplicación al cumplimiento de los Programas Presupuestarios y demás programas.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 9° Bis.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 Los sujetos obligados de la presente Ley, llevarán a cabo la planeación, el diseño, programación, ejecución y evaluación del presupuesto, en el ámbito de su competencia, en cumplimiento a los principios de perspectiva de género e igualdad sustantiva.
 
@@ -470,9 +470,9 @@ III.- Las acciones que correspondan realizar conforme a los Criterios Generales 
 
 IV.- Las demás acciones que conforme a la Ley de Disciplina Financiera de las Entidades Federativas y sus Municipios deban realizarse.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Programación anual del Gasto Público del Estado, se realizará con apoyo en los Anteproyectos de Presupuesto del Estado que elaboren las Dependencias y Entidades del Ejecutivo en coordinación con la SEPLADE para cada ejercicio fiscal, y con base en:
 
@@ -526,9 +526,9 @@ VI.- Las políticas financieras, fiscales y crediticias que establezcan las Teso
 
 VII.- Los principios de igualdad sustantiva y perspectiva de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 14.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 En materia de programación y presupuesto, la SEPLADE y la COMUPLA, en el ámbito de sus respectivas competencias, y sin perjuicio de lo que establecen otras disposiciones legales, deberán:
 
@@ -554,9 +554,9 @@ II.- Asignar y distribuir los ingresos que forman parte de la Hacienda Pública,
 
 III.- Asesorar, en materia de presupuestación y contabilidad.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2017*
 
 Los Ejecutores de Gasto, al elaborar los Anteproyectos y Proyectos de Presupuestos, en su caso, deberán cumplir las disposiciones que regulan el proceso de programación, presupuestación y Evaluación del Desempeño, previstos en las disposiciones jurídicas aplicables, e incluirán:
 
@@ -610,25 +610,25 @@ VI.- Las previsiones del gasto de acuerdo con lo establecido en la clasificació
 
 VII.- Las demás previsiones que se estimen necesarias.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los Programas Presupuestarios de las Dependencias del Ejecutivo y de las Entidades del Ejecutivo, deberán ser analizados y compatibilizados por la SEPLADE, para que sean congruentes entre sí y respondan a los objetivos prioritarios del Plan de Desarrollo y de los programas que de éste se deriven, en los términos de las leyes aplicables.
 
 En el caso de los Municipios, esta función será llevada a cabo por la COMUPLA respecto a los programas que les corresponda.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 19.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Los Anteproyectos de Presupuesto del Estado se elaborarán por las unidades responsables de las Dependencias y Entidades del Ejecutivo en coordinación con la SEPLADE, estimando los costos para alcanzar los resultados cuantitativos y cualitativos previstos en las metas, así como los indicadores de desempeño para medir su cumplimiento.
 
 Estará a cargo de la SEPLADE concertar, coordinar, instaurar y evaluar, los programas de inversión, de desarrollo social y productivo, que se realicen con los recursos estatales o federales. Estará a cargo de la SEPLADE concertar, coordinar, instaurar y evaluar, los programas de inversión, de desarrollo social y productivo, que se realicen con los recursos estatales o federales.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 19 Bis.
+
+*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 Los sujetos obligados de la presente ley, impulsarán la igualdad sustantiva entre mujeres y hombres a través de la incorporación de la perspectiva de género, en la planeación, diseño, elaboración, ejecución, seguimiento y evaluación del presupuesto a través de las unidades responsables de la ejecución del gasto.
 
@@ -640,9 +640,9 @@ Las y los titulares de las dependencias y entidades, u órganos serán responsab
 
 El Presupuesto de Egresos del Estado y los Presupuestos de Egresos de los Municipios cubrirán los gastos durante el período del 1° de enero al 31 de diciembre del Ejercicio Fiscal correspondiente.
 
-*REFORMADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 27 DE FEBRERO DE 2017*
 
 Los Anteproyectos de Presupuesto del Estado y los Anteproyectos de Presupuesto de los Municipios, deberán sujetarse a los techos de gastos que dé a conocer la Secretaría y, en su caso, las Tesorerías. Los techos de financiamiento neto deberán ajustarse a lo establecido en la Ley de Deuda Pública y Disciplina Financiera del Estado de Aguascalientes y sus Municipios, y a la aplicación del Sistema de Alertas implementado por el Gobierno Federal. Para la elaboración de Presupuesto de Egresos que formulen los Poderes del Estado y los órganos Autónomos, tomaran en cuenta la situación económica y financiera nacional y la propia del Estado, procurando que el Gasto Público propuesto contribuya a un balance presupuestario sostenible, en los términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y demás disposiciones jurídicas aplicables.
 
@@ -700,9 +700,9 @@ En caso de que el saldo de los recursos del fideicomiso a que se refiere el segu
 
 El Presupuesto de Egresos del Estado y el Presupuesto de Egresos de los Municipios, así como demás documentos que dispongan los ordenamientos legales aplicables, deberán publicarse en los términos de la Ley General de Contabilidad Gubernamental. Asimismo, una vez que hayan sido aprobados dichos presupuestos por el Congreso y los Ayuntamientos de los Municipios, así como los dictámenes, acuerdos de comisiones y, en su caso, actas de aprobación correspondientes, deberán publicarse en términos de lo dispuesto por la Ley General de Contabilidad Gubernamental.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 22 Bis.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
 
 El Gasto Público propuesto por el Titular del Ejecutivo en el proyecto de Presupuesto de Egresos, aquél que apruebe (sic) Congreso o el propuesto por el Ayuntamiento en el Proyecto de Presupuesto de Egresos y el que se ejerza en el año fiscal, deberá contribuir a un Balance presupuestario sostenible.
 
@@ -722,9 +722,9 @@ En caso de que el Congreso modifique la Ley de Ingresos y el Presupuesto de Egre
 
 Debido a las razones excepcionales a que se refiere el Artículo 39 Bis de esta Ley, al aprobar el Congreso alguna Ley de Ingresos Municipal que resulte en un Balance presupuestario de recurso disponible negativo para el Municipio, el Tesorero Municipal será responsable de cumplir lo previsto en los párrafos tercero a quinto de este Artículo.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 22 Ter.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
 
 En materia de servicios personales, el Estado y los Municipios, observarán lo siguiente:
 
@@ -744,15 +744,15 @@ a) Las remuneraciones de los servidores públicos, desglosando las Percepciones 
 
 b) Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 22 Quáter.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
 
 Los recursos para cubrir adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos, podrán ser hasta por el 2 por ciento de los Ingresos totales del Estado. Para el caso de los Municipios, los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos, podrán ser hasta por el 2 por ciento de los Ingresos totales del respectivo Municipio.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2025*
-
 ###### Artículo 22 Quinquies.
+
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Las Dependencias y Entidades podrán realizar todos los trámites necesarios para llevar a cabo contrataciones de adquisiciones, arrendamientos y servicios, así como de obra pública y servicios relacionados con la misma, con el objeto de que los recursos se ejerzan oportunamente a partir del inicio del ejercicio fiscal correspondiente.
 
@@ -792,9 +792,9 @@ En caso de que la Secretaría otorgue la autorización para los efectos señalad
 
 La Secretaría emitirá la autorización especial prevista en este artículo en los términos de las fracciones I y II, en un plazo máximo de 10 días hábiles a partir de su presentación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2021*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2021*
 
 Los Anteproyectos de Presupuesto del Estado al igual que los Anteproyectos de Presupuesto de los Municipios, serán remitidos a más tardar el 20 de septiembre de cada año a la Secretaría o a las Tesorerías, según corresponda, para su revisión e incorporación al Proyecto de Presupuesto de Egresos del Estado o al Proyecto de Presupuesto de Egresos del Municipio.
 
@@ -810,9 +810,9 @@ Los Poderes Legislativo y Judicial, así como los órganos Autónomos deberán e
 
 El Proyecto de Presupuesto de Egresos del Estado deberá ser entregado al Titular del Ejecutivo por la Secretaría, en un tiempo razonable para su correspondiente presentación al Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2019*
-
 ###### Artículo 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2019*
 
 El Proyecto de Presupuesto de Egresos del Municipio deberá ser presentado al Ayuntamiento por el Tesorero Municipal antes del 30 de octubre del ejercicio fiscal inmediato siguiente.
 
@@ -928,9 +928,9 @@ IV.- El saldo del ejercicio fiscal anterior no corresponde al que se previó par
 
 V.- Se presenten casos fortuitos o dé fuerza mayor de los que derive la necesidad de adecuar el Presupuesto de Egresos.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
 
 Los Presupuestos de Egresos del Estado y de los Municipios. El Presupuesto de Egresos, podrán incurrir en un Balance presupuestario de recursos disponibles negativo cuando:
 
@@ -940,9 +940,9 @@ II. Sea necesario cubrir el costo de la reconstrucción provocada por los desast
 
 III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del Gasto no etiquetado observado en el Presupuesto de Egresos del ejercicio fiscal inmediato anterior, derivado de la implementación de ordenamientos jurídicos o medidas de política fiscal que, en ejercicios fiscales posteriores, contribuyan a mejorar ampliamente el Balance presupuestario de recursos disponibles negativo, ya sea porque generen mayores ingresos o menores gastos permanentes; es decir, que el valor presente neto de dicha medida supere ampliamente el costo de la misma en el ejercicio fiscal que se implemente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 39 Ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
 
 En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos del Estado o en las Leyes de Ingresos de los Municipios, el Titular del Ejecutivo o el Presidente Municipal, por conducto de la Secretaría o Tesorería, una vez ejercidos, en su caso, los recursos con los que cuenten en materia de estabilización de los ingresos, en conjunto con los recursos disponibles que deriven de la aplicación de reglas de disciplina financiera, a efecto de cumplir con el principio de sostenibilidad del balance presupuestario y del balance presupuestario de recursos disponibles, deberá aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
 
@@ -990,9 +990,9 @@ Toda propuesta de aumento o creación de gasto de los Presupuestos de Egresos, d
 
 No procederá pago alguno que no esté comprendido en el Presupuesto de Egresos, determinado por ley posterior o con cargo a Ingresos excedentes. El Gobierno del Estado y los Municipios deberán revelar en la cuenta pública y en los informes que periódicamente entreguen al Congreso, la fuente de ingresos con la que se haya pagado el nuevo gasto, distinguiendo el Gasto etiquetado y no etiquetado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2018*
-
 ###### Artículo 40 Bis.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2018*
 
 Los Ingresos Excedentes derivados de Ingresos de libre disposición del Estado o de los Municipios, deberán ser destinados a los siguientes conceptos:
 
@@ -1034,9 +1034,9 @@ Los montos presupuestarios de las Entidades del Ejecutivo no devengados que prov
 
 Cuando los recursos de naturaleza federal no se hayan ejercido en el período que les corresponde, los Ejecutores de Gasto se estarán a la normatividad federal aplicable.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 42.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
 
 Las Dependencias del Ejecutivo y las Entidades del Ejecutivo que elaboren proyectos de iniciativas de leyes y decretos que se tengan (sic) programado presentar al Congreso, así como reglamentos, decretos, convenios, acuerdos y demás documentos análogos que impliquen repercusiones financieras, realizarán una evaluación sobre su impacto presupuestal, el cual deberá adjuntarse al proyecto y remitirse a la Secretaría y a la Secretaría de Administración del Gobierno del Estado de Aguascalientes, previo a su trámite ante las demás instancias que proceda.
 
@@ -1090,9 +1090,9 @@ II.- Los calendarios de ministraciones presupuestales.
 
 En el mismo período señalado en el párrafo anterior, la Secretaría comunicará a las Dependencias del Ejecutivo, las Asignaciones Presupuestales autorizadas.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2018*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2018*
 
 Para el ejercicio del Gasto Público será indispensable la previa formalización de los pedidos, contratos o cualquier otro acto jurídico o administrativo análogo, en los que se disponga la obligación de efectuar un pago con cargo a los presupuestos aprobados.
 
@@ -1130,9 +1130,9 @@ La información señalada en el párrafo anterior deberá hacerse pública a tra
 
 VIII. Una vez concluida la vigencia del Presupuesto de Egresos, con excepción de lo dispuesto en el Artículo 55 de esta Ley, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio respetando los porcentajes mencionados en el Artículo 22 Quáter de esta Ley. En el caso de las Transferencias federales etiquetadas se estará a lo dispuesto en el Artículo 47 Bis de esta Ley.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 La Secretaría, previa instrucción de las Dependencias del Ejecutivo, o excepcionalmente de las Entidades del Ejecutivo, y en concordancia, cuando corresponda, con el expediente técnico aprobado por la SEPLADE, realizará los pagos a quien corresponda, para cubrir el gasto de capital.
 
@@ -1148,9 +1148,9 @@ Tratándose de gasto financiado con recursos públicos federales, la Secretaría
 
 La Secretaría en los casos previstos en el presente artículo, no será responsable ante las Autoridades Fiscalizadoras por el ejercicio del Gasto Público. Su responsabilidad se agota con la realización de los pagos por las instrucciones recibidas de las Dependencias del Ejecutivo o excepcionalmente por las Entidades del Ejecutivo, para cubrir el Gasto de Capital, Gasto Corriente o el Gasto Público Financiado con recursos federales; o con las entregas correspondientes a los calendarios de ministraciones correspondientes o cualquier otra Transferencia a las Entidades del Ejecutivo o demás Ejecutores de Gasto.
 
-*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 47 Bis.
+
+*ADICIONADO, P.O. 27 DE FEBRERO DE 2017*
 
 El Gobierno del Estado o los Municipios, a más tardar el 15 de enero de cada año, deberán reintegrar a la Tesorería de la Federación las Transferencias federales etiquetadas que, al 31 de diciembre del ejercicio fiscal inmediato anterior, no hayan sido devengadas por los Ejecutores del Gasto.
 
@@ -1160,9 +1160,9 @@ Los reintegros deberán incluir los rendimientos financieros generados.
 
 Para los efectos de este Artículo, se entenderá que el Estado, los Municipios o sus Ejecutores del Gasto han devengado o comprometido las Transferencias federales etiquetadas, en los términos previstos en el Artículo 4, Fracciones XIV y XV de la Ley General de Contabilidad Gubernamental.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 48.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 Durante el ejercicio fiscal se podrán realizar Reasignaciones Presupuestarias en las Dependencias del Ejecutivo y Entidades del Ejecutivo de conformidad a las reglas contenidas en el Presupuesto de Egresos del Estado.
 
@@ -1178,15 +1178,15 @@ II. Reasignaciones presupuestarias externas: Son aquellas que permiten realizar 
 
 Tratándose de las reasignaciones presupuestarias externas que pretendan realizar las Entidades del Ejecutivo, mismas que provengan de sus asignaciones presupuestales autorizadas y que de acuerdo con el calendario de ministración aún no hayan sido transferidas por parte de la Secretaría, se presentará ante ésta la solicitud de reasignación para su autorización. Dicha autorización no será requerida para el caso de aquellas reasignaciones presupuestarias externas de recursos que ya hubieren sido transferidos a las Entidades del Ejecutivo, o aquellos provenientes de sus ingresos propios, debiendo únicamente someterlas para aprobación a su Órgano de Gobierno conforme a la fracción II del Artículo 41 de la Ley para el Control de las Entidades Paraestatales del Estado de Aguascalientes, cumpliendo en todo caso con lo señalado en el párrafo anterior.
 
-*REFORMADO, P.O. 10 DE DICIEMBRE DE 2018*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2018*
 
 Una vez concluido el ejercicio fiscal en el cual se generaron las economías generadas de las Dependencias del Ejecutivo con motivo del ejercicio eficiente y eficaz del gasto público; los recursos mencionados en el Artículo 41 de la Ley, así como las economías generadas en ejercicios anteriores, deberán destinarse por la Secretaría, sin incluir los provenientes de las aportaciones federales y las Reasignaciones por Convenio, al fondo señalado en el Artículo 49 Bis.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 49 Bis.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
 La Secretaría en su carácter de fideicomitente único de la Administración Pública Centralizada, constituirá, mediante fideicomiso irrevocable, un fondo que permita mayor estabilidad financiera en las finanzas públicas del Gobierno del Estado, que se denominará Fondo de Estabilización, el cual no será considerado como Entidad del Ejecutivo, cuyo patrimonio se integrará con los recursos que provengan:
 
@@ -1208,9 +1208,9 @@ IV.- Del ejercicio de los derechos que como fideicomisario tiene el Gobierno del
 
 V.- De los recursos que el Comité Técnico del Fondo de Inversiones Público Productivas y Programas Prioritarios determine retornar al Fondo de Estabilización.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 49 Ter.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
 El fin principal del Fondo de Estabilización, será distribuir su patrimonio para permitir una mayor estabilidad financiera en las finanzas públicas del Gobierno del Estado, debiendo preverse en el contrato de fideicomiso lo siguiente:
 
@@ -1240,9 +1240,9 @@ b) Transferir el remanente de los recursos a la Secretaría para la creación de
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2025*
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 49 Quater.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
 El Fondo de Estabilización contará con un Comité Técnico, el cual se integrará con servidores públicos y con un miembro independiente, este último designado por los miembros de ese cuerpo colegiado.
 
@@ -1250,9 +1250,9 @@ Los servidores públicos miembros del Comité Técnico, no recibirán contrapres
 
 Las demás formalidades para la constitución y funcionamiento del Comité Técnico serán establecidas en el contrato de fideicomiso del Fondo de Estabilización.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
-
 ###### Artículo 49 Quinquies.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
 El Comité Técnico tendrá entre sus principales atribuciones:
 
@@ -1270,9 +1270,9 @@ V.- (DEROGADA, P.O. 16 DE DICIEMBRE DE 2019)
 
 VI.- Disponer y/o transferir los recursos del Fondo de Estabilización en los términos de la Fracción III del Artículo 49 Ter.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 49 Sexies.
+
+*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 Se crea el Fondo de Inversiones Público Productivas y Programas Prioritarios, a que hace referencia el Artículo 49 Ter, Fracción III, inciso b) de esta Ley, mismo que tiene por objeto disponer de los recursos para el desarrollo de proyectos o programas a través de las Dependencias del Ejecutivo, Entidades del Ejecutivo y fideicomisos no considerados como parte de las Entidades del Ejecutivo.
 
@@ -1296,9 +1296,9 @@ Los recursos que no se encuentren vinculados a obligaciones de pago en la fecha 
 
 De igual manera se podrán retornar al Fondo de Estabilización los recursos que no se encuentren comprometidos para proyectos y programas conforme a los fines de este fondo, con el propósito de dar atención en cualquier tiempo a la caída de ingresos federales, en los casos en que el saldo objetivo de la cuenta específica a que se refiere la Fracción I del Artículo 49 Ter de esta Ley, resulte insuficiente para compensar y darle cobertura a los ingresos del Gobierno del Estado, derivado de menores entregas del Fondo General de Participaciones y del Fondo de Estabilización de los Ingresos de las Entidades Federativas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2020*
-
 ###### ARTÍCULO 49 Septies.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2020*
 
 El Fondo de Inversiones Público Productivas y Programas Prioritarios, tendrá un Comité Técnico, el cual se integrará de la siguiente manera:
 
@@ -1338,9 +1338,9 @@ Las reglas de operación, lineamientos y demás disposiciones que resulten neces
 
 Las reglas de operación, así como los proyectos o programas de Inversión Público Productivas o Programas Prioritarios de las Dependencias, Entidades del Ejecutivo y Fideicomisos no considerados como parte de las Entidades del Ejecutivo que emita el Comité Técnico, deberán estar alineadas al Plan Estatal de Desarrollo mediante validación de la SEPLADE a través de dictamen técnico.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 50.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Cuando se realicen adecuaciones presupuestarias, derivadas de ampliaciones o reducciones presupuestarias, las Dependencias y Entidades del Ejecutivo o de los Municipios en su caso, podrán modificar sus Programas Presupuestarios en cuanto a sus objetivos, indicadores y metas, avisando de ello a la SEPLADE, en el ámbito estatal, y a la COMUPLA, en el ámbito municipal.
 
@@ -1364,9 +1364,9 @@ Los Ejecutores de Gasto que ejerzan recursos públicos federales, se apegarán a
 
 Los pagos con cargo al Presupuesto de Egresos serán justificados y comprobados con los documentos respectivos y se efectuarán preferentemente en forma electrónica mediante abono en cuenta de los beneficiarios, salvo en las localidades donde no haya disponibilidad de servicios bancarios, o bien, las circunstancias del caso exijan otro medio de pago.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
-
 ###### Artículo 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2025*
 
 Las Dependencias y Entidades del Ejecutivo, así como de los Municipios, podrán celebrar compromisos de pago plurianuales aprobados conforme a la Ley de Asociaciones Público-Privadas y Proyectos de Prestación de Servicios del Estado y Municipios de Aguascalientes, en los términos del Artículo 27, Fracción III y Fracción XXXIV, de la Constitución Política del Estado.
 
@@ -1400,9 +1400,9 @@ Los Ejecutores de Gasto, que pretendan asumir compromisos de pago que rebasen un
 
 Los compromisos no cubiertos durante el ejercicio fiscal en que se contrate, tendrán preferencia respecto de otras previsiones de gasto en los subsecuentes presupuestos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE FEBRERO DE 2017*
-
 ###### Artículo 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE FEBRERO DE 2017*
 
 Tratándose de Dependencias del Ejecutivo y Entidades del Ejecutivo, con excepción de los compromisos de pago contemplados en el Artículo 55 de esta Ley, para cubrir los compromisos devengados y no pagados al treinta y uno de diciembre de un ejercicio fiscal, además de respetar el porcentaje contemplado en el artículo 22 Quáter de esta Ley, se deberá cumplir con los siguientes requisitos:
 
@@ -1438,15 +1438,15 @@ Los recursos económicos de que dispongan los Ejecutores de Gasto serán sujetos
 
 La Evaluación del Desempeño que se realice en los términos de esta Ley, se efectuará sin perjuicio de lo que establezcan otras disposiciones legales.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
 La SEPLADE en el ámbito estatal y, tratándose de los municipios, las COMUPLA, serán las instancias técnicas de evaluación a que se refiere el segundo párrafo del Artículo 134 de la Constitución Política de los Estados Unidos Mexicanos y tendrán como propósito propiciar que los recursos económicos se asignen en los respectivos presupuestos con eficiencia, eficacia, economía, igualdad sustantiva, perspectiva de género, transparencia y honradez para satisfacer los objetivos a los que estén destinados.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 62.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Corresponderá a la SEPLADE y a las COMUPLA, en sus respectivas competencias, lo siguiente:
 
@@ -1468,15 +1468,15 @@ VIII.- Elaborar un informe anual que contenga los resultados de las evaluaciones
 
 IX.- Impartir a petición de parte capacitación en materia de Evaluación del Desempeño.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 El Titular del Ejecutivo, a través de la SEPLADE y a petición expresa del Congreso, del Poder Judicial y de los Órganos Autónomos, les proporcionará la asesoría y apoyo técnico que requieran en materia de evaluación del desempeño, así como todos los datos estadísticos, estudios o informes que soliciten y que sean necesarios para llevar a cabo tal evaluación en el ámbito de su competencia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Las atribuciones que esta Ley le confiere a la SEPLADE en materia de evaluación de desempeño, son sin perjuicio de las que tenga la Contraloría del Estado, así como de las que la legislación correspondiente confiera al Órgano Superior de Fiscalización del Estado de Aguascalientes.
 
@@ -1538,9 +1538,9 @@ El conjunto de la documentación contable consistente en libros de contabilidad,
 
 Las Dependencias y Entidades del Ejecutivo y de los Municipios en su caso, publicarán en Internet, en los términos de la legislación aplicable la información de los Programas Presupuestarios aprobados en sus presupuestos de egresos.
 
-*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2024*
-
 ###### Artículo 69.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2024*
 
 La SEPLADE y la COMUPLA publicarán en sus páginas oficiales de Internet, en los términos de la legislación aplicable en materia de transparencia, la información que se derive de los resultados de la aplicación de los indicadores del desempeño. Iguales obligaciones tendrán el Congreso y el Poder Judicial, así como los Órganos Autónomos en el ámbito de su competencia.
 
@@ -1584,17 +1584,17 @@ En el ámbito municipal, la facultad señalada en el párrafo anterior correspon
 
 Los Ejecutores de Gasto, estarán obligados a proporcionar a las Autoridades Fiscalizadoras, en el ámbito de sus respectivas competencias, toda la información que les soliciten para el cumplimiento de sus labores de vigilancia y verificación del ejercicio del Gasto Público.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 75.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2019*
 
 A la Contraloría del Estado, así como a los órganos de control interno del Congreso, del Poder Judicial, de los Órganos Autónomos y de los Municipios, en el ámbito de su competencia, quedará encomendada la vigilancia y verificación del Gasto Público, por medio de visitas, inspecciones y auditorías, sin detrimento de las facultades legales que correspondan al Órgano Superior de Fiscalización del Estado.
 
 Los servidores públicos de los Ejecutores de Gasto están obligados a proporcionar a dichas Autoridades Fiscalizadoras, en el ámbito de su competencia, todos los documentos, datos e informes que les soliciten.
 
-*REFORMADO, P.O. 7 DE MAYO DE 2018*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 7 DE MAYO DE 2018*
 
 La información contenida en los informes de avance de gestión financiera así como de la Cuenta Pública se publicará en los medios oficiales de difusión del Estado dentro de los 45 días naturales siguientes a que sea entregada al Congreso por la Secretaría, o por la autoridad competente del Municipio de que se trate. Además, cada uno de los poderes del Estado, los Municipios y los Órganos Autónomos, deberán difundir la información correspondiente en su página de Internet dentro de los treinta días naturales siguientes a su presentación.
 
@@ -1616,9 +1616,9 @@ El uso de los medios de identificación electrónica que se establezcan conforme
 
 Los Sujetos de esta Ley serán responsables por el incumplimiento a las disposiciones contenidas en esta Ley y serán sancionados política, administrativa y penalmente, en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 16 DE DICIEMBRE DE 2019*
 
 Las conductas previstas en el artículo 85 de la Ley General de Contabilidad Gubernamental, serán sancionadas en términos de la Ley aplicable en materia de responsabilidades administrativas.
 

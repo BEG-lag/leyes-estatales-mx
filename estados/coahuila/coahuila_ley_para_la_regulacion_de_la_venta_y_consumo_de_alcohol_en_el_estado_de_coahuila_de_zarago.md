@@ -40,9 +40,9 @@ V. Estimular la participación de la ciudadanía mediante la práctica de conduc
 
 Ámbito de aplicación
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 Corresponde la aplicación de esta Ley al Poder Ejecutivo del Estado de Coahuila de Zaragoza, por conducto de las Secretarías de Finanzas y de Gobierno, así como a los municipios en su esfera competencial. También coadyuvarán en ello, la Fiscalía General del Estado, las Secretarías de Seguridad Pública, de Educación y de Salud, y las áreas encargadas de seguridad pública y tránsito en los municipios del Estado.
 
@@ -282,9 +282,9 @@ II. Dar a conocer a los municipios y de las dependencias competentes, todas las 
 
 III. Restringir en fechas o períodos específicos el horario de funcionamiento de los establecimientos a que se refiere la presente ley, por causas de interés público, así como cuando lo determine la Ley Federal del Trabajo, el Código Federal de Instituciones y Procedimientos Electorales o el Código Electoral para el Estado de Coahuila Zaragoza.
 
-*REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
 Atribuciones de la Secretaría de Seguridad Pública y de la Fiscalía General del Estado
 
@@ -344,9 +344,9 @@ En la ruta turística enológica, se podrá suministrar solamente vinos coahuile
 
 Días Domingo
 
-*REFORMADO, P.O. 16 DE SEPTIEMBRE DE 2014*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 16 DE SEPTIEMBRE DE 2014*
 
 La venta de bebidas alcohólicas en envase cerrado en los establecimientos a que se refiere la fracción I del artículo anterior, estará permitido los días domingo, de las 10:00 a las 14:00 horas.
 
@@ -392,9 +392,9 @@ Las personas propietarias de los establecimientos regulados en esta Ley, deberá
 
 El incumplimiento de las obligaciones señaladas en el párrafo que antecede será causa de clausura inmediata del establecimiento.
 
-*ADICIONADO, P.O. 03 DE OCTUBRE DE 2025*
-
 ###### ARTÍCULO 19 BIS.
+
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2025*
 
 Las personas físicas y morales que se dediquen al desarrollo de la ruta turística enológica, se sujetarán, a lo establecido en el artículo anterior, así como a las siguientes obligaciones:
 
@@ -780,17 +780,17 @@ Cuando se presuma que los hechos revisten carácter delictivo, se procederá a l
 
 Requisitos
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 45.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para que proceda el otorgamiento del refrendo deberá presentarse ante la Secretaria de Finanzas en el mes de febrero, el pago de los derechos correspondientes que prevé la Ley de Hacienda para el Estado de Coahuila de Zaragoza, además, el titular de la licencia deberá exhibir la revalidación de la certificación municipal.
 
 Trámite
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para que proceda el trámite de refrendo de las licencias a que se refiere el presente capítulo, no se exigirá más requisito que el pago de los derechos correspondientes. Los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente ante la autoridad competente.
 
@@ -1170,9 +1170,9 @@ V. Participar, conjuntamente con los menores o incapaces a su cargo, en los trat
 
 Sanciones
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2020*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2020*
 
 Las sanciones aplicables por infracción a lo dispuesto en esta ley serán las siguientes:
 

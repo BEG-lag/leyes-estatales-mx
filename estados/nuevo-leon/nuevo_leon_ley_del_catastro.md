@@ -19,9 +19,9 @@ congress_last_reform: '2020-12-30'
 
 La presente Ley regula el control y valorización de los inmuebles ubicados en el Estado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 30 DE DICIEMBRE DE 1985*
-
 ###### ARTICULO 2o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 30 DE DICIEMBRE DE 1985*
 
 Corresponde a la Secretaría de Finanzas y Tesorería General del Estado la aplicación de la presente Ley.
 
@@ -43,15 +43,15 @@ d) El Instituto y Colegio Mexicano de Valuación de Nuevo León, A.C.
 
 e) Las personas o instituciones privadas cuya colaboración se requiera.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
 
 En los trámites catastrales a que se refiere esta Ley se podrán utilizar medios electrónicos o de cualquier otra tecnología, siempre que la información generada o comunicada a través de dichos medios, sea atribuible a las personas obligadas, y accesible para su ulterior consulta, en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 4.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
 La Junta Central Catastral se integrará por tres representantes oficiales, que designará el Secretario de Finanzas y Tesorero General del Estado y que tendrán el carácter de Presidente, Secretario y Vocal, un Representante de la Cámara de Propietarios de Bienes Raíces en el Estado, un representante del Instituto Mexicano de Valuación de Nuevo León, A. C., y un representante por parte del Municipio que corresponda, con el carácter de vocales. Se nombrarán suplentes para los integrantes de la Junta Central Catastral, quienes se encargarán de suplir las faltas temporales o definitivas de los propietarios. El Presidente tendrá voto de calidad en caso de empate.
 
@@ -59,17 +59,17 @@ La Junta Central Catastral se integrará por tres representantes oficiales, que 
 
 El Presidente de la Junta Central Catastral tendrá el carácter de Representante Legal de la misma.
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 5o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2001*
 
 La Junta Central Catastral, tendrá el carácter de permanente y se encargará de fijar los criterios generales aplicables en el Estado en materia de valorización y de revisar los valores que determine la Junta Municipal Catastral en los que exista desacuerdo de los particulares.
 
 *DEROGADO SEGUNDO PARRAFO, P.O. 27 DE DICIEMBRE DE 2001*
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Las Juntas Municipales Catastrales se integrarán por tres representantes oficiales, que designará el Tesorero Municipal, quienes tendrán el carácter de Presidente, Secretario y Vocal; por un representante de la Cámara de Propietarios de Bienes Raíces en el Estado o de otra Asociación de Propietarios en los lugares en donde dicha Cámara no tenga Delegación, un representante del Instituto Mexicano de Valuación de Nuevo León, A. C. y un representante de la Secretaría de Finanzas y Tesorería General del Estado, los cuales tendrán el carácter de vocales. El Presidente tendrá voto de calidad en caso de empate. Cuando en algún Municipio no haya Asociación de Propietarios, la Tesorería Municipal hará las designaciones de los representantes de los particulares, para cuyo efecto deberán reunir a un número no menor de diez propietarios de predios de los tres tipos que la Ley señala, para que del grupo se designe a las personas que deban representar a los propietarios en las Juntas Municipales Catastrales. Se nombrarán suplentes tanto para los representantes oficiales como para los los(SIC) particulares, quienes se encargarán de suplir las faltas temporales o definitivas de los propietarios.
 
@@ -77,9 +77,9 @@ Las Juntas Municipales Catastrales se integrarán por tres representantes oficia
 
 El Presidente de la Junta Municipal Catastral tendrá el carácter de Representante Legal de la misma. El funcionamiento de las Juntas Municipales Catastrales del Estado se regulará en los términos del reglamento de la Ley del Catastro.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 7o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 La Junta Municipal Catastral se encargará de emitir opinión sobre los estudios de valores unitarios del suelo y construcciones realizados o contratados por el Municipio que el Ayuntamiento propondrá al Congreso para su aprobación.
 
@@ -87,61 +87,61 @@ La Junta Municipal Catastral se encargará de emitir opinión sobre los estudios
 
 En los Municipios en que no se esté integrada la Junta Catastral Municipal, la opinión deberá ser solicitada por la Tesorería Municipal correspondiente, a la Junta Central Catastral.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1985*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1985*
 
 La Dirección de Catastro se compondrá de un Director y de los empleados técnicos y administrativos que designe el Ejecutivo del Estado.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 9o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 La Dirección de Catastro en coordinación con los Municipios, tendrá a su cargo la realización de los trabajos de limitación de regiones de cada Municipio del Estado, dividiéndolo en zonas urbanas y rústicas; así mismo, la Dirección de Catastro llevará el registro, control y actualización del padrón catastral, utilizando con el apoyo de los Municipios, la fotogrametría u otros métodos técnicos de medición y cálculo individual o masivo, a través de los cuales se pueda conocer la ubicación, medidas y colindancias del predio, las construcciones existentes y demás características del mismo, así como los datos de identificación del propietario o poseedor y establecer las normas técnicas para la formación, mejoramiento y conservación de los registros catastrales para el control y valuación en materia inmobiliaria.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
 Los Departamentos de la Dirección de Catastro estarán integrados individualmente por un jefe y por los demás funcionarios y empleados que designe el Ejecutivo del Estado.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 A la Dirección de Catastro le competerán todas las atribuciones catastrales no encomendadas a los demás organismos mencionados.
 
 #### CAPITULO SEGUNDO · De las Operaciones Catastrales.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 De acuerdo con el Artículo 9o. la Dirección de Catastro en forma conjunta con los Municipios, procederá a la delimitación y levantamiento de los planos de predios rústicos y urbanos, de conformidad a la información proporcionada por el contribuyente o el Municipio que corresponda y formará y mantendrá al día un plano catastral de cada Municipio, así como los planos parciales de los mismos, por regiones o zonas, que sean necesarios para tener un conocimiento de la propiedad raíz, que sirva para la valorización de predios.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 La valorización catastral se hará considerando separadamente el suelo y las construcciones o cualquier otro tipo de mejoras existentes.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 En las zonas urbanas, la unidad de superficie que se tome para el avalúo de la tierra será el metro cuadrado.
 
 *DEROGADO SEGUNDO PARRAFO, P.O. 27 DE DICIEMBRE DE 2001*
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
-
 ###### ARTICULO 15o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
 
 La unidad de avalúo que se tome en consideración en las Tablas de valores unitarios aplicables a construcciones será por metro cuadrado o, en su caso, por metro cúbico cuando se trate de recipientes.
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2005*
-
 ###### Artículo 16.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2005*
 
 En las zonas rústicas, la unidad de superficie que se tome para el avalúo de la tierra será por hectárea o por metro cuadrado.
 
@@ -153,9 +153,9 @@ Para estos efectos se entiende como zona rústica, la que no cuente con los elem
 
 La propiedad rústica para efectos de valuación se dividirá en riego rodado, riego bombeado, temporal de primera, temporal de segunda, agostadero de primera, agostadero de segunda, monte, cerril, cerril inaccesible y erial.
 
-*REFORMADO PRIMER PARRAFO, P.O. 26 DE DICIEMBRE DE 2003*
-
 ###### ARTICULO 17.
+
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE DICIEMBRE DE 2003*
 
 El valor catastral se obtendrá al aplicar para cada predio la operación aritmética consistente en multiplicar las unidades de construcción con las que cuente el predio, por el valor unitario de construcción que le corresponda de entre los decretados por el Congreso del Estado; adicionado con el producto que resulte de multiplicar el número de unidades de suelo con las que cuenta el predio, por el valor unitario de suelo que le corresponda de entre los decretados por el Congreso del Estado.
 
@@ -169,15 +169,15 @@ VEASE TABLA ANEXA
 
 Los coeficientes de demérito por profundidad serán aplicables a los predios urbanos, y en el caso de predios rústicos sólo será aplicable cuando colinden con la traza de una carretera estatal o federal, hasta una profundidad de 372.85 metros lineales.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
-
 ###### ARTICULO 18o.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
 
 Los valores unitarios del suelo y los valores unitarios de las construcciones que apruebe el Congreso del Estado, mediante el Decreto correspondiente, serán los equiparables al valor de mercado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2005*
-
 ###### ARTICULO 19.
+
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2005*
 
 Los contribuyentes podrán inconformarse en cualquier tiempo con el valor del predio que resulte de acuerdo con lo establecido en el artículo 17, mediante escrito que presenten ante la Tesorería Municipal, en el que manifiesten los motivos de su inconformidad, acompañando un avalúo del inmueble emitido por una institución de crédito debidamente autorizada o por una institución colegiada de valuación debidamente constituida en la Entidad, así como los demás elementos de prueba que consideren necesarios, debiendo remitirse el expediente debidamente integrado a la Junta Municipal Catastral que corresponda, la cual deberá resolver en un término no mayor de 15 días hábiles. La autoridad ante quien se presente el escrito de inconformidad procederá al estudio del documento, y si encuentra que existe un error en la determinación del valor catastral, procederá a la corrección y a la nueva determinación del valor catastral del inmueble; de no presentarse lo anterior, y si con el escrito el promovente no acompañó el avalúo o las pruebas ofrecidas, se procederá a prevenir al contribuyente para que presente el avalúo o las pruebas en un término de 15 días hábiles, contados a partir del día siguiente al en que surta efectos la notificación de la prevención. En caso de que el promovente no dé cumplimiento en forma adecuada a la prevención que se le haya formulado, se tendrán por no ofrecidas las pruebas respecto de las cuales haya sido omiso. Si el promovente omite presentar el avalúo del inmueble, se le tendrá por no presentado el escrito de inconformidad, salvo que la inconformidad verse sobre las características físicas del predio o sobre errores aritméticos. De no presentarse las anteriores circunstancias, se deberá enviar el expediente debidamente integrado a la Junta Municipal Catastral que corresponda, la cual podrá acordar diligencias para mejor proveer, incluyendo la de solicitar la opinión de otra institución colegiada de valuación y resolverá en un término de 15 días hábiles contados a partir de la fecha en que haya quedado debidamente integrado el expediente. En lo no previsto en este artículo, se aplicará supletoriamente lo establecido en los artículos 121, 122, 123, 123 BIS, 129 y 132 del Código Fiscal del Estado.
 
@@ -187,9 +187,9 @@ Tratándose de la notificación de los acuerdos que tome la Junta Municipal Cata
 
 En caso de que no estuviere integrada la Junta Municipal Catastral, será la Junta Central Catastral, la encargada de desahogar el procedimiento previsto en este artículo.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### Articulo 19 Bis.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 Cuando la Tesorería Municipal detecte valores de predios o de manzanas, que sean muy superiores en forma evidente al valor real del mercado, comparados con los demás predios de la misma manzana o con las demás manzanas, podrá solicitar a la Junta Municipal o en su caso, a la Junta Central Catastral, la revisión de los mismos mediante la presentación del estudio de valores que corresponda. Si derivado de lo anterior, la Junta Municipal aprueba un valor distinto inferior al autorizado, el mismo se aplicará provisionalmente para el cobro de los impuestos correspondientes, mientras se solicita la aprobación definitiva, por el Ayuntamiento, al Congreso del Estado.
 
@@ -197,9 +197,9 @@ Cuando la Tesorería Municipal detecte valores de predios o de manzanas, que sea
 
 Tratándose de errores en la determinación del valor catastral, derivado de una indebida aplicación de los coeficientes de profundidad, de la tasa del Impuesto o de las áreas del suelo o la construcción y de la categoría o tipo de las construcciones, la autoridad recaudadora procederá de oficio o a petición de parte, a la corrección y a la nueva determinación del valor catastral del inmueble.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 Los Ayuntamientos de los Municipios del Estado, en el ámbito de sus respectivas competencias, deberán formular la propuesta de valores unitarios del suelo y construcciones que someterán al Congreso del Estado.
 
@@ -209,9 +209,9 @@ La referida propuesta de valores, deberá presentarse para consideración del Co
 
 A falta de nueva propuesta de valores unitarios de suelo o de valores unitarios de construcción, se aplicará lo dispuesto por el último párrafo del artículo 21 BIS– 2 de la Ley de Hacienda para los Municipios del Estado de Nuevo León.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 El territorio de los Municipios del Estado se dividirá en áreas, regiones, manzanas y lotes. Para los efectos de esta Ley se debe entender por:
 
@@ -225,15 +225,15 @@ c) Manzana: el área territorial delimitada por vías públicas o límites natur
 
 d) Lote: el bien inmueble conformado por un terreno cuyos linderos forman un perímetro continuo.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 Cuando se modifiquen las características de un predio, se realicen modificaciones de superficie o de construcción o cualquier otro tipo de mejora, el valor catastral se actualizará en los mismos términos, conforme al Decreto de valores unitarios emitido por el Congreso del Estado.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### ARTICULO 23.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 Corresponderá a las Juntas Municipales Catastrales determinar los valores unitarios de suelo y construcciones, conforme a lo dispuesto en el Reglamento de esta Ley, que servirán para la valuación de los predios, cuando se trate de nuevos fraccionamientos, urbanizaciones o desarrollos en regímenes de propiedad en condominio, en este último caso de acuerdo a las áreas que resulten, en los términos de la escritura constitutiva de dicho régimen.
 
@@ -247,9 +247,9 @@ Los particulares interesados podrán solicitar la reconsideración de los valore
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2001)
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2001*
 
 Para efectos de la aplicación de la tarifa del Impuesto Predial, prevista en el Artículo 21 Bis-8 de la Ley de Hacienda para los Municipios del Estado, por predio baldío se entiende aquel inmueble sin construcciones permanentes techadas, o que tenga una superficie de construcción menor al 20% de la superficie total del predio, ubicado en una zona urbana.
 
@@ -267,27 +267,27 @@ Tampoco se consideran predios baldíos aquellos inmuebles utilizados para estaci
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2001)
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
 Los bienes del dominio público pertenecientes a la Federación, al Estado o a los Municipios, aun y cuando disfruten de exención total del Impuesto Predial, serán valorizados de acuerdo con la presente Ley y su Reglamento.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
 Las autoridades, dependencias e instituciones que otorguen autorizaciones relativas a la apertura de vías públicas, al cambio de denominación de las vías públicas o de la asignación de número oficial de edificaciones, o a la realización de cualquier obra pública o privada que implique la modificación de las características del inmueble, deberán informar por escrito de tales situaciones a la Dirección de Catastro, en un plazo no mayor de 15 días contados a partir de la fecha en que se emitan las resoluciones correspondientes.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 28 BIS.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
 Los organismos y entidades públicos y privados, que realicen actividades relativas a la construcción de obras para el desarrollo urbano y de vivienda, así como los que tengan como finalidades la regularización de la tenencia legal de la tierra, deberán informar por escrito a la Dirección de Catastro la realización de actividades que impliquen un cambio en las características físicas del inmueble, así como en los datos del propietario o poseedor, que obren en el padrón catastral, en un plazo no mayor de 15 días contados a partir de que tengan conocimiento de dichos cambios.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2007*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 13 DE ENERO DE 2007*
 
 En caso de transmisión de propiedad de bienes raíces, la Dirección del Registro Público de la Propiedad y del Comercio, los notarios públicos, jueces y demás fedatarios que por disposición legal tengan funciones notariales, estarán obligados a dar aviso a las Tesorerías Municipales y a la Dirección de Catastro de la Secretaría de Finanzas y Tesorería General del Estado sobre cada uno de los actos de transmisión de dominio de bienes inmuebles en que hubieran intervenido, así como de los actos de cancelación en el caso de no llevarse a cabo la operación de transmisión de dominio.
 
@@ -295,9 +295,9 @@ En caso de transmisión de propiedad de bienes raíces, la Dirección del Regist
 
 En el caso de los notarios públicos, jueces y demás fedatarios que por disposición legal tengan funciones notariales, los avisos se darán dentro del plazo de un mes siguiente a la fecha en que se cubra el impuesto sobre adquisición de inmuebles, en el caso de la Dirección de Registro Público de la Propiedad y del Comercio, estos deberán ser presentados en un plazo de un mes siguiente a la fecha de inscripción o cancelación. Los avisos mencionados deberán presentarse utilizando las formas oficiales aprobadas por la Secretaría de Finanzas y Tesorería General del Estado.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
 Las notificaciones a que se refiere la presente Ley, se practicarán en la forma que determine el Código Fiscal del Estado y el Reglamento de esta Ley.
 
@@ -305,9 +305,9 @@ Las notificaciones a que se refiere la presente Ley, se practicarán en la forma
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2001)
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
-
 ###### ARTICULO 30 BIS-1.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
 Los propietarios de predios tienen la obligación de manifestarlos y de presentar a la Dirección de Catastro, las declaraciones, avisos, solicitudes, planos, manifestaciones y datos conforme a lo dispuesto en el Reglamento de esta Ley.
 
@@ -333,9 +333,9 @@ La cancelación de una inscripción catastral por falta de título de propiedad 
 
 #### CAPITULO CUARTO · De las Infracciones y de las Sanciones.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
 Son infractores de la presente Ley:
 
@@ -357,9 +357,9 @@ V.- Los funcionarios y empleados de los organismos catastrales que por negligenc
 
 VI.- (DEROGADA, P.O. 27 DE DICIEMBRE DE 2001)
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1990*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1990*
 
 Los infractores a que se refiere el artículo anterior serán sancionados como sigue:
 
@@ -393,9 +393,9 @@ En el caso de incumplimiento de fedatarios públicos, además de las sanciones a
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2001)
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
-
 ###### ARTICULO 33.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 La Dirección de Catastro realizará la justipreciación de rentas a que se refiere la Ley de Administración Financiera en el término de 10 días, conforme a los lineamientos que se señalen en el Reglamento de esta Ley.
 

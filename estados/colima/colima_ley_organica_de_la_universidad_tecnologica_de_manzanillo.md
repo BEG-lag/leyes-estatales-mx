@@ -17,15 +17,15 @@ congress_last_reform: '2014-12-13'
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La Universidad Tecnológica de Manzanillo es una Institución de Educación Superior, con carácter de organismo público descentralizado del Gobierno del Estado de Colima, personalidad jurídica y patrimonio propio, con capacidad para adquirir y administrar bienes, y autonomía de gestión, la cual tiene por fines los señalados en esta Ley.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Los terrenos donados de manera gratuita por el Gobierno del Estado de Colima, a la Universidad Tecnológica de Manzanillo, destinados para la construcción de sus instalaciones, forman parte de su patrimonio.
 
@@ -173,9 +173,9 @@ La Universidad tendrá su domicilio en el Municipio de Manzanillo, sin perjuicio
 
 #### CAPÍTULO II · DE LOS ÓRGANOS DE LA UNIVERSIDAD
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Los órganos de Gobierno y Administración que dirigirán a la Universidad, son:
 
@@ -245,9 +245,9 @@ Las personas que integran el Consejo Directivo durarán en su cargo cuatro años
 
 El Consejo Directivo será presidido por la persona titular de la Secretaría de Educación y Cultura del Estado de Colima y en su ausencia lo presidirá la persona titular de la Secretaría General de Gobierno.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 El Consejo Directivo sesionará ordinariamente cada cuatro meses. Para las sesiones ordinarias las convocatorias se comunicarán por lo menos con cinco días de anticipación, mediante el uso de tecnologías de la información o plataformas habilitadas al efecto.
 
@@ -259,21 +259,21 @@ El Órgano de Gobierno sesionará válidamente con la asistencia de su President
 
 Las sesiones extraordinarias se realizarán cuando existan asuntos que por su urgencia o trascendencia así lo ameriten, serán convocadas por la Presidenta o el Presidente del Órgano de Gobierno, por lo menos con veinticuatro horas de anticipación, mediante el uso de tecnologías de la información o plataformas habilitadas al efecto, indicando el asunto que se trate, y en ellas no se podrán tratar asuntos generales.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Las decisiones o acuerdos que deriven de las sesiones del Consejo Directivo serán válidos por mayoría simple, es decir, cuando cuenten con el voto de la mayoría de los integrantes presentes en la sesión de que se trate. En caso de empate la Presidenta o el Presidente tendrá voto de calidad.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 El cargo de persona consejera del Consejo Directivo será honorífico, por lo que no se recibirá retribución alguna por el desempeño de esta función, y sólo será compatible dentro de la Universidad, con la realización de tareas académicas. Quienes integren el Consejo Directivo no podrán ser designados para ocupar cargos de dirección en la Universidad durante los dos años siguientes, contados a partir de la fecha en que dejen de fungir como personas consejeras del citado Consejo Directivo.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Las personas representantes del sector productivo integrantes del Consejo Directivo, deberán tener una edad mínima de 30 años al momento de su designación y contar con experiencia académica, profesional o laboral.
 
@@ -339,15 +339,15 @@ XX. Dirimir y resolver en última instancia los conflictos que surjan entre las 
 
 XXI. Las demás que le sean conferidas por esta Ley, por las disposiciones estatales aplicables y aquéllas que no estén atribuidas a otro órgano o autoridad administrativa.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Sólo en casos de extrema urgencia o que por la trascendencia y circunstancias del asunto a tratar, la atención o resolución del mismo no pudiera esperar a que se reúna el Consejo Directivo, la persona titular de la Rectoría Universitaria bajo su más estricta responsabilidad podrá tomar las decisiones que le correspondan a este Órgano de Gobierno, quedando obligada(o) a informarlo en la sesión inmediata siguiente que celebre el Consejo Directivo, con el fin de someterlas a su ratificación o rectificación según proceda.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La persona titular de la Rectoría Universitaria será designado por la persona titular del Poder Ejecutivo, de una terna que proponga el Consejo Directivo, será el Órgano de Administración de la Universidad y tendrá la representación legal de ésta.
 
@@ -359,9 +359,9 @@ La persona titular de la Rectoría Universitaria ocupará dicho cargo por un per
 
 La persona titular de la Rectoría Universitaria será removida por causa justificada.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Para ser persona titular de la Rectoría Universitaria se requiere:
 
@@ -383,9 +383,9 @@ VII. No ser ministro o tener cargo directivo de ningún culto religioso; y
 
 VIII. No haber sido sentenciado por delito intencional.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La persona titular de la Rectoría Universitaria tendrá la representación legal de la Universidad, además las facultades y atribuciones siguientes:
 
@@ -475,9 +475,9 @@ VI. Las utilidades, intereses, honorarios, dividendos, participaciones, rendimie
 
 VII. Cualquier otro ingreso que adquiera a título legal.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Los bienes inmuebles que forman parte del patrimonio de la Universidad, tendrán el carácter de inalienables, inembargables e imprescriptibles y sobre los mismos no podrá constituirse gravamen alguno, ni tampoco sobre sus activos intangibles, en tanto se encuentren sujetos a la prestación de los servicios que constituyen el objeto de la Universidad.
 
@@ -485,23 +485,23 @@ Los bienes inmuebles que forman parte del patrimonio de la Universidad, tendrán
 
 La persona titular de la Rectoría Universitaria, vigilará que los recursos financieros que se obtengan a través de las aportaciones de la SEP, se utilicen para el cumplimiento de las obligaciones contenidas en el Convenio Específico para la operación y seguimiento al servicio educativo de las Universidades del Subsistema Tecnológico del Estado de Colima, debido a que los recursos federalizados no pierden el carácter de federal, por lo que cualquier presunta afectación o desviación se denunciará ante las autoridades competentes.
 
-*DEROGADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 24.
+
+*DEROGADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Se deroga.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Los ingresos propios que obtenga la Universidad, por concepto de cuotas, donaciones, derechos y servicios que preste, serán integrados a su patrimonio y no podrán ser contabilizados bajo ninguna circunstancia como aportaciones de la SEP o del Gobierno del Estado de Colima. Dichos recursos se canalizarán prioritariamente a la ampliación, reposición o sustitución de los equipos de talleres y laboratorios en los términos del reglamento que para tal efecto expida el Consejo Directivo.
 
 #### CAPITULO IV · DE LA ESTRUCTURA ÓRGANICA Y DEL PERSONAL DE LA UNIVERSIDAD
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Para el cumplimiento del objeto y atribuciones, así como para el desarrollo de las actividades de la Universidad, la persona titular de la Rectoría Universitaria se auxiliará de la estructura organizacional que le sea autorizada, ajustándose a las disposiciones normativas aplicables, la opinión positiva de la Secretaría de Planeación, Finanzas y Administración, de la Secretaría de Educación y Cultura, y, la aprobación de la DGUTyP. Las funciones que correspondan a cada uno de los puestos determinados en dicha estructura se establecerán en el Reglamento respectivo; de igual manera, los tabuladores para el pago de remuneraciones al personal de la Universidad se fijarán con base en los referidos dictámenes.
 
@@ -509,9 +509,9 @@ Para el cumplimiento del objeto y atribuciones, así como para el desarrollo de 
 
 La estructura organizacional autorizada, catálogo de puestos y tabuladores de sueldos para el personal administrativo y de confianza, nunca podrá ser superior a la autorizada por la Oficialía Mayor de la Dirección General de Recursos Humanos y Organización de la SEP.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 El personal docente y directivo de la Universidad deberá cumplir los perfiles profesionales que determine la SEP a través de la DGUTyP.
 
@@ -521,15 +521,15 @@ La selección, ingreso y promoción del personal académico de la Universidad se
 
 Los concursos de oposición que lleve a cabo con tal fin serán evaluados por una Comisión interna integrada por acuerdo del Consejo Directivo.
 
-*DEROGADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 29.
+
+*DEROGADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Se deroga.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Las relaciones entre la Universidad y su personal se regirán por la Ley Federal del Trabajo y las condiciones que se establezcan en la normatividad aplicable, con exclusión del que se contrate por honorarios en términos del Código Civil vigente en el Estado de Colima.
 
@@ -539,15 +539,15 @@ Las relaciones entre la Universidad y su personal se regirán por la Ley Federal
 
 DE LAS PERSONAS ESTUDIANTES DE LA UNIVERSIDAD
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Serán consideradas personas estudiantes de la Universidad quienes, habiendo cumplido con los requisitos y seguido los procedimientos de selección para el ingreso, sean admitidos para cursar cualquiera de las carreras o programas de educación técnica superior y superior o de posgrado que ésta imparta, y tendrán los derechos y obligaciones que les confieran las disposiciones normativas vigentes.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Las asociaciones de personas estudiantes que se constituyan en la Universidad, serán independientes de los Órganos de Gobierno de ésta; y se organizarán democráticamente, en la forma que ellas mismas determinen, y no tendrán injerencia alguna en asuntos académicos, administrativos o financieros de la Universidad.
 
@@ -557,21 +557,21 @@ Las asociaciones de personas estudiantes que se constituyan en la Universidad, s
 
 DEL ÓRGANO INTERNO DE CONTROL
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La Universidad contará con un Órgano Interno de Control, que se integrará de conformidad a los criterios, lineamientos o disposiciones administrativas emitidos por la Contraloría General del Estado, sujetándose en su funcionamiento y operatividad a lo establecido en la Ley General de Responsabilidades Administrativas, la Ley Orgánica del Poder Ejecutivo y de la Administración Pública del Estado de Colima, los lineamientos que al respecto sean emitidos por la Contraloría General del Estado y en la demás normatividad aplicable en la materia.
 
-*ADICIONADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTICULO 33 Bis.
+
+*ADICIONADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Para la vigilancia, control y evaluación de las funciones de la Universidad, la persona titular del Órgano Interno de Control, fungirá con el carácter de Comisaria o Comisario, y participará en las sesiones del Consejo Directivo de conformidad con el segundo párrafo del artículo 12 del presente ordenamiento. Las personas servidoras públicas que integren el Órgano Interno de Control de la Universidad, incluido la titular, serán nombradas y en su caso removidas por la Contraloría General del Estado de Colima.
 
-*ADICIONADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTICULO 33 Ter.
+
+*ADICIONADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 Para el adecuado cumplimiento de las atribuciones de la persona titular del Órgano Interno de Control y de las áreas que lo integran, la persona titular de la Rectoría Universitaria y demás unidades administrativas de la Universidad le proporcionarán la información que le sea solicitada, de conformidad con las disposiciones administrativas y demás ordenamientos aplicables.
 
@@ -581,17 +581,17 @@ La ejecución de programas y el ejercicio del presupuesto asignado a la Universi
 
 #### CAPÍTULO VII · DE LA EVALUACIÓN
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La prestación de los servicios educativos a cargo de la Universidad deberá ser evaluada permanentemente; al efecto, la SEP a través de la DGUTyP y la Secretaría, con la participación de la referida Universidad, determinarán los mecanismos, plazos y aspectos que serán evaluados, y en su caso, la expedición de la normatividad que regule dicha actividad.
 
 #### CAPÍTULO VIII · DEL PATRONATO
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La Universidad tendrá un Patronato cuya finalidad es apoyar a la Universidad en la obtención de recursos financieros adicionales para la óptima realización de sus funciones; éste se integrará por una Presidencia y cuatro vocalías a invitación de la persona titular de la Rectoría Universitaria, el desempeño de dichos cargos será de carácter honorífico.
 
@@ -605,17 +605,17 @@ La integración y funcionamiento del Patronato será regulada por el Reglamento 
 
 #### CAPÍTULO IX · DE LA SUPLENCIA
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La persona titular de la Rectoría Universitaria podrá ser suplida, en caso de ausencia temporal o vacancia, por la persona titular de la Secretaría Académica, quien fungirá como persona encargada del despacho en tanto la persona titular se reincorpora a su cargo o, en su caso, se nombra a una nueva persona que le sustituya en el cargo, de conformidad con las disposiciones aplicables.
 
 Las ausencias definitivas serán suplidas, por quien designe el Titular del Poder Ejecutivo del Estado en los términos de lo dispuesto por el artículo 19 de esta Ley.
 
-*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO DECRETO 273, P.O. 37, SUPL. 5, 02 MAYO 2026*
 
 La persona titular de la Rectoría Universitaria hará la designación de quien deba suplir las ausencias temporales de la plantilla Directiva de la Universidad.
 

@@ -481,9 +481,9 @@ Titularidad.
 
 La Fiscalía General estará a cargo del Fiscal General, quien ejercerá la titularidad de la misma a fin de garantizar su autonomía y cumplir con las responsabilidades que determina la Constitución, la presente Ley y demás disposiciones normativas.
 
-*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
 
 Designación y Remoción de la Persona Titular de la Fiscalía General.
 
@@ -901,9 +901,9 @@ Corresponderá a la Fiscalía Especializada en Materia de Delitos Electorales la
 
 Los recursos humanos, materiales y financieros de la Fiscalía Especializada, al término de los procesos electorales, podrán ser destinados al auxilio de otras unidades táctico operativas, en los términos de las necesidades establecidas en el Plan de Persecución Penal, a través de un acuerdo general que para tal efecto emita el Fiscal General
 
-*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
 
 Designación y remoción de titular de la Fiscalía Especializada en Materia de Delitos Electorales.
 
@@ -963,9 +963,9 @@ Competencia.
 
 Corresponde a la Fiscalía Especializada en Delitos Relacionados con Hechos de Corrupción, la atención, investigación, litigación y persecución de aquellos delitos de su competencia, así como cumplir con autonomía técnica con todas las obligaciones impuestas por la Constitución del Estado y todas las disposiciones del Sistema Estatal Anticorrupción.
 
-*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 11 SEPTIEMBRE DE 2023*
 
 Designación y remoción de titular de la Fiscalía Especializada en Delitos Relacionados con Hechos de Corrupción.
 
@@ -1019,31 +1019,31 @@ XV. Las demás que le confieran otras disposiciones jurídicas aplicables.
 
 La Fiscalía Especializada en Delitos relacionados con Hechos de Corrupción contará con as unidades administrativas, elementos de policía de investigación, peritos, así como recursos necesarios para el desempeño de sus funciones, conforme al Reglamento de esta Ley y la normatividad aplicable.
 
-*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 17 DE ABRIL DE 2023*
-
 ### TÍTULO SEGUNDO
+
+*ADICIONADO CON LOS CAPITULOS Y ARTICULOS QUE LO INTEGRAN, P.O. 17 DE ABRIL DE 2023*
 
 #### Capítulo XIII BIS
 
-*ADICIONADO, P.O. 17 ABRIL DE 2023*
-
 ###### ARTÍCULO 45 BIS.
+
+*ADICIONADO, P.O. 17 ABRIL DE 2023*
 
 Competencia.
 
 La Fiscalía Especializada en la Investigación de Delitos de Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes tendrá plena autonomía técnica y operativa para el conocimiento, investigación, persecución y acusación de los hechos delictivos previstos en la Ley General para Prevenir, Investigar y Sancionar la tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes y contará con agentes fiscales, policías, servicios periciales y técnicos especializados; se le asignarán los recursos, financieros y materiales que se requieran para su efectiva operación.
 
-*ADICIONADO, P.O. 17 ABRIL DE 2023*
-
 ###### ARTÍCULO 45 TER.
+
+*ADICIONADO, P.O. 17 ABRIL DE 2023*
 
 Titular de la Fiscalía Especializada en la Investigación de Delitos de Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 
 La persona titular de la Fiscalía General designará y removerá libremente a la titularidad de esta Fiscalía Especializada en la Investigación de Delitos de Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, quien, al igual que el resto de las y los servidores públicos que la conforman deberán reunir íntegramente los requisitos previstos en el artículo 58 de la Ley General para Prevenir, Investigar y Sancionar la tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 
-*ADICIONADO, P.O. 17 ABRIL DE 2023*
-
 ###### ARTÍCULO 45 QUÁTER.
+
+*ADICIONADO, P.O. 17 ABRIL DE 2023*
 
 Atribuciones de la Fiscalía Especializada en la Investigación de Delitos de Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 
@@ -1077,13 +1077,13 @@ XIII. Proponer políticas para la prevención de los delitos de su competencia, 
 
 XIV. Las demás que dispongan la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes, el Reglamento Interno de la fiscalía general del Estado y otras disposiciones aplicables.
 
-*CAPÍTULO ADICIONADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 #### Capítulo XIII TER · Fiscalía Especializada para la Investigación y Persecución de los Delitos de Desaparición Forzada de Personas, y Desaparición de Personas Cometida por Particulares
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
+*CAPÍTULO ADICIONADO EN EL P.O DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 ###### ARTÍCULO 45 QUINQUES.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 A la Fiscalía Especializada para la Investigación y Persecución de los Delitos de Desaparición Forzada de Personas, y Desaparición de Personas Cometida por Particulares, corresponde la investigación y persecución de los delitos previstos en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
 
@@ -1091,9 +1091,9 @@ A la Fiscalía Especializada para la Investigación y Persecución de los Delito
 
 Los servidores públicos que integren esta Fiscalía Especializada, deberán cumplir los requisitos a que se refiere el artículo 69 de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 45 SEXTIES.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada a que se refiere el presente Capítulo debe contar con los recursos humanos, financieros, materiales y técnicos especializados y multidisciplinarios, así como con las áreas instancias siguientes:
 
@@ -1115,9 +1115,9 @@ Las Fiscalías Especializadas deberán contar con personal sustantivo ministeria
 
 Todas las autoridades, en el ámbito de sus competencias, están obligadas a colaborar de forma eficaz con las Fiscalía Especializadas para el cumplimiento de la Ley.
 
-*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
-
 ###### ARTÍCULO 45 SEPTIES.
+
+*ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
 La Fiscalía Especializada para la Investigación y Persecución de los Delitos de Desaparición Forzada de Personas, y Desaparición de Personas Cometida por Particulares, tendrá las atribuciones, facultades y funciones que establece la Ley General en Materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; así como la Ley en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares, y del Sistema Estatal de Búsqueda de Personas del Estado de San Luis Potosí.
 

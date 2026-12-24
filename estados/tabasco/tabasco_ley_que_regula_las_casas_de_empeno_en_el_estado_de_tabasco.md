@@ -17,17 +17,17 @@ congress_last_reform: '2026-12-12'
 
 #### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
+###### ARTICULO 1.
+
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
-###### ARTICULO 1.
-
 La presente Ley es de orden público e interés social, y tiene por objeto regular la apertura, instalación y funcionamiento de las casas de empeño autorizadas por el Ejecutivo Estatal por conducto de la Secretaría de Administración y Finanzas, que otorguen préstamos de dinero al público mediante la celebración de contratos de mutuo con interés y garantía prendaria o asimilables a éste, dentro de la circunscripción territorial del Estado de Tabasco.
 
-*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 Corresponde la aplicación e interpretación de esta Ley al Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas.
 
@@ -101,19 +101,17 @@ XXII.Secretaría.- La Secretaría de Administración y Finanzas del Estado de Ta
 
 XXIII.Venta con contrato.- Con el fin de darle al pignorante otra oportunidad de recuperar su prenda se le da la preferencia mediante la presentación de su contrato para que la adquiera.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La casa de empeño, además de los libros auxiliares o fiscales que deben llevar de conformidad a las leyes aplicables, deberán incluir otros en los que asentarán por orden correlativo los números de los contratos de empeño emitidos, fecha del empeño, nombre del pignorante, detalle de los objetos dados en prenda, valor real de éstos, importe del préstamo, intereses y gastos cargados, vencimiento, fecha de cancelación o refrendo del préstamo y, en su caso, precio de la venta de los objetos.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 6.
 
-La casa de empeño deberá colocar en su publicidad y en todos sus establecimientos abiertos al público, de manera permanente y visible, una pizarra de anuncios o medio electrónico informativo, que tendrá como propósito brindar información a los consumidores sobre los términos y condiciones de dichos contratos. Además deberán informar los derechos y el monto de la tasa de interés anualizada que se cobra sobre los saldos insolutos; dicha información deberá resaltarse en caracteres distintivos de manera clara, notoria e indubitable, permitiendo así su fácil comprensión por parte de los consumidores.
-
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
+La casa de empeño deberá colocar en su publicidad y en todos sus establecimientos abiertos al público, de manera permanente y visible, una pizarra de anuncios o medio electrónico informativo, que tendrá como propósito brindar información a los consumidores sobre los términos y condiciones de dichos contratos. Además deberán informar los derechos y el monto de la tasa de interés anualizada que se cobra sobre los saldos insolutos; dicha información deberá resaltarse en caracteres distintivos de manera clara, notoria e indubitable, permitiendo así su fácil comprensión por parte de los consumidores.
 
 #### CAPÍTULO II · DE LAS LICENCIAS
 
@@ -125,6 +123,8 @@ La casa de empeño deberá colocar en su publicidad y en todos sus establecimien
 
 ###### ARTÍCULO 7.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 Las personas físicas y jurídicas colectivas así como Instituciones de Asistencia Privada que lleven a cabo las actividades descritas en el artículo 1 de esta Ley, independientemente de las obligaciones que otras leyes, reglamentos y cualquier otra disposición les impongan, deberán obtener la licencia del Ejecutivo del Estado, por conducto de la Secretaría para su instalación y funcionamiento.
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
@@ -135,9 +135,9 @@ La expedición, modificación y revalidación de la licencia a que se refiere el
 
 La expedición, revalidación o modificación de los permisos causará los derechos establecidos en la Ley de Hacienda del Estado correspondiente al ejercicio fiscal de que se trate.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 9.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Para obtener la licencia de apertura, instalación y funcionamiento de la casa de empeño que rige la presente Ley, el interesado presentará ante la Secretaría lo siguiente:
 
@@ -181,31 +181,31 @@ La Secretaría contará con un plazo de diez días hábiles a partir de la recep
 
 Cuando la documentación presentada no cumpla con la totalidad de los requisitos señalados en la Ley, la Secretaría requerirá al peticionario la presentación de los documentos omitidos, otorgándole un plazo de diez días hábiles para que dé cumplimiento, apercibiéndolo que de no hacerlo se tendrá por rechazada su petición.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La Secretaría deberá resolver la petición de solicitud de licencia en un plazo no mayor de treinta días hábiles contados a partir del día siguiente a la recepción integral de la documentación, en los términos del artículo anterior; debiéndose notificar al peticionario personalmente o por correo certificado con acuse de recibo. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la Secretaría podrá establecer una prórroga, hasta por un plazo igual, para emitir su resolución.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La existencia de un dato falso en la solicitud será motivo suficiente para resolver negativamente y desechar de plano la solicitud de licencia.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 13.
 
-En caso de que la resolución notificada niegue el otorgamiento de la licencia, el solicitante podrá inconformarse en los términos previstos por el artículo 59 de la Ley.
-
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
+En caso de que la resolución notificada niegue el otorgamiento de la licencia, el solicitante podrá inconformarse en los términos previstos por el artículo 59 de la Ley.
 
 ##### SECCIÓN SEGUNDA · DE LA EXPEDICIÓN DE LA LICENCIA
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La Secretaría, al resolver favorablemente la solicitud de una licencia, notificará al licenciatario para que en el término de diez días hábiles exhiba póliza de seguro, la cual deberá ser otorgada por una compañía de seguros autorizada, cuyo monto asegurado sea el suficiente para garantizar los daños y perjuicios que pudiera ocasionarse a los pignorantes. Dicha póliza tendrá vigencia de un año y deberá ser refrendada anualmente.
 
@@ -217,9 +217,9 @@ Una vez que el licenciatario formalice la entrega del documento señalado en el 
 
 Exhibido el documento señalado en el artículo anterior, la Secretaría deberá expedir y hacer entrega del original de la licencia al licenciatario o a quien para tal efecto autorice en su escrito de solicitud, recabando constancia de su entrega en la copia del mismo, debiéndola anexar al expediente del licenciatario.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La licencia deberá contener:
 
@@ -269,13 +269,13 @@ XII Fecha y lugar de expedición.
 
 La licencia que se expida es propiedad del Estado, será personal y con vigencia de un año fiscal.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ##### SECCIÓN TERCERA · DE LA MODIFICACIÓN DE LA LICENCIA
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La Secretaría podrá autorizar la modificación de una licencia expedida en los términos de la Ley por las causas siguientes:
 
@@ -289,15 +289,15 @@ II Por cambio en la razón social o denominación del licenciatario; o
 
 III Por cambio de propietario.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 El licenciatario deberá solicitar la modificación de la licencia en un plazo que no exceda de quince días hábiles, contados a partir de que se dé alguno de los supuestos previstos en el artículo que antecede.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Para la modificación de una licencia, el interesado deberá presentar ante la Secretaría los siguientes documentos:
 
@@ -311,9 +311,9 @@ III Los documentos idóneos que acrediten la causa invocada; y
 
 IV El recibo de pago de los derechos correspondientes.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Recibida la solicitud de modificación de una licencia en los términos previstos en el artículo anterior, dentro de los treinta días hábiles siguientes, la Secretaría resolverá sobre la procedencia de la solicitud. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la Secretaría podrá establecer una prórroga, hasta por un plazo igual, para emitir su resolución.
 
@@ -325,19 +325,19 @@ De resolverse favorable dicha petición, se expedirá una nueva licencia con las
 
 La entrega de la licencia original se hará en los términos de los artículos 14 y 15 de esta Ley, por lo que en todo caso, deberá exhibirse la póliza de seguro, atendiendo a los ajustes que deriven de la modificación autorizada.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 22.
 
-En caso de que la resolución notificada niegue la modificación de la licencia el interesado podrá inconformarse en los términos previstos por el artículo 59 de esta Ley.
-
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
+En caso de que la resolución notificada niegue la modificación de la licencia el interesado podrá inconformarse en los términos previstos por el artículo 59 de esta Ley.
 
 ##### SECCIÓN CUARTA · DE LA REVALIDACIÓN DE LA LICENCIA
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 El licenciatario tiene la obligación de revalidar cada año su licencia dentro del mes de enero de cada nuevo ejercicio fiscal, debiendo presentarse ante la Secretaría lo siguiente:
 
@@ -361,17 +361,17 @@ Recibida la solicitud de revalidación de la licencia en los términos previstos
 
 De aprobarse, se expedirá la constancia de revalidación correspondiente y se hará la devolución de la licencia original, conservando copia de la constancia de revalidación en el expediente respectivo y se notificará al licenciatario en forma personal o por correo certificado con acuse de recibo. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la Secretaría podrá establecer una prórroga, hasta por un plazo igual, para emitir su resolución.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Si la resolución niega la revalidación del permiso, el interesado podrá inconformarse en los términos previstos por el artículo 59 de la Ley.
 
 #### CAPÍTULO III · DE LA REGULACIÓN DE LOS CONTRATOS
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Las personas físicas y jurídicas colectivas a que se refiere el artículo 7 de esta Ley deberán sujetar los contratos que celebren a las formalidades que se establecen en este Capítulo y en la Norma Oficial Mexicana respectiva.
 
@@ -463,9 +463,9 @@ XII. Señalará la jurisdicción a la que se someterán en caso de controversia.
 
 Las Casas de Empeño tienen la obligación de proporcionar al pignorante, al momento de formalizar la operación, copia del respectivo contrato, sin espacios en blanco y debidamente firmado por ambas partes. Así mismo, están obligadas a proporcionar al prestatario, a costo de éste y siempre que lo solicite, un estado del movimiento de la cuenta respectiva. El costo de este servicio no será mayor al que se utiliza generalmente en el mercado.
 
-*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 Los documentos que amparen la identidad del pignorante, su domicilio y el de la propiedad del bien pignorado, deberán anexarse al contrato correspondiente en copia simple debidamente cotejada.
 
@@ -485,11 +485,11 @@ Las casas de empeño deberán cumplir con el requisito de registrar el contrato 
 
 Son susceptibles de empeño todo tipo de bienes muebles, con excepción de aquellos que se inscriban en registros oficiales, los semovientes y los fungibles.
 
+###### ARTÍCULO 33.
+
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### ARTÍCULO 33.
 
 Las Casas de Empeño a que se refiere el artículo 1 de esta Ley sólo otorgarán préstamos con garantía prendaria hasta por un monto máximo de 2,500 veces el valor diario de la Unidad de Medida y Actualización por transacción y hasta por un plazo máximo de 4 meses contados a partir de la celebración del contrato, y con opción a tres refrendos.
 
@@ -505,37 +505,37 @@ Por las prendas que lleguen al sexto mes nominal posterior al mes de la comercia
 
 Las casas de empeño fijarán las tasas de interés al préstamo, pero deberán considerar las disposiciones que al efecto se encuentren establecidos en el Código Civil del Estado de Tabasco, en esta Ley y demás disposiciones legales aplicables
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 En todos los préstamos se adicionará a la tasa de interés, los puntos por concepto de gastos de operación y almacenaje correspondiente a la prenda.
 
-*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 Las casas de empeño deberán informar a la Secretaría, cinco días hábiles previos al mes a informar, el porcentaje de la tasa de interés nominal mensual y su tasa de interés anualizada equivalente, que aplicarían a los contratos de mutuo durante el periodo respectivo, así como cualquier modificación a las mismas. Para los efectos de que la Secretaría las publique en el Periódico Oficial del Estado y en su página electrónica.
 
 ##### SECCIÓN TERCERA · DE LAS RESPONSABILIDADES
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 37.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 Además de las responsabilidades señaladas en esta Ley y demás disposiciones aplicables, las Casas de Empeño tienen la obligación de solicitar identificación oficial expedida por autoridades federales, estatales o municipales y comprobante de domicilio para la formalización del contrato y cualquier trámite relacionado con este.
+
+###### ARTÍCULO 38.
 
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
-###### ARTÍCULO 38.
-
 No podrán concertarse operaciones con menores de edad o incapaces.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 En la casa de empeño no podrán utilizarse, bajo ningún título, los objetos pignorados en beneficio de persona alguna, ni tomar dinero prestado de su garantía.
 
@@ -585,9 +585,9 @@ Si durante la visita de inspección se detectan irregularidades en los documento
 
 VIII. Las demás que sean necesarias para el debido cumplimiento de la Ley.
 
-*ADICIONADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 41 Bis.
+
+*ADICIONADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 La Secretaría deberá publicar cada año en su portal de internet y de forma permanente la lista actualizada de las Casas de Empeño inscritas en la entidad con autorización vigente, de conformidad con lo establecido en la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco.
 
@@ -595,15 +595,15 @@ La Secretaría deberá publicar cada año en su portal de internet y de forma pe
 
 La Secretaría autorizará a servidores públicos mediante mandato debidamente fundado y motivado, a la práctica de diligencias de inspección o auditoria a los establecimientos regulados por esta Ley, conforme a las formalidades previstas en esta Ley y en el Código Fiscal del Estado de Tabasco.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 El licenciatario está obligado a permitir el acceso y facilitar las diligencias de inspección o auditoria que pretenda realizar la Secretaría.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Si del resultado de la diligencia de inspección o auditoria la Secretaría determina infracciones cometidas por los licenciatarios, deberá imponer la sanción que corresponda, en los términos previstos en el Código Fiscal del Estado de Tabasco y en esta Ley.
 
@@ -677,25 +677,25 @@ En caso de que al practicarse una inspección en la casa de empeño de que se tr
 
 Cualquier infracción a las disposiciones de esta Ley será sancionada por la Secretaría en los términos previstos por este ordenamiento.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Para sancionar al licenciatario por infracciones a las disposiciones de esta Ley, la Secretaría le hará saber:
 
 I La infracción que se le imputa; y II El día, hora y lugar en que tendrá verificativo la audiencia de declaración y pruebas en relación a los hechos constitutivos de la infracción.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 50.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 Desahogada la audiencia a que se refiere la fracción II del artículo anterior, la Secretaría, dentro de los ocho días hábiles siguientes a su celebración, resolverá sobre la procedencia o improcedencia de la sanción y notificará al licenciatario la resolución.
+
+###### ARTÍCULO 51.
 
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### ARTÍCULO 51.
 
 Se impondrá multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización, cuando:
 
@@ -725,9 +725,9 @@ V El licenciatario solicite extemporáneamente la revalidación de la licencia y
 
 VI El licenciatario realice avalúos y operaciones de empeño sin contar con valuador.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Se impondrá clausura temporal a la casa de empeño hasta por sesenta días hábiles cuando el licenciatario:
 
@@ -747,15 +747,15 @@ IV No renueve la póliza de seguro para garantizar los daños y perjuicios a los
 
 V Una persona física o jurídica colectiva que instale y haga funcionar una casa de empeño sin contar con licencia expedida por el Ejecutivo del Estado o realice actividades que regula la presente ley.
 
-*ADICIONADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 52 Bis.
+
+*ADICIONADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Cuando una persona física o jurídica colectiva instale y haga funcionar una casa de empeño sin contar con la licencia expedida por el Ejecutivo del Estado, o realice las actividades que regula la presente Ley sin autorización, además de aplicarle la sanción prevista en la fracción I del artículo 51, se procederá a clausurar el establecimiento respectivo.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Las licencias a que se refiere esta Ley podrán cancelarse por:
 
@@ -797,9 +797,9 @@ II Mediante oficio entregado por correo certificado con acuse de recibo.
 
 III Por edicto cuando se desconozca el domicilio del interesado o en el caso de que la persona a quien deba notificarse haya desaparecido o se ignore su domicilio.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Las notificaciones personales se harán en el domicilio señalado por el interesado o, en su defecto, en el domicilio donde se encuentre la casa de empeño. En todo caso, el notificador deberá cerciorarse del domicilio y entregará copia del acto que se notifique y señalará fecha y hora en que la notificación se efectúa, recabando el nombre y firma de la persona con quien se entienda la diligencia.
 
@@ -827,31 +827,31 @@ Se tendrá como fecha de notificación por correo certificado la que conste en e
 
 #### CAPÍTULO IX · DEL RECURSO DE REVISIÓN
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 59.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 En caso de inconformidad por la aplicación de las disposiciones o resoluciones contenidas en esta Ley, se interpondrá el recurso de revisión ante la Secretaría.
 
-*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
 ###### ARTICULO 60.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 Este recurso deberá hacerse valer dentro del término de quince días hábiles siguientes de notificado el acto o, en su caso, de que se tenga conocimiento de la violación que se impugne.
 
+###### ARTICULO 61.
+
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### ARTICULO 61.
 
 El interesado podrá interponer este recurso ante la unidad administrativa que haya emitido el acto de autoridad, quien lo admitirá y enviará el expediente a la persona titular de la Secretaría de Administración y Finanzas, siempre que el escrito en que se haga valer se haya presentado dentro del término legal; en caso contrario, se considerará improcedente por extemporáneo.
 
+###### ARTICULO 62.
+
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
-
-###### ARTICULO 62.
 
 La persona titular de la Secretaría de Administración y Finanzas deberá dictar resolución en relación con el recurso interpuesto dentro de los quince días hábiles siguientes al de la fecha de su presentación.
 

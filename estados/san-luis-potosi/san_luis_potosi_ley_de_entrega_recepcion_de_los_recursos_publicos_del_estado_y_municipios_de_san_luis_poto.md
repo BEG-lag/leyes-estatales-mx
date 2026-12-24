@@ -117,9 +117,9 @@ XXIV. Tribunal Estatal de Justicia Administrativa: órgano jurisdiccional con au
 
 XXV. Órgano Interno de Control: las contralorías internas de los entes obligados.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2021*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2021*
 
 Las disposiciones de esta Ley deberán interpretarse conforme lo previsto en la Constitución Política del Estado, Ley Orgánica del Poder Legislativo, Ley Orgánica de la Administración Pública, Ley Orgánica del Municipio Libre, Ley Orgánica del Poder Judicial del Estado, leyes orgánicas de los órganos constitucionales autónomos, las leyes que establezcan la organización y funcionamiento de cualquier organismo público de la Entidad; Ley de Responsabilidad Patrimonial del Estado y Municipios, Ley de Responsabilidades Administrativas; la Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí; la Ley de Archivos del Estado de San Luis Potosí, la presente Ley y demás disposiciones que normen el marco de actuación del proceso de entrega-recepción en el Estado de San Luis Potosí. A falta de disposición expresa se aplicarán supletoriamente las disposiciones del Libro Segundo del Código Procesal Administrativo para el Estado de San Luis Potosí y a falta de disposiciones en éste, se fundará en los principios generales del derecho.
 
@@ -455,9 +455,9 @@ Ningún servidor público sujeto a la entrega- recepción individual a que se re
 
 En caso de que el servidor público presente renuncia, se notifique la baja o se lleve a cabo el cambio de cargo, empleo o comisión, el superior jerárquico deberá designar a quien ocupará el cargo, sea temporal o permanente o al servidor público ante quien deberá formularse la entrega recepción.
 
-*REFORMADO EN P.O. DEL 09 DE JULIO DE 2025*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO EN P.O. DEL 09 DE JULIO DE 2025*
 
 Las personas servidoras públicas sujetas a la entrega- recepción final que corresponda a un periodo constitucional no podrán deslindarse de las obligaciones del cargo sin cumplir el proceso de entrega-recepción.
 
@@ -469,9 +469,9 @@ En caso de incumplir este precepto, se deslindarán por parte del Instituto de F
 
 El Instituto de Fiscalización Superior del Estado resolverá cualquier situación no prevista relacionada con la entrega- recepción final que corresponda a un periodo constitucional de las personas obligadas señaladas en el artículo 11 fracción VIII, de esta Ley.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Los servidores públicos salientes estarán obligados a proporcionar a los servidores públicos entrantes, a la Contraloría General del Estado, al órgano de control interno o al Instituto de Fiscalización Superior del Estado, que en su caso corresponda, la información que le requieran y realizar las aclaraciones que les soliciten durante los treinta días hábiles, contados a partir del acto protocolario de entrega-recepción. La información y documentación podrá ser por escrito, digital o multimedia.
 
@@ -479,9 +479,9 @@ Los servidores públicos salientes estarán obligados a proporcionar a los servi
 
 ##### Sección Primera · Del Ejercicio Constitucional
 
-*REFORMADO P.O. 22 DE MAYO DE 2019*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 22 DE MAYO DE 2019*
 
 El proceso de entrega-recepción de un ejercicio constitucional deberá iniciarse en forma conjunta por la autoridad pública saliente y la entrante, a más tardar cuarenta y cinco días naturales previos a la fecha en que el servidor público entrante deba rendir la protesta de ley.
 
@@ -489,9 +489,9 @@ Una vez reconocidos legalmente por la autoridad competente, la autoridad públic
 
 Cuando por resolución judicial se modifique el resultado de la elección de un servidor público, teniendo como efecto la elección de otro, la autoridad saliente dentro de los cinco días naturales siguientes a que tenga conocimiento de la resolución, tendrá la obligación de proporcionarle toda la información relativa a la integración del expediente de entrega recepción.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La comisión de entrega se integrará con el titular del Poder Ejecutivo del Estado, quien podrá designar a un representante, así como con los titulares de la Secretaría General de Gobierno, Secretaría de Finanzas, Consejería Jurídica, Contraloría General del Estado, y se auxiliará del Secretario Técnico del Gabinete. A dicha comisión podrá acudir con el carácter de invitado, y un representante del Instituto de Fiscalización Superior del Estado.
 
@@ -831,9 +831,9 @@ El acta administrativa de entrega-recepción y sus anexos se realizarán en form
 
 Cuando la información se encuentre en medios electrónicos, magnéticos, ópticos o multimedia, se digitalice o se guarde en archivos electrónicos, bases de datos o demás medios electrónicos o tecnológicos, deberán entregarse todos los documentos relativos de uso y consulta de la información electrónica, claves de acceso, manuales operativos y demás documentos relativos a la información que conste en dichos medios.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Cuando el proceso de entrega-recepción se lleve a cabo a través del uso de medios electrónicos y para los efectos a que se refiere el artículo anterior, se utilizarán los mecanismos que permitan la producción de firma electrónica o de firma electrónica avanzada, según el caso, en atención a la naturaleza e importancia de las funciones encomendadas a los servidores públicos obligados. La Contraloría General del Estado, así como el órgano de control interno de que se trate, que utilicen el esquema de producción de firma electrónica para el manejo de la información, podrán fungir también con el carácter de autoridades certificadoras en los actos de entrega recepción individual. El Instituto de Fiscalización Superior del Estado, fungirá como autoridad certificadora en materia de firma electrónica, en los procesos de entrega-recepción final.
 
@@ -867,9 +867,9 @@ II. El servidor público que recibe;
 
 III. El representante o representantes de la Contraloría General del Estado, en su carácter de autoridad supervisora del acto protocolario de entrega-recepción.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Los órganos de control interno, la Contraloría General del Estado y el Instituto de Fiscalización Superior del Estado, que funjan como autoridad competente para supervisar el acto protocolario de entrega-recepción, atendiendo al momento y tipo de entrega-recepción que se realice, en el acto protocolario de entrega-recepción harán del conocimiento de los titulares salientes, al titular del Poder Ejecutivo electo o a las personas asignadas por él, los derechos, obligaciones y responsabilidades señalados en la presente Ley y demás disposiciones que normen el marco de actuación del proceso de entrega-recepción.
 
@@ -887,9 +887,9 @@ En caso de que el servidor público saliente o el entrante se nieguen a firmar e
 
 Los servidores públicos que al término de su ejercicio constitucional, sean ratificados por el titular del Poder Ejecutivo electo, deberán realizar el acto de entrega-recepción con las formalidades previstas en la presente Ley.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Los servidores públicos del Poder Ejecutivo saliente en ámbito de sus respectivas atribuciones, serán responsables de integrar oportunamente el expediente de entrega-recepción de acuerdo a la información que le corresponda a cada área, el cual deberá contener al menos la información que señala el capítulo de la integración de la información de entrega recepción de la presente Ley; y se emitirá en un original y tres copias, debiendo permanecer el original, en la Contraloría General del Estado, una copia invariablemente en los archivos del Poder Ejecutivo, la segunda copia será para el Instituto de Fiscalización Superior del Estado y la tercera copia para los representantes del titular del Poder Ejecutivo saliente.
 
@@ -899,9 +899,9 @@ Mediante el acto de firma del acta administrativa de entrega-recepción y sus an
 
 La firma del acta de entrega-recepción por parte de los servidores públicos entrantes, no implica la aceptación de irregularidades u omisiones que pudieran existir respecto de los datos e información contenidos en el expediente de entrega-recepción, asimismo no libera de responsabilidades administrativas, civiles o penales a que hubiera lugar, a los servidores públicos de la administración saliente.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La recepción del expediente de entrega-recepción, se realizará con las reservas de ley, por lo que cualquier manifestación en contrario se tendrá por no puesta, por lo tanto, la suscripción de los documentos por parte del titular del Poder Ejecutivo entrante y del Instituto de Fiscalización Superior del Estado, no implica el aval del contenido de tal expediente.
 
@@ -939,13 +939,13 @@ III. Fase de revisión y cotejo del paquete documental de entrega recepción por
 
 IV. Fase de aprobación del paquete de entrega-recepción por parte del Pleno de la Legislatura. Además de las disposiciones previstas en esta Ley, el Poder Legislativo deberá observar lo dispuesto en la Ley Orgánica del Poder Legislativo y su Reglamento Interno.
 
-*REFORMADA SU DENOMINACION EN P.O. DEL 09 DE JULIO DE 2025*
-
 #### CAPÍTULO VI · ENTREGA-RECEPCIÓN DEL TRIBUNAL ELECTORAL, TRIBUNAL ESTATAL DE JUSTICIA ADMINISTRATIVA, ÓRGANOS JURISDICCIONALES AUTÓNOMOS, ORGANISMOS AUTÓNOMOS, PARAESTATALES Y PARAMUNICIPALES
 
-*REFORMADO EN EL P.O. DEL EDO. EL 09 DE JULIO DE 2025*
+*REFORMADA SU DENOMINACION EN P.O. DEL 09 DE JULIO DE 2025*
 
 ###### ARTÍCULO 51.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 09 DE JULIO DE 2025*
 
 El proceso de entrega-recepción de los Órganos Jurisdiccionales Autónomos, de los organismos públicos autónomos, paraestatal y paramunicipales, se sujetarán adicionalmente a lo que proceda conforme al Capítulo IV denominado, integración de la información de entrega-recepción, y demás disposiciones de esta Ley, a lo dispuesto en sus leyes orgánicas y reglamentos respectivos.
 
@@ -1085,15 +1085,15 @@ Tratándose de entrega-recepción, derivada de cargos honoríficos, ya sea comit
 
 #### CAPÍTULO VII · PROCESO DE ENTREGA-RECEPCIÓN DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 El proceso de entrega-recepción de las administraciones municipales se desarrollará de conformidad a las disposiciones de esta Ley y la Ley Orgánica del Municipio. En éste intervendrá el Poder Legislativo por conducto de la Comisión de Vigilancia de la Función de Fiscalización y a través del Instituto de Fiscalización Superior del Estado.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La Comisión de Vigilancia de la Función de Fiscalización, podrá solicitar informes y canalizar denuncias que se presenten por parte de las administraciones saliente y entrante, durante el proceso de entrega recepción o en el acto protocolario del mismo.
 
@@ -1105,11 +1105,11 @@ La comisión de entrega será designada mediante Acuerdo de Cabildo, misma que s
 
 Las comisiones de entrega y enlace se integrarán a más tardar, cuarenta y cinco días antes del acto protocolario de entrega recepción.
 
+###### ARTÍCULO 57.
+
 *REFORMADO P.O. 22 DE MARZO DE 2019*
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
-
-###### ARTÍCULO 57.
 
 La comisión de recepción será designada mediante escrito firmado por el Presidente, un síndico, así como un regidor de cada partido político representado en el Cabildo electo; se integrará al menos por un Síndico y un regidor de cada partido político representado en el Cabildo electo, de entre los cuales se nombrará un Secretario Técnico.
 
@@ -1119,31 +1119,31 @@ Los anteriores servidores públicos electos para acreditar su personalidad deber
 
 La comisión de recepción se integrará cuarenta y cinco días naturales antes del acto protocolario de entrega-recepción.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Una vez que las comisiones de entrega y recepción sean integradas, notificaran de inmediato al Instituto de Fiscalización Superior del Estado, y ésta emitirá la declaratoria correspondiente de integración de las comisiones, de conformidad con los formatos emitidos por el propio Instituto de Fiscalización Superior del Estado.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 59.
 
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
+
 El Instituto de Fiscalización Superior del Estado, designará al personal necesario que dará seguimiento al avance del proceso de entrega-recepción, notificando de tal designación a los presidentes municipales saliente y electo. Y en caso de ser necesario a juicio de la o del Titular del Instituto de Fiscalización Superior del Estado, tales representantes de la Entidad de Fiscalización, podrán acudir en cualquier momento a las oficinas del Ayuntamiento correspondiente para solicitar aclaraciones, información y documentación que considere necesarios para que el proceso de entrega-recepción se ajuste a lo dispuesto en la presente Ley y demás ordenamientos aplicables.
+
+###### ARTÍCULO 60.
 
 *REFORMADO P.O. 27 DE DICIEMBRE DE 2019*
 
 *REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
-###### ARTÍCULO 60.
-
 Los servidores públicos del Ayuntamiento saliente en el ámbito de sus respectivas atribuciones, serán responsables de integrar oportunamente el expediente de entrega-recepción de acuerdo a la información que le corresponda a cada área, el cual deberá contener al menos la información que señala el capítulo de la integración de la información de entrega recepción de la presente Ley. Se emitirá en un original y tres copias, debiendo permanecer el original en la Presidencia Municipal, una copia invariablemente en los archivos del Órgano de Control Interno de que se trate, la segunda copia será para el Instituto de Fiscalización Superior del Estado y la tercera copia para el servidor público saliente. En caso de ser más de uno el servidor público saliente, a todos se les proporcionará copia del expediente de entrega recepción.
 
 Los representantes del Ayuntamiento saliente y entrante, así como el Instituto de Fiscalización Superior del Estado, deberán efectuar la verificación física preliminar del contenido del expediente de entrega-recepción.
 
-*ADICIONADO P.O. 24 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 60 BIS.
+
+*ADICIONADO P.O. 24 DE OCTUBRE DE 2020*
 
 Acorde a lo establecido por el artículo 81, fracción IX, de la Ley Orgánica del Municipio Libre del Estado de San Luis Potosí, en el último año de ejercicio legal, el ayuntamiento saliente deberá entregar al ayuntamiento entrante de manera específica, la información financiera correspondiente al mes de septiembre del año respectivo, con el objeto de que este último formule y envíe el informe financiero del mes al Congreso del Estado para su fiscalización, lo que deberá realizar dentro de los diez del mes siguiente.
 
@@ -1167,9 +1167,9 @@ Podrá realizarse el acto protocolario de entrega recepción en lugar distinto a
 
 El corte del proceso de entrega-recepción se hará el día treinta y uno de julio del último año de ejercicio constitucional, por lo que el periodo comprendido entre el primero de agosto al treinta de septiembre del mismo año, en cada Ayuntamiento se elaborará un informe complementario el cual deberá reunir los mismos requisitos y formalidades previstos en esta Ley y demás ordenamientos aplicables.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 El Instituto de Fiscalización Superior del Estado y la Contraloría Municipal, al momento de iniciar el acto protocolario de entrega-recepción, harán del conocimiento de los servidores públicos del Ayuntamiento entrantes y salientes, también integrantes de las comisiones de entrega y recepción, los derechos, obligaciones y responsabilidades señalados en la presente Ley y demás disposiciones que normen el marco de actuación del proceso de entrega-recepción.
 
@@ -1195,9 +1195,9 @@ En caso que el servidor público saliente o el entrante se niegue a firmar el ac
 
 Los servidores públicos que, al término de su ejercicio constitucional, sean ratificados por el Presidente Municipal o el Ayuntamiento, deberán realizar el acto de entrega- recepción con las formalidades previstas en la presente Ley.
 
-*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 La recepción del expediente de entrega recepción, se realizará con las reservas de ley, por lo que cualquier manifestación en contrario se tendrán por no interpuesta, por lo tanto, la suscripción de los documentos por parte de la comisión de recepción y del Instituto de Fiscalización Superior del Estado, no implica el aval del contenido de tal expediente. En los casos de requerirse aclaraciones, información, documentación o se presente cualquier irregularidad, se aplicará lo dispuesto en esta Ley.
 
@@ -1221,9 +1221,9 @@ Una vez agotado el procedimiento antes señalado, de persistir las irregularidad
 
 En los casos de posibles irregularidades, el órgano de control interno, una vez recibido el escrito que refiera las presuntas anomalías del proceso de entrega-recepción, participará en las aclaraciones de los servidores públicos entrantes y salientes, a efecto de vigilar y conocer las aclaraciones pertinentes y en su caso, se proporcione la documentación que resultare faltante, levantando las actas circunstanciadas que al caso amerite, dejando asentadas en ellas las manifestaciones que al respecto deseen rendir los servidores públicos sobre las inconsistencias detectadas. Si el servidor público entrante considera que no se aclaran dichas inconsistencias, el órgano de control interno, procederá a realizar las investigaciones a que haya lugar y de resultar que las mismas constituyen probables faltas administrativas, promoverá el inicio de los procedimientos correspondientes a efecto de que las autoridades competentes impongan las sanciones administrativas, sin perjuicio de las civiles o penales que para cada caso procedan.
 
-*REFORMADO P.O. 24 DE OCTUBRE DE 2020*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO P.O. 24 DE OCTUBRE DE 2020*
 
 Cuando el servidor público saliente no entregue actualizados los asuntos y recursos a su cargo, en los términos de esta Ley, el servidor público entrante al tomar posesión o el funcionario designado para recibir la entrega recepción, dentro del término de treinta días hábiles, contados a partir de la fecha del acto protocolario de entrega-recepción, levantará acta circunstanciada, con asistencia de dos testigos, dejando constancia del estado en que se encuentren los asuntos y recursos, haciéndolo del conocimiento del superior jerárquico y del órgano de control interno para efectos del requerimiento a que se refiere el párrafo segundo de este artículo y, en su caso, para que se promuevan las acciones que correspondan.
 

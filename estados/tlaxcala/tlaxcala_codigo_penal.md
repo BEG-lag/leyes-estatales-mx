@@ -3684,9 +3684,9 @@ En estos casos se impondrán penas de un año a cuatro años de prisión y de ci
 
 (DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 24 DE DICIEMBRE DE 2019*
-
 #### CAPÍTULO V · VIOLACIÓN A LA INTIMIDAD SEXUAL
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 24 DE DICIEMBRE DE 2019*
 
 ###### Artículo 295 Bis.
 

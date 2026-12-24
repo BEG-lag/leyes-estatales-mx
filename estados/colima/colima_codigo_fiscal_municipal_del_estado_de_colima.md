@@ -16,9 +16,9 @@ audit_date: '2026-12-19'
 
 ### TITULO PRIMERO · DE LAS DISPOSICIONES GENERALES, LOS MEDIOS ELECTRONICOS Y LA FIRMA ELECTRONICA
 
-*REFORMADO, P.O. 21 DE MAYO DE 2011*
-
 #### CAPITULO I · DE LAS DISPOSICIONES GENERALES
+
+*REFORMADO, P.O. 21 DE MAYO DE 2011*
 
 ###### ARTICULO 1º.
 
@@ -116,9 +116,9 @@ IV. Los organismos descentralizados que operan y administran los servicios de ag
 
 V. Las previstas en otras leyes municipales que normen su estructura orgánica.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 6°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Son ingresos los que percibe el municipio por las prestaciones a cargo del contribuyente y por la realización de los supuestos previstos en las leyes fiscales.
 
@@ -132,9 +132,9 @@ III. Derechos: son las contribuciones establecidas en Ley por el uso o aprovecha
 
 Los recargos, la indemnización, las multas, los gastos y los honorarios a que se refieren los artículos 25, 26, 50, 51 y 69, respectivamente, de este Código son accesorios de las contribuciones y participan de la naturaleza de éstas.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 6° A.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Los Productos son las contraprestaciones por los servicios que presta el municipio en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
 
@@ -142,23 +142,23 @@ Son Aprovechamientos los ingresos que percibe el municipio por sus funciones de 
 
 Los recargos, la indemnización, las multas, los gastos y los honorarios a que se refieren los artículos 25, 26, 50, 51 y 69, respectivamente, que se apliquen en relación a los aprovechamientos, son accesorios de éstos y participan de su naturaleza.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 6° B.
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Se consideran ingresos por Participaciones, Aportaciones y Recursos Transferidos los que percibe el municipio por las disposiciones establecidas en las leyes de coordinación fiscal, las señaladas en forma anual en el Presupuesto de Egresos de la Federación o en el Presupuesto de Egresos del Gobierno del Estado, así como los recursos destinados a la ejecución de programas federales o estatales a través de los gobiernos municipales mediante la reasignación de responsabilidades y recursos presupuestarios, en los términos de los convenios que celebre el Ayuntamiento con el gobierno federal o estatal.
 
-*REFORMADO PRIMER PARRAFO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 7°.
+
+*REFORMADO PRIMER PARRAFO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Se consideran ingresos ordinarios de los municipios los impuestos, contribuciones de mejoras, derechos, productos, aprovechamientos, participaciones, aportaciones y recursos transferidos que regulan las leyes, decretos, presupuestos y convenios respectivos.
 
 Los productos se regularán, además, por las disposiciones especiales o por las que, en su caso, establezcan los contratos o convenios.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 8°.
+
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Se consideran ingresos extraordinarios los que provengan de financiamientos, transferencias, subsidios y subvenciones, ayudas sociales y otros ingresos que obtenga el municipio.
 
@@ -258,49 +258,49 @@ No obstante lo dispuesto en los párrafos anteriores, si el último día del pla
 
 La práctica de diligencias por las autoridades fiscales deberá efectuarse en días y horas hábiles, que son las comprendidas entre las 7:00 y las 19:00 horas. Una diligencia iniciada en horas hábiles podrá concluirse en hora inhábil sin afectar su validez. Las autoridades fiscales facultadas para la práctica de intervenciones, del procedimiento administrativo de ejecución, de notificaciones, de embargos precautorios y de diligencias en general, podrán habilitar los días u horas inhábiles, cuando la persona con quien se va a practicar la diligencia realice las actividades por las que deba pagar contribuciones en días u horas inhábiles; también se podrá continuar en días y horas inhábiles una diligencia iniciada en días y horas hábiles, cuando la continuación tenga por objeto el aseguramiento del interés fiscal.
 
-*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 21 DE MAYO DE 2011*
-
 #### CAPITULO II · DE LOS MEDIOS ELECTRONICOS Y LA FIRMA ELECTRONICA
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2011*
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 21 DE MAYO DE 2011*
 
 ###### ARTICULO 18 A.
 
-Para los efectos del presente ordenamiento, se podrán utilizar los medios electrónicos, ópticos, magnéticos o cualquier otra tecnología, siempre que sea compatible con los sistemas establecidos; así como la firma electrónica certificada en los documentos físicos o electrónicos expedidos por las autoridades fiscales municipales, y su utilización por los particulares en los casos previstos en este Código, supuesto en el cual se sujetará a lo establecido en la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Colima y su Reglamento.
-
 *ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
+Para los efectos del presente ordenamiento, se podrán utilizar los medios electrónicos, ópticos, magnéticos o cualquier otra tecnología, siempre que sea compatible con los sistemas establecidos; así como la firma electrónica certificada en los documentos físicos o electrónicos expedidos por las autoridades fiscales municipales, y su utilización por los particulares en los casos previstos en este Código, supuesto en el cual se sujetará a lo establecido en la Ley Sobre el Uso de Medios Electrónicos y Firma Electrónica para el Estado de Colima y su Reglamento.
+
 ###### ARTICULO 18 B.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
 Los impuestos, contribuciones de mejoras, derechos, productos, aprovechamientos, y demás conceptos de ingreso que el municipio tenga derecho a percibir por cuenta propia o ajena, se podrán pagar a través de los medios electrónicos, utilizando la página de internet de los Ayuntamientos o cualquier otro medio que se establezca para tal efecto.
 
 Los ayuntamientos podrán solicitar que la Autoridad Certificadora, dependiente de la Secretaría de la Administración, del Gobierno del Estado, habilite la firma electrónica certificada de los funcionarios que estén facultados para autorizar la expedición de los documentos a que se refiere este Código.
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2011*
-
 ###### ARTICULO 18 C.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
 Cuando las disposiciones establecidas en este Código obliguen a presentar documento escrito o físico, éstos podrán ser exhibidos en formato electrónico, magnético o utilizando cualquier otra tecnología, pero deberán ser autorizados, con la firma electrónica certificada del autor, salvo los casos que establezcan una regla diferente. Los ayuntamientos, mediante reglas de carácter general, podrán autorizar el uso de otras firmas electrónicas.
 
 En los documentos electrónicos, una firma electrónica certificada amparada por un certificado vigente sustituirá a la firma autógrafa del firmante, garantizando la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio conforme a las disposiciones aplicables al efecto.
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2011*
-
 ###### ARTICULO 18 D.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
 Cuando se exija la forma escrita para la celebración de actos, convenios, contratos o trámites señalados en el presente Código, los Ayuntamientos mediante disposiciones de carácter general, podrán autorizar la presentación de documentos electrónicos y mensajes de datos, siempre que la información en ellos contenida se mantenga íntegra y sea accesible para su ulterior consulta, en este caso, no será necesario enviar el documento escrito.
 
 Si se trata de información documental o electrónica, firmada con la firma electrónica certificada, los documentos deberán, para su validez, ser cotejados en la página de internet de la institución que los emitió y autorizó.
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2011*
-
 ###### ARTICULO 18 E.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
 Los documentos electrónicos, ópticos, magnéticos o de cualquier otra tecnología, autorizados de conformidad con los artículos anteriores, tendrán la misma validez y eficacia que los documentos físicos. Igualmente la tendrán, los archivos digitalizados que se materialicen en papel, firmados en forma autógrafa o con la firma electrónica certificada de las autoridades.
 
-*ADICIONADO, P.O. 21 DE MAYO DE 2011*
-
 ###### ARTICULO 18 F.
+
+*ADICIONADO, P.O. 21 DE MAYO DE 2011*
 
 Los Ayuntamientos podrán promover e impulsar la realización de trámites a través de medios electrónicos, buscando en todo momento la interoperabilidad de los sistemas y bases de datos de los Gobiernos Federal, Estatal, Municipal, los Poderes Legislativo y Judicial, los organismos autónomos y los sectores públicos y privados.
 
@@ -382,9 +382,9 @@ Se aceptarán como medios de pago los cheques certificados o de caja, los giros 
 
 Los pagos que se hagan se aplicarán a los créditos más antiguos, siempre que se trate de la misma contribución y en forma proporcional al adeudo principal y sus accesorios.
 
-*REFORMADO PRIMER PARRAFO, P.O. 18 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 25.
+
+*REFORMADO PRIMER PARRAFO, P.O. 18 DE DICIEMBRE DE 2010*
 
 Cuando no se cubran las contribuciones o los aprovechamientos o en la fecha o dentro de los plazos fijados por las disposiciones fiscales o los convenios respectivos, deberán pagarse recargos por concepto de indemnización al fisco municipal por la falta de pago oportuno. Dichos recargos se aplicarán por cada mes o fracción de mes que transcurra desde la fecha en que debió hacerse el pago y hasta que el mismo se efectúe, aplicando la tasa que corresponda para el período que se trate.
 
@@ -882,9 +882,9 @@ III. Los motivos y fundamentos por los que se le considera responsable del créd
 
 IV. El plazo para el pago, que será de seis días hábiles, salvo que la ley de hacienda señale otro.
 
-*REFORMADO PRIMER PARRAFO, P.O. 20 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 69.
+
+*REFORMADO PRIMER PARRAFO, P.O. 20 DE DICIEMBRE DE 2008*
 
 Las personas físicas y morales están obligadas a pagar el 4 por ciento del crédito fiscal por el concepto de gastos de ejecución, por cada una de las diligencias que se indican a continuación:
 
@@ -1402,9 +1402,9 @@ IV. Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al rec
 
 V. Si se resuelve que la notificación fue legalmente practicada y, como consecuencia de ello, la impugnación resulta improcedente, se desechará dicho recurso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
-
 ###### ARTICULO 129.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE NOVIEMBRE DE 2016*
 
 Si se declara en la resolución que ha existido nulidad de notificaciones por causa imputable al notificador, se impondrá a éste una multa de hasta 5 unidades de medida y actualización.
 

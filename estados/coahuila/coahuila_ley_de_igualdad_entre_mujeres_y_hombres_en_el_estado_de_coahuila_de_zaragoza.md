@@ -30,9 +30,9 @@ Es reglamentaria del párrafo sexto del artículo 173, de la Constitución Polí
 
 Tiene como eje principal, que las mujeres y los hombres son iguales ante la ley y por objeto proponer los lineamientos y mecanismos institucionales que orienten al Estado hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el sexo, con respeto entre las personas y sus culturas.
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2016*
 
 Objeto de la ley.
 
@@ -64,9 +64,9 @@ Las obligaciones establecidas en esta ley serán de aplicación a toda persona, 
 
 La aplicación y debida observancia de esta ley será en los ámbitos público y privado y corresponde a la Administración Pública Estatal y Municipal, de conformidad con sus respectivas competencias, debiendo tomar las medidas presupuestales y administrativas que permitan garantizar la igualdad entre mujeres y hombres sin discriminación de cualquier tipo.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021) (REFORMADO, P.O. 10 DE JULIO DE 2020*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 26 DE ENERO DE 2021) (REFORMADO, P.O. 10 DE JULIO DE 2020*
 
 Principios rectores.
 
@@ -92,9 +92,9 @@ Interpretación y aplicación.
 
 La igualdad de trato y de oportunidades entre mujeres y hombres es un principio informador del ordenamiento jurídico y, como tal, se integrará y observará en la interpretación y aplicación de las normas jurídicas de esta ley.
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### Artículo 8.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2016*
 
 Glosario.
 
@@ -220,13 +220,13 @@ Seguimiento y evaluación de los acuerdos.
 
 Se preverá que en el seguimiento y evaluación de los resultados que se obtengan por la ejecución de los convenios y acuerdos a que se refiere este capítulo, intervenga el área responsable de la Comisión de Derechos Humanos del Estado de Coahuila, en su calidad de responsable de la protección, observancia, promoción, estudio y divulgación de los derechos humanos en la entidad, de acuerdo con las atribuciones que su propia ley le confiere.
 
-(SE MODIFICA LA DENOMINACIÓN, P.O. 17 DE ENERO DE 2017)
-
 #### Capítulo Tercero · Atribuciones de los Poderes Ejecutivo, Legislativo y Judicial del Estado
 
-*REFORMADO, P.O. 17 DE ENERO DE 2017*
+(SE MODIFICA LA DENOMINACIÓN, P.O. 17 DE ENERO DE 2017)
 
 ###### Artículo 16.
+
+*REFORMADO, P.O. 17 DE ENERO DE 2017*
 
 Atribuciones de los tres poderes del Estado:
 
@@ -300,15 +300,15 @@ VII. Facilitar servicios periciales gratuitos, tratándose de mujeres y hombres 
 
 VIII. Las demás que la Ley y otros ordenamientos aplicables le confieren.
 
+#### Capítulo Cuarto · De la Secretaría de las Mujeres
+
 *REFORMADA SU DENOMINACIÓN, P.O. 19 DE MAYO DE 2026*
 
 *REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
 
-#### Capítulo Cuarto · De la Secretaría de las Mujeres
+###### Artículo 17.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
-###### Artículo 17.
 
 Atribuciones del Instituto Coahuilense de las Mujeres.
 
@@ -438,9 +438,9 @@ IV. Las demás que en la materia le confieran las leyes respectivas.
 
 #### Capítulo primero · De la política estatal en materia de igualdad
 
-*REFORMADO, P.O. 22 DE ABRIL DE 2016*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 22 DE ABRIL DE 2016*
 
 Lineamientos de la política estatal.
 
@@ -504,9 +504,9 @@ XV. Propiciar la igualdad de oportunidades para las mujeres en el uso y aprovech
 
 XVI. Alcanzar la paridad de mujeres y hombres en el liderazgo y toma de decisiones.
 
-*ADICIONADO, P.O. 23 DE FEBRERO DE 2021*
-
 #### Capítulo Primero Bis · Del acompañamiento sustantivo
+
+*ADICIONADO, P.O. 23 DE FEBRERO DE 2021*
 
 ###### ARTÍCULO 20 bis.
 
@@ -536,9 +536,9 @@ IV. Sea resultado del procedimiento que determine el procedimiento de acompañam
 
 V. Por determinación del Sistema Estatal.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026*
-
 ###### ARTÍCULO 20 quater.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026*
 
 Acompañamiento de la Secretaría de las Mujeres.
 
@@ -626,9 +626,9 @@ Coordinación de acciones del sistema estatal.
 
 La Secretaría de las Mujeres coordinará las acciones que el sistema estatal genere, sin perjuicio de las atribuciones y funciones contenidas en su reglamento interior, expedirá las reglas para la organización y el funcionamiento del mismo, así como las medidas para vincularlo con los de otros estados o al sistema nacional.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### Artículo 29.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2026) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Atribuciones de la Secretaría las Mujeres en el sistema estatal.
 
@@ -842,9 +842,9 @@ En los informes anuales del Ejecutivo del Estado, podrá contenerse el estado qu
 
 #### Capítulo primero · De las acciones de la política estatal
 
-*REFORMADO, P.O.06 DE JULIO DE 2018*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O.06 DE JULIO DE 2018*
 
 Política estatal de igualdad.
 
@@ -874,9 +874,9 @@ X. Promover por medio de la Secretaría de Ecuación del Estado la enseñanza de
 
 XI. Observar que la planeación presupuestal incorpore la perspectiva de género, apoye la transversalidad y prevea el cumplimiento de los programas, proyectos, convenios y acciones para la igualdad entre mujeres y hombres.
 
-*ADICIONADO, P.O. 22 DE MARZO DE 2016*
-
 ###### Artículo 38 bis.
+
+*ADICIONADO, P.O. 22 DE MARZO DE 2016*
 
 Los entes públicos están obligados a garantizar el derecho a la igualdad entre mujeres y hombres, de acuerdo a lo establecido en el artículo cuarto constitucional. Para lo cual, deberán garantizar:
 
@@ -1114,19 +1114,19 @@ XI. Generar estudios, diagnósticos y evaluaciones en materia de prevención, at
 
 XII. Establecer los mecanismos para la atención de las víctimas en todos los tipos de violencia contra las mujeres.
 
-*ADICIONADO, P.O. 22 DE ABRIL DE 2016*
-
 #### Capítulo quinto bis · De la eliminación de estereotipos establecidos en función del sexo
 
 *ADICIONADO, P.O. 22 DE ABRIL DE 2016*
 
 ###### Artículo 47 bis.
 
-Será objetivo de la Política del Estado la eliminación de los estereotipos que fomentan la discriminación y la violencia contra las mujeres.
-
 *ADICIONADO, P.O. 22 DE ABRIL DE 2016*
 
+Será objetivo de la Política del Estado la eliminación de los estereotipos que fomentan la discriminación y la violencia contra las mujeres.
+
 ###### Artículo 47 ter.
+
+*ADICIONADO, P.O. 22 DE ABRIL DE 2016*
 
 Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes desarrollarán las siguientes acciones:
 
@@ -1162,9 +1162,9 @@ Alcance de los acuerdos en materia de igualdad.
 
 Los acuerdos y convenios que en materia de igualdad celebren el Ejecutivo y sus dependencias con el sector público o privado, podrán versar sobre todos los aspectos considerados en los instrumentos de política sobre igualdad, así como coadyuvar en labores de vigilancia y demás acciones operativas previstas en esta ley.
 
-*ADICIONADO, P.O. 10 DE JULIO DE 2020*
-
 #### CAPÍTULO SEXTO BIS · DE LA IGUALDAD EN EL ACCESO A LA JUSTICIA
+
+*ADICIONADO, P.O. 10 DE JULIO DE 2020*
 
 Y A LA SEGURIDAD PÚBLICA
 
@@ -1192,9 +1192,9 @@ II. Garantizar el respeto de los derechos humanos de las partes; y
 
 III. Favorecer la instalación de sistemas de información con indicadores desagregados por sexo.
 
-*ADICIONADO, P.O. 10 DE JULIO DE 2020*
-
 #### CAPÍTULO SEXTO TER · IGUALDAD ENTRE MUJERES Y HOMBRES EN
+
+*ADICIONADO, P.O. 10 DE JULIO DE 2020*
 
 LOS PUEBLOS Y COMUNIDADES INDÍGENAS Y RURALES
 
@@ -1390,9 +1390,9 @@ Procedencia del recurso.
 
 En contra de las resoluciones dictadas con base en esta ley y de las disposiciones jurídicas que de ella emanen, procede el recurso de inconformidad y podrán ser impugnadas por el particular ante la propia autoridad que emitió el acto. Se interpondrá dentro de los quince días hábiles siguientes a la fecha en que se notifique la resolución recurrida.
 
-*ADICIONADO CON SUS ARTICULADOS, P.O. 18 DE ABRIL DE 2025*
-
 ### Título VII · De las Unidades de Igualdad de Género y Erradicación de la Violencia
+
+*ADICIONADO CON SUS ARTICULADOS, P.O. 18 DE ABRIL DE 2025*
 
 ###### Artículo 62.
 

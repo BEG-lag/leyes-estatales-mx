@@ -41,15 +41,15 @@ Las reclamaciones y acciones sobre honorarios profesionales deberán plantearse 
 
 La tramitación o sustanciación para la liquidación de costas procesales ha de realizarse mediante incidente de liquidación de las mismas, en los términos previstos por el Código de Procedimientos Civiles para el Estado de Guanajuato para los incidentes que no tienen señalada tramitación especial.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 7.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 Para todos los efectos de aplicación de la presente Ley, deberá entenderse el vocablo unidades, como equivalente al monto en dinero de la Unidad de Medida y Actualización diaria vigente en el momento que se haga la reclamación por concepto de honorarios profesionales o por concepto de costas procesales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 Si los abogados o los notarios, a solicitud del cliente, o por requerirlo así el negocio encomendado, salieren del lugar de su residencia cobrarán además de los honorarios profesionales que correspondan conforme a la presente Ley, el importe de cinco a diez veces la Unidad de Medida y Actualización diaria o fracción, desde el momento de su salida hasta el de su regreso. Los abogados o notarios además tendrán derecho a cobrar cinco veces la Unidad de Medida y Actualización diaria por cada cincuenta kilómetros de ida e igual cuota por el regreso a su residencia.
 
@@ -67,9 +67,9 @@ No se podrán cobrar honorarios profesionales ni costas procesales por las promo
 
 Tampoco se podrán cobrar honorarios profesionales ni costas procesales por las promociones o diligencias que no sean necesarias a juicio del juez competente para el éxito del litigio respectivo.
 
-*REFORMADO, P.O. 15 DE MAYO DE 2007*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 15 DE MAYO DE 2007*
 
 Los honorarios profesionales que fija esta Ley solamente podrán cobrarse por los abogados que se encuentren en los supuestos de la Ley de Profesiones para el Estado de Guanajuato.
 
@@ -135,9 +135,9 @@ Además de los montos en dinero que resulten aplicando la tarifa anterior, a los
 
 En negocios no valuables en dinero, el aumento sobre el monto de los trabajos desempeñados, de acuerdo a este artículo, podrá ser hasta de otro tanto más.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 1 DE JULIO DE 2016*
 
 En las transacciones judiciales o extrajudiciales, en las que intervengan los abogados, tratándose de negocios valuables en dinero, podrán cobrar hasta un 15% de la suerte principal; y en los negocios no valuables en dinero, podrán cobrar los abogados, además de la tarifa contenida en el artículo 15 de esta Ley, de diez a cien veces la Unidad de Medida y Actualización diaria.
 

@@ -293,9 +293,9 @@ V. Cancelación de la Licencia respectiva y de la inscripción en el Registro.
 
 Para efectos de la fracción V del presente artículo, los Agentes inmobiliarios cuya Licencia haya sido cancelada, no podrán volver a solicitarla sino hasta transcurrido un año de dicha cancelación.
 
-*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO DECRETO 133, P.O. 73, SUP. 3, 22 NOVIEMBRE 2016.*
 
 A las personas físicas que se ostenten como Agentes inmobiliarios sin contar con la Licencia a que se refiere la presente Ley; así como a los Agentes inmobiliarios que realicen Operaciones inmobiliarias sin tener vigente su Licencia en los términos de lo dispuesto por esta Ley, se les podrá aplicar la sanción consistente en multa de hasta cien unidades de medida y actualización.
 

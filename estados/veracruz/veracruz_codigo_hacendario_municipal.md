@@ -1619,9 +1619,9 @@ Las constancias de no adeudo que, en su caso, expida la Tesorería estarán vige
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO, G.O. 15 DE FEBERO DE 2012*
-
 ###### Artículo 136.
+
+*REFORMADO, G.O. 15 DE FEBERO DE 2012*
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada la tasa que se establezca en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate.
 
@@ -2031,9 +2031,9 @@ Son sujetos del pago de derechos las personas físicas o morales que reciban ser
 
 Los derechos por la prestación de servicios deberán ser congruentes con el costo total del servicio, incluso el financiero, excepto cuando dichos costos tengan un carácter de administración del servicio.
 
-*REFORMADO, G.O. 15 DE FEBREO DE 2012*
-
 ###### Artículo 186.
+
+*REFORMADO, G.O. 15 DE FEBREO DE 2012*
 
 Los derechos por los servicios prestados por la administración pública municipal, establecidos en el presente Código, se causarán y pagarán conforme a las tasas, cuotas o tarifas que, para cada caso, señale la Ley de Ingresos del Municipio, del ejercicio fiscal de que se trate.
 
@@ -2431,9 +2431,9 @@ Es base de este derecho, cada animal en pie considerado por cabeza y por tipo; e
 
 El Rastro Municipal no será responsable por la suspensión o el retraso de los servicios que presta, cuando obedezcan a fallas mecánicas, falta de energía eléctrica, captación de agua o circunstancias fortuitas no imputables al Rastro. Tampoco será responsable por mermas, utilidades o pérdidas comerciales supuestas, ni por las acciones que ejerza autoridad diferente en demérito de la prestación del servicio.
 
-*REFORMADO, G.O. 15 DE FEBREO DE 2012*
-
 ###### Artículo 228.
+
+*REFORMADO, G.O. 15 DE FEBREO DE 2012*
 
 El pago de este derecho, con excepción de lo previsto en el último párrafo de este artículo, se efectuará previamente a la prestación del servicio, en la Tesorería o ante la oficina de ésta en el Rastro.
 

@@ -48,9 +48,9 @@ Las actividades que realice el Estado de Nuevo León para ordenar el territorio 
 
 Es obligación del Estado y de los Municipios, promover una cultura de corresponsabilidad cívica y social.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 15 DE JUNIO DE 2023*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -3072,9 +3072,9 @@ Tratándose de industria dedicada a la explotación y extracción de yacimientos
 
 Respetando las dimensiones mínimas en los artículos anteriores, las dimensiones y características de las zonas de salvaguarda se determinarán en los planes o programas de desarrollo urbano atendiendo a los diversos usos que las requieran, cuando se trate de predios o instalaciones en que se realizan actividades riesgosas o se manejen materiales o residuos peligrosos, así como en aquellas en que se deban establecer por causas naturales o factores socio-organizativos para prevenir contingencias urbanas o ambientales. Será obligación de los propietarios de dichos predios o instalaciones contemplar el establecimiento de las zonas de salvaguarda que señalen los planes o programas al interior de los mismos y mantenerlas libres de construcciones e instalaciones, así como habilitarlas y conservarlas como áreas ajardinadas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2019*
-
 ###### Artículo 166.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE SEPTIEMBRE DE 2019*
 
 El Estado y los Municipios ejercerán sus facultades de regulación y control y promoverán la construcción y habilitación de obras para el manejo integral de aguas pluviales, con el fin de garantizar la seguridad de los habitantes del Estado y sus bienes, así como para su aprovechamiento para uso sanitario, riego, mantenimiento de áreas verdes o en su caso, para su permeo hacia los mantos acuíferos del subsuelo, de acuerdo a las Normas Oficiales Mexicanas y contando con las autorizaciones correspondientes del Organismo Federal pertinente, establecido en la Ley de Aguas Nacionales.
 
@@ -4552,29 +4552,29 @@ El tendido de las redes de infraestructura será subterráneo y formará una red
 
 La construcción de estas infraestructuras, podrá realizarse con inversión pública, privada o en forma conjunta. Cuando se realice por empresas privadas la contraprestación que reciban los Municipios, será cuando menos la cesión de un ducto de fibra para ser utilizado en gestión vial y de seguridad, si la inversión es pública, los municipios deberán acordar una contraprestación por su utilización.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 Para el caso de los tendidos de redes de cableado aéreo que utilicen la infraestructura municipal de alumbrado público, los municipios podrán imponer medidas de apremio necesarias para los concesionarios que no retiren el cableado que se encuentre en desuso previo dictamen y desahogo del procedimiento administrativo en términos del artículo 252 Bis 3.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 1.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 Se considera ordenamiento para la infraestructura de telecomunicaciones, a las disposiciones, procedimientos, trámites y requisitos necesarios para la construcción, instalación, mantenimiento o reparación, desmantelamiento, demolición o retiro, de infraestructura para la prestación de servicios de telecomunicaciones.
 
 Las regulaciones a que se refiere el párrafo anterior corresponden únicamente a infraestructura de torres, postes, ductos subterráneos y sus instalaciones eléctricas.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 2.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 El ordenamiento para la infraestructura, se implementará en áreas urbanizadas de los centros de población donde de conformidad con las normas municipales correspondientes se requieran llevar a cabo acciones de urbanización progresiva y/o renovación urbana. También, se deberá ejecutar en áreas urbanizables donde las normas municipales y metropolitanas correspondientes prevean la posibilidad de crecimiento urbano.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 3.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 El desmantelamiento, demolición o retiro, de infraestructura para la prestación de servicios de telecomunicaciones, y sus instalaciones eléctricas, se llevará a cabo conforme al Plan de Ordenamiento para la Infraestructura de Telecomunicaciones que al efecto desarrolle Protección Civil con la dependencia de gestión o su equivalente municipal o metropolitana, mediante el desahogo de un procedimiento administrativo en el que participen los concesionarios en materia de telecomunicaciones con interés jurídico y durante el cual sea valorada la importancia de la conectividad que brindan a la población los servicios públicos de interés general en materia de telecomunicaciones.
 
@@ -4596,23 +4596,23 @@ f). El plan de gestión social que incluya la participación o colaboración de 
 
 g). La estrategia para fomentar la participación de las dependencias de los distintos órdenes de gobierno y particulares que prestan los servicios de telecomunicaciones mediante infraestructura o equipamiento colocado en el espacio público.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 4.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 En los planes de ordenamiento para la infraestructura y equipamiento de telecomunicaciones, podrán modificarse las estrategias de acción o intervención establecidas en el plan de desarrollo urbano correspondiente, siempre y cuando los análisis y estudios de cargas y beneficios urbanísticos sustenten la viabilidad del cambio, incluido la valoración relativa a los beneficios que proporciona la conectividad a la población.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 5.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 El Plan de Ordenamiento para la Infraestructura, será integrado por la dependencia de Ordenamiento del Territorio o su equivalente municipal o metropolitana en conjunto con Protección Civil, desahogando el procedimiento administrativo a que se refiere el artículo 252 Bis 3 anterior únicamente cuando dicho plan implique desmantelamiento, demolición o retiro de infraestructura para la prestación de servicios de telecomunicaciones y sus instalaciones eléctricas y presentado ante cabildo para su aprobación, modificación o rechazo.
 
 Aprobado dicho plan, se notificará a la dependencia de ordenamiento del territorio o su equivalente municipal o metropolitana, para que sea integrado en el próximo proceso de revisión y actualización del plan de desarrollo urbano correspondiente.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 6.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 No será necesaria la integración del Plan de Ordenamiento para la Infraestructura, cuando por motivos de seguridad, la dependencia de ordenamiento del territorio, con fundamento en el dictamen que le expida protección civil, determine que existe un riesgo en la integridad de los habitantes de la ciudad. No obstante lo anterior, aún en estos casos la autoridad debe considerar, preservar y salvaguardar la conectividad de los servicios públicos de telecomunicaciones.
 
@@ -4620,9 +4620,9 @@ Se consideran como medidas de seguridad de acuerdo a la Ley de Protección Civil
 
 Todos los gastos que erogue el Municipio para la aplicación de las medidas de seguridad, entre ellos los de retiro, traslado, almacenaje y conservación, deberán de ser cubiertos por quien resulte responsable que determine el dictamen derivado del procedimiento administrativo a que se refiere el artículo 252 Bis 3.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
-
 ###### Artículo 252 Bis 7.
+
+*ADICIONADO, P.O. 15 DE JUNIO DE 2023*
 
 Las condiciones urbanísticas, requisitos y procedimientos específicos para la implementación del plan de ordenamiento para la infraestructura de telecomunicaciones, se determinarán en la reglamentación municipal, metropolitana o norma en la técnica metropolitana correspondiente.
 
@@ -6598,9 +6598,9 @@ En el caso de las suspensiones se considerará medida cautelar judicial, y por t
 
 En el caso de las clausuras, se seguirá el procedimiento de juicio ordinario previsto en el Código de Procedimientos Civiles para el Estado de Nuevo León.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 383.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2025*
 
 Se sancionará con multa al propietario del predio o en su defecto, a la persona moral que encabece la ejecución de un determinado proyecto inmobiliario, en términos de cualquier acto jurídico, por conducto de su gerente, director, administrador o representante legal, así como a los responsables solidarios, en los siguientes casos:
 
@@ -7046,9 +7046,9 @@ En caso de que la autoridad competente sea omisa y no notifique personalmente la
 
 #### Capítulo Octavo · De la Denuncia Pública
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 422.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2025*
 
 La persona que considere que se han autorizado o se están llevando a cabo, construcciones, fraccionamientos, conjuntos, condominios cambios de usos del suelo o de uso de edificación, destinos del suelo, actos o acciones urbanas en contravención a las disposiciones de esta Ley u otras de observancia obligatoria relativas al desarrollo urbano, a los planes de desarrollo urbano aplicables, tendrá derecho a denunciar y exigir a la autoridad competente para que se dé inicio al procedimiento administrativo correspondiente y se lleven a cabo las suspensiones, demoliciones o modificaciones u otras medidas o sanciones, que sean necesarias para cumplir con los citados ordenamientos, cuando:
 

@@ -307,9 +307,9 @@ V. En lo que corresponda, auxiliar como órgano de enlace con el consulado respe
 
 VI. En lo que corresponda, auxiliar como órgano de enlace con el consulado respectivo, cuando se trate de quejas provenientes desde el extranjero. Cuando se trate de turistas nacionales brindar la debida representación, si éste no está en posibilidades de comparecer personalmente, con motivo de las denuncias que presenten en contra de prestadores de servicios turísticos y servidores públicos.
 
-*REFORMADA, P.O. 28 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 18.
+
+*REFORMADA, P.O. 28 DE AGOSTO DE 2019*
 
 Para los casos de la comisión de delitos en contra de turistas, la Secretaría, en coordinación con la Fiscalía, podrán establecer mecanismos o medidas adecuadas de atención y protección al turista, para lo cual celebrarán convenios de colaboración tanto al interior del Estado, como con otras instituciones de procuración de justicia de otras entidades federativas y, en su caso, con la Federación.
 
@@ -483,9 +483,9 @@ La Secretaría fomentará la inversión pública o privada, para incrementar la 
 
 La Secretaría apoyará las actividades y eventos que otros organismos del sector público o privado realicen para el fomento de la actividad turística y la promoción del patrimonio turístico en el Estado, el país y el extranjero, siempre que estén en concordancia con los planes y programas turísticos existentes y con las disposiciones de esta Ley.
 
-*REFORMADO, P.O. 16 DE JULIO DE 2013*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2013*
 
 El Congreso del Estado, a través de su Comisión de Turismo, otorgará cada año, una condecoración a los prestadores de servicios que se destaquen por su interés, creatividad, inversión, atención y promoción de la actividad turística en el Estado.
 
@@ -677,9 +677,9 @@ Cada miembro propietario designará a un suplente. Los representantes propietari
 
 El Consejo Consultivo Turístico del Estado, es un órgano interinstitucional, de participación ciudadana, plural, colegiado de asesoría, consulta y apoyo técnico, el cual tiene por objeto propiciar la concurrencia activa, comprometida y responsable de los sectores público, social, académico y privado, con el objetivo de emitir opiniones y propuestas para la elaboración de planes, programas y acciones en la materia, así como para la formulación de recomendaciones destinadas a los prestadores de servicios turísticos.
 
-*REFORMADO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTÍCULO 69.
+
+*REFORMADO, P.O. 25 DE JULIO DE 2023*
 
 El Consejo estará integrado por:
 
@@ -949,9 +949,9 @@ La Secretaría, en coordinación con las dependencias estatales respectivas, par
 
 #### CAPÍTULO IV · DEL TURISMO ACCESIBLE
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 La Secretaría, con el apoyo y en coordinación de las dependencias y entidades competentes, promoverá la prestación de servicios turísticos con accesibilidad, que tengan por objeto beneficiar a la población con alguna discapacidad.
 
@@ -971,9 +971,9 @@ V. Diseñar y elaborar material de promoción turística para personas sordas, d
 
 VI. Diseñar e implementar programas en coordinación con instituciones u organizaciones especializadas, sobre ecoturismo, turismo alternativo y turismo inclusivo para personas con discapacidad.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### ARTÍCULO 100.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 Los prestadores de servicios turísticos deberán proveer lo necesario para que las personas con discapacidad cuenten con accesibilidad a los servicios en condiciones adecuadas.
 
@@ -981,9 +981,9 @@ La misma obligación tendrán las autoridades respecto de los sitios culturales 
 
 La Secretaría y los Municipios, supervisarán que lo dispuesto en este Capítulo se cumpla.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2017*
-
 ###### ARTÍCULO 101.
+
+*REFORMADO, P.O. 12 DE MAYO DE 2017*
 
 Para cumplir con lo dispuesto en el artículo anterior, deberán contar con espacios, productos y materiales suficientes para atender a las personas con alguna discapacidad, para que su estancia y actividades sean placenteras, de acuerdo a lo establecido en el reglamento de esta Ley.
 
@@ -1047,9 +1047,9 @@ DE 2018)
 
 #### CAPÍTULO VI · DEL TURISMO RELIGIOSO
 
-*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 110 BIS.
+
+*ADICIONADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El turismo religioso es la actividad turística que con independencia de motivaciones espirituales se realiza para visitar sitios que por su valor histórico o cultural asociado con alguna religión, se constituyen en centros de reunión periódica o constante de turistas, así como la asistencia a peregrinaciones y celebraciones religiosas.
 

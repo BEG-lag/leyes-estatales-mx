@@ -1625,13 +1625,13 @@ XVII. No retirar la totalidad de los residuos de manejo especial de las obras o 
 
 XVIII. Incurrir en cualquier otra violación a los preceptos de esta Ley.
 
-*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
-
 #### Capítulo III Bis · De las Sanciones Económicas y Medidas Correctivas con Enfoque Comunitario y Ambiental
 
 *Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 ###### Artículo 113 Bis.
+
+*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 Las autoridades municipales podrán imponer sanciones administrativas a las personas físicas que incurran en conductas que impliquen la disposición inadecuada de residuos sólidos urbanos en la vía pública o en sitios no autorizados, consistentes en:
 
@@ -1645,9 +1645,9 @@ IV. Medidas correctivas con enfoque comunitario y ambiental, en sustitución tot
 
 Estas sanciones tendrán como finalidad disuasiva la protección del entorno urbano y como objetivo restaurativo la reparación simbólica o material del daño causado. Su imposición deberá observar los principios de legalidad, proporcionalidad, reincidencia y respeto a los derechos humanos.
 
-*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
-
 ###### Artículo 113 Ter.
+
+*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 Las medidas correctivas podrán consistir en:
 
@@ -1667,9 +1667,9 @@ La persona infractora deberá cumplir la medida en el plazo fijado. Una vez conc
 
 En caso de incumplimiento injustificado, se impondrá la sanción supletoria conforme a la normatividad aplicable.
 
-*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
-
 ###### Artículo 113 Quáter.
+
+*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 Los ayuntamientos del Estado de Tabasco deberán prever en su normativa local sanciones administrativas consistentes en multa económica a quienes incurran en disposición inadecuada de residuos sólidos urbanos, conforme a los siguientes rangos:
 
@@ -1683,15 +1683,15 @@ IV. Reincidencia el doble de cualquiera de las anteriores conforme al tipo de in
 
 Estas sanciones podrán ser conmutables por medidas correctivas comunitarias, conforme a criterios de proporcionalidad, reincidencia y gravedad, en los términos previstos en la presente Ley.
 
-*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
-
 ###### Artículo 113 Quinquies.
+
+*Adicionada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 Las personas sujetas a una sanción o medida correctiva podrán inconformarse en los términos previstos por esta Ley o las disposiciones que resulten aplicables. La impugnación de que se trate, no suspenderá los efectos de la medida, salvo que así lo determine la autoridad competente.
 
-*Reformada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
-
 ###### ARTÍCULO 114.
+
+*Reformada P.O. 8693 Spto “B” de fecha 27-Dic-2025*
 
 Para la imposición de sanciones no contenidas en la presente Ley, por infracciones a la misma, se estará a lo dispuesto en la LPAET y demás disposiciones legales aplicables.
 

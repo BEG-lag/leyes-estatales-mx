@@ -21,9 +21,9 @@ audit_date: '2026-12-19'
 
 El objeto de la presente Ley, es el de normar la formulación del Presupuesto de Egresos, la Contabilidad y el Gasto Público de la Administración Estatal, así como el ejercicio, examen, vigilancia y evaluación del mismo.
 
-*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 2o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
 
 El gasto público estatal comprende las erogaciones por concepto de gasto corriente, inversión física, inversión financiera, así como pagos de pasivos o deuda pública, y por concepto de responsabilidad patrimonial que realicen:
 
@@ -45,9 +45,9 @@ IV. Órganos Autónomos del Estado.
 
 Dichos entes administrarán sus recursos con base en los principios de legalidad, honestidad, eficacia, eficiencia, economía, racionalidad, austeridad, transparencia, control, rendición de cuentas y perspectiva de género, para satisfacer los objetivos propios de su finalidad, considerando además su misión y visión institucional.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Para efectos de esta Ley, se entenderá por:
 
@@ -131,25 +131,25 @@ La Presupuestación del Gasto Público Estatal se basará en las orientaciones, 
 
 Las Dependencias Coordinadoras de Sector, en los términos de las disposiciones aplicables, coordinarán la programación y la presupuestación de las Entidades agrupadas en su Sector.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 En el Poder Ejecutivo, las actividades objeto del presente ordenamiento se ajustarán a las bases, procedimientos y requisitos que establece esta Ley, su Reglamento y a las disposiciones administrativas que en el ámbito de sus respectivas competencias, expidan las Secretarías de Administración y Finanzas y la Secretaría para la Honestidad y Buena Gobernanza.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 21 DE OCTUBRE DE 2016*
-
 #### CAPITULO II · DE LA LEY DE INGRESOS Y LOS PRESUPUESTOS DE EGRESOS
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE OCTUBRE DE 2016*
 
 ###### ARTICULO 7o.
 
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
 El Gasto Público Estatal se basará en presupuestos que se formularán con apoyo en programas que señalen objetivos, metas y unidades responsables de su ejecución.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas, al examinar los Presupuestos cuidará que simultáneamente se defina el tiempo y fuente de recursos para su financiamiento.
 
@@ -157,9 +157,9 @@ La Secretaría de Administración y Finanzas, al examinar los Presupuestos cuida
 
 El Presupuesto de Egresos del Estado de Nayarit será el que contenga el Decreto que apruebe la Cámara de Diputados a iniciativa del Titular del Ejecutivo, para expresar durante el período de un año, a partir del 1º de Enero, las actividades, las obras y los servicios previstos en los programas a cargo de los entes públicos que en el propio Presupuesto se señalen.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 9 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 La iniciativa de la Ley de Ingresos y el proyecto de Presupuesto de Egresos se deberán elaborar conforme a lo establecido en esta Ley, en la Ley General de Contabilidad Gubernamental y las normas que para tal efecto emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores del desempeño; deberá ser congruente con el plan estatal de desarrollo y los programas derivados del mismo, e incluirán cuando menos lo siguiente:
 
@@ -177,9 +177,9 @@ V. Un estudio actuarial de las pensiones de sus trabajadores, el cual como míni
 
 La Ley de Ingresos y EL Presupuesto de Egresos deberán ser congruentes con los Criterios Generales de Política Económica y las estimaciones de las participaciones y Transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 9 TER.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 El Gasto total propuesto por el Ejecutivo en el proyecto de Presupuesto de Egresos, aquél que apruebe el Congreso del Estado y el que se ejerza en el año fiscal, deberá contribuir a un Balance presupuestario sostenible.
 
@@ -197,9 +197,9 @@ El Ejecutivo, a través de la Secretaría de Administración y Finanzas, reporta
 
 En caso de que el Congreso del Estado modifique la Ley de Ingresos y el Presupuesto de Egresos de tal manera que genere un Balance presupuestario de recursos disponibles negativo, deberá motivar su decisión sujetándose a las fracciones I y II de este artículo. A partir de la aprobación del Balance presupuestario de recursos disponibles negativo a que se refiere este párrafo, el Ejecutivo deberá dar cumplimiento a lo previsto en la fracción III y el párrafo anterior de este artículo.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 9 QUATER.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Se podrá incurrir en un Balance presupuestario de recursos disponibles negativo cuando:
 
@@ -221,15 +221,15 @@ Los entes públicos, con excepción de los Poderes Legislativo y Judicial, remit
 
 Los Poderes Legislativo y Judicial, a través de sus Órganos competentes, formularán su respectivo Proyecto de Presupuesto y lo enviarán con anterioridad a los plazos señalados en el artículo 13 de esta Ley, al Titular del Ejecutivo Estatal, para que ordene su incorporación al Proyecto de Presupuesto de Egresos, atendiendo a las previsiones del Ingreso y el Gasto Público Estatal.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 10 A.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 En el proyecto de Presupuesto de Egresos se deberán prever las partidas que sean necesarias para cumplir con cualesquier obligación de llevar a cabo aportaciones a los fideicomisos de financiamiento, o las que se requieran para efectos de cumplimiento a los compromisos plurianuales de los contratos administrativos de largo plazo; incluyendo las obligaciones contraídas en estos en virtud de su celebración, constitución y durante la vigencia de dichas obligaciones, las que se considerarán preferentes en el ejercicio fiscal correspondiente y los subsecuentes hasta su total cumplimiento.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 10 B.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 El Presupuesto de Egresos deberá prever recursos para atender a la población afectada y los daños causados a la infraestructura pública estatal ocasionados por la ocurrencia de desastres naturales, así como para llevar a cabo acciones para prevenir y mitigar su impacto a las finanzas estatales. El monto de dichos recursos deberá corresponder como mínimo al 10 por ciento de la aportación realizada por el Estado para la reconstrucción de la infraestructura del Estado dañada que en promedio se registre durante los últimos 5 ejercicios, actualizados por el Índice Nacional de Precios al Consumidor, medido a través de las autorizaciones de recursos aprobadas por el Fondo de Desastres Naturales, y deberá ser aportado a un fideicomiso público que se constituya específicamente para dicho fin.
 
@@ -237,9 +237,9 @@ Los recursos aportados deberán ser destinados, en primer término, para financi
 
 En caso de que el saldo de los recursos del fideicomiso a que se refiere el primer párrafo de este artículo, acumule un monto que sea superior al costo promedio de reconstrucción de la infraestructura estatal dañada de los últimos 5 años del Estado, medido a través de las autorizaciones de recursos aprobadas por el Fondo de Desastres Naturales, el Estado podrá utilizar el remanente que le corresponda para acciones de prevención y mitigación, los cuales podrán ser aplicados para financiar la contraparte del Estado de los proyectos preventivos, conforme a lo establecido en las reglas de operación del Fondo para la Prevención de Desastres Naturales.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 10 C.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 En materia de servicios personales, se observará lo siguiente:
 
@@ -259,17 +259,17 @@ a) Las remuneraciones de los servidores públicos, desglosando las Percepciones 
 
 b) Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 10 D.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Se deberá considerar en el Presupuesto de Egresos, las previsiones de gasto necesarias para hacer frente a los compromisos de pago que se deriven de los contratos de Asociación Público-Privada celebrados o por celebrarse durante el siguiente ejercicio fiscal.
 
 Para el caso de Asociaciones Público Privadas con recursos federales, se observará lo dispuesto en el artículo 4, fracción IV de la Ley de Asociaciones Público Privadas del Estado de Nayarit.
 
-*REFORMADO PRIMER PÁRRAFO, P. O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P. O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas queda facultada para formular el proyecto de Presupuesto de los entes públicos cuando no le sea presentado en los plazos que al efecto se les hubiera señalado.
 
@@ -297,23 +297,23 @@ VIII.- Situación de las Finanzas Públicas al fin del último Ejercicio Fiscal 
 
 IX. En general, toda información que se considere útil para mostrar la proposición en forma clara y completa.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### Artículo 12 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Los recursos para cubrir adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos, podrán ser hasta por el 2 por ciento de los Ingresos totales del Estado.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 13.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 El Proyecto de Presupuesto de Egresos deberá ser presentado al Titular del Ejecutivo Estatal por la Secretaría de Administración y Finanzas a más tardar el día 15 de octubre de cada año, para ser enviado al Congreso del Estado a más tardar el día 31 de octubre del año inmediato anterior al que corresponde.
 
 Cuando se trate del año en que el titular del Ejecutivo inicie su encargo en los términos del artículo 63 de la Constitución Política del Estado Libre y Soberano de Nayarit, o en su caso se trate de aquel en que entra en funciones el titular del Poder Ejecutivo federal en los términos del artículo 83 de la Constitución Política de los Estados Unidos Mexicanos, la presentación a la que se alude deberá realizarse a más tardar el treinta de noviembre.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 13 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Una vez aprobado el Presupuesto de Egresos, para el ejercicio del gasto, el Estado deberá observar las disposiciones siguientes:
 
@@ -349,9 +349,9 @@ La información señalada en el párrafo anterior deberá hacerse pública a tra
 
 VIII. Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente comprometidos o devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las transferencias federales etiquetadas e inversión pública estatal se estará a lo dispuesto en el artículo 29 BIS de esta Ley.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 14.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
 
 Toda propuesta de aumento o creación de gasto del Presupuesto de Egresos, deberá acompañarse con la correspondiente iniciativa de ingreso o compensarse con reducciones en otras previsiones de gasto.
 
@@ -359,15 +359,15 @@ No procederá pago alguno que no esté comprendido en el Presupuesto de Egresos,
 
 #### CAPITULO III · DEL EJERCICIO Y DE LOS REGISTROS PRESUPUESTALES
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas o las instituciones autorizadas por la misma, con base en las disposiciones jurídicas aplicables, serán las encargadas de recaudar los ingresos correspondientes a fin de solventar el ejercicio del gasto establecido en el Presupuesto de Egresos del Estado.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 16.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Será facultad del Titular del Ejecutivo, por conducto de la Secretaría de Administración y Finanzas, realizar la apertura del Presupuesto de Egresos del Estado, previa aprobación que del mismo haya efectuado el Congreso Local.
 
@@ -375,9 +375,9 @@ Será facultad del Titular del Ejecutivo, por conducto de la Secretaría de Admi
 
 En apego a las disposiciones de esta Ley, el ejercicio del Presupuesto de Egresos tendrá como único fin el dar cumplimiento a los programas establecidos.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 18.
+
+*REFORMADO, P.O. 21 DE OCTUBRE DE 2016*
 
 El Titular del Ejecutivo, por conducto de la Secretaría de Administración y Finanzas, podrá autorizar erogaciones adicionales a las aprobadas en el Presupuesto de Egresos con cargo a los Ingresos excedentes que obtengan.
 
@@ -393,9 +393,9 @@ b) La creación de un fondo cuyo objetivo sea compensar la caída de Ingresos de
 
 Los Ingresos excedentes derivados de Ingresos de libre disposición del Estado podrán destinarse a los rubros mencionados en el presente artículo, sin limitación alguna, siempre y cuando el Estado se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 18 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos, el Ejecutivo del Estado, por conducto de la Secretaría de Administración y Finanzas, a efecto de cumplir con el principio de sostenibilidad del Balance presupuestario y del Balance presupuestario de recursos disponibles, deberá aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
 
@@ -407,9 +407,9 @@ III. Gasto en servicios personales, prioritariamente las erogaciones por concept
 
 En caso de que los ajustes anteriores no sean suficientes para compensar la disminución de ingresos, podrán realizarse ajustes en otros conceptos de gasto, siempre y cuando se procure no afectar los programas sociales.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTICULO 18 TER.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 La Secretaría de Administración y Finanzas realizará una estimación del impacto presupuestario de las iniciativas de ley o decretos que se presenten a la consideración del Congreso del Estado. Asimismo, realizará estimaciones sobre el impacto presupuestario de las disposiciones administrativas que impliquen costos para su implementación.
 
@@ -421,23 +421,23 @@ La aprobación y ejecución de nuevas obligaciones financieras derivadas de la l
 
 Los montos asignados a los programas que integran el Presupuesto de Egresos, establecen el límite máximo de su ejercicio; por tanto, no podrán suministrarse recursos presupuestales mayores, salvo que de conformidad con las disposiciones aplicables, se efectúen transferencias o se otorguen ampliaciones, autorizadas por el Titular del Ejecutivo del Estado.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas efectuará los pagos correspondientes a las erogaciones que efectúe la Administración Pública Centralizada, de conformidad con el Presupuesto de Egresos aprobado por el Congreso del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Las Entidades de la Administración Pública Paraestatal, dispondrán por conducto de sus Órganos de Administración, de los recursos Presupuestales que se les asignen, debiendo en todo caso, justificar trimestralmente ante la Secretaría de Administración y Finanzas su correcta aplicación.
 
 Los pagos correspondientes a los Poderes Legislativo y Judicial, se efectuarán por conducto de sus respectivas áreas administrativas.
 
-*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### ARTICULO 21 A.
+
+*ADICIONADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Los pagos que deban efectuarse con cargo al presupuesto de egresos en cumplimiento de las obligaciones derivadas de los contratos administrativos de largo plazo o de los fideicomisos de financiamiento se considerarán preferentes, debiendo contar con las respectivas autorizaciones que obligan las normas que los regulan.
 
@@ -457,9 +457,9 @@ El Titular del Ejecutivo, en casos excepcionales y debidamente justificados, pod
 
 Cuando se trate de programas cuyos presupuestos se incluyan en el Presupuesto de Egresos, se hará mención especial de estos casos al presentar el siguiente o subsecuente Proyecto de Presupuesto al Congreso del Estado.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 24.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Salvo lo previsto en las leyes, el Ejecutivo Estatal, por conducto de la Secretaría para la Honestidad y Buena Gobernanza del Estado, determinará en forma expresa y general cuándo procederá aceptar la compatibilidad para el desempeño de dos o más empleos o comisiones con cargo al Presupuesto de Egresos, sin perjuicio del estricto cumplimiento de las tareas, horarios y jornadas de trabajo que correspondan, en todo caso, los interesados podrán optar por el empleo o comisión que les convenga.
 
@@ -473,21 +473,21 @@ La prescripción solo se interrumpe por gestión de cobro hecha por escrito. Cua
 
 Cuando algún Servidor Público de Confianza, perteneciente a la Administración Pública Centralizada, falleciere y tuviere cuando menos una antigüedad de seis meses en el servicio, sus familiares o quienes hayan vivido con él en la fecha de fallecimiento, percibirán hasta el importe de cuatro meses de percepciones mensuales, si es que ellos se hicieron cargo de los gastos de inhumación.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 27.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Quienes efectúen Gasto Público Estatal estarán obligados a proporcionar a la Secretaría para la Honestidad y Buena Gobernanza del Estado la información que les solicite y a permitirle a su personal la práctica de visitas y Auditorias para la comprobación del cumplimiento de las obligaciones derivadas de esta ley y de las disposiciones expedidas con base en ella.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 28.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Para la ejecución del Gasto Público Estatal, la Administración Pública Centralizada y Paraestatal deberá sujetarse a las previsiones de esta Ley y con exclusión de los Poderes Legislativo y Judicial, observar las disposiciones que al efecto expida la Secretaría de Administración y Finanzas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 29.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Los beneficiarios de subsidios, aportaciones o transferencias, otorgados con cargo al Presupuesto de Egresos del Estado, deberán rendir cuenta detallada de la aplicación de los fondos relativos a las Secretarías de Administración y Finanzas y para la Honestidad y Buena Gobernanza del Estado, así como la información y justificación correspondiente, en la forma y plazos en que las mismas Dependencias lo requieran, exceptuándose de esta obligación las Instituciones y Entidades dotadas de autonomía que, por determinación expresa de la Ley deban hacerla ante el Congreso del Estado.
 
@@ -497,9 +497,9 @@ El incumplimiento en la rendición de la cuenta comprobada motivará, en su caso
 
 Las obligaciones contempladas en este precepto se cumplirán por lo que respecta a los fideicomisos de financiamiento constituidos en términos de la Ley de Deuda Pública del Estado de Nayarit, con la presentación de los informes que se establezcan en el contrato de fideicomiso respectivo, sin que en ningún caso pueda suspenderse la ministración de los fondos que se hayan afectado a dichos contratos.
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 29 BIS.
+
+*ADICIONADO, P.O. 21 DE OCTUBRE DE 2016*
 
 El Estado, a más tardar el 15 de enero de cada año, deberá reintegrar a la Tesorería de la Federación las Transferencias federales etiquetadas que, al 31 de diciembre del ejercicio fiscal inmediato anterior, no hayan sido devengadas por sus Entes Públicos.
 
@@ -515,9 +515,9 @@ Tratándose de inversión pública estatal, aquellas obras, acciones, proyectos 
 
 Para los efectos de este artículo, se entenderá que el Estado ha comprometido o devengado las transferencias federales etiquetadas y la inversión pública estatal, en los términos previstos en el artículo 4, fracciones XIV y XV de la Ley General de Contabilidad Gubernamental.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 30.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 El Ejecutivo a través de la Secretaría de Administración y Finanzas, coordinará el establecimiento de los criterios de Contabilidad y Registro del Gasto con los Poderes Legislativo y Judicial, con la finalidad de unificarlos para los efectos de la elaboración de la Cuenta Pública.
 
@@ -525,67 +525,67 @@ La Secretaría de Administración y Finanzas girará las instrucciones sobre la 
 
 #### CAPITULO IV · DE LA CONTABILIDAD
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 31.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas, tendrá a su cargo la Contabilidad General del Gobierno del Estado, la cual se llevará con base acumulativa en cuanto al gasto y con base en efectivo en cuanto al Ingreso, para obtener la información financiera y facilitar la evaluación de los Presupuestos.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 32.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Será competencia de la Secretaría de Administración y Finanzas, el diseño y la instrumentación de los sistemas contables que permitan el control de las operaciones Presupuestales y Financieras de los entes públicos a que se refiere la fracción III del Artículo 2o., de esta Ley. Los establecidos en las Fracciones I y II del citado Artículo, procurarán coordinar sus criterios al respecto, con los que establezca la Secretaría de Administración y Finanzas.
 
 Los catálogos de cuentas que utilizarán los Organismos Descentralizados, las Empresas de participación Estatal mayoritaria y los Fideicomisos Públicos, serán autorizados expresamente por la Secretaría de Administración y Finanzas, cuando sus prevenciones de gasto hayan sido incorporadas al Presupuesto de Egresos del Estado.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 33.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Los estados financieros y demás información presupuestal que emane de la Contabilidad General, serán utilizados por la Secretaría de Administración y Finanzas, para la formulación de la Cuenta Pública Anual, la cual se someterá a consideración del Gobernador del Estado para su análisis y aprobación en su caso por la Legislatura del Estado.
 
-*ADICIONADO, P.O. 4 DE MAYO DE 1994*
-
 #### CAPITULO V · ELABORACION Y PRESENTACION DE LA CUENTA PUBLICA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
+*ADICIONADO, P.O. 4 DE MAYO DE 1994*
 
 ###### ARTICULO 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría de Administración y Finanzas tendrá bajo su responsabilidad la contabilidad del Gobierno del Estado, la cual incluirá las cuentas para registrar tanto los activos, pasivos, capital o patrimonio, ingresos, costos y gastos, así como las asignaciones, compromisos y ejercicios correspondientes a los programas y partidas del presupuesto del Gobierno del Estado.
 
 El catálogo de cuentas que se utilizará, será emitido y autorizado por dicha Secretaría.
 
-*REFORMADO, P.O. 4 DE MAYO DE 1994*
-
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 4 DE MAYO DE 1994*
 
 La contabilidad del Gobierno del Estado, se llevará con base acumulativa para determinar costos y facilitar la formulación, ejercicio y evaluación del presupuesto.
 
 El sistema de contabilidad debe diseñarse y operarse en forma que facilite la fiscalización de los activos, pasivos, capital, ingresos, costos y gastos, avances en la ejecución de los programas y en general de manera que permita medir la eficacia y eficiencia del gasto público del Gobierno del Estado.
 
-*REFORMADO, P.O. 4 DE MAYO DE 1994*
-
 ###### ARTICULO 36.
+
+*REFORMADO, P.O. 4 DE MAYO DE 1994*
 
 Cada una de las dependencias llevará su propia contabilidad que se sujetará a lo dispuesto en este capítulo.
 
-*REFORMADO, P.O. 4 DE MAYO DE 1994*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 4 DE MAYO DE 1994*
 
 Cada una de las entidades llevará su propia contabilidad, la cual incluirá las cuentas para registrar los activos, pasivos, capital o patrimonio, ingresos, costos correspondientes a los programas y partidas de su propio presupuesto.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 38.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Las dependencias y entidades suministrarán a la Secretaría de Administración y Finanzas, con la periodicidad que éste determine, la información presupuestal, contable, financiera y de otra índole que requiera.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Los estados financieros y demás información que emane de las contabilidades de las Dependencias y Entidades comprendidas en el Presupuesto de Egresos, serán consolidados por la Secretaría de Administración y Finanzas, la cual será responsable de la formulación de la Cuenta de la Hacienda Pública Estatal y someterá a la consideración del Gobernador del Estado para su presentación en los términos y plazos establecidos en la Ley de Fiscalización y Rendición de Cuentas del Estado de Nayarit, ante el Congreso del Estado. Además, el Ejecutivo Estatal, informará de igual manera, el monto de las Participaciones Federales recibidas y la forma de distribución hacia los Municipios.
 
@@ -599,17 +599,17 @@ Una vez aprobada la Cuenta Pública, deberán publicarse en el Periódico Oficia
 
 DEL EJERCICIO DEL GASTO PUBLICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 40.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría para la Honestidad y Buena Gobernanza del Estado examinará y verificará el ejercicio del Gasto Público Estatal y su congruencia con los Presupuestos de Egresos.
 
 Las actividades antes señaladas tendrán por objeto, sin perjuicio de lo que establezcan otras disposiciones jurídicas aplicables, promover la eficiencia en las operaciones de los antes públicos especificados en el Artículo 2º Fracción III, de esta Ley, y comprobar si en el ejercicio del Gasto, se ha cumplido con las disposiciones legales vigentes y se han alcanzado los objetivos contenidos en los programas relativos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 El examen, la verificación y la comprobación a que se refiere el Artículo anterior, se llevarán a cabo por la Secretaría para la Honestidad y Buena Gobernanza del Estado, según corresponda en cada caso, a través de:
 
@@ -633,15 +633,15 @@ Las auditorías al gasto público estatal serán un mecanismo coadyuvante para c
 
 Las revisiones y auditorías correspondientes, se realizarán de acuerdo con la normatividad, políticas, guías y procedimientos que en materia de auditoría emita la Secretaría para la Honestidad y Buena Gobernanza.
 
-*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 41 BIS.
+
+*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Las dependencias y entidades deberán proporcionar en los plazos en que les sean solicitados, los informes, documentos y, en general, todos aquellos datos que permitan la realización de las visitas y auditorías, que determine efectuar la Secretaría para la Honestidad y Buena Gobernanza, por sí o a través de los órganos internos de control, auditorías externas, o a solicitud de la Secretaría de Administración y Finanzas o de la dependencia coordinadora de sector respectiva, así como de la información complementaria que se requiera para el apoyo de las atribuciones de la Secretaría para la Honestidad y Buena Gobernanza en materia de control de gestión y auditoría. Las dependencias y entidades serán responsables de la calidad y oportunidad de la información reportada a que se refiere este artículo.
 
-*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### Artículo 41 TER.
+
+*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Para la realización de las auditorías y visitas se deberán observar las siguientes reglas:
 
@@ -667,27 +667,27 @@ Las personas que practiquen la visita o auditoría, al levantar el acta respecti
 
 Si como resultado de las auditorías se detectan irregularidades que afecten a la Hacienda Pública Estatal o al patrimonio de las entidades, se procederá en los términos de las disposiciones aplicables.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 42.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría para la Honestidad y Buena Gobernanza del Estado, en los términos de las disposiciones legales correspondientes, expedirá las normas que regularán los instrumentos y mecanismos coadyuvantes del control del Gasto Público.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 43.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Quienes ejerzan Gasto Público Estatal en cualquier monto, estarán obligados a proporcionar todas las facilidades necesarias, a fin de que la Secretaría para la Honestidad y Buena Gobernanza del Estado pueda realizar las funciones señaladas en este Capítulo
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 44.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 La Secretaría para la Honestidad y Buena Gobernanza, realizará periódicamente la evaluación del ejercicio del gasto, en función de los objetivos y metas de los programas aprobados.
 
-*REFORMADO PRIMER PÁRRAFO, 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 45.
+
+*REFORMADO PRIMER PÁRRAFO, 4 DE NOVIEMBRE DE 2022*
 
 Con base en los informes que se deriven de las evaluaciones que efectúe la Secretaría para la Honestidad y Buena Gobernanza, la Secretaría de Administración y Finanzas, conjuntamente con las Dependencias involucradas, efectuará las siguientes actividades:
 
@@ -697,9 +697,9 @@ II. Determinación de las previsiones que constituyan una de las bases para el p
 
 III.- Las demás que señalen los ordenamientos jurídicos aplicables.
 
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
-
 ###### ARTICULO 46.
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2022*
 
 Los entes públicos señalados en la Fracción III del Artículo 2º. de esta Ley, deberán proporcionar a la Secretaría para la Honestidad y Buena Gobernanza la información que les requiera, a efecto de realizar las funciones previstas en este Capítulo.
 

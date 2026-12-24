@@ -139,13 +139,13 @@ Asimismo, implementar acciones y programas, a fin de promover el desarrollo huma
 
 Son comunidades equiparadas a las indígenas las que refiere la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2018*
-
 #### CAPÍTULO V · Del Consejo Sobre Asuntos Indígenas en el Estado
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE JUNIO DE 2018*
 
 ###### Artículo 16.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
 
 Se crea el Consejo sobre Asuntos Indígenas en el Estado de Aguascalientes, como un órgano de vinculación entre las instituciones públicas y privadas que permitan la aplicación de la presente Ley. Así mismo que establezca canales de comunicación entre el sector público y privado que permita a los indígenas en el Estado acceder a programas sociales.
 
@@ -163,9 +163,9 @@ V. Emitir y reformar el Reglamento Interior del Consejo sobre Asuntos Indígenas
 
 VI. Las demás que establezca la normatividad aplicable.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### Artículo 17.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
 
 El Consejo sobre Asuntos Indígenas en el Estado de Aguascalientes, se integrará de la siguiente manera:
 
@@ -189,21 +189,21 @@ IX. Un representante de las organizaciones civiles, que realicen trabajo en favo
 
 Los integrantes de este Consejo, no recibirán remuneración alguna por participar en el mismo y realizar las funciones que le son propias.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### Artículo 18.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
 
 Por cada miembro propietario se podrá designar un suplente de acuerdo con el Reglamento Interior del propio Consejo. Las sesiones serán válidas con la asistencia de cuando menos cinco integrantes del mismo, debiendo estar presente el Presidente. Los acuerdos se tomarán por mayoría de los integrantes presentes, en caso de empate el Presidente tendrá voto de calidad.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### Artículo 19.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
 
 El Consejo sobre Asuntos Indígenas en el Estado de Aguascalientes, se reunirá de manera ordinaria anualmente, y de manera extraordinaria las veces que sea necesario de acuerdo con el Reglamento Interior que para tal efecto se expida.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
-
 ###### Artículo 20.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2018*
 
 Las convocatorias a las sesiones, se harán por oficio o correo electrónico, de acuerdo con el Reglamento Interior, debiendo entregarse por lo menos con 5 días hábiles de anticipación en el caso de sesiones ordinarias y de 24 horas en el de extraordinarias.
 

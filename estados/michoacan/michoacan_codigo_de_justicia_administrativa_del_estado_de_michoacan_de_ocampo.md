@@ -23,9 +23,9 @@ numbering_gaps:
 
 #### Capítulo Primero · Objeto y Competencia
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Las disposiciones del presente Código son de orden público e interés general y tienen por objeto regular los actos u omisiones de naturaleza administrativa y fiscal entre el particular y las dependencias, coordinaciones, entidades y organismos públicos desconcentrados del Poder Ejecutivo, la Auditoría Superior de Michoacán, los Organismos Públicos Autónomos y como bases normativas para los gobiernos municipales y las dependencias, entidades y organismos públicos descentralizados o desconcentrados de la Administración Pública, Estatales o Municipales y los particulares. Así como garantizar el acceso a la justicia administrativa en el Estado de Michoacán, la cual se impartirá por el Tribunal de Justicia Administrativa del Estado de Michoacán de Ocampo.
 
@@ -329,9 +329,9 @@ Los actos administrativos de carácter general, tales como reglamentos, decretos
 
 #### Capítulo Segundo · Nulidad, Anulabilidad y Revocación
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 La omisión o irregularidad de alguno de los elementos de validez previstos en el artículo 7 de este Código, o en su caso, de aquellos que establezcan las normas correspondientes, producirán la nulidad del acto administrativo.
 
@@ -421,9 +421,9 @@ Cuando los trabajos deban realizarse dentro del domicilio del particular, se deb
 
 Los gastos de ejecución de los trabajos deberán ser cubiertos por los obligados al cumplimiento del acto, de acuerdo al monto comprobado de los mismos; si el particular no está de acuerdo, se iniciará un procedimiento administrativo dándole plena intervención.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 En ningún caso el particular estará obligado a pagar los gastos realizados por la ejecución directa, si no se siguió regularmente lo establecido en el presente Código o si no hubieren mediado razones de urgencia, o se confirió un plazo irrazonablemente reducido para realizar las obras.
 
@@ -841,9 +841,9 @@ La autoridad administrativa, de oficio o a petición de parte interesada, podrá
 
 Para la práctica de las notificaciones, citaciones, emplazamientos, requerimientos, visitas e informes, a falta de términos o plazos específicos establecidos en este Código, se deberán efectuar en un plazo máximo de tres días hábiles, contados a partir de la fecha en que se emitió la resolución o acto que se notifique. La autoridad competente deberá hacer del conocimiento al particular dicho término.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 El procedimiento administrativo, una vez iniciado, continuará de oficio, operando la caducidad de la instancia sólo en los términos dispuestos por este Código.
 
@@ -899,9 +899,9 @@ El afectado podrá impugnar los actos administrativos que no hayan sido notifica
 
 El particular niegue conocer el acto, entonces, manifestará tal desconocimiento interponiendo el recurso de revisión ante la autoridad que debió notificar dicho acto. La citada autoridad le dará a conocer el acto junto con la notificación que del mismo se hubiera practicado, para lo cual el particular señalará en el escrito del propio recurso, el domicilio en que se le debe dar a conocer y el nombre de la persona facultada al efecto. Si no hace alguno de los señalamientos mencionados, la autoridad citada dará a conocer el acto y la notificación por lista.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 96.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
 
 El particular tendrá un plazo de diez días hábiles a partir del siguiente al que la autoridad se los haya dado a conocer, para ampliar el recurso de revisión, impugnando el acto y su notificación o sólo la notificación.
 
@@ -1121,9 +1121,9 @@ La autoridad podrá dejar sin efectos un requerimiento o una sanción, de oficio
 
 #### Capítulo Décimo Primero · Recurso de Revisión
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 128.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 El particular afectado por los actos y resoluciones de la autoridad que pongan fin al procedimiento administrativo, a una instancia o resuelvan un expediente, podrán optar por interponer el recurso de revisión previsto en este Capítulo o el recurso administrativo previsto en la norma respectiva o el juicio ante el Tribunal a que se refiere el Libro Quinto de este Código.
 
@@ -1157,9 +1157,9 @@ VII. Contra las resoluciones de las autoridades administrativas que pongan fin a
 
 VIII. Contra la resolución que declare la caducidad del procedimiento administrativo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 130.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
 
 El escrito de interposición del recurso deberá presentarse ante la autoridad que ordenó, emitió o ejecutó el acto impugnado dentro de los veinte días hábiles siguientes a aquél en que haya surtido efectos la notificación, excepto en los casos previstos por los artículos 95 y 96 de este Código, en que el escrito del recurso deberá presentarse dentro del plazo que se señala.
 
@@ -1207,9 +1207,9 @@ III. Constancia de notificación del acto impugnado, excepto cuando el actor dec
 
 IV. Las pruebas documentales que ofrezca, excepto cuando estas obren en el expediente. Lo anterior sin perjuicio de entregar copias simples señalando la existencia de los originales en el expediente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 133.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
 
 La interposición del recurso de revisión suspende la ejecución del acto impugnado cuando, no tratándose de recusaciones:
 
@@ -1257,9 +1257,9 @@ IV. Modificar u ordenar la modificación del acto impugnado o dictar u ordenar e
 
 En contra de la resolución que resuelva el recurso de revisión interpuesto, procede el juicio administrativo ante el Tribunal.
 
-*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, POR EL TRANSITORIO ARTÍCULO SEGUNDO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE MICHOACÁN DE OCAMPO Y SUS MUNICIPIOS, P.O. 19 DE FEBRERO DE 2018*
-
 #### Capítulo Décimo Segundo · Del Registro Estatal de Trámites y Servicios y del Registro Único de Personas acreditadas en Michoacán
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, POR EL TRANSITORIO ARTÍCULO SEGUNDO DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE MICHOACÁN DE OCAMPO Y SUS MUNICIPIOS, P.O. 19 DE FEBRERO DE 2018*
 
 ###### Artículo 138.
 
@@ -1285,15 +1285,15 @@ En contra de la resolución que resuelva el recurso de revisión interpuesto, pr
 
 #### Capítulo Primero · Integración
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 143.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Tribunal es un órgano autónomo de control de legalidad, dotado de plena jurisdicción e imperio para hacer cumplir sus resoluciones en el territorio del Estado. Tiene a su cargo dirimir las controversias de carácter administrativo y fiscal que se susciten entre las autoridades administrativas y fiscales y los particulares. Tendrá su residencia en la capital del Estado, y por acuerdo del Pleno, podrá celebrar sesiones fuera de su residencia.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 144.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Tribunal estará integrado por cinco magistrados los cuales se numerarán y funcionarán unitariamente. Tres lo serán de la materia administrativa ordinaria; y, dos especializados en la materia de anticorrupción y responsabilidades administrativas; así como por jueces administrativos que designe el Pleno.
 
@@ -1321,21 +1321,21 @@ VII. El personal que requiera para su funcionamiento.
 
 Para el nombramiento de los magistrados, el Congreso expedirá convocatoria pública registrando a los aspirantes al cargo de los cuales integrará una terna por cada vacante, que será sometida a votación en el Pleno. Será electo Magistrado quien obtenga el voto de las dos terceras partes de los diputados presentes.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 147.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 El Magistrado durará en su encargo cinco años y podrá ser reelecto hasta en dos ocasiones. Al término de su periodo cesará en sus funciones y quedará separado de su encargo. El Congreso, dentro de los noventa días naturales anteriores a la fecha en que concluya el primero y en su caso, el segundo de los periodos del Magistrado, determinará si debe o no ser reelecto mediante el voto de las dos terceras partes de los diputados presentes. De determinarse la no reelección se iniciará el procedimiento para el nombramiento del Magistrado que ha de ocupar el periodo. De no hacerse en tiempo y forma el nombramiento, se procederá a cubrir la falta de Magistrado en los términos de este Código.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 148.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Pleno del Tribunal podrá conceder licencias con goce de sueldo a los magistrados o jueces administrativos, cuando no excedan de un mes en un año y las que excedan de ese tiempo, solamente podrán concederse sin goce de sueldo hasta por seis meses improrrogables.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 149.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Las faltas temporales de los magistrados que no excedan de un mes, serán cubiertas por el Secretario General de Acuerdos; y las de los jueces administrativos, por un Secretario de Juzgado.
 
@@ -1357,17 +1357,17 @@ El Magistrado cuyo retiro forzoso haya sido acordado por el Congreso, tendrá de
 
 Cuando las faltas de los magistrados excedan del plazo señalado en este Código, se comunicarán de inmediato al Congreso, para que proceda a la designación del Magistrado que concluya el periodo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 153.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Los magistrados, jueces administrativos, el Secretario General de Acuerdos, Primer Secretario, los Secretarios de Estudio y Cuenta, el Secretario Administrativo, el Contralor Interno, los actuarios y los defensores jurídicos, no podrán desempeñar cualquier otro empleo, cargo o comisión de la Federación, del Estado o municipio, salvo los cargos no remunerados de instrucción y beneficencia fuera de las horas de labores. También estarán impedidos para litigar, salvo en causa propia.
 
 #### Capítulo Segundo · Competencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 154.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 El Tribunal será competente para conocer y resolver en forma definitiva de las controversias que en juicio se promuevan en contra de los actos o resoluciones definitivos, dictados, ordenados, ejecutados o que se pretenda ejecutar, según corresponda, por el Poder Ejecutivo, de los actos materialmente administrativos de los poderes legislativo y judicial; de la Auditoría Superior de Michoacán, por los gobiernos municipales, por los organismos autónomos, las entidades u organismos descentralizados o desconcentrados, estatales o municipales, partidos políticos, fideicomisos y fondos públicos así como de cualquier persona física o jurídica o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad; será además competente para determinación e imposición de sanciones, salvo las excepciones marcadas en la Ley:
 
@@ -1429,13 +1429,13 @@ V. Para conocer de juicios de pago de daños y perjuicios derivado de actos o re
 
 Cuando los actos de las autoridades administrativas estatales o municipales, sean dictados en aplicación de convenios de colaboración administrativa con la Federación o sus dependencias, la competencia del Tribunal será ejercida en los términos de los convenios que al efecto se suscriban con el Tribunal Federal de Justicia Fiscal y Administrativa.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
-
 #### Capítulo Tercero · Pleno
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
 
 ###### Artículo 157.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Pleno se integrará por cinco magistrados los cuales no podrán abstenerse de votar y sus resoluciones se tomarán por mayoría de votos, para la validez de las sesiones se requerirá de la presencia de cuando menos tres magistrados.
 
@@ -1443,9 +1443,9 @@ El Pleno se integrará por cinco magistrados los cuales no podrán abstenerse de
 
 Las sesiones de la Sala se celebrarán a convocatoria de su Presidente, debiendo efectuarse no menos de dos al mes.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 159.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 4 DE OCTUBRE DE 2018*
 
 Son atribuciones del Pleno:
 
@@ -1491,15 +1491,15 @@ XVI. Las demás que señalen las leyes.
 
 #### Capítulo Cuarto · Presidente
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 160.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Presidente será electo por el Pleno en la segunda semana de diciembre del año en que concluya el periodo del Presidente en funciones. Durará en su cargo dos años y no podrá ser reelecto para el periodo inmediato.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 161.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 Las faltas temporales del Presidente, que no excedan de quince días, serán suplidas, por el Magistrado que acuerde el Pleno. Las ausencias temporales de los magistrados en las sesiones del Pleno serán suplidas por el Secretario General de Acuerdos.
 
@@ -1587,25 +1587,25 @@ VII. Proponer al pleno el nombramiento del personal a su cargo de entre los que 
 
 VIII. Las demás que señalen las leyes.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE OCTUBRE DE 2018*
-
 #### Capítulo Quinto Bis · Jueces Administrativos
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 4 DE OCTUBRE DE 2018*
 
 ###### Artículo 163 A.
 
-Los jueces administrativos son competentes para conocer y resolver los juicios de nulidad, lesividad, y trámite sobre notificación administrativa, que no sean de la competencia de los magistrados especializados, conforme a la competencia del Tribunal prevista por este Código.
-
 *ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
+
+Los jueces administrativos son competentes para conocer y resolver los juicios de nulidad, lesividad, y trámite sobre notificación administrativa, que no sean de la competencia de los magistrados especializados, conforme a la competencia del Tribunal prevista por este Código.
 
 ###### Artículo 163 B.
 
-El Pleno establecerá el número de juzgados administrativos y sus circunscripciones, conforme a las necesidades, cargas de trabajo y disponibilidad presupuestaria.
-
 *ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
+El Pleno establecerá el número de juzgados administrativos y sus circunscripciones, conforme a las necesidades, cargas de trabajo y disponibilidad presupuestaria.
+
 ###### Artículo 163 C.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Son atribuciones de los jueces administrativos:
 
@@ -1637,9 +1637,9 @@ XIII. Rendir los informes justificados respecto de amparos interpuestos; y,
 
 XIV. Las demás que señale el Código, la Ley de Responsabilidades, los acuerdos de Pleno y demás disposiciones legales.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 163 D.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Para ser Juez Administrativo se requiere:
 
@@ -1655,15 +1655,15 @@ V. Contar con experiencia en materia administrativa de al menos cinco años; y,
 
 VI. No haber sido sentenciado por delito doloso.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 163 E.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Los Jueces Administrativos deberán someterse para su designación a concurso de oposición de conformidad con lo establecido en este Código y acuerdos específicos; durarán en su encargo cinco años, quienes podrán ser ratificados, previo dictamen de evaluación de su desempeño ético y profesional.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 163 F.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Para la ratificación de jueces administrativos, se tomará en consideración lo siguiente:
 
@@ -1675,17 +1675,17 @@ III. Las sanciones que en su caso se le hubieren impuesto: y,
 
 IV. Los demás que el Pleno estime pertinentes.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 163 G.
+
+*ADICIONADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Primer Secretario asistirá al Magistrado Presidente durante su encargo, ejerciendo en su ausencia, las facultades jurisdiccionales previstas en este Código.
 
 #### Capítulo Sexto · Servidores Públicos del Tribunal
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 164.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Los Secretarios, General de Acuerdos, de Estudio y Cuenta, y Administrativo, así como, el titular de Contraloría y los actuarios del Tribunal, deberán reunir los siguientes requisitos:
 
@@ -1775,9 +1775,9 @@ III. Levantar las actas correspondientes a las diligencias que practiquen; y,
 
 IV. Las demás que señalen las leyes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### Artículo 168.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 Son atribuciones del titular del Órgano Interno de Control:
 
@@ -1837,9 +1837,9 @@ El Órgano Interno de Control contará con la estructura orgánica, personal y r
 
 El titular del Órgano Interno de Control podrá ser sancionado conforme a los términos de la normatividad en materia de responsabilidad de servidores públicos. El Congreso del Estado resolverá sobre la aplicación de las sanciones, incluida entre estas la remoción por causas graves de responsabilidad administrativa denunciadas por el Pleno del Tribunal, debiendo garantizar el derecho de audiencia al afectado. La remoción requerirá del voto de las dos terceras partes de los integrantes.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### Artículo 168 bis.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El Órgano Interno de Control tendrá a su cargo la fiscalización de los ingresos y egresos, así como de conocer de las responsabilidades de sus servidores públicos; en el ejercicio de sus atribuciones estará dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. En el desempeño de su función se sujetará a los principios de imparcialidad, legalidad, objetividad, certeza, honestidad, profesionalismo, exhaustividad y transparencia.
 
@@ -1961,13 +1961,13 @@ En todos los casos los egresos serán comprobables. La administración se realiz
 
 Son ingresos en administración, los bienes que por cualquier causa están afectos a la administración por parte del Tribunal. Estos no podrán ser objeto de gasto.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
-
 #### Capítulo Décimo Primero · Responsabilidades
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
 
 ###### Artículo 181.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Las responsabilidades de los servidores públicos, estarán atentas a lo dispuesto por la Ley de Responsabilidades.
 
@@ -2009,9 +2009,9 @@ Las responsabilidades de los servidores públicos, estarán atentas a lo dispues
 
 (DEROGADO, P.O. 18 DE JULIO DE 2017)
 
-*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
-
 ## Libro Quinto · Juicio Administrativo y Procedimiento de Responsabilidad Administrativa
+
+*REFORMADA SU DENOMINACIÓN, P.O. 18 DE JULIO DE 2017*
 
 #### Capítulo Primero · Partes
 
@@ -2081,9 +2081,9 @@ Cuando tenga acreditada su personalidad ante la autoridad demandada, ésta le se
 
 La representación de las personas jurídicas se otorgará en instrumento público, y la de personas físicas podrá también ser otorgada por medio de carta poder firmada y ratificada la firma por el otorgante ante notario público o ante los secretarios de estudio y cuenta del Tribunal.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 197.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 En los casos que sean dos o más personas las que promuevan el juicio, en el escrito de demanda deberán designar un representante común que elegirán de entre ellos mismos, y si no lo hicieren, el Magistrado o Juez Administrativo designará con tal carácter, al primero de los nombrados al admitir la demanda.
 
@@ -2093,15 +2093,15 @@ Los particulares, las autoridades o los representantes de ambos, podrán autoriz
 
 Asimismo, las partes podrán designar autorizados para imponerse de los autos a cualquier persona con capacidad legal, quien no gozará de las facultades a que se refiere el párrafo anterior.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 199.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Las diligencias que deban practicarse en el lugar de residencia del Tribunal, se encomendarán al Secretario General de Acuerdos, al Secretario de Estudio y Cuenta o Actuario y para aquéllas que deban practicarse fuera, se encomendará a dichos funcionarios, o bien, mediante exhorto al Juez del lugar donde deban practicarse, a juicio del Magistrado o juez administrativo que esté conociendo del asunto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 200.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 Los magistrados, jueces administrativos y el Pleno del Tribunal, tienen el deber de mantener el buen orden y de exigir que se les guarde el respeto y consideración debidos, podrán imponer, de acuerdo a la gravedad de la falta, las siguientes correcciones disciplinarias:
 
@@ -2121,9 +2121,9 @@ V. Suspensión hasta por quince días en los casos de autoridades; o,
 
 VI. Arresto hasta por treinta y seis horas.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 201.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Si la falta constituyere un delito, el Magistrado, los jueces administrativos o el Presidente, ordenará que se levante acta circunstanciada y se dé vista al Ministerio Público.
 
@@ -2197,9 +2197,9 @@ Para dictar resolución en los casos de sobreseimiento, no será necesario que s
 
 #### Capítulo Cuarto · Impedimentos, Excusas y Recusaciones
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 208.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 Los magistrados y jueces administrativos del Tribunal estarán impedidos para conocer del juicio cuando:
 
@@ -2221,27 +2221,27 @@ VI. Figuren como parte en juicio similar, ante el propio Tribunal; o,
 
 VII. Que estén en una situación análoga o más grave que las anteriores.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 209.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Los magistrados y jueces administrativos, tienen el deber de excusarse del conocimiento de los negocios en que exista alguno de los impedimentos señalados en el artículo anterior, expresando concretamente en qué consiste el impedimento. Manifestada la causa de impedimento, el Pleno calificará la excusa y cuando proceda, designará quién deba sustituir al Magistrado o Juez Administrativo impedido.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 210.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Tratándose de excusas de peritos designados por las partes y manifestada la causa de impedimento por el perito, el Magistrado o Juez Administrativo calificará la excusa y cuando proceda, autorizará su sustitución.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 211.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Las partes podrán recusar a los magistrados, jueces administrativos o a los peritos designados por éstos, cuando estando en alguno de los casos de impedimento a que se refiere este Código, no se hubieren excusado.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 212.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La recusación de magistrados y jueces administrativos se hará valer en cualquier tiempo, mediante escrito dirigido al Presidente y acompañando las pruebas que se ofrezcan. El Presidente, dentro de los tres días hábiles siguientes a la fecha en que se presentó la promoción, pedirá un informe al Magistrado o juez administrativo recusado, quien deberá rendirlo en igual plazo; la falta de dicho informe establece la presunción de ser cierta la causa de recusación. La recusación será resuelta por el Pleno dentro del término de cinco días hábiles. Si se declara fundada la recusación, el Magistrado o juez administrativo será sustituido en los términos que determine el Pleno. La recusación a perito se tramitará y resolverá por el Magistrado o juez administrativo que lo designó, en los términos de este artículo.
 
@@ -2309,9 +2309,9 @@ En los casos en que no se especifiquen términos para actuaciones del Tribunal, 
 
 #### Capítulo Sexto · Demanda
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 223.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2011*
 
 La demanda deberá formularse por escrito y presentarse ante el Tribunal dentro de los cuarenta y cinco días hábiles siguientes a aquél en que haya surtido efectos la notificación del acto impugnado; o en que el afectado haya tenido conocimiento de él o de su ejecución, o se haya ostentado sabedor del mismo, cuando no exista notificación legalmente hecha.
 
@@ -2339,9 +2339,9 @@ Si el interesado reside en el extranjero y no tiene representante, ni domicilio 
 
 La autoridad emisora del acto administrativo, dispondrá de un plazo de cinco años siguientes a la fecha en que sea emitida la resolución, para presentar la demanda de lesividad.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 229.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cuando se impugnen actos privativos de libertad decretados por autoridad administrativa la demanda podrá presentarse por cualquier persona, a nombre del actor, en forma oral o escrita, el Juez Administrativo dictará las medidas necesarias para que, en su caso, el personal documente la demanda oral y que el actor la ratifique con posterioridad a su admisión.
 
@@ -2369,9 +2369,9 @@ IX. Las pruebas que ofrezca. Tratándose de prueba pericial o testimonial, se pr
 
 En el supuesto de que no se señale domicilio del demandante para recibir notificaciones, las mismas correrán por lista, que se fijará en sitio visible de la propia Sala.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 231.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cuando la demanda sea oscura, irregular o incompleta o se omitan los datos previstos en el artículo anterior, el Juez Administrativo requerirá al actor para que en el término de tres días hábiles, la aclare, corrija o complemente, con el apercibimiento de que, de no hacerlo, se tendrá por no presentada o por no ofrecidas las pruebas, según corresponda.
 
@@ -2441,9 +2441,9 @@ Deberá adjuntar a su escrito, el documento en que se acredite su personalidad c
 
 #### Capítulo Séptimo · Suspensión
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 240.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La suspensión del acto impugnado podrá concederse de oficio, en el mismo auto que admita la demanda cuando el acto o resolución impugnada, de llegar a consumarse, dificultara restituir al particular en el goce de su derecho; o, a petición de parte en cualquier momento del juicio.
 
@@ -2451,29 +2451,29 @@ La suspensión tendrá por efecto mantener las cosas en el estado en que se encu
 
 Cuando la suspensión se pida en la demanda, si procede, deberá concederse por el Magistrado o Juez Administrativo, Instructor en la resolución que la admita, haciéndolo saber inmediatamente a la autoridad demandada para su cumplimiento sin demora. No se otorgará la suspensión si se causa perjuicio evidente al interés social, orden público, o a terceros, si se contravienen normas o se deja sin materia el juicio.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 241.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cuando se presuma la probable afectación al interés social, de terceros u orden público previo al otorgamiento o no de la suspensión, excepcionalmente el Magistrado o Juez Administrativo podrá solicitar a la autoridad emisora del acto impugnado un informe y en tal caso, podrá conceder la suspensión provisional.
 
 El Magistrado o Juez Administrativo que haya concedido la suspensión, podrá dejarla sin efecto, cuando habiéndose concedido provisionalmente, se compruebe que con la misma se cause perjuicio al interés social o al orden público. Así como en los casos de contra garantía otorgada por el tercero que tenga un derecho incompatible con la pretensión del actor.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 242.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La suspensión podrá concederse con efectos restitutorios únicamente cuando se trate de actos privativos de libertad decretados al particular por la autoridad, o bien cuando a juicio del Magistrado o Juez Administrativo sea necesario otorgarle estos efectos, con el objeto de conservar la materia del litigio o impedir perjuicios irreparables al propio particular. La suspensión a que se refiere este artículo procede de oficio.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 243.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cuando los actos materia de impugnación hubieren sido ejecutados a particulares y se afecte el ejercicio de su única actividad personal de subsistencia y entre tanto se pronuncia la resolución que corresponda, el Magistrado o Juez Administrativo podrá dictar discrecionalmente las medidas que estime pertinentes para preservar el medio de subsistencia del actor.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 244.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La suspensión podrá ser revocada de oficio o a petición de parte por el Magistrado o Juez Administrativo en cualquier momento del juicio, si existe un cambio de la situación jurídica bajo la cual se otorgó, oyéndose previamente a los interesados.
 
@@ -2487,9 +2487,9 @@ Tratándose de créditos fiscales, se concederá la suspensión si quien la soli
 
 El Magistrado o Juez Administrativo podrá conceder discrecionalmente la suspensión, sin necesidad de que se garantice el importe del crédito, cuando el asunto planteado no rebase quinientas veces el valor diario de la Unidad de Medida y Actualización. El auto que dispense el otorgamiento de la garantía no será recurrible.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 246.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 En los casos en que proceda la suspensión, pero pueda ocasionar daños y perjuicios a terceros, se concederá si el actor otorga garantía bastante para reparar el daño e indemnizar los perjuicios que con aquella se causaren, si no obtiene sentencia favorable en el juicio.
 
@@ -2501,9 +2501,9 @@ La suspensión otorgada conforme al artículo anterior, quedará sin efecto si e
 
 Para que surta efecto la caución que ofrezca el tercero, conforme al párrafo anterior deberá cubrir previamente el costo de la que hubiese otorgado el actor.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 248.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 En asuntos de carácter fiscal, los particulares podrán promover en cualquier tiempo el incidente de suspensión de la ejecución ante el Magistrado o Juez Administrativo, cuando la autoridad ejecutora niegue la suspensión, rechace indebidamente la garantía ofrecida o reinicie la ejecución. El actor acompañará copias de los documentos necesarios para resolver el incidente.
 
@@ -2569,27 +2569,27 @@ En la contestación de la demanda o antes de que se dicte sentencia, la autorida
 
 #### Capítulo Noveno · Pruebas
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 256.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Juez Administrativo señalará a más tardar en los tres días hábiles siguientes a que se tenga por contestada la demanda, su ampliación, en su caso, o transcurrido el plazo para contestarla, día y hora para la celebración de una audiencia dentro de los quince días hábiles siguientes, en la que se desahogarán las pruebas ofrecidas y en su caso aportadas al momento de presentar la demanda, o de la contestación o de la ampliación de las mismas.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 257.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 En los procesos que se tramiten ante el Tribunal, se admitirán toda clase de pruebas, excepto la confesional a cargo de la autoridad. Las pruebas supervenientes podrán presentarse siempre que no se haya dictado sentencia. En este caso, el Magistrado o Juez Administrativo Instructor dará vista a la contraparte para que en el plazo de cinco días hábiles exprese lo que a su derecho convenga.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 258.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Las pruebas ofrecidas oportunamente, que no se hayan desahogado por causa justificada, se recibirán en el término que prudentemente fije el Magistrado o Juez Administrativo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 259.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Magistrado o Juez Administrativo podrá ordenar la práctica de cualquier diligencia que tenga relación con los hechos controvertidos o acordar la exhibición de cualquier documento.
 
@@ -2597,15 +2597,15 @@ El Magistrado o Juez Administrativo podrá ordenar la práctica de cualquier dil
 
 Cuando los objetos o documentos sobre los cuales debe versar la prueba pericial, estén en poder del demandado o de cualquier otra persona, se les requerirá para que los pongan a la vista del perito de las partes, a fin de que puedan rendir su dictamen.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 261.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Juez Administrativo o las partes podrán formular a los testigos, las preguntas y repreguntas que estimen convenientes, previa calificación de legalidad. Cuando el testigo tenga el carácter de autoridad, el desahogo de esta prueba se hará por escrito.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 262.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 A fin de que las partes puedan rendir sus pruebas, las autoridades tienen la obligación de expedir con toda oportunidad, las copias de los documentos que les soliciten; si no se cumpliera con esa obligación, la parte interesada solicitará al Magistrado o Juez Administrativo que requiera a los omisos. Cuando sin causa justificada, la autoridad demandada no expida las copias de los documentos ofrecidos, por el actor o por el tercero que tenga un derecho incompatible para probar los hechos imputados a aquella, y siempre que los documentos solicitados hubieren sido identificados con toda precisión, tanto en sus características como en su contenido, se presumirán ciertos los hechos que pretendan probar con esos documentos. En los casos en que la autoridad a quien se formule la solicitud no sea parte, el Magistrado o Juez Administrativo podrá hacer valer los medios de apremio que establece este Código.
 
@@ -2619,9 +2619,9 @@ Abierta la audiencia, asistiendo o no las partes, se procederá a recibir por su
 
 #### Capítulo Décimo · Incidentes
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 265.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El incidente se promoverá ante el Magistrado o Juez Administrativo, quien ordenara correr traslado a las partes para que expresen lo que a su interés convenga, por el término de tres días hábiles; agotado éste si las partes ofrecieron pruebas o el Magistrado o Juez Administrativo las considera necesarias se citará a una audiencia de desahogo de pruebas y alegatos misma que se celebrará dentro de los cinco días hábiles siguientes, la que se verificará concurran o no las partes. El Magistrado o Juez Administrativo dentro de los tres días siguientes a la audiencia dictará resolución.
 
@@ -2665,35 +2665,35 @@ II. Siendo diferentes las partes e invocándose distintos conceptos de violació
 
 III. Siendo las partes y los conceptos de violación diversos o no, se impugnen actos que sean unos antecedentes o consecuencia de los otros.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 269.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El incidente a que se refiere el artículo anterior, se hará valer hasta antes de la celebración de la audiencia final y se tramitará ante el Magistrado o Juez Administrativo que conozca del proceso más antiguo. La acumulación podrá tramitarse de oficio.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 270.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Decretada la acumulación, el Magistrado o Juez Administrativo que conozca de la demanda más reciente enviará los autos al Magistrado o Juez Administrativo que conozca del proceso más antiguo, en un plazo que no excederá de tres días hábiles.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 271.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El incidente de nulidad de notificaciones se interpondrá ante el Magistrado o Juez Administrativo dentro de los cinco días hábiles siguientes a aquél en que tuvo conocimiento del hecho de la notificación. Si se declara la nulidad, el Magistrado o Juez Administrativo ordenará reponer el procedimiento desde la fecha de la notificación anulada.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 271 A.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En el incidente de tachas, las partes pueden tachar a los testigos por causas que éstos no hubieren expresado en sus declaraciones, dentro de los tres días siguientes al desahogo de la prueba. En caso de que la testimonial hubiese sido rendida con anterioridad al término probatorio, deberá proponerse la tacha dentro de los cinco días siguientes de que se haya abierto éste.
 
 #### Capítulo Décimo Primero · Sentencia
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 272.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La sentencia será emitida por el Magistrado o Juez Administrativo al cual se le haya turnado el asunto.
 
@@ -2741,9 +2741,9 @@ IV. Los puntos resolutivos; y,
 
 V. En su caso, el voto particular.
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
-
 ###### Artículo 277.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2011*
 
 El Tribunal deberá suplir la deficiencia de la queja planteada en la demanda, en los casos siguientes:
 
@@ -2767,9 +2767,9 @@ III. Modificar el acto o resolución impugnada; o,
 
 IV. En su caso, imponer la condena que corresponda.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 279.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 Procede la aclaración de sentencia de oficio o a petición de parte, la que se promoverá ante el Juez Administrativo, Magistrado o el Pleno, según sea el caso, dentro de los tres días hábiles siguientes de notificada, señalando con toda precisión la contradicción, ambigüedad u oscuridad, de cuya aclaración se solicite.
 
@@ -2795,9 +2795,9 @@ La cosa juzgada es la verdad legal y contra ella no es admisible recurso, ni pru
 
 La declaración de que una sentencia ha causado ejecutoria se hará de oficio y no admite recurso alguno. La que favorezca a un particular o contenga una obligación de hacer o de condena, deberá comunicarse a la autoridad correspondiente previniéndola y conminándola a rendir un informe dentro de los quince días hábiles siguientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 282.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 Causa ejecutoria la sentencia dictada en los siguientes casos:
 
@@ -2813,9 +2813,9 @@ IV. La sentencia consentida expresamente por las partes, sus representantes leg�
 
 Las resoluciones causan ejecutoria por ministerio de ley.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 283.
+
+*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Si dentro del término a que se refiere el artículo anterior, la autoridad no cumple con la sentencia o su cumplimiento es excesivo o defectuoso; o, habiéndola cumplido, en cualquier tiempo repite el acto declarado inválido o nulo; o bien, no rinde el informe que corresponda, se le aplicará una multa de cien a cinco mil veces el valor diario de la unidad de medida y actualización. Independientemente de esta sanción, se comunicará al superior jerárquico de la autoridad de que se trate, la actitud de desobediencia, a fin de que lo conmine al cumplimiento de la resolución.
 
@@ -2859,9 +2859,9 @@ Transcurridos los plazos señalados en las fracciones anteriores, el Tribunal po
 
 #### Capítulo Décimo Tercero · Queja
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 287.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 La queja se presentará ante el Pleno y procederá en contra de los siguientes actos:
 
@@ -2875,15 +2875,15 @@ IV. Incumplimiento a la orden de suspensión definitiva de la ejecución del act
 
 La queja podrá hacerse valer por una sola vez, con excepción de los supuestos contemplados en la fracción III y IV, caso en el que se podrá interponer en contra de las resoluciones dictadas en cumplimiento a esta instancia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 288.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 La queja se interpondrá por escrito acompañado, si la hay, de la resolución motivo de la queja, así como de una copia para la autoridad responsable, se presentará ante el Pleno, dentro de los quince días hábiles siguientes a aquél en que surtió efectos la notificación del acto, resolución o manifestación que la provoca. En el supuesto previsto en la fracción III del artículo anterior, el quejoso podrá interponer su queja en cualquier tiempo, salvo que haya prescrito su derecho. En dicho escrito se expresarán las razones por las que se considera que hubo exceso o defecto; repetición del acto impugnado o del efecto de éste; que exista preclusión respecto de la oportunidad de la autoridad demandada para emitir la resolución definitiva con la que concluya el procedimiento ordenado; o bien, que procede el cumplimiento sustituto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 289.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
 
 El Presidente del Pleno ordenará a la autoridad a quien se impute el incumplimiento, que rinda informe dentro del plazo de cinco días hábiles sobre el acto que provocó la queja. Vencido el plazo mencionado, con informe o sin él, se dará cuenta a la Sala, la que resolverá dentro de los cinco días hábiles siguientes.
 
@@ -2919,9 +2919,9 @@ VII. Si el Magistrado Instructor resuelve que hubo incumplimiento de la suspensi
 
 VIII. En caso de que la autoridad persista en no dar cumplimiento a la sentencia, se estará a lo dispuesto en las fracciones III y IV del artículo 285; si aún la autoridad continuara renuente a cumplir se dará vista al Ministerio Público. En caso de que la autoridad sea sujeto de juicio político se hará del conocimiento del Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 291.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 A quien promueva una queja notoriamente improcedente, entendiendo por ésta la que se interponga contra actos que no constituyan resolución administrativa definitiva, se le impondrá una multa en monto equivalente a entre cien y doscientas veces el valor diario de la Unidad de Medida y Actualización, y, en caso de haberse suspendido la ejecución, se considerará este hecho como agravante para graduar la sanción que en definitiva se imponga.
 
@@ -2931,9 +2931,9 @@ Existiendo resolución administrativa definitiva, si el Pleno considera que la q
 
 #### Capítulo Décimo Cuarto · Procedimiento Sumario
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### Artículo 292.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
 
 El procedimiento sumario será alternativo al ordinario a solicitud del actor en asuntos que afecten la libertad personal o cuya cuantía no exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización, o en el trámite de la negativa ficta.
 
@@ -2943,9 +2943,9 @@ Un mismo asunto no podrá iniciarse en ambas vías. No procederá el procedimien
 
 El procedimiento iniciará con demanda que se presentará por escrito con los mismos requisitos que exige este Código y se hará acompañar con las pruebas correspondientes.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 294.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Recibida la demanda será turnada al Juez Administrativo para su admisión o desechamiento, que será resuelto dentro de los tres días hábiles siguientes y notificados en el mismo plazo.
 
@@ -2955,15 +2955,15 @@ En caso de admisión de la demanda, se correrá traslado de la misma a la autori
 
 Si no se recibe el informe por parte de la autoridad se tendrán por ciertos los hechos imputados.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 296.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Se citará para audiencia de desahogo de pruebas y alegatos en el término de cinco días hábiles siguientes. Si la parte actora no comparece se dará por desistida la pretensión; si la parte demandada no comparece se condenará a la autoridad a someterse a la pretensión del actor, en los términos de la ley. Lo anterior, salvo que por caso fortuito, fuerza mayor, por acto de autoridad o por alguna otra causa no atribuible a la voluntad de la parte que ha de comparecer, fuere imposible su presencia, siempre que lo pruebe, dentro de un plazo de tres días hábiles siguientes a la fecha en que se citó a audiencia, ante el Juez Administrativo, quien valorará; de ser probado, se ordenará reponer la audiencia en fecha y hora diversa, una vez que haya cesado lo que motivó.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 297.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 La audiencia se desahogará en presencia del Juez Administrativo, comenzará con la exposición por parte del actor o su representante de la pretensión y sus fundamentos; acto seguido se concederá la palabra a la autoridad o su representante para los efectos de la justificación de la defensa.
 
@@ -2975,25 +2975,25 @@ DE 2017)
 
 #### Capítulo Décimo Cuarto Bis · Juicio en Línea
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 A.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El juicio administrativo podrá promoverse, substanciarse y resolverse en línea, a través del SIT que deberá establecer y desarrollar el Tribunal, en términos de lo dispuesto por el presente Capítulo y las demás disposiciones específicas que resulten aplicables de este Código.
 
 Solo el particular tendrá esta opción. En todo lo no previsto, se aplicarán las demás disposiciones que resulten aplicables de este ordenamiento.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 B.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando el demandante ejerza su derecho a presentar su demanda en línea a través del SIT, las autoridades demandadas deberán comparecer y tramitar el juicio en la misma vía.
 
 Si el demandante no señala expresamente su dirección de Correo Electrónico, se tramitará el Juicio en la vía tradicional y el acuerdo correspondiente se notificará por lista y en el Boletín Procesal del Tribunal.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 C.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando la demandante sea una autoridad, el particular demandado, al contestar la demanda, tendrá derecho a ejercer su opción para que el juicio se tramite y resuelva en línea conforme a las disposiciones de este Capítulo, señalando para ello su domicilio y dirección de Correo Electrónico.
 
@@ -3001,77 +3001,77 @@ A fin de emplazar al particular demandado, el Secretario de Acuerdos que corresp
 
 Si el particular rechaza tramitar el juicio en línea contestará la demanda mediante el Juicio en la vía tradicional.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 D.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En el SIT se integrará el Expediente Electrónico, mismo que incluirá todas las promociones, pruebas y otros anexos que presenten las partes, oficios, acuerdos, y resoluciones tanto interlocutorias como definitivas, así como las demás actuaciones que deriven de la substanciación del juicio en línea, garantizando su seguridad, inalterabilidad, autenticidad, integridad y durabilidad, conforme a los lineamientos que expida el Tribunal.
 
 En los juicios en línea, la autoridad requerida, desahogará las pruebas testimoniales utilizando el método de videoconferencia, cuando ello sea posible.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 E.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 La Firma Electrónica Avanzada, Clave de Acceso y Contraseña se proporcionarán, a través del SIT, previa obtención del registro y autorización correspondientes. El registro de la Firma Electrónica Avanzada, Clave de Acceso y Contraseña, implica el consentimiento expreso de que dicho sistema registrará la fecha y hora en la que se abran los archivos electrónicos, que contengan las constancias que integran el Expediente Electrónico, para los efectos legales establecidos en este ordenamiento.
 
 Para hacer uso del SIT deberán observarse los lineamientos que, para tal efecto, expida el Tribunal.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 F.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 La Firma Electrónica Avanzada producirá los mismos efectos legales que la firma autógrafa y garantizará la integridad del documento, teniendo el mismo valor probatorio.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 G.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Solamente, las partes, las personas autorizadas y delegados tendrán acceso al Expediente Electrónico, exclusivamente para su consulta, una vez que tengan registrada su Clave de Acceso y Contraseña.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 H.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Los titulares de una Firma Electrónica Avanzada, Clave de Acceso y Contraseña serán responsables de su uso, por lo que el acceso o recepción de las notificaciones, la consulta al Expediente Electrónico y el envío de información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas del SIT.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 I.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Una vez recibida por vía electrónica cualquier promoción de las partes, el SIT emitirá el Acuse de Recibo Electrónico correspondiente, señalando la fecha y la hora de recibido.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 297 J.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cualquier actuación en el Juicio en Línea se efectuará a través del SIT en términos del presente capítulo. Dichas actuaciones serán validadas con las firmas electrónicas avanzadas de los magistrados, jueces administrativos y secretarios de acuerdos que den fe según corresponda.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 K.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Los documentos que las partes ofrezcan como prueba, incluido el expediente administrativo, deberán exhibirlos de forma legible a través del SIT. Tratándose de documentos digitales, se deberá manifestar la naturaleza de los mismos, especificando si la reproducción digital corresponde a una copia simple, una copia certificada o al original y tratándose de esta última, si tiene o no firma autógrafa. Los particulares deberán hacer esta manifestación bajo protesta de decir verdad, la omisión de la manifestación presume en perjuicio sólo del promovente, que el documento digitalizado corresponde a una copia simple.
 
 Las pruebas documentales que ofrezcan y exhiban las partes tendrán el mismo valor probatorio que su constancia física, siempre y cuando se observen las disposiciones del presente código y de los acuerdos normativos que emita el Tribunal para asegurar la autenticidad de la información, así como de su transmisión, recepción, validación y notificación.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 297 L.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Para el caso de pruebas diversas a las documentales, los instrumentos en los que se haga constar la existencia de dichas pruebas se integrarán al Expediente Electrónico. El Secretario de Acuerdos a cuya mesa corresponda el asunto, deberá digitalizar las constancias relativas y procederá a la certificación de su cotejo con los originales físicos, así como a garantizar el resguardo de los originales y de los bienes materiales que en su caso hubieren sido objeto de prueba. Para el caso de pruebas diversas a las documentales, éstas deberán ofrecerse en la demanda y ser presentadas al Juez Administrativo que esté conociendo del asunto, en la misma fecha en la que se registre en el SIT la promoción correspondiente a su ofrecimiento, haciendo constar su recepción por vía electrónica.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 M.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Para los juicios que se substancien en términos de este capítulo no será necesario que las partes exhiban copias para correr los traslados que el código establece, salvo que hubiese tercero interesado, en cuyo caso, a fin de correrle traslado, el demandante deberá presentar la copia de traslado con sus respectivos anexos.
 
 En el escrito a través del cual el tercero interesado se apersone en juicio, deberá precisar si desea que el juicio se continúe substanciando en línea y señalar en tal caso, su dirección de correo electrónico. En caso de que manifieste su oposición, el Pleno dispondrá lo conducente para que se digitalicen los documentos que dicho tercero presente, a fin de que se prosiga con la instrucción del juicio en línea con relación a las demás partes, y a su vez, se impriman y certifiquen las constancias de las actuaciones y documentación electrónica, a fin de que se integre el expediente del tercero en un juicio en la vía tradicional.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 N.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Las notificaciones que se practiquen dentro del juicio en línea, se efectuarán conforme a lo siguiente:
 
@@ -3087,25 +3087,25 @@ V. Se tendrá como legalmente practicada la notificación, conforme a lo señala
 
 VI. En caso de que en el plazo señalado en la fracción anterior, el SIT no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará mediante lista al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 Ñ.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Para los efectos del Juicio en Línea son hábiles las veinticuatro horas de los días en que se encuentren abiertas al público las Oficinas del Tribunal.
 
 Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el Acuse de Recibo Electrónico que emita el SIT, en el lugar en donde el promovente tenga su domicilio fiscal, por recibidas, en el lugar del Tribunal. Tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 O.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Las autoridades cuyos actos sean susceptibles de impugnarse ante el Tribunal, deberán registrar en la Secretaría de Acuerdos o ante la Presidencia del Tribunal, según corresponda, la Dirección de Correo Electrónico Institucional, así como el domicilio oficial de las unidades administrativas a las que corresponda su representación en los juicios administrativos, para el efecto de emplazarlas electrónicamente a juicio en aquellos casos en los que tengan el carácter de autoridad demandada.
 
 En el caso de que las autoridades demandadas no cumplan con esta obligación, todas las notificaciones que deben hacerse, incluyendo el emplazamiento, se harán por lista, hasta que se cumpla con dicha formalidad.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 297 P.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Para la presentación y trámite de los recursos de apelación y juicios de amparo que se promuevan contra las actuaciones y resoluciones derivadas del Juicio en Línea, no será aplicable lo dispuesto en el presente Capítulo.
 
@@ -3113,9 +3113,9 @@ El Secretario General de Acuerdos del Tribunal, Secretarios de Estudio y Cuenta,
 
 Sin perjuicio de lo anterior, en aquellos casos en que así lo solicite el Juzgado de Distrito o el Tribunal Colegiado, se podrá remitir la información a través de medios electrónicos.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 297 Q.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En caso que el Tribunal advierta que alguna persona modificó, alteró, destruyó o provocó la pérdida de información contenida en el SIT, se tomarán las medidas de protección necesarias, para evitar dicha conducta hasta que concluya el juicio, el cual se continuará tramitando a través de un juicio en la vía tradicional.
 
@@ -3123,9 +3123,9 @@ Si el responsable es usuario del Sistema, se cancelará su Firma Electrónica Av
 
 Sin perjuicio de lo anterior, y de las responsabilidades penales respectivas, se impondrá al responsable una multa de trescientas a quinientas veces el valor diario de la unidad de medida y actualización al momento de cometer la infracción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 297 R.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 Cuando por caso fortuito, fuerza mayor o por fallas técnicas se interrumpa el funcionamiento del SIT, haciendo imposible el cumplimiento de los plazos establecidos en el Código, las partes deberán dar aviso al Juez Administrativo correspondiente en la misma promoción sujeta a término, quien pedirá un reporte al titular de la unidad administrativa del tribunal responsable de la administración del sistema sobre la existencia de la interrupción del servicio.
 
@@ -3149,9 +3149,9 @@ IV. Las resoluciones que pongan fin al procedimiento de ejecución de sentencia;
 
 V. Las determinaciones que impongan los medios de apremio y medidas disciplinarias previstas en este Código.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 299.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El recurso de reconsideración podrá ser interpuesto por cualquiera de las partes, con expresión de agravios, dentro del plazo de los tres días hábiles siguientes al que surta efectos la notificación de la resolución o sentencia que se impugne. El recurso se presentará ante el Tribunal y se turnará para su trámite al Magistrado Especializado distinto del instructor y tratándose de resoluciones emitidas por los jueces administrativos, se turnará para su trámite y resolución a un Magistrado de Sala Administrativa Ordinaria.
 
@@ -3159,9 +3159,9 @@ El recurso de reconsideración podrá ser interpuesto por cualquiera de las part
 
 Para su presentación, admisión y desechamiento se aplicarán en lo conducente, los requisitos establecidos para la interposición del juicio, salvo el requerimiento de aclaración o complemento.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 301.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Magistrado a quien se le turne el recurso, al admitirlo, mandará correr traslado del mismo a las demás partes por el término de tres días hábiles posteriores a aquél en que surta efectos la notificación, para que expongan lo que a sus derechos convenga. Vencido este término, se resolverá en un plazo de cinco días hábiles, de forma unitaria las que deriven de juicios administrativos y por el Pleno las que deriven de la materia anticorrupción y responsabilidades administrativas.
 
@@ -3193,9 +3193,9 @@ El criterio jurisprudencial será sometido y definido por la Sala y compilado y 
 
 #### Capítulo Décimo Séptimo · Disposiciones Comunes
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 305.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En los asuntos relacionados con faltas administrativas graves o faltas de particulares, se deberá proceder de conformidad con lo siguiente:
 
@@ -3223,55 +3223,55 @@ DE 2017)
 
 #### Capítulo Décimo Octavo · Inconformidad
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 306.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Procede el recurso de inconformidad contra la calificación o la abstención de calificación de los hechos como faltas administrativas no graves que realicen las autoridades investigadoras; dicha calificación será notificada al denunciante, cuando este fuere identificable. Además de establecer la calificación que se le haya dado a la presunta falta, la notificación también contendrá de manera expresa la forma en que el notificado podrá acceder al Expediente de Presunta Responsabilidad Administrativa.
 
 La presentación del recurso tendrá como efecto que no se inicie el procedimiento de responsabilidad administrativa hasta en tanto este sea resuelto.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 307.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El plazo para la presentación del recurso de inconformidad será de cinco días hábiles, contados a partir de la notificación de la resolución impugnada.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 308.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El recurso de inconformidad deberá presentarse ante la autoridad investigadora que hubiere hecho la calificación de la falta administrativa como no grave, debiendo expresar los motivos por los que se estime indebida dicha calificación.
 
 Interpuesto el recurso, la autoridad investigadora deberá remitirlo al Tribunal, adjuntando el expediente integrado y un informe en el que justifique la calificación impugnada, del recurso de inconformidad conocerá alguna de las dos salas especializadas del Tribunal a la que por turno le corresponda.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 309.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En caso de que el escrito por el que se interponga el recurso de inconformidad fuera obscuro o irregular, el Magistrado Especializado a quien por razón del turno le haya correspondido conocer requerirá al promovente para que subsane las deficiencias o realice las aclaraciones que corresponda, para lo cual le concederán un término de cinco días hábiles. De no subsanar las deficiencias o aclaraciones en el plazo antes señalado el recurso se tendrá por no presentado.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 310.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En caso de que el Tribunal tenga por subsanadas las deficiencias o por aclarado el escrito por el que se interponga el recurso de inconformidad; o bien, cuando el escrito cumpla con los requisitos señalados en el Artículo 310 de este Código, admitirán dicho recurso y darán vista al presunto infractor para que en el término de cinco días hábiles manifieste lo que a su derecho convenga.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 311.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Una vez subsanadas las deficiencias o aclaraciones o si no existieren, el Tribunal resolverá el recurso de inconformidad en un plazo no mayor a treinta días hábiles.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 312.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El recurso de inconformidad será resuelto tomando en consideración la investigación que conste en el Expediente de Presunta Responsabilidad Administrativa y los elementos que aporten el denunciante o el presunto infractor. Contra la resolución que se dicte no procederá recurso alguno.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 313.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El escrito por el cual se interponga el recurso de inconformidad deberá contener los siguientes requisitos:
 
@@ -3287,9 +3287,9 @@ Asimismo, el recurrente acompañará su escrito con las pruebas que estime perti
 
 La satisfacción de este requisito no será necesaria si los argumentos contra la calificación de los hechos versan solo sobre aspectos de derecho.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 314.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 La resolución del recurso de inconformidad consistirá en:
 
@@ -3303,9 +3303,9 @@ DE 2017)
 
 #### Capítulo Décimo Noveno · Apelación
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 315.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Procederá el recurso de apelación contra las resoluciones de los magistrados especializados en materia de anticorrupción y responsabilidades administrativas, siguientes:
 
@@ -3315,9 +3315,9 @@ II. La que determine que no existe responsabilidad administrativa por parte de l
 
 Contra las sentencias definitivas dictadas por los jueces administrativos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 316.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 El recurso de apelación se promoverá mediante escrito ante el Juez Administrativo o Magistrado que haya emitido sentencia, dentro de los quince días hábiles siguientes a aquél en que surta sus efectos la notificación de la resolución que se impugna.
 
@@ -3337,9 +3337,9 @@ Tratándose de apelación contra sentencias definitivas de los jueces administra
 
 La apelación contra sentencias de Magistrado Especializado se turnará al Magistrado de la materia, distinto del instructor, para su trámite y será resuelta por el Pleno.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 317.
+
+*REFORMADO, P.O. 4 DE OCTUBRE DE 2018*
 
 Una vez recibido el expediente de apelación por el Magistrado, éste deberá resolver en el plazo de tres días hábiles si admite el recurso, o lo desecha por encontrar motivo manifiesto e indudable de improcedencia. Si hubiera irregularidades en el escrito del recurso por no haber satisfecho los requisitos de procedencia, se apercibirá al promovente en un plazo que no excederá de tres días hábiles, para que subsane las omisiones o corrija los defectos precisados en la providencia relativa.
 
@@ -3347,9 +3347,9 @@ Admitido que fuere el recurso, el Magistrado dará vista a las partes para que e
 
 La resolución que se emita podrá confirmar, modificar o revocar la sentencia recurrida.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
-
 ###### Artículo 318.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2018*
 
 El Pleno o el Magistrado de Sala Administrativa Ordinaria, según corresponda, procederá al estudio de los conceptos de apelación, atendiendo a su prelación lógica. En todos los casos, se privilegiará el estudio de los conceptos de apelación de fondo por encima de los de procedimiento y forma, a menos que invertir el orden dé la certeza de la no responsabilidad del servidor público o del particular, o de ambos; o que en el caso de que el recurrente sea la Autoridad Investigadora, las violaciones de forma hayan impedido conocer con certeza la responsabilidad de los involucrados.
 
@@ -3357,9 +3357,9 @@ El Pleno o el Magistrado de Sala Administrativa Ordinaria, según corresponda, p
 
 En los asuntos en los que se desprendan violaciones de fondo de las cuales pudiera derivarse el sobreseimiento del procedimiento de responsabilidad administrativa, la no responsabilidad del recurrente, o la determinación de culpabilidad respecto de alguna conducta, se le dará preferencia al estudio de aquéllas aún de oficio.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 319.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 En el caso de ser revocada la sentencia o de que su modificación así lo disponga, cuando el recurrente sea el servidor público o el particular, se ordenará al Órgano del Estado en el que se preste o haya prestado sus servicios, lo restituya de inmediato en el goce de los derechos de que hubiese sido privado por la ejecución de las sanciones impugnadas, en los términos de la sentencia respectiva, sin perjuicio de lo que establecen otras leyes.
 
@@ -3371,15 +3371,15 @@ DE 2017)
 
 #### Capítulo Vigésimo · Cumplimiento y Ejecución de Sanciones por Faltas Administrativas Graves y Faltas de Particulares
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 320.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Las sanciones económicas impuestas por este Tribunal constituirán créditos fiscales a favor de la Hacienda Pública Estatal o Municipal, o del patrimonio de los Órganos del Estado, según corresponda. Dichos créditos fiscales se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas y Administración, a la que será notificada la resolución emitida.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 321.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la plena responsabilidad de un Servidor Público por faltas administrativas graves, el Magistrado, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva así como los puntos resolutivos de ésta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -3389,9 +3389,9 @@ II. Cuando se haya impuesto una indemnización y/o sanción económica al respon
 
 En el oficio respectivo, el Tribunal prevendrá a las autoridades señaladas para que informen, dentro del término de diez días hábiles, sobre el cumplimiento que den a la sentencia en los casos a que se refiere la fracción I de este artículo. En el caso de la fracción II, la Secretaría de Finanzas y Administración informará al Tribunal en un periodo de treinta días naturales sobre su cumplimiento, de la indemnización y la sanción económica que corresponda.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 322.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine la comisión de faltas de particulares, el Tribunal, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de esta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -3399,9 +3399,9 @@ I. Cuando el particular haya sido inhabilitado para participar con cualquier car
 
 II. Cuando se haya impuesto una indemnización y/o sanción económica al responsable, se dará vista a la Secretaría de Finanzas y Administración.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 323.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando el particular tenga carácter de persona moral, sin perjuicio de lo establecido en el artículo que antecede, el Tribunal girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento, de conformidad con las siguientes reglas:
 
@@ -3409,15 +3409,15 @@ I. Cuando se decrete la suspensión de actividades de la sociedad respectiva, se
 
 II. Cuando se decrete la disolución de la sociedad respectiva, los responsables procederán de conformidad con la Ley General de Sociedades Mercantiles en materia de disolución y liquidación de las sociedades, o en su caso, conforme a lo estipulado en el Código Civil para el Estado de Michoacán de Ocampo, según corresponda, y las demás disposiciones aplicables.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 324.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 Cuando haya causado ejecutoria una sentencia en la que se determine que no existe una falta administrativa grave o faltas de particulares, el Tribunal, sin que sea necesario que medie petición de parte y sin demora alguna, girará oficio por el que comunicará la sentencia respectiva, así como los puntos resolutivos de ésta para su cumplimiento. En los casos en que haya decretado la suspensión del servidor público en su empleo, cargo o comisión, ordenará la restitución inmediata del mismo.
 
-*ADICIONADO, P.O. 18 DE JULIO DE 2017*
-
 ###### Artículo 325.
+
+*ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
 El incumplimiento de las medidas cautelares previstas en la presente Ley por parte del jefe inmediato, del titular del Órgano del Estado correspondiente o de cualquier otra autoridad obligada a cumplir con dicha disposición, será causa de responsabilidad administrativa en los términos de la Ley.
 

@@ -21,9 +21,9 @@ congress_last_reform: '2026-07-28'
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 1.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 El presente Código de Organización es de orden público y reglamentario del Título Séptimo de la Constitución Política del Estado Libre y Soberano de Chiapas. Tiene por objeto regular la estructura y atribuciones de los órganos que integran al Poder Judicial del Estado, a través de los cuales cumplan con las funciones de impartir y administrar justicia dentro de su jurisdicción en materia del fuero común y, en materia del fuero federal, cuando las leyes respectivas así lo permitan.
 
@@ -61,9 +61,9 @@ El Consejo de la Judicatura será el órgano encargado de la convocatoria, a tra
 
 Los acuerdos de la Comisión de Justicia del Poder Judicial se tomarán con pleno respeto a la autonomía e independencia de cada órgano, en los términos de las disposiciones de la Constitución Política del Estado Libre y Soberano de Chiapas y el presente Código, y deberán ser publicados en el Periódico Oficial cuando se trate de asuntos de interés general.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 4.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 Corresponde al Poder Judicial, en los términos de la Constitución Política de los Estados Unidos Mexicanos y de la Constitución Política del Estado Libre y Soberano de Chiapas, el desempeño de la función jurisdiccional en los asuntos del orden común, incluyendo la imposición de penas, su modificación y duración en el ámbito penal, así como en materia civil, familiar, mercantil, control constitucional local, de justicia especializada para adolescentes, laboral y burocrática; y tratándose del orden federal, en los casos expresamente previstos por las leyes.
 
@@ -85,9 +85,9 @@ En los casos que lo requiera, el Poder Judicial podrá recibir la colaboración 
 
 El Poder Judicial estará siempre para impartir y administrar justicia dentro de los plazos y en los términos que establezcan las leyes, quedando prohibido para sus servidores públicos recibir, bajo circunstancia alguna o pretexto, cualquier remuneración por concepto de gastos, gratificación u obsequios, ni retribución alguna por las diligencias que se practiquen dentro o fuera de los recintos oficiales del Poder Judicial, aun cuando se efectúen fuera de las horas del despacho o en días y horas habilitados legalmente.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 7.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 El Consejo de la Judicatura determinará el número de distritos judiciales que sean necesarios para garantizar la administración de justicia y determinará su jurisdicción, la cual atenderá a lo que disponga la Constitución Política del Estado Libre y Soberano de Chiapas, y el presente Código.
 
@@ -111,9 +111,9 @@ Tampoco podrán formar parte de una misma Sala, Juzgado o dependencia administra
 
 Los Magistrados Regionales y Consejeros de la Judicatura no representan a quien los propone y designa, por lo que ejercerán su función con independencia e imparcialidad; tendrán la misma categoría sin distinción alguna, por lo que los emolumentos que perciban serán iguales y no podrán ser disminuidos durante el periodo de su encargo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 11.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 Las personas servidoras públicas del Poder Judicial, antes del inicio de las funciones que les correspondan deberán rendir la protesta de ley en los términos del presente Código.
 
@@ -125,9 +125,9 @@ Los servidores públicos del Tribunal Superior de Justicia y del Consejo de la J
 
 Si la persona nombrada no se presentare a rendir la protesta sin que medie causa justificada, dentro del término de 10 días hábiles a partir de la fecha de la notificación de su nombramiento, éste se dejará sin efecto y se procederá a realizar una nueva designación en los términos previstos en la Constitución Política del Estado Libre y Soberano de Chiapas y el presente código.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 12.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 Para el ingreso y permanencia en el cargo, las personas aspirantes y servidoras públicas del Poder Judicial deberán someterse y aprobar los exámenes respectivos según sea el caso que determine el Consejo de la Judicatura. Las personas servidoras públicas del Poder Judicial se sujetarán a un programa de evaluación permanente establecido por el Consejo de la Judicatura, para que de forma aleatoria se verifique el cumplimiento de los requisitos señalados con anterioridad.
 
@@ -1187,9 +1187,9 @@ IV. Las demás que le reconozcan las disposiciones sustantivas y adjetivas merca
 
 (EL 11 DE JULIO DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 260/2020, PROMOVIDA POR LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADA EN ESTE PÁRRAFO, LA CUAL ENTRO EN VIGENCIA EL DÍA 12 DE JULIO DE 2022, FECHA QUE FUE NOTIFICADA A ESTE PODER LEGISLATIVO).
 
-*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
-
 ###### Artículo 79.
+
+*Reforma publicada mediante P.O. número 303 de fecha 13 de septiembre de 2023.*
 
 Las atribuciones de los Juzgados de Primera Instancia Especializados en Justicia para Adolescentes, serán las previstas en la Ley Nacional del Sistema Integral de Justicia para Adolescentes y complementariamente la Ley de Derechos de Niñas, Niños y Adolescentes del Estado de Chiapas, así como la demás normatividad aplicable.
 
@@ -1521,9 +1521,9 @@ La coordinación, asesoría y capacitación de los Juzgados Municipales, estará
 
 #### CAPÍTULO I · DE LA ADMINISTRACIÓN GENERAL DE LOS JUZGADOS DE CONTROL Y TRIBUNALES DE ENJUICIAMIENTO
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 100.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La persona titular de la Administración General de los Juzgados de Control y Tribunales de Enjuiciamiento, tendrá las obligaciones y facultades siguientes:
 
@@ -1777,9 +1777,9 @@ IV. Las demás que les confiera el Consejo de la Judicatura.
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 106.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 Corresponde al Poder Judicial, a través del Centro Estatal de Justicia Alternativa, aplicar los mecanismos alternativos de solución de controversias en términos de la ley de la materia.
 
@@ -1787,27 +1787,27 @@ Corresponde al Poder Judicial, a través del Centro Estatal de Justicia Alternat
 
 La organización y funcionamiento del Centro Estatal de Justicia Alternativa, en adelante el Centro Estatal, se regulará por lo que disponga el presente Título, la ley correspondiente y su reglamento.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 108.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 La justicia alternativa comprende aquel procedimiento alterno al proceso jurisdiccional para solucionar conflictos de índole civil, familiar, mercantil, penal y en justicia penal para adolescentes, al que pueden recurrir voluntariamente las partes involucradas, para buscar una solución acordada que ponga fin a su controversia, a través de los diversos mecanismos previstos en la ley de la materia y demás normativa aplicable.
 
-(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
-
 ###### Artículo 109.
 
-Se deroga.
-
 (SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
+
+Se deroga.
 
 ###### Artículo 110.
 
+(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
+
 Se deroga.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 111.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 De conformidad con la ley de la materia, los mecanismos alternativos de solución de controversias son, de manera enunciativa pero no limitativa, los siguientes:
 
@@ -1825,35 +1825,35 @@ Tratándose de asuntos en la materia de justicia para adolescentes únicamente s
 
 #### CAPÍTULO II · DE SU NATURALEZA Y OBJETO
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 112.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 El Centro Estatal de Justicia Alternativa es un órgano del Tribunal Superior de Justicia, que gozará de independencia técnica, de gestión y operativa, siendo el centro público facultado para la aplicación de los mecanismos alternativos de solución de controversias, de conformidad con lo dispuesto en la ley de la materia y demás normativa aplicable.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 113.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 El Centro Estatal atenderá, informará y orientará gratuitamente en los casos en que las personas interesadas lo soliciten y en los que les remitan las personas juzgadoras, así como otras instituciones públicas o privadas, en términos del presente Título y la normativa aplicable.
 
-(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
-
 ###### Artículo 114.
+
+(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
 
 Se deroga.
 
 #### CAPÍTULO III · DE SU ESTRUCTURA, ORGANIZACIÓN Y FUNCIONAMIENTO
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 115.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 El Centro Estatal residirá en la ciudad de Tuxtla Gutiérrez y tendrá jurisdicción en todo el territorio del Estado de Chiapas.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 116.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 El Centro Estatal está a cargo de la Dirección General, la cual se integra por:
 
@@ -1867,31 +1867,31 @@ IV. Las personas especializadas de carácter técnico.
 
 V. Los demás órganos que se requieran para el cumplimiento de sus fines y permita el presupuesto.
 
-(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
-
 ###### Artículo 117.
 
-Se deroga.
+(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
+Se deroga.
 
 ###### Artículo 118.
 
-La designación de las personas facilitadoras públicas que integren el Centro Estatal se realizará de entre aquellas que aprueben satisfactoriamente el curso de formación y que cumplan con los requisitos previstos en la ley de la materia y demás normativa aplicable.
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
-(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
+La designación de las personas facilitadoras públicas que integren el Centro Estatal se realizará de entre aquellas que aprueben satisfactoriamente el curso de formación y que cumplan con los requisitos previstos en la ley de la materia y demás normativa aplicable.
 
 ###### Artículo 119.
 
-Se deroga.
+(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
+Se deroga.
 
 #### CAPÍTULO IV · DE LA PERSONA TITULAR DEL CENTRO ESTATAL
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 ###### Artículo 120.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 El Centro Estatal estará a cargo de una persona que será su titular y será denominada Directora o Director General, esta será designada por la persona titular del Tribunal Superior de Justicia.
 
@@ -1913,15 +1913,15 @@ VII. Gozar de buena reputación.
 
 VIII. No ser declarada como persona deudora alimentaria morosa ni estar inscrita en el Registro Nacional de Obligaciones Alimentarias.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 121.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 La persona titular del Centro Estatal durará en su cargo cinco años, pudiendo ser ratificada para un periodo igual; dejará de ejercer sus funciones, por remoción, suspensión o renuncia, en los términos previstos en este código y los ordenamientos aplicables.
 
-(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
-
 ###### Artículo 122.
+
+(SE DEROGA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025)
 
 Se deroga.
 
@@ -1943,15 +1943,15 @@ VI. Someter a la consideración del Consejo de la Judicatura, información falsa
 
 VII. Ausentarse de sus labores por más de tres días sin aviso al Consejo de la Judicatura o sin mediar causa de fuerza mayor o motivo justificado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 124.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 Las ausencias de la persona titular de la Dirección General del Centro Estatal, que no excedan de tres meses, serán cubiertas por la persona Directora Regional que designe la persona titular del Tribunal Superior de Justicia, si éstas excedieren de ese tiempo, nombrará a una persona Directora General interina, o hará una nueva designación, cuando la ausencia sea definitiva.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 125.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 La persona titular del Centro Estatal, tendrá las siguientes funciones y atribuciones:
 
@@ -1999,27 +1999,27 @@ XXI. Evaluar y supervisar el desempeño del Centro Estatal de Justicia Alternati
 
 XXII. Las demás atribuciones y deberes establecidos en demás ordenamientos aplicables.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 #### CAPÍTULO V · DE LAS DIRECCIONES REGIONALES DEL CENTRO ESTATAL
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 ###### Artículo 126.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
+
 Las Direcciones Regionales dependen del Centro Estatal, su estructura y funcionamiento serán determinadas por la ley de la materia y demás normativa aplicable, las cuales funcionarán en el ámbito territorial que establezca su acuerdo de creación.
 
 (EL 11 DE JULIO DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 260/2020, PROMOVIDA POR LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADAS EN ESTE ARTÍCULO, LA CUAL ENTRO EN VIGENCIA EL DÍA 12 DE JULIO DE 2022, FECHA QUE FUE NOTIFICADA A ESTE PODER LEGISLATIVO).
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 127.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 Para ser titular de las Direcciones Regionales del Centro Estatal, se deberán reunir los mismos requisitos que para ser titular de la Dirección General, lo mismo se observará en cuanto a su designación y temporalidad en el cargo.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
-
 ###### Artículo 128.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 014 DE FECHA 27 DE ENERO DE 2025*
 
 Las Direcciones Regionales del Centro Estatal de Justicia Alternativa, dentro del ámbito territorial de su competencia, tendrá las siguientes funciones:
 
@@ -2303,9 +2303,9 @@ Las decisiones del Pleno del Consejo de la Judicatura serán definitivas e inata
 
 El Consejo de la Judicatura contará con un Presidente, que será quien ocupe la Presidencia del Tribunal Superior de Justicia del Estado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 140.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La persona titular de la Presidencia del Consejo de la Judicatura, tiene las atribuciones siguientes:
 
@@ -2463,9 +2463,9 @@ Los acuerdos emitidos por las comisiones, deberán ser presentadas al Pleno del 
 
 #### CAPÍTULO I · DE SU INTEGRACIÓN
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 152.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 El Consejo de la Judicatura, para el debido ejercicio de sus atribuciones, tendrá los órganos administrativos siguientes:
 
@@ -2631,9 +2631,9 @@ XXXIX. Se Deroga.
 
 XL. Las demás que le confiera el Consejo de la Judicatura, este Código y la normatividad aplicable al Poder Judicial.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 154.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La Oficialía Mayor para el cumplimiento de sus atribuciones estará integrada por los órganos administrativos siguientes:
 
@@ -2735,9 +2735,9 @@ Lo anterior será sin perjuicio de que se tomen las providencias necesarias por 
 
 #### CAPÍTULO III · DE LA CONTRALORÍA INTERNA
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 162.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La Contraloría Interna del Consejo de la Judicatura, en el ámbito de su competencia, le corresponde el ejercicio de las siguientes atribuciones:
 
@@ -2763,9 +2763,9 @@ IX. Las demás que le confiera este Código y el Reglamento Interior del
 
 Consejo de la Judicatura.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 ###### Artículo 163.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La Contraloría Interna para el cumplimiento de sus atribuciones, estará integrada por:
 
@@ -2855,19 +2855,19 @@ XIX. Las demás que le confiera este Código, el Consejo de la Judicatura y las 
 
 Para su funcionamiento, la Dirección de los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena, y Juzgados Municipales contará con el personal que determine el Consejo de la Judicatura de acuerdo al presupuesto autorizado.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 #### CAPÍTULO VI · DIRECCIÓN DE TRANSPARENCIA Y PROTECCIÓN DE DATOS PERSONALES
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 ###### Artículo 166.
 
-La Dirección de Transparencia y Protección de Datos Personales tendrá la facultad de coordinar y vincular las acciones en materia de transparencia, acceso a la información pública y protección de datos personales y administrar el Portal de Transparencia del Poder Judicial del Estado; así como de recabar y coordinar su publicación, a través de la Plataforma Nacional y su Portal de Transparencia, las obligaciones de transparencia y protección de datos personales a que se refiere la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Chiapas, siendo el vínculo entre los solicitantes y el Poder Judicial del Estado.
-
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
+La Dirección de Transparencia y Protección de Datos Personales tendrá la facultad de coordinar y vincular las acciones en materia de transparencia, acceso a la información pública y protección de datos personales y administrar el Portal de Transparencia del Poder Judicial del Estado; así como de recabar y coordinar su publicación, a través de la Plataforma Nacional y su Portal de Transparencia, las obligaciones de transparencia y protección de datos personales a que se refiere la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Chiapas, siendo el vínculo entre los solicitantes y el Poder Judicial del Estado.
+
 ###### Artículo 167.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 La Dirección de Transparencia y Protección de Datos Personales, tendrá las siguientes atribuciones:
 
@@ -3461,9 +3461,9 @@ Las guardias deberán ser cubiertas preferentemente por el personal que no tenga
 
 (SE DEROGA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026) Párrafo tercero. Se deroga.
 
-*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
-
 #### CAPÍTULO II · DE LAS FALTAS
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 119 DE FECHA 28 DE JULIO DE 2026*
 
 ###### Artículo 217.
 
@@ -3833,9 +3833,9 @@ La destitución o remoción tendrá por efecto la separación del cargo del serv
 
 (EL 11 DE JULIO DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 260/2020, PROMOVIDA POR LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS, DECLARÓ LA INVALIDEZ DEL ARTÍCULO TACHADO, LA CUAL ENTRO EN VIGENCIA EL DÍA 12 DE JULIO DE 2022, FECHA QUE FUE NOTIFICADA A ESTE PODER LEGISLATIVO).
 
-(Se deroga mediante P.O. número 303 de fecha 13 de septiembre de 2023.)
-
 ###### Artículo 247.
+
+(Se deroga mediante P.O. número 303 de fecha 13 de septiembre de 2023.)
 
 Se deroga.
 

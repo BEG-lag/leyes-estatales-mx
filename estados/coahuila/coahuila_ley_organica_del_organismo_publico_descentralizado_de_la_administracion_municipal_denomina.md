@@ -44,9 +44,9 @@ V. A los beneficiarios, tanto de los trabajadores como de los jubilados y pensio
 
 No serán sujetos a los beneficios que se establecen en esta Ley, aquellas personas que perciban emolumentos mediante recibo de honorarios, por contrato de obra, mediante interinatos o a quienes el Municipio pague cuotas a otra Institución diversa de la Dirección de Pensiones y Otros Beneficios Sociales para los Trabajadores al Servicio del Municipio de Saltillo.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Para los efectos de esta ley se entenderá por:
 
@@ -120,9 +120,9 @@ IV. Con los subsidios y aportaciones periódicas o eventuales hechas a su favor,
 
 V. Con todos los demás bienes que adquiera por cualquier medio legal.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 6 BIS.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 El patrimonio inmobiliario del Organismo, será de dos tipos:
 
@@ -132,9 +132,9 @@ I. El patrimonio inmobiliario de uso institucional que el Organismo destine para
 
 II. El patrimonio inmobiliario general que el Organismo adquiera con fines de reserva e inversión, el cual en ningún momento podrá exceder del 10% del monto total del patrimonio del organismo.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 6 TER.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Respecto del patrimonio inmobiliario del Organismo, quedará prohibido lo siguiente:
 
@@ -146,9 +146,9 @@ II. Adquirir, enajenar o conceder el uso o disfrute de los bienes inmuebles a lo
 
 III. Arrendar los inmuebles propiedad del Organismo, a un precio inferior al 10% del valor en el mercado.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 6 QUATER.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Toda adquisición de bienes inmuebles se sujetará a las siguientes disposiciones:
 
@@ -164,9 +164,9 @@ Las aportaciones establecidas en la fracción I del artículo anterior, deberán
 
 Las valuaciones actuariales deberán realizarse al menos una vez cada 4 años.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los bienes, derechos y fondos pertenecientes al patrimonio del Organismo, estarán afectos a la prestación de los servicios sociales previstos en esta ley y al incremento de su patrimonio para cumplir su objeto, quedando estrictamente prohibido a cualquier autoridad disponer de este con fines diversos.
 
@@ -174,9 +174,9 @@ Los bienes, derechos y fondos pertenecientes al patrimonio del Organismo, estar�
 
 Los trabajadores no adquirirán derecho alguno, ni individual ni colectivo, sobre el patrimonio del Organismo, sino exclusivamente el de gozar de los beneficios establecidos en este Ordenamiento.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Queda prohibido al Consejo y a sus integrantes, otorgar fianza o avales que graven el patrimonio del Organismo.
 
@@ -188,9 +188,9 @@ Todo acto, contrato o documento que implique obligación o derecho inmediato, o 
 
 El Patrimonio del Organismo, será administrado por una Institución Bancaria, con quien los miembros del Consejo habrán de celebrar un contrato de Fideicomiso en cuyo clausulado será obligación consignar que la Institución Fiduciaria, únicamente cubrirá las cantidades que por concepto de beneficios se establecen en este Ordenamiento, mediante la orden de pago que en lo relativo formulen el Presidente y Tesorero del Consejo. En la orden de pago será obligación de los integrantes del Consejo, remitir copia certificada del acta de la Sesión correspondiente en la que se hubiese concedido el beneficio de que se trate.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Son deberes del Patrón:
 
@@ -206,9 +206,9 @@ V. Cubrir, conforme a la ley de Ingresos del Municipio de Saltillo, Coahuila de 
 
 VI. Las demás que se deriven de la ley y de la normatividad aplicable.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Cuando el Patrón omita inscribir o no hubiere realizado ninguna aportación en los términos del artículo 6 fracción I de esta ley, deberá enterar las aportaciones en los términos previstos en esta ley.
 
@@ -302,9 +302,9 @@ Las sesiones de Consejo serán válidas cuando el quórum se integre con la mita
 
 Las votaciones para los acuerdos del Consejo, se tomarán por mayoría de votos de los miembros presentes. En caso de empate, el Presidente tendrá voto de calidad.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Las actas de las sesiones del Consejo se conservarán en un archivo especialmente destinado para tal objeto, el cual estará bajo la custodia y conservación del Director del Organismo.
 
@@ -426,15 +426,15 @@ C A P Í T U L O Q U I N T O
 
 RELACIONES DE TRABAJO
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Las relaciones jurídicas de trabajo entre el Organismo y su personal, se regirán por lo dispuesto en el Código Municipal para el Estado de Coahuila de Zaragoza, y en todo lo no previsto por éste en su Reglamento Interior.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Por la naturaleza de las funciones del Organismo, son trabajadores de confianza todas las personas que presten sus servicios a éste, en virtud de nombramiento expedido o por figurar en la nómina de pago de sueldos del mismo.
 
@@ -450,9 +450,9 @@ Los bienes que integren el patrimonio del Organismo, así como los actos y contr
 
 No se aplicarán las exenciones a que se refiere el artículo anterior, en los supuestos consignados en la Fracción IV inciso c) del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El Organismo se considera de acreditada solvencia para todos los efectos legales y no estará obligado a otorgar o constituir fianzas de depósito.
 
@@ -512,9 +512,9 @@ XI. SERVICIO MEDICO GRATUITO, proporcionado a través de la Institución con qui
 
 Los anteriores beneficios serán concedidos en relación a los fondos que se dispongan, siendo invariablemente prioritario el pago de las pensiones y jubilaciones.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El derecho a la jubilación y a la pensión es imprescriptible. Las pensiones caídas, las indemnizaciones globales y cualquier prestación de dinero a cargo del Organismo que no se reclamen, prescribirán, a favor de la misma en dos años siguientes a la fecha en que fueran exigibles.
 
@@ -528,15 +528,15 @@ Todas las pensiones y jubilaciones se actualizarán anualmente en el mes de febr
 
 La obligación de cubrir jubilaciones y pensiones concluye con el fallecimiento del jubilado o pensionado, salvo el caso de la pensión por viudez, orfandad y ascendientes de conformidad con lo señalado en la presente ley.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTICULO 37 BIS.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Las pensiones que otorga esta ley no podrán ser objeto de descuento, compensación o embargo, excepto para cubrir adeudos con el Organismo y cubrir obligaciones alimenticias decretadas por la autoridad judicial competente.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTICULO 37 TER.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Los pensionados, tendrán derecho al pago de un aguinaldo anual, equivalente a 34.5 días del sueldo regulador. En el caso de que el pensionado o sus beneficiarios, reciban una pensión menor a 1.5 salarios mínimos tendrán derecho al pago de un aguinaldo anual equivalente a 43 días de sueldo regulador.
 
@@ -546,23 +546,23 @@ C A P Í T U L O O C T A V O
 
 DE LAS JUBILACIONES
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El derecho a la jubilación se adquiere por años cotizados al Organismo y edad cumplida.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 La jubilación, se concederá al trabajador que cumpla cuando menos 30 años cotizados y un mínimo de 65 años de edad.
 
 El monto de la pensión en este caso será del 100% del sueldo regulador.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 La jubilación se concederá al trabajador que haya cumplido cuando menos 65 años de edad y un mínimo de 15 años cotizados y será equivalente al porcentaje del sueldo regulador que se indica en la siguiente tabla:
 
@@ -584,9 +584,9 @@ Años cotizados | Sueldo regulador | Años cotizados | Sueldo regulador
 
 22 | 76% | 30 en adelante | 100%
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El trabajador que cuente con 30 años o más de cotización y la edad requerida por esta Ley, y siga en activo será acreedor a un estímulo consistente en el 10% del sueldo base de cotización, en su primer año y adicionalmente, por cada año subsecuente 2% de dicho sueldo.
 
@@ -596,9 +596,9 @@ Estos estímulos no forman parte del sueldo regulador definido en la fracción I
 
 (DEROGADO, P.O. 12 DE JULIO DE 2019)
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Se requiere un mínimo de 15 años cotizados y cuando menos 60 años de edad para poder acceder a una jubilación anticipada. Esta jubilación se reducirá un 5% con respecto al porcentaje que le hubiere correspondido en la jubilación por cada año que le falte para cumplir 65 años.
 
@@ -606,9 +606,9 @@ C A P Í T U L O N O V E N O
 
 PENSIÓN POR INCAPACIDAD POR CAUSAS AJENAS AL SERVICIO
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El trabajador al que se le declare una incapacidad total permanente por causas ajenas al trabajo, tiene derecho a recibir una pensión siempre y cuando cumpla con los requisitos establecidos en esta ley.
 
@@ -616,9 +616,9 @@ El trabajador al que se le declare una incapacidad total permanente por causas a
 
 No habrá derecho a la pensión cuando la persona incapacitada pueda desempeñar algún puesto o trabajo diferente al que venía ejecutando, pues en este caso se le reinstalará en proporción a sus aptitudes.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El otorgamiento de la pensión por incapacidad total permanente por causas ajenas al servicio queda sujeto al cumplimiento de los siguientes requisitos:
 
@@ -630,9 +630,9 @@ III. Cumplir con los requisitos administrativos necesarios para tramitar la pens
 
 En caso de desacuerdo con el dictamen médico se procederá de acuerdo al artículo 57 último párrafo de esta ley.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El monto de la pensión por incapacidad por causas ajenas al servicio, será con base en el sueldo regulador y se adecuará al porcentaje establecido en la siguiente tabla:
 
@@ -668,9 +668,9 @@ El monto de la pensión por incapacidad por causas ajenas al servicio se increme
 
 (DEROGADO, P.O. 12 DE JULIO DE 2019)
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 La pensión por incapacidad total permanente por causas ajenas al servicio será revocada cuando, el pensionado recupere su capacidad de servicio, en virtud de los tratamientos médicos o avances científicos. En tal caso es facultad del Patrón recontratarlo como empleado.
 
@@ -682,9 +682,9 @@ I. Cuando el estado de incapacidad sea consecuencia de un acto intencional del t
 
 II. Cuando el estado de invalidez sea anterior a la fecha de alta del trabajador en servicio.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Será facultad del Organismo constatar periódicamente la incapacidad del pensionado.
 
@@ -694,9 +694,9 @@ C A P Í T U L O D É C I M O
 
 PENSIÓN POR INCAPACIDAD O MUERTE POR RIESGOS DE TRABAJO
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los riesgos de trabajo son los accidentes y enfermedades a que se encuentran expuestos los trabajadores en el ejercicio de sus funciones.
 
@@ -712,9 +712,9 @@ Accidente de trabajo: es toda lesión orgánica o perturbación funcional, inmed
 
 Enfermedad de trabajo: es todo estado patológico derivado de la acción continuada de una causa que tenga su origen o motivo en el trabajo, o en el medio en que el trabajador se vea obligado a prestar sus servicios.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Incapacidad total permanente es la pérdida de facultades o aptitudes de un trabajador que lo imposibilita para desempeñar sus actividades por el resto de su vida.
 
@@ -742,9 +742,9 @@ IV. Los que sean resultado de un intento de suicidio o efecto de una riña en qu
 
 V. Cuando la incapacidad tenga su origen en actividades ajenas a las encomendadas al trabajador por la entidad de su adscripción.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 57.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El otorgamiento de la pensión por riesgo o enfermedad de trabajo queda sujeta al cumplimiento de los siguientes requisitos:
 
@@ -756,21 +756,21 @@ III. Cumplir con los requisitos administrativos necesarios para la pensión, los
 
 En el caso de que el trabajador esté inconforme con la calificación del perito médico o especialista, podrá en un plazo máximo de 15 días hábiles presentar escrito de inconformidad ante el Organismo, el cual dará vista a la Dirección de Salud Pública Municipal, quien designará a un médico tercero especialista en la materia, para que efectúe una revisión médica y emita el dictamen correspondiente, el cual será inapelable.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Al ser declarada una incapacidad permanente parcial, se aplicará el procedimiento establecido en la Ley Federal del Trabajo, en el Código Municipal para el Estado de Coahuila de Zaragoza y sus leyes supletorias.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Cuando el trabajador se incapacite de forma total permanente o fallezca como consecuencia de un riesgo de trabajo, él o sus beneficiarios gozarán de una pensión equivalente al 100% del sueldo regulador.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
 
 El importe de la pensión descrita en el artículo anterior se distribuirá entre los dependientes económicos del trabajador de la siguiente manera:
 
@@ -818,9 +818,9 @@ II. Cuando los hijos cumplan 18 años, contraigan matrimonio, celebren pacto civ
 
 III. Por fallecimiento.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Si otorgada una pensión aparecen otros dependientes económicos con derecho a la misma, se les hará extensiva, de acuerdo con el porcentaje que les corresponda y percibirán su parte a partir de la fecha en que sea autorizada la solicitud por el Organismo, sin que pueda reclamar el pago de las cantidades cobradas por los primeros beneficiarios.
 
@@ -828,9 +828,9 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuges
 
 Cuando un solicitante, ostentándose como cónyuge supérstite o compañero (a) civil del trabajador o pensionado reclame un beneficio que se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio o pacto civil de solidaridad que sirvió de base para el otorgamiento de la pensión. Si el segundo solicitante reúne los requisitos que esta ley establece, se le concederá la pensión, la cual percibirá a partir de la fecha en que sea autorizada la solicitud por el Organismo, sin que tenga derecho a reclamar las cantidades cobradas por el primer beneficiario.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 63.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Si el hijo pensionado llegare a los dieciocho años y no pudiere mantenerse por su propio trabajo, debido a una enfermedad duradera, defecto físico o enfermedad psíquica que lo imposibilite para laborar en forma total, el pago de la pensión por orfandad se prorrogará por el tiempo que subsista su incapacidad. En tal caso el hijo pensionado estará obligado a someterse a los reconocimientos y tratamientos que les prescriba la Institución que otorgue los servicios médicos y a las investigaciones que en cualquier tiempo ordene el Organismo para los efectos de determinar su estado de invalidez, haciéndose acreedor, en caso contrario, a la suspensión de la pensión.
 
@@ -852,9 +852,9 @@ C A P Í T U L O D É C I M O P R I M E R O
 
 PENSIÓN POR MUERTE DEL TRABAJADOR, JUBILADO O PENSIONADO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
 
 Cuando ocurra la muerte del trabajador por causas ajenas al servicio, y siempre que hubiere cotizado un mínimo de 10 años al fondo de Pensiones. Así como cuando se presente la muerte de un jubilado o pensionado, se dará origen a las siguientes prestaciones:
 
@@ -902,15 +902,15 @@ Estas pensiones aumentarán anualmente en el mes de febrero en la misma proporci
 
 (DEROGADO, P.O. 12 DE JULIO DE 2019)
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los familiares beneficiarios del jubilado o pensionado fallecido en el orden del artículo 60 de esta ley, tienen derecho a una pensión equivalente al 75% del importe de la pensión que venía disfrutando el pensionista. En los términos del capítulo décimo primero de esta ley.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 71.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Si otorgada una pensión aparecen otros familiares con derecho de la misma se les hará extensiva, pero percibirán su parte a partir de la fecha en que sea autorizado el beneficio por el Organismo, sin que puedan reclamar el pago de las cantidades cobradas por los primeros beneficiarios.
 
@@ -918,17 +918,17 @@ En caso de que dos o más interesados reclamen derecho a pensión como cónyuges
 
 Cuando un solicitante, ostentándose como cónyuge supérstite o compañero (a) civil del trabajador o pensionista reclame beneficio que ya se haya concedido a otra persona por el mismo concepto, sólo se revocará el anteriormente otorgado, si existe sentencia ejecutoriada en la que se declare la nulidad del matrimonio o pacto civil de solidaridad que sirvió de base para la concesión de la pensión. Si el segundo solicitante reúne los requisitos que esta ley establece, se le concederá pensión, la cual percibirá a partir de la fecha en que sea autorizada la solicitud por el Organismo, sin que tenga derecho a reclamar las cantidades cobradas por el primer beneficiario.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Si el hijo pensionado llegare a los dieciocho años y no pudiere mantenerse por su propio trabajo debido a una enfermedad duradera, defectos físicos o enfermedad psíquica, el pago de la pensión por orfandad se prorrogará por el tiempo que subsista su incapacidad siempre y cuando ésta sea total y permanente. En tal caso el hijo pensionado estará obligado a someterse a los reconocimientos y tratamientos que el Organismo le prescriba y proporcione, y a las investigaciones que en cualquier tiempo ésta ordene para los efectos de determinar su estado de invalidez, haciéndose acreedor, en caso contrario, a la suspensión de la pensión.
 
 Así mismo, continuarán disfrutando de la pensión los hijos solteros hasta los veinticinco años de edad, previa comprobación de que están realizando estudios, acordes a su edad, en cualquier rama del conocimiento en planteles con reconocimiento de validez oficial de estudios del sistema educativo con nacional.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 73.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los derechos a percibir pensión por los familiares beneficiarios del trabajador o pensionista se pierden por alguna de las causas establecidas en el artículo 64 de esta ley.
 
@@ -936,17 +936,17 @@ Los derechos a percibir pensión por los familiares beneficiarios del trabajador
 
 (DEROGADO, P.O. 12 DE JULIO DE 2019)
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El derecho al goce de la pensión de viudez comenzará el día siguiente del fallecimiento del trabajador, jubilado o pensionado, y cesará con la muerte del beneficiario, o cuando el cónyuge supérstite o compañero (a) civil o concubina (rio) contrajeren matrimonio o entraren en concubinato.
 
 Para tal efecto, el Organismo podrá ordenar en cualquier momento la verificación de la situación civil de la persona pensionada, para efectos de dar cumplimiento al párrafo anterior.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El disfrute de una pensión por viudez es compatible con la jubilación o pensión por invalidez por derechos propios.
 
@@ -956,21 +956,21 @@ No es compatible el disfrute de dos o más pensiones en un solo beneficiario. En
 
 La percepción de una pensión por orfandad, es compatible con el disfrute de otra pensión igual proveniente de los derechos derivados del otro progenitor.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Los trabajadores, jubilados o pensionados, podrán designar beneficiarios ante el Organismo, según lo descrito en el artículo 60 de esta ley, mismos que pueden ser sustituidos en cualquier tiempo, debiendo atenderse a los nombrados en las últimas fechas.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 79.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Es nula toda enajenación, cesión o gravamen de las pensiones que esta ley establece. Las devengadas o futuras serán inembargables y sólo podrán ser afectadas para hacer efectiva la obligación de ministrar alimentos por mandato judicial o para el pago de adeudos al Organismo, con motivo de la aplicación de esta ley.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 A los trabajadores que tengan derecho, tanto a jubilación, como a pensión, se les otorgará solamente una de ellas a elección del interesado.
 
@@ -978,9 +978,9 @@ C A P Í T U L O D É C I M O S E G U N D O
 
 SEGURO DE DEFUNCIÓN
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 81.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Cuando fallece un trabajador, teniendo más de un año y menos de 10 años cotizados tendrá derecho al seguro de defunción equivalente a 20 meses del sueldo regulador, el cual será entregado a sus beneficiarios acreditados ante el Organismo y a falta de designación a sus herederos legítimos.
 
@@ -988,9 +988,9 @@ Cuando fallece un trabajador, teniendo más de un año y menos de 10 años cotiz
 
 (DEROGADO, P.O. 12 DE JULIO DE 2019)
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 83.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 En los periodos de licencia sin goce de sueldo el Organismo se libera de la responsabilidad de pagar el seguro de defunción en caso de ocurrir el fallecimiento en este periodo.
 
@@ -998,9 +998,9 @@ C A P Í T U L O D É C I M O T E R C E R O
 
 GASTOS DE FUNERAL
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 84.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Cuando fallezca un jubilado o pensionado, los beneficiarios acreditados ante el Organismo podrán recibir el importe equivalente a 15 unidades de medida de actualización para gastos de funeral.
 
@@ -1026,9 +1026,9 @@ En caso de que el trabajador fallezca sin tener derecho a una pensión, los bene
 
 *DEROGADO, P.O. 12 DE JULIO DE 2019*
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El Organismo reconocerá las quincenas cotizadas que establece el artículo 85 fracción II, pero únicamente será procedente si el periodo de separación no es mayor a 4 años de su última cotización. Será requisito indispensable cotizar 1 año a partir del reingreso al sistema pensionario para que se actualice el supuesto señalado.
 
@@ -1040,9 +1040,9 @@ C A P Í T U L O D É C I M O Q U I N T O
 
 PRÉSTAMOS QUIROGRAFARIOS
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 Por préstamo quirografario se entiende el crédito concedido por el Organismo a favor de un trabajador, pensionado o jubilado.
 
@@ -1050,9 +1050,9 @@ Todo préstamo requiere la suscripción de un documento a favor del Organismo en
 
 Este requisito no se exigirá a los pensionados y jubilados, ni tampoco cuando el monto de las aportaciones acumuladas por el solicitante sea superior al importe del préstamo y el beneficiario autorice al Organismo el descuento de los mismos sobre sus aportaciones en caso de incumplimiento.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 De conformidad con las posibilidades económicas del Organismo, todo trabajador, pensionado o jubilado, tendrá derecho a que se le otorgue un crédito quirografario de acuerdo a la tabla siguiente:
 
@@ -1066,9 +1066,9 @@ De | A |
 
 8 años | en adelante | 10
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
 
 Será facultad del Consejo determinar los intereses de los préstamos quirografarios a corto plazo, ajustándolos cuando las condiciones financieras del mercado así lo ameriten, estos intereses no podrán ser inferiores a la tasa de inflación más 3 puntos porcentuales de los últimos 12 meses.
 
@@ -1078,15 +1078,15 @@ Para todo lo anterior debe considerarse la necesidad de sustentabilidad del fond
 
 La existencia de ésta prestación dependerá de la liquidez en la reserva para el pago de las pensiones y el grado de riesgo que representara para el fondo.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El trabajador, para tener derecho a gozar del beneficio previsto en este capítulo, deberá tener por lo menos 6 meses cotizados, posterior de haber ingresado a trabajar al servicio del patrón.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 91.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El abono para este tipo de préstamos se hará quincenalmente, a partir de la quincena posterior a la recepción del préstamo, y los plazos máximos para su pago serán como se indica en la tabla siguiente:
 
@@ -1110,9 +1110,9 @@ El monto de las deducciones por este concepto no podrá ser superior a lo que es
 
 El plazo para la liquidación de los préstamos quirografarios, a personal no sindicalizado, en ningún momento podrá exceder del término de la administración municipal.
 
-*REFORMADO PRMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO PRMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
 
 En caso de fallecer el trabajador, pensionado o jubilado, y tenga adeudos al Fondo de Pensiones, se descontará la cantidad adeudada de los montos que habrán de recibir los beneficiarios.
 
@@ -1152,9 +1152,9 @@ El pensionado y/o jubilado tendrá derecho a ser considerado dentro del programa
 
 La ayuda escolar consistirá en el pago del importe de 20 unidades de medida de actualización cantidad que será pagada al pensionista dentro del periodo comprendido del 15 de agosto al 15 de septiembre de cada año.
 
-*REFORMADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 98.
+
+*REFORMADO, P.O. 12 DE JULIO DE 2019*
 
 El importe de la ayuda escolar se actualizará anualmente conforme al Índice Nacional de Precios al Consumidor.
 
@@ -1168,9 +1168,9 @@ C A P Í T U L O D É C I M O S É P T I M O
 
 DE LAS INVERSIONES
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 100.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Las reservas del Organismo para financiar el régimen de seguridad social, se constituirán con las cantidades que resulten de las diferencias entre los ingresos y los egresos de acuerdo a las transferencias acordadas por el Consejo.
 
@@ -1190,9 +1190,9 @@ VI. La inversión de las reservas del Organismo se realizarán conforme a lo dis
 
 Los órganos de control interno vigilarán las inversiones del Organismo, haciendo del conocimiento del Consejo las acciones correctivas y preventivas que, en su caso correspondan.
 
-*ADICIONADO, P.O. 12 DE JULIO DE 2019*
-
 ###### ARTÍCULO 101.
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2019*
 
 Las inversiones financieras deben realizarse en instrumentos de mercado de deuda pública, por medio de un portafolio de inversión practicada por entidades financieras autorizadas por la Comisión Nacional Bancaria y de Valores, conforme a las disposiciones legales aplicables.
 

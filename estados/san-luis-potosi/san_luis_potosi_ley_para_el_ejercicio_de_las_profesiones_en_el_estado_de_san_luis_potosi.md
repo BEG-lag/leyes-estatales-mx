@@ -193,9 +193,9 @@ En términos de esta Ley se entiende por ejercicio profesional todo acto tendien
 
 No se entenderá por ejercicio profesional, el proveniente de cualquier acto espontáneo o emergente que se realice en caso de extraordinaria necesidad o gravedad, con el fin de brindar auxilio impostergable a la salud e integridad física de las personas.
 
-*REFORMADO, P.O. 13 FEBRERO DE 2016*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 13 FEBRERO DE 2016*
 
 Los profesionistas comprendidos en esta Ley, sea cual sea su actividad, quedan obligados a ejercerla bajo los más estrictos principios de la ética y de la probidad profesional; deberán guardar en todo caso, estricta reserva sobre los asuntos o hechos que les sean confiados por sus clientes. El secreto profesional es inviolable.
 
@@ -393,9 +393,9 @@ IV. Solicitar ante la Dirección General de Profesiones de la Secretaría de Edu
 
 Para determinar la imposición de las sanciones señaladas en el artículo anterior, se considerará la gravedad de la infracción, las circunstancias en que fue cometida, si se trata de reincidencia, los daños y perjuicios que se hubieren producido o puedan producirse a la sociedad.
 
-*REFORMADO, P.O. 13 SEPTIEMBRE DE 2021*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 13 SEPTIEMBRE DE 2021*
 
 A quienes den lugar a que se actualice un ilícito sancionado por la legislación penal en materia de ejercicio profesional, la Dirección Estatal de Profesiones impondrá una multa hasta por el equivalente a quinientas veces el valor de la unidad de medida y actualización vigente. Dicho ilícito se tendrá por acreditado una vez que la resolución judicial respectiva cause ejecutoria, misma que se hará del conocimiento de la mencionada Dirección por parte de la autoridad judicial que conozca del asunto. La multa a que se refiere este artículo se impondrá sin perjuicio de las sanciones que correspondan según lo dispuesto en el Título Noveno de la Parte Especial del Código Penal del Estado.
 

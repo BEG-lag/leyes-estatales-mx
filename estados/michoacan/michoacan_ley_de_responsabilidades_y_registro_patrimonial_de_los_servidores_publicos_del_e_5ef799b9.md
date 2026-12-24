@@ -289,9 +289,9 @@ Las autoridades están obligadas a expedir dichas copias certificadas sin demora
 
 Por su parte, la Comisión Jurisdiccional solicitará copias certificadas de las constancias que estime necesarias para el procedimiento.
 
-*REFORMADO, P.O. 14 DE FEBRERO DE 2018*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 14 DE FEBRERO DE 2018*
 
 Regulación de los procedimientos.
 

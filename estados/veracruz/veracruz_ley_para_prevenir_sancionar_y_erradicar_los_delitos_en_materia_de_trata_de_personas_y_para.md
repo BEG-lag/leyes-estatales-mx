@@ -148,191 +148,191 @@ Para tales efectos, deberán valorarse la identidad y las condiciones personales
 
 #### CAPÍTULO II · De los Delitos en Materia de Trata de Personas
 
-*REFORMADO, G.O. 9 DE MAYO DE 2013*
-
 ###### Artículo 8.
+
+*REFORMADO, G.O. 9 DE MAYO DE 2013*
 
 Las referencias que en el presente ordenamiento se hagan a los delitos en materia de trata de personas, se deberán entender referidos a los delitos contemplados por el Capítulo II y los artículos 10 al 38 de la Ley General para Prevenir, Sancionar, y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
 
-*DEROGADO, G.O. 9 DE MAYO DE 2013*
-
 ###### Artículo 9.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 10.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 11.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 12.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 13.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 14.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 15.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 16.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 17.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 18.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 20.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 21.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 22.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 23.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 24.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 25.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 26.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 27.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 28.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 29.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 30.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 31.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 32.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 33.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
 
+Se deroga
+
 ###### Artículo 34.
+
+*DEROGADO, G.O. 9 DE MAYO DE 2013*
 
 Se deroga
 
 #### CAPÍTULO III · Reglas Comunes para los Delitos Previstos en esta Ley
 
-*DEROGADO, G.O. 9 DE MAYO DE 2013*
-
 ###### Artículo 35.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 36.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 37.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
+
+Se deroga
 
 ###### Artículo 38.
 
-Se deroga
-
 *DEROGADO, G.O. 9 DE MAYO DE 2013*
 
+Se deroga
+
 ###### Artículo 39.
+
+*DEROGADO, G.O. 9 DE MAYO DE 2013*
 
 Se deroga
 

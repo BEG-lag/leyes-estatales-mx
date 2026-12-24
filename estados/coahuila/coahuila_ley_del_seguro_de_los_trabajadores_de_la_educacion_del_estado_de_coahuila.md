@@ -36,9 +36,9 @@ III. La Organización Estatal del Sindicato de Trabajadores de la Educación de 
 
 IV. Las instituciones de Seguridad Social creadas y las que se creasen, para servicio de los trabajadores de la Educación Pública, perteneciente al Sindicato de Trabajadores de la Educación de la Sección 38.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 3.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Para los efectos de esta Ley, se entiende:
 
@@ -88,47 +88,47 @@ XX.- Por retención, a la deducción que por efectos de esta ley o que por manda
 
 XXI.- Por cédula testamentaria, al documento en el cual el Derechohabiente designa a sus beneficiarios, de las prestaciones que establece la presente Ley.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Todos los trabajadores al servicio de la educación, dependientes de las Instituciones y Organismos citados en el Artículo 2°, por el solo hecho de recibir el nombramiento correspondiente, se considerarán titulares de la póliza y tendrán derecho a gozar de los beneficios que esta Ley establece.
 
-*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Para los efectos anteriores, el Seguro de los Trabajadores de la Educación concederá a sus miembros una Póliza del Seguro de los Trabajadores, una de Fondo de Retiro y una de Fondo de Defunción, que se harán efectivas en caso de declaración especial de ausencia, de muerte, de invalidez o de incapacidad total y permanente, según corresponda.
 
-*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Se considerarán como acreedores de la Póliza correspondiente, los trabajadores que se jubilen o pensionen, de conformidad con lo dispuesto por los artículos 1 y 2 de esta Ley, y en caso de declaración especia de ausencia o muerte, las personas que dichos trabajadores hayan señalado como beneficiarios. Si el trabajador no designó beneficiario alguno, se procederá con apego a lo que señala el Código Civil del Estado.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 7.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Cada trabajador inmediatamente que cause efectos legales su ingreso a cualquiera de las entidades u organismos establecidos en esta Ley, entregará al Consejo de Administración una cédula testamentaria en la que señale el o los beneficiarios de sus Pólizas, en la inteligencia de que podrá cambiar su disposición cuando lo estime pertinente. Estas disposiciones testamentarias se ajustarán a lo estipulado en el Código Civil para el Estado de Coahuila de Zaragoza y en la Ley para la Familia de Coahuila de Zaragoza.
 
-*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. 13 DE DICIEMBRE DE 2019) (REFORMADO P.O. 8 DE ENERO DE 2016*
 
 No gozarán de los beneficios a que hace referencia esta Ley, ni tendrán derecho a reclamar sus aportaciones los trabajadores que se separen definitivamente del servicio, por causas distintas a la pensión o jubilación, a excepción de los trabajadores que cuenten con declaración especial de ausencia o la misma se encuentre en trámite.
 
-*REFORMADA SU DENOMINACIÓN P.O. 8 DE ENERO DE 2016*
-
 #### CAPÍTULO SEGUNDO · DEL PATRIMONIO DEL SEGURO DE LOS TRABAJADORES DE LA EDUCACIÓN.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
+*REFORMADA SU DENOMINACIÓN P.O. 8 DE ENERO DE 2016*
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 9.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El patrimonio del Seguro de los Trabajadores de la Educación, se constituirá por:
 
@@ -160,9 +160,9 @@ VII. Las herencias, donaciones, legados o cualquier otro concepto lícito.
 
 Los fondos que se recaben para el Seguro de los Trabajadores de la Educación son propiedad exclusiva de los trabajadores asegurados sin que éstos adquieran derecho alguno ni individual ni colectivo sobre dichos fondos, sino tan sólo el de gozar de los beneficios que esta Ley concede.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El patrimonio previsto en el artículo 9, se utilizará para cumplir con las obligaciones y prestaciones previstas en esta Ley. Éste podrá además utilizarse para apoyar solidariamente a las instituciones de seguridad social de los trabajadores de la educación al servicio del Estado, siempre y cuando:
 
@@ -174,33 +174,33 @@ III.- Lo proponga el Comité Ejecutivo de la Sección 38 del Sindicato Nacional 
 
 IV.- Se lleve a cabo de conformidad con los acuerdos y convenios que se tengan con el Comité Ejecutivo Seccional bajo la estricta supervisión de sus propios órganos de vigilancia.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los fondos que, por concepto de primas, intereses, entre otros que se recojan, serán depositados en una Institución Bancaria, encargándose de vigilar su debida inversión y bajo su más estricta responsabilidad, un Consejo de Administración que se integrará de acuerdo con lo preceptuado por esta Ley.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Las aportaciones y retenciones señaladas en las fracciones I y II del Artículo 9 de la presente Ley, serán pagadas al Consejo de Administración del Seguro de los Trabajadores de la Educación por las Tesorerías u oficinas pagadoras de las entidades y organismos señalados en el Artículo 2, debiendo efectuar sus pagos de forma quincenal.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Las Instituciones y Organismos señalados en el Artículo 2° de esta Ley, deberán remitir al Consejo de Administración del Seguro de los Trabajadores de la Educación, permanentemente una relación del personal sujeto a las asignaciones obligatorias que esta Ley establece. Asimismo, pondrán en conocimiento del citado Consejo de Administración, dentro de los quince días siguientes a su fecha las altas y bajas de los trabajadores.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTICULO 14.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración del Seguro de los Trabajadores de la Educación destinará su patrimonio al fin social para el que fue creado y tendrá la obligación de conservar a la vista en una Institución Bancaria de la Capital del Estado el 10% de su patrimonio, el que servirá como fondo de reserva para el pago de los riesgos en curso, lo anterior solo en la inteligencia de que la institución cuente con la solvencia y liquidez para tales fines.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración para efecto de operatividad y cumplimiento de las obligaciones de la Institución, podrá aplicar los recursos necesarios en:
 
@@ -224,9 +224,9 @@ Estos recursos podrán administrarse y contabilizarse enunciativamente y no limi
 
 5\) Otorgamiento de Préstamos.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración está facultado para invertir el resto de los recursos en las siguientes operaciones de mutuo:
 
@@ -244,21 +244,21 @@ II.- Un 10% del fondo del patrimonio se podrá invertir en bonos o títulos emit
 
 III.- Un 30% del citado patrimonio se podrá invertir en bienes inmuebles incluyendo su administración, conservación, mejoras y cumplimiento de obligaciones legales.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN SEGUNDA · GENERALIDADES
+
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 DE LOS PRÉSTAMOS.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El fondo de préstamos estará constituido por el importe que al principio del ejercicio fiscal defina el Consejo de Administración en proporción a sus ingresos proyectados más los rendimientos que generen dichos préstamos. En todo momento los ingresos generados por los préstamos otorgados serán integrados al presupuesto del Instituto.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los préstamos que se otorguen en favor de los trabajadores de los Organismos contemplados en los incisos I, III, y IV del artículo 2 de esta Ley, serán:
 
@@ -270,37 +270,37 @@ III.- Préstamos Institucionales
 
 IV.- Préstamos extraordinarios para damnificados por desastres naturales y siniestros.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los Préstamos a corto plazo se otorgarán a los trabajadores y pensionados de acuerdo con el programa anual que autorice el Consejo de Administración con base en el presupuesto del propio fondo y no excederá el importe de doce meses de sueldo base de acuerdo con la antigüedad de quien lo solicite, y la liquidación del préstamo otorgado no excederá sesenta quincenas conforme al reglamento que se expida para tal fin.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los Préstamos a largo plazo se otorgarán a los trabajadores y pensionados de acuerdo con el programa anual que autorice el Consejo de Administración con base en el presupuesto del propio fondo y su importe estará sujeto a la capacidad de pago del solicitante condicionada además por la edad civil en relación a la expectativa de vida.
 
 Las condiciones y requisitos para el otorgamiento de los préstamos se establecerán en el reglamento que se expida para tal fin.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los Préstamos Institucionales se otorgarán a los Organismos definidos en el Artículo 2 de la presente Ley, con base en el presupuesto del propio fondo y con condiciones preferenciales en el interés. El otorgamiento del préstamo estará sujeto a la capacidad de pago del organismo solicitante y su plazo condicionado al término ordinario de la gestión del Comité Ejecutivo en funciones. Los términos y condiciones serán negociados y establecidos en el contrato y la documentación legal que ampare la transacción.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los préstamos para damnificados por desastres naturales y por afectaciones por siniestros, se otorgarán a los trabajadores y a los pensionados, con autorización del Consejo de Administración previa verificación del evento que dé origen a la solicitud. La tasa de interés que se aplique a estos préstamos será preferencial.
 
 Los términos y condiciones de este tipo de préstamos se establecerán en el reglamento que se expida para tal fin.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 En los casos de los trabajadores que a la fecha de pensionarse presenten saldo insoluto en su crédito se descontarán de su pensión los subsecuentes pagos en favor del Organismo.
 
@@ -308,39 +308,39 @@ En los casos de los trabajadores que a la fecha de pensionarse presenten saldo i
 
 En los casos de trabajadores que cuenten con resolución de declaración especial de ausencia o la solitud de esta se encuentre en trámite y presenten saldos insolutos de su crédito, se deberá suspender su pago hasta su localización.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El otorgamiento de préstamos para los trabajadores del organismo contemplado en el inciso II del artículo 2 de la presente Ley, se llevará a cabo en un plazo no mayor a cinco meses equivalente a diez catorcenas, y requerirá de la firma de un aval.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN TERCERA · DE LOS INTERESES
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 25.
 
-Los intereses que se cobren por concepto de los préstamos que otorguen a los trabajadores de los Organismos contemplados en los incisos I, III, y IV del artículo 2 de esta Ley, serán de dos veces la Tasa de Interés Interbancario de Equilibrio por año, más el 3% calculado sobre el monto total del crédito, independientemente del plazo, para integrar el fondo de garantía.
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
+Los intereses que se cobren por concepto de los préstamos que otorguen a los trabajadores de los Organismos contemplados en los incisos I, III, y IV del artículo 2 de esta Ley, serán de dos veces la Tasa de Interés Interbancario de Equilibrio por año, más el 3% calculado sobre el monto total del crédito, independientemente del plazo, para integrar el fondo de garantía.
 
 ###### ARTÍCULO 26.
 
-El otorgamiento de préstamos para los trabajadores del organismo contemplado en el inciso II del artículo 2 de la presente Ley se llevará a cabo bajo el régimen de interés mensual sobre el total del capital del préstamo otorgado del 1% hasta el 6%, sin que pueda aplicarse la restructuración del mismo.
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
-*REFORMADA SU DENOMINACIÓN P.O. 8 DE ENERO DE 2016*
+El otorgamiento de préstamos para los trabajadores del organismo contemplado en el inciso II del artículo 2 de la presente Ley se llevará a cabo bajo el régimen de interés mensual sobre el total del capital del préstamo otorgado del 1% hasta el 6%, sin que pueda aplicarse la restructuración del mismo.
 
 #### CAPITULO TERCERO · DE LAS PÓLIZAS
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
+*REFORMADA SU DENOMINACIÓN P.O. 8 DE ENERO DE 2016*
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Se crean tres tipos de pólizas para los trabajadores de la Educación que están prestando sus servicios en las Entidades u Organismos definidos en el inciso I, III, y IV del artículo 2 de esta Ley, a partir de un día de su ingreso y hasta el momento de su fallecimiento.
 
@@ -350,55 +350,55 @@ II. Póliza de fondo de retiro.
 
 III. Póliza de fondo de defunción.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los beneficios serán otorgados con el carácter de solidarios y no en función de las aportaciones hechas por el agremiado.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Estas pólizas no invalidan el derecho de los familiares y/o beneficiarios de los trabajadores para percibir cualquier otra ayuda por concepto de fallecimiento.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Cuando las condiciones financieras lo permitan podrá aumentarse el valor de las pólizas, si así lo aprueba el Consejo de Administración del Seguro de los Trabajadores de la Educación, previa propuesta por el Comité Ejecutivo de la Sección 38 a través del Secretario General.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN SEGUNDA · DE LA PÓLIZA DEL SEGURO DE LOS TRABAJADORES DE LA EDUCACIÓN
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La póliza del Seguro de los Trabajadores de la Educación tendrá un valor de 4.6 salarios de un inspector de educación primaria de la zona económica II, y se hará efectiva con un pago del 50% de su valor después de su jubilación o pensión y el restante 50% posterior a su fallecimiento en favor de los beneficiarios que haya designado el derechohabiente en su Cédula Testamentaria, mismo que será hecho a valor de cómo se esté pagando la citada póliza al momento de la actualización de la hipótesis señalada.
 
 Lo anterior de acuerdo a las posibilidades económicas de la institución, esto sin perjuicio de que si la dependencia llega a tener mayor capitalización, dicho valor pueda aumentarse o actualizarse.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN TERCERA · DE LA PÓLIZA DE FONDO DE RETIRO
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 32.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 La póliza de Fondo de Retiro tiene un valor fijo de \$40,000.00, cumpliéndose el pago al 100% directamente al trabajador al momento de su jubilación o pensión, o a sus beneficiarios en caso de fallecimiento.
 
 Los requisitos para solicitar el pago de dicha póliza serán los que para tal efecto señale el Reglamento respectivo.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN CUARTA · DE LA PÓLIZA DE FONDO DE DEFUNCIÓN
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 33.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 La póliza de Fondo de Defunción cubre el pago de \$10,010.00 por muerte natural o \$20,010.00 en caso de muerte accidental del trabajador.
 
@@ -406,33 +406,33 @@ Los requisitos para solicitar el pago de dicha póliza serán los que para tal e
 
 #### CAPITULO CUARTO
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN PRIMERA · GENERALIDADES
+
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 DE LA ADMINISTRACIÓN DEL SEGURO DE LOS TRABAJADORES DE LA EDUCACIÓN.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 La Administración del Seguro de los Trabajadores de la Educación, estará a cargo de cuatro miembros con los cargos de Director, Subdirector Técnico, Subdirector de Finanzas y Vocal Ejecutivo quienes integrarán el Consejo de Administración. Durarán en su cargo cuatro años y podrán ser ratificados para un nuevo periodo o removidos antes de su término a propuesta del Secretario General. Serán electos por mayoría de votos del Comité Ejecutivo de la Sección 38 del Sindicato Nacional de Trabajadores de la Educación también a propuesta de su Secretario General.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 En caso de remoción, los miembros del Consejo de Administración en funciones continuarán en el desempeño de su cargo hasta en tanto no sean designados los nuevos representantes y entren en posesión de sus respectivos cargos.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración celebrará sesiones ordinarias cada tres meses y extraordinarias cuando lo estime conveniente.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Para ser miembro del Consejo de Administración se requiere:
 
@@ -446,27 +446,27 @@ IV. Ser de reconocida competencia y honorabilidad y no haber sido condenado por 
 
 Las personas que resulten nombradas para integrar el Consejo de Administración deberán tener su domicilio en el Estado de Coahuila y residir en la capital del mismo ó en lugares cercanos a la misma.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 Los miembros del Consejo de Administración recibirán una compensación de acuerdo con las posibilidades económicas del Seguro de los Trabajadores de la Educación y en acuerdo con el Secretario General de la Sección. Dicha compensación se otorgará de forma quincenal y será determinada por el propio Consejo de Administración en pleno.
 
 Asimismo el Consejo de Administración, en acuerdo con el Secretario General de la Sección 38 del SNTE, podrá autorizar compensaciones económicas al resto del personal cuando por necesidades del servicio así lo amerite.
 
-*REFORMADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 39.
+
+*REFORMADO P.O. 8 DE ENERO DE 2016*
 
 El consejo de Administración del Seguro de los Trabajadores de la Educación, estará acompañado en sus funciones por dos comisarios, que serán un representante del titular de la Secretaría de Educación Pública del Estado y un representante que designe el Ejecutivo Estatal, mismos que asistirán con voz, pero sin voto a todas las sesiones del Consejo de Administración.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 ##### SECCIÓN SEGUNDA · DE LAS FACULTADES DEL CONSEJO DE ADMINISTRACIÓN
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 40.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 El Consejo de Administración tendrá las siguientes facultades y obligaciones:
 
@@ -496,9 +496,9 @@ l) Publicar la información que las Leyes aplicables en materia de trasparencia 
 
 m) Las demás que le señale esta Ley y su reglamento interno.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 41.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones del Director del Consejo de Administración:
 
@@ -528,9 +528,9 @@ XII. Autorizar con su firma la contabilidad del Consejo de Administración; y
 
 XIII. Todas las demás que le establezca esta Ley, su reglamento Interno o acuerde el Consejo de Administración.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 42.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones del Subdirector Técnico del Consejo de Administración:
 
@@ -550,9 +550,9 @@ VI. Auxiliar al Director en el desempeño de sus funciones; y
 
 VII. Las demás que señale el director, esta ley, su reglamento interior y los acuerdos del Consejo de Administración.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 43.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones del Subdirector de Finanzas del Consejo de Administración:
 
@@ -574,9 +574,9 @@ VI. Rendir los informes financieros que se establezcan como obligatorios para el
 
 VII. Las demás que señale el director, ésta ley, su reglamento interior y los acuerdos del Consejo de Administración.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 44.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Son facultades y obligaciones del Vocal Ejecutivo del Consejo de Administración:
 
@@ -586,33 +586,33 @@ II. Apoyar en las funciones de los Subdirectores del Consejo; y
 
 III. Las demás que señale el director, ésta ley, su reglamento interior y los acuerdos del Consejo de Administración.
 
-*ADICIONADA P.O. 8 DE ENERO DE 2016*
-
 #### CAPÍTULO QUINTO · DE LAS SANCIONES.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*ADICIONADA P.O. 8 DE ENERO DE 2016*
 
 ###### ARTÍCULO 45.
 
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+
 El Organismo constituirá un Comité de Control Interno a través del cual, atendiendo a su circunstancias y operaciones particulares, promoverá la efectividad, eficacia y economía en las operaciones, programas, proyectos, y calidad de los servicios que brinde, verificando el cumplimiento de sus objetivos Institucionales y previniendo desviaciones en la consecución de los mismos, así como mantener un adecuado manejo de los recursos y promover que su aplicación se realice con criterios de austeridad, disciplina, racionalidad y transparencia para los fines a que están destinados, previniendo o corrigiendo desviaciones u omisiones que afecten su debido cumplimiento.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 46.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 El funcionario o persona encargada de hacer el pago de sueldos, tendrá la obligación de efectuar descuento ordenado y entregarlo dentro de los cinco días siguientes a la Subdirección de Finanzas del Seguro de los Trabajadores de la Educación.
 
 La retención indebida de estos descuentos será sancionada con multa hasta por el importe de diez días del salario que tenga asignado el infractor.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 47.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Se equipara al delito de fraude y se sancionará como tal en los términos del Código Penal vigente en el Estado, el obtener las prestaciones que esta Ley otorga, sin tener derecho a ellas, valiéndose de cualquier engaño, simulación, substitución de persona o de cualquier otro acto de artificio, dolo o mala fe.
 
-*ADICIONADO P.O. 8 DE ENERO DE 2016*
-
 ###### ARTÍCULO 48.
+
+*ADICIONADO P.O. 8 DE ENERO DE 2016*
 
 Será sancionado con multa por el importe hasta de diez días de salario que tenga asignado el infractor, la que se duplicará en caso de reincidencia, sin perjuicio de la consignación que proceda ante la autoridad competente, a quien no entregue o retenga indebidamente las asignaciones previstas en el artículo 9 de ésta Ley y hubiere efectuado en nóminas el descuento correspondiente.
 

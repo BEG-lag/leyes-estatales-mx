@@ -62,9 +62,9 @@ IX. Fiscalía General. Fiscalía General del Estado.
 
 X. Secretaría. Secretaría de Finanzas.
 
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 5-A.
+
+*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Para el inicio, continuación o conclusión de los trámites o procedimientos establecidos en esta ley, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la Secretaría, siempre y cuando señalen los datos de identificación del escrito en el que se citaron o con el que se acompañaron y el nuevo trámite o procedimiento lo realicen ante la propia dependencia, aún y cuando se hayan entregado ante otra unidad administrativa de la misma Secretaría, excepto cuando un procedimiento se tenga que dar vista a terceros.
 
@@ -132,9 +132,9 @@ La Secretaría contará con un plazo de diez días hábiles a partir de la recep
 
 Cuando la documentación presentada no cumpla con la totalidad de los requisitos señalados en la Ley, la Secretaría requerirá al peticionario la presentación de los documentos omitidos, otorgándole un plazo de quince días naturales para que dé cumplimiento; apercibiéndolo que de no hacerlo se tendrá por rechazada su petición.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 La Secretaría, recibida la solicitud de permiso en los términos previstos en el artículo anterior, deberá resolver la petición en un plazo no mayor de quince días hábiles contados a partir del día siguiente a la recepción integral de la documentación; la cual deberá notificarse al peticionario personalmente o por correo certificado con acuse de recibo. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la petición se entenderá resuelta en sentido afirmativo.
 
@@ -214,9 +214,9 @@ III. Los documentos idóneos que acrediten la causa invocada y,
 
 IV. El recibo de pago de los derechos correspondientes.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Recibida la solicitud de modificación de un permiso en los términos previstos en el artículo anterior, dentro de los diez días naturales siguientes, la Secretaría, dictaminará sobre la procedencia de la solicitud; de aprobarse se expedirá un nuevo permiso con las modificaciones solicitadas y cancelará el anterior dejando constancia de ello en el expediente respectivo y notificará al peticionario personalmente o por correo certificado con acuse de recibo. Transcurrido el plazo sin que se emita resolución, se entenderá resuelta la petición en sentido afirmativo.
 
@@ -240,17 +240,17 @@ III. El recibo de pago de los derechos correspondientes.
 
 En caso de que la revalidación del permiso sea en forma extemporánea, el permisionario se hará acreedor a la multa correspondiente, en los términos establecidos por la presente ley.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 Presentado el pago de los derechos correspondientes a la revalidación, en los términos previstos en el artículo anterior, la Secretaría expedirá la constancia de refrendo, conservando copia en el expediente respectivo, y podrá verificar el cumplimiento de los requisitos establecidos en las disposiciones aplicables para su otorgamiento en un plazo no mayor de quince días hábiles.
 
 Para el refrendo de los permisos establecidos en esta Ley, los permisionarios no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la Secretaria.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2017*
 
 En caso de incumplimiento de los requisitos establecidos en las disposiciones aplicables para el otorgamiento del refrendo, se concederá al permisionario un plazo de cinco días hábiles para subsanarlo. Transcurrido el plazo señalado sin que se haya subsanado el incumplimiento, procederá la cancelación del permiso correspondiente, a lo cual el interesado podrá inconformarse en los términos previstos por esta Ley.
 
@@ -384,19 +384,19 @@ Si del resultado de la diligencia de inspección o auditoría, la Secretaría de
 
 Las casas de empeño tienen la obligación de llevar contabilidad, la cual deberán conservar en el domicilio que se señale para efectos fiscales. Dicha contabilidad, estará a disposición de las autoridades fiscales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
-
 #### CAPÍTULO VI · DE LA FISCALÍA GENERAL DEL ESTADO
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2017*
 
 ###### ARTÍCULO 34.
 
-La Fiscalía General, para la atención de los asuntos que tiene encomendados por la presente Ley, se auxiliará de la Dirección que conforme sus facultades establezca el Reglamento Interior de la misma.
-
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
+La Fiscalía General, para la atención de los asuntos que tiene encomendados por la presente Ley, se auxiliará de la Dirección que conforme sus facultades establezca el Reglamento Interior de la misma.
+
 ###### ARTICULO 35.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Corresponden a la Fiscalía General las siguientes funciones:
 

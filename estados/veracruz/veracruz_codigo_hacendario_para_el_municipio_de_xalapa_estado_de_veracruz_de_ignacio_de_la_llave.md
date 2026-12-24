@@ -188,9 +188,9 @@ Las disposiciones de este Libro regulan las relaciones jurídicas entre las auto
 
 La aplicación de las disposiciones de este Libro corresponde al Ayuntamiento, por conducto de las autoridades fiscales Municipales.
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 11.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Para los efectos de este Código se consideran leyes fiscales municipales:
 
@@ -892,9 +892,9 @@ XI. Determinar, mediante resolución, la responsabilidad solidaria.
 
 Para los efectos de notificación de actos administrativos a los interesados, las autoridades fiscales deberán cubrir los requisitos previstos en el Código de Procedimientos Administrativos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 69.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 El Cabildo podrá condonar o reducir los créditos fiscales municipales, cuando por causa de algún siniestro se afecte la situación económica o social de alguna región del territorio municipal. También podrá hacerlo cuando, por cuestiones de salud pública, caso fortuito, fuerza mayor u otras circunstancias, se provoquen trastornos graves, pérdidas materiales o se generen gastos adicionales. Lo anterior, previa declaratoria de desastre por parte de la autoridad competente.
 
@@ -1246,9 +1246,9 @@ Cuando por un acto o una omisión se incurra en varias infracciones a las que co
 
 Los ingresos que el Municipio obtenga por la aplicación de multas y sanciones establecidas en disposiciones reglamentarias, así como en otros ordenamientos de carácter hacendario, se enterarán de conformidad con los montos que establezcan los ordenamientos que las contengan.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 94.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de cinco a cien UMAs.
 
@@ -1438,9 +1438,9 @@ c) Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisi�
 
 Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 113.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Se impondrá prisión de seis meses a tres años y se impondrá multa de treinta a quinientas UMAs, a quien entregue u ofrezca dinero o dádivas a los servidores públicos municipales, para incurrir en alguno de los delitos previstos por este Título.
 
@@ -1520,9 +1520,9 @@ Para efectos de este impuesto, en los predios objeto de fraccionamiento, el nuev
 
 El Impuesto Predial se causará anualmente y se liquidará y pagará conforme a la tasa que sobre la base gravable autorice el Congreso en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 119.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 El pago del Impuesto Predial será semestral y se realizará dentro de los meses de enero y julio de cada año, en la Tesorería o en los lugares autorizados en este Código.
 
@@ -1558,17 +1558,17 @@ A este descuento no se podrá adicionar el previsto en el artículo 119 de este 
 
 La Tesorería Municipal llevará un padrón de estos contribuyentes, mismo que se actualizará durante el periodo comprendido de los meses de octubre a noviembre de cada año.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 123.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 28 DE DICIEMBRE DE 2023*
 
 El impuesto anual a pagar como cuota mínima, será determinada en la Ley de Ingreso del Municipio del ejercicio fiscal de que se trate.
 
 El pago de este impuesto se considerará definitivo, salvo prueba en contrario.
 
-*REFORMADO; G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 124.
+
+*REFORMADO; G.O. 19 DE DICIEMBRE DE 2014*
 
 En los casos de predios no registrados en el padrón factura de la Tesorería, por causa imputable al sujeto del Impuesto, se fincará liquidación presuntiva y se requerirá su pago hasta por los cinco años anteriores a la fecha de la detección de la omisión y la tasa que se aplicará será la vigente en cada uno de los ejercicios omitidos. Tratándose de construcciones no manifestadas, sino se pudiera fijar con precisión la fecha desde la cual se omitió el aviso correspondiente, se hará el cobro del impuesto hasta por los cinco años anteriores a la fecha del descubrimiento de la ocultación, salvo prueba en contrario.
 
@@ -1698,9 +1698,9 @@ Las constancias de no adeudo que, en su caso, expida la Tesorería estarán vige
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 137.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 El impuesto al que se refiere el presente Capítulo, incluida la adquisición de bienes inmuebles por prescripción positiva y la información ad perpetuam, se causará, liquidará y pagará, aplicando a la base gravable determinada, la tasa que se establezca en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate.
 
@@ -1728,9 +1728,9 @@ Los adquirentes que celebren operaciones de constitución de usufructo, transmis
 
 En este caso, cuando se consolide la propiedad, no se efectuará pago alguno por este concepto, pero se presentará declaración relacionándola con la anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 140.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 La Tesorería, en ejercicio de sus facultades de comprobación respecto de contribuyentes de este impuesto, podrá solicitar a los contribuyentes que presenten el testimonio respectivo en original para su cotejo.
 
@@ -1794,9 +1794,9 @@ Es base gravable del Impuesto Sobre Espectáculos Públicos, el monto total del 
 
 Cuando en un mismo local, se celebren diversos espectáculos explotados por una misma persona, que causen el impuesto a que se refiere este capítulo con tasas distintas, para determinar la base sobre la que deba pagarse, se aplicará la más alta.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 147.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 El impuesto al que se refiere este Capítulo se causará, liquidará y pagará sobre la base que corresponda, por la celebración de los espectáculos públicos siguientes:
 
@@ -1930,9 +1930,9 @@ Si la Tesorería considera que el valor a que se refiere el párrafo anterior, n
 
 Quienes promuevan u organicen los eventos a que se refiere este capítulo serán responsables de retener el impuesto que le corresponde pagar al ganador del premio y enterarlo a la Tesorería.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 156.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Este impuesto se causará, liquidará y pagará, aplicando a la base gravable determinada, la tasa señalada en la Ley de Ingresos del Municipio para el ejercicio fiscal correspondiente, que consistirá en un porcentaje sobre el valor nominal total de los boletos o billetes vendidos o, cuando el mismo no pueda determinarse, sobre el valor total de los premios ofrecidos.
 
@@ -1966,9 +1966,9 @@ VI. Retener y enterar el impuesto que corresponda, conforme a los artículos 155
 
 VII. Proporcionar constancia de retención de impuestos a la persona que obtenga el premio.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 160.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 No causarán este impuesto la Federación, los Estados, los Municipios, los Partidos Políticos en los términos de la legislación electoral correspondiente, los organismos públicos descentralizados de la Administración Pública Estatal y Federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, y las asociaciones de asistencia y beneficencia pública legalmente constituidas, así como las asociaciones religiosas. Tampoco se causará este impuesto cuando los premios en forma global no superen el valor equivalente a las cuatrocientas UMAs.
 
@@ -1978,9 +1978,9 @@ El Cabildo podrá autorizar el pago de cuotas fijas como impuesto, cuando no sea
 
 #### CAPÍTULO V · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 162.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Es objeto de este impuesto, la explotación comercial de los juegos siguientes: billar, dominó, dados, juegos de boliche, videojuegos, juegos de azar, juegos electrónicos y los juegos de todo orden en que se apuesta, previstos en la Ley Federal de Juegos y Sorteos y en el Reglamento de la materia, excepto cuando se trate de torneos gratuitos, lo cual se notificará y comprobará previamente ante la Tesorería Municipal.
 
@@ -1992,9 +1992,9 @@ Son sujetos de este impuesto, las personas físicas o morales, ya sean propietar
 
 Este impuesto se causará mensualmente por cada establecimiento en que se celebren juegos permitidos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 165.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 \- Este impuesto se causará y pagará conforme a una tarifa mensual, fijada en UMAs en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate, de los siguientes:
 
@@ -2058,41 +2058,39 @@ La Tesorería podrá impedir la celebración de los juegos a que se refiere este
 
 La Tesorería podrá nombrar interventores para vigilar el cumplimiento de las obligaciones fiscales, a cargo de los sujetos del impuesto.
 
-*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 #### CAPÍTULO VI · DE LA CONTRIBUCIÓN ADICIONAL SOBRE INGRESOS MUNICIPALES (Se deroga)
 
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 170.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 171.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 172.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 173.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 174.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 #### CAPÍTULO VII · DEL IMPUESTO SOBRE FRACCIONAMIENTOS (Se deroga)
 
@@ -2100,53 +2098,55 @@ Se deroga
 
 ###### Artículo 175.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 176.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 177.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 178.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 179.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 180.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 181.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+Se deroga
 
 ###### Artículo 182.
 
-Se deroga
-
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
+Se deroga
+
 ###### Artículo 183.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Se deroga
 
@@ -2162,15 +2162,15 @@ Es objeto de estos derechos la prestación de servicios por parte del Municipio,
 
 Son sujetos del pago de derechos las personas físicas o morales que reciban servicios prestados por el Municipio o por sus entidades, en funciones de derecho público.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 186.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Los derechos por la prestación de servicios deberán ser congruentes con el costo total del servicio, incluso el financiero, excepto cuando dichos costos tengan un carácter de administración del servicio.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 187.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Los derechos por los servicios prestados por la administración pública municipal, establecidos en el presente Código, se causarán y pagarán conforme a las tasas, cuotas o tarifas que, para cada caso, señale la Ley de Ingresos del Municipio, del ejercicio fiscal de que se trate.
 
@@ -2230,9 +2230,9 @@ Cuando la ley establezca la obligación de pago de un refrendo de permisos, lice
 
 Es objeto de este derecho el otorgamiento de la licencia de funcionamiento, permiso o autorización, registro o refrendo a negociaciones, giros o actividades económicas, cuya reglamentación y vigilancia corresponda a la autoridad municipal.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 197.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
 
 Las y los propietarios de negociaciones comerciales, industriales, de prestación de servicios y, en general, de toda actividad económica, deberán empadronarse en la Tesorería Municipal y obtener la cédula respectiva y, en su caso, la licencia de funcionamiento que corresponda, ya sea que sus actividades las realicen en tiendas abiertas al público, en despachos, almacenes, bodegas, interior de casas o edificios o en cualquier otro lugar.
 
@@ -2246,9 +2246,9 @@ Dicha Cédula de empadronamiento o licencia de funcionamiento, se mantendrá vig
 
 Los derechos a que se refiere este artículo se causarán y pagarán en UMAs, de conformidad con la Ley de Ingresos.
 
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
-
 ###### Artículo 198.
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2022*
 
 El inicio de actividades, la ampliación o el cambio de giro de los establecimientos o locales a los que se refiere el artículo anterior, serán autorizados por la Tesorería Municipal, de conformidad con los requisitos y procedimientos que establezca el reglamento municipal respectivo o, en su defecto, el Cabildo.
 
@@ -2256,9 +2256,9 @@ El inicio de actividades, la ampliación o el cambio de giro de los establecimie
 
 Son sujetos de este derecho las personas físicas o morales que soliciten del Ayuntamiento la autorización de funcionamiento, registro o refrendo señalados en el artículo 196 de este Código o la licencia correspondiente.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 200.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 El Municipio, en términos de lo dispuesto por la Ley de Coordinación Fiscal y demás normatividad aplicable, ejercerá facultades operativas de verificación al momento de expedir las cédulas de empadronamiento o licencias de funcionamiento a que se refiere este Código y deberá solicitar a los interesados la exhibición de su cédula de inscripción al Registro Federal de Contribuyentes.
 
@@ -2268,9 +2268,9 @@ Deberán cubrir la cuota o tarifa establecida en la Ley de Ingresos, por el otor
 
 ##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 201.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Las cédulas de empadronamiento, licencias de funcionamiento, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos sin la autorización previa de la Dirección de Desarrollo Económico, en términos de las disposiciones reglamentarias correspondientes.
 
@@ -2280,9 +2280,9 @@ Para el caso de las licencias de funcionamiento de giros comerciales tipo C+, lo
 
 Los permisos o autorizaciones de carácter temporal, para giros comerciales que enajenen o expendan bebidas alcohólicas, tendrán un costo proporcional al número de días para el cual se expidan, en relación con la cuota que corresponda de acuerdo a su giro. En ningún caso el costo será menor al que corresponda a quince días.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 203.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 La expedición de cédulas, licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales con giros comerciales que enajenen o expendan bebidas alcohólicas, por considerar su nivel de riesgo e impacto a la sociedad, estarán sujetos a los requisitos que establezca la reglamentación municipal respectiva o, en su defecto, a lo que apruebe el Cabildo, mediante reglas o disposiciones de carácter general.
 
@@ -2422,9 +2422,9 @@ Son responsables solidarios en el pago de los derechos a que se refiere esta Sec
 
 Las autoridades municipales establecerán en sus reglamentos respectivos, o mediante disposiciones de carácter general, los requisitos para el otorgamiento de licencias, permisos o autorizaciones en su caso, para colocar anuncios, el plazo de su vigencia, así como sus características, dimensiones y espacios en que se fijen o instalen, el procedimiento para su colocación y los materiales, estructuras, soportes y sistemas de iluminación que se utilicen en su construcción. Asimismo establecerán las condiciones en que se autorice la publicidad móvil por medio de altavoz y en los vehículos en los que se preste el servicio de transporte público de pasajeros.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 206.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Los derechos a que se refiere esta Sección, se cobrarán en UMAs, por la licencia de autorización o, en su caso, de regularización del permiso, para la colocación de anuncios o cualquier tipo de publicidad visible o audible en la vía pública, y los instalados en propiedad particular, con base en los términos de la Ley de Ingresos y la reglamentación municipal aplicable, por los siguientes conceptos:
 
@@ -2508,9 +2508,9 @@ No causarán los derechos previstos en esta Sección, la colocación de anuncios
 
 #### CAPÍTULO III · DE LOS DERECHOS POR OBRAS MATERIALES
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 207.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Son objeto de este derecho los servicios que el Ayuntamiento preste, a solicitud o en rebeldía del usuario, por los conceptos siguientes:
 
@@ -2562,9 +2562,9 @@ VII. Por la expedición de autorizaciones en materia ambiental.
 
 En el caso de la asignación de número oficial, una vez asignado éste y pagados los derechos, no se estará obligado a pagar nuevos derechos cuando se hagan cambios ordenados por el Ayuntamiento, en un plazo de cinco años, contado a partir de su otorgamiento.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 209.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Por lo que hace a las licencias de construcción, ampliación o remodelación, se tomará como base la superficie total de las sumas de las superficies parciales cubiertas por construcciones correspondientes a cada uno de los pisos de que conste la construcción.
 
@@ -2580,9 +2580,9 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 213.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Los derechos por obras materiales se causarán y pagarán, en UMAs, por los servicios siguientes:
 
@@ -2680,9 +2680,9 @@ Es objeto de los derechos a que se refiere este Capítulo la prestación de los 
 
 Es sujeto de estos derechos el propietario o poseedor del predio que solicite su conexión al sistema de distribución de agua potable o de drenaje, así como quien, con un carácter distinto, haga uso de estos servicios.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 216.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Por la prestación de los servicios públicos que refiere este capítulo se causarán los derechos correspondientes, conforme a las cuotas o tarifas aprobadas, en términos de la ley de la materia.
 
@@ -2728,9 +2728,9 @@ II. La expedición de copias simples o certificadas, o por hoja impresa por medi
 
 Son sujetos de este derecho, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 225.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Las y los funcionarios facultados para prestar los servicios a que se refiere este Capítulo verificarán que previamente se hayan cubierto los derechos correspondientes.
 
@@ -2814,9 +2814,9 @@ Es base de este derecho, cada animal en pie considerado por cabeza y por tipo; e
 
 El Rastro Municipal no será responsable por la suspensión o el retraso de los servicios que presta, cuando obedezcan a fallas mecánicas, falta de energía eléctrica, captación de agua o circunstancias fortuitas no imputables al Rastro. Tampoco será responsable por mermas, utilidades o pérdidas comerciales supuestas, ni por las acciones que ejerza autoridad diferente en demérito de la prestación del servicio.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 229.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 El pago de este derecho, con excepción de lo previsto en el último párrafo de este artículo, se efectuará previamente a la prestación del servicio, en la Tesorería o ante la oficina de ésta en el Rastro. Los funcionarios encargados del Rastro Municipal no prestarán servicio alguno, si previamente no se comprueba que se pagaron los derechos correspondientes.
 
@@ -2840,9 +2840,9 @@ También causará derechos, conforme a un porcentaje de las cantidades que corre
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas o fosas.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 231.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 Son sujetos de estos derechos las personas físicas o morales que soliciten la prestación de los servicios siguientes:
 
@@ -2886,9 +2886,9 @@ DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL D
 
 Son objeto de estos derechos los servicios de recolección, transporte y disposición final de los residuos sólidos que preste el Ayuntamiento a casa habitación, condominios, departamentos, unidades habitacionales o a sus similares; así como a comercios, industrias, prestadores de servicios o empresas de espectáculos públicos.
 
-*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
-
 ###### Artículo 233.
+
+*REFORMADO, G.O. 28 DE DICIEMBRE DE 2023*
 
 Son sujetos de estos derechos las personas físicas o morales que sean propietarias, poseedoras o usufructuarias de los predios en que se presten los servicios a que se refiere este capítulo.
 
@@ -2936,9 +2936,9 @@ II. Tratándose de establecimientos comerciales, industriales o prestadores de s
 
 III. Tratándose de empresas de espectáculos públicos, el pago se hará por evento.
 
-*REFORMADO, PRIMER PÁRRAFO; 11 DE MARZO DE 2021*
-
 ###### Artículo 236.
+
+*REFORMADO, PRIMER PÁRRAFO; 11 DE MARZO DE 2021*
 
 Los derechos a que se refiere este Capítulo, se causarán anualmente y se pagarán en UMAs, de conformidad con la clasificación siguiente:
 
@@ -3004,9 +3004,9 @@ Por los derechos a que se refiere este Capítulo se pagará por metro cúbico o 
 
 #### CAPÍTULO XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 243.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Son objeto de estos derechos los servicios siguientes, que se causarán y pagarán en UMAs, de conformidad con las cuotas que en cada caso se señalen:
 
@@ -3102,9 +3102,9 @@ Son objeto de estos derechos los servicios de inscripción de actos del estado c
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten los servicios a que se refiere el artículo anterior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 247.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Los derechos a que se refiere este Capítulo se causarán y pagarán, en UMAs, por los servicios siguientes:
 
@@ -3172,9 +3172,9 @@ Es objeto de estos derechos la ocupación de inmuebles del dominio público del 
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento, el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 249.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Los derechos por la ocupación de espacios se calcularán y pagarán en UMAs, por los conceptos siguientes:
 
@@ -3202,21 +3202,21 @@ VI. Por la ocupación temporal de bienes muebles e inmuebles de propiedad munici
 
 El pago de estas contribuciones, son independientes del pago que deben realizarse por concepto de los impuestos municipales que resulten aplicables.
 
-*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 #### CAPÍTULO XIV · DE LOS DERECHOS EN MATERIA DE TRÁNSITO MUNICIPAL (Se deroga)
 
 *DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 250.
 
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
 Se deroga
 
 #### CAPÍTULO XV · DE LOS DERECHOS EN MATERIA DE SALUD ANIMAL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 251.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Los derechos por los servicios prestados por el Centro de Salud Animal, se causarán y cobrarán en UMAs, por cada uno de los conceptos siguientes:
 
@@ -3458,9 +3458,9 @@ Sólo los bienes del dominio público de la Federación, de los Estados o de los
 
 ### TÍTULO CUARTO · DE LOS PRODUCTOS
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 262.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Quedan comprendidos como productos, los ingresos que deriven del patrimonio del Ayuntamiento y los que obtenga, en funciones de derecho privado, mismos que se causarán y pagarán ante la Tesorería, en términos de lo previsto por este Capítulo.
 
@@ -3498,9 +3498,9 @@ Los productos por conceptos diversos se cobrarán en términos de los contratos 
 
 Los productos a que se refieren las fracciones I a IV del artículo anterior se sujetarán a las disposiciones del Libro Sexto de este Código; los de la fracción V, a los contratos que al efecto celebre el Ayuntamiento con la institución crediticia correspondiente; y los de la fracción VI, conforme a los rendimientos que se generen.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 265.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Los bienes embargados por las autoridades municipales que se depositen en almacenes o locales pertenecientes al Municipio, cuando no se retiren después de cinco días siguientes a la fecha en que queden a disposición del adquirente o del deudor contra quien se hubiese seguido el procedimiento económico coactivo, así como los bienes depositados por cualquier otra causa en los mismos locales, causarán el pago de las cuotas por concepto de almacenaje, por períodos mensuales vencidos, en UMAs, por los servicios siguientes:
 
@@ -3554,9 +3554,9 @@ Las participaciones que correspondan al Municipio en materia de ingresos federal
 
 ### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 271.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 Las aportaciones federales son ingresos que percibe el Municipio mediante transferencias de la Federación, condicionando su gasto a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece el Capítulo V de la Ley de Coordinación Fiscal.
 
@@ -3870,9 +3870,9 @@ SECIÓN II
 
 DE LA INICIATIVA, APROBACIÓN Y REFORMAS DEL PRESUPUESTO
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 314.
+
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 El Ayuntamiento presentará al Congreso, en el curso de la segunda quincena del mes de septiembre, el proyecto anual de Ley de Ingresos, con sus propuestas de tasas, cuotas y tarifas aplicables para el cobro de las contribuciones municipales y de los productos, así como el Presupuesto de Egresos del año siguiente.
 
@@ -4044,9 +4044,9 @@ Todas las dependencias y entidades informarán a la Tesorería, dentro de los pr
 
 Las ministraciones de fondos a las dependencias y entidades serán autorizadas por la Tesorería, de acuerdo con los programas y metas correspondientes.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2014*
-
 ###### Artículo 346.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE DICIEMBRE DE 2014*
 
 La Tesorería, previo acuerdo del Presidente y de la Comisión de Hacienda, autorizará las transferencias de un área administrativa a otra, entre capítulos o conceptos, partidas no comprometidas del objeto del gasto, para lo cual verificará previamente:
 
@@ -4308,9 +4308,9 @@ La Tesorería será responsable de integrar la cuenta pública del Municipio, la
 
 La Tesorería determinará la forma en que se presentarán los informes para la integración de la cuenta pública, para lo cual podrá solicitar a las dependencias y entidades la información complementaria y aclaraciones que considere convenientes.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 383.
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
 
 La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la consideración del Cabildo la Cuenta Pública Municipal del ejercicio inmediato anterior, a más tardar el último día hábil del mes de marzo y la presentará al Congreso del Estado a más tardar el día treinta de abril. Tratándose del último año de la administración municipal, deberán someterla a la consideración del Cabildo, durante el mes de diciembre, o bien, hasta el último día del mes de enero.
 
@@ -4566,9 +4566,9 @@ XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conf
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 403 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
-
 ###### Artículo 410.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE JULIO DE 2008*
 
 Corresponde al H. Congreso del Estado:
 
@@ -4710,13 +4710,13 @@ Las entidades mencionadas en las fracciones II a IV del artículo 403 de este C�
 
 Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación de servicios municipales, se podrán contratar en forma consolidada las operaciones a que se refiere el presente ordenamiento, pero se establecerán por separado las obligaciones a cargo de cada participante y de esta forma se inscribirán en el Registro de Deuda Pública Municipal o Estatal, en su caso.
 
-*REFORMADA, SU DENOMINACIÓN; G.O. 25 DE JULIO DE 2008*
-
 #### CAPÍTULO V · DE LAS GARANTÍAS Y FUENTES DE PAGO
 
-*REFORMADO, G.O. 25 DE JULIO DE 2008*
+*REFORMADA, SU DENOMINACIÓN; G.O. 25 DE JULIO DE 2008*
 
 ###### Artículo 425.
+
+*REFORMADO, G.O. 25 DE JULIO DE 2008*
 
 Se podrá otorgar en garantía cualquier bien, derecho o ingreso que se encuentre dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimento para tales efectos.
 
@@ -4962,9 +4962,9 @@ XII. Las demás que les señalen la Constitución, el presente Código y demás 
 
 #### CAPÍTULO III · DEL INVENTARIO
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
-
 ###### Artículo 450.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 El municipio actualizará cada año, en el mes de enero, un inventario general y avalúo de los bienes que conforman el patrimonio municipal de cualquiera naturaleza que sean. El avalúo deberá ser practicado por peritos que cuenten con cédula profesional, instituciones de crédito, agentes especializados o corredores públicos, y deberá consignar, al menos, el valor comercial y el de realización inmediata. Concurrirán a su formulación la Presidenta o el Presidente municipal, la Comisión de Hacienda y Patrimonio Municipal y la tesorera o el tesorero.
 

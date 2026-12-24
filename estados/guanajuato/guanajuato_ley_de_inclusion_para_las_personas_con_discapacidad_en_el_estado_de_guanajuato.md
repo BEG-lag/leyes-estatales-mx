@@ -87,9 +87,9 @@ Derechos de las personas con discapacidad
 
 *N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2015*
-
 ###### Artículo 4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Son derechos de las personas con discapacidad todos los conferidos por la Constitución Política de los Estados Unidos Mexicanos; los Tratados Internacionales de los que México forme parte, firmados por el Ejecutivo federal y que han sido ratificados por el Senado; la Constitución Política para el Estado de Guanajuato, la Ley General de los Derechos de Niñas, Niños y Adolescentes, la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato y los demás ordenamientos aplicables.
 
@@ -177,9 +177,9 @@ b) Las dependencias y entidades de la administración pública municipal.
 
 Atribuciones del Ejecutivo del Estado y los municipios
 
-*PÁRRAFO REFORMADO P.O. 27 DE DICIEMBREDE 2024*
-
 ###### Artículo 6.
+
+*PÁRRAFO REFORMADO P.O. 27 DE DICIEMBREDE 2024*
 
 La persona titular del Ejecutivo del Estado y los municipios para garantizar la inclusión de las personas con discapacidad, contarán con las siguientes atribuciones:
 
@@ -233,9 +233,9 @@ Atribuciones de las autoridades estatales y municipales
 
 Las dependencias y entidades de la administración pública estatal y municipal en el ejercicio de cada una de sus atribuciones, aplicarán la perspectiva de inclusión y atenderán el contenido de la presente Ley para impulsar el desarrollo integral de las personas con discapacidad y una cultura de inclusión.
 
-*ADICIONADO, P.O. 20 DE MARZO DE 2025*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, P.O. 20 DE MARZO DE 2025*
 
 Generación de condiciones que favorezcan la contratación de personas con discapacidad
 
@@ -249,9 +249,9 @@ Prioridad de la administración pública estatal y municipal
 
 En los términos de esta Ley, son prioridades de la administración pública estatal y municipal el desarrollo integral y la inclusión social de las personas con discapacidad, a través de políticas públicas tendientes a la equiparación de oportunidades.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 9.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Información de servicios públicos
 
@@ -263,9 +263,9 @@ Las autoridades de la administración pública estatal y municipal dentro de sus
 
 SECRETARÍA DE DERECHOS HUMANOS
 
-*DEROGADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 10.
+
+*DEROGADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Derogado
 
@@ -273,9 +273,9 @@ Derogado
 
 Atribuciones de la Secretaría
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 11.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 La Secretaría tendrá las siguientes atribuciones:
 
@@ -351,9 +351,9 @@ XXII. Proponer y elaborar estrategias y programas para el cumplimiento de los fi
 
 XXIII. Las demás que le otorgue la presente Ley u otras disposiciones legales aplicables.
 
-*ARTÍCULO DEROGADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 12.
+
+*ARTÍCULO DEROGADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Atribuciones del Director del Instituto
 
@@ -393,9 +393,9 @@ Derogado
 
 del Estado de Guanajuato
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 19.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Consejo Consultivo
 
@@ -463,9 +463,9 @@ El cargo de los integrantes del Consejo Consultivo es de naturaleza honorífica,
 
 Durarán en su cargo dos años y podrán ser reelectos por un periodo más.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 23.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Secretario Técnico del Consejo Consultivo
 
@@ -589,17 +589,17 @@ VI. El desarrollo de estrategias de autoempleo, de microempresas y empresas fami
 
 VII. La coordinación con las autoridades educativas estatales, y el establecimiento de carreras técnicas adaptadas a las personas con discapacidad.
 
-*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 13 DE NOVIEMBRE DE 2020*
 
 Accesibilidad, urbanismo y vivienda
 
 Las políticas y acciones en materia urbanística y vivienda garantizarán condiciones obligatorias de accesibilidad en instalaciones públicas o de acceso al público, que permitan el libre desplazamiento de las personas con discapacidad en condiciones dignas y seguras, y serán aquéllas contenidas en el Programa Estatal de Desarrollo Urbano y de Ordenamiento Ecológico Territorial.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2020*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2020*
 
 Aspectos mínimos de accesibilidad
 
@@ -653,9 +653,9 @@ Las políticas públicas en materia de equiparación de oportunidades y atenció
 
 #### Capítulo VIII · Sectores Social y Privado
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 35.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Participación de los sectores social y privado
 
@@ -665,9 +665,9 @@ La Persona titular del Poder Ejecutivo y los ayuntamientos en el ámbito de sus 
 
 También determinarán el otorgamiento de aparatos de movilidad asistida a las personas con discapacidad que se encuentren en situación de vulnerabilidad y que así lo requieran, para lo cual deberán de prever la partida correspondiente en sus presupuestos.
 
-*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
-
 ###### Artículo 36.
+
+*REFORMADO P.O. 27 DE DICIEMBRE DE 2024*
 
 Colaboración y convenios
 

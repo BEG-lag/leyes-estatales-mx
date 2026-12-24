@@ -43,9 +43,9 @@ V. Respetar, proteger, promover y garantizar los derechos humanos de las persona
 
 VI. Las demás que le señale esta Ley.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
-
 ###### Artículo 4.
+
+*REFORMADO, P.O. 19 DE MAYO DE 2025*
 
 Toda persona tiene derecho a gozar del más alto nivel posible de salud mental, sin discriminación por motivos de origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad, la expresión de género, la filiación política, el estado civil, el idioma, los antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 

@@ -211,13 +211,13 @@ En los casos de niñas, niños o adolescentes, las medidas de reparación integr
 
 En el diseño de las acciones y herramientas para la búsqueda e investigación de niñas, niños y adolescentes la Comisión Estatal de Búsqueda y las autoridades que integran el Mecanismo Estatal tomarán en cuenta la opinión de las autoridades del Sistema de Protección de Niñas, Niños y Adolescentes del Estado.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, 14 DE AGOSTO DE 2025*
-
 #### CAPÍTULO TERCERO · De la Plataforma Única de Identidad
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, 14 DE AGOSTO DE 2025*
 
 ###### Artículo 12 Bis.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 Para efectos de esta Ley, la Plataforma Única de Identidad será la fuente primaria de consulta permanente y en tiempo real, se interconectará con bases de datos o sistemas de información que permitan realizar búsquedas continuas entre los siguientes registros:
 
@@ -235,9 +235,9 @@ El uso de la Plataforma Única está condicionado a la existencia previa del Fol
 
 La Plataforma, en términos de lo dispuesto por la Ley General, el reglamento y los lineamientos correspondientes, estará apegada a los principios У obligaciones en materia de tratamiento de datos personales conforme a lo previsto en las leyes y disposiciones jurídicas aplicables en materia de protección de datos personales, así como contará con los mecanismos mínimos de seguridad y procedimientos, gestión y control de accesos y trazabilidad de su operación.
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 12 Ter.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 La Plataforma Única de Identidad permitirá:
 
@@ -251,55 +251,55 @@ III. Realizar búsquedas continuas entre registros y generar avisos cuandо exis
 
 En términos de lo dispuesto por la Ley General, el acceso de la Fiscalía Especializada y la Comisión Estatal de Búsqueda a la Plataforma estará sujeto a las medidas de seguridad y niveles de acceso establecidos y protocolos de actuación, y se limita exclusivamente a fines de búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 14 DE AGOSTO DE 2025*
-
 #### CAPÍTULO CUARTO · De las Obligaciones Comunes de los Sujetos Obligados
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 14 DE AGOSTO DE 2025*
 
 ###### Artículo 12 Quinquies.
 
-Toda autoridad y particular de cualquier naturaleza que tenga a su cargo datos biométricos o cualquier otro dato identificativo de personas deberá permitir a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción y mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda la consulta inmediata de la información sobre Personas Desaparecidas o No Localizadas contenida en sus registros, bases de datos o sistemas de información, exclusivamente para su búsqueda, localización o identificación, en coordinación con la investigación.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+
+Toda autoridad y particular de cualquier naturaleza que tenga a su cargo datos biométricos o cualquier otro dato identificativo de personas deberá permitir a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción y mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda la consulta inmediata de la información sobre Personas Desaparecidas o No Localizadas contenida en sus registros, bases de datos o sistemas de información, exclusivamente para su búsqueda, localización o identificación, en coordinación con la investigación.
 
 ###### Artículo 12 Sexies.
 
-Todos aquellos establecimientos previstos y regulados en la Ley General de Salud, así como los establecimientos residenciales de atención a las adicciones públicos o privados, centros de reinserción social, centros de asistencia social y estaciones migratorias que por sus actividades y objetivos autorizados recaben, utilicen, administren o conserven datos biométricos, tienen la obligación de contar con registros completos y actualizados y permitir su consulta a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción У mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda, exclusivamente para buscar, localizar e identificar Personas Desparecidas o No Localizadas en coordinación con la investigación.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+
+Todos aquellos establecimientos previstos y regulados en la Ley General de Salud, así como los establecimientos residenciales de atención a las adicciones públicos o privados, centros de reinserción social, centros de asistencia social y estaciones migratorias que por sus actividades y objetivos autorizados recaben, utilicen, administren o conserven datos biométricos, tienen la obligación de contar con registros completos y actualizados y permitir su consulta a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción У mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda, exclusivamente para buscar, localizar e identificar Personas Desparecidas o No Localizadas en coordinación con la investigación.
 
 ###### Artículo 12 Septies.
 
-Todas las instituciones públicas o privadas que tengan bajo su resguardo cuerpos o restos humanos tendrán la obligación de asegurar el trato y resguardo digno, además de llevar y mantener actualizados registros sistematizados con la información forense que se obtenga de estos, permitir su interconexión, remitirlos al Banco Nacional de Datos Forenses y permitir su consulta a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción y mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda a las que corresponde la investigación de los delitos, búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas en términos de la presente Ley.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+
+Todas las instituciones públicas o privadas que tengan bajo su resguardo cuerpos o restos humanos tendrán la obligación de asegurar el trato y resguardo digno, además de llevar y mantener actualizados registros sistematizados con la información forense que se obtenga de estos, permitir su interconexión, remitirlos al Banco Nacional de Datos Forenses y permitir su consulta a las Fiscalías, a las autoridades a las que se refiere el artículo 21 Constitucional en el ámbito de su competencia y actuando bajo la conducción y mando del Ministerio Público, así como a la Comisión Estatal de Búsqueda a las que corresponde la investigación de los delitos, búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas en términos de la presente Ley.
 
 ###### Artículo 12 Octies.
 
-Las instituciones públicas o privadas que generen o tengan acceso a imágenes y mediciones generadas por satélites, aeronaves no tripuladas o mediante otras tecnologías, estarán obligadas a permitir su consulta a las Fiscalías y a la Comisión Estatal de Búsqueda exclusivamente para las acciones de búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas en términos de la Ley.
-
 *ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
+Las instituciones públicas o privadas que generen o tengan acceso a imágenes y mediciones generadas por satélites, aeronaves no tripuladas o mediante otras tecnologías, estarán obligadas a permitir su consulta a las Fiscalías y a la Comisión Estatal de Búsqueda exclusivamente para las acciones de búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas en términos de la Ley.
+
 ###### Artículo 12 Nonies.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 Los servicios periciales y forenses de la Fiscalía General estarán obligados a atender las solicitudes de análisis forense, permitir el acceso y la consulta de registros y bases de datos forenses que les requieran las Fiscalías y autoridades que investigan delitos para la investigación, búsqueda, localización e identificación de Personas Desaparecidas o no Localizadas en los términos de la presente Ley.
 
 Las instituciones públicas de cualquier naturaleza que cuenten con infraestructura para la toma, procesamiento y análisis de muestras genéticas con fines de identificación de personas estarán obligadas a atender las solicitudes de análisis forense que les formulen las Fiscalías, la Comisión Estatal de Búsqueda e instituciones facultadas en la investigación, búsqueda, localización e identificación, incluyendo aquellas derivadas de peticiones formuladas por familiares de personas desaparecidas, en el marco de investigaciones relacionadas con la búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas, conforme a lo dispuesto en esta Ley. Dichas solicitudes deberán ser atendidas bajo los más altos estándares científicos en materia de identificación humana.
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 12 Decies.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 Los servicios periciales y forenses de la Fiscalía General que tengan en resguardo un cuerpo o resto humano no identificado deberán, previo a remitirlos a las fosas comunes, practicar de oficio pruebas dactiloscópicas y genéticas para su identificación, y deberán registrar el resultado de las pruebas en el Banco Nacional de Datos Forenses, en un plazo no mayor a tres días contados a partir de que se obtuvo el resultado. Para tal efecto, podrán auxiliarse de instituciones públicas que cuenten con infraestructura para practicar las pruebas.
 
-*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 14 DE AGOSTO DE 2025*
-
 #### CAPÍTULO QUINTO · De la Ficha de Búsqueda, Localización e Identificación
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; G.O. 14 DE AGOSTO DE 2025*
 
 ###### Artículo 12 Undecies.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 La autoridad competente que reciba una Noticia, Reporte o denuncia por la desaparición o no localización de una persona la registrará sin dilación alguna en el Registro Nacional y en la Base Nacional de Carpetas de Investigación, y remitirá por los medios disponibles a la Fiscalía Especializada y a la Comisión Estatal de Búsqueda una Ficha de Búsqueda, conforme al protocolo de Alerta Nacional de Búsqueda y Localización, debiendo asegurarse de la recepción. En este último supuesto la Fiscalía Especializada, de oficio у sin demora, deberá completar el registro en la Base Nacional de Carpetas de Investigación.
 
@@ -997,9 +997,9 @@ I. Los procedimientos de búsqueda permanente que se lleven a cabo para buscar p
 
 II. Cuando se sospeche que la víctima ha sido privada de la vida, realizar las diligencias pertinentes para la exhumación de los restos en los lugares que se presume pudieran estar, de acuerdo a los estándares internacionales, siendo derecho de los Familiares solicitar la participación de peritos especializados independientes, en términos de las disposiciones legales aplicables. En la generación de los criterios y metodología específicos, se tomarán en cuenta las sentencias y resoluciones nacionales e internacionales en materia de búsqueda e investigación de los casos de desaparición forzada.
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 La Fiscalía Especializada deberá enviar de forma mensual al Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública un informe que contenga:
 
@@ -1015,9 +1015,9 @@ V. Cualquier otra información que sea relevante para el seguimiento y cumplimie
 
 El Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública generará un informe desglosado por Entidad Federativa que será publicado y entregado al Sistema Nacional de Búsqueda.
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 57 Ter.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 La Fiscalía Especializada deberá incorporar y actualizar permanentemente a la Base Nacional de Carpetas de Investigación, de forma obligatoria, las carpetas de investigación, averiguaciones previas y los expedientes materia de esta Ley, de conformidad con las disposiciones que para tal efecto emita el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
@@ -1075,9 +1075,9 @@ Las acciones de búsqueda, localización e identificación de Personas Desaparec
 
 La investigación y persecución de los delitos previstos por la Ley General se hará conforme a ésta y a los Protocolos a los que hace referencia el artículo 99 de la misma.
 
-*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 63 Bis.
+
+*ADICIONADO, G.O. 14 DE AGOSTO DE 2025*
 
 Sin perjuicio de lo dispuesto por el artículo anterior, cualquier persona puede solicitar la búsqueda de una Persona Desaparecida o No Localizada mediante:
 
@@ -1103,9 +1103,9 @@ La operación y funcionamiento de los Registros previstos por la Ley General ser
 
 El Mecanismo Estatal de Coordinación, en el marco de las atribuciones de cada una de las autoridades que lo conforman, tiene el deber de implementar lo señalado por la Ley General y los lineamientos para el funcionamiento de las herramientas del Sistema Nacional de Búsqueda. Las autoridades que intervengan en los procesos de búsqueda e investigación tienen el deber de conocer las herramientas del Sistema Nacional de Búsqueda y utilizarlos conforme a lo señalado por la Ley General, protocolos homologados y lineamientos emitidos al respecto.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 65.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE AGOSTO DE 2025*
 
 Las autoridades correspondientes, conforme a las atribuciones señaladas por la Le y General, deben recabar, ingresar, asentar y actualizar la información necesaria en los registros y el banco de manera inmediata y en tiempo real, en los términos señalados en la misma.
 
@@ -1129,9 +1129,9 @@ La Fiscalía General, la Especializada y otras autoridades que tengan a su cargo
 
 Cuando las investigaciones revelen la identidad del cadáver o los restos de la persona, la Fiscalía competente podrá autorizar que los Familiares dispongan de él y de sus pertenencias, salvo que sean necesarios para continuar con las investigaciones o para el correcto desarrollo del proceso penal, en cuyo caso dictará las medidas correspondientes de conformidad con el Código Nacional de Procedimientos Penales. En caso de emergencia sanitaria o desastres naturales, se adoptarán las medidas que establezca la Secretaría de Salud del Estado.
 
-*ADICIONADO, PRIMER PÁRRAFO; G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 68.
+
+*ADICIONADO, PRIMER PÁRRAFO; G.O. 14 DE AGOSTO DE 2025*
 
 Las autoridades correspondientes deben recabar, ingresar y actualizar las muestras necesarias para ingresar los datos al Registro Nacional de Personas Fallecidas No Identificadas y No Reclamadas con el propósito de la identificación de un cadáver o resto humano antes de inhumarlo, a partir de los procedimientos establecidos por el protocolo homologado aplicable que deberá integrar las diversas ciencias y disciplinas que se utilizan para la identificación forense.
 
@@ -1231,21 +1231,21 @@ Cuando durante la búsqueda o investigación, resulte ser competencia de las aut
 
 #### CAPÍTULO TERCERO · De la Declaración Especial de Ausencia
 
-*DEROGADO, G.O. 20 DE MARZO DE 2019*
-
 ###### Artículo 77.
 
-Derogado.
-
 *DEROGADO, G.O. 20 DE MARZO DE 2019*
+
+Derogado.
 
 ###### Artículo 78.
 
-Derogado.
-
 *DEROGADO, G.O. 20 DE MARZO DE 2019*
 
+Derogado.
+
 ###### Artículo 79.
+
+*DEROGADO, G.O. 20 DE MARZO DE 2019*
 
 Derogado.
 
@@ -1325,15 +1325,15 @@ El Estado, es responsable de asegurar la reparación integral a las Víctimas po
 
 El Estado compensará de forma subsidiaria el daño causado a las Víctimas de desaparición cometida por particulares en los términos establecidos en la Ley de Víctimas del Estado.
 
-*ADICIONADO; G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 87 Bis.
+
+*ADICIONADO; G.O. 14 DE AGOSTO DE 2025*
 
 El Estado establecerá, en el ámbito de su competencia, acciones de bienestar integral, con énfasis para hijos e hijas de personas desaparecidas.
 
-*ADICIONADO; G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 88 Bis.
+
+*ADICIONADO; G.O. 14 DE AGOSTO DE 2025*
 
 Los Protocolos contendrán planes de seguridad y protección para las familias.
 
@@ -1427,9 +1427,9 @@ El Mecanismo Estatal, a través de la Secretaria de Gobierno y con la participac
 
 #### CAPÍTULO SEGUNDO · De la Programación
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 100.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 Los programas de prevención a que se refiere el presente Título deben incluir metas e indicadores a efecto de evaluar las capacitaciones y procesos de sensibilización impartidos a servidores públicos, sector privado у población en general.
 
@@ -1443,9 +1443,9 @@ El Estado y los municipios están obligados a remitir anualmente al Centro Nacio
 
 La Comisión Estatal de Búsqueda, las Fiscalía Especializada y la autoridad municipal que el titular del Ayuntamiento determine deben establecer programas obligatorios de capacitación en materia de derechos humanos, enfocados a los principios referidos en el artículo 5 de esta Ley, para servidores públicos de las Instituciones de Seguridad Pública involucrados en la búsqueda y acciones previstas en este ordenamiento, con la finalidad de prevenir la comisión de los delitos.
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 103.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 La Fiscalía General y las Instituciones de Seguridad Pública, con el apoyo de la Comisión Estatal de Búsqueda, deben capacitar, en el ámbito de sus competencias, al personal ministerial, policial, pericial y demás personal para el desarrollo de las funciones, los cuales serán acordes a los objetivos señalados en el artículo 52 de esta Ley conforme a los más altos estándares internacionales, técnicos y científicos para la búsqueda, investigación y análisis de las pruebas de los delitos a que se refiere la Ley General, con pleno respeto a los derechos humanos y con enfoque psicosocial.
 
@@ -1457,9 +1457,9 @@ Las Instituciones de Seguridad Pública seleccionarán, de conformidad con los p
 
 El número de integrantes que conformarán los Grupos de Búsqueda, será determinado conforme a los lineamientos que emita la Comisión Nacional de Búsqueda, en términos de la Ley General, tomando en cuenta las cifras de los índices del delito de desaparición forzada de personas y la cometida por particulares, así como de Personas No Localizadas que existan dentro del Estado.
 
-*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
-
 ###### Artículo 106.
+
+*REFORMADO, G.O. 14 DE AGOSTO DE 2025*
 
 La Fiscalía y las Instituciones de Seguridad Pública deben brindar formación continua, así como certificar a su personal en las competencias y habilidades necesarias para dar cumplimiento a lo previsto en la Ley General y la presente.
 

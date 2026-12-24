@@ -114,9 +114,9 @@ III.- Satisfacer los requisitos que para titularse, señalen los reglamentos int
 
 IV.- Cumplir el servicio social conforme a lo dispuesto en esta ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2013*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2013*
 
 En el Estado de Coahuila de Zaragoza se requerirá título y cédula para ejercer en todas sus ramas y especialidades, las siguientes profesiones:
 
@@ -194,9 +194,9 @@ Registrado el título, se expedirá con efectos de patente la cédula correspond
 
 Para realizar la función de perito se deberá tener título de la profesión o especialidad que comprenda los actos sujetos al dictamen. Cuando en un procedimiento de carácter arbitral o jurisdiccional se requiera la opinión de un especialista y no exista en la entidad, se llamará a quién ejerza en la rama general de la profesión.
 
-*ADICIONADO, P.O. 15 DE ENERO DE 2019*
-
 #### CAPÍTULO III BIS · DE LA CERTIFICACIÓN DE PROFESIONISTAS
+
+*ADICIONADO, P.O. 15 DE ENERO DE 2019*
 
 ###### Artículo 15 bis.
 
@@ -302,9 +302,9 @@ VI.- Realizar su ejercicio profesional sin contar con los títulos, cédulas y c
 
 VII.- Cualquier otra derivada de las leyes o reglamentos aplicables.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 20.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los profesionistas que se encuentren incorporados al servicio público como Secretarios del Ramo, Fiscal General del Estado, Subsecretarios o Directores Generales, así como titulares de organismos paraestatales, Presidentes municipales, Secretarios de los Ayuntamientos, Tesoreros Municipales, Directores de área de los municipios y los Oficiales del Registro civil,, no podrán ejercer libremente su profesión, excepto la docencia, cargos de carácter honorífico o la abogacía en defensa de sus intereses personales. En el caso del Poder Judicial y del Ministerio Público, se estará a lo previsto en las leyes de la materia.
 

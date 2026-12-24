@@ -63,9 +63,9 @@ Cuando se tome una decisión que afecte a niñas, niños o adolescentes, en lo i
 
 El titular del Poder Ejecutivo del Estado y los ayuntamientos deberán tomar las medidas presupuestales y administrativas para garantizar el cumplimiento de esta Ley.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2026*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2026*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, concurrirán en el cumplimiento del objeto de esta Ley, para el diseño, ejecución, seguimiento y evaluación de políticas públicas en materia de ejercicio, respeto, protección y promoción de los derechos de niñas, niños y adolescentes, con perspectiva de género, así como para garantizar su máximo bienestar posible privilegiando su interés superior a través de medidas estructurales, legales, administrativas y presupuestales.
 
@@ -273,9 +273,9 @@ Las autoridades estatales y municipales impulsarán la cultura de respeto, promo
 
 A falta de disposición expresa en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Nayarit, en los tratados internacionales, en la Ley General, en esta Ley o en las demás disposiciones aplicables, se estará a los principios generales que deriven de dichos ordenamientos y a falta de éstos, a los principios generales del derecho, privilegiando en todo momento los principios rectores de esta Ley.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 En la aplicación de la presente Ley se tomará en cuenta las condiciones particulares de niñas, niños y adolescentes en los diferentes grupos de población, a fin de proteger el ejercicio igualitario de todos sus derechos.
 
@@ -289,9 +289,9 @@ Tratándose de medidas y órdenes de protección para casos de violencias en con
 
 Es deber de la familia, la comunidad a la que pertenecen, del Estado y, en general, de todos los integrantes de la sociedad, el respeto y el auxilio para la protección de derechos de niñas, niños y adolescentes, así como garantizarles un nivel adecuado de vida.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2026*
 
 Es obligación de toda persona que tenga conocimiento de casos de niñas, niños y adolescentes que sufran o hayan sufrido, en cualquier forma, violación de sus derechos, o hayan sido víctimas de cualquiera de las violencias señaladas en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias y la legislación estatal de Acceso de las Mujeres a una Vida Libre de Violencias, hacerlo del conocimiento inmediato de las autoridades competentes, de manera que pueda seguirse la investigación correspondiente y, en su caso, instrumentar las medidas cautelares, de protección y de restitución integrales procedentes en términos de las disposiciones aplicables.
 
@@ -345,9 +345,9 @@ XIX. Derechos de niñas, niños y adolescentes migrantes, y
 
 XX. Derecho de acceso a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2026*
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias de conformidad con los deberes reforzados de protección del Estado con las niñas, niños y adolescentes, para garantizar sus derechos sin discriminación de ningún tipo o condición.
 
@@ -455,9 +455,9 @@ Cuando las autoridades estatales y municipales tengan conocimiento de casos de n
 
 Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en territorio del Estado, o haya sido trasladado legalmente pero retenido ilícitamente, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, estarán obligadas a coadyuvar con las autoridades competentes en su localización, a través de los programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños y en la sustanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata, cuando la misma resulte procedente conforme a los tratados internacionales en materia de sustracción de menores.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2023*
 
 El Sistema Estatal DIF, a través de la Procuraduría de Protección Estatal, deberá otorgar medidas especiales de protección de niñas, niños y adolescentes que se encuentren en desamparo familiar.
 
@@ -537,9 +537,9 @@ Cuando se verifique cualquier tipo de violación a los derechos de niñas, niño
 
 Los procedimientos de adopción se desahogarán de conformidad con la legislación civil del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 30.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
 
 Corresponde al Sistema Estatal DIF y los Sistemas Municipales DIF, en coordinación con la Procuraduría de Protección Estatal, en el ámbito de sus respectivas competencias:
 
@@ -551,9 +551,9 @@ II. Realizar evaluaciones sobre la idoneidad de las condiciones de quienes prete
 
 III. Contar con un sistema de información permanentemente actualizado que permita registrar a las niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción, así como el listado de las personas solicitantes de adopción, adopciones concluidas e informar de manera trimestral a la Procuraduría de Protección Federal. También se llevará un registro de las familias de acogida y de las niñas, niños y adolescentes acogidos por éstas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
 
 En materia de adopciones, todas las autoridades deberán observar lo siguiente:
 
@@ -581,15 +581,15 @@ XIII. (ADICIONADA, P.O. 17 DE MAYO DE 2023)
 
 XIV. El Poder Judicial del Estado de Nayarit, deberá garantizar que los procedimientos de adopción se lleven de conformidad con esta Ley y la Ley General.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Toda persona que encontrare una niña, niño o adolescente en estado de indefensión o que hubiere sido puesto en situación de desamparo familiar, deberá presentarlo ante la Procuraduría de Protección Estatal o ante el Sistema Estatal DIF, con las prendas, valores o cualesquiera otros objetos encontrados en su persona, y declarará el día, lugar y circunstancias en que lo hubiere hallado.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Ter.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar sólo podrán recibir niñas, niños y adolescentes por disposición de la Procuraduría de Protección Estatal o de autoridad competente.
 
@@ -601,9 +601,9 @@ Durante el término referido se investigará el origen de niñas, niños y adole
 
 Una vez transcurrido dicho término sin obtener información respecto del origen de niñas, niños o adolescentes, o no habiendo logrado su reintegración al seno familiar, la Procuraduría de Protección Estatal levantará un acta circunstanciada publicando la certificación referida en el presente artículo y a partir de ese momento las niñas, niños o adolescentes serán susceptibles de adopción.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Quáter.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Para los fines de esta Ley se prohíbe:
 
@@ -633,9 +633,9 @@ Las autoridades vigilarán el desarrollo del proceso de adaptación a través de
 
 Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente Ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección Estatal o el Sistema Estatal DIF, tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la Ley para los hijos consanguíneos.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Quinquies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -649,21 +649,21 @@ IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrit
 
 En todo caso se deberá contar con el informe de adoptabilidad.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Sexies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Los solicitantes deberán acudir a la Procuraduría de Protección Estatal o al Sistema Estatal DIF para realizar sus trámites de adopción, atendiendo a lo previsto en la reglamentación correspondiente.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Septies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Una vez reunidos los requisitos e integrado el expediente, la autoridad competente emitirá su opinión respecto a la expedición del certificado de idoneidad en un término que no excederá de cuarenta y cinco días naturales, salvo que no tenga certeza respecto de la documentación que integra el expediente o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Octies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 El juez familiar, o en su caso el juez especializado en la materia, dispondrá de noventa días hábiles improrrogables para emitir la sentencia sobre resolución de la patria potestad de menores de edad, en los juicios respectivos. Dicho término será contado a partir del día siguiente de la presentación de la demanda.
 
@@ -671,21 +671,21 @@ Respecto a las resoluciones de adopción, el juez contará con quince días háb
 
 Si existiere algún tipo de dolo que obstaculice o simule la emisión de la sentencia en el término acordado en los párrafos anteriores, la Procuraduría de Protección Estatal presentará la queja correspondiente ante el Consejo de la Judicatura del Poder Judicial del Estado de Nayarit.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Nonies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 En igualdad de circunstancias y privilegiando el interés superior de la niñez se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Decies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Los Centros de Asistencia Social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad deberán garantizarles los servicios de atención que les permitan una óptima inclusión al entorno social.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Undecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el juez que conozca del procedimiento, la Procuraduría de Protección Estatal, el solicitante y, en su caso, el adolescente sujeto de adopción.
 
@@ -695,47 +695,47 @@ En el caso de adolescentes con discapacidad, será necesario su consentimiento, 
 
 Si la Procuraduría de Protección Estatal no consiente la adopción, deberá expresar la causa, misma que el juez calificará tomando en cuenta el interés superior de la niñez.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Doudecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 La Procuraduría de Protección Estatal y el Sistema Estatal DIF, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Terdecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Los requisitos y procedimientos administrativos de adopción a nivel estatal deberán estar homologados con los establecidos a nivel nacional, de conformidad con lo establecido en el artículo 30 Bis 11 de la Ley General.
 
 En ningún caso se solicitará certificado médico de infertilidad como requisito para adoptar.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Quaterdecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva familia y entorno, así como conocer la evolución de su desarrollo, el Sistema Estatal DIF, en coordinación con la Procuraduría de Protección Estatal, realizarán su seguimiento continuo, integrado y coordinado en términos de lo previsto por la Ley General.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Quindecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 En caso de que el adoptante sea extranjero con residencia permanente en el territorio nacional, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Sexdecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 La adopción en todo caso será plena e irrevocable
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 31 Septendecies.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 El Sistema Estatal DIF y la Procuraduría de Protección Estatal celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con el Sistema Nacional DIF, la Procuraduría de Protección Federal, con sus pares en las demás entidades federativas o con las autoridades que se requiera.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2022*
-
 ###### Artículo 32.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2022*
 
 Tratándose de adopción internacional, la legislación aplicable deberá disponer lo necesario para asegurar que los derechos de niñas, niños y adolescentes que sean adoptados, sean garantizados en todo momento y se ajusten al principio del interés superior de la niñez, así como garantizar que esta adopción no sea realizada para fines de venta, sustracción, retención u ocultación ilícita, tráfico, trata de personas, explotación, las peores formas de trabajo infantil o cualquier ilícito en contra de los mismos.
 
@@ -779,9 +779,9 @@ Para la revocación de las autorizaciones e inhabilitación a que se refiere est
 
 Cualquier persona podrá presentar una queja ante el Sistema Estatal DIF si considera que se actualizan los supuestos previstos en el primer párrafo de este artículo.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2022*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2022*
 
 Las autoridades competentes en materia de desarrollo integral de la familia e instituciones públicas y privadas en el Estado, ofrecerán orientación, cursos y asesorías gratuitas, así como servicios terapéuticos en materia de pareja, de maternidad y paternidad, entre otros.
 
@@ -843,9 +843,9 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 Niñas, niños y adolescentes tienen derecho a vivir en un medio ambiente sano y sustentable, y en condiciones que permitan su desarrollo, bienestar, crecimiento saludable y armonioso, físico, mental, material, espiritual, ético, cultural y social.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
-
 ###### Artículo 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
 
 Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo, así como ejercer una crianza positiva y respetuosa que abone al desarrollo, bienestar y crecimiento saludable y armonioso. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, coadyuvarán a dicho fin mediante la adopción de las medidas apropiadas.
 
@@ -853,9 +853,9 @@ Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de 
 
 Queda prohibido el uso de los castigos corporales y humillantes que arriesguen la integridad física y emocional del menor de edad, en todos los ámbitos, como método correctivo o disciplinario a niñas, niños o adolescentes.
 
-*ADICIONADO, P.O. 14 DE MAYO DE 2025*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 14 DE MAYO DE 2025*
 
 La legislación Civil del Estado establece como edad mínima para contraer matrimonio los 18 años de edad, por tanto, queda prohibido el matrimonio de personas que no cumplan al menos con esa edad.
 
@@ -867,9 +867,9 @@ Estas medidas deberán establecer acciones afirmativas respecto a niñas, niños
 
 Y A LA INTEGRIDAD PERSONAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
-
 ###### Artículo 44.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
 
 Las niñas, niños y adolescentes tienen derecho a vivir una vida libre de toda forma de violencia, a recibir una crianza positiva y a que se resguarde su integridad personal, a fin de lograr las mejores condiciones de bienestar y el libre desarrollo de su personalidad.
 
@@ -935,9 +935,9 @@ Para el cumplimiento de lo dispuesto en el párrafo anterior, el Sistema Estatal
 
 #### CAPÍTULO DÉCIMO · DEL DERECHO A LA PROTECCIÓN DE LA SALUD Y A LA SEGURIDAD SOCIAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 48.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
 
 Niñas, niños y adolescentes tienen derecho a disfrutar del más alto nivel posible de salud, así como a recibir la prestación de servicios de atención médica y psicológica de calidad gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud física y mental. Las autoridades estatales y municipales en el ámbito de sus respectivas competencias, en relación con los derechos de niñas, niños y adolescentes, se coordinarán a fin de:
 
@@ -1051,9 +1051,9 @@ Niñas, niños y adolescentes con discapacidad tienen derecho en todo momento a 
 
 #### CAPÍTULO DÉCIMO SEGUNDO · DEL DERECHO A LA EDUCACIÓN
 
-*REFORMADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 54.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2023*
 
 Niñas, niños y adolescentes tienen derecho en los términos del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos a una educación de calidad que contribuya al conocimiento de sus propios derechos y, basada en un enfoque de derechos humanos y de igualdad sustantiva, que garantice el respeto a su dignidad humana; el desarrollo armónico de sus potencialidades y personalidad, y fortalezca el respeto a los derechos humanos y a las libertades fundamentales.
 
@@ -1315,9 +1315,9 @@ El órgano jurisdiccional federal competente, con base en este artículo y en la
 
 Niñas, niños y adolescentes gozan de los derechos y garantías de seguridad jurídica y debido proceso establecido en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales, esta Ley y demás disposiciones aplicables.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2026*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2026*
 
 Las autoridades estatales y municipales, que sustancien procedimientos de carácter jurisdiccional o administrativo o que realicen cualquier acto de autoridad en los que estén relacionados niñas, niños o adolescentes, de conformidad con su edad, desarrollo evolutivo, cognitivo y grado de madurez y con base en el deber reforzado de protección para asegurar la igualdad sustantiva y su derecho a una vida libre de violencias, estarán obligadas a observar, cuando menos a:
 
@@ -1401,9 +1401,9 @@ En tanto el Instituto Nacional de Migración determine la condición migratoria 
 
 El principio del interés superior de la niñez será una consideración primordial que se tomará en cuenta durante el procedimiento administrativo migratorio al que estén sujetos niñas, niños y adolescentes migrantes, en el que se estimarán las posibles repercusiones de la decisión que se tome en cada caso.
 
-*REFORMADO, P.O. 19 DE MARZO DE 2026*
-
 ###### Artículo 83.
+
+*REFORMADO, P.O. 19 DE MARZO DE 2026*
 
 Las autoridades competentes deberán observar los procedimientos de atención y protección especial de derechos de niñas, niños y adolescentes migrantes, previstos en la Ley de Migración, su Reglamento, Ley General y demás disposiciones jurídicas aplicables, debiendo observar en todo momento el principio del interés superior de la niñez, la perspectiva de género y de derechos humanos, así como los estándares internacionales en ambas materias.
 
@@ -1429,9 +1429,9 @@ Está prohibido devolver, expulsar, deportar, retornar, rechazar en frontera o n
 
 Cualquier decisión sobre la devolución de una niña, niño o adolescente al país de origen o a un tercer país seguro, sólo podrá basarse en los requerimientos de su interés superior.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 89.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE MAYO DE 2023*
 
 En caso de que el Sistema Estatal DIF identifique, mediante una evaluación inicial, a niñas, niños o adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo, lo comunicaran al Instituto Nacional de Migración, quien, en colaboración con la Coordinación General de la Comisión Mexicana de Ayuda a Refugiados, adoptaran medidas de protección especial.
 
@@ -1447,27 +1447,27 @@ En ningún caso una situación migratoria irregular de niña, niño o adolescent
 
 #### CAPÍTULO VIGÉSIMO PRIMERO · DEL DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN, ASÍ COMO A LOS SERVICIOS DE RADIODIFUSIÓN Y TELECOMUNICACIONES, INCLUIDO EL DE BANDA ANCHA E INTERNET
 
-*REFORMADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 17 DE MAYO DE 2023*
 
 Niñas, niños y adolescentes gozan del derecho de acceso universal a las Tecnologías de la Información y Comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet establecidos en la Constitución Política de los Estados Unidos Mexicanos. Para el ejercicio de dicho derecho, se estará a lo dispuesto en la Ley Federal de Telecomunicaciones y Radiodifusión.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 92 Bis.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 El Estado garantizará a niñas, niños y adolescentes su integración a la sociedad de la información y el conocimiento, acorde a los fines establecidos en el artículo 3o. constitucional, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad.
 
-*ADICIONADO, P.O. 17 DE MAYO DE 2023*
-
 ###### Artículo 92 Ter.
+
+*ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
 Las niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2024*
-
 ###### Artículo 92 Quater.
+
+*ADICIONADO, P.O. 19 DE ENERO DE 2024*
 
 Las autoridades estatales y municipales, en el ámbito de sus competencias, procurarán promover el manejo y uso responsable de las redes sociales de las niñas, niños y adolescentes, mediante el diseño y ejecución de políticas públicas en la materia.
 
@@ -2271,9 +2271,9 @@ III. Los datos que aporten niñas, niños y adolescentes, o por quienes ejerzan 
 
 IV. Cualquier otro elemento o circunstancia de convicción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 140.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 A quienes incurran en las infracciones previstas en el artículo 138 apartado B se les impondrá multa de hasta mil quinientas veces la UMA al momento de realizarse la conducta sancionada.
 

@@ -21,17 +21,17 @@ congress_last_reform: '2016-04-04'
 
 La presente Ley es de orden público, interés social y observancia general en el Estado; su objeto es establecer, fomentar y garantizar el ejercicio de los derechos de los Jóvenes así como definir las políticas públicas dirigidas a la Juventud.
 
-*REFORMADO, P.O. 10 DE MAYO DE 2021*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 10 DE MAYO DE 2021*
 
 Son derechos de los jóvenes los derechos humanos reconocidos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Aguascalientes, los tratados internacionales en los que el Estado Mexicano sea parte y demás ordenamientos aplicables.
 
 Queda prohibida toda discriminación motivada por origen étnico o nacional, sexo, edad, discapacidad, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra situación personal, que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de los jóvenes o de sus padres, representantes legales o tutores.
 
-*ADICIONADO, P.O. 22 DE SEPTIEMBRE DE 2025*
-
 ###### Artículo 2° Bis.
+
+*ADICIONADO, P.O. 22 DE SEPTIEMBRE DE 2025*
 
 Los principios rectores de los programas, el Consejo y las acciones de las autoridades en el Estado en materia de juventud son los siguientes:
 
@@ -85,15 +85,15 @@ X. Dependencia Municipal: Las áreas municipales encargadas de la atención a la
 
 Es responsabilidad del Ejecutivo y de los Ayuntamientos integrar en su Plan Sexenal de Gobierno del Estado o en sus Planes de Desarrollo Municipal según corresponda, proyectos y acciones en beneficio de la Juventud.
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 5°.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2018*
 
 Serán autoridades competentes para elaborar políticas públicas para la Juventud y ejecutoras en materia de la presente Ley, el Ejecutivo, el Consejo, el Instituto y los Ayuntamientos.
 
-*REFORMADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 6°.
+
+*REFORMADO, P.O. 3 DE JULIO DE 2017*
 
 Para la planeación, ejecución, e implementación de las políticas públicas en materia de Juventud las autoridades competentes se auxiliarán del Consejo, las dependencias estatales y/o municipales según corresponda.
 
@@ -171,9 +171,9 @@ XV. Participar libremente y en condiciones de igualdad en el ámbito político d
 
 XVI. Los demás que les reconozcan otras disposiciones legales o reglamentarias.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
-
 ###### ARTÍCULO 8º Bis.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2026*
 
 El Ejecutivo y los Ayuntamientos, en el ámbito de sus respectivas competencias, fomentarán la participación de las juventudes en la formulación y evaluación de las políticas públicas en materia de juventud.
 
@@ -185,9 +185,9 @@ Cuando se lleven a cabo estos ejercicios, la autoridad competente deberá emitir
 
 #### CAPÍTULO III · De las Políticas Públicas en Materia de Juventud
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JUNIO DE 2025*
 
 Las políticas públicas dirigidas a la Juventud son estrategias integrales con enfoque multidisciplinario, diseñadas e implementadas por las autoridades facultadas en la presente Ley dentro de sus respectivos ámbitos competenciales. Su objeto es garantizar el cumplimiento de los derechos de los Jóvenes e impulsar el desarrollo de sus capacidades, que, de forma enunciativa y no limitativa, comprenden las siguientes acciones:
 
@@ -241,13 +241,13 @@ XV. Generar en conjunto con las autoridades en materia electoral, mecanismos y p
 
 XVI. Las demás que sean necesarias para el cumplimiento del objeto de esta Ley.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE JULIO DE 2017*
-
 #### CAPÍTULO IV · Del Consejo
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE JULIO DE 2017*
 
 ###### ARTÍCULO 9° A.
+
+*ADICIONADO, P.O. 3 DE JULIO DE 2017*
 
 Para el cumplimiento de lo que establece el Artículo anterior, se crea el Consejo Estatal de la Juventud de Aguascalientes.
 
@@ -255,9 +255,9 @@ Para el cumplimiento de lo que establece el Artículo anterior, se crea el Conse
 
 El Consejo es el órgano de vinculación, consulta del Instituto y Dependencias Municipales de la Juventud con el propósito de asesorar, proponer, sugerir, plantear, opinar, colaborar, fortalecer y apoyar los planes, proyectos y programas dirigidos al desarrollo integral de la juventud.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 9° B.
+
+*ADICIONADO, P.O. 3 DE JULIO DE 2017*
 
 El Consejo, estará integrado por las siguientes autoridades:
 
@@ -289,9 +289,9 @@ Los cargos del Consejo descritos anteriormente son honoríficos, por lo que no g
 
 Los integrantes referidos en la fracción V del presente artículo durarán en su encargo dos años o hasta en tanto rebasen el rango de edad establecido en la presente ley para ser considerados como jóvenes, con posibilidad de reelegirse por una sola ocasión.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 9° C.
+
+*ADICIONADO, P.O. 3 DE JULIO DE 2017*
 
 Para el cumplimiento de sus funciones y objeto el Consejo, tendrá las siguientes atribuciones:
 
@@ -363,17 +363,17 @@ XVI.- Elaborar su reglamento para la organización, funcionamiento y cumplimento
 
 XVII.- Las demás que señalen otras disposiciones legales o reglamentarias.
 
-*REFORMADO, P.O. 6 DE ENERO DE 2025*
-
 ###### ARTÍCULO 9° D.
+
+*REFORMADO, P.O. 6 DE ENERO DE 2025*
 
 Las personas integrantes del Consejo, tendrán voz y voto, con excepción de la Secretaría Técnica, quien sólo tendrá voz. Las decisiones del Consejo se tomarán por mayoría de votos de sus integrantes. En caso de empate, la Presidencia tendrá voto de calidad.
 
 La Presidencia podrá invitar a las sesiones del Consejo, a representantes de los sectores público, social o privado, previa invitación anexada en la Convocatoria o Citatorio que se emita para la Sesión correspondiente, quienes tendrán derecho a voz, pero sin voto.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 9° E.
+
+*ADICIONADO, P.O. 3 DE JULIO DE 2017*
 
 El Consejo sesionará en forma ordinaria trimestralmente y extraordinaria cuantas veces sea necesario.
 
@@ -419,19 +419,19 @@ X. Promover la incorporación del emprendimiento en los planes y programas de es
 
 XI. Las demás que señalen otras disposiciones legales o reglamentarias.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE ABRIL DE 2018*
-
 #### CAPÍTULO VI · Del Instituto Aguascalentense de la Juventud
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2018*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE ABRIL DE 2018*
 
 ###### ARTÍCULO 11.
 
-El Instituto es la dependencia responsable de la planeación, diseño, desarrollo, implementación y evaluación de políticas públicas en materia de Juventud.
-
 *REFORMADO, P.O. 23 DE ABRIL DE 2018*
 
+El Instituto es la dependencia responsable de la planeación, diseño, desarrollo, implementación y evaluación de políticas públicas en materia de Juventud.
+
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2018*
 
 El Instituto, además de las atribuciones que le otorga la Ley del Instituto Aguascalentense de la Juventud, se encargará de proponer e impulsar políticas públicas que permitan incorporar plenamente a los Jóvenes al desarrollo del Estado; asimismo implementar, en coordinación con las dependencias de los tres órdenes de gobierno, campañas de difusión oportuna de los programas y fondos estatales que tengan por objeto el fomento y financiamiento de proyectos productivos, así como servir de vínculo entre los Jóvenes y aquellas Dependencias afines a estos programas y fondos.
 
@@ -439,15 +439,15 @@ El Instituto contará con un área especial para el control y seguimiento de la 
 
 #### CAPÍTULO VII · De los Ayuntamientos
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2018*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 23 DE ABRIL DE 2018*
 
 Los Ayuntamientos además de formular políticas públicas y desarrollar acciones de atención a los Jóvenes en su ámbito territorial, se coordinarán con el Instituto en la planeación, diseño, implementación y evaluación de las políticas públicas con el objeto de atender a las principales demandas de los Jóvenes dentro de su esfera competencial.
 
-*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2018*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2018*
 
 Los Ayuntamientos deberán incluir en sus Planes de Desarrollo Municipal y en sus programas, las líneas de acción y objetivos para efecto de proyectar e impulsar, en su esfera competencial, proyectos productivos y empresariales de los jóvenes.
 
@@ -457,35 +457,35 @@ Los Ayuntamientos deberán incluir en sus Planes de Desarrollo Municipal y en su
 
 Cualquier persona que realice un acto u omisión que afecte derechos de los Jóvenes, tendrá responsabilidad civil o penal, según corresponda.
 
-*REFORMADO, P.O. 23 DE ENERO DE 2023*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 23 DE ENERO DE 2023*
 
 El servidor público que en el ejercicio de sus funciones afecte derechos de los Jóvenes, será sancionado en términos de la Ley General de Responsabilidades Administrativas y de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, sin perjuicio de la responsabilidad penal o civil en que pueda incurrir.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE ABRIL DE 2026*
-
 #### CAPÍTULO IX · Del Premio Estatal de la Juventud
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE ABRIL DE 2026*
 
 ###### ARTÍCULO 17.
+
+*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
 
 El Premio Estatal de la Juventud es el reconocimiento público otorgado por el Instituto Aguascalentense de la Juventud, cada mes de agosto, a las personas jóvenes o colectivos integrados mayoritariamente por jóvenes, cuya trayectoria, acciones o aportaciones representen un ejemplo de mérito, liderazgo, creatividad o compromiso social, consistente en un estímulo económico o en especie, conforme a las reglas de operación que para tal efecto se emitan.
 
 Este reconocimiento tiene por finalidad estimular a las juventudes para destacar en los ámbitos académico, artístico, científico, cultural, deportivo, ambiental, de mérito cívico, labor altruista, derechos humanos, y en cualquier otro ámbito de impacto benéfico que el Instituto identifique y considere pertinente estimular de manera fundada y motivada; diferenciándose claramente de aquellas iniciativas de carácter empresarial o de emprendimiento productivo reguladas por su legislación específica.
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 18.
+
+*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
 
 A fin de garantizar el principio de equidad y reconocer las distintas etapas de desarrollo, madurez y trayectoria de las juventudes, el otorgamiento del Premio Estatal de la Juventud se realizará mediante categorías diferenciadas por grupos etarios.
 
 Las Reglas de Operación establecerán la segmentación específica de dichos rangos de edad, asegurando que las y los postulantes compitan exclusivamente entre pares de condiciones equiparables. El Instituto deberá garantizar la entrega del reconocimiento y el estímulo correspondiente a los ganadores de cada una de las categorías etarias establecidas para cada ámbito.
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
-
 ###### ARTÍCULO 19.
+
+*ADICIONADO, P.O. 20 DE ABRIL DE 2026*
 
 El análisis, dictaminación y selección de las personas ganadoras del premio estará a cargo de un Comité Evaluador, que operará conforme a lo dispuesto en las reglas de operación y bajo los principios de imparcialidad, transparencia, objetividad e inclusión.
 

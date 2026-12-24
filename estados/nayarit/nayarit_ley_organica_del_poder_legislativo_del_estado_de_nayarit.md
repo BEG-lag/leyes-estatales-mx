@@ -116,9 +116,9 @@ La Legislatura podrá organizar y participar en reuniones nacionales o regionale
 
 #### CAPÍTULO II · INSTALACIÓN DE LA LEGISLATURA
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 11.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 En el año de la elección ordinaria para la renovación del Congreso, la Mesa Directiva de la Diputación Permanente, se constituirá en Comisión Instaladora de la Legislatura que le sucederá, lo que deberá comunicar por escrito dentro de los primeros 10 días del mes de agosto al Instituto Estatal Electoral y al Tribunal Estatal Electoral.
 
@@ -186,9 +186,9 @@ Cuando se trate de sesiones inaugurales de cada período, así como todas aquell
 
 #### CAPÍTULO III · DERECHOS Y OBLIGACIONES DE LOS DIPUTADOS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 18.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
 
 Los diputados entrarán en el ejercicio de sus cargos inmediatamente después de rendir la protesta de Ley, quedando al momento investidos de las prerrogativas que otorga la Constitución local.
 
@@ -250,9 +250,9 @@ XVII. Contar con una cuenta de correo electrónico oficial, y
 
 XVIII. Los demás que contemple la Constitución General, la Constitución Local, esta Ley y el Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE SEPTIEMBRE DE 2022*
 
 Son obligaciones de las y los diputados:
 
@@ -388,9 +388,9 @@ La Asamblea es la instancia resolutiva de las leyes, decretos y acuerdos que com
 
 #### CAPÍTULO II · COMISIÓN DE GOBIERNO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Al inicio del período del Congreso, previa declaratoria de constitución de los grupos parlamentarios, asociación parlamentaria plural y representaciones parlamentarias, el pleno aprobará la conformación de la Comisión de Gobierno que fungirá durante el ejercicio constitucional de la Legislatura, misma que estará integrada en los siguientes términos:
 
@@ -408,9 +408,9 @@ d) Secretario.
 
 El Presidente del Congreso hará la declaratoria de constitución de este órgano de gobierno, el cual a partir de ese momento ejercerá sus atribuciones.
 
-*REFORMADO, P.O. 16 DE JULIO DE 2011*
-
 ###### Artículo 35.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2011*
 
 La Comisión de Gobierno fungirá como una instancia de dirección a fin de optimizar el ejercicio de las funciones legislativas, políticas y administrativas de la Cámara de Diputados. Los acuerdos que tome esta Comisión se adoptarán por votación ponderada, es decir en atención al porcentaje de representación que corresponda al número de diputados de cada partido, respecto del total de la Asamblea, y en caso de empate el presidente tendrá voto de calidad.
 
@@ -462,9 +462,9 @@ XI.- Autorizar la celebración y el desahogo de sesiones del Pleno o reuniones d
 
 XII.- Las demás que se deriven de esta ley, su reglamento y las que determine la Asamblea Legislativa.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 El presidente de la Comisión de Gobierno tendrá como funciones principales la coordinación, organización y seguimiento de las actividades político-legislativas del Congreso, así como las tareas administrativas y laborales que correspondan conforme a la ley y a su reglamento. Podrá establecer sistemas de enlace con los demás integrantes de los grupos parlamentarios, asociación parlamentaria plural y representaciones parlamentarias, sobre la base del respeto recíproco e impulso a las actividades que le son propias.
 
@@ -526,9 +526,9 @@ Todos los documentos que reciba la Mesa Directiva en el desahogo de las sesiones
 
 Corresponde a los integrantes de la Mesa Directiva, bajo la autoridad de su presidente, preservar la libertad de las deliberaciones en el recinto de las sesiones, cuidar la efectividad del trabajo legislativo y aplicar con imparcialidad y objetividad las disposiciones de esta ley, del reglamento y de los acuerdos del pleno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 47.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2022*
 
 Son atribuciones y obligaciones del Presidente o Presidenta de la Mesa Directiva:
 
@@ -664,33 +664,33 @@ En el caso de que la modificación o cambio implique la salida de un diputado o 
 
 La documentación a que se refiere el artículo anterior se entregará a más tardar en la tercera sesión del primer período ordinario de sesiones, salvo los casos específicos a que hace mención esta ley.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 61.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 El Presidente o Presidenta de la Mesa Directiva al recibir la documentación de la constitución de grupo o asociación parlamentaria plural previo cumplimiento de requisitos, informará a la Asamblea en la sesión inmediata el número de grupos y asociación parlamentaria plural en su caso, su denominación, sus integrantes y el nombre del coordinador; y a partir de ese momento iniciarán sus funciones previstas en la presente ley.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 Los grupos parlamentarios dispondrán de recursos humanos, financieros y materiales necesarios para el cumplimiento de sus funciones de acuerdo a su representación proporcional y de las posibilidades del presupuesto del Congreso.
 
-*REFORMADO, P.O. 4 DE MARZO DE 2014*
-
 ###### Artículo 63.
+
+*REFORMADO, P.O. 4 DE MARZO DE 2014*
 
 Los recursos financieros que se asignen a los grupos parlamentarios se otorgarán conforme al calendario aprobado en el presupuesto de egresos del Congreso.
 
-*REFORMADO, P.O. 4 DE MARZO DE 2014*
-
 ###### Artículo 64.
+
+*REFORMADO, P.O. 4 DE MARZO DE 2014*
 
 Los grupos parlamentarios están obligados a destinar los recursos que se les otorgan exclusivamente para el cumplimiento de sus funciones.
 
-*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO VI · ASOCIACIÓN PARLAMENTARIA PLURAL
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 65.
 
@@ -706,15 +706,15 @@ Si en el curso de la Legislatura se modificase la integración de la asociación
 
 La Asociación Parlamentaria Plural dispondrá de recursos humanos, financieros y materiales necesarios para el cumplimiento de sus funciones de acuerdo a su representación proporcional y de las posibilidades del presupuesto del Congreso.
 
-*REFORMADA SU NUMERACIÓN, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 #### CAPÍTULO VII · COMISIONES LEGISLATIVAS
+
+*REFORMADA SU NUMERACIÓN, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE ABRIL DE 2018*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE ABRIL DE 2018*
 
 Las comisiones legislativas son órganos colegiados internos del Congreso, que conformados por diputados, tienen por objeto el conocimiento, estudio, análisis y dictamen de las iniciativas, así como presentar iniciativas con carácter de dictamen y comunicaciones presentadas a la Asamblea, dentro del procedimiento legislativo que establece la ley.
 
@@ -822,9 +822,9 @@ Las comisiones ordinarias serán presididas por una junta directiva en los cargo
 
 La coordinación de cada Grupo Parlamentario, podrá acreditar a cualquiera de sus integrantes para que asista con voz a cada reunión que se programe, esto con independencia del derecho que le asiste a cada diputado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MARZO DE 2014*
-
 ###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MARZO DE 2014*
 
 La competencia de las comisiones ordinarias se derivará de su propia denominación y ámbito definidos por el reglamento. Su funcionamiento será colegiado, deberá contar con más de la mitad de sus integrantes para sesionar válidamente y sus resoluciones se tomarán por mayoría de votos, mediante sistemas de votación económica o electrónica.
 
@@ -892,15 +892,15 @@ El orden del día que se genere con motivo de un citatorio a reunión de Comisio
 
 ##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 75.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 La estructura técnica del Congreso se integra por la Secretaría General, la Oficialía Mayor, la Contraloría Interna y la Auditoría Superior del Estado, siendo la Comisión de Gobierno la autoridad administrativa inmediata.
 
-*REFORMADO, P.O. 1 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 76.
+
+*REFORMADO, P.O. 1 DE NOVIEMBRE DE 2017*
 
 Los titulares de los órganos técnicos serán propuestos por la Comisión de Gobierno, requiriéndose para su designación el voto afirmativo de las dos terceras partes de los integrantes de la Asamblea. Solo podrán ser removidos de sus cargos por causa de responsabilidad en términos de lo previsto por el Título Octavo de la Constitución Local y la Ley en materia de Responsabilidades Administrativas.
 
@@ -932,9 +932,9 @@ e) Departamentos.
 
 Los servidores públicos del Congreso a que se hace referencia en la presente sección, no podrán durante el período de sus funciones, desempeñar otra comisión o empleo de la Federación, Estado o Municipio por el cual disfrute sueldo.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 77.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 Son parte de la estructura orgánica de la Comisión de Gobierno, las unidades administrativas que a continuación se indican:
 
@@ -964,9 +964,9 @@ VII. Coordinación de Archivos.
 
 ##### SECCIÓN SEGUNDA · SECRETARÍA GENERAL
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Secretaría General del Congreso es el órgano técnico que auxilia y asesora jurídicamente a los Órganos de Gobierno Interior del Poder Legislativo; cuenta con la atribución de realizar los estudios de investigación y de atender las etapas del proceso legislativo, así como dirigir la defensa legal de los asuntos jurídico-parlamentarios en los términos de la presente Ley y su Reglamento.
 
@@ -1020,9 +1020,9 @@ V. Acreditar ante la Comisión de Gobierno los conocimientos y experiencia neces
 
 ##### SECCIÓN TERCERA · OFICIALÍA MAYOR
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 80.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Oficialía Mayor es el órgano técnico responsable de la planeación, programación, presupuestación, organización, dirección, ejecución y seguimiento de las funciones y actividades económico-administrativas del Congreso, así como de establecer los mecanismos adecuados para la administración y desarrollo del personal y el suministro de bienes y la prestación de servicios administrativos, con la finalidad de atender las necesidades de recursos humanos, materiales y financieros que requieran los diferentes Órganos de Gobierno y la estructura técnica y administrativa del Congreso.
 
@@ -1066,9 +1066,9 @@ IV. Secretaría Técnica.
 
 V. Derogada.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 81.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La administración y ejercicio de los recursos financieros estará a cargo de la Dirección de Tesorería, misma que dará cuenta comprobada de su aplicación a la Comisión de Hacienda, Cuenta Pública y Presupuesto, en los términos de la presente ley.
 
@@ -1082,9 +1082,9 @@ La administración de los recursos se realizará conforme a los principios seña
 
 ##### SECCIÓN CUARTA · CONTRALORÍA INTERNA
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
-
 ###### Artículo 82.
+
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 La Contraloría Interna es el órgano interno de control y la dependencia competente para promover el desarrollo administrativo institucional y verificar el cumplimiento de las obligaciones administrativas y legales de las personas servidoras públicas del Congreso. Para el ejercicio de sus atribuciones, podrá realizar investigaciones y auditorías, así como recibir, investigar, substanciar y resolver las quejas respecto de la aplicación de los procedimientos y sanciones inherentes a las responsabilidades administrativas de conformidad con la presente Ley, el Reglamento, la Ley General de Responsabilidades Administrativas y demás ordenamientos jurídicos aplicables.
 
@@ -1132,13 +1132,13 @@ IV. No haber desempeñado durante el último año, algún cargo de dirección de
 
 V. Acreditar ante la Comisión de Gobierno el perfil, conocimiento y experiencia necesaria de al menos tres años en lo relativo al cargo.
 
-*ADICIONADA, P.O. 1 DE DICIEMBRE DE 2021*
-
 ##### SECCIÓN QUINTA · UNIDAD PARA LA IGUALDAD DE GÉNERO
 
-*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
+*ADICIONADA, P.O. 1 DE DICIEMBRE DE 2021*
 
 ###### Artículo 83 Bis.
+
+*ADICIONADO, P.O. 1 DE DICIEMBRE DE 2021*
 
 El Congreso contará con una Unidad para la Igualdad de Género, la cual tendrá como objeto garantizar de manera efectiva el derecho fundamental a la igualdad entre mujeres y hombres, encargada de diseñar e implementar las estrategias para la transversalización de la perspectiva de género y una política protectora de derechos humanos e igualdad sustantiva, a través del fomento, promoción y generación de acciones y políticas públicas, dentro de su marco competencial.
 
@@ -1200,9 +1200,9 @@ El procedimiento legislativo lo constituye la suma de actos concatenados de util
 
 Son medios de difusión oficial de las actividades del Congreso, la Gaceta Parlamentaria y la página de internet. El reglamento establecerá los criterios para su regulación específica.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 86.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 La iniciativa y formación de leyes, o decretos a que se refiere la Constitución local, así como los acuerdos que son de la competencia exclusiva de los diputados, deberán presentarse invariablemente por conducto de la Secretaría General, quien tendrá bajo su resguardo y custodia el documento original y el documento electrónico.
 
@@ -1214,15 +1214,15 @@ Toda iniciativa por acuerdo del presidente de la Mesa Directiva se turnará por 
 
 Las iniciativas con carácter de dictamen se presentarán al Pleno del Congreso o a la Diputación Permanente, a través de las Comisiones Legislativas correspondientes.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
-
 ###### Artículo 87.
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2013*
 
 La Secretaría General por conducto de la Coordinación de Registro Documental y Estadística Parlamentaria llevará el control y registro de las iniciativas presentadas al Congreso, cuidando que contengan los requisitos legales para su desahogo legislativo.
 
-*REFORMADO, P.O. 2 DE JULIO DE 2011*
-
 ###### Artículo 88.
+
+*REFORMADO, P.O. 2 DE JULIO DE 2011*
 
 Toda iniciativa presentada será publicada en la Gaceta Parlamentaria, página de internet y deberá remitirse vía actuación electrónica a los integrantes de la Legislatura.
 
@@ -1310,9 +1310,9 @@ VI. La iniciativa de Acuerdo, que contenga declaraciones legislativas, administr
 
 Las iniciativas con carácter de dictamen provenientes de las Comisiones Legislativas en asuntos de su competencia, pasarán a discusión del Pleno o de la Diputación Permanente, atendiendo lo dispuesto por el presente artículo.
 
-*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 95.
+
+*REFORMADO, P.O. 9 DE SEPTIEMBRE DE 2022*
 
 La iniciativa de Acuerdo, podrá ser presentada de manera individual por los diputados o a través de los grupos parlamentarios o asociación parlamentaria plural. Su dictaminación y trámite se ajustará al reglamento.
 
@@ -1420,9 +1420,9 @@ Se implementarán capacitaciones constantes para incrementar el conocimiento de 
 
 El Oficial Mayor propondrá a la Comisión de Gobierno, los lineamientos que regularán la actividad del área de capacitación.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2022*
-
 ###### Artículo 104.
+
+*REFORMADO, P.O. 13 DE JULIO DE 2022*
 
 El Servicio Profesional de Carrera se establecerá preferentemente para los trabajadores de confianza al que podrán agregarse los trabajadores de base, tomando en cuenta lo que establece al efecto la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado de Nayarit y la legislación aplicable.
 
@@ -1430,27 +1430,27 @@ El Servicio Profesional de Carrera se establecerá preferentemente para los trab
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 105.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 La facultad fiscalizadora del Congreso se ejercerá por conducto de la Auditoría Superior del Estado, que tendrá a su cargo la revisión de la cuenta pública de los sujetos de fiscalización, será un órgano con autonomía técnica y de gestión en el ejercicio de sus atribuciones y para decidir sobre su organización interna, funcionamiento y resoluciones, en los términos que disponga su ley.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 106.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 A propuesta de la Comisión de Gobierno y de la Comisión de Hacienda, Cuenta Pública y Presupuesto, la Legislatura designará al Auditor Superior con el voto de las dos terceras partes de sus miembros presentes del Congreso, de conformidad al procedimiento señalado por la Ley de Fiscalización y Rendición de Cuentas del Estado de Nayarit.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 107.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 La Auditoría Superior del Estado para el desempeño de sus funciones contará con las dependencias que al efecto señalen su respectiva Ley y Reglamento, de conformidad con el presupuesto autorizado que le suministrará el Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 108.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE AGOSTO DE 2021*
 
 La Comisión de Hacienda, Cuenta Pública y Presupuesto auditará la gestión financiera y evaluación del desempeño de la Auditoría Superior del Estado; será el conducto de coordinación y comunicación del Congreso y recibirá el informe del resultado de la revisión y fiscalización de las cuentas públicas, emitiendo el dictamen correspondiente que someterá a la aprobación del pleno del Congreso.
 
@@ -1458,15 +1458,15 @@ La Comisión de Hacienda, Cuenta Pública y Presupuesto auditará la gestión fi
 
 Las auditorías a que hace referencia el párrafo anterior, podrán realizarse al ejercicio fiscal en curso y bajo el principio de posterioridad por conducto de la Contraloría Interna del Congreso.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 109.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 En los términos de la ley de la materia, la Auditoría Superior del Estado fiscalizará los ingresos, egresos, manejo, custodia y aplicación de fondos y recursos que afecten las haciendas públicas y el patrimonio de las entidades fiscalizadas, fincando las responsabilidades que procedan conforme a la ley. Asimismo, deberá fiscalizar las acciones del Estado y los Municipios en materia de fondos, recursos locales y deuda pública.
 
-*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
-
 ###### Artículo 110.
+
+*REFORMADO, P.O. 12 DE AGOSTO DE 2021*
 
 El Auditor Superior de la Auditoría Superior del Estado, será el responsable del resguardo y custodia de las cuentas públicas mientras sean exigibles, en los términos que dispone la ley en la materia.
 
@@ -1500,15 +1500,15 @@ Si la falta del Gobernador fuere absoluta y ésta ocurriere en los tres últimos
 
 De no encontrarse en funciones la Legislatura, la Diputación Permanente convocará de inmediato a un periodo extraordinario de sesiones para los efectos correspondientes.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
-
 ### TÍTULO OCTAVO · PLANEACIÓN INSTITUCIONAL
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
 
 #### CAPÍTULO ÚNICO · PLAN DE DESARROLLO INSTITUCIONAL
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
-
 ###### Artículo 117.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
 
 El Plan de Desarrollo Institucional es el documento rector en materia de planeación legislativa y administrativa, en el que se establecen los objetivos generales, las políticas, las estrategias, las líneas de acción y las bases a las que se sujetará el Congreso para el mejor desempeño de las atribuciones que le corresponden, en condiciones de calidad y eficacia.
 
@@ -1520,9 +1520,9 @@ El programa operativo anual al que se sujetarán los Órganos Técnicos del Cong
 
 La coordinación para la integración del programa operativo anual corresponde a la Oficialía Mayor; la evaluación estará a cargo de la Contraloría Interna.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2024*
-
 ###### Artículo 118.
+
+*REFORMADO, P.O. 15 DE OCTUBRE DE 2024*
 
 El Plan contemplará un sistema de planeación por medio del cual se establecerán las prioridades, los objetivos y las metas a alcanzar dentro del periodo constitucional de cada Legislatura, así como las formas de evaluación, debiendo contener como mínimo los siguientes puntos:
 
@@ -1532,9 +1532,9 @@ II. Desarrollo y Fortalecimiento Institucional, y
 
 III. Vinculación Institucional.
 
-*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
-
 ###### Artículo 119.
+
+*ADICIONADO, P.O. 5 DE OCTUBRE DE 2011*
 
 El Plan se elaborará, aprobará y evaluará conforme a los siguientes procedimientos y plazos:
 

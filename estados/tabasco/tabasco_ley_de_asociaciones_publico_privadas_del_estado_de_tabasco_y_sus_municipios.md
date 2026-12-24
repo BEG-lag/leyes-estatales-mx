@@ -325,9 +325,9 @@ I. Otorgar garantías y avales; y
 
 II. Afectar como fuentes o garantías de pago, o en cualquier otra forma, los ingresos estatales o municipales; o en su caso, los derechos al cobro derivados de los mismos contratos.
 
-*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
-
 ###### Artículo 33.
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 El gasto público previsto para los proyectos de asociaciones público privadas se ajustará a las disposiciones de la Constitución Política del Estado Libre y Soberano de Tabasco; de la Ley de Disciplina Financiara de las Entidades Federativas y Municipios; de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios, de la Ley de Deuda Pública del Estado y sus Municipios; de la Ley de Ingresos y del Presupuesto General de Egresos para cada ejercicio fiscal, según corresponda; y demás ordenamientos que resulten aplicables.
 
@@ -1541,9 +1541,9 @@ Para iniciar cualquier procedimiento administrativo o jurisdiccional relativo a 
 
 El Reglamento señalará los montos, términos y condiciones de estas garantías.
 
-*Reformada P.O. 7808 de fecha 05-Julio-2017*
-
 ###### Artículo 160.
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 La autoridad jurisdiccional o administrativa que conozca de una actuación notoriamente improcedente o como táctica meramente dilatoria, podrá imponer a quien la promueva una multa administrativa de cien y hasta dos mil veces el valor diario de la Unidad de Medida y Actualización vigente en la fecha de promoción de la actuación.
 

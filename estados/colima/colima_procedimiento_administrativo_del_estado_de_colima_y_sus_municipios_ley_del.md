@@ -119,9 +119,9 @@ Los particulares colaborarán con las autoridades administrativas en los términ
 
 #### CAPÍTULO PRIMERO · DEL ACTO ADMINISTRATIVO
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 9.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 El acto administrativo es la declaración unilateral de la voluntad emanada de las autoridades administrativas que en el ejercicio de su potestad pública tiene por objeto crear, declarar, reconocer, modificar, transmitir o extinguir derechos u obligaciones respecto de una situación jurídica concreta, y cuya finalidad es la satisfacción del interés público.
 
@@ -277,21 +277,21 @@ Una vez que se determine la afirmativa o negativa ficta, deberá notificarse de 
 
 #### CAPÍTULO SEGUNDO · DE LA NEGATIVA FICTA
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 25.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 La negativa ficta opera ante el silencio de la autoridad de emitir una resolución de manera expresa dentro de los plazos previstos en esta ley. Se entiende que se resuelve en sentido contrario a lo solicitado por el particular, tratándose de actos declarativos o constitutivos. La negativa ficta tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento.
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 26.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Cuando la petición o promoción del particular verse sobre un acto declarativo, no podrá exceder de diez días hábiles el tiempo para que la autoridad administrativa resuelva lo que en derecho corresponda.
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 27.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Cuando la petición o promoción del particular verse sobre un acto constitutivo, no podrá exceder de sesenta días naturales el tiempo para que la autoridad administrativa resuelva lo que en derecho corresponda.
 
@@ -309,17 +309,17 @@ La negativa ficta podrá ser combatida mediante juicio ante el Tribunal de Justi
 
 #### CAPÍTULO TERCERO · DE LA AFIRMATIVA FICTA
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 31.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 La afirmativa ficta se constituye ante la omisión de la autoridad administrativa de dictar una resolución de manera expresa, dentro de los plazos previstos por esta ley, respecto de la solicitud de emitir actos regulativos.
 
 Cuando se declare la afirmativa ficta se entenderá que el acto regulativo se emite para los efectos solicitados por el promovente.
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 32.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Cuando el promovente solicite que se emita un acto regulativo, no deberá exceder de treinta días hábiles el plazo para que la autoridad administrativa resuelva como en derecho corresponda.
 
@@ -335,9 +335,9 @@ La autoridad administrativa podrá desestimar la solicitud de certificación de 
 
 Contra la resolución expresa que emita la autoridad administrativa desestimando la solicitud de certificación de afirmativa ficta podrá el interesado promover juicio contencioso administrativo ante el Tribunal de Justicia Administrativa del Estado.
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 34.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Si dentro del plazo de tres días hábiles previsto en el artículo anterior la autoridad administrativa no se pronuncia sobre la certificación de afirmativa ficta, el interesado estará habilitado para presentar por escrito la solicitud de declaración de afirmativa ficta directamente ante el Tribunal de Justicia Administrativa del Estado, acompañando las constancias y documentos que acrediten el cumplimiento de los requisitos establecidos en las normas jurídicas aplicables al caso concreto, así como el acuse de recibo de la solicitud no resuelta. El Tribunal sustanciará dicha solicitud mediante el procedimiento especial previsto en la Ley de Justicia Administrativa del Estado de Colima, resolviendo lo que en derecho corresponda.
 
@@ -927,9 +927,9 @@ Las autoridades administrativas no podrán variar el contenido de las resolucion
 
 Todo interesado podrá desistirse del procedimiento administrativo que promueva o, cuando ello no esté prohibido por la ley, renunciar a sus derechos. En el caso de que el escrito de iniciación se hubiera formulado por dos o más interesados, el desistimiento o la renuncia sólo afectará a aquel que lo hubiese formulado. El desistimiento o la renuncia podrán ser promovidos por el interesado o por su representante legal, siempre y cuando éste último tenga facultades para ello.
 
-*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
-
 ###### Artículo 117.
+
+*Reformado. Decreto 157. P.O. Núm. 94, 27 de septiembre 2025*
 
 Las autoridades administrativas, en el ejercicio de su función pública, podrán celebrar acuerdos, convenios o contratos con particulares u otras autoridades, siempre que no sean contrarios al ordenamiento jurídico, no versen sobre materias que no sean susceptibles de transacción y tengan por objeto satisfacer el interés público que tienen encomendado o un fin de utilidad social, con el alcance, efectos y régimen jurídico específico que, en su caso, prevea la disposición especial aplicable; pudiendo, a través de tales instrumentos, poner fin a procedimientos administrativos, resolver diferendos o acordar la prestación de actividades, obras o servicios.
 

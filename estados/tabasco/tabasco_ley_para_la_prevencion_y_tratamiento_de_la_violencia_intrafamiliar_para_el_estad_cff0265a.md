@@ -59,9 +59,9 @@ VIII. FAMILIA EN RIESGO DE VIOLENCIA INTRAFAMILIAR: La constituida por dos o má
 
 IX. Procuraduría Estatal: Procuraduría Estatal de Protección de la Familia y de los Derechos de las Niñas, Niños y Adolescentes.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 3.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 La aplicación de la presente Ley corresponde al Titular del Poder Ejecutivo del Estado, al DIF Estatal por conducto de la Procuraduría Estatal y a los Ayuntamientos en sus respectivos ámbitos de competencia, por conducto de los DIF municipales.
 
@@ -69,9 +69,9 @@ La aplicación de la presente Ley corresponde al Titular del Poder Ejecutivo del
 
 Para el desempeño de sus funciones la Procuraduría Estatal, contará con el apoyo y colaboración de la Fiscalía General del Estado y del Poder Judicial del Estado.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 4.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Corresponde al Fiscal la investigación de los hechos de carácter delictivo, quien contará con la colaboración del DIF ESTATAL a través de la Procuraduría Estatal mediante valoraciones psicológicas e informes de trabajo social, los cuales validará el órgano investigador como medio de prueba para la determinación jurídica correspondiente.
 
@@ -215,9 +215,9 @@ El tratamiento a quienes incurran en actos de violencia intrafamiliar, se basar�
 
 Se podrá hacer extensivo el tratamiento en instituciones públicas a quienes cuenten con sentencia ejecutoriada relacionada con eventos de violencia intrafamiliar, a solicitud de la autoridad jurisdiccional, de acuerdo con las facultades que tiene conferidas el Juez Penal o Familiar, o bien a solicitud del propio interesado.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 13.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Corresponde a la Procuraduría Estatal:
 
@@ -263,9 +263,9 @@ VIII. Promover acciones y programas de protección social a los receptores de vi
 
 IX. Las demás que le asigne el Consejo, con base en la presente Ley.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 15.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Corresponde a la Fiscalía General del Estado:
 
@@ -293,9 +293,9 @@ X. Ejecutar programas orientados a la prevención y tratamiento de la violencia 
 
 XI. La demás que acuerde el Consejo, con base en la presente Ley.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 16.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Corresponde a la Secretaría de Seguridad y Protección Ciudadana de Tabasco, las siguientes funciones:
 
@@ -349,15 +349,15 @@ Los órganos jurisdiccionales a través de sus titulares, y una vez que conozcan
 
 #### CAPÍTULO ÚNICO · DEL SEGUIMIENTO A LAS DENUNCIAS DE VIOLENCIA INTRAFAMILIAR.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 20.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Cuando la Procuraduría Estatal conozca de un caso de violencia intrafamiliar, procederá a evaluar física y emocionalmente a las personas receptoras de tal violencia y someterá a los generadores a una terapia psicológica, basada en modelos reeducativos, a fin de mejorar las relaciones familiares.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 21.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Cuando el Fiscal conozca de un asunto relacionado con violencia intrafamiliar, lo hará del conocimiento de la Procuraduría Estatal, para que ésta brinde al receptor o receptores el tratamiento psicológico que se requiera.
 
@@ -365,39 +365,39 @@ Cuando el Fiscal conozca de un asunto relacionado con violencia intrafamiliar, l
 
 Cuando la Procuraduría Estatal conozca directamente de un caso de violencia intrafamiliar que pueda ser constitutivo de delito, lo hará del conocimiento del Fiscal, remitiéndole los documentos o pruebas de que disponga.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 22.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Cuando el Fiscal lo estime pertinente, solicitará a la Procuraduría Estatal, los dictámenes psicológicos y de trabajo social, para la integración de una averiguación previa relacionada con casos de violencia intrafamiliar.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 23.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 La Procuraduría Estatal, una vez aplicado el tratamiento especializado a que se refiere el Artículo 21 de esta ley, determinará si el receptor puede seguir integrado al seno familiar, en caso contrario, realizará las acciones pertinentes para brindar seguridad física y mental al receptor, solicitando su separación al Juez como medida cautelar.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 24.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 En los casos en que un receptor menor de edad o incapaz, víctima de maltrato, de abandono o en cualquiera otra circunstancia, se presente ante el Fiscal, éste deberá intervenir otorgando la más amplia protección que en derecho proceda y que requiera, debiendo dar aviso a la Procuraduría Estatal para su atención y representación legal.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 25.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Cuando las Niñas, los Niños y los Adolescentes o incapaces, abandonados o maltratados, que sean acogidos por el DIF ESTATAL en calidad de expósitos, en los términos que señala la Ley del Sistema Estatal de Asistencia Social, y que por causas o motivos debidamente fundados no puedan reintegrarse a su seno familiar, quedarán bajo tutela y custodia del DIF Estatal, que procurará la adopción de los menores en las formas y términos establecidos por el Código Civil y de Procedimientos Civiles para el Estado de Tabasco.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 26.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Queda prohibido a cualquier unidad de las instituciones que protegen a las Niñas, los Niños y los Adolescentes y que tengan conocimiento de asuntos en los que sean señalados menores como presuntos infractores o víctimas de delitos, la publicación que propicie su identificación, así como el dar a conocer documentos y datos registrados captados con motivo de hechos o investigaciones practicadas por el Fiscal.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 27.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Sólo a petición u orden expresa, fundada y motivada por la autoridad persecutora de delitos, administrativa o judicial competente, así como el Consejo Tutelar para Menores Infractores del Estado, se podrá acceder a proporcionar información y entregar constancias o certificaciones sobre datos y documentos que obren en el archivo de la institución relacionados con las Niñas, los Niños y los Adolescentes y víctimas de delitos o presuntos infractores.
 
@@ -405,15 +405,15 @@ Sólo a petición u orden expresa, fundada y motivada por la autoridad persecuto
 
 En la aplicación de esta Ley se promoverá y vigilará la observancia de los derechos de los receptores, por parte de las autoridades responsables procurando siempre la correcta aplicación de los medios legales y materiales pertinentes para prevenir cualquier violación a los mismos y en su caso, para restituirlos en el goce y ejercicio de sus derechos, sin perjuicio de las sanciones administrativas, penales o civiles que procedan.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 29.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Cuando el padre o la madre sustraiga a sus menores hijos de la custodia de quien legalmente la ejerce, éste podrá acudir a la Procuraduría Estatal, a efecto de que esta Institución realice labores de trabajo social y en caso necesario terapias psicológicas, a fin de solucionar el problema.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 30.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Es responsabilidad de los centros educativos, hospitales, clínicas, centros de salud públicos y privados, consultorios particulares y demás centros de atención de la salud física y mental, informar a la Procuraduría Estatal la sospecha del maltrato de las víctimas de la violencia intrafamiliar y en caso de que ésta se confirme, iniciar la rehabilitación del generador de tal violencia con asesoría del DIF ESTATAL.
 
@@ -421,9 +421,9 @@ Es responsabilidad de los centros educativos, hospitales, clínicas, centros de 
 
 #### CAPÍTULO I · DEL PROCEDIMIENTO CONCILIATORIO
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 31.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 Las partes en un conflicto de violencia intrafamiliar podrán resolver sus diferencias mediante el procedimiento de conciliación ante la Procuraduría Estatal, excepto aquellas controversias que versen sobre acciones o derechos del estado civil irrenunciables o delitos que se persigan de oficio.
 
@@ -437,9 +437,9 @@ Al iniciarse la audiencia, el conciliador procederá a buscar la avenencia entre
 
 Si las partes llegan a la conciliación se celebrará un convenio que será firmado por quienes intervengan en él.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 34.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 De no lograrse la conciliación, la Procuraduría Estatal continuará con el procedimiento que concluirá con una resolución, que será de carácter vinculatorio y exigible para ambas partes.
 
@@ -497,17 +497,17 @@ II. Arresto hasta por 36 horas.
 
 En caso de reincidencia se duplicará la multa que se hubiere impuesto.
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 40.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 La Procuraduría Estatal, antes de decretar una medida de apremio o una sanción deberá cerciorarse que el infractor fue debidamente notificado del citatorio o, en su caso de la resolución.
 
 #### CAPITULO III · DE LOS RECURSOS
 
-*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
-
 ###### ARTÍCULO 41.
+
+*Reformado P.O. 8462 “B” de fecha 11-Oct-2023*
 
 La resolución y sanciones que emita la Procuraduría Estatal, podrán ser impugnadas mediante el Recurso de Revisión, mismo que deberá interponerse dentro del término de tres días naturales, siguientes al de la notificación del acto que se impugne.
 

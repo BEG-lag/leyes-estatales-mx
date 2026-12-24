@@ -24,9 +24,9 @@ Y LA FIRMA ELECTRONICA
 
 *REFORMADO, P.O. 21 DE MAYO DE 2011*
 
-(REF. DEC. 252, P.O. 53, SUP. 1 25 DICIEMBRE 2010)
-
 ###### Artículo 1º.
+
+(REF. DEC. 252, P.O. 53, SUP. 1 25 DICIEMBRE 2010)
 
 La Hacienda Pública del Estado de Colima, para cubrir el gasto público y demás obligaciones a su cargo, percibirá en cada ejercicio fiscal los ingresos públicos derivados de las contribuciones y sus accesorios, productos, aprovechamientos, participaciones en ingresos federales, aportaciones y transferencias de recursos federalizados, empréstitos, apoyos y subsidios federales, así como los demás que se decreten excepcionalmente.
 
@@ -286,9 +286,9 @@ XVIII. Unidad de Medida de Actualización: al valor diario de la Unidad de Medid
 
 #### CAPITULO II · DE LOS MEDIOS ELECTRONICOS Y LA FIRMA ELECTRONICA
 
-*ADICIONADO DEC. 325 P.O. NO. 24, SUPL. 01, 21 DE MAYO DE 2011*
-
 ###### Artículo 23 BIS.
+
+*ADICIONADO DEC. 325 P.O. NO. 24, SUPL. 01, 21 DE MAYO DE 2011*
 
 *ADICIONADO DEC. 325 P.O. NO. 24, SUPL. 01, 21 DE MAYO DE 2011*
 
@@ -374,9 +374,9 @@ El plazo referido en el primer párrafo de este artículo se interrumpe cuando s
 
 Toda persona física o moral que, conforme a las leyes, esté en ejercicio de sus derechos civiles, puede comparecer ante las autoridades fiscales del Estado por sí o por su representante legal.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 27.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 En ningún trámite administrativo se admitirá la gestión de negocios. La representación de las personas físicas o morales ante las autoridades fiscales, se hará mediante escritura pública o en carta poder firmada ante dos testigos y ratificadas las firmas del otorgante y testigos ante las autoridades fiscales, notario o fedatario público, acompañando copia de la identificación del contribuyente o representante legal, previo cotejo con su original.
 
@@ -390,9 +390,9 @@ Quien promueva a nombre de otro deberá acreditar que la representación le fue 
 
 Para los efectos de este artículo, las escrituras públicas que se contengan en documentos digitales en los términos de lo dispuesto por el artículo 1725 Bis del Código Civil para el Estado de Colima, deberán contener firma electrónica certificada del fedatario público.
 
-(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
-
 ###### Artículo 28.
+
+(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
 
 El pago de las contribuciones, sus accesorios y aprovechamientos deberá hacerse en efectivo y en moneda nacional, salvo que las disposiciones aplicables establezcan que se haga en especie. Se aceptarán también como medio de pago los cheques certificados o de caja. Los cheques personales sin certificar podrán aceptarse solo en los casos en que el pago se realice a través de una institución bancaria y el cheque que se expida sea del mismo banco.
 
@@ -586,9 +586,9 @@ IX.- Señalar domicilio fiscal en el Estado; y
 
 X.- Las demás que dispongan las leyes fiscales.
 
-(ADIC. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 37 BIS.
+
+(ADIC. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Las dependencias, los organismos descentralizados y los órganos desconcentrados del Poder Ejecutivo del Estado, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con los particulares que:
 
@@ -710,9 +710,9 @@ En los casos en que el contribuyente en forma espontánea y sin que medie requer
 
 Las facultades de la Secretaría para investigar hechos constitutivos de delitos en materia fiscal, no se extinguirán conforme a este artículo.
 
-*REFORMADA DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
-
 ###### Artículo 44.
+
+*REFORMADA DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
 
 Cuando las personas obligadas a presentar declaraciones, solicitudes o avisos al Registro Estatal de Contribuyentes y demás documentos no lo hagan dentro de los plazos señalados en las disposiciones fiscales, las autoridades fiscales exigirán la presentación del documento respectivo ante las oficinas correspondientes, procediendo de la siguiente forma:
 
@@ -726,9 +726,9 @@ Si la declaración se presenta después de haberse notificado al contribuyente l
 
 En caso del incumplimiento a tres o más requerimientos respecto de la misma obligación, se pondrán los hechos en conocimiento de la autoridad competente, para que se proceda por desobediencia a mandato legítimo de autoridad competente.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 44 BIS.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Las autoridades fiscales podrán solicitar a los contribuyentes, responsables solidarios o terceros, datos, informes o documentos adicionales, que consideren necesarios para aclarar la información asentada en las declaraciones de pago, normales y complementarias.
 
@@ -736,9 +736,9 @@ Las personas antes mencionadas deberán proporcionar la información solicitada 
 
 No se considerará que las autoridades fiscales inician el ejercicio de sus facultades de comprobación, cuando únicamente soliciten los datos, informes y documentos a que se refiere este artículo, por lo que podrán ejercerlas en cualquier momento.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 44 BIS 1.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Las autoridades fiscales podrán llevar a cabo actos para verificar la inscripción en el Registro Estatal de Contribuyentes, así como para constatar que los datos proporcionados a este registro por los contribuyentes inscritos sean correctos, verificando los datos relacionados con la identidad, domicilio, actividad preponderante, fecha de inicio de las operaciones gravadas y demás datos que se hayan manifestado para los efectos de dicho registro, sin que por ello se considere que las autoridades fiscales inician sus facultades de comprobación.
 
@@ -762,9 +762,9 @@ VI.- Allegarse las pruebas necesarias para formular denuncia, querella o declara
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inicia con el primer acto que se notifique al contribuyente.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 46.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Las autoridades fiscales podrán emplear las medidas de apremio que se indican a continuación, cuando los contribuyentes, los responsables solidarios o terceros relacionados con ellos, impidan de cualquier forma o por cualquier medio el inicio o desarrollo de sus facultades, observando estrictamente el siguiente orden:
 
@@ -784,9 +784,9 @@ IV.- Solicitar a la autoridad competente se proceda por desobediencia o resisten
 
 Las autoridades fiscales no aplicarán la medida de apremio prevista en la fracción I, cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, no atiendan las solicitudes de información o los requerimientos de documentación que les realicen las autoridades fiscales, o al atenderlos no proporcionen lo solicitado; cuando se nieguen a proporcionar la contabilidad con la cual acrediten el cumplimiento de las disposiciones fiscales a que estén obligados, o cuando destruyan o alteren la misma.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 46 BIS.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 El aseguramiento precautorio de los bienes o de la negociación de los contribuyentes o los responsables solidarios, a que se refiere la fracción III del artículo 46 de este Código, así como el levantamiento del mismo, en su caso, se realizará conforme a lo siguiente:
 
@@ -1066,9 +1066,9 @@ Las autoridades fiscales que al ejercer las facultades de comprobación a que se
 
 Cuando las autoridades fiscales conozcan hechos u omisiones de terceros que puedan entrañar incumplimiento de las obligaciones fiscales de un contribuyente o responsable solidario sujeto a las facultades de comprobación previstas en el artículo 51 de este Código, darán a conocer a éste el resultado de aquella actuación mediante oficio de observaciones, para que pueda presentar documentación a fin de desvirtuar los hechos consignados en el mismo, dentro del plazo a que se refiere la fracción V del artículo 51 de este Código.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 53.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código o en las leyes fiscales, o bien que consten en los expedientes o documentos que lleven o tengan en su poder las autoridades fiscales y las bases de datos a que tengan acceso éstas, así como aquéllos proporcionados por otras autoridades, podrán servir para motivar las resoluciones que emitan las autoridades fiscales del Estado.
 
@@ -1080,17 +1080,17 @@ Las copias, impresiones o reproducciones que deriven del microfilm, disco óptic
 
 Las autoridades fiscales presumirán como cierta la información contenida en las bases de datos que lleven o tengan en su poder o a las que tengan acceso.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 54.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones tributarias, estará obligado a guardar absoluta reserva en lo que concierne a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados. Dicha reserva no comprenderá la información relativa a los créditos fiscales firmes de los contribuyentes, que las autoridades fiscales proporcionen a las sociedades de información crediticia que obtengan autorización de la Secretaría de Hacienda y Crédito Público de conformidad con la Ley para Regular las Sociedades de Información Crediticia; tampoco comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a servidores públicos encargados de la administración y de la defensa de los intereses fiscales estatales, a las autoridades judiciales en procesos del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias.
 
 La reserva a que se refiere el párrafo anterior no será aplicable tratándose de las investigaciones que en el ejercicio de sus facultades realice la Unidad de Inteligencia Patrimonial y Económica de la Secretaría, ni del intercambio de información que se efectúe con la Secretaría de Hacienda y Crédito Público, en cumplimiento a los convenios de coordinación y de colaboración que se celebren o se hayan celebrado.
 
-(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
-
 ###### Artículo 55.
+
+(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
 
 Las contribuciones omitidas que las autoridades fiscales determinen como consecuencia del ejercicio de sus facultades de comprobación, así como los demás créditos fiscales, deberán pagarse o garantizarse, junto con sus accesorios, dentro de los 30 días siguientes a aquél en que haya surtido efectos su notificación.
 
@@ -2144,9 +2144,9 @@ La determinación de los créditos fiscales y de las bases para su liquidación,
 
 La competencia de los organismos fiscales en cuanto a sus funciones y jurisdicción territorial, se determinarán por las leyes y las disposiciones que de éstas emanen.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 142.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 El crédito fiscal se extingue por prescripción en el término de cinco años.
 
@@ -2154,9 +2154,9 @@ El término de la prescripción se inicia a partir de la fecha en que el pago pu
 
 Cuando se suspenda el procedimiento administrativo de ejecución en los términos del artículo 136, de este Código, también se suspenderá el plazo de la prescripción.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 143.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 El término para que se consuma la prescripción se interrumpe con cada gestión de cobro que el acreedor notifique o haga saber al deudor o por el reconocimiento expreso o tácito de éste respecto de la existencia del crédito. Se considera gestión de cobro cualquier actuación de la autoridad dentro del procedimiento administrativo de ejecución, siempre que se haga del conocimiento del deudor.
 
@@ -2204,9 +2204,9 @@ II.- La preferencia corresponderá al titular del derecho real, en caso de que e
 
 III.- Si ambos o todos los acreedores públicos poseen derechos reales, la preferencia corresponderá al primer embargante.
 
-(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
-
 ###### Artículo 149.
+
+(REF. DEC. 252, P.O. 53, SUPL. 1 25 DICIEMBRE 2010)
 
 Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y morales estarán obligadas a pagar el 2% del crédito fiscal por concepto de gastos de ejecución, por cada una de las diligencias que a continuación se indican:
 
@@ -2254,9 +2254,9 @@ El ejecutor que designe la oficina en que se radique el crédito fiscal, se cons
 
 Si la notificación del crédito se hizo por edicto, la diligencia de embargo se entenderá con la autoridad municipal de la circunscripción de los bienes, salvo que en el momento de iniciarse la diligencia compareciera el deudor, en cuyo caso se entenderá con él.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 152.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 La persona con quien se entienda la diligencia de embargo, tendrá derecho de señalar los bienes en que éste se deba trabar, siempre que los mismos sean de fácil realización o venta, sujetándose al orden siguiente:
 
@@ -2336,9 +2336,9 @@ XII.- La renta vitalicia para alimentos en los términos del Código Civil; y
 
 XIII.- Las servidumbres, cuando se embargue también el predio dominante.
 
-*REFORMADO DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
-
 ###### Artículo 158.
+
+*REFORMADO DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
 
 El ejecutor trabará embargo en bienes bastantes para garantizar los adeudos pendientes de pago, incluyendo los recargos, los gastos de ejecución y los vencimientos que puedan ocurrir durante el procedimiento administrativo de ejecución, poniendo todo lo embargado, previa identificación, bajo la guarda del o de los depositarios que fueran necesarios y que, salvo cuando los hubiere designado anticipadamente la oficina ejecutora, nombrará al ejecutor en el mismo acto de la diligencia, pudiendo recaer el nombramiento en el propio deudor. Cuando se efectúe la remoción del depositario, éste deberá poner a disposición de la autoridad ejecutora los bienes que fueron objeto de la depositaría, pudiendo ésta realizar la sustracción de los bienes para depositarlos en almacenes bajo su resguardo o entregarlos al nuevo depositario.
 
@@ -2550,9 +2550,9 @@ Cuando existan varios postores que hayan ofrecido una suma igual y dicha suma se
 
 Cuando el postor en cuyo favor se hubiera fincado un remate no cumpla con las obligaciones contraídas y las que este Código señala, perderá el importe del depósito que hubiere constituido y la autoridad ejecutora lo aplicará de inmediato en favor del fisco del Estado. En este caso el jefe de la oficina ejecutora podrá enajenar los bienes en favor del postor que hubiese presentado la siguiente propuesta más baja o, en su defecto, reanudar las almonedas en la forma y plazos que señalan los artículos respectivos.
 
-*REFORMADO DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
-
 ###### Artículo 184.
+
+*REFORMADO DECRETO 234, P.O. 62, SUPL. 4, 30 NOV 2013*
 
 Fincado el remate de bienes muebles se aplicará el depósito constituido. Dentro de los tres días siguientes a la fecha del remate, el postor enterará en la caja de la oficina recaudadora correspondiente, mediante comprobante de depósito que haya realizado a través de instituciones de crédito autorizadas, el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
 
@@ -2562,9 +2562,9 @@ Posteriormente la autoridad deberá entregar al adquirente, conjuntamente con es
 
 Una vez adjudicados los bienes al adquirente, éste deberá retirarlos en el momento en que la autoridad los ponga a su disposición, en caso de no hacerlo se causarán derechos por el almacenaje a partir del día siguiente. Cuando el monto del derecho por el almacenaje sea igual o superior al valor en que se adjudicaron los bienes, éstos se aplicarán a cubrir los adeudos que se generaron por este concepto.
 
-(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
-
 ###### Artículo 185.
+
+(REF. DEC. 234, P.O. 62, SUPL. 4, 30 NOV 2013)
 
 Fincado el remate de bienes inmuebles o negociaciones se aplicará el depósito constituido. Dentro de los diez días siguientes a la fecha del remate, el postor enterará en la caja de la oficina recaudadora correspondiente, mediante comprobante de depósito que haya realizado a través de instituciones de crédito autorizadas, el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
 

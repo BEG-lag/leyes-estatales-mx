@@ -289,17 +289,17 @@ V. Promover la generación de indicadores y métricas estandarizados para los in
 
 VI. Las demás que establezcan otras disposiciones legales para el funcionamiento del Sistema Estatal de Seguridad Pública en las materias propias de esta Ley.
 
-*DENOMINACIÓN REFORMADA, P.O. 25 DE JUNIO DE 2025*
-
 #### CAPÍTULO II · SECRETARÍA DE SEGURIDAD Y PAZ
+
+*DENOMINACIÓN REFORMADA, P.O. 25 DE JUNIO DE 2025*
 
 *EPIGRAFE REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 Secretaría de Seguridad y Paz
 
-*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 19.
+
+*PÁRRAFO REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría de Seguridad y Paz del Estado de Guanajuato, en materia de prevención social de la violencia y la delincuencia, tendrá las siguientes atribuciones:
 
@@ -503,9 +503,9 @@ Las autoridades de los gobiernos estatal y municipales, en el ámbito de sus res
 
 Instrumentación de las políticas de prevención social de la violencia y la delincuencia
 
-*REFORMADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 25 DE JUNIO DE 2025*
 
 El Programa Estatal será aprobado por la persona titular del Poder Ejecutivo de conformidad con las disposiciones de la Ley de Planeación para el Estado de Guanajuato, en el que deberá referirse la atención de la violencia y la delincuencia en zonas de atención prioritaria, así como contener acciones y metas a realizar por parte de las dependencias y organismos públicos estatales con la participación que le corresponda a los municipios involucrados bajo un enfoque coordinado, intersectorial y transversal.
 

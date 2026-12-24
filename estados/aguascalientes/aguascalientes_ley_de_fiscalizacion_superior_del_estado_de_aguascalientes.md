@@ -119,9 +119,9 @@ XXVIII. Observaciones Preliminares: Documento elaborado en términos del Artícu
 
 XXIX. Pliego de Observaciones: Documento derivado de la revisión y Fiscalización Superior de las Cuentas Públicas, en el que se presume la existencia de hechos o conductas que produzcan daños o perjuicios, o ambos, en contra de las Haciendas Públicas o Patrimonio de los Entes Fiscalizados, en el que se determinará en cantidad líquida, la presunta responsabilidad de los infractores, la cual deberá contabilizarse de inmediato.
 
-*ADICIONADO, P.O 06 DE JULIO 2026*
-
 ###### ARTÍCULO 3° BIS.
+
+*ADICIONADO, P.O 06 DE JULIO 2026*
 
 Tratándose de los informes a que se refieren las fracciones XVII, XVIII y XIX del artículo 3° de esta Ley, la información que tenga carácter público deberá publicarse en el portal oficial de Internet del Órgano Superior de Fiscalización del Estado de Aguascalientes, en formatos abiertos y accesibles, de conformidad con la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y los principios de transparencia, máxima publicidad y rendición de cuentas que rigen la fiscalización superior.
 
@@ -141,9 +141,9 @@ Como órgano auxiliar del Congreso del Estado, estará sujeto a los lineamientos
 
 Son sujetos de Fiscalización Superior, los Entes Públicos Estatales, los Entes Públicos Municipales y Entidades Fiscalizadas a que se refieren las Fracciones II, III, IV, V y XIII del Artículo 3º de esta Ley, que hayan captado, recaudado, administrado, manejado o ejercido recursos públicos estatales o municipales, y los federales que le competa revisar al Órgano Superior de Fiscalización mediante convenio que haya suscrito con la Auditoría Superior de la Federación.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 6º.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 La Fiscalización Superior que realice el órgano Superior de Fiscalización se ejerce de manera posterior a la Gestión Financiera o Administrativa, o al ejercicio fiscal o programático de los Planes que corresponda, tiene carácter externo y por lo tanto, se lleva a cabo de manera independiente y autónoma de cualquier otra forma de control o fiscalización que realicen las instancias de control competentes.
 
@@ -153,9 +153,9 @@ La Fiscalización Superior, se realizará conforme a las Normas Generales de Aud
 
 El objeto de las Revisiones Contemporáneas será el análisis tanto del contenido de los avances de gestión financiera como de la información mencionada en el Artículo 14 de esta Ley, y que para tales efectos remitan las Entidades Fiscalizadas.
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2022*
-
 ###### ARTÍCULO 7°.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2022*
 
 A falta de disposición expresa en esta Ley se aplicarán, en forma supletoria y en lo conducente, la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, la Ley de Deuda Pública para el Estado de Aguascalientes, el Código Fiscal del Estado de Aguascalientes, la Ley del Procedimiento Administrativo del Estado de Aguascalientes, la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, esta última, únicamente en materia de procedimiento, la Ley del Procedimiento Contencioso Administrativo del Estado de Aguascalientes, así como la normatividad civil del Estado sustantiva y adjetiva, en lo que no contravengan las bases esenciales de esta Ley.
 
@@ -295,9 +295,9 @@ V. La información a que se refieren las Fracciones I a III de este Artículo, o
 
 Las Entidades Fiscalizadas deberán remitir al Órgano Superior de Fiscalización, toda la documentación comprobatoria y justificativa de las Cuentas Públicas. El Órgano Superior de Fiscalización podrá emitir criterios para que, mediante sistemas electrónicos, se simplifique dicha entrega.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
 
 Las Cuentas Públicas del año anterior deberán ser presentadas en físico o digital al Congreso por los titulares de los Poderes del Estado, Órganos Autónomos y los Ayuntamientos, y en sus recesos, si es el caso, a la Diputación Permanente del Congreso, a más tardar el veintiocho de febrero de cada año. Sólo se podrá ampliar el plazo de presentación de las Cuentas Públicas, cuando medie solicitud de la Entidad Fiscalizada, suficientemente justificada a juicio del Congreso o de la Diputación Permanente; presentada por lo menos con diez días naturales de anticipación a la conclusión del plazo, debiendo comparecer en todo caso el Secretario de Finanzas, el titular del Órgano Autónomo o el Presidente Municipal, según sea el caso, a informar de las razones que lo motiven. En ningún caso la prórroga excederá de quince días naturales. En dicho supuesto, el Órgano Superior de Fiscalización contará, consecuentemente, con el mismo tiempo adicional para presentar el Informe del Resultado.
 
@@ -339,9 +339,9 @@ Las bases y normas para la baja de documentos justificatorios y comprobatorios p
 
 Los microfilms y los archivos guardados mediante procesamiento electrónico a que se refiere el párrafo anterior, tendrán el valor que, en su caso, establezcan las disposiciones legales aplicables a las operaciones en que aquéllos se apliquen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 El Órgano Superior de Fiscalización conservará en su poder las Cuentas Públicas del Estado y los Municipios de cada ejercicio fiscal y los informes de resultados de su revisión, mientras no prescriban o caduquen sus facultades para fincar las responsabilidades derivadas de las supuestas irregularidades que se detecten en las operaciones objeto de revisión. También se conservarán las copias autógrafas de las resoluciones de las que se finquen responsabilidades y los documentos que contengan las denuncias o querellas penales que se hubieren formulado como consecuencia de los hechos presuntamente delictivos que se hubieren evidenciado durante la referida revisión y los documentos comprobatorios que conforman las Cuentas Públicas.
 
@@ -521,9 +521,9 @@ D) Las demás que se determinen, ya sea por insaculación o por cualquier otro m
 
 XXXIV. Las demás que le sean conferidas por esta Ley.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Sin perjuicio del principio de posterioridad, a solicitud de las Entidades Fiscalizadas, el Órgano Superior de Fiscalización podrá realizar Revisiones Contemporáneas con el fin de revisar los conceptos mencionados en los Artículos 6° y 14 de esta Ley, como procesos o períodos concluidos, así como la parte ejecutada de los procesos no concluidos.
 
@@ -535,15 +535,15 @@ En el supuesto de que las Entidades Fiscalizadas no presenten los elementos nece
 
 EL Órgano Superior de Fiscalización, al concluir las revisiones materia del presente artículo, emitirá un informe de resultados de Revisiones Contemporáneas, mismo que deberá ser notificado a las Entidades Fiscalizadas y se dará vista a la Comisión, y que formará parte del Informe del Resultado de la Cuenta Pública del ejercicio de que se trate.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Los resultados de la fiscalización a que se refiere el Artículo 25 inmediato anterior tendrán el carácter de definitivo y deberán incorporarse al Informe de Resultados derivado de la fiscalización de la Cuenta Pública del ejercicio de que se trate, por lo que al igual que el Informe del Resultado, los procesos o períodos revisados al amparo de Revisiones Contemporáneas, no podrán reaperturarse ni podrán volver a ser revisados.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 El Órgano Superior de Fiscalización, en ejercicio de sus facultades de fiscalización y conforme a las Normas Generales de Auditoría, podrá realizar visitas y auditorías con la finalidad de allegarse de la información necesaria para la revisión, examen y fiscalización de las Cuentas Públicas.
 
@@ -567,9 +567,9 @@ La información y datos que para el cumplimiento de lo previsto en los Artículo
 
 #### CAPÍTULO III · De las Visitas
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Las auditorías, visitas e inspecciones que se efectúen en los términos de este Título, se practicarán de conformidad con las Normas Generales de Auditoría y por servidores públicos expresamente comisionados para tal efecto por el Órgano Superior de Fiscalización.
 
@@ -673,13 +673,13 @@ El plazo a que se refiere la Fracción anterior, podrá ampliarse por el Órgano
 
 El incumplimiento a las obligaciones previstas en esta disposición se sancionará con una multa de cien a seiscientas veces el valor diario de la unidad de medida y actualización. En caso de reincidencia la multa será hasta por el doble de la impuesta en la primera ocasión.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO IV · Del Contenido del Informe de Observaciones Preliminares, del Informe del Resultado, su Análisis y Etapa de Aclaración
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 41.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2020*
 
 El Órgano Superior de Fiscalización enviará en físico o digital a las Entidades Fiscalizadas y a sus ex funcionarios cuando el proceso de fiscalización corresponda al período de su gestión, y de ser procedente a otras autoridades competentes, a más tardar el treinta y uno de julio el Informe de Observaciones Preliminares, las recomendaciones y acciones promovidas que correspondan en términos del Artículo 22 de esta Ley.
 
@@ -735,9 +735,9 @@ IX. En su caso, el informe del resultado de las Revisiones Contemporáneas.
 
 El informe de resultados deberá elaborarse considerando los principios de contabilidad gubernamental y las disposiciones legales aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 Si del ejercicio de las atribuciones de fiscalización del Órgano Superior de Fiscalización, se observa o determina alguna irregularidad que implique daño a la hacienda pública estatal o municipal o al patrimonio de las entidades fiscalizables necesariamente vinculada a un Beneficio Económico, se deberá iniciar una etapa de aclaración en cualquier momento, previo al inicio del procedimiento resarcitorio.
 
@@ -793,9 +793,9 @@ El Auditor Superior, con sujeción a los convenios celebrados, acordará la form
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 50.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 Sin perjuicio del principio de posterioridad, cuando se presenten denuncias en las que se acredite con los medios de prueba reconocidos por las disposiciones legales aplicables, los actos contemplados en el Artículo 52 de la Ley, el Órgano Superior de Fiscalización procederá a requerir a las Entidades Fiscalizadas, para que rindan un informe de situación excepcional durante el ejercicio fiscal en curso sobre los conceptos específicos, temas o situaciones vinculados de manera directa a las denuncias presentadas.
 
@@ -811,9 +811,9 @@ Sin perjuicio de lo previsto en este Artículo, el Órgano Superior de Fiscaliza
 
 Los resultados del informe de situación excepcional y, en su caso, de las sanciones impuestas o promovidas, deberán incluirse en el informe que se envíe al Congreso.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Para los efectos de esta Ley, se entenderá por situaciones excepcionales aquéllas en las cuales, de la denuncia que al efecto se presente, se acredite alguna de las circunstancias siguientes:
 
@@ -853,9 +853,9 @@ VII. Fecha de presentación.
 
 Las Entidades Fiscalizadas estarán obligadas a realizar una revisión para elaborar el informe de situación excepcional que el Órgano Superior de Fiscalización les requiera, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que conforme a la ley sean competencia de las autoridades y de los servidores públicos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 Transcurrido el plazo señalado en el Artículo 51 de esta Ley, la entidad fiscalizada sin causa justificada, no presenta el informe de situación excepcional, el Órgano Superior de Fiscalización impondrá a los servidores públicos responsables una multa de cien a seiscientas veces el valor diario de la unidad de medida y actualización, previo acuerdo tomado con la Comisión, sin perjuicio de la promoción de otras responsabilidades ante las autoridades competentes ni del ejercicio de otras facultades que esta Ley le confiere.
 
@@ -877,15 +877,15 @@ Para imponer la multa que corresponda, el Órgano Superior de Fiscalización deb
 
 Lo dispuesto en el presente Capítulo, no excluye la imposición de las sanciones que conforme a ésta u otras leyes fueren aplicables por el Órgano Superior de Fiscalización ni del fincamiento de otras responsabilidades.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
-
 ### TÍTULO QUINTO · DE LA DETERMINACIÓN DE DAÑOS Y PERJUICIOS, DEL FINCAMIENTO DE RESPONSABILIDADES Y DE LA IMPOSICIÓN DE MEDIDAS DE APREMIO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
 
 #### CAPÍTULO I · De la Determinación de Daños y Perjuicios
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 Si de la revisión y Fiscalización Superior de las Cuentas Públicas, aparecieran irregularidades que permitan presumir la existencia de hechos o conductas que produzcan daños o perjuicios a las haciendas públicas estatal y municipal o al patrimonio de los Entes Públicos Estatales y Municipales necesariamente vinculados con un Beneficio Económico, el Órgano Superior de Fiscalización procederá a:
 
@@ -909,9 +909,9 @@ VI. Fincar las responsabilidades resarcitorias en caso de omisión de actuación
 
 #### CAPÍTULO II · Del Fincamiento de Responsabilidades Resarcitorias
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Para los efectos de esta Ley incurren en responsabilidad con motivo de la revisión a la Cuenta Pública:
 
@@ -921,9 +921,9 @@ A) Desvío de recursos para beneficio de él, su cónyuge o parientes consanguí
 
 B) Adquirir bienes o servicios con un precio superior al valor real de mercado de los mismos.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Las sanciones por responsabilidades a las que se refiere el Artículo anterior serán:
 
@@ -933,9 +933,9 @@ I. Restitución de los daños y perjuicios causados a la Hacienda Pública.
 
 Las responsabilidades que conforme a esta Ley se finquen, tienen por objeto resarcir al Estado, Municipios y demás Entidades Fiscalizadas, el monto de los daños y perjuicios estimables en dinero que se hayan causado, respectivamente, a sus haciendas públicas y a su patrimonio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 Las responsabilidades resarcitorias para obtener las indemnizaciones y sanciones pecuniarias correspondientes a que se refiere este Capítulo se constituirán a los servidores públicos o a los particulares, personas físicas o morales que directamente hayan ejecutado los actos o incurran en las omisiones que las hayan originado por causas que impliquen dolo, culpa o negligencia por parte de los mismos.
 
@@ -951,9 +951,9 @@ Las responsabilidades que se finquen a los servidores públicos de los Poderes d
 
 Las sanciones que determine el Órgano Superior de Fiscalización, deberán ser acordes al daño y perjuicio que hubiere sufrido el erario, de manera que exista resarcimiento al Estado, Municipios o sus entes públicos, según se trate. En estas se incluirá la indemnización y multas que podrán ascender hasta dos tantos del lucro obtenido.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 67.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2015*
 
 El Órgano Superior de Fiscalización con base en las disposiciones de esta Ley, formulará y notificará a las Entidades Fiscalizadas y a los ex funcionarios de las mismas cuando el proceso de revisión corresponda al período de su gestión, los pliegos de observaciones derivados de la revisión y Fiscalización Superior de las Cuentas Públicas, en los que se determinará en cantidad líquida, la presunta responsabilidad de los infractores, la cual deberá contabilizarse de inmediato.
 
@@ -961,9 +961,9 @@ El Órgano Superior de Fiscalización con base en las disposiciones de esta Ley,
 
 En los casos en que la irregularidad no exceda de cien veces el valor diario de la unidad de medida y actualización, no se formulará el pliego de observaciones respectivo, sin perjuicio de las acciones que se promuevan ante las instancias de control competentes para el fincamiento de responsabilidades administrativas sancionatorias.
 
-*REFORMADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2015*
 
 Las Entidades Fiscalizadas y sus ex funcionarios en su caso, deberán solventar los pliegos de observaciones como lo establece la presente Ley, ante el Órgano Superior de Fiscalización, el cual notificará de ello al Congreso.
 
@@ -987,9 +987,9 @@ IV. Los demás supuestos contemplados en la Ley de Responsabilidades Administrat
 
 Las decisiones de la Instancia de Control Competente deberán justificarse en los motivos y fundamentos adecuados para cada caso, y las mismas serán definitivas tanto para las Entidades Fiscalizadas como para el Órgano Superior de Fiscalización.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2022*
-
 ###### ARTÍCULO 68 BIS.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2022*
 
 La Contraloría interna del Congreso, procederá en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, a instaurar los procedimientos administrativos disciplinarios, aplicando las sanciones correspondientes, cuando los servidores públicos del Órgano Superior de Fiscalización, al revisar las Cuentas Públicas:
 
@@ -1073,9 +1073,9 @@ La Secretaría de Finanzas y las tesorerías municipales, deberán informar seme
 
 El importe de las sanciones resarcitorias que se recuperen en los términos de esta Ley, deberá ser entregado, por la Secretaría de Finanzas a las respectivas áreas administrativas de los poderes del Estado y Entes Públicos Estatales que sufrieron el daño o perjuicio respectivo; lo propio se hará en el caso de los Municipios y los entes públicos municipales. Dicho importe quedará en las áreas administrativas o tesorerías en calidad de disponibilidades y sólo podrá ser ejercido de conformidad con lo establecido en el correspondiente presupuesto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JULIO DE 2017*
 
 El Órgano Superior de Fiscalización podrá abstenerse de sancionar al infractor, por una sola vez, cuando lo estime pertinente, justificando las causas de la abstención, siempre que se trate de hechos que no revistan gravedad ni exista dolo, cuando lo ameriten los antecedentes y circunstancias del infractor y el daño causado por éste no exceda de cien veces el valor diario de la unidad de medida y actualización. Los infractores no podrán recibir este beneficio dos veces y se harán acreedores a un apercibimiento por escrito.
 
@@ -1085,13 +1085,13 @@ El Órgano Superior de Fiscalización llevará un registro actualizado de los se
 
 El registro al que se hace referencia en el párrafo anterior será actualizado cada tres meses.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO IV · Medidas de Apremio
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 76 BIS.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 De conformidad con el Artículo 9 de esta Ley, el Órgano Superior de Fiscalización con el objeto de hacer cumplir sus determinaciones y asegurar la continuidad de sus actuaciones, podrá imponer sanciones al presentarse los siguientes supuestos, lo anterior sin perjuicio de las demás consecuencias legales a que haya lugar:
 
@@ -1105,9 +1105,9 @@ A) Omitan presentar los informes, datos o documentos que legalmente exija el Ór
 
 B) Obstaculicen o impidan de cualquier forma el ejercicio de las facultades de revisión y fiscalización del Órgano Superior de Fiscalización.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 76 TER.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Las sanciones por las conductas a las que se refiere el Artículo anterior serán:
 
@@ -1119,23 +1119,23 @@ II. Amonestación por escrito;
 
 III. Multas de cien a seiscientas veces el valor diario de la unidad de medida y actualización.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 76 QUATER.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Cuando el Órgano Superior de Fiscalización, advierta cualquiera de las conductas contenidas en el Artículo 76 Bis de esta Ley, dará vista al órgano de control que corresponda con el fin de que dicho órgano de control desahogue el procedimiento e imponga en su caso, la sanción que corresponda.
 
 En caso de que sin causa justificada, el órgano de control correspondiente no inicie el procedimiento mencionado en el párrafo que antecede, el Órgano Superior de Fiscalización iniciará el procedimiento e impondrá las sanciones que en su caso procedan de acuerdo con el Artículo que antecede.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 76 QUINQUIES.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Para la aplicación de las sanciones mencionadas en el presente capítulo se observará el procedimiento previsto en los artículos 69 a 76 de esta Ley.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO V · De la Prescripción y la Caducidad
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 77.
 
@@ -1157,9 +1157,9 @@ Las facultades del Congreso del Estado para la revisión del Informe de Resultad
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
-
 ###### ARTÍCULO 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2022*
 
 Las sanciones y demás resoluciones definitivas que emita el Órgano Superior de Fiscalización conforme a esta Ley, podrán ser impugnadas por las Entidades Fiscalizadas y, en su caso, por el servidor público afectado adscrito a las mismas o por los particulares, personas físicas o morales, ante el propio Órgano Superior de Fiscalización, mediante el recurso de revocación o bien, mediante juicio de nulidad ante la Sala Administrativa. El recurso de revocación se interpondrá dentro de los quince días hábiles siguientes a la fecha en que surta efectos la notificación de la sanción o resolución recurrida o de ambos.
 
@@ -1511,9 +1511,9 @@ II. Desempeñar otro empleo, cargo o comisión en los sectores público, privado
 
 III. Hacer del conocimiento de terceros o difundir por cualquier medio, la información confidencial o reservada que tenga bajo su custodia el Órgano Superior de Fiscalización para el ejercicio de sus atribuciones, la cual deberá utilizarse sólo para los fines a que se encuentra afecto.
 
-*REFORMADO, P.O. 2 DE ENERO DE 2012*
-
 ###### ARTÍCULO 105.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2012*
 
 El Auditor Superior y los directores, en el ejercicio de sus facultades, estarán impedidos para practicar auditorías, visitas e inspecciones, o en su caso, para continuar con el conocimiento de algún asunto materia de su competencia, por alguna de las causas siguientes:
 
@@ -1571,9 +1571,9 @@ Los directores podrán ser removidos por el Auditor Superior por las causas grav
 
 El Auditor Superior y los directores sólo estarán obligados a absolver posiciones o rendir declaración en juicio, en representación del Órgano Superior de Fiscalización o en virtud de sus funciones, cuando las posiciones y preguntas se formulen por medio de oficio expedido por autoridad competente, misma que contestarán por escrito dentro del término establecido por dicha autoridad.
 
-*REFORMADO, P.O. 2 DE ENERO DE 2012*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2012*
 
 El Auditor Superior podrá proponer a la Comisión el inicio del proceso legislativo correspondiente a fin de adscribir, constituir, suprimir y cambiar de denominación a las unidades administrativas establecidas en el Reglamento Interior del Órgano Superior de Fiscalización.
 
@@ -1591,13 +1591,13 @@ Todos los servidores públicos del Órgano Superior de Fiscalización serán con
 
 La relación jurídica de trabajo se entiende establecida entre el Órgano Superior de Fiscalización y los trabajadores a su servicio para todos los efectos legales.
 
-*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO II · De la Evaluación y Control del Órgano Superior de Fiscalización
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2022*
+*REFORMADA SU DENOMINACIÓN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 114.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2022*
 
 El Auditor Superior, los directores y los demás servidores públicos del Órgano Superior de Fiscalización en el desempeño de sus funciones, se sujetarán a la Ley de Responsabilidades Administrativas del Estado de Aguascalientes y a las demás disposiciones legales aplicables.
 
@@ -1645,23 +1645,23 @@ La Comisión recibirá peticiones, solicitudes y denuncias fundadas y motivadas 
 
 La Comisión recibirá de parte de la sociedad opiniones, solicitudes y denuncias sobre el funcionamiento de la fiscalización que ejerce el Órgano Superior de Fiscalización a efecto de participar, aportar y contribuir a mejorar el funcionamiento de la revisión de la Cuenta Pública.
 
-*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
-
 ### TÍTULO DÉCIMO · NORMAS GENERALES DE AUDITORÍA
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
+*ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
 
 #### CAPÍTULO I · De la Auditoría
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 124.
 
-Los procedimientos de auditoría son los métodos prácticos de investigación y prueba que el auditor utiliza para respaldar los resultados de las auditorías y las respectivas recomendaciones, así como el informe sobre la razonabilidad de la información reportada por las Entidades Fiscalizadas; tendrán por objeto proporcionar al auditor los elementos de juicio y de evidencia suficiente y adecuada para poder emitir una opinión objetiva y profesional; así como verificar la gestión pública, la revisión y examen de las operaciones, mejorar las operaciones y actividades de las Entidades Fiscalizadas con base en la identificación de hallazgos, la formulación de conclusiones y la presentación de recomendaciones; su ejecución, parte de las Normas Generales de Auditoría, que orienten y sustenten los trabajos de fiscalización de las operaciones y acciones ejecutadas por las Entidades Fiscalizadas.
-
 *ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
+Los procedimientos de auditoría son los métodos prácticos de investigación y prueba que el auditor utiliza para respaldar los resultados de las auditorías y las respectivas recomendaciones, así como el informe sobre la razonabilidad de la información reportada por las Entidades Fiscalizadas; tendrán por objeto proporcionar al auditor los elementos de juicio y de evidencia suficiente y adecuada para poder emitir una opinión objetiva y profesional; así como verificar la gestión pública, la revisión y examen de las operaciones, mejorar las operaciones y actividades de las Entidades Fiscalizadas con base en la identificación de hallazgos, la formulación de conclusiones y la presentación de recomendaciones; su ejecución, parte de las Normas Generales de Auditoría, que orienten y sustenten los trabajos de fiscalización de las operaciones y acciones ejecutadas por las Entidades Fiscalizadas.
+
 ###### ARTÍCULO 125.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Los procedimientos de auditoría se regularán por las reglas siguientes:
 
@@ -1671,9 +1671,9 @@ II. Todo acto de auditoría debe ser motivado, fundamentado y emitido por autori
 
 III. Presunción de probidad de los funcionarios y servidores públicos, así como de terceras personas relacionadas con las operaciones y transacciones de las Entidades Fiscalizadas, salvo que haya evidencia formal en contrario.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 126.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Corresponden al auditor las siguientes atribuciones:
 
@@ -1711,13 +1711,13 @@ XV. Elaborar los dictámenes para la formulación de pliegos de observaciones e 
 
 XVI. Las demás que otorguen la Ley y la normatividad aplicable.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
-
 #### CAPÍTULO II · De las Normas Generales de Auditoría
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 23 DE MARZO DE 2015*
 
 ###### ARTÍCULO 127.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor al planear y ejecutar auditorías y preparar informes, deberá observar estricta y cuidadosamente las normas de orden público y observancia obligatoria aplicables, así como las Normas Generales de Auditoría; conduciéndose con imparcialidad y objetividad.
 
@@ -1729,15 +1729,15 @@ II. De ejecución del trabajo, que establecen los criterios generales que el aud
 
 III. De preparación de informes de auditoría, que regulan los requisitos para la elaboración y presentación de los resultados de la fiscalización, valoración del trabajo desarrollado y sustentan las conclusiones.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 128.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor debe mantenerse permanentemente actualizado en materia de normas, procedimientos y técnicas aplicables a auditoría y tiene la obligación de poseer los conocimientos y habilidades que se requieran para llevar a cabo la auditoria, así como, la experiencia profesional y madurez de juicio; además es necesario que el auditor mantenga la actualización de sus conocimientos en aspectos técnicos, contables, administrativos, financieros y de normatividad gubernamental.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 129.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor en el desarrollo de su trabajo debe estar libre de impedimentos e influencias de terceros que comprometan su independencia y que garantice la fiscalización y credibilidad de sus resultados; por lo que deberá:
 
@@ -1755,17 +1755,17 @@ Cuando el auditor se encuentre en alguno de los supuestos que señala esta fracc
 
 Contra las determinaciones en materia de impedimentos, excusas y recusaciones no procederá recurso alguno.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 130.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor debe planear y desempeñar su trabajo con una actitud de escepticismo profesional para obtener evidencia suficiente y adecuada sobre si la información del asunto en revisión está libre de errores.
 
 Una actitud de escepticismo profesional significa que el auditor hace una evaluación crítica, con una actitud crítica, de la validez de la evidencia obtenida y está alerta a evidencia que contradiga o ponga en duda la confiabilidad de los documentos o confirmaciones de la parte responsable.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 131.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor debe conservar el adecuado criterio en las auditorías que practique, ejerciendo al máximo sus conocimientos, experiencia y capacidad profesional, garantizando en forma clara y transparente el alcance y objetivos de la fiscalización.
 
@@ -1783,9 +1783,9 @@ IV. La idónea, oportuna y constante supervisión de los trabajos de auditoría;
 
 V. El sustento profesional y objetivo de los informes de auditoría, absteniéndose de incurrir en juicios de valor.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 132.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor está obligado a guardar la confidencialidad de la información que obtenga acerca del sujeto fiscalizado durante el curso de las auditorías; lo que implica abstenerse de divulgar la información obtenida y de utilizarla para su beneficio personal o de terceros; a excepción de requerimiento fundado y motivado de autoridad competente.
 
@@ -1793,9 +1793,9 @@ La confidencialidad se conserva cuando se intercambie información con las insta
 
 La entidad de fiscalización y el auditor, en ningún caso, deben divulgar información de sus papeles de trabajo, a excepción de ser requerida por autoridad competente.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 133.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 De manera previa a la ejecución de la auditoría, el auditor debe planificar el desarrollo y práctica de los trabajos de auditoría, a fin de establecer sus objetivos, alcances, procedimientos, recursos, tiempos y oportunidad en la integración del programa de trabajo, asegurando la calidad y eficacia de la auditoría a realizar.
 
@@ -1823,15 +1823,15 @@ V. El análisis de las partidas que integran el universo de las operaciones a re
 
 VI. Los plazos en que deben presentarse los informes; tomado (sic) en cuenta que la calidad de la auditoría debe prevalecer.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 134.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Dependiendo del tipo de auditoría, se deberán estudiar y evaluar adecuadamente los controles existentes en las Entidades Fiscalizadas a fin de establecer el grado de confianza que el auditor va a depositar en ellos para determinar el alcance de la auditoría. La extensión del examen y la evaluación de los controles dependerán de los objetivos de la auditoría y del grado de exactitud que se pretende; para ello, el auditor deberá seleccionar, de forma clara y precisa los controles y procedimientos auditados, determinando sus características de prevención, proceso o comprobación que asumen, así como las pruebas de controles y procedimientos sustantivos que puedan soportar.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 135.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El estudio y evaluación de la efectividad del control interno y el enfoque de dicha evaluación, se determinarán de acuerdo con los objetivos de auditoría, consecuentemente:
 
@@ -1841,9 +1841,9 @@ II. La evaluación del control interno es un elemento natural de una auditoría 
 
 La evaluación del sistema de control interno establecido por el sujeto fiscalizado deberá ser considerada obligatoria; tomando como base que el adecuado control interno reduce el riesgo de errores e irregularidades.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 136.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Con base en la planeación de la auditoría, se deberá definir:
 
@@ -1859,9 +1859,9 @@ V. La coordinación, en términos de ley, con otros órganos públicos, a fin de
 
 VI. Designación y asignación de personal, seleccionando que el personal que vaya a intervenir cuente con experiencia profesional necesaria, asignando responsabilidades y cargas de trabajo durante el desarrollo, ejecución y supervisión de los trabajos de auditoria.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 137.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor debe contar con las pruebas suficientes, adecuadas, competentes, pertinentes y relevantes para fundamentar los juicios y conclusiones que formule respecto a las Entidades Fiscalizadas, programa, actividad, ingreso, gasto o función fiscalizada; asimismo, deberá justificar documentalmente, de manera adecuada, todos los hechos relativos a la fiscalización, incluso los antecedentes, y la extensión de la planeación, del trabajo realizado y de los hechos manifestados en los reportes o informes de auditoría.
 
@@ -1871,17 +1871,17 @@ La evidencia es el conjunto de elementos que soportan el cumplimiento de los obj
 
 La validez e idoneidad de la documentación revisada y la confiabilidad de los sistemas y registros examinados, conformarán el acervo probatorio en que se funden y motiven las opiniones, conclusiones, resultados, observaciones, irregularidades y promoción de acciones que se generen.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 138.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor planificará y ejecutará la auditoria con celo y escepticismo profesional y valorará de manera crítica la evidencia que obtenga en los trabajos de auditoría, cerciorándose que los datos obtenidos sean fiables y pertinentes.
 
 Cuando la evidencia no se consistente, fiable y pertinente y se cuestione la confiabilidad de la información, el auditor deberá determinar las modificaciones o procedimientos supletorios de auditoría, necesarios para verificar la veracidad de la información.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 139.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El auditor debe conservar un registro del trabajo efectuado en forma de papeles de trabajo u otros medios informáticos, todas las observaciones de la auditoría deben estar documentadas. Los papeles de trabajo deben formularse claramente, con pulcritud y exactitud; contener los datos del análisis, comprobación, opinión y conclusiones o situaciones específicos examinados.
 
@@ -1893,9 +1893,9 @@ Los papeles de trabajo deben ser completos y detallados con información y anál
 
 El Órgano Superior de Fiscalización mantendrá en resguardo y custodia los papeles de trabajo por el período señalado en la normatividad aplicable y deberá preservar su integridad dentro de dicho plazo.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 140.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Al concluir los trabajos, el auditor emitirá por escrito de manera independiente, objetiva e imparcial el informe de auditoría conforme a normas que prevé el presente ordenamiento, precisando los trabajos realizados, obstáculos e impedimentos, hallazgos, conclusiones y recomendaciones a que llegó en razón a los objetivos propuestos; su contenido deberá ser de fácil comprensión y carecer de vaguedades o ambigüedades e incluirá solamente información debidamente documentada; atendiendo al tipo de auditoría, se deberán incluir las referencias técnicas a la naturaleza, objetivos y alcance específico de la fiscalización.
 
@@ -1903,21 +1903,21 @@ El informe deberá basarse exclusivamente en pruebas obtenidas y unificadas de a
 
 De manera previa a la presentación final del informe de auditoría, deberá ser confrontado con el titular o representante de las Entidades Fiscalizadas y los responsables de las áreas auditadas.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 141.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 El Órgano Superior de Fiscalización regulará las formalidades, requisitos, estructura y forma que deban satisfacer los informes de auditoría.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 142.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Las observaciones se deberán clasificar y precisar por su relevancia, claridad u objetividad, así como cuantificarse cuando sea posible.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2015*
-
 ###### ARTÍCULO 143.
+
+*ADICIONADO, P.O. 23 DE MARZO DE 2015*
 
 Los hallazgos, observaciones, juicios y recomendaciones contenidas en el informe de auditoría, serán responsabilidad del auditor encargado de la ejecución de la auditoria.
 

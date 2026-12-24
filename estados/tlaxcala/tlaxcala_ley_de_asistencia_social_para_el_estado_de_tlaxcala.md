@@ -23,15 +23,15 @@ congress_last_reform: '2025-12-09'
 
 Las disposiciones de esta ley son de interés social, y tienen por objeto establecer las bases de un Sistema de Asistencia Social en el Estado de Tlaxcala, que promueva la participación de los sectores público, social y privado en esta materia, así como coordinar, motivar y fomentar la prestación de los servicios relacionados con la asistencia social, que brinden las instituciones federales, estatales y municipales en el ámbito de sus respectivas competencias.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La asistencia social es el conjunto de acciones de promoción, prevención, protección y rehabilitación, dirigidas a propiciar el apoyo para la integración social y el sano desarrollo de las personas, familias, grupos en situación de vulnerabilidad o de atención prioritaria, por circunstancias específicas de carácter socioeconómico, alimentario, psicológico, físico, discapacidad, identidad cultural, origen étnico o nacional, situación migratoria, o apátrida o bien, relacionadas con aspectos de identidad, orientación y/o preferencia sexual, creencias religiosas, o prácticas culturales.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las acciones del Sistema de Asistencia Social se encaminarán prioritariamente al desarrollo integral de la familia y al apoyo de las personas con carencias familiares esenciales no superables en forma autónoma por ellas.
 
@@ -121,13 +121,13 @@ IV. Establecer y llevar a cabo de manera coordinada programas interinstitucional
 
 V. Los demás que determine el Consejo Consultivo o la persona Titular del Ejecutivo del Estado.
 
-*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 #### Capítulo III · De las personas beneficiarias de Asistencia Social
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
+*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Son personas beneficiarias de los servicios de asistencia social:
 
@@ -159,9 +159,9 @@ VII. Personas marginadas del medio rural o urbano, que carezcan de lo indispensa
 
 VIII. Personas en situación de calle, alcohólicas o farmacodependientes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las personas beneficiarias de los servicios de asistencia social tendrán derecho a:
 
@@ -173,17 +173,17 @@ II. La confidencialidad respecto de los datos personales de quienes reciban los 
 
 III. Recibir los servicios de asistencia social sin discriminación alguna o cualquier otra causa que atente contra su dignidad y anule o menoscabe sus derechos humanos.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las personas beneficiarias de los servicios de asistencia social, en la medida de sus posibilidades, participarán en los distintos procesos de la asistencia social, como la capacitación, rehabilitación e integración. Sus familiares serán corresponsables de esa participación y aprovechamiento.
 
 #### Capítulo IV · De los Servicios de Asistencia Social
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Los servicios básicos de asistencia social que se proporcionarán a las personas beneficiarias mencionadas en esta Ley, serán los siguientes:
 
@@ -257,13 +257,13 @@ VI. Los demás que tiendan a mejorar el desarrollo integral de las personas.
 
 Los servicios de salud en materia de asistencia social formarán parte del Sistema Estatal de Salud, y se prestarán por los organismos estatal y municipales, así como por las dependencias y entidades de la Administración Pública Estatal y Municipal, o por las personas físicas o jurídicas de los sectores social y privado que presten servicios de asistencia social, tomando en cuenta los mecanismos de coordinación que de acuerdo a la legislación en la materia se instituyan entre la Federación, el Estado y los municipios.
 
-*ADICIONADO, P.O. 18 DE MAYO DE 2005*
-
 ##### Sección Única · De la Integración Familiar
 
-*REFORMAD0 PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
+*ADICIONADO, P.O. 18 DE MAYO DE 2005*
 
 ###### Artículo 15 Bis.
+
+*REFORMAD0 PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 El organismo estatal y organismos municipales en el ámbito de su competencia establecerán un Programa de Integración Familiar teniendo como objetivo promover la vivencia activa de valores en la familia.
 
@@ -333,21 +333,21 @@ VII. Las demás que le sean encomendadas por otras disposiciones legales.
 
 El Consejo Consultivo, podrá crear comisiones técnicas, con la forma de organización y funcionamiento que se estimen oportunas, en las que podrán participar, instituciones, organizaciones o personas que se considere necesario, en su integración.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 20.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las personas integrantes del Consejo Consultivo y de las comisiones técnicas desarrollarán sus funciones de manera honorífica.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 21.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La integración y funcionamiento del Consejo Consultivo y de las comisiones técnicas, se regirán por el Reglamento que emita la persona titular del Ejecutivo del Estado, en el que se garantice el principio constitucional de paridad de género.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Con el objeto de ampliar la cobertura y calidad de los servicios de salud en materia de asistencia social a nivel estatal y municipal, la persona titular del Ejecutivo del Estado, a través del Organismo, promoverá la celebración de convenios entre éste y los Ayuntamientos, a fin de:
 
@@ -361,21 +361,21 @@ IV. Coordinar y proponer programas para el establecimiento y apoyo de la benefic
 
 V. Fortalecer el patrimonio de los organismos municipales para el desarrollo integral de la familia.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La persona titular del Ejecutivo del Estado, a través del Organismo, promoverá ante los ayuntamientos, el establecimiento de mecanismos idóneos que permitan una interrelación sistemática, a fin de conocer las demandas de servicios básicos de salud en materia de asistencia social, para los grupos en situación de vulnerabilidad o de atención prioritaria y coordinar su oportuna atención.
 
-*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 24.
+
+*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Se deroga.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La persona titular del Ejecutivo del Estado, a través del Organismo, con la participación de las dependencias y entidades estatales que correspondan, propiciará que la concertación de acciones y programas de asistencia social con los sectores social y privado, se lleven a cabo mediante la celebración de convenios o contratos que en todo caso deberán ajustarse a las bases siguientes:
 
@@ -391,9 +391,9 @@ IV. Expresión de las demás estipulaciones que de común acuerdo establezcan la
 
 #### Capítulo VI · De la Asistencia Social en los Municipios del Estado
 
-*REFORMADO, P.O. 18 DE MAYO DE 2005*
-
 ###### Artículo 26.
+
+*REFORMADO, P.O. 18 DE MAYO DE 2005*
 
 En cada uno de los municipios del Estado, se creará un organismo público descentralizado denominado Sistema Municipal para el Desarrollo Integral de la Familia, responsable de las acciones de asistencia social; sus órganos y facultades se establecerán en el ordenamiento de su creación, con las atribuciones en materia de asistencia social que los gobiernos federal y estatal no se reserven para sí o las que aún siendo de éstos, les correspondan por virtud de los convenios de coordinación que se celebren con base en esta Ley o que se puedan desarrollar concurrentemente.
 
@@ -433,15 +433,15 @@ V. Formulación de sugerencias para mejorar los servicios de asistencia social, 
 
 VI. Las demás que coadyuven a la protección de la salud y el bienestar de la familia.
 
-*REFORMADA SU DENOMINACION, P.O. 18 DE NOVIEMBRE DE 2004*
-
 ### TÍTULO SEGUNDO · Sistema Estatal para el Desarrollo Integral de la Familia
+
+*REFORMADA SU DENOMINACION, P.O. 18 DE NOVIEMBRE DE 2004*
 
 #### Capítulo I · De la Definición y Objetivos del Organismo
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2004*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2004*
 
 Se crea el Organismo Público Descentralizado denominado Sistema Estatal para el Desarrollo Integral de la Familia, dotado de personalidad jurídica y patrimonio propios, quien estará a cargo de la coordinación, planeación, programación, presupuestación y, en su caso, ejecución de los programas y acciones de asistencia social del Gobierno del Estado, así como los que realicen los sectores público, social y privado, en materia de asistencia social, conforme a lo que establece esta ley.
 
@@ -517,9 +517,9 @@ I. Una Junta de Gobierno, y
 
 II. Una Dirección General.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Junta de Gobierno será el órgano de autoridad del Sistema Estatal para el Desarrollo Integral de la Familia, el cual se integrará de la manera siguiente:
 
@@ -555,9 +555,9 @@ V. Aprobar los programas a que quedarán sujetos los servicios de salud, en mate
 
 VI. Las demás que establezcan otras disposiciones legales.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Junta de Gobierno integrará los comités, consejos técnicos y grupos de trabajo temporales, necesarios para el estudio y propuesta de mecanismos y procedimientos, que aseguren la coordinación interinstitucional en la atención de las tareas asistenciales, para elaborar y presentar las iniciativas que estimen necesarias ante las instancias competentes para su aprobación.
 
@@ -569,29 +569,29 @@ La Junta de Gobierno celebrará sesiones ordinarias trimestrales y extraordinari
 
 La resolución se tomará por mayoría de las y los integrantes presentes, teniendo la Presidencia voto de calidad para el caso de empate.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Las sesiones de la Junta de Gobierno serán válidas cuando el quórum se integre con la mitad más uno de sus integrantes siempre que estuviere presente la persona titular de la Presidencia o quien deba suplirla legalmente.
 
 #### Capítulo III · De la Dirección General
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La persona titular de la Dirección General será la encargada de ejecutar los acuerdos y disposiciones de la Junta de Gobierno, para lo cual estará auxiliada de la Procuraduría, así como de las demás unidades administrativas que determine el Reglamento Interior, apruebe la Junta de Gobierno y señale el Presupuesto de Egresos respectivo.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 40.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La persona titular de la Dirección General será nombrada y removida libremente por la persona titular del Poder Ejecutivo.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 41.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Para ser titular de la Dirección General, además de los señalados en el artículo 25 de la Ley Orgánica de la Administración Pública del Estado de Tlaxcala, se requiere cubrir los requisitos siguientes:
 
@@ -603,9 +603,9 @@ III. No tener impedimento legal alguno para desempeñar el cargo.
 
 #### Capítulo IV · De los Órganos de Vigilancia y de Control Interno
 
-*REFORMADO, P.O. 09 DE DICIEMBRE DE 2025*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 09 DE DICIEMBRE DE 2025*
 
 La Secretaría Anticorrupción y Buen Gobierno podrá vigilar a la Junta de Gobierno y fiscalizar al Organismo, de conformidad con las leyes que integran el Sistema Estatal Anticorrupción.
 
@@ -627,23 +627,23 @@ V. Las concesiones, permisos, licencias y autorizaciones que se le otorguen, con
 
 VI. En general, los demás bienes e ingresos que obtenga por cualquier título.
 
-*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 #### Capítulo VI · De la Procuraduría para la Protección de
+
+*REFORMADA DENOMINACIÓN, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Niñas, Niños y Adolescentes
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 44.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Procuraduría es la autoridad encargada de brindar una efectiva protección y restitución de los derechos de niñas, niños y adolescentes en el Estado de Tlaxcala, la cual forma parte de la estructura del Organismo.
 
 Para garantizar el cumplimiento de la política estatal, nacional e internacional en materia de derechos de niñas, niños y adolescentes, la Procuraduría deberá establecer comunicación, y, en su caso, solicitar el auxilio de las autoridades de los tres órdenes de Gobierno, para una protección integral de los derechos de niñas, niños y adolescentes.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Procuraduría, tendrá las atribuciones siguientes:
 
@@ -695,45 +695,43 @@ XI. Desarrollar mecanismos de coordinación con la Procuraduría de Protección 
 
 XII. Las demás que le otorguen las demás leyes y el Reglamento Interior.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 46.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Los ayuntamientos establecerán dentro de la estructura de su organismo municipal, una Procuraduría Municipal para la Protección de Niñas, Niños y Adolescentes.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 47.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La persona titular de la Procuraduría será designada y removida libremente por la persona titular de la Dirección General.
 
-*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 48.
+
+*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Se deroga.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 49.
+
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 La Procuraduría tendrá las áreas, personal técnico y administrativo que determine el presupuesto del Organismo, con la estructura y funciones que les establezca el Reglamento Interior.
 
 El personal técnico contará con título de la licenciatura y cédula profesional correspondiente, además, a su ingreso deberá demostrar contar con conocimientos profesionales suficientes en materia de niñez y adolescencia.
 
-*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 50.
+
+*DEROGADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
 Se deroga.
 
-*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
-
 ###### Artículo 51.
 
-La persona titular de la Procuraduría podrá solicitar a la autoridad jurisdiccional la pérdida de la custodia, patria potestad, tutela o curatela de niñas, niños y adolescentes, en coadyuvancia o suplencia, según sea el caso.
+*REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2022*
 
-*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
+La persona titular de la Procuraduría podrá solicitar a la autoridad jurisdiccional la pérdida de la custodia, patria potestad, tutela o curatela de niñas, niños y adolescentes, en coadyuvancia o suplencia, según sea el caso.
 
 #### Capítulo VII · De las Subprocuradurías
 
@@ -741,11 +739,13 @@ La persona titular de la Procuraduría podrá solicitar a la autoridad jurisdicc
 
 ###### Artículo 52.
 
-La Procuraduría contará con seis Subprocuradurías distribuidas operativamente de conformidad con los Distritos Judiciales en materia civil y familiar; y dos Subprocuradurías en materia penal para el territorio del Estado. Éstas serán unidades administrativas adscritas al Organismo.
-
 *ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
 
+La Procuraduría contará con seis Subprocuradurías distribuidas operativamente de conformidad con los Distritos Judiciales en materia civil y familiar; y dos Subprocuradurías en materia penal para el territorio del Estado. Éstas serán unidades administrativas adscritas al Organismo.
+
 ###### Artículo 53.
+
+*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
 
 Corresponde a las Subprocuradurías las atribuciones siguientes:
 
@@ -789,19 +789,19 @@ XIX. Asesorar a la víctima o testigo infantil para su declaración ante autorid
 
 XX. Las demás que le confiera la persona titular de la Procuraduría, así como las demás atribuciones que por disposición legal le sean aplicables.
 
-*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
-
 #### Capítulo VIII · De la Procuraduría de Protección a Personas Adultas Mayores
 
 *ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
 
 ###### Artículo 54.
 
-La PPPAM es la autoridad que forma parte de la estructura del Organismo, será la encargada de brindar una efectiva protección y atención de los derechos de Personas Adultas Mayores en situación de vulnerabilidad.
-
 *ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
 
+La PPPAM es la autoridad que forma parte de la estructura del Organismo, será la encargada de brindar una efectiva protección y atención de los derechos de Personas Adultas Mayores en situación de vulnerabilidad.
+
 ###### Artículo 55.
+
+*ADICIONADO, P.O. 09 DE DICIEMBRE DE 2025*
 
 Para el cumplimiento de su objetivo, la PPPAM tendrá las atribuciones siguientes:
 

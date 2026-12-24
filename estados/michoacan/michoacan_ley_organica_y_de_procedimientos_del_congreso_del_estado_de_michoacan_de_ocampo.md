@@ -26,9 +26,9 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 La presente Ley establece las bases para la organización, funcionamiento y procedimientos del Congreso del Estado, conforme a lo dispuesto por la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
 EI Congreso del Estado de Michoacán de Ocampo, está integrado por diputados electos por sufragio universal, libre, secreto y directo, conforme a los principios de votación de mayoría relativa y de representación proporcional, mismos que durarán en su encargo tres años, con opción a ser electo de manera consecutiva hasta por cuatro periodos, en los términos establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, el Código Electoral del Estado y las demás disposiciones aplicables.
 
@@ -46,9 +46,9 @@ El Pleno del Congreso dentro del año legislativo sesionará en dos periodos ord
 
 ##### SECCIÓN I · DE LOS AJUSTES RAZONABLES PARA LA INCLUSIÓN
 
-*ADICIONADO, P.O. 1 DE MARZO DE 2022*
-
 ###### ARTÍCULO 2 bis.
+
+*ADICIONADO, P.O. 1 DE MARZO DE 2022*
 
 El Congreso del Estado, a través de la Presidencia de la Mesa Directiva, los Órganos del Congreso y de los órganos técnicos y administrativos, deberán aplicar los ajustes razonables y ayudas técnicas, cuando una diputada o diputado sea una persona con discapacidad, para garantizar el adecuado desempeño de sus funciones.
 
@@ -138,9 +138,9 @@ XIX. Urgencia notoria: Condición constitucional para la dispensa de segunda lec
 
 #### CAPÍTULO TERCERO · DE LOS DIPUTADOS
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE FEBRERO DE 2018*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE FEBRERO DE 2018*
 
 Los diputados no podrán ser reconvenidos ni serán sujetos de responsabilidad por las opiniones, propuestas legislativas o votos que emitan en el ejercicio de su encargo.
 
@@ -256,9 +256,9 @@ De no realizar las notificaciones que previene este artículo, se harán acreedo
 
 En la página de Internet del Congreso se publicarán mensualmente las asistencias o faltas de los diputados a las sesiones del Pleno, reuniones de comisiones o comités.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
 
 Para los efectos de las fracciones II y III del artículo 7 de esta Ley, se considera falta justificada de un Diputado:
 
@@ -320,15 +320,15 @@ La Representación Parlamentaria se tendrá por acreditada, con la manifestació
 
 Los coordinadores de los grupos parlamentarios serán designados conforme a los estatutos y lineamientos internos de cada partido político, y serán los conductos de coordinación con la Mesa Directiva, la Junta de Coordinación Política, las comisiones y comités del Congreso. Los vicecoordinadores de los grupos parlamentarios o quien sea designado por ellos, suplirán las ausencias temporales de los Coordinadores.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2015*
 
 Durante el ejercicio de la Legislatura, el Coordinador del Grupo Parlamentario, Representación Parlamentaria comunicará a la Mesa Directiva las modificaciones que ocurran en la integración de su grupo. El Presidente del Congreso llevará el registro del número de integrantes de cada uno de ellos y sus modificaciones.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2015*
 
 Cuando se modifiquen los Grupos Parlamentarios o Representación Parlamentaria, la Junta presentará al Pleno, el Acuerdo que garantice en las nuevas conformaciones, la proporcionalidad y representación de las comisiones, comités u órganos del Congreso.
 
@@ -360,9 +360,9 @@ La falta de informe o emisión de criterios por parte del Comité no será imped
 
 La sede del Congreso está en la Ciudad de Morelia, Capital del Estado de Michoacán de Ocampo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2020*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2020*
 
 El edificio que alberga al Congreso se denomina Palacio del Poder Legislativo, cuenta con un Salón de Pleno donde se celebran las sesiones.
 
@@ -372,9 +372,9 @@ En los actos solemnes se podrá sesionar transitoriamente en lugar distinto a la
 
 Si a juicio de las dos terceras partes de los diputados asistentes existe imposibilidad de sesionar en el Salón de Pleno, por causa grave, se podrá sesionar en un lugar distinto, solicitándolo por escrito al Presidente del Congreso.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 26.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 El Recinto del Congreso es inviolable. El Presidente del Congreso, en todo momento tendrá bajo su mando personal capacitado y necesario, en materia de seguridad y protección civil, mismo que será designado por él directamente, previo acuerdo de la Junta de Coordinación Política. Toda fuerza pública está impedida a tener acceso al mismo, salvo con permiso del Presidente del Congreso, quedando en todo caso bajo su mando.
 
@@ -416,9 +416,9 @@ VI. Jurado de Sentencia.
 
 #### CAPÍTULO SEGUNDO · DE LA MESA DIRECTIVA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2023*
 
 La Mesa Directiva se integra con una Presidencia, quien será el Presidente o Presidenta del Congreso, una Vicepresidencia y tres Secretarías, por un periodo de un año, electos en votación nominal y en un solo acto, a propuesta de la Junta, cuidando la representación plural del Congreso. En la integración de la Mesa Directiva se procurará observar el principio de paridad de género.
 
@@ -628,9 +628,9 @@ La Junta es un órgano colegiado que se integrará, inmediatamente después de l
 
 Sus decisiones serán tomadas por voto ponderado, siendo aquél que corresponde de manera proporcional al número de Diputados que representa.
 
-*REFORMADO P.O. 3 DE OCTUBRE DE 2016*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO P.O. 3 DE OCTUBRE DE 2016*
 
 La Junta tendrá un presidente. La presidencia de la Junta será rotativa entre los Coordinadores de los Grupos Parlamentarios que represente al menos el veinte por ciento del Congreso.
 
@@ -756,15 +756,15 @@ III. De protocolo.
 
 Las Comisiones deberán contar para el desempeño de sus funciones, con los elementos humanos, materiales y financieros necesarios.
 
-*REFORMADO, P.O. 11 DE MARZO DE 2016*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO, P.O. 11 DE MARZO DE 2016*
 
 Todas las Comisiones son colegiadas y se integrarán procurando reflejar la pluralidad del Congreso hasta con un máximo de cinco Diputados, presididas por el primero de los nombrados a propuesta de la Junta. Las comisiones especiales se integrarán por el número de diputados que disponga su acuerdo de creación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MAYO DE 2022*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MAYO DE 2022*
 
 Las comisiones de Dictamen se constituyen a propuesta de la Junta la que se presentará al Pleno, a más tardar en la cuarta sesión del primer año legislativo. Tratándose de comisiones creadas en fecha posterior a dicha sesión, deberán constituirse en la sesión inmediata siguiente a aquella en la que se haya aprobado el decreto correspondiente.
 
@@ -774,15 +774,15 @@ En ambos casos se determinará su integración y presidencias. Las comisiones po
 
 En caso de que algún Diputado se separe del Grupo parlamentario al que pertenecía en el momento de integrarse las Comisiones, el Coordinador del Grupo parlamentario podrá proponer su sustitución a la Junta.
 
-*REFORMADO, P.O. 11 DE MARZO DE 2016*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO, P.O. 11 DE MARZO DE 2016*
 
 Ningún Diputado puede presidir más de una comisión o comité, ni integrar más de tres comisiones o comités. Para efectos de esta regla, no se computará la participación en comisiones especiales. El Presidente del Congreso podrá suspender su participación en las comisiones, en tanto dure su encargo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
 
 Los presidentes de comisiones son responsables de los expedientes turnados, que les serán entregados a través de la Secretaría de Servicios Parlamentarios, firmando constancia de ello para su custodia o resguardo. Las comisiones conocerán de los asuntos que les hayan sido turnados
 
@@ -840,9 +840,9 @@ Las Comisiones, de acuerdo con su competencia, podrán dar opinión fundada a la
 
 Todo Diputado puede participar en cualquier Comisión o comité de la que no sea integrante, con voz pero sin voto.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2015*
 
 Se considerará trabajo de comisiones unidas, cuando un asunto sea turnado a dos o más comisiones, las cuales dictaminarán en forma conjunta, coordinando los trabajos la primera nombrada en el turno.
 
@@ -1140,9 +1140,9 @@ XIV. Fomentar el desarrollo de políticas, planes y programas para el fortalecim
 
 XV. Los análogos a los anteriores que, a juicio del Presidente del Congreso, sean materia del análisis de esta Comisión.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2022*
-
 ###### ARTÍCULO 71 BIS.
+
+*ADICIONADO, P.O. 1 DE JULIO DE 2022*
 
 Corresponde a la Comisión de Desarrollo Integral de la Familia, participar, conocer y dictaminar, de manera enunciativa, más no limitativa, sobre los asuntos siguientes:
 
@@ -1220,9 +1220,9 @@ V. Los relativos a la política de desarrollo económico integral y de beneficio
 
 VI. Los análogos a los anteriores que, a juicio del Presidente del Congreso, sean materia del análisis de esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE DICIEMBRE DE 2016*
 
 Corresponde a la Comisión de Desarrollo Sustentable y Medio Ambiente, participar, conocer y dictaminar, de manera enunciativa, más no limitativa sobre los asuntos siguientes:
 
@@ -1260,9 +1260,9 @@ XII. Integrar, a través de su Presidente, el Consejo Estatal de Ecología del E
 
 XIII. Los análogos a los anteriores que, a juicio del Presidente del Congreso, sean materia del análisis de esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE DICIEMBRE DE 2016*
 
 Corresponde a la Comisión de Desarrollo Urbano, Obra Pública y Vivienda participar, conocer y dictaminar, de manera enunciativa, más no limitativa sobre los asuntos siguientes:
 
@@ -1318,9 +1318,9 @@ VII. Los análogos a los anteriores que, a juicio del Presidente del Congreso, s
 
 VIII. Emitir convocatoria pública para el otorgamiento de la Medalla Michoacán al Mérito Docente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2019*
 
 Corresponde a la Comisión de Igualdad Sustantiva y de Género, participar, conocer y dictaminar, de manera enunciativa, más no limitativa sobre los asuntos siguientes:
 
@@ -1666,9 +1666,9 @@ XI. Invitar a otras entidades, dependencias, instituciones, ayuntamientos y orga
 
 XII. Los análogos a los anteriores que, a juicio del Presidente del Congreso, sean materia del análisis de esta Comisión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE NOVIEMBRE DE 2022*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE NOVIEMBRE DE 2022*
 
 La Comisión de Derechos Indígenas y Afromexicanos, debe estar integrada preferentemente por personas que se autoadscriban como indígenas o afromexicanas; pertenecientes a una comunidad indígiena o afromexicana, por quienes tengan experiencia en la materia o sean electos de distritos electorales con presencia de comunidades indígenas o afromexicanas. Le corresponde participar, conocer y dictaminar, de manera enunciativa más no limitativa, sobre los asuntos siguientes:
 
@@ -1866,9 +1866,9 @@ Las Comisiones de Protocolo solamente se integrarán temporalmente para atender 
 
 ##### SECCIÓN II · DE LOS COMITÉS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2020*
-
 ###### ARTÍCULO 97.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2020*
 
 Los Comités son órganos colegiados, se constituyen por disposición del Pleno para la supervisión y vigilancia de las unidades administrativas del Congreso. En analogía a las Sesiones Virtuales del Pleno, dados esos supuestos de imposibilidad para reunirse de manera presencial, se podrán realizar reuniones virtuales.
 
@@ -2148,9 +2148,9 @@ Los titulares de las coordinaciones mencionadas, rendirán informe semestral de 
 
 La Secretaría de Servicios Parlamentarios es el órgano, que en el ámbito de la Mesa Directiva con la colaboración de la Comisión de Régimen Interno y Prácticas Parlamentarias, se encarga de la coordinación y supervisión técnica de asesoría, orientación y apoyo a las tareas legislativas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 109.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2012*
 
 La Secretaría de Servicios Parlamentarios, prestará los servicios siguientes:
 
@@ -2206,9 +2206,9 @@ VIII. Cumplir las demás funciones que le confieren la presente Ley y los ordena
 
 #### CAPÍTULO TERCERO · DE LA SECRETARÍA DE ADMINISTRACIÓN Y FINANZAS
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ###### ARTÍCULO 111.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2012*
 
 El Congreso contará con una Secretaría de Administración y Finanzas, y como tal, ejecuta las disposiciones ordenadas por el Pleno, así como las acordadas por la Junta, las cuales serán dadas a conocer al Comité de Administración y Control; provee de recursos a las demás unidades administrativas del Congreso, es el órgano responsable de la aplicación de recursos financieros y prestará los servicios de:
 
@@ -2254,9 +2254,9 @@ IX. Cumplir las demás funciones que le confieren esta Ley y los ordenamientos r
 
 #### CAPÍTULO CUARTO · DE LA CONTRALORÍA INTERNA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
-
 ###### ARTÍCULO 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE JULIO DE 2018*
 
 Para el control, revisión y fiscalización del ejercicio del presupuesto de egresos del Congreso, así como para la investigación, tramitación, sustanciación y resolución, en su caso, de los procedimientos y recursos establecidos en la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo, hay una Contraloría Interna dependiente de la Junta de Coordinación Política, quien contará con autonomía técnica y de gestión y tiene las siguientes atribuciones:
 
@@ -2322,9 +2322,9 @@ En caso de ausencias temporales del titular de la Coordinación de Comunicación
 
 #### CAPÍTULO SÉPTIMO · DE LA COORDINACIÓN DE ATENCIÓN CIUDADANA Y GESTORÍA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 116.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 La Coordinación de Atención Ciudadana y Gestoría depende del Comité de Atención Ciudadana y Gestoría, tiene a su cargo brindar asesoría y orientación profesional en materia jurídica, así como coordinarse con las dependencias federales, estatales, municipales e instituciones privadas de asistencia social para canalizar las demandas o manifestaciones ciudadanas; asimismo, previo estudio socioeconómico, apoyar en la medida de las posibilidades presupuestales del Congreso, conforme a la partida que le sea asignada para tal efecto, a las personas que lo soliciten o gestionar ante las dependencias competentes lo concerniente a los mismos, así como dar cuenta del uso y destino de dicha partida al Pleno, por medio del Comité respectivo.
 
@@ -2442,9 +2442,9 @@ V. Cualquier forma de invitación que determine el Consejo Académico, previa au
 
 Son investigadores externos quienes laborando en otras instituciones o tengan experiencia en la investigación realicen trabajos académicos para el Congreso solicitados por el Consejo Académico del Instituto previa autorización de la Junta de Coordinación Política.
 
-*ADICIONADO, P.O. 6 DE AGOSTO DE 2019*
-
 ###### ARTÍCULO 126 BIS.
+
+*ADICIONADO, P.O. 6 DE AGOSTO DE 2019*
 
 Las dos investigadoras especialistas en igualdad de género conformarán la Unidad de Igualdad de Género y podrán ser titulares, adjuntas, invitadas o externas, de acuerdo a las necesidades y organización interna que disponga el Instituto de Investigaciones y Estudios Legislativos. Se especializarán en la elaboración de estudios, análisis, investigaciones y publicaciones con perspectiva de género, como insumo de la consolidación del proceso de implementación de la transversalidad de la perspectiva de género en el quehacer legislativo y en la totalidad del trabajo administrativo del Congreso. Entre sus funciones se encuentran:
 
@@ -2532,9 +2532,9 @@ Los investigadores en general estarán sujetos a un programa individual anual de
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN I · DE LA INTEGRACIÓN DEL SERVICIO PARLAMENTARIO DE CARRERA
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 138.
 
@@ -2572,9 +2572,9 @@ Los investigadores en general estarán sujetos a un programa individual anual de
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN II · DERECHOS Y OBLIGACIONES DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 147.
 
@@ -2594,9 +2594,9 @@ DE 2012)
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN IV · DEL SUBSISTEMA DE PLANEACIÓN DE LOS RECURSOS HUMANOS
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 150.
 
@@ -2622,9 +2622,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN V · DEL SUBSISTEMA DE INGRESO
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 155.
 
@@ -2658,9 +2658,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN VI · DEL SUBSISTEMA DE DESARROLLO PROFESIONAL
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 163.
 
@@ -2734,9 +2734,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN VII · DEL SUBSISTEMA DE FORMACIÓN
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 181.
 
@@ -2750,9 +2750,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN VIII · DEL SUBSISTEMA DE EVALUACIÓN DEL DESEMPEÑO
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 184.
 
@@ -2770,9 +2770,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN IX · DEL SUBSISTEMA DE SEPARACIÓN
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 188.
 
@@ -2794,9 +2794,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN X · DEL SUBSISTEMA DE CONTROL Y EVALUACIÓN
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 193.
 
@@ -2806,9 +2806,9 @@ DEL REGISTRO ÚNICO DE LOS SERVIDORES PARLAMENTARIOS DE CARRERA
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN XI · DE LA ESTRUCTURA ORGÁNICA DEL SERVICIO DEL SECRETARIO PERMANENTE
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 195.
 
@@ -2854,9 +2854,9 @@ DE LOS COMITÉS TÉCNICOS
 
 (DEROGADO, P.O. 16 DE NOVIEMBRE DE 2012)
 
-*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
-
 ##### SECCIÓN XII · DEL RECURSO DE REVOCACIÓN
+
+*DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 16 DE NOVIEMBRE DE 2012*
 
 ###### ARTÍCULO 204.
 
@@ -2890,9 +2890,9 @@ DE 2012)
 
 El Congreso se instala el quince de septiembre del año en que hubiere elecciones ordinarias. A este acto concurrirá el Gobernador, el Presidente del Supremo Tribunal de Justicia y los miembros que formen ese cuerpo.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2017*
-
 ###### ARTÍCULO 209.
+
+*REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
 El Congreso no podrá instalar la Legislatura ni ejercer sus funciones sin la concurrencia de la mayoría del número total de sus miembros. Si no se reuniere esa mayoría el día designado por la Ley, los diputados presentes exhortarán a los ausentes para que concurran dentro de los ocho días siguientes. Si a pesar de ello no se presentaren, se llamará a los suplentes, quienes funcionarán durante sesenta días, y si los suplentes no se presentaren en el plazo de ocho días, se declarará vacante el puesto y se convocará a nuevas elecciones.
 
@@ -2936,9 +2936,9 @@ En la Sesión constitutiva no se podrá conocer asunto distinto a lo establecido
 
 #### CAPÍTULO PRIMERO · DE LA AGENDA LEGISLATIVA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 212.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 La Conferencia, deberá presentar por medio de su Presidente al Pleno del Congreso para su aprobación, a más tardar el treinta de noviembre del primer año de ejercicio constitucional, la Agenda Legislativa del Congreso del Estado, previa aprobación e integración por la Junta de Coordinación Política.
 
@@ -2958,9 +2958,9 @@ II. El resumen que contenga las motivaciones y los objetivos que se pretenden al
 
 #### CAPÍTULO SEGUNDO · DEL CALENDARIO DE LAS SESIONES
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2012*
-
 ###### ARTÍCULO 214.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2012*
 
 El Congreso sesionará en Pleno durante el año legislativo que comprende dos periodos ordinarios de sesiones, el primero del 15 de septiembre al 31 de diciembre; el segundo del 1 de febrero al 15 de julio, durante los cuales sesionará en Pleno al menos dos veces al mes o cuando la Mesa Directiva en acuerdo con la Junta de Coordinación Política lo determine, debiendo convocar al menos con dos días de anticipación.
 
@@ -3062,9 +3062,9 @@ II. Los oficios que dirija el Gobernador, las Legislaturas de los Estados, los P
 
 III. Por acuerdo del Pleno, a petición de alguno de sus integrantes, las disposiciones administrativas o disciplinarias que afecten el orden interno del Congreso; la moción a diputados, así como del cumplimiento de los deberes de unos y otros.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2013*
-
 ###### ARTÍCULO 225.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 2013*
 
 Las asambleas a las que se convoque como Sesión Solemne, serán aquéllas en las que:
 
@@ -3106,9 +3106,9 @@ IV. La firma autógrafa, o en su caso clave electrónica del Presidente.
 
 La convocatoria deberá ser remitida a sus destinatarios al menos con dos días hábiles de anticipación a la fecha en que haya de celebrarse la sesión, con aviso al Secretario de Servicios Parlamentarios, a efecto de que brinde el apoyo necesario en el ámbito de sus responsabilidades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 227.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 Para la integración del orden del día de las sesiones ordinarias de Pleno, la Conferencia, considerará exclusivamente los asuntos que hayan sido registrados para tal fin, ante la Presidencia de la Mesa Directiva.
 
@@ -3194,9 +3194,9 @@ Tratándose de iniciativas, el articulado de Ley o de Decreto propuesto, se remi
 
 Las iniciativas de Ley o de Decreto, así como las Propuestas de Acuerdo pueden ser retiradas mediante oficio dirigido al Presidente del Congreso y con la firma autógrafa de su promovente o promoventes, hasta antes de que la comisión o comisiones dictaminadoras presenten su dictamen. Lo cual se informará a la comisión o comisiones correspondientes de inmediato.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2016*
-
 ###### ARTÍCULO 236.
+
+*REFORMADO, P.O. 23 DE FEBRERO DE 2016*
 
 La Propuesta de Acuerdo es aquella que por su naturaleza no tiene el carácter de Ley o de Decreto y se sujetará a los trámites siguientes:
 
@@ -3214,9 +3214,9 @@ Los dictámenes sobre propuestas de acuerdo deben cumplir en lo que procede con 
 
 Si durante la discusión del dictamen se propone la modificación a la exposición de motivos o al texto de la propuesta de acuerdo, el Presidente del Congreso consultará al Pleno en votación económica si la acepta. De aceptar las modificaciones se dará cuenta del proyecto con la modificación y se someterá para su aprobación, en votación económica. En caso de que no acepten las modificaciones propuestas, el Presidente del Congreso lo someterá para su aprobación, en votación económica, en los términos presentados y hará la declaratoria que resulte.
 
-*ADICIONADO, P.O. 23 DE FEBRERO DE 2016*
-
 ###### ARTÍCULO 236 BIS.
+
+*ADICIONADO, P.O. 23 DE FEBRERO DE 2016*
 
 La Propuesta de Acuerdo podrá presentarse con el carácter de urgente y obvia resolución, en cuyo caso se sujetará al trámite siguiente.
 
@@ -3250,9 +3250,9 @@ VI. Si durante la discusión se propone la modificación a la exposición de mot
 
 La Mesa Directiva del Congreso, debe informar al Pleno de toda propuesta de particulares, corporaciones o autoridades que no tengan derecho a iniciativa, turnándose a la Comisión que corresponda, a fin de resolver su procedencia.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 238.
+
+*REFORMADO, P.O. 19 DE JUNIO DE 2015*
 
 Toda iniciativa de ley o decreto que haya sido desechada mediante dictamen, no puede presentarse nuevamente durante el mismo año legislativo.
 
@@ -3324,9 +3324,9 @@ Cuando algún Diputado disienta del dictamen de Comisión, firmará señalando s
 
 El dictamen de minoría, es el documento mediante el cual uno o varios diputados disienten del contenido y sentido del dictamen emitido por la mayoría de los miembros de la Comisión, el mismo deberá ser leído con posterioridad al dictamen de mayoría y sólo será puesto a discusión y votación si aquél fuere desechado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
-
 ###### ARTÍCULO 246.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2015*
 
 Los dictámenes relativos a reformas constitucionales e iniciativas de Ley, deben recibir siempre dos lecturas en sesiones distintas. La segunda de ellas, se hará en la sesión en que se vaya a debatir y votar. Solo puede dispensarse este requisito cuando se califique de urgencia notoria por acuerdo expreso de las dos terceras partes de los diputados presentes en el Pleno y se hayan distribuido o publicado en la Gaceta Parlamentaria.
 
@@ -3342,9 +3342,9 @@ III. Que no se traduzca en afectación a principios o valores democráticos.
 
 Una vez que se ha verificado la primera lectura, el dictamen regresa a la Comisión respectiva, la cual puede profundizar en el estudio de la iniciativa en cuestión, modificando el dictamen.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 247.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 No podrá discutirse ningún dictamen de Ley, Decreto o Propuesta de Acuerdo, sin que previamente se haya distribuido el texto a los diputados por cualquier medio, por lo menos con 24 horas de anticipación y publicado en la Gaceta Parlamentaria al día de la Sesión.
 
@@ -3372,9 +3372,9 @@ a) La exposición de motivos de la propuesta; y,
 
 b) La propuesta concreta de acuerdo que se somete al Pleno.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2022*
-
 ###### ARTÍCULO 249.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2022*
 
 El Presidente abre el debate con una ronda de hasta tres oradores en pro y tres en contra, para lo cual se podrá auxiliar del Sistema Electrónico y aplicar los ajustes razonables. Dará el uso de la palabra de manera alternada, hasta por cinco minutos, llamándolos por orden y comenzando por el primer orador en contra. Los oradores podrán, en una ocasión, hacer uso del derecho de réplica y ningún Diputado podrá hacer uso de la voz, sin que el Presidente lo autorice.
 
@@ -3390,9 +3390,9 @@ En el caso de que se inscriban oradores únicamente para argumentar en un solo s
 
 En caso de que se agotaran cinco rondas de participaciones sin aprobar la suficiencia de la discusión, el Presidente por sí o por moción de cualquier Diputado, podrá suspenderla y continuarla en la siguiente Sesión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
-
 ###### ARTÍCULO 250.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE ABRIL DE 2019*
 
 El Presidente del Congreso someterá a votación el Dictamen primero en lo general y después en lo particular.
 
@@ -3422,9 +3422,9 @@ De los artículos reservados que se hayan aprobado, el Tercer Secretario elabora
 
 Si en el desarrollo de la discusión, un Diputado desea interpelar al orador, solicitará al Presidente de la Mesa que pregunte al orador si acepta la interpelación o no. Las interpelaciones serán siempre claras, concretas, respetuosas y relacionadas con el tema a discusión.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2022*
-
 ###### ARTÍCULO 253.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE MARZO DE 2022*
 
 Los diputados pueden pedir la palabra para rectificar hechos o contestar alusiones personales cuando haya concluido el orador para lo cual se podrá auxiliar del Sistema Electrónico y de los ajustes razonables, de conformidad con la presente ley. Las intervenciones serán hasta por cinco minutos.
 
@@ -3436,9 +3436,9 @@ En ningún caso, se podrá intervenir con otro propósito o tratar otro asunto q
 
 Durante los debates del Pleno, el uso de la tribuna del Congreso del Estado corresponde exclusivamente a los diputados y a los titulares del Poder Ejecutivo, Supremo Tribunal de Justicia.
 
-*REFORMADO, P.O. 1 DE MARZO DE 2022*
-
 ###### ARTÍCULO 255.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2022*
 
 Las mociones son derechos de los diputados para interrumpir trámites por aprobar, debates o decisiones de la Mesa Directiva. Las mociones deben expresarse en forma breve y concreta, y en su caso, a través de los ajustes razonables, de conformidad con la presente ley.
 
@@ -3504,9 +3504,9 @@ Los servidores públicos también podrán solicitar reuniones de trabajo con las
 
 #### CAPÍTULO OCTAVO · DE LAS VOTACIONES
 
-*REFORMADO, P.O. 1 DE MARZO DE 2022*
-
 ###### ARTÍCULO 264.
+
+*REFORMADO, P.O. 1 DE MARZO DE 2022*
 
 Cuando llegue el momento de votar, el Presidente del Congreso, ordenará que los diputados que se hallen fuera del salón concurran a votar, y ninguno de aquellos podrá salir de éste mientras la votación se desahogue, exhortando previamente a los comparecientes, en su caso, a retirarse del salón. Asimismo, el Presidente aplicará los ajustes razonables y ayudas técnicas, para la recepción de la votación de los diputados cuando sea necesario.
 
@@ -3700,9 +3700,9 @@ En caso de decretarse la remoción de la totalidad de los integrantes de la mesa
 
 #### CAPÍTULO SEGUNDO · DEL PROCEDIMIENTO DE JUICIO POLÍTICO Y DECLARACIÓN DE PROCEDENCIA
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE FEBRERO DE 2018*
-
 ###### ARTÍCULO 291.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE FEBRERO DE 2018*
 
 En los términos de la Constitución, interpuesta una acusación ante el Congreso para instruir procedimiento relativo al juicio político, se turnará a las Comisiones de Gobernación y de Puntos Constitucionales para determinar la procedencia de la denuncia. El desahogo del procedimiento de los juicios políticos corresponderá a la Comisión Jurisdiccional.
 

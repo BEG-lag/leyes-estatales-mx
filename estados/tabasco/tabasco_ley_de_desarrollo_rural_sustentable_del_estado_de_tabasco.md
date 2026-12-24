@@ -271,9 +271,9 @@ V. Fomentar el aprovechamiento sustentable de los recursos naturales productivos
 
 VI. Mejorar la cantidad y la calidad de los servicios a la población.
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 ###### Artículo 11.
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 Los programas y acciones de desarrollo rural sustentable que efectúe el Ejecutivo Estatal y en los que se coordine con los gobiernos federal y municipales se llevarán a cabo bajo los criterios de equidad social y de igualdad de género, integralidad, productividad y sustentabilidad y atenderán de manera diferenciada y prioritaria a las regiones y zonas con mayor rezago social y económico, mediante el impulso a las actividades del medio rural, el incremento a la inversión. productiva, el fomento a la diversificación de oportunidades de empleo e ingreso y la promoción de vínculos entre los ámbitos rural y urbano para facilitar a los agentes de la sociedad rural el acceso a los apoyos que requiere su actividad productiva, así como a los servicios para su bienestar.
 
@@ -1685,9 +1685,9 @@ La Comisión Intersecretarial Estatal, con la participación del Consejo Estatal
 
 #### CAPÍTULO XIV · DEL BIENESTAR SOCIAL Y LA ATENCIÓN PRIORITARIA A LAS ZONAS DE MARGINACIÓN
 
-*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
-
 ###### Artículo 156.
+
+*Reformado P.O. 7902 Spto. B 30-Mayo-2018*
 
 Los programas del Ejecutivo Estatal, impulsarán una adecuada integración de los factores del bienestar social como son la salud, la seguridad social, la educación, la alimentación, la vivienda, la igualdad de género, la atención a los jóvenes, personas de la tercera edad, grupos vulnerables, jornaleros agrícolas y migrantes, los derechos de los pueblos indígenas, la cultura y la recreación; mismos que deberán aplicarse con criterios de igualdad.
 
@@ -1789,17 +1789,17 @@ La sustentabilidad será criterio rector en el fomento a las actividades product
 
 Quienes hagan uso productivo de las tierras deberán seleccionar técnicas y cultivos que garanticen la conservación o incremento de la productividad, de acuerdo con la aptitud de las tierras y las condiciones socioeconómicas de los productores. En el caso del uso de tierras de pastoreo, se deberán observar las recomendaciones oficiales sobre carga animal o, en su caso, justificar una dotación mayor de ganado, promoviendo preferentemente prácticas de Ganadería regenerativa.
 
-*Adicionado P.O. 8693 Spto. F 27-Dic-2025*
-
 ###### Artículo 166 bis.
+
+*Adicionado P.O. 8693 Spto. F 27-Dic-2025*
 
 En el Estado, se promoverá y fomentará la Ganadería regenerativa, como modelo de producción sustentable que, mediante prácticas de pastoreo planificado, rotación de potreros, diversificación de especies forrajeras y restauración de suelos, se permita la conservación y mejoramiento de los recursos naturales, y la productividad económica de los productores pecuarios de manera sostenida en el tiempo.
 
 Las autoridades competentes podrán impulsar programas de capacitación y esquemas de certificación que faciliten la adopción de la ganadería regenerativa en las unidades de producción rural, promoviendo la participación de empresas, organismos financieros, fideicomisos y demás mecanismos de gestión que contribuyan al fortalecimiento de estas prácticas, con especial atención a las zonas con procesos de degradación de suelos y cuencas hidrológicas estratégicas del estado.
 
-*Reformado P.O. 8693 Spto. F 27-Dic-2025*
-
 ###### Artículo 167.
+
+*Reformado P.O. 8693 Spto. F 27-Dic-2025*
 
 De conformidad con lo dispuesto por los artículos 166 y 166 bis, el gobierno estatal y municipal, por si o a través de los convenios respectivos, fomentarán el uso del suelo más pertinente de acuerdo con sus características y potencial productivo, así como los procesos de producción más adecuados para la conservación y mejoramiento de las tierras y el agua.
 

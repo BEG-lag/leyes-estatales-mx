@@ -351,9 +351,9 @@ VI. Las demás que le confiera esta Ley, el Reglamento Interno del COPOCYT y otr
 
 #### CAPITULO IV · De los Consejos Regionales
 
-*REFORMADO, P.O. 19 DE JULIO DE 2017*
-
 ###### ARTICULO 15.
+
+*REFORMADO, P.O. 19 DE JULIO DE 2017*
 
 El Director General tendrá a su cargo los consejos regionales que funcionarán en cada una de las regiones del Estado, y actuarán como órganos de consulta sobre temas de ciencia, tecnología e innovación que sean de interés para cada región del Estado. Además, cuando se requiera realizarán las funciones ejecutivas que les asigne el Director General.
 
@@ -415,15 +415,15 @@ VIII. Las demás que le confiera esta Ley y otras disposiciones legales aplicabl
 
 Para el debido cumplimiento de sus atribuciones, el Contralor Interno se podrá auxiliar del personal técnico que requiera.
 
-*ADICIONADO EN EL P.O DEL EDO. EL 05 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 19 BIS.
+
+*ADICIONADO EN EL P.O DEL EDO. EL 05 DE JUNIO DE 2025*
 
 El Órgano Interno de Control contará con las autoridades, investigadora, y substanciadora, correspondiendo a la primera, la investigación de faltas administrativas; y a la segunda, dirigir y conducir el procedimiento de responsabilidades administrativas desde la admisión del Informe de presunta responsabilidad administrativa, y hasta la conclusión de la audiencia inicial, en los términos que establece la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí.
 
-*ADICIONADO EN EL P.O DEL EDO. EL 05 DE JUNIO DE 2025*
-
 ###### ARTÍCULO 19 TER.
+
+*ADICIONADO EN EL P.O DEL EDO. EL 05 DE JUNIO DE 2025*
 
 La designación de las autoridades, investigadora, y substanciadora, corresponderá al Director General previo acuerdo del Consejo Directivo.
 
@@ -431,9 +431,9 @@ La designación de las autoridades, investigadora, y substanciadora, corresponde
 
 #### CAPITULO UNICO
 
-*REFORMADO EN EL P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
-
 ###### ARTICULO 20.
+
+*REFORMADO EN EL P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
 
 Para su auxilio, la persona titular de la Dirección General del COPOCYT, podrá contar con las y los directores de áreas siguientes:
 
@@ -451,63 +451,63 @@ VI. De asistencia jurídica y propiedad intelectual.
 
 Asimismo, podrá contar con tres coordinadores: de evaluación y seguimiento de proyectos; de sistemas de información y estadística; y de comunicación institucional y política editorial; y demás personal administrativo de apoyo.
 
+###### ARTICULO 21.
+
 *REFORMADO P.O. 25 DE ABRIL DE 2025*
 
 *REFORMADO, P.O. 19 DE JULIO DE 2017*
-
-###### ARTICULO 21.
 
 La persona titular de la Dirección de Análisis y Prospectiva apoyará a la Dirección General en la planeación, programación, presupuestación, ejecución y evaluación de las tareas relacionadas directamente con la gestión de los proyectos de investigación, desarrollo tecnológico e innovación, y las acciones de promoción científica, tecnológica y de innovación, vinculadas al Sistema Estatal de Investigadores.
 
-*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
-
 ###### ARTICULO 22.
 
+*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
+
 La persona titular de la Dirección de Vinculación y Divulgación apoyará al Director General en las acciones de vinculación con los sectores académico, productivo y social, con las instituciones, organismos y centros de investigación, así como con las instancias gubernamentales de los distintos órdenes de gobierno. Además apoyará las acciones relacionadas con los programas de divulgación científica y tecnológica.
+
+###### ARTICULO 23.
 
 *REFORMADO P.O. 25 DE ABRIL DE 2025*
 
 *REFORMADO, P.O. 19 DE JULIO DE 2017*
 
-###### ARTICULO 23.
-
 La persona titular de la Dirección de Intercambio y Becas auxiliará al Director General en la coordinación de las acciones, orientadas al intercambio y formación de los recursos humanos del sector de ciencia, tecnología e innovación, a través de la cooperación institucional con agencias, instancias de gobierno, fundaciones y otros organismos, de carácter nacional e internacional.
-
-*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
 
 ###### ARTICULO 24.
 
-La persona titular de la Dirección de Administración y Finanzas se encargará de la adecuada administración del personal, y de los recursos financieros y materiales del organismo; realizará las demás funciones que las disposiciones legales le atribuyan, así como aquellas que le confiera el Director General.
-
 *REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
+
+La persona titular de la Dirección de Administración y Finanzas se encargará de la adecuada administración del personal, y de los recursos financieros y materiales del organismo; realizará las demás funciones que las disposiciones legales le atribuyan, así como aquellas que le confiera el Director General.
 
 ###### ARTICULO 25.
 
-La persona titular de la Dirección de Capacitación y Asistencia Técnica brindará la preparación y apoyo técnico a las instancias de gobierno, de educación, del sector privado y social, y demás personas que lo soliciten, en materia de investigación científica y tecnológica.
-
 *REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
+
+La persona titular de la Dirección de Capacitación y Asistencia Técnica brindará la preparación y apoyo técnico a las instancias de gobierno, de educación, del sector privado y social, y demás personas que lo soliciten, en materia de investigación científica y tecnológica.
 
 ###### ARTICULO 26.
 
-La persona titular de la Dirección de Asistencia Jurídica y Propiedad Intelectual auxiliará a la Dirección General, en la elaboración de los instrumentos legales que regularán al COPOCYT, así como en la asesoría jurídica y promoción ante las instancias que correspondan, de los asuntos que le encomiende la persona titular de la Dirección General.
-
 *REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
+
+La persona titular de la Dirección de Asistencia Jurídica y Propiedad Intelectual auxiliará a la Dirección General, en la elaboración de los instrumentos legales que regularán al COPOCYT, así como en la asesoría jurídica y promoción ante las instancias que correspondan, de los asuntos que le encomiende la persona titular de la Dirección General.
 
 ###### ARTICULO 27.
 
+*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
+
 La persona titular de la Coordinación de Evaluación y Seguimiento de Proyectos establecerá las metodologías y criterios técnicos, de evaluación y seguimiento de los proyectos de investigación apoyados a través de los diversos fondos que, para tal efecto, coordine el COPOCYT.
+
+###### ARTICULO 28.
 
 *REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
 
 *REFORMADO, P.O. 19 DE JULIO DE 2017*
 
-###### ARTICULO 28.
-
 La persona titular de la Coordinación de Sistemas de Información y Estadística se encargará de la operación y manejo, del Sistema Estatal de Información Científica y Tecnológica; siendo el responsable de garantizar el adecuado funcionamiento de todos los sistemas de comunicación, información, servicios de cómputo y telecomunicaciones, indispensables para el acceso público a la información relativa a los programas, proyectos y acciones del sector de ciencia, tecnología e innovación.
 
-*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
-
 ###### ARTICULO 29.
+
+*REFORMADO P.O. DEL EDO. EL 25 DE ABRIL DE 2025*
 
 La persona titular de la Coordinación de Comunicación Institucional y Política Editorial tendrá a su cargo, dar a conocer a la sociedad los objetivos y alcances de los diversos programas a cargo del COPOCYT, y facilitar el acceso a la información sectorial proveniente de otras fuentes. Además, será el responsable de dar a conocer los avances, productos y eventos de los propios programas del organismo.
 

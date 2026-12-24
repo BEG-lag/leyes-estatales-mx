@@ -83,9 +83,9 @@ La Universidad Autónoma de Tlaxcala queda integrada con las Escuelas de Derecho
 
 Las escuelas mencionadas en el Artículo anterior serán los Departamentos con que cuente inicialmente la Universidad; dichos Departamentos quedarán agrupados en dos Divisiones, de la siguiente manera: Derecho, Superior de Comercio y Normal Superior integrarán la División de Ciencias Sociales, Odontología integrará la División de Ciencias Biomédicas.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
-
 ###### ARTICULO 10.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
 
 El Departamento de Enfermería y Obstetricia forma parte de la Universidad Autónoma de Tlaxcala.
 
@@ -151,9 +151,9 @@ Los Consejeros alumnos serán electos entre los que hayan cursado cuando menos l
 
 Por cada Consejero Profesor Propietario y por cada Consejero Alumno Propietario se elegirá un Suplente en la misma forma y por el mismo tiempo que el Propietario.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
-
 ###### ARTICULO 17.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
 
 Los Secretarios de la Universidad tendrán voz pero no voto en el Consejo.
 
@@ -205,9 +205,9 @@ IV.- Haberse distinguido en su especialidad; prestar servicios docentes o de inv
 
 El cargo de Rector será incompatible con cualquier otro de elección popular o de carácter gubernativo. Sólo podrá impartir hasta dos cátedras siempre que éstas no sean remuneradas.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
-
 ###### ARTICULO 22.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
 
 El Rector será sustituido en sus faltas temporales no mayores de dos meses por el Secretario Académico, y si éste faltare, por el Decano de la Institución. Si la ausencia excediera de dicho plazo, el Consejo Universitario procederá a la designación del Rector.
 
@@ -349,9 +349,9 @@ Los alumnos representantes no podrán ser reelectos en el período inmediato.
 
 Los Consejos Académicos Departamentales serán organismos necesarios de consulta en los casos que señale el Reglamento.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
-
 ###### ARTICULO 37.
+
+*REFORMADO, P.O. 19 DE AGOSTO DE 1981*
 
 Las designaciones definitivas de Profesores e Investigadores deberán hacerse mediante oposición, para comprobar la idónea capacidad de los Profesores e investigadores de Carrera. ( SE AGREGA ) (sic) Los catedráticos fundadores de Departamento Académico y de InvestgIción (sic) serán titulares definitivos.
 

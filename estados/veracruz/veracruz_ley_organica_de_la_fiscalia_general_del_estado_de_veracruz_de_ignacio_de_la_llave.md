@@ -471,9 +471,9 @@ X. Definir y establecer políticas, en coordinación con las instituciones de se
 
 XI. Promover la participación responsable de la sociedad civil, con el fin de que se cumpla con los programas que le competan, en los términos que en ellos se establezcan.
 
-*ADICIONADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 18 Bis.
+
+*ADICIONADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Atribuciones en materia de Justicia para Adolescentes.
 
@@ -629,9 +629,9 @@ III. Auxiliar a los particulares en la elaboración de las solicitudes de inform
 
 IV. Difundir entre los servidores públicos los beneficios que conlleva divulgar la información pública, los deberes que deban asumirse para su buen uso y conservación, y las responsabilidades que traería consigo la inobservancia de la ley.
 
-*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
-
 ###### Artículo 28 Bis.
+
+*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
 
 Atribuciones en Materia de Combate a la Corrupción.
 
@@ -767,9 +767,9 @@ X. Designar al servidor público que lo supla en sus ausencias temporales, confo
 
 XI. Crear comisiones especiales en términos de esta Ley y su Reglamento.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE 2017*
-
 ###### Artículo 32.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE 2017*
 
 Atribución de Crear y Suprimir Unidades Administrativas De conformidad con las necesidades del servicio, el Fiscal General podrá establecer, fusionar o suprimir las Fiscalías Especiales o unidades administrativas de la Fiscalía General, mediante acuerdo publicado en la Gaceta Oficial del Estado, con excepción de la Fiscalía Anticorrupción.
 
@@ -777,9 +777,9 @@ Atribución de Crear y Suprimir Unidades Administrativas De conformidad con las 
 
 Suplencia del Fiscal General En sus ausencias temporales, el Fiscal General será suplido por quien éste designe o, en su caso, en los términos del régimen de suplencias que se señale en el Reglamento de esta Ley.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Del Abogado General El Abogado General dependerá directamente del Fiscal General, será el titular de la Dirección General Jurídica y tendrá las facultades y atribuciones que determinen esta Ley, su Reglamento y demás normatividad aplicable.
 
@@ -791,9 +791,9 @@ La Unidad Especializada en Combate al Secuestro dependerá directamente del Fisc
 
 Contará con departamentos, áreas y un cuerpo técnico de control que además de las facultades establecidas en el Reglamento de esta Ley, conjuntará trabajos policiales y de inteligencia con apoyo de la Unidad de Análisis de la Información y los servicios periciales en la integración de carpetas de investigación para el esclarecimiento de los hechos, a través de la técnica especializada de intervención de comunicaciones privadas en su modalidad de escucha autorizada por los Jueces del Centro Nacional de Justicia Especializado en Control de Técnicas de Investigación, Arraigo e Intervención de Comunicaciones, con residencia en la Ciudad de México; establecerá lineamientos sobre las características de los aparatos, equipos o sistemas de informática y telecomunicaciones a autorizar, así como sobre su guarda, conservación, mantenimiento y uso.
 
-*ADICIONADO, G.O. 11 DE DICIEMBRE DE 2015*
-
 ###### Artículo 34 Ter.
+
+*ADICIONADO, G.O. 11 DE DICIEMBRE DE 2015*
 
 La Unidad Especializada en Atención al Delito de Extorsión dependerá directamente de la persona Titular de la Fiscalía General y tendrá a su cargo la investigación, persecución y esclarecimiento de los hechos que constituyan dicho delito, conforme a lo previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, esta Ley y demás disposiciones aplicables.
 
@@ -801,15 +801,13 @@ La Unidad estará integrada por ministerios públicos, policías, analistas y pe
 
 Desarrollará acciones de coordinación, intercambio de información y colaboración con las autoridades de seguridad pública y procuración de justicia competentes, para la atención integral del delito de extorsión, en los términos establecidos por la legislación aplicable.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 35.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 De la Unidad de Análisis de la Información.
 
 La Unidad de Análisis de la Información estará adscrita a la oficina del Fiscal General, y cumplirá las funciones que en materia de inteligencia y política criminal establecen esta Ley, su Reglamento, y demás normatividad aplicable.
-
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 #### CAPÍTULO I BIS · DE LA FISCALÍA ANTICORRUPCIÓN
 
@@ -817,15 +815,17 @@ La Unidad de Análisis de la Información estará adscrita a la oficina del Fisc
 
 ###### Artículo 35 Bis.
 
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
+
 La Fiscalía Anticorrupción, es el órgano de la Fiscalía General con autonomía de acción y decisión para investigar y perseguir delitos por hechos de corrupción.
 
 Contará con el personal operativo, directivo, administrativo y auxiliar, capacitados para el debido cumplimiento de sus funciones, así como con las unidades administrativas necesarias para el seguimiento de las investigaciones, encaminadas a combatir los hechos que la ley considera como delitos en materia de corrupción, de conformidad con los recursos y capacidad con que cuente la Fiscalía General.
 
 Para el desarrollo de sus funciones se auxiliará de la Policía Ministerial así como de los Servicios Periciales que, en su caso, deberán dar trámite y desahogo en la investigación de un hecho probable delictivo, al peritaje solicitado en el término que al efecto establezca el Ministerio Público y que resulte acorde con la complejidad del peritaje a realizar; abordando los protocolos respectivos y aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 35 Ter.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Atribuciones en materia de Combate a la Corrupción
 
@@ -895,9 +895,9 @@ XXXI. Ejercer las atribuciones que el Código Nacional de Procedimientos Penales
 
 XXXII. Las demás que en su caso le confieran otras disposiciones legales aplicables.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 35 Quater.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Del fiscal anticorrupción
 
@@ -911,9 +911,9 @@ Cuando el fiscal anticorrupción esté por concluir el período para el que haya
 
 En el caso de renuncia o ausencia por más de treinta días el fiscal general notificará de manera inmediata al Congreso del Estado para que emita la convocatoria respectiva.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 ###### Artículo 35 Quinquies.
+
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 De las causas de remoción
 
@@ -1049,9 +1049,9 @@ VI. Expedir copia de las actuaciones, los documentos y medios de investigación 
 
 VII. Las demás que les otorguen las leyes correspondientes.
 
-*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
 
 Del Fiscal Especializado en Combate a la Corrupción.
 
@@ -1115,9 +1115,9 @@ XXVII. Las demás que en su caso le confieran otras disposiciones legales y regl
 
 *Nota: La Suprema Corte de Justicia de la Nación declaró, mediante sentencia de 5 de septiembre de 2016, la invalidez del Decreto 887, que contiene la adición de este artículo.*
 
-*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
-
 ###### Artículo 39 Ter.
+
+*ADICIONADO, G.O. 28 DE JUNIO DE 2016*
 
 Nombramiento y Remoción del Titular de la Fiscalía Especializada en Combate a la Corrupción.
 
@@ -1139,13 +1139,13 @@ El Fiscal General deberá informar al Congreso del Estado de la remoción del Fi
 
 *Nota: La Suprema Corte de Justicia de la Nación declaró, mediante sentencia de 5 de septiembre de 2016, la invalidez del Decreto 887, que contiene la adición de este artículo.*
 
-*REFORMADA SU DENOMINACIÓN: G.O. 8 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO VI · DE LAS UNIDADES Y SUB-UNIDADES DE ATENCIÓN TEMPRANA
 
-*REFORMADO SU ACÁPITE; G.O. 8 DE NOVIEMBRE DE 2016*
+*REFORMADA SU DENOMINACIÓN: G.O. 8 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 40.
+
+*REFORMADO SU ACÁPITE; G.O. 8 DE NOVIEMBRE DE 2016*
 
 Unidades y Sub-Unidades de Atención Temprana
 
@@ -1263,15 +1263,15 @@ En tal supuesto, los mencionados servidores públicos deberán comunicar de inme
 
 El Fiscal examinará las actuaciones que le hubieren sido entregadas y dispondrá lo conducente para la regularización de la indagatoria.
 
-*REFORMADA SU DENOMINACIÓN; G.O. 8 DE NOVIEMBRE DE 2016*
-
 ### TÍTULO SEXTO · DE OTROS ÓRGANOS
+
+*REFORMADA SU DENOMINACIÓN; G.O. 8 DE NOVIEMBRE DE 2016*
 
 #### CAPÍTULO I · DE LOS ÓRGANOS
 
-*REFORMADO SU ACÁPITE; G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 51.
+
+*REFORMADO SU ACÁPITE; G.O. 8 DE NOVIEMBRE DE 2016*
 
 Órganos
 
@@ -1427,9 +1427,9 @@ XII. Expedir la certificación de documentos que obren en los archivos del Centr
 
 XIII. Las demás que establezcan otras disposiciones legales aplicables.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 63.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Requisito para Ingreso y Permanencia Los Fiscales, Facilitadores, Peritos, Policía de Investigación y de toda aquella en sus distintas modalidades, y Auxiliares de Fiscal, tanto para su ingreso como para su permanencia, deberán cumplir con el requisito de someterse y aprobar el proceso de evaluación de control de confianza, de conformidad con la normatividad aplicable.
 
@@ -1447,9 +1447,9 @@ IV. Toxicológico, y
 
 V. Poligráfico.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 65.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Objeto de Procesos de Evaluación Los procesos de evaluación tendrán por objeto comprobar que los Fiscales, Facilitadores, Peritos, Policía de Investigación y de toda aquella en sus distintas modalidades, y Auxiliares de Fiscal, así como de los de nuevo ingreso a dichos cargos, den debido cumplimiento a los principios de buena fe, legalidad, honradez, objetividad, imparcialidad, eficiencia, profesionalismo, indivisibilidad, jerarquía y autonomía en sus funciones.
 
@@ -1457,9 +1457,9 @@ Objeto de Procesos de Evaluación Los procesos de evaluación tendrán por objet
 
 Valoración y Resultado Los exámenes del procedimiento de evaluación y de control de confianza se valorarán en conjunto, y el resultado será único e indivisible.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 67.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Citación Los que deban someterse al proceso de evaluación serán citados, con un término mínimo de veinticuatro horas, a la práctica de las evaluaciones correspondientes. En caso de no presentarse sin mediar causa justificada, después de tres notificaciones consecutivas, se dará cumplimiento a lo establecido en la presente Ley, en su Reglamento y en el Reglamento del Servicio Profesional de Carrera, para efecto de la sanción correspondiente.
 
@@ -1477,9 +1477,9 @@ Los Fiscales, Facilitadores, Peritos, Policía de Investigación y de toda aquel
 
 Los nombramientos de los servidores públicos a que se refiere el párrafo anterior dejarán de surtir sus efectos por las causas establecidas en el Reglamento de esta Ley, previo cumplimiento del procedimiento respectivo.
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 70.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Medida Precautoria Antes, al inicio, o durante la tramitación del procedimiento administrativo, el titular de la Visitaduría General, previo acuerdo con el Fiscal General, podrá determinar como medida precautoria la suspensión temporal de los Fiscales, Facilitadores, Peritos, Policía de Investigación y Auxiliares de Fiscal hasta en tanto se resuelva el procedimiento correspondiente, con el objetivo de salvaguardar el interés social o el orden público derivado de las funciones que realizan en la investigación y persecución de los delitos, de convenir así para el mejor cumplimiento del servicio de procuración de justicia. La medida precautoria aludida no prejuzga sobre la responsabilidad que se impute.
 
@@ -1497,31 +1497,31 @@ Ningún servidor público de los que señala el presente Capítulo podrá presta
 
 Evaluación Aleatoria El Centro de Evaluación y Control de Confianza someterá, de manera aleatoria, a los servidores públicos señalados en el artículo anterior a los procedimientos de evaluación y control de confianza.
 
-*DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 #### CAPÍTULO VI · Derogado
 
 *DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 73.
 
-Derogado.
-
 *DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
+
+Derogado.
 
 ###### Artículo 74.
 
-Derogado.
-
 *DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
+
+Derogado.
 
 ###### Artículo 75.
 
-Derogado.
-
 *DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
+Derogado.
+
 ###### Artículo 76.
+
+*DEROGADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Derogado.
 
@@ -1529,9 +1529,9 @@ Derogado.
 
 #### CAPÍTULO ÚNICO · DE LAS RELACIONES ADMINISTRATIVAS Y LABORALES CON LA FISCALÍA GENERAL
 
-*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 77.
+
+*REFORMADO, G.O. 8 DE NOVIEMBRE DE 2016*
 
 Régimen Laboral del Personal Ministerial, Pericial y Policial Los Fiscales, Facilitadores, Peritos, Policías de Investigación y de toda aquella en sus distintas modalidades, y Auxiliares de Fiscal que formen parte de la Fiscalía General, con base a los artículos 21 y 123, apartado B, fracción XIII, de la Constitución, quedarán sujetos al Servicio de Carrera, en los términos de la Ley General del Sistema Nacional de Seguridad Pública, la Ley de Seguridad, la presente Ley, su Reglamento y la normatividad que para tal efecto expida el Fiscal General.
 
@@ -1873,9 +1873,9 @@ El importe de las multas que, con motivo del Procedimiento de Responsabilidad, s
 
 DE LAS COMISIONES, DE LOS COMITÉS ESPECIALIZADOS Y DE LOS CONSEJOS INTERNOS
 
-*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
-
 ###### Artículo 107.
+
+*REFORMADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 Para efecto de coadyuvar en la coordinación e implementación de mecanismos adecuados en materias especializadas de procuración de justicia y de organización interna, se contará con comisiones, comités especializados, consejos internos o comisiones especiales, tales como:
 
@@ -1889,9 +1889,9 @@ Los cargos de los miembros de las comisiones, el comité de transparencia, los c
 
 #### CAPÍTULO II · DE LA CONTRALORÍA GENERAL
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE JULIO DE 2023*
-
 ###### Artículo 108.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 19 DE JULIO DE 2023*
 
 La Fiscalía General contará con una Contraloría General como órgano interno de control y tendrá autonomía técnica, de gestión y presupuestal, dotada de los recursos suficientes y necesarios que deberán estar etiquetados dentro del presupuesto de la Fiscalía para el cumplimento de sus funciones de prevención, detención, combate y sanción de la corrupción, la cual estará a cargo de un contralor general, que tendrá el nivel jerárquico como mínimo de director general o su equivalente, quien será nombrado para un periodo de cinco años, con la posibilidad de ser reelegido para un periodo más, y removido por el Congreso del Estado, a quien le corresponde el ejercicio de las funciones que le otorga la Constitución Federal, la Constitución Local, así como las leyes generales y estatales aplicables.
 
@@ -1955,9 +1955,9 @@ Las responsabilidades administrativas en que incurran los servidores públicos d
 
 Cuando la denuncia sea contra servidores de la Visitaduría General, la investigación estará a cargo del Órgano Interno de Control.
 
-*ADICIONADO, G.O. 26 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 108 Bis.
+
+*ADICIONADO, G.O. 26 DE NOVIEMBRE DE 2018*
 
 Para su funcionamiento, la Contraloría General contará como mínimo con las siguientes áreas:
 

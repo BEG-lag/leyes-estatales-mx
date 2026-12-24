@@ -18,17 +18,17 @@ audit_note: El archivo que publica el congreso no incluye la última reforma que
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 1.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Esta Ley es de orden público e interés social, de observancia general y obligatoria en el Estado de Michoacán, y tiene como objeto garantizar que las niñas, niños y adolescentes sean adoptados con pleno respeto y garantía de sus derechos humanos, de conformidad con el interés superior de la niñez y adolescencia.
 
 Su aplicación y vigilancia corresponde al Poder Ejecutivo del Estado a través del Sistema para el Desarrollo Integral de la Familia Michoacana, del Consejo Técnico de Adopción y de la Procuraduría de Protección de Niñas, Niños y Adolescentes; a la Fiscalía General del Estado y al Poder Judicial del Estado.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 2.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En la presente Ley se atenderá a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales en materia de adopción y protección a la niñez y adolescencia, la Ley General de los Derechos de Niñas, Niños y Adolescentes, la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Michoacán de Ocampo, el Código Familiar para el Estado de Michoacán de Ocampo y el Reglamento del Consejo Técnico de Adopción del Estado. La interpretación de esta Ley se hará siempre atendiendo al interés superior de la niñez y adolescencia.
 
@@ -134,15 +134,15 @@ XXVII. Informe de Adoptabilidad. Documento expedido por el DIF, que contiene la 
 
 #### CAPÍTULO II · PRINCIPIOS RECTORES
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Son principios rectores en el cumplimiento, interpretación y aplicación de esta Ley, los contemplados en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales en la materia, la Ley General de los Derechos de Niñas, Niños y Adolescentes, la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Michoacán de Ocampo y el Código Familiar para el Estado de Michoacán de Ocampo, que atiendan a la protección del interés superior de las niñas, niños y adolescentes.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El Estado reconoce que el proceso de adopción responde al interés superior de la niñez y adolescencia como consideración primordial.
 
@@ -156,9 +156,9 @@ En todos los casos de adopción, las niñas, niños y adolescentes que vayan a a
 
 #### CAPÍTULO III · CONSEJO TÉCNICO DE ADOPCIÓN
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El Consejo Técnico de Adopción en el Estado es un órgano colegiado interdisciplinario, cuya finalidad es evaluar y certificar la idoneidad de los ambientes familiares de los solicitantes de adopción para que a las niñas, niños y adolescentes sujetos de adopción se les garantice una vida en familia con las condiciones necesarias para su pleno y armonioso desarrollo.
 
@@ -266,9 +266,9 @@ Todos los documentos deberán presentarse en idioma español y, en su caso, debi
 
 El DIF pondrá a disposición de quienes pretendan adoptar la información necesaria relativa a instituciones que expiden la documentación requerida. Los estudios médico, socioeconómico y psicológico deberán ser practicados por profesionales especialistas.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -280,9 +280,9 @@ III. Se encuentren en alguno de los supuestos anteriores y acogidos en Centros d
 
 IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrito su consentimiento ante el Sistema DIF Michoacán o ante la Procuraduría.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En materia de adopción, todas las autoridades deberán observar lo siguiente:
 
@@ -302,9 +302,9 @@ VII. El Poder Judicial del Estado de Michoacán, garantizará que los procedimie
 
 #### CAPÍTULO V · PROCESO
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El proceso de adopción se iniciará presentando solicitud por escrito en la Secretaría Técnica del Consejo señalando, en su caso, nombre, edad y domicilio del menor de edad que se pretende adoptar y acompañando los documentos referidos en el artículo 11 de esta Ley.
 
@@ -312,9 +312,9 @@ EL Sistema DIF Michoacán asesorará a los solicitantes respecto a la informaci�
 
 Los Sistemas DIF Municipales deberán colaborar y prestar el auxilio que solicite la Procuraduría para el cumplimiento de la presente Ley.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Integrada la documentación, la Secretaría Técnica formará un expediente que remitirá de inmediato al Presidente del Consejo, quien convocará a Sesión dentro de los quince días naturales siguientes, adjuntando para su estudio copia del expediente a cada uno de los integrantes del Consejo.
 
@@ -322,9 +322,9 @@ En dicha Sesión se analizará el expediente y se entrevistará a los solicitant
 
 *DEROGADO TERCER PÁRRAFO, P.O. 5 DE ABRIL DE 2021*
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El Consejo resolverá en sentido positivo o negativo el Certificado de Idoneidad dentro de un término que no exceda de cuarenta y cinco días naturales desde que se haya integrado la solicitud, salvo que no tenga certeza respecto de la documentación que integra el expediente o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
 
@@ -346,9 +346,9 @@ El acogimiento pre-adoptivo no genera presunción de estado y su vigencia no pod
 
 Durante el acogimiento pre-adoptivo los solicitantes tendrán las responsabilidades y obligaciones que las leyes señalan para los padres biológicos con sus hijos; de advertirse algún acto u omisión que pueda constituir algún delito, la Procuraduría dará vista al Ministerio Público correspondiente y pondrá a salvo al menor de edad.
 
-*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 16 Bis.
+
+*ADICIONADO, P.O. 5 DE ABRIL DE 2021*
 
 La asignación sólo podrá establecerse con los solicitantes que cuenten con un Certificado de Idoneidad. Para tal efecto, se observará lo siguiente:
 
@@ -362,9 +362,9 @@ IV. Se procurará no separar a hermanas y hermanos, pero si hubiere necesidad de
 
 En todos los casos, el Consejo verificará previamente que las niñas, niños y adolescentes sean susceptibles de adopción.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Una vez emitido el Certificado de Idoneidad, el Consejo se lo entregará a los solicitantes junto con una copia certificada de su expediente técnico.
 
@@ -388,15 +388,15 @@ II. Nombre, edad y domicilio de quienes ejerzan sobre él la tutela y, en su cas
 
 III. Certificado de Idoneidad emitido por el Consejo acompañado de copia certificada del expediente técnico.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 19.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Tratándose de adopción Internacional, el Juez deberá constatar que la niña, niño o adolescente que se pretende adoptar, estará autorizado para entrar y residir permanentemente en el país de que se trate.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el Juez que conozca del procedimiento, la Procuraduría, el o los solicitantes y, en su caso, el adolescente sujeto de adopción.
 
@@ -410,15 +410,15 @@ En el caso de adolescentes con discapacidad, será necesario su consentimiento, 
 
 Si la Procuraduría no consiente la adopción, deberá expresar la causa, misma que el Juez calificará tomando en cuenta el interés superior de la niñez y adolescencia
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Rendidas las constancias que se exigen y obtenido el consentimiento de las personas que deben darlo, el Juez resolverá dentro de los quince días hábiles improrrogables lo que proceda sobre la adopción.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Si una vez iniciado un proceso de adopción ante el Juez competente hubiere retractación de los solicitantes, estos no podrán volver a presentar solicitud de adopción. El Juez verificará los motivos de la retractación y notificará al Consejo; sí la retractación fue a consecuencia de un hecho con apariencia de delito o que vulneró los derechos humanos de la niña, niño o adolescente, el Juez dará vista al Ministerio Público.
 
@@ -430,9 +430,9 @@ Quienes pretendan adoptar no pueden tramitar simultáneamente dos procesos de ad
 
 Se procurará que los hermanos susceptibles de ser adoptados no sean separados antes ni durante el proceso de adopción y que sean adoptados por una misma familia en un sólo proceso.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 25.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En todos los casos de adopción se preferirá al que haya acogido a quien se pretende adoptar dentro de los seis meses anteriores a la solicitud de adopción y lo trate como a un hijo, siempre y cuando el Consejo determine que dicho acogimiento ha sido en beneficio del Interés Superior del menor de edad.
 
@@ -440,9 +440,9 @@ En todos los casos de adopción se preferirá al que haya acogido a quien se pre
 
 Una vez que quede firme la resolución pronunciada por el Juez que autorice la adopción, ésta quedará consumada.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Declarada firme la resolución judicial que autorice la adopción, el Juez, dentro del término de ocho días hábiles, remitirá copia certificada de la resolución al Oficial del Registro Civil y a la Procuraduría, a fin de que levante el acta correspondiente y se realice el seguimiento al menos cada seis meses durante los tres años posteriores a la adopción.
 
@@ -460,9 +460,9 @@ III. En su caso, documentos que comprueben que la patria potestad de quienes no 
 
 En caso de que no se cumplan los supuestos y requisitos señalados, el menor será recibido y se considerará abandonado o expósito, según corresponda.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El titular de la Procuraduría o en su caso el subprocurador regional, levantará un acta circunstanciada ante la presencia de dos testigos, en la cual conste la entrega y el propósito con el que se hizo la misma, así como la manifestación expresa de la situación familiar y los motivos que originan tal entrega.
 
@@ -472,21 +472,21 @@ El titular del Sistema para el Desarrollo Integral de la Familia Municipal que r
 
 A partir de ese acto el Sistema DIF Michoacán de forma directa e institucional desempeñará el cargo de tutor del menor de edad, quedando bajo resguardo y protección bajo la figura de acogimiento residencial en tanto se resuelve su situación jurídica.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 30.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Una vez levantada el acta a que se refiere el artículo anterior, quienes ejerzan la patria potestad contarán con un término de cuarenta y cinco días naturales para convivir con la niña, niño o adolescente que sea entregado, con tratamiento psicológico proporcionado por la propia Procuraduría, intentando la reunificación familiar, siendo este procedimiento de manera voluntaria y tomando en consideración los motivos de la entrega.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 31.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Durante ese término el DIF, en coordinación con las dependencias e instituciones que considere, sin exponer, exhibir o poner en riesgo al menor de edad, tendrá la responsabilidad de realizar las acciones conducentes que permitan reunificarlo a su familia de origen o extensa de tal manera que se garantice su interés superior
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 32.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Una vez transcurrido dicho término, habiéndose cerciorado de la imposibilidad para la reunificación familiar, la Procuraduría levantará la certificación respectiva y la niña, niño o adolescente será susceptible de adopción.
 
@@ -512,9 +512,9 @@ Durante el término referido la Procuraduría investigará el origen de niñas, 
 
 Una vez transcurrido dicho término sin obtener información respecto de su origen o no habiendo logrado su reunificación al seno familiar, la Procuraduría levantará la certificación respectiva y a partir de ese momento la niña, niño o adolescente será susceptible de adopción.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 34.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 . El DIF, a través de su titular, desempeñará el cargo de tutor de forma directa e institucional de las Niñas, Niños o Adolescentes acogidos, expósitos o abandonados.
 
@@ -524,9 +524,9 @@ Las instituciones tienen la obligación de colaborar con el DIF para el cumplimi
 
 #### CAPÍTULO VIII · ADOPCIONES INTERNACIONALES
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 35.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 Tratándose de adopción internacional, se deberá disponer lo necesario para asegurar que los derechos de niñas, niños y adolescentes que sean adoptados sean garantizados en todo momento y se ajusten el interés superior de la niñez y adolescencia, así como garantizar que esta adopción no sea realizada para fines de venta, sustracción, retención u ocultación ilícita, tráfico, trata de personas, explotación, cualquier forma de trabajo infantil o ilícito en contra de los mismos.
 
@@ -558,9 +558,9 @@ La adopción internacional de una niña, niño o adolescente de nacionalidad mex
 
 Las autoridades competentes tienen la obligación de conservar cualquier información que dispongan relativa a niñas, niños y adolescentes que hayan sido adoptados internacionalmente, así como de sus orígenes.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 36.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 En igualdad de circunstancias, se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
 
@@ -580,9 +580,9 @@ El adoptante tendrá los mismos derechos y obligaciones que tienen los padres re
 
 El adoptado tendrá con la persona o personas que lo adopten los mismos derechos y obligaciones que tiene un hijo.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 40.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 El adoptante dará nombre y sus apellidos al adoptado y deberá guardarse la secrecía de los anteriores apellidos. En el caso de las niñas, niños o adolescentes que ya tienen un nombre, si es posible, se tomará en cuenta su opinión para cambiarlo.
 
@@ -594,9 +594,9 @@ En el supuesto de que el adoptante esté casado con alguno de los progenitores d
 
 El parentesco civil que nace de la adopción se equipara al parentesco por consanguinidad entre el adoptado, el adoptante, los parientes de éste y los descendientes de aquél, como si el adoptado fuera hijo consanguineo.
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 La adopción será plena e irrevocable
 
@@ -692,9 +692,9 @@ II. Cuando el adoptado desee conocer sus antecedentes familiares, siempre y cuan
 
 #### CAPÍTULO XII · SANCIONES Y RECURSOS
 
-*REFORMADO, P.O. 5 DE ABRIL DE 2021*
-
 ###### ARTÍCULO 49.
+
+*REFORMADO, P.O. 5 DE ABRIL DE 2021*
 
 . Cuando cualquier persona que participe en el proceso de adopción, directa o indirectamente realice alguna de las prohibiciones establecidas en esta Ley, falsee cualquier información o intencionalmente oculte otra que se debiera conocer, se cancelará la solicitud y la Procuraduría, el juez o cualquier persona o autoridad, que tenga conocimiento del hecho, dará vista al Ministerio Público para los efectos legales que procedan.
 
@@ -706,9 +706,9 @@ A los servidores públicos que intervengan en los procesos de adopción y que co
 
 Los jueces que conozcan del procedimiento de adopción y que contravengan lo dispuesto por la presente Ley, serán sancionados conforme a lo establecido en la Ley Orgánica del Poder Judicial del Estado.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
 El Oficial del Registro Civil que no levante el acta de adopción correspondiente, se le impondrá una multa de quince a treinta veces el valor diario de la Unidad de Medida y Actualización.
 

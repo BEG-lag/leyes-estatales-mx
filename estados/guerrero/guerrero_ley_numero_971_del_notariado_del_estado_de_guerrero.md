@@ -110,15 +110,15 @@ El Ejecutivo del Estado está facultado para crear por decreto, nuevas
 
 *notarías, considerando la proporción aproximada de una por cada cincuenta mil habitantes, distribuidas en los Distritos Notariales, previo estudio técnico.*
 
-*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 7.
+
+*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Se deroga.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 8.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Notario es inamovible y su patente es definitiva y permanente, salvo los casos previstos en esta Ley.
 
@@ -130,21 +130,21 @@ El Notario es inamovible y su patente es definitiva y permanente, salvo los caso
 
 Toda persona tiene derecho, en los términos de la presente Ley, a la prestación del servicio de la fe pública cuando fuere requerido el Notario, siempre y cuando éste no tenga impedimento legal para hacerlo.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Cuando las autoridades requieran los servicios de un Notario para atender asuntos de orden público como los relacionados con núcleos agrarios, asociaciones civiles o algún otro asunto o programa de interés social, el fedatario deberá prestar sus servicios acordando con la autoridad requeriente los honorarios en cantidad reducida en más del cincuenta por ciento de los señalado en arancel autorizado; en caso de que el evento no estuviere previsto en el arancel, se convendrá el monto de los honorarios de tal manera que estos no desnaturalice el objetivo de los programas sociales.
 
-*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 11.
+
+*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Se deroga
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 12.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El día en que se desarrolle una jornada electoral, los Notarios estarán obligados a prestar sus servicios para atender inmediata y gratuitamente las solicitudes escritas de los funcionarios de casilla, de los representantes de partido, de los candidatos o de los ciudadanos, para lo cual se trasladarán físicamente al lugar donde se les requiera dentro de su Distrito Notarial, a efecto de dar fe de hechos concretos o certificar documentos concernientes a la elección”.
 
@@ -156,15 +156,15 @@ Las autoridades estatales y municipales deberán auxiliar a los Notarios, cuando
 
 Se aplicarán las penas que correspondan al servidor público que obstaculice o impida a un notario el ejercicio de sus funciones o no le preste el auxilio que requiera para esos fines, debiendo prestarlos.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 14.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Cada notaría será atendida personalmente por el Notario; salvo en los casos de excepción que indica esta Ley.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La función notarial es personalísima; el Notario otorgará la fe pública en cada caso concreto, con plenas garantías de imparcialidad, honradez, autonomía, legalidad y profesionalismo, con principios éticos y siempre de buena fe, tratando por igual a las partes en el asunto, sin preferencias, independientemente de quien lo haya solicitado o de quien paga sus servicios.
 
@@ -188,21 +188,21 @@ V. Se deroga
 
 VI. Que el Notario le explique claramente la naturaleza, valor y alcance legal del acto u operación notarial que solicita, con la finalidad de que el prestatario entienda y comprenda el acto o la operación.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Los Notarios, al no ser remunerados por el Estado, tendrán derecho a cobrar a los interesados los honorarios correspondientes por la prestación de sus servicios conforme al Arancel autorizado por el Ejecutivo del Estado. En aquellos casos que la Ley establezca la obligación de los notarios de prestar sus servicios en forma gratuita o percibir honorarios menores al cincuenta por ciento de los señalados en arancel, por el incumplimiento, se le impondrán las sanciones que la falta amerite, en los términos que señala esta Ley.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Arancel determinará el costo económico del servicio de la función notarial, para que haya certeza y se genere confianza en los ciudadanos.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 18.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Notario y sus empleados guardarán reserva sobre los asuntos tratados en su notaría, salvo cuando la autoridad competente les ordene fundadamente revelar información de dichos asuntos o bien que se dé a conocer por la propia naturaleza de la función notarial.
 
@@ -232,9 +232,9 @@ Para fortalecer los principios de imparcialidad y autonomía de los servicios no
 
 De acreditarse que el fedatario actúa o para ese efecto tiene alguno de sus libros o folios del protocolo fuera de su Distrito Notarial, el Ejecutivo del Estado lo sancionará con la revocación de su patente.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 24.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La notaría permanecerá abierta al público de lunes a viernes, por lo menos ocho horas cada día. La función notarial puede ejercerse en cualquier día y hora sea hábil o inhábil.
 
@@ -248,9 +248,9 @@ A todas las personas que no sean Notarios del Estado se les prohíbe utilizar an
 
 #### CAPÍTULO III · DE LAS INCOMPATIBILIDADES, PROHIBICIONES Y EXCUSAS
 
-*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 27.
+
+*DEROGADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Se deroga
 
@@ -258,9 +258,9 @@ Se deroga
 
 El ejercicio de la profesión de abogado en asuntos en los que haya controversia o litigio son incompatibles con la función notarial, salvo que se trate de causa propia del Notario, o en asuntos en los que intervenga su cónyuge o sus parientes consanguíneos en línea recta ascendente y descendente hasta el cuarto grado.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 29.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El ejercicio de la función notarial es incompatible con el desempeño de cargos de funciones eclesiásticas y también con el desempeño cargos judiciales, de elección popular y con el de servidor público de la administración pública central y paraestatal, en el ámbito federal, estatal o municipal o dentro de los organismos públicos autónomos; sin embargo, si el Notario desea contender para ocupar un cargo de elección popular o desea desempeñar cualquier cargo en el servicio público deberá obtener del Secretario General de Gobierno, por escrito la licencia respectiva para separarse de sus funciones de Notario por el tiempo que dure el cargo o puesto a desempeña en términos de los artículos 61 y 151 de esta Ley.
 
@@ -336,9 +336,9 @@ A las personas que dejaron de ejercer la fe notarial les queda prohibido interve
 
 ### TÍTULO TERCERO · DEL NOTARIO
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 #### CAPÍTULO I · DEL ÁMBITO TERRITORIAL
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 ###### ARTÍCULO 34.
 
@@ -352,9 +352,9 @@ El Notario sólo podrá ejercer sus funciones dentro del Distrito Notarial de su
 
 En los Distritos Notariales en donde haya varios Notarios, éstos ejercerán sus funciones indistintamente, en las demarcaciones señaladas para todos.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La actuación del Notario debe consignarse de manera documental. Para ello la Ley le autoriza el uso del protocolo notarial en el que deberá asentar, previas las formalidades legales, los actos y hechos que pasen ante su
 
@@ -408,9 +408,9 @@ VI. Los requisitos de las fracciones VI y VII, se acreditarán con constancias e
 
 El que pretenda examen de aspirante deberá presentar su solicitud al Gobernador del Estado, acompañando los documentos que prueben el cumplimiento de los requisitos enunciados en los artículos precedentes, quien podrá investigar la veracidad y autenticidad de los documentos y de la información. Hecho que sea el Gobernador del Estado señalará hora, fecha y lugar para efectuar el examen.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El jurado de los aspirantes al ejercicio del Notariado se integrará por cinco miembros propietarios con sus respectivos suplentes y éstos actuaran a falta del titular:
 
@@ -420,21 +420,21 @@ II.- Un Secretario, que será un Notario designado por el Consejo, que será el 
 
 III.- Tres vocales, designados por el Gobernador del Estado uno de los cuales será académico y los otros dos deberán ser servidores públicos y profesionales del derecho.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El examen consistirá en una prueba práctica y en una teórica; la práctica consistirá en la redacción de un instrumento cuyo tema se sorteará de veinte propuestos, sellados y colocados en sobres cerrados por el Presidente del Sínodo. En la teórica, cada uno de los miembros del Jurado podrá preguntar o interpelar al sustentante en relación precisamente con el caso jurídico notarial que le haya tocado en el sorteo.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 43.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La Secretaría General del Gobierno del Estado cuidará de tener seleccionados por lo menos veinte temas para sortearse a los examinados. Aquellos temas que hubiesen sido motivo de examen, serán eliminados y no podrán presentarse para nuevos exámenes.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Fijada la fecha para la aplicación del examen, el Presidente convocará al jurado y citará a los aspirantes para que en su presencia se efectúe el sorteo de los temas.
 
@@ -456,9 +456,9 @@ El Secretario del Jurado levantará el acta relativa al examen, que firmaran los
 
 Cumplidos los requisitos exigidos en los artículos anteriores, el Ejecutivo del Estado extenderá en favor del interesado la patente de aspirante al ejercicio del notariado.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La patente de aspirante al ejercicio del notariado deberá ser registrada en la Dirección, en el Registro Público, y en el consejo de notarios; el interesado deberá firmar su patente y el libro donde se registre la misma. Así mismo se adherirá en el libro mencionado y en la patente el retrato del propio interesado.
 
@@ -466,9 +466,9 @@ La patente de aspirante al ejercicio del notariado deberá ser registrada en la 
 
 Satisfechos todos los requisitos que anteceden, se mandará publicar la patente en el Periódico Oficial del Gobierno del Estado, sin costo alguno para el interesado.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 48.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Si después de extendida la patente de aspirante al ejercicio del
 
@@ -530,21 +530,21 @@ Cuando estuviere vacante una notaría, el Gobernador del Estado, según las nece
 
 En el plazo de treinta días naturales contados desde la fecha en que se publique el anuncio en el Periódico Oficial, los aspirantes al ejercicio del notariado, acudirán a la Secretaría General de Gobierno, solicitando ser admitidos a la oposición y la Dirección anotará en cada solicitud la fecha y hora en que fuere presentada.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 53.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La Secretaría General de Gobierno señalará días y horas para la celebración de los exámenes de oposición y los dará a conocer a los aspirantes cuando menos con veinte días naturales de anticipación, por medio de publicaciones oportunas en dos periódicos de mayor circulación en el Estado y por oficio enviado al domicilio o al correo electrónico que al efecto se hubiere designado en la solicitud.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 54.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El jurado para el examen de oposición al ejercicio del Notariado se integrará en la forma y términos señalados en el artículo 41 de esta Ley.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. No. 66, DE FECHA 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 55.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. No. 66, DE FECHA 19 DE AGOSTO DE 2011*
 
 El examen consistirá en dos ejercicios, uno práctico y otro teórico. Para el examen práctico el jurado deberá tener en sobres cerrados y numerados, veinte temas para redacción de escrituras o actas, elegidos de entre los casos más complejos que los integrantes del jurado hayan encontrado dentro de la función notarial. Para el ejercicio teórico, los miembros del jurado interrogarán a cada sustentante sobre temas que entrañen dificultad en el ejercicio de la práctica notarial.
 
@@ -560,9 +560,9 @@ Una vez concluido el examen teórico, los integrantes del Jurado a puerta cerrad
 
 Si la mayoría del jurado vota por la reprobación del sustentante no se podrá conceder nuevo examen a éste, sino después de transcurrido un año.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 56.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Cumplidos los trámites a que se refiere los artículos anteriores el Gobernador del Estado extenderá la patente de Notario de la notaría vacante o de nueva creación, al o los aspirantes que cuenten con mejor calificación en términos del artículo anterior, la que se registrará en la Dirección, en el Registro Público, en el Consejo de Notarios y se publicará en el Periódico Oficial y en dos diarios de mayor circulación estatal.
 
@@ -608,9 +608,9 @@ La hipoteca se constituirá sobre un bien inmueble ubicado en el Estado, siempre
 
 La garantía notarial se hará efectiva para el pago del monto de la responsabilidad civil en que incurra el Notario y para el pago de las multas que se le hubiesen impuesto y que no hayan sido cubiertas oportunamente.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 60.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Notario dará aviso al público del inicio de sus funciones por medio del Periódico Oficial, comunicándolo además a la Dirección, al Registro Público y al Consejo de Notarios.
 
@@ -664,15 +664,15 @@ XIV. Proporcionar la información trimestral a la Dirección sobre el número de
 
 XV. Las demás que señalen los ordenamientos jurídicos aplicables.
 
-*REFORMADA LA DENOMINACIÓN P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ### TÍTULO CUARTO · DE LOS ELEMENTOS NECESARIOS PARA EL EJERCICIO DE LA FUNCIÓN NOTARIAL
+
+*REFORMADA LA DENOMINACIÓN P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 #### CAPÍTULO I · DEL SELLO DE AUTORIZAR
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El sello de autorizar se registrará en la Dirección, en el registro público y en el Consejo de Notarios y reunirá las características físicas siguientes:
 
@@ -706,9 +706,9 @@ El sello de autorizar también deberá imprimirse en la documentación citada en
 
 El sello de autorizar del Notario también podrá imprimirlo en toda aquella documentación relacionada a su actuación como Notario y que tenga relación con algún instrumento notarial asentado en su protocolo, tales como: avisos, informes, constancias, liquidaciones de contribuciones, etcétera.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 64.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Notario que sufra extravío o pérdida de su sello de autorizar de inmediato lo hará del conocimiento del Ministerio Público de su adscripción, levantando el acta circunstanciada del suceso. También deberá comunicarlo por escrito, a la Dirección, al Registro Público y al Consejo acompañando copia del acta respectiva.
 
@@ -736,9 +736,9 @@ El sello inutilizado quedará bajo la custodia y responsabilidad de la Direcció
 
 El Notario deberá registrar su nuevo sello de autorizar, ante la Dirección, el Registro Público y el Consejo.
 
-*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 66.
+
+*REFORMADO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 En los casos de muerte o renuncia del titular de la Notaría o revocación definitiva de la patente de Notario, el sello de autorizar deberá entregarse a la Dirección para proceder a su inutilización, levantándose el acta correspondiente, que firmarán el titular de la Dirección, un Notario designado por el Consejo de Notarios y en su caso, el albacea de la sucesión. (
 
@@ -750,9 +750,9 @@ Protocolo es el conjunto de libros formados por folios, ordenados en forma numé
 
 Cuando los libros o volúmenes se encuentren encuadernados desde antes de autorizarse, se denominarán volúmenes de "Protocolo Cerrado"; y cuando se encuadernen hasta después de utilizarse, se denominarán volúmenes de "Protocolo Abierto".
 
-*REFORMADO PRIMER PÁRRAFO, P.O. No. 66, DE FECHA 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 68.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. No. 66, DE FECHA 19 DE AGOSTO DE 2011*
 
 No podrán pasar de diez los libros que integren el protocolo que se lleve en una notaria; es decir, que el Notario libremente podrá optar por el número que estime conveniente, sin pasar de diez, dando aviso a la Dirección.
 
@@ -768,9 +768,9 @@ En el caso de "Protocolo Abierto", las hojas de los libros lo forman los "folios
 
 Inmediatamente después de ponerse la nota de cierre, cada volumen deberá encuadernarse y empastarse sólidamente y conservarse permanentemente, en los términos de la presente Ley.
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 70.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Secretario General de Gobierno autorizará los libros y folios de los Notarios, pudiendo delegar esta función. En la primera página útil de cada volumen pondrá una razón en que consten: el lugar y fecha; el número que corresponda al volumen, según los que vaya recibiendo cada Notario durante su ejercicio; el número de páginas útiles, inclusive la primera y la última; el número, nombre y apellidos del
 
@@ -788,9 +788,9 @@ El Notario abrirá cada libro o volumen del protocolo cuando vaya a usar de él,
 
 En caso de muerte del Notario, después del último instrumento, asentada la razón de que se trata se harán constar los nombres de los que van a actuar en cada uno de los volúmenes que estuvieren en uso, firmando los que en ella intervengan.
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 72.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Al iniciarse el uso de cada libro, se sellará el lado superior izquierdo de cada hoja. (
 
@@ -804,23 +804,23 @@ La numeración de los instrumentos, de las escrituras o actas notariales, será 
 
 Los folios que se inutilicen se cruzarán con dos líneas diagonales y se agregarán al final del respectivo instrumento.
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 75.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 El Notario, cuando calcule que ya no puede dar cabida a otro instrumento más en el libro o volumen, lo cerrará poniendo razón de cierre, expresando en ella el número de hojas utilizadas, el número de instrumentos contenidos y el lugar, día y hora en que se cierra, así como el número de actos y hechos que no hayan pasado, e inutilizando las hojas en blanco con dos líneas trasversales, el número de las que estén pendientes de firma y esté corriendo el término de Ley, así como el número de las que estén pendientes de autorización definitiva por estar transcurriendo el plazo legal para el pago de impuestos. Dicha razón deberá firmarla y sellarla el Notario. Cuando el Notario tenga en uso varios volúmenes, al cerrar uno tendrá que cerrar todos.
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 76.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Cuando estén por concluir los libros o volúmenes que lleven los
 
 Notarios, solicitarán oportunamente al Secretario General de Gobierno o, en su caso, a la Dirección, les provea de nuevos folios de Protocolo Abierto que requieran, o que les autoricen los nuevos libros o volúmenes de Protocolo Cerrado que para tal efecto remitan y donde habrán de continuar actuando y, una vez puestas las razones de autorización y haber entregado a la Dirección, la información de los folios anteriores utilizados en los protocolos abiertos o cerrados según sea el caso, se les harán llegar a los interesados, quienes deberán dar aviso por escrito a la Dirección y al Consejo tan pronto como los abran.
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 77.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Por ningún motivo podrán sacarse de la notaría los folios ni los libros que integran el protocolo, ya sea que los folios, libros o volúmenes estén en uso ya concluidos, si no es por el mismo Notario, dentro del Distrito Notarial de su adscripción y sólo en los casos determinados por la presente Ley o para recoger las firmas de las partes, cuando éstas no puedan asistir a la notaría. Si alguna autoridad con facultades legales, ordena la inspección a uno o más libros o folios del protocolo, el acto se efectuará en la misma oficina del Notario y siempre en presencia de éste.
 
@@ -936,9 +936,9 @@ Los Notarios que utilicen el protocolo cerrado, deberán llevar un cuaderno foli
 
 #### CAPÍTULO I · DE LAS GENERALIDADES
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Instrumento notarial es el documento público autorizado por el Notario dentro de los límites de su competencia y facultades, cumpliendo con las formalidades prescritas por esta Ley, y las Leyes especiales de la materia que rigen el acto o hecho jurídico, comprende: la escritura, el acta y en general, todo documento autorizado por el Notario, bien sea original, en copia certificada, testimonio o certificaciones. (REFORMADO, P.O. 19 DE AGOSTO DE 2011)
 
@@ -1436,9 +1436,9 @@ En los casos a que se refieren las fracciones II y III del artículo anterior, s
 
 TEMPORALMENTE DEL CARGO CAPÍTULO UNO DE LAS SUPLENCIAS
 
-*REFORMADO, PÁRRAFO PRIMERO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 148.
+
+*REFORMADO, PÁRRAFO PRIMERO P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 Habrá lugar a la suplencia cuando un Notario se ausente por motivos de vacaciones no mayores a quince días por trimestre o no mayores a treinta días por semestre, cuando se le otorgue licencia en caso de enfermedad que no perjudique sus facultades mentales; cuando se le otorgue licencia para contender por un cargo de elección popular o para desempeñar algún otro dentro de la administración pública central o paraestatal federal, estatal o municipal; un cargo judicial; o dentro de los organismos autónomos; por separación temporal o definitiva del cargo decretada en resolución administrativa definitiva en procedimiento administrativo de responsabilidad, hasta en tanto la resolución quede firme por causar ejecutoria o sea modificada en juicio de nulidad ante el Tribunal de lo Contencioso Administrativo o en juicio de amparo. (REFORMADO, P.O. 19 DE AGOSTO DE 2011)
 
@@ -1814,9 +1814,9 @@ El titular de la Dirección, los visitadores de notarías y los empleados de esa
 
 #### CAPÍTULO II · DEL COLEGIO DE NOTARIOS DEL ESTADO
 
-*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
-
 ###### ARTÍCULO 185.
+
+*REFORMADO, P.O. No. 66, DE FECHA VIERNES 19 DE AGOSTO DE 2011*
 
 La colegiación es inherente al cargo de Notario, se genera o cancela inmediatamente con la adquisición o pérdida de tal carácter. La colegiación constituye un instrumento de carácter gremial, administrativo y una garantía institucional que tutela la calidad de la función notarial en beneficio de la sociedad.
 

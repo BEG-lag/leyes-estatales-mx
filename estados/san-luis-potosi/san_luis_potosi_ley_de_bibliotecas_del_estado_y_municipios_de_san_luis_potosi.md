@@ -111,9 +111,9 @@ V. Los ayuntamientos.
 
 El Coordinador Estatal de Bibliotecas Públicas será designado por el Secretario de Educación de Gobierno del Estado. Para ser designado Coordinador debe contar por lo menos con licenciatura, preferentemente en el área de biblioteconomía; experiencia mínima de cinco años; y reconocida capacidad profesional y técnica en el manejo o dirección de bibliotecas.
 
-*REFORMADO P.O. 15 DE ABRIL DE 2014*
-
 ###### ARTICULO 5º.
+
+*REFORMADO P.O. 15 DE ABRIL DE 2014*
 
 Corresponde a la Coordinación Estatal de Bibliotecas, proponer, ejecutar y evaluar la política estatal de bibliotecas, atendiendo al Plan Estatal de Desarrollo y programas sectoriales correspondientes, de conformidad a los criterios, líneas de acción y políticas definidas por la Secretaría de Educación, misma que tomará en cuenta las propuestas que realice la Secretaría de Cultura
 
@@ -153,9 +153,9 @@ Se integra la Red Estatal de Bibliotecas Públicas con todas aquéllas constitui
 
 Para la expansión de la Red Estatal de Bibliotecas Públicas, la Coordinación Estatal de Bibliotecas celebrará con los gobiernos de los municipios, los acuerdos de coordinación necesarios.
 
-*REFORMADO P.O. 15 DE ABRIL DE 2014*
-
 ###### ARTICULO 8º.
+
+*REFORMADO P.O. 15 DE ABRIL DE 2014*
 
 Con el propósito de conjuntar esfuerzos, a la Red Estatal de Bibliotecas Públicas podrán integrarse voluntariamente aquellas bibliotecas universitarias, y especializadas, pertenecientes a dependencias, entidades y personas físicas o morales de los sectores, público, social, y privado, cuando no dependan del Estado y de los municipios, conservando su propia regulación.
 
@@ -303,9 +303,9 @@ Por lo menos el veinte por ciento del acervo en las bibliotecas públicas deber�
 
 La señalización para la identificación de espacios en las bibliotecas, se hará mediante el empleo de placas que contengan números, leyendas, símbolos realzados o rehundidos, en colores contrastantes, con la finalidad de facilitar su localización y lectura.
 
-*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
-
 ###### ARTÍCULO 20.
+
+*ADICIONADO P.O. 27 DE DICIEMBRE DE 2014*
 
 Las bibliotecas públicas contarán con estantería destinada exclusivamente a la exhibición del acervo, cultural e histórico del Estado; de la cultura indígena y sus lenguas con presencia en la Entidad; y de autores potosinos.
 
@@ -315,9 +315,9 @@ Las bibliotecas públicas contarán con estantería destinada exclusivamente a l
 
 La Coordinación elaborará el Programa Permanente de las Bibliotecas Públicas, con el propósito de incorporar a niños, jóvenes y adultos en la lectura recreativa y fortalecer su vida cultural.
 
-*ADICIONADO P.O. 13 DE MARZO DE 2018*
-
 ###### ARTICULO 22.
+
+*ADICIONADO P.O. 13 DE MARZO DE 2018*
 
 El programa deberá contener, entre otros, los siguientes aspectos:
 

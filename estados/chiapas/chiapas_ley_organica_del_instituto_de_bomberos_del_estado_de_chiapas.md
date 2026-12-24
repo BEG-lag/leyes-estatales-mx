@@ -839,9 +839,9 @@ El Gobierno del Estado de Chiapas, podrá previa autorización del Congreso del 
 
 Los inmuebles del Instituto, deberán estar ubicados en lugares estratégicos que permitan acudir rápidamente a los siniestros. Cada Región Socioeconómica del Estado deberá contar con una Estación y con aquellas Subestaciones que sean necesarias para afrontar las emergencias en zonas de alto riesgo.
 
-*Reforma publicada en el P.O. Num. 120 de fecha 05 de agosto de 2020*
-
 ###### ARTÍCULO 57.
+
+*Reforma publicada en el P.O. Num. 120 de fecha 05 de agosto de 2020*
 
 La Estación Central es la sede que alberga los Órganos de Administración del Instituto y su domicilio legal estará establecido en la Ciudad de Tuxtla Gutiérrez, Chiapas.
 

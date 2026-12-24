@@ -441,17 +441,17 @@ VI. Participar en las acciones que sean necesarias para ayudar a la víctima del
 
 #### CAPÍTULO XI · DE LAS SANCIONES
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 33.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Se impondrá multa de cincuenta a doscientas veces la UMA a quienes en el desempeño de un empleo, cargo o comisión en los Poderes Ejecutivo, Legislativo y Judicial, o en los Municipios, incumplan las obligaciones que les impone el presente ordenamiento.
 
 Al efecto, las instancias de responsabilidad de las dependencias y poderes señalados, verificarán bajo su más estricta responsabilidad el debido cumplimiento y aplicación de las sanciones que establece el presente artículo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
-
 ###### Artículo 34.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 Los ayuntamientos de la entidad, en el ámbito de su competencia, podrán imponer multas de cincuenta a cien veces la UMA, a los propietarios de los establecimientos comerciales que incumplan las disposiciones de esta ley.
 

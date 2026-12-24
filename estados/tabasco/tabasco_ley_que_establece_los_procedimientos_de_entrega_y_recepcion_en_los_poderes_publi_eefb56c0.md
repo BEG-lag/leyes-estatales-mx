@@ -453,9 +453,9 @@ Durante los siguientes treinta días hábiles contados a partir de la conclusió
 
 En caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión a la Secretaría o al órgano de control interno respectivo, para que se proceda de conformidad con la Ley de Responsabilidades de los Servidores Públicos del Estado y demás normatividad aplicable.
 
-*Reformado P.O. 7677 de fecha, 2-Abril-2016*
-
 ###### Artículo 18.
+
+*Reformado P.O. 7677 de fecha, 2-Abril-2016*
 
 Los servidores públicos salientes concluida la entrega y recepción estarán obligados a proporcionar a los servidores públicos entrantes y a los órganos internos de control, la información que requieran y hacer las aclaraciones que les soliciten, en forma personal o por medio de su representante, durante los siguientes treinta días hábiles contados a partir del acto de entrega.
 

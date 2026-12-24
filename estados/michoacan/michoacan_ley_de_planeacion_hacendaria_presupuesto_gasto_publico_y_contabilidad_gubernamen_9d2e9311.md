@@ -19,9 +19,9 @@ congress_last_reform: '2023-12-20'
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 1°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 La presente Ley es de orden público, de observancia obligatoria y tiene por objeto reglamentar lo dispuesto por la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo, en materia de planeación hacendaria, programación, presupuesto, ejercicio y control de los recursos presupuestarios del Estado, contabilidad, control, vigilancia y evaluación del Gasto Público que ejerzan los Entes Públicos bajo los principios de legalidad, eficiencia, eficacia, calidad en el servicio, economía, transparencia, honestidad, racionalidad, austeridad, control, rendición de cuentas, transversalidad y perspectiva de género, observando lo estipulado en la Ley de Contabilidad Gubernamental, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como los reglamentos correspondientes y las Normas y Lineamientos que emita el Consejo Nacional de Armonización Contable; en coadyuvancia con el Consejo Estatal de Armonización Contable para su difusión e implementación, garantizando los lineamientos para la transversalidad de la perspectiva de género en las políticas públicas, así como el control de las mismas en los planes y programas vinculados a la presente Ley.
 
@@ -33,9 +33,9 @@ Los Entes Públicos y/o privados que ejerzan recursos de origen federal,
 
 La Auditoría Superior de Michoacán, fiscalizará el estricto cumplimiento de las disposiciones de esta Ley por parte de los sujetos obligados, conforme a lo regulado por la Constitución Política del Estado Libre y Soberano de Michoacán de Ocampo; la Ley de Fiscalización Superior para el Estado de Michoacán de Ocampo y su propio Reglamento Interior.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 2°.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Para los efectos de la presente Ley, se entenderá por:
 
@@ -153,9 +153,9 @@ IV. De los Municipios del Estado; y,
 
 V. Los Órganos Autónomos.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 3° Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 A falta de disposición expresa en esta Ley, se aplicarán de manera supletoria la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Ley General de Contabilidad Gubernamental, la Ley de Coordinación Fiscal y la Ley de Coordinación Fiscal del Estado de Michoacán de Ocampo; y se estará a la interpretación de la Secretaría para efectos administrativos.
 
@@ -163,9 +163,9 @@ A falta de disposición expresa en esta Ley, se aplicarán de manera supletoria 
 
 #### CAPÍTULO ÚNICO
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 4°.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 De conformidad con lo dispuesto en el artículo 9 fracciones I, II, III, VII, IX, X, XI, XII, XIII y XIV de la Ley General de Contabilidad Gubernamental y 4° de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, los Entes Públicos adoptarán e implementarán, con carácter obligatorio la normatividad que en materia de contabilidad gubernamental y de la emisión de la información financiera que para efectos acuerde el CONAC.
 
@@ -243,9 +243,9 @@ C) Cuando en el decreto se consideren ingresos extraordinarios, se deberá obser
 
 D) Cuando se trate de leyes de ingresos municipales, se deberá agregar el acta de cabildo en la que fue debidamente aprobada.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2018*
-
 ###### ARTÍCULO 9°.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2018*
 
 La Secretaría publicará a más tardar el día diez de septiembre en el Periódico Oficial, el calendario con base mensual de la proyección de ingresos estimados de las participaciones en ingresos federales y estatales y las aportaciones federales y estatales para cada uno de los municipios del Estado, para el ejercicio fiscal de que se trate.
 
@@ -265,9 +265,9 @@ Los informes trimestrales y cuenta pública deberán contener el estado presupue
 
 #### CAPÍTULO III · DE LA PROGRAMACIÓN Y PRESUPUESTACIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 La Ley de Ingresos y el Presupuesto de Egresos en el ámbito estatal se sustentarán en el PLAN DE DESARROLLO INTEGRAL DEL ESTADO DE MICHOACÁN, y en el ámbito municipal en el PLAN DE DESARROLLO MUNICIPAL, en base a los programas sectoriales, regionales, institucionales y especiales que con transversalidad y perspectiva de género apruebe el Ejecutivo del Estado, y en su caso el Ayuntamiento, conforme a lo establecido en la Ley de Planeación del Estado de Michoacán de Ocampo y en la Ley Orgánica Municipal.
 
@@ -279,9 +279,9 @@ Deberán establecer los criterios generales de política económica y las medida
 
 La Secretaría, realizará los estudios pertinentes con el propósito de formular una política de gasto público razonable respecto al desenvolvimiento de los indicadores de desempeño e impacto en la sociedad y de contar con criterios financieros, que permitan incrementar la eficiencia en el aprovechamiento de los arbitrios del Estado, los cuales deberán de ser observadas (sic) en todos los Entes Públicos en el ámbito estatal.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
 ###### ARTÍCULO 12 BIS.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
 
 El Congreso del Estado, en el Presupuesto de Egresos, podrá autorizar presupuesto multianual para obra pública. Las erogaciones correspondientes deberán incluirse en los subsecuentes presupuestos de egresos y no podrán exceder los ejercicios fiscales que correspondan al ejercicio de gobierno de la administración que los contrate.
 
@@ -309,9 +309,9 @@ La autorización para contratar obra pública con presupuesto multianual conteni
 
 APARTADO A: ÁMBITO ESTATAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
 
 La programación y presupuestación del Gasto Público del Gobierno del Estado, deberá de realizarse con base a los programas institucionales y especiales aprobados por el Ejecutivo Estatal por conducto de la Secretaría, tratándose de entidades y Organismos Autónomos, por su órgano de gobierno, el cual se sustentará en el Plan Integral de Desarrollo Estatal.
 
@@ -347,9 +347,9 @@ V. Un estudio actuarial de las pensiones de sus trabajadores, el cual como míni
 
 La Ley de Ingresos y el Presupuesto de Egresos deberán ser congruentes, además de con los Criterios Generales de Política Económica, con las estimaciones de las participaciones y transferencias federales etiquetadas, previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 13 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 El Gasto total propuesto por el Ejecutivo del Estado en el proyecto de Presupuesto de Egresos, el que apruebe el Congreso y el que se ejerza en el año fiscal de que se trate, deberá contribuir a un Balance presupuestario sostenible.
 
@@ -367,9 +367,9 @@ El Ejecutivo del Estado, a través de la Secretaría, reportará en los informes
 
 En caso de que el Congreso modifique la Ley de Ingresos y el Presupuesto de Egresos de tal manera que genere un Balance presupuestario de recursos disponibles negativo, deberá motivar su decisión sujetándose a las fracciones I y II anteriores. A partir de la aprobación del Balance presupuestario de recursos disponibles negativo a que se refiere este párrafo, el Ejecutivo del Estado deberá dar cumplimiento a lo previsto en la fracción III anterior.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 13 Ter.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 Se podrá incurrir en un Balance presupuestario de recursos disponibles negativo cuando:
 
@@ -383,15 +383,15 @@ III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del Gasto no
 
 El Presupuesto de Egresos, será el que contenga el decreto que apruebe el Congreso, a iniciativa del Ejecutivo del Estado para cubrir durante el período de cada año calendario, el Gasto Público de los Poderes Ejecutivo, Legislativo y Judicial, de las Dependencias, Entidades y Organismos Autónomos cuyo monto total debe ser igual al establecido en la Ley de Ingresos del Estado de Michoacán de Ocampo aprobada por el Congreso para el ejercicio fiscal de que se trate; observándose para tal efecto, y en lo conducente, lo dispuesto por la Ley General de Contabilidad Gubernamental y las normas y lineamientos del CONAC, las complementarias en la materia que en coadyuvancia emita el Consejo así como lo dispuesto por la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 15.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 La Secretaría conjuntamente dictará las disposiciones a que se sujetarán las Dependencias y Entidades de la Administración Pública Estatal, en la elaboración de los proyectos de presupuestos necesarios para el financiamiento de sus programas.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 16.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 El Presupuesto de Egresos, se deberáì (sic) estructurar por unidad programática presupuestaria, por unidad responsable de los programas institucionales y especiales, en los que se señalen los indicadores de gestión, objetivos, actividades, metas y techos financieros, con transversalidad y perspectiva de género, en congruencia con los programas estratégicos, sectoriales y regionales del Plan Integral de Desarrollo del Estado, de acuerdo a las atribuciones que se derivan de la Ley Orgánica de la Administración Pública del Estado de Michoacán de Ocampo, y en su caso, de la Ley, Decreto o Acuerdo de creación.
 
@@ -411,9 +411,9 @@ IV. La geográfica, que agrupa a las previsiones de gasto con base en su destino
 
 V. La de género, la cual agrupa las previsiones de gasto con base en su destino por género, diferenciando entre mujeres y hombres.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Los proyectos de presupuesto de los Poderes Legislativo, Ejecutivo y Judicial, de las Dependencias, Entidades y Organismos Autónomos, se elaborarán para cada año calendario, con base en los lineamientos de carácter técnico y financiero que emita la Secretaría y se enviarán a ésta para integrarlos al proyecto de Presupuesto de Egresos, a más tardar 10 días naturales antes de la fecha de presentación al Congreso.
 
@@ -487,9 +487,9 @@ El Ejecutivo del Estado, en el presupuesto correspondiente al ejercicio del año
 
 Para los efectos de lo dispuesto en el párrafo anterior, los gobernadores electo y saliente, designarán a las personas que deban coordinarse para determinar el monto a proponerse al Congreso.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 19 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 El Presupuesto de Egresos deberá prever recursos para atender a la población afectada y los daños causados a la infraestructura pública estatal ocasionados por la ocurrencia de desastres naturales, así como para llevar a cabo acciones para prevenir y mitigar su impacto a las finanzas estatales. El monto de dichos recursos será, como mínimo, el equivalente al 10 por ciento de la aportación realizada por el Estado para la reconstrucción de la infraestructura dañada que en promedio se registre durante los últimos cinco ejercicios, actualizados por el Índice Nacional de Precios al Consumidor, medido a través de las autorizaciones de recursos aprobados por el Fondo de Desastres Naturales y, deberá ser aportado a un fideicomiso público constituido específicamente para dicho fin.
 
@@ -497,9 +497,9 @@ Los recursos aportados deberán ser destinados, en primer término, para financi
 
 En caso de que el saldo de los recursos del fideicomiso a que se refiere el primer párrafo de este artículo, acumule un monto que sea superior al costo promedio de reconstrucción de la infraestructura estatal dañada de los últimos cinco años, medido a través de las autorizaciones de recursos aprobadas por el Fondo de Desastres Naturales, el Gobierno del Estado podrá utilizar el remanente que le corresponda para acciones de prevención y mitigación, los cuales podrán ser aplicados para financiar la contraparte del Estado de los proyectos preventivos, conforme a lo establecido en las reglas de operación del Fondo para la Prevención de Desastres Naturales.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 20.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 La iniciativa de decreto que contenga el proyecto de Presupuesto de Egresos, que presente a la consideración del Congreso el Ejecutivo del Estado, contendrá lo siguiente:
 
@@ -569,23 +569,23 @@ B) Conforme a la Ley de Disciplina Financiera de las Entidades Federativas y los
 
 (DEROGADO, P.O. 31 DE DICIEMBRE DE 2016)
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 21 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 El Proyecto de Presupuesto de Egresos deberá considerar las previsiones de gasto necesarias para hacer frente a los compromisos de pago que se deriven de los contratos de Asociación Público-Privada, si los hubiere, celebrados o por celebrarse durante el siguiente ejercicio fiscal.
 
 Para el caso de Asociaciones Público Privadas con recursos federales, se observará lo dispuesto en el artículo 4, fracción IV, de la Ley de Asociaciones Público Privadas.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 21 Ter.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 Los recursos para cubrir adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos, podrán ser hasta por el 2 por ciento de los Ingresos totales del Gobierno del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 22.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2016*
 
 El Ejecutivo del Estado publicará, en el Periódico Oficial el presupuesto de egresos del Gobierno del Estado aprobado por el Congreso, incluyendo los anexos respectivos, así mismo las plantillas de personal y tabuladores de sueldos.
 
@@ -593,9 +593,9 @@ También se publicarán las modificaciones al tabulador, que se autoricen en el 
 
 APARTADO B: ÁMBITO MUNICIPAL
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE OCTUBRE DE 2018*
 
 Las iniciativas de las leyes de Ingresos y los presupuestos de egresos de los Municipios se deberán elaborar conforme a lo dispuesto en esta Ley, en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, en la Ley General de Contabilidad Gubernamental y las normas que emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores del desempeño; deberán ser congruentes con los planes estatales y municipales de desarrollo y los programas derivados de los mismos, considerando la transversalidad y perspectiva de género; e incluirán cuando menos objetivos anuales, estrategias y metas.
 
@@ -625,9 +625,9 @@ Las proyecciones y resultados a que se refieren las fracciones I y III, respecti
 
 El Presupuesto de Egresos Municipal, es el que apruebe el Ayuntamiento, para costear, durante el periodo de un año calendario, las actividades, las obras y los servicios públicos, previstos en los programas institucionales y especiales de los Municipios que en el presupuesto se señalen tomando como base el monto total estimado en la Ley de Ingresos que apruebe el Congreso; observando lo dispuesto por la Ley General de Contabilidad Gubernamental y las normas y lineamientos del CONAC.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 24 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 El Gasto total propuesto en el proyecto (sic) Presupuesto de Egresos Municipal, el aprobado y el que se ejerza en el año fiscal, deberán contribuir al Balance presupuestario sostenible.
 
@@ -651,9 +651,9 @@ Sólo se podrán constituir fideicomisos municipales o incrementar la aportació
 
 El Ayuntamiento, a través del Síndico, será el fideicomitente único en los fideicomisos en que sea parte el Municipio o cualquier Entidad.
 
-*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
-
 ###### ARTÍCULO 28.
+
+*REFORMADO, P.O. 17 DE OCTUBRE DE 2018*
 
 El Presupuesto de Egresos Municipal, se deberáì (sic) estructurar por unidad programática presupuestaria, por unidad responsable de los programas institucionales y especiales, por programas y subprogramas en los que se señalen los indicadores de gestión, objetivos, actividades, metas y techos financieros clasificados por el origen de los recursos, con una visión de transversalidad y perspectiva de género, en concordancia con los programas estratégicos, sectoriales y regionales del PLAN DE DESARROLLO MUNICIPAL, de acuerdo a las atribuciones que se derivan de la Ley Orgánica Municipal del Estado de Michoacán de Ocampo, y sus reglamentos.
 
@@ -701,15 +701,15 @@ XV. Las previsiones de egresos se clasificarán separadamente por unidad program
 
 (DEROGADO, P.O. 31 DE DICIEMBRE DE 2016)
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 31 Bis.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 Los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el proyecto de Presupuesto de Egresos, podrán ser hasta por el 2.5 por ciento de los Ingresos totales del Municipio de que se trate.
 
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 31 Ter.
+
+*ADICIONADO, P.O. 5 DE AGOSTO DE 2016*
 
 Los Municipios deberán observar las disposiciones establecidas en los artículos 18 párrafo sexto, 20 fracción VII, 21 Bis, 37 párrafos segundo, tercero y cuarto, 52, 58 y 59 de esta Ley
 
@@ -757,9 +757,9 @@ IV. Dentro de los capítulos de gasto de inversión, los titulares de las unidad
 
 Así mismo los Organismos Descentralizados, Autónomos y los Poderes Legislativo y Judicial, previa autorización de sus órganos administrativos competentes, podrán realizar adecuaciones presupuestales compensadas ajustándose a los techos financieros autorizados en su presupuesto, observando lo establecido en las fracciones de este artículo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
 
 El Gobierno del Estado, por conducto de la Secretaría, deberá realizar adecuaciones presupuestales para registrar las variaciones mensuales que resulten en los ingresos estimados respecto de los reales devengados, conforme lo establece el artículo 10.
 
@@ -803,9 +803,9 @@ En caso de que los ajustes anteriores no sean suficientes para compensar la dism
 
 Las adecuaciones presupuestales serán independientes de las que se tengan que realizar por concepto de participaciones y aportaciones federales que correspondan a los municipios, en los términos de las disposiciones aplicables y las que se deriven de ingresos destinados a un fin específico.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 38.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Toda propuesta de aumento o creación de gasto en el Presupuesto de Egresos, deberá acompañarse con la correspondiente iniciativa de ingreso o compensarse con reducciones en otras previsiones de gasto.
 
@@ -915,9 +915,9 @@ III. Las erogaciones por concepto de servicios personales, contarán con la nóm
 
 IV. Cuando se trate de Inversión Pública deberá contener los avances físicos de obra y el cumplimiento de objetivos y metas de los programas y subprogramas.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 44.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 La ministración de los fondos con cargo al presupuesto aprobado para los Poderes Legislativo y Judicial, Organismos Autónomos, Entidades y los Municipios, podrán realizarse sin que para ello se requiera presenten a la Secretaría la documentación comprobatoria a que se refiere el artículo anterior, sin embargo, ello no los libera de las obligaciones que derivan de esa disposición y del artículo siguiente de esta Ley, además estarán a lo siguiente:
 
@@ -945,9 +945,9 @@ II. Los Poderes Legislativo, Ejecutivo y Judicial, Organismos Autónomos, Depend
 
 III. Cuando del análisis de la ejecución del Presupuesto de Egresos, que realice la Secretaría, resulte que se cumplió con las metas de los programas establecidos, y no se detecten desviaciones en su ejecución o en la aplicación de los fondos correspondientes.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 47.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. Para estos efectos, los Poderes Legislativo, Ejecutivo y Judicial, Organismos Autónomos, Dependencias y Entidades, presentarán a la Secretaría los documentos de afectación presupuestaria, por gastos devengados en el ejercicio, a más tardar el treinta y uno de diciembre del ejercicio de que se trate, en los términos de esta Ley.
 
@@ -983,9 +983,9 @@ IV. Dentro del capítulo de gasto de inversión; los titulares de las Unidades P
 
 Así mismo los organismos municipales descentralizados previa autorización de sus órganos administrativos competentes, podrán realizar adecuaciones presupuestales compensadas ajustándose a los techos financieros autorizados en su presupuesto, observando lo establecido en las fracciones de este artículo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
-
 ###### ARTÍCULO 52.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
 
 Los Municipios, por conducto de la Tesorería Municipal, deberán realizar adecuaciones presupuestales para registrar las variaciones mensuales que resulten en los ingresos estimados respecto de los reales devengados, conforme lo establece el artículo 10.
 
@@ -1023,17 +1023,17 @@ La documentación comprobatoria del ejercicio del gasto se conservará por los M
 
 La documentación comprobatoria de la adquisición de bienes de dominio privado, deberá enviarse a la Sindicatura, para su guarda y custodia, hasta que los bienes de que se trate, sean desincorporados del patrimonio municipal.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 58.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Toda propuesta de aumento o creación de gasto en el Presupuesto de Egresos Municipal, deberá acompañarse con la correspondiente iniciativa de ingreso o compensarse con reducciones en otras previsiones de gasto.
 
 No procederá pago alguno que no esté comprendido en el Presupuesto de Egresos, determinado por ley posterior o con cargo a Ingresos excedentes. El Municipio, por conducto de la Tesorería Municipal, deberá revelar en la Cuenta Pública y en los informes trimestrales que entregue al Congreso, la fuente de ingresos con la que se haya pagado el nuevo gasto, distinguiendo el Gasto etiquetado y no etiquetado.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 59.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Concluida la vigencia del Presupuesto de Egresos Municipal, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio.
 
@@ -1045,9 +1045,9 @@ El registro del Gasto Público Municipal, comprenderá las asignaciones y adecua
 
 Por lo que se refiere al gasto de inversión, el registro del Gasto Público Municipal, comprenderá las asignaciones y adecuaciones presupuestales, compromisos y ejercicio de las partidas presupuestarias por Unidad Programática Presupuestaria, Unidad Responsable de la ejecución de los programas, programa, obra o acción y partidas.
 
-*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
-
 ###### ARTÍCULO 61.
+
+*REFORMADO, P.O. 5 DE AGOSTO DE 2016*
 
 Los Municipios, para el ejercicio del Gasto Público, además de sujetarse a las previsiones de esta Ley, de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, de la Ley General de Contabilidad Gubernamental y las normas y lineamientos del CONAC y el Consejo, deberán observar las disposiciones que en su ámbito de competencia expida la Tesorería Municipal correspondiente.
 
@@ -1435,9 +1435,9 @@ Los Entes Públicos deberán observar las recomendaciones que emitan el CONAC y 
 
 #### CAPITULO ÚNICO
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
-
 ###### ARTÍCULO 103.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente Ley y demás disposiciones generales en la materia, serán sancionados de conformidad con lo previsto en el Título Cuarto de la Constitución Política del Estado de Michoacán de Ocampo, la Ley General de Contabilidad Gubernamental, la Ley de Fiscalización Superior para el Estado de Michoacán, la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo y el Código Penal del Estado de Michoacán.
 

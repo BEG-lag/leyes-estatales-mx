@@ -30,15 +30,15 @@ III. Fomentar la participación de los sectores público, privado y social, enca
 
 IV. Establecer la coordinación institucional encaminada a la generación de políticas públicas en materia de protección, respeto y trato digno para los animales no humanos.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 2.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2022*
 
 El estado reconoce a los animales no humanos como seres sintientes, dotados de un sistema nervioso central que les permite experimentar distintas sensaciones físicas y emocionales, a los cuales, se les debe de brindar protección, un trato digno, respeto y bienestar, por lo que se obliga a las personas físicas o morales a cumplir la presente Ley y demás disposiciones aplicables en la materia.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 3.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2022*
 
 Para los efectos de esta Ley, se entenderá por:
 
@@ -108,9 +108,9 @@ II. Promover la participación de la sociedad en materia de bienestar y protecci
 
 III. Supervisar el cumplimiento de las atribuciones conferidas a las dependencias de la Administración Pública Estatal, en la materia.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 7.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2022*
 
 Corresponde a la Secretaría del Medio Ambiente:
 
@@ -186,9 +186,9 @@ b) Los animales no humanos se encuentren en abandono o en situación de maltrato
 
 c) Se impida la venta de animales no humanos en la vía pública.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 11.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2022*
 
 Corresponde a la Fiscalía General del Estado, a través de la Fiscalía Especializada:
 
@@ -200,9 +200,9 @@ II. Ejecutar acción penal en contra de quien incurra en la comisión de un deli
 
 III. Dar aviso a las autoridades federales cuando se advierta el incumplimiento o la violación a cualquier norma federal aplicable en la materia, así como cuando en el proceso de investigación se encuentre implicado alguna especie de fauna silvestre o en estatus de riesgo.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 12.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2022*
 
 Corresponde a los Gobiernos Municipales:
 
@@ -302,9 +302,9 @@ VI. Permitir a las Asociaciones Protectoras debidamente constituidas, visitar la
 
 El Rastro, es un organismo municipal de servicio público. En los procesos de sacrificio de los animales no humanos destinados al consumo, deberán realizarse mediante sacrificio humanitario y cumpliendo con los requisitos y especificaciones previstas para esos fines en las Normas Oficiales Mexicanas aplicables.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 30 DE JUNIO DE 2022*
 
 Para prestar los servicios a cargo del Rastro, los gobiernos municipales deberán de capacitar al personal haciendo de su conocimiento métodos humanitarios para el sacrificio de los animales, deberán ser de manera rápida, sin dolor ni sufrimiento innecesario, utilizando métodos físicos o químicos, el Rastro contará con personal capacitado y calificado en el manejo de animales no humanos destinados al consumo y podrá auxiliarse con la colaboración de prestadores de servicio social.
 
@@ -320,17 +320,17 @@ DE 2022)
 
 #### CAPÍTULO III BIS · DE LAS ASOCIACIONES PROTECTORAS DE LOS ANIMALES NO HUMANOS
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 23 Bis.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
 
 Las asociaciones protectoras de animales no humanos, para efectos de esta Ley, son los organismos de la sociedad civil conformados sin fines de lucro, auxiliares en la supervisión del cumplimiento de la presente Ley; se regirán bajo las condiciones legalmente establecidas en la normatividad aplicable.
 
 Los grupos ciudadanos y rescatistas independientes de la sociedad civil podrán auxiliar a las autoridades responsables en materia de asesoría y acompañamiento, en el cumplimiento de la presente Ley.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 23 Ter.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
 
 Las asociaciones tendrán los siguientes derechos:
 
@@ -362,9 +362,9 @@ VIII. Ser sujetos de programas de apoyo económico y en especie que contribuyan 
 
 IX. En coordinación y apoyo con las autoridades estatales, municipales, así como de la Fiscalía Especializada, promover campañas de esterilización, vacunación, concientización y fomento de la denuncia, en contra del maltrato y crueldad animal.
 
-*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
-
 ###### Artículo 23 Quater.
+
+*ADICIONADO, P.O. 30 DE JUNIO DE 2022*
 
 Las asociaciones deberán:
 

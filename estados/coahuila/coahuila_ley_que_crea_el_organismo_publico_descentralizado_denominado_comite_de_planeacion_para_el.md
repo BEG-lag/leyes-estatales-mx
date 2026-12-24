@@ -50,9 +50,9 @@ CAPITULO SEGUNDO
 
 DE LA INTEGRACION DEL COMITE DE PLANEACION PARA EL DESARROLLO DEL ESTADO DE COAHUILA
 
-*REFORMADO, P.O. 9 DE MARZO DE 2012*
-
 ###### ARTÍCULO TERCERO.
+
+*REFORMADO, P.O. 9 DE MARZO DE 2012*
 
 El Comité de Planeación para el Desarrollo del Estado se integrará por:
 
@@ -76,21 +76,21 @@ El titular del ejecutivo podrá invitar a las sesiones a los titulares de las en
 
 Por cada integrante del Comité habrá un suplente.
 
-*REFORMADO, P.O. 9 DE MARZO DE 2012*
-
 ###### ARTICULO CUARTO.
+
+*REFORMADO, P.O. 9 DE MARZO DE 2012*
 
 Los órganos directivos del Comité celebrarán sesiones ordinarias trimestrales y las extraordinarias que sean necesarias para la marcha eficaz del Organismo.
 
-*REFORMADO, P.O. 6 DE MARZO DE 2001*
-
 ###### ARTICULO QUINTO.
+
+*REFORMADO, P.O. 6 DE MARZO DE 2001*
 
 Los cargos que se desempeñen al seno del Comité de Planeación para el Desarrollo del Estado serán honoríficos. Sus miembros no percibirán remuneración alguna.
 
-*REFORMADO, P.O. 6 DE MARZO DE 2001*
-
 ###### ARTICULO SEXTO.
+
+*REFORMADO, P.O. 6 DE MARZO DE 2001*
 
 Los órganos directivos del Comité coordinarán sus actividades con las de la dependencia o dependencias federales competentes, a fin de que sus acciones sean coincidentes con las políticas generales de desarrollo nacional, estatal, regional y sectorial.
 
@@ -164,9 +164,9 @@ Los bienes muebles e inmuebles pertenecientes al Organismo, gozarán de las fran
 
 Dichos bienes, así como los actos y contratos que celebre el Organismo, estarán igualmente exentos de toda clase de impuestos y derechos estatales y municipales.
 
-*REFORMADA, P.O. 25 DE SEPTIEMBRE DE 2012*
-
 ###### ARTICULO DECIMO PRIMERO.
+
+*REFORMADA, P.O. 25 DE SEPTIEMBRE DE 2012*
 
 El titular del ejecutivo, por conducto del titular de la Secretaría de Desarrollo Social, tiene a su cargo la aplicación y vigilar de lo previsto en esta ley, sin perjuicio de las atribuciones que correspondan a la Secretaría de Fiscalización y Rendición de Cuentas y otras dependencias de la administración pública estatal.
 

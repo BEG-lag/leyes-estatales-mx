@@ -189,9 +189,9 @@ El Ejecutivo del Estado, a solicitud del Presidente Municipal, otorgará el apoy
 
 El Ejecutivo del Estado, en aquellos casos que lo exija el interés público y a solicitud de las Autoridades Municipales en tal sentido, proveerá el cumplimiento del presente Ordenamiento.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### ARTICULO 21.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las Autoridades Municipales, en el ejercicio de las atribuciones que se les confieren, proveerán al cumplimiento de las disposiciones contenidas en el Código de Comercio, Código Fiscal del Estado y demás leyes fiscales aplicables, Ley Estatal de Salud, Ley Ambiental del Estado de Nuevo León, Ley de Desarrollo Urbano del Estado de Nuevo León y demás ordenamientos aplicables, observando los principios de legalidad, y de seguridad y justicia.
 

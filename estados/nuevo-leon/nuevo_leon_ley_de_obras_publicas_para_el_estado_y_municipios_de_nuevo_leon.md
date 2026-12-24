@@ -19,9 +19,9 @@ congress_last_reform: '2020-12-30'
 
 #### Capítulo Unico
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 1o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 La presente Ley es de orden público e interés social y tiene por objeto regular el gasto y las acciones relativas a la planeación, programación, presupuestación, adjudicación, contratación, ejecución y control en materia de obra pública y los servicios relacionados con la misma, que realicen el Estado o los Municipios; sus organismos públicos descentralizados y desconcentrados, las empresas de participación estatal mayoritaria, las sociedades o asociaciones asimiladas a éstas y los fideicomisos públicos, así como las que se realicen total o parcialmente con recursos públicos.
 
@@ -65,9 +65,9 @@ VIII.- Tratados: Los definidos como tales por la fracción I del Artículo 2º d
 
 Cuando la ejecución de la obra esté a cargo de un Municipio, toda referencia en esta Ley al Titular del Ejecutivo del Estado, la SOP, a la Secretaría de Finanzas y Tesorería General del Estado y a la Contraloría, se entenderá hecha para el órgano equivalente del Municipio correspondiente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 3o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Para los efectos de esta Ley se considera Obra Pública y servicios relacionados con la misma:
 
@@ -97,9 +97,9 @@ IX.- (DEROGADA, P.O. 17 DE ABRIL DE 1998)
 
 X.- Los demás trabajos de naturaleza semejante a los anteriores.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 4o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 La presente Ley, deberá acatarse por todas las dependencias y entidades del Estado y Municipios que tengan competencia legal en materia de obras públicas, así como por los particulares a quienes se les asigne recursos en la materia.
 
@@ -107,9 +107,9 @@ La vigilancia del cumplimiento de los preceptos contenidos en este ordenamiento 
 
 Cuando la obra pública y sus servicios relacionados, se ejecute total o parcialmente con recursos financieros provenientes del presupuesto público del Gobierno Federal, conforme a los convenios que celebre el Estado con la Federación y, en su caso con los Municipios, se aplicará la legislación federal de la materia y los términos de los convenios.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 El ejercicio de las atribuciones del Estado y los Municipios en materia de obra pública se considera de interés y utilidad pública, en los términos de la Ley de Expropiación por Causa de Utilidad Pública, la Ley de Desarrollo Urbano del Estado de Nuevo León, la Ley Ambiental del Estado de Nuevo León y demás legislación vigente en la Entidad.
 
@@ -121,9 +121,9 @@ La obra pública a cargo del Estado y de los Municipios deberá realizarse con c
 
 El Estado y en su caso los Municipios, deberán establecer las medidas indispensables para que los responsables de ejecutar las obras, garanticen que éstas, una vez entregadas, sean funcionales y seguras; aporten un beneficio general a sus usuarios, a quienes transiten por las vialidades circundantes, y a quienes residan en las zonas inmediatas; y a la vez, no ocasionen un deterioro a la infraestructura existente.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 7o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Las atribuciones del Estado y Municipios en materia de obra pública abarcan las siguientes etapas: Planeación, proyecto urbanistico-arquitectónico, programación, presupuestación, adjudicación, contratación, ejecución, conservación, modificación, ejercicio de recursos, entrega, evaluación y control. La ejecución total o parcial de cada una de estas etapas, así como de los servicios relacionados con ellas, podrá efectuarse bajo las siguientes modalidades:
 
@@ -177,9 +177,9 @@ Los titulares de las dependencias a que se refiere este Artículo podrán delega
 
 El ejercicio de las atribuciones que esta Ley confiere a los Municipios se efectuará conforme a sus preceptos y acatando lo dispuesto en la Ley Orgánica de la Administración Pública Municipal del Estado y en los Reglamentos que cada Ayuntamiento expida. Para tal efecto, los Municipios podrán celebrar convenios de apoyo técnico con el Estado.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 12º.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 La Secretaría, la Contraloría, la SOP y los Municipios, en el ámbito de sus respectivas competencias, podrán contratar asesoría técnica para la realización de investigaciones de mercado; el mejoramiento del sistema de obra pública y servicios relacionados con la misma; la verificación de precios, pruebas de calidad, y otras actividades vinculadas con el objeto de esta Ley. La contratación de la asesoría técnica se sujetará a los procedimientos de adjudicación previstos en este ordenamiento.
 
@@ -201,9 +201,9 @@ Lo anterior, sin perjuicio del derecho que los particulares tienen de presentar 
 
 Solo podrá pactarse cláusula arbitral en contratos respecto de aquellas controversias que determinen conjuntamente la Secretaría y la Contraloría, mediante reglas de carácter general.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 15o.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 1998*
 
 Los actos, contratos y convenios que se realicen en contravención a lo dispuesto por esta Ley, serán nulos de pleno derecho.
 
@@ -211,9 +211,9 @@ Los actos, contratos y convenios que se realicen en contravención a lo dispuest
 
 El gasto que se efectúe con motivo de las acciones y materias reguladas por esta Ley se sujetará, en su caso, a las disposiciones específicas de la Ley de Egresos del Estado, de los Presupuestos de Egresos de los Municipios, de la Ley de Administración Financiera para el Estado y demás disposiciones legales en la materia.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 17o.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 Para el adecuado cumplimiento de esta Ley, y en relación con los procedimientos que la misma regula, la SOP, la Secretaría y la Contraloría podrán emitir en forma conjunta disposiciones de carácter administrativo que establezcan los métodos o medios de comunicación electrónicos o de informática que se podrán utilizar para la realización de trámites, envío de información o notificación de acuerdos o resoluciones.
 
@@ -279,9 +279,9 @@ XIII.- Las dependencias y entidades, al presupuestar cada obra pública o servic
 
 XIV.- Las demás previsiones que deban tomarse en cuenta según la naturaleza y características de la obra.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 20o.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 Las dependencias y entidades estarán obligadas a prever los efectos que sobre el medio ambiente pueda causar la ejecución de la obra pública, con sustento en los estudios de impacto ambiental previstos en la Ley Ambiental del Estado. Los proyectos deberán incluir las obras necesarias para que se preserven o restituyan en forma equivalente las condiciones ambientales cuando éstas pudieren deteriorarse, y se dará la intervención que corresponda a la SOP y a las entidades y dependencias federales y municipales competentes, para la emisión de los dictámenes respectivos. Las autoridades estatales y municipales competentes tendrán un plazo de veinte días hábiles contados a partir de la fecha de su notificación, para emitir los dictámenes contemplados en este Artículo.
 
@@ -297,41 +297,41 @@ En caso de que la contratación sea procedente, se estará a lo dispuesto en el 
 
 Las entidades que sean apoyadas presupuestalmente o que reciban transferencias de recursos estatales o municipales, remitirán sus programas y presupuestos de obra pública a la dependencia coordinadora de sector en las fechas que ésta señale. Las dependencias coordinadoras de sector y, en su caso, las entidades que no se encuentren agrupadas en sector alguno, enviarán a la Secretaría, en la fecha que ésta determine, los programas y presupuestos mencionados para su examen, aprobación e inclusión, en lo conducente, en el proyecto de Ley de Egresos del Estado y Presupuesto de Egresos de los Municipios, respectivamente.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23o.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 La SOP estará encargada de planear, proyectar, programar, presupuestar, ejecutar, conservar, modificar, dirigir, coordinar, evaluar y controlar la obra pública de las dependencias de la Administración Pública Centralizada, y de coadyuvar con la emisión de las bases para las entidades que integran la Administración Pública Paraestatal. Asimismo, expedirá las bases a que deberán ajustarse las licitaciones de la obra pública.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, PO. 06 DE NOVIEMBRE DE 2010*
-
 #### Capítulo Segundo · Del Registro Estatal de Contratistas de Obras Públicas
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, PO. 06 DE NOVIEMBRE DE 2010*
 
 ###### ARTÍCULO 23 BIS.
 
-La información del registro estatal de contratistas de obras públicas tiene como propósito, entre otros, facilitar los procedimientos de contratación de las dependencias y entidades de la administración pública estatal, y en su caso de los Municipios, sin perjuicio de la presentación de los documentos que se requieran en cualquier procedimiento de licitación o contratación, en términos de la presente Ley y demás disposiciones legales aplicables.
-
 *ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
+La información del registro estatal de contratistas de obras públicas tiene como propósito, entre otros, facilitar los procedimientos de contratación de las dependencias y entidades de la administración pública estatal, y en su caso de los Municipios, sin perjuicio de la presentación de los documentos que se requieran en cualquier procedimiento de licitación o contratación, en términos de la presente Ley y demás disposiciones legales aplicables.
+
 ###### ARTÍCULO 23 BIS 1.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 El registro estatal de contratistas de obras públicas se integrará con la información que proporcionen los contratistas, así como con aquélla que incorporen los sujetos a que se refiere el párrafo primero del Artículo 1° de esta Ley, derivada de los procedimientos de contratación que lleven a cabo conforme a esta Ley.
 
 Los contratistas solicitarán su inscripción en el registro estatal de contratistas de obras públicas a la SOP, la cual, previa validación de la información presentada por el contratista a través de la documentación respectiva que proporcione, llevará a cabo la inscripción correspondiente; asimismo, la Contraloría remitirá a la SOP la información con la que cuente y que sea materia de dicho registro, valorando ésta última la inclusión dentro del mismo.
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23 BIS 2.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 El registro deberá ser actualizado permanente y estar a disposición de cualquier interesado, salvo en aquellos casos que se trate de información de naturaleza reservada, en los términos establecidos en la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León.
 
 El registro tendrá únicamente efectos declarativos respecto de la inscripción de contratistas, sin que dé lugar a efectos constitutivos de derechos u obligaciones.
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23 BIS 3.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 El registro de contratistas clasificará la información de los contratistas de acuerdo con su actividad; datos generales; nacionalidad; experiencia; especialidad; capacidad técnica, económica y financiera, e historial respecto de contratos celebrados con las dependencias y entidades de la administración pública estatal, y en su caso, los Municipios.
 
@@ -363,9 +363,9 @@ XI.- Constancia de registro patronal ante el Instituto Mexicano del Seguro Socia
 
 XII.-Constancia de registro ante el Instituto de Fondo Nacional de la Vivienda para los Trabajadores.
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23 BIS 4.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 La SOP, como responsable de la administración del registro estatal de contratistas, tendrá las siguientes funciones:
 
@@ -377,9 +377,9 @@ III.-Atender las solicitudes y consultas relacionadas con el registro; y
 
 IV.-Definir estándares y procedimientos de calidad y seguridad de la información contenida en el registro, que garanticen su inalterabilidad y conservación.
 
-*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 23 BIS 5.
+
+*ADICIONADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 Para el caso de obras que estén a cargo de los Municipios, éstos podrán llevar su propio registro, observando las disposiciones conducentes de este capítulo o bien regirse por el de la SOP, previo convenio que al efecto se suscriba entre ambas entidades.
 
@@ -399,9 +399,9 @@ A.- Invitación a cuando menos cinco contratistas, y
 
 B.- Adjudicación directa.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
-
 ###### Artículo 25.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
 
 Las dependencias y entidades podrán llevar a cabo los procedimientos previstos en el inciso B de la fracción II del Artículo anterior, cuando el costo de la obra no exceda del monto que para estos casos se señale en la Ley de Egresos del Estado.
 
@@ -411,9 +411,9 @@ I. Los Ayuntamientos, mediante acuerdos de carácter general, o específicos par
 
 II. Las dependencias y entidades de la administración pública estatal, previo acuerdo que emitan sus respectivos titulares, bajo su responsabilidad, podrán contratar directamente obras o servicios sin necesidad de expedir convocatoria alguna, debiendo emitir, para tal efecto, un dictamen en los términos de los Artículos 58 y 91 de la ley.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 26o.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Las dependencias y entidades, dentro de sus facultades, convocarán, adjudicarán o llevarán a cabo obra pública solamente cuando se cuente con saldo disponible dentro de su presupuesto autorizado y aprobado por la Secretaría, conforme a lo que se prevé en el Artículo precedente.
 
@@ -579,9 +579,9 @@ XIX.- Modelo de contrato.
 
 Los requisitos y condiciones que contengan las bases de licitación, deberán ser los mismos para todos los participantes.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 34o.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 1998*
 
 En ejercicio de sus atribuciones, la Contraloría podrá intervenir en cualquier acto objeto de esta Ley. Si la Contraloría determina la cancelación del proceso de licitación, se reembolsará a los participantes que no hayan propiciado las faltas o cometido las irregularidades que causaron la cancelación, los gastos no recuperables en que hayan incurrido, siempre que éstos sean razonables, estén debidamente comprobados, se relacionen directamente con la operación correspondiente y la cancelación de la adjudicación no haya sido por causa de fuerza mayor.
 
@@ -593,9 +593,9 @@ Todo interesado que satisfaga los requisitos de la convocatoria y las bases de l
 
 El plazo para la presentación y apertura de proposiciones no podrá ser inferior a veinte días naturales contados a partir de la fecha de publicación de la convocatoria, salvo que, por razones de urgencia justificada, no pueda observarse dicho plazo, en cuyo caso éste no podrá ser menor a diez días hábiles contados a partir de la fecha de publicación de la convocatoria; siempre que ello no tenga por objeto limitar el número de participantes.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 37o.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 Las dependencias y entidades, siempre que ello no tenga por objeto limitar el número de licitantes, podrán modificar los plazos u otros aspectos establecidos en la convocatoria o en las bases de licitación, a partir de la fecha en que sea publicada la convocatoria y hasta, inclusive, el sexto día natural previo a la fecha señalada para la presentación y apertura de proposiciones, siempre que:
 
@@ -757,9 +757,9 @@ Los contratos que contemplen proyectos integrales o llave en mano se celebrarán
 
 Las dependencias y entidades podrán incorporar las modalidades de contratación que tiendan a garantizar al Gobierno del Estado o a los Municipios las mejores condiciones en la ejecución de la obra, siempre que con ello no se desvirtúe el tipo de contrato seleccionado con el que se haya licitado.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 49.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Al acto de presentación y apertura de proposiciones, en el que podrán participar los licitantes que hayan cubierto el costo de las bases de la licitación, se invitará a un representante de la Contraloría. Además podrán ser invitados representantes de las Cámaras y Colegios de Profesionales que correspondan, según la naturaleza de la obra. El acto de presentación y apertura será presidido por el servidor público que designe la convocante, quien será la única autoridad facultada para aceptar o desechar cualquier proposición de las que se hubieren presentado, en los términos de esta Ley.
 
@@ -795,9 +795,9 @@ IV.- En su caso, las partes de la obra que se subcontratarán o los materiales o
 
 V.- La relación de contratos de obras que tengan celebrados con la administración pública o particulares, el documento que acredite la experiencia o capacidad técnica requerida y el curriculum del técnico que será designado como responsable de los trabajos.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
-
 ###### Artículo 52.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
 
 Los licitantes y los servidores públicos que expresamente hubiesen sido designados por la dependencia o entidad que se encuentren presentes, rubricarán todas las propuestas técnicas presentadas, así como los correspondientes sobres cerrados que contengan las propuestas económicas de aquellos licitantes cuyas propuestas técnicas no hubieren sido desechadas, y quedarán en custodia de la propia dependencia o entidad, quien informará la fecha, lugar y hora en que se dará a conocer el resultado del análisis de las propuestas técnicas. Durante este período, la dependencia o entidad hará el análisis detallado de las propuestas técnicas aceptadas. En caso de que alguno de los licitantes o servidores públicos presentes que expresamente hubiesen sido designados por las dependencias y entidades presentes se negare a firmar las propuestas presentadas, este hecho se hará constar en el Acta, sin afectar la validez del contenido y alcance de dichos documentos.
 
@@ -827,9 +827,9 @@ V.- Costos hora-máquinaria;
 
 VI.- Cálculo del factor de salario real.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
-
 ###### Artículo 56.
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2011*
 
 El servidor público que haya sido designado expresamente para que presida el acto abrirá el sobre y leerá en voz alta, cuando menos el importe total de cada una de las propuestas admitidas. No se dará lectura a la postura económica de aquellas proposiciones que no contengan todos los documentos a que se refiere el Artículo 32, fracción III último párrafo, o hayan omitido algún requisito; las que serán desechadas. Los participantes en el acto rubricarán el catálogo de conceptos en que se consignen los precios y el importe total de los trabajos motivo de la licitación.
 
@@ -869,9 +869,9 @@ En la tercera etapa, que se llevará a cabo en la fecha, lugar y hora señalados
 
 Las dependencias y entidades no adjudicarán el contrato cuando a su juicio las posturas presentadas no fueren aceptables, y podrán volver a expedir una nueva convocatoria.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 60.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 En el mismo acto de fallo, las dependencias y entidades proporcionarán a los licitantes, por escrito, la información acerca de las razones por las cuales su propuesta, en su caso, no fue elegida; se levantará el acta del fallo de la licitación, que firmarán los participantes, a quienes se entregará copia de la misma; en caso de que alguno de los participantes no firme el acta, se asentará en la misma este hecho. Cuando no asista al acto el representante de la Contraloría, se le remitirá copia del acta.
 
@@ -949,9 +949,9 @@ VII.- Para la amortización de los anticipos en los casos de rescisión de contr
 
 En los contratos respectivos se deberá pactar que en caso de que el contratista no reintegre el saldo del anticipo por amortizar, se harán efectivas las fianzas respectivas.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 66.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Las dependencias y entidades establecerán la residencia de supervisión, con anterioridad a la iniciación de la obra, y será la responsable directa de la supervisión, vigilancia, control y revisión de los trabajos, incluyendo la aprobación de las estimaciones presentadas por el contratista, así como del control de la bitácora en las obras, que servirá como un medio de comunicación oficial entre la contratante y el contratista, asentando en ella los asuntos sobresalientes que de alguna forma afecten al proyecto en el costo o en la ejecución misma de la obra. La persona que se designe como supervisor deberá tener la experiencia comprobada en el mismo tipo de obra.
 
@@ -1049,9 +1049,9 @@ III.- Los precios del contrato permanecerán fijos hasta la terminación de los 
 
 IV.- A los demás lineamientos que para tal efecto se establezcan.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 76.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Sólo mediante convenios las dependencias y entidades podrán, dentro del programa de inversiones aprobado, bajo su responsabilidad y por razones fundadas y explícitas, modificar los contratos de obras públicas o de servicios relacionados con las mismas, siempre que éstos, considerados conjunta o separadamente, no rebasen el 25% del monto o del plazo pactados en el contrato, ni impliquen variaciones sustanciales al proyecto original.
 
@@ -1081,9 +1081,9 @@ El contratista comunicará a la dependencia o entidad la terminación de los tra
 
 Una vez que se haya constatado la terminación de los trabajos en los términos del párrafo anterior, la dependencia o entidad procederá a su recepción dentro de un plazo que no podrá exceder de treinta días hábiles. Al concluir dicho plazo sin que la dependencia o entidad haya recibido los trabajos, éstos se tendrán por recibidos.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 79.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 1998*
 
 El contratista garantizará los trabajos efectuados dentro de los quince días hábiles anteriores a la recepción formal de los mismos, substituyendo la fianza vigente por otra equivalente al diez porciento del monto total ejercido por la obra, a fin de asegurar que se responda por los defectos, vicios ocultos y cualquier otra obligación en los términos de la Ley. La vigencia de esta garantía será de un año, contado a partir de la recepción formal o hasta que se corrijan los defectos o vicios ocultos y se satisfagan las obligaciones no cumplidas, que hubieren sido exigidas durante dicho año.
 
@@ -1129,9 +1129,9 @@ III.- Utilizar los servicios de fletes y acarreos complementarios que se requier
 
 En la ejecución de obra por administración directa no podrán participar terceros como contratistas, independientemente de las modalidades que éstos adopten.
 
-*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 84.
+
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2010*
 
 Los órganos internos de control de las dependencias y entidades, previamente a la ejecución de las obras por administración directa, deberán emitir acuerdo en el cual se haga constar que se cuenta con los programas de ejecución, de utilización de recursos humanos y de utilización de maquinaria y equipo de construcción, los proyectos y planos, especificaciones de construcción, programa de suministro de materiales y el presupuesto correspondiente. También formará parte del acuerdo la descripción pormenorizada de los trabajos que se efectuarán y la fecha de inicio y término de los mismos, debiendo informarlo a la SOP, en un plazo no mayor de siete días hábiles posteriores al inicio de los trabajos.
 
@@ -1227,9 +1227,9 @@ I.- El valor del contrato; y
 
 II.- La descripción general de la obra correspondiente.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 92.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 1998*
 
 Las dependencias y entidades, bajo su responsabilidad, podrán llevar a cabo obra pública a través del procedimiento de invitación a cuando menos cinco contratistas, o por adjudicación directa, cuando el importe de cada operación no exceda de los montos máximos que al efecto se establezcan en la Ley de Egresos del Estado. Las obras no podrán ser fraccionadas para quedar comprendidas en estos supuestos de excepción a la licitación pública.
 
@@ -1271,25 +1271,25 @@ IV.- Los interesados que acepten participar lo manifestarán por escrito y queda
 
 V.- Los plazos para la presentación de las proposiciones se fijarán para cada operación atendiendo al monto, características, especialidad, condiciones y complejidad de los trabajos.
 
-*REFORMADA SU DENOMINACION, P.O. 31 DE DICIEMBRE DE 1999*
-
 #### Capítulo VI · Actuaciones para las Obras con Aplicación del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad y Derechos por Cooperación
 
-*REFORMADO [ADICIONADO], P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADA SU DENOMINACION, P.O. 31 DE DICIEMBRE DE 1999*
 
 ###### Artículo 95.
 
-Para los efectos de la Aplicación del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad y Derechos por Cooperación previsto por la Ley de Hacienda para los Municipios del Estado, la autoridad municipal dispondrá que el proyecto, estudios y demás conceptos previstos en la Ley de Hacienda de los Municipios, se pongan a la vista de los sujetos de este impuesto o derecho, por el término de quince días hábiles, en las oficinas que al efecto se señalen. Dichas observaciones serán analizadas por la autoridad y en caso de considerarlas pertinentes, las mismas se incluirán en la Iniciativa del Decreto respectivo, que deberá presentarse al Congreso del Estado o se tomarán en cuenta para la determinación del derecho correspondiente.
-
 *REFORMADO [ADICIONADO], P.O. 31 DE DICIEMBRE DE 1999*
+
+Para los efectos de la Aplicación del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad y Derechos por Cooperación previsto por la Ley de Hacienda para los Municipios del Estado, la autoridad municipal dispondrá que el proyecto, estudios y demás conceptos previstos en la Ley de Hacienda de los Municipios, se pongan a la vista de los sujetos de este impuesto o derecho, por el término de quince días hábiles, en las oficinas que al efecto se señalen. Dichas observaciones serán analizadas por la autoridad y en caso de considerarlas pertinentes, las mismas se incluirán en la Iniciativa del Decreto respectivo, que deberá presentarse al Congreso del Estado o se tomarán en cuenta para la determinación del derecho correspondiente.
 
 ###### Artículo 96.
 
-Para efectos del artículo anterior, se publicará en el Periódico Oficial y al menos en dos de los diarios de los de mayor circulación, un aviso en el que se haga del conocimiento de los sujetos del impuesto o derecho, del plazo que se tiene para presentar las observaciones por escrito.
-
 *REFORMADO [ADICIONADO], P.O. 31 DE DICIEMBRE DE 1999*
 
+Para efectos del artículo anterior, se publicará en el Periódico Oficial y al menos en dos de los diarios de los de mayor circulación, un aviso en el que se haga del conocimiento de los sujetos del impuesto o derecho, del plazo que se tiene para presentar las observaciones por escrito.
+
 ###### Artículo 97.
+
+*REFORMADO [ADICIONADO], P.O. 31 DE DICIEMBRE DE 1999*
 
 Las funciones que les correspondan a los municipios relacionadas con la Aplicación de los Derechos por Cooperación y el Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad, podrán ser asumidas por el Estado, de acuerdo al convenio que al efecto se celebre con el municipio correspondiente.
 
@@ -1305,9 +1305,9 @@ Con el objeto de coadyuvar a la transparencia, economía, solvencia, calidad y c
 
 En cada municipio deberá crearse para los mismos fines un órgano similar al establecido en el párrafo anterior, conforme a lo dispuesto en el Artículo siguiente y a la Ley Orgánica de la Administración Pública Municipal.
 
-*REFORMADO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 99.
+
+*REFORMADO, P.O. 17 DE ABRIL DE 1998*
 
 Los Comités de Apoyo para la Adjudicación y Fallo de los Concursos de Obra Pública se integrarán con los representantes de las Dependencias y personas morales que se indican a continuación, cuidando que dichas personas no estén comprendidas en los supuestos previstos en el Artículo 44 de la presente Ley y cuenten con capacidad técnica, tanto para la aplicación de la Ley, como para la programación, presupuestación y ejecución de las obras:
 
@@ -1451,9 +1451,9 @@ Las verificaciones podrán hacerse a petición de la parte interesada o de ofici
 
 #### Capítulo Unico
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 111.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 Quienes infrinjan las disposiciones contenidas en esta Ley, serán sancionados por la dependencia o entidad contratante. Son actos constitutivos de infracción a esta Ley por los contratistas:
 
@@ -1491,9 +1491,9 @@ III. - Con multas de 200 a 500 veces el valor diario de la Unidad de Medida y Ac
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2020*
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
-
 ###### Artículo 113.
+
+*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 1998*
 
 La Contraloría podrá:
 

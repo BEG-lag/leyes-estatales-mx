@@ -371,9 +371,9 @@ La certificación de la licencia establecida en este capítulo, deberá de renov
 
 #### CAPÍTULO PRIMERO · De las Instalaciones
 
-*REFORMADO, P.O. 20 DE JUNIO DE 2022*
-
 ###### Articulo 21.
+
+*REFORMADO, P.O. 20 DE JUNIO DE 2022*
 
 Los inmuebles que sean destinados como establecimientos de las Instituciones Asistenciales para niñas, niños y adolescentes deberán contar con los servicios, infraestructura y equipamiento indispensables para proporcionar a los ingresados el bienestar, la comodidad, seguridad e higiene necesarias conforme a su edad o en su caso discapacidad, de conformidad con las Normas Oficiales Mexicanas emitidas en la materia.
 
@@ -387,9 +387,9 @@ Las instalaciones de los establecimientos de las Instituciones Asistenciales ten
 
 En tal sentido, obligatoriamente deberán contar con las áreas y especificaciones que establezcan las Normas Oficiales Mexicanas emitidas en la materia.
 
-*REFORMADO, P.O. 20 DE JUNIO DE 2022*
-
 ###### Artículo 23.
+
+*REFORMADO, P.O. 20 DE JUNIO DE 2022*
 
 Las Instituciones Asistenciales y de Beneficencia Privada deberán someterse a las inspecciones que lleve a cabo la Coordinación Estatal de Protección Civil, contar con los dispositivos y equipamientos de seguridad correspondientes y cumplir con las observaciones que al efecto se emitan de conformidad con la Ley y Normas Oficiales en la materia.
 
@@ -491,9 +491,9 @@ Las niñas, niños y adolescentes ingresados a las Instituciones Asistenciales d
 
 Los directores, responsables o encargados de las Instituciones Asistenciales deberán realizar los trámites de inscripción y regularización de sus estudios en los planteles educativos que les asignen. La Procuraduría, en coordinación con las áreas correspondientes del Instituto de Educación del Estado se encargará de verificar el cumplimiento a esta disposición.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2020*
-
 ###### Artículo 39.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2020*
 
 Cuando algún niño, niña o adolescente deba recibir educación especial, ya sea por alguna discapacidad y/o aptitudes sobresalientes, de acuerdo a sus condiciones, necesidades, intereses y potencialidades, los directores de las Instituciones Asistenciales, y la Procuraduría en coadyuvancia, deberán tomar las medidas necesarias para que el menor sea inscrito en una escuela que brinde la educación especial requerida.
 

@@ -161,9 +161,9 @@ Será donación el acto de dar algo de sí mismo a otra persona que lo requiera 
 
 El disponente primario podrá, en cualquier tiempo, revocar el consentimiento que haya otorgado para fines de disposición de sus órganos o de su propio cadáver, sin que exista responsabilidad de su parte.
 
-(REF. DEC. 219, P.O. 61, SUPL. 1, 23 NOV. 2013)
-
 ###### ARTÍCULO 9º.
+
+(REF. DEC. 219, P.O. 61, SUPL. 1, 23 NOV. 2013)
 
 Los órganos y tejidos que pueden ser objeto de donación, transfusión y trasplante, en su caso, son:
 
@@ -395,9 +395,9 @@ VIII. Los demás que tenga como fin la conservación o desintegración, en condi
 
 ARTÍCULO 30.- Para efectos de la presente Ley, el Ministerio Público autorizará a las universidades así como a las instituciones de salud, que requieran de la utilización de órganos y tejidos de cadáveres de seres humanos, para la investigación científica o docente.
 
-(ADIC. DEC. 219, P.O. 61, SUPL. 1, 23 NOV. 2013)
-
 ###### ARTÍCULO 30 BIS.
+
+(ADIC. DEC. 219, P.O. 61, SUPL. 1, 23 NOV. 2013)
 
 Para efectos de la presente Ley, el Ministerio Público autorizará a las universidades así como a las instituciones de salud, que requieran de la utilización de órganos y tejidos de cadáveres de seres humanos, para la investigación científica o docente.
 

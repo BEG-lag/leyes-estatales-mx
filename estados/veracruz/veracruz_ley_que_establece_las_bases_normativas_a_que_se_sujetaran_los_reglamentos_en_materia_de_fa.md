@@ -25,9 +25,9 @@ Esta Ley tiene por objeto establecer las bases para la elaboración de los Regla
 
 Corresponde a los Ayuntamientos del Estado, dentro del ámbito de su jurisdicción territorial, determinar y sancionar las faltas de policía.
 
-*DEROGADO, G.O. 05 DE AGOSTO DE 2005*
-
 ###### ARTICULO 3°.
+
+*DEROGADO, G.O. 05 DE AGOSTO DE 2005*
 
 Derogado.
 

@@ -1248,9 +1248,9 @@ II. Para trasladar mercancías o personas de los establecimientos.
 
 Queda prohibido exigir un pago por la prestación de este servicio de transporte.
 
-(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
-
 ###### Artículo 105 Bis.
+
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 Se considera Transporte de pasajeros privado especializado con chofer, al servicio que conecta a usuarios que demandan servicio de transporte con conductores privados que ofrecen dicho servicio mediante el uso de las aplicaciones o plataformas tecnológicas y/o informáticas. Este concepto incluye asimismo el servicio de entregas a domicilio y de transporte privado de mercaderías.
 
@@ -1366,13 +1366,13 @@ Deberán cumplir con la capacidad que determinen la Ley y el Reglamento y estar 
 
 Los servicios de plataformas tecnológicas o sistemas electrónicos que desarrolle el Estado para la mejora y modernización del servicio público de transporte en todas sus modalidades serán regulados de acuerdo a lo establecido en el Reglamento.
 
-(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
-
 #### Capítulo II Bis · Del Servicio de transporte de pasajeros privado especializado con chofer
 
 (ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 ###### Artículo 117 Bis.
+
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 Las personas morales que operen, administren y/o utilicen aplicaciones o plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles, por medio de los cuales los particulares pueden contratar el Servicio de Transporte de Pasajeros Privado, Especializado con Chofer, están obligados a registrarse ante la Secretaría, en los términos y plazos que ésta determine.
 
@@ -1380,9 +1380,9 @@ Toda empresa y/o sociedad que pretenda obtener su registro ante la Secretaría c
 
 Cualquier empresa que cuyo objeto social sea distinto al señalado en este artículo, no podrá obtener el registro.
 
-(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
-
 ###### Artículo 117 Ter.
+
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 Las personas morales que presten el Servicio de transporte de pasajeros privado especializado con chofer a través de plataformas tecnológicas tendrán las siguientes obligaciones:
 

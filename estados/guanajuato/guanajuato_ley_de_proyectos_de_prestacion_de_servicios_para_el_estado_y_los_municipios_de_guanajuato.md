@@ -165,9 +165,9 @@ V. Las demás previsiones para la adecuada planeación y operación de los proye
 
 Sujeción normativa del ejercicio del gasto público para los proyectos de prestación de servicios
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2016*
-
 ###### Artículo 10.
+
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2016*
 
 El ejercicio del gasto público para los proyectos de prestación de servicios se sujetará a las disposiciones específicas del presupuesto de egresos del Estado o de los municipios, según sea el caso, para el ejercicio fiscal correspondiente, así como a lo previsto en esta ley y sus reglamentos, la Ley para el Ejercicio y Control de los Recursos Públicos para el Estado y los Municipios de Guanajuato, la Ley Orgánica Municipal para el Estado de Guanajuato, la Ley de Deuda Pública para e (sic) Estado y los Municipios de Guanajuato, según sea el caso, y a las demás disposiciones legales y administrativas aplicables.
 
@@ -197,17 +197,17 @@ La Secretaría, de conformidad con la Ley General de Contabilidad Gubernamental,
 
 Obligación y alcances del Análisis de Comparación Público-Privado
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE OCTUBRE DE 2016*
-
 ###### Artículo 13.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE OCTUBRE DE 2016*
 
 Los sujetos de la ley deberán elaborar para cada proyecto de prestación de servicios que pretendan implementar, un Análisis de Comparación Público-Privado, de conformidad con los lineamientos que al efecto emita la Secretaría en el ámbito estatal o la Tesorería en el municipal, así como a lo establecido en el artículo 33 de la Ley de Deuda Pública para el Estado y los Municipios de Guanajuato.
 
 El Análisis de Comparación Público-Privado deberá demostrar si el proyecto de prestación de servicios generará o no beneficios netos iguales o mayores a los que se obtendrían a través de un proyecto financiado con recursos presupuestales o crediticios bajo esquemas de inversión pública tradicional y que atenderá las mismas necesidades que éstos.
 
-*ADICIONADO, P.O. 7 DE JUNIO DE 2013*
-
 ###### Artículo 13 Bis.
+
+*ADICIONADO, P.O. 7 DE JUNIO DE 2013*
 
 Dictamen
 
@@ -315,9 +315,9 @@ Una vez validado el desarrollo de un proyecto de prestación de servicios en el 
 
 Elementos mínimos de la solicitud al Congreso del Estado
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE OCTUBRE DE 2016*
-
 ###### Artículo 22.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 28 DE OCTUBRE DE 2016*
 
 La iniciativa de decreto contendrá, además de los requisitos señalados en el artículo 33 de la Ley de Deuda Pública para el Estado y los Municipios de Guanajuato, como mínimo los siguientes:
 
@@ -855,9 +855,9 @@ Los sujetos de la ley serán responsables de la administración y control de los
 
 Autoridad facultada para sancionar y monto de la multa
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
 ###### Artículo 64.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
 
 Los licitadores o inversionistas proveedores que violen cualquier disposición de esta ley serán sancionados por el Órgano de Control Interno con multa equivalente a una cantidad entre mil y cinco mil veces la Unidad de Medida y Actualización diaria elevada al mes, en la fecha de la infracción.
 

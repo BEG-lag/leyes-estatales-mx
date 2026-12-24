@@ -359,15 +359,15 @@ XIX. Las demás que señale esta Ley, su Reglamento y otras disposiciones legale
 
 #### CAPÍTULO IV · La Secretaría de Cultura
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 18.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría será la autoridad competente en materia de investigación, rescate, protección, estímulo y difusión del patrimonio cultural del Estado.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 19.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Serán atribuciones de la Secretaría, además de las expresamente asignadas en su Ley Orgánica del Poder Ejecutivo y el Reglamento Interior, las siguientes:
 
@@ -477,13 +477,13 @@ XI. Gestionar becas para destinarlas a educandos en materia cultural que cumplan
 
 XII. Fomentar el uso de plataformas digitales y tecnologías de la información y comunicación para el registro, conservación, difusión y enseñanza del patrimonio cultural del Estado, en colaboración con la Secretaría de Cultura y el Consejo Estatal de Gobierno Digital, conforme al marco jurídico aplicable.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 #### CAPÍTULO VI · De la Secretaría de Ordenamiento Territorial y Obras Públicas del Estado
 
 *Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 ###### ARTÍCULO 21.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría de Ordenamiento Territorial y Obras Públicas del Estado, establecerá las medidas necesarias para preservar el valor cultural de los bienes y zonas señaladas en la presente ley.
 
@@ -755,9 +755,9 @@ Para que un bien sea inscrito en el registro como Patrimonio Cultural, el Consej
 
 Un bien es susceptible de ser declarado como patrimonio cultural del Estado, cuando reúna los requisitos establecidos en esta Ley.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 34.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Cualquier persona interesada podrá promover ante el Gobernador del Estado, el Consejo Consultivo Estatal, la Secretaría de Cultura o los Consejos Consultivos Municipales de los Ayuntamientos, la declaratoria para que un bien sea considerado como patrimonio cultural.
 
@@ -801,9 +801,9 @@ VII. La justificación y fundamento legal de la propuesta; y
 
 VIII. La definición y listado de sus partes integrantes, pertenencias y accesorios.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 39.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Una vez publicada la declaratoria en el Periódico Oficial, y la Secretaría de Cultura la turnará al Registro Único del Patrimonio Cultural del Estado de Tabasco, para que el bien descrito sea inscrito e incluido en el catálogo respectivo; debiéndose notificar personalmente al interesado, para los efectos legales correspondientes.
 
@@ -847,9 +847,9 @@ El centro de información a que se refiere el artículo anterior, se coordinará
 
 El Registro podrá expedir las constancias que acrediten a los bienes declarados como patrimonio cultural, en el que se reflejarán los actos jurídicos e intervenciones de obra que sobre los mismos se realicen; su forma y contenido se establecerá en el reglamento.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 47.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría de Cultura entregará de manera protocolaria al propietario, poseedor o representante legal del bien declarado Patrimonio Cultural, en un plazo no mayor a treinta días naturales inmediatos a la publicación de la declaratoria en el Periódico Oficial del Estado, el Titulo Oficial junto con la información referente a:
 
@@ -1007,9 +1007,9 @@ Las diversas manifestaciones de épocas en la edificación de un bien o zona del
 
 #### CAPÍTULO IV · De la conservación y mejoramiento del patrimonio cultural
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 72.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 El Ayuntamiento no expedirá licencia de cambio de uso de suelo, construcción, remodelación, ampliación o demolición en las zonas o bienes declarados del Patrimonio Cultural, sin antes cerciorarse de que se cuenta con la validación del Instituto Nacional de Antropología e Historia y la Secretaría de Cultura, previo dictamen del Consejo Consultivo Estatal, el cual deberá emitirlo en un plazo no mayor de treinta días naturales. Una vez recibida la solicitud con los documentos requeridos conforme a lo establecido por la normatividad aplicable y la presente ley, se emitirá la resolución correspondiente.
 
@@ -1023,27 +1023,27 @@ II. Se pretenda invadir, desviar o ampliar la vía pública, construyendo vanos,
 
 III. Se afecten símbolos urbanos.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 74.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 El Ayuntamiento, en coordinación con la Secretaría de Cultura y previo dictamen del Consejo Consultivo Estatal, ordenará la suspensión y, en su caso la demolición de las obras descritas en el artículo anterior, cuando éstas no cuenten con la validación correspondiente.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 75.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría de Cultura, en coordinación con las autoridades federales competentes, supervisará las obras de rescate, protección y mejoramiento de un bien declarado monumento histórico, arqueológico o artístico en el estado.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 76.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Es obligación de los propietarios o legítimos poseedores de los bienes del patrimonio cultural, dar aviso oportuno a la Secretaría de Cultura o a la autoridad municipal competente, en caso de un riesgo inminente que presente la estructura del bien inmueble.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 77.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Será necesaria la validación de la Secretaría de Cultura y de la autoridad municipal competente, previo dictamen del Consejo Consultivo Estatal, para el establecimiento de talleres o industrias de cualquier índole en zonas típicas; la que sólo se concederá cuando se cumpla con las condiciones impuestas en la propia validación y dictamen técnico, para que los talleres o industrias que se pretendan establecer no estén fuera de la vocación de servicio respecto al entorno urbanístico.
 
@@ -1051,9 +1051,9 @@ La validación a que se refiere el párrafo anterior, está condicionada a las c
 
 El procedimiento a que se refiere el presente artículo no podrá exceder de un plazo no mayor de cuarenta y cinco días naturales.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 78.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Cuando un taller o industria, se establezca sin la autorización correspondiente en una zona declarada del Patrimonio Cultural o no cumpla con las condiciones que le hayan sido impuestas, el Ayuntamiento o la Secretaría de Cultura, sea el caso, podrán proceder a la clausura del mismo.
 
@@ -1065,15 +1065,15 @@ Los Notarios Públicos, en los actos, contratos o convenios sobre la propiedad o
 
 #### CAPÍTULO I · Disposiciones Generales
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 80.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 El Gobierno del Estado y los Ayuntamientos, a través de la Secretaría de Cultura, difundirán la importancia que tienen el conocimiento, comprensión, asimilación, conservación y puesta en valor del patrimonio cultural del estado, para la preservación de la identidad local en la que se fundamenta el desarrollo cultural de sus habitantes.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 81.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría de Cultura, es el órgano facultado para establecer y ejecutar los programas de puesta en valor del patrimonio cultural del Estado y promover la creación de diversas opciones de financiamiento público y privado para su consecución.
 
@@ -1105,9 +1105,9 @@ Los convenios de salida de los bienes del patrimonio cultural del estado deberá
 
 #### CAPÍTULO II · De las reproducciones del patrimonio
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 85.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Se podrán realizar las reproducciones del patrimonio cultural y de aquellos bienes que por su naturaleza requieran un cuidado especial siempre y cuando cuenten con la autorización de la Secretaría de Cultura.
 
@@ -1215,9 +1215,9 @@ VIII. Se deberá dar preferencia a los nombres, fechas, lugares y hechos represe
 
 #### CAPÍTULO III · Del procedimiento para determinar la nomenclatura de los bienes del estado
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 97.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 La Secretaría de Ordenamiento Territorial y Obras Públicas del Estado de Tabasco, deberá publicar en su portal de internet, la relación de obras que constituirán bienes del Estado, con una anticipación de por lo menos un mes al inicio de su construcción, así como una convocatoria para solicitar propuestas de nomenclatura.
 
@@ -1225,21 +1225,21 @@ La Secretaría de Ordenamiento Territorial y Obras Públicas del Estado de Tabas
 
 La SOTOP recibirá por escrito o vía electrónica, las propuestas de ciudadanos o representantes de los sectores social y privado para la nomenclatura de los bienes del estado, mismas que deberán motivarse de acuerdo al tipo, ubicación, representatividad y uso del bien.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 99.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 Transcurridos cuarenta y cinco días naturales, la SOTOP previa consulta al SIGET, remitirá las propuestas a la Secretaría de Cultura, para que éste a su vez las remita al Consejo Consultivo Estatal a efecto de que elabore una terna para la nomenclatura.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 100.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 El Consejo Consultivo Estatal tomando en consideración lo dispuesto por el artículo 96 de esta ley, una vez elaborada la terna, en un plazo no mayor de 30 días naturales, en sesión determinará su resolución motivada, e informará a la SOTOP para que ingrese la nomenclatura al SIGET, así como a Coordinación General de Comunicación Social y Vocería para su publicación.
 
-*Reformado P.O. 8671 de fecha 11-Oct-2025*
-
 ###### ARTÍCULO 101.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 El Consejo Consultivo Estatal publicará sus resoluciones en el portal de internet de la Secretaría de Cultura.
 

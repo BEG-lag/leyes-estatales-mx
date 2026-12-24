@@ -31,9 +31,9 @@ El Poder Legislativo se deposita en una asamblea denominada Congreso del Estado 
 
 En la integración y funcionamiento del Congreso del Estado deberán observarse los principios de paridad, igualdad sustantiva y perspectiva de género.
 
-*REFORMADO; G.O. 31 DE JULIO DE 2017*
-
 ###### Artículo 3.
+
+*REFORMADO; G.O. 31 DE JULIO DE 2017*
 
 El Congreso se integrará, conforme a las bases que establece la Constitución Local, por cincuenta diputados electos en su totalidad cada tres años.
 
@@ -51,9 +51,9 @@ El año legislativo se computará del primero de septiembre al treinta y uno de 
 
 El Congreso del Estado no podrá abrir sus sesiones ni ejercer su función sin la concurrencia de más de la mitad del número total de Diputados; pero los presentes deberán reunirse el día señalado por esta ley y compeler a los ausentes a que concurran dentro de los ocho días siguientes, con la advertencia de que si no lo hicieren se entenderá, por ese solo hecho, excepto causa justificada, que no aceptan el cargo, llamándose desde luego a los suplentes, los que deberán presentarse en un plazo igual; y si tampoco lo hicieren, se declarará vacante el cargo y se convocará a nuevas elecciones, si se trata de Diputados electos por mayoría relativa. Si fuesen Diputados electos por el principio de representación proporcional, se llamará al siguiente en el orden que corresponda, según las listas presentadas por los partidos políticos.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 5.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
 
 El Congreso del Estado se reunirá a partir del primer día de septiembre de cada año para celebrar un Primer Periodo de Sesiones Ordinarias, que concluirá el día quince de diciembre siguiente, pero que podrá prorrogarse hasta quince días más el año de renovación de la gubernatura del Estado, y a partir del día primero de abril de cada año, para celebrar un Segundo Periodo de Sesiones Ordinarias, que terminará el día último del mes de junio siguiente.
 
@@ -85,23 +85,23 @@ c) Se deroga.
 
 II. Se deroga.
 
-*REFORMADO, G.O. 6 DE FEBRERO DE 2017*
-
 ###### Artículo 7.
+
+*REFORMADO, G.O. 6 DE FEBRERO DE 2017*
 
 Al inicio de cada período de sesiones ordinarias, el Presidente del Congreso del Estado declarará en voz alta: “El Congreso del Estado de Veracruz de Ignacio de la Llave abre hoy (fecha) el Primer (o Segundo) Período de Sesiones Ordinarias del (Primer, Segundo o Tercer) Año de ejercicio de la (número ordinal) Legislatura”.
 
-*ADICIONADO, G.O. 21 DE JUNIO DE 2011*
-
 ###### Artículo 7 Bis.
+
+*ADICIONADO, G.O. 21 DE JUNIO DE 2011*
 
 En el Congreso del Estado, al inicio y conclusión de cada período de sesiones ordinarias, se entonará el Himno Nacional en términos del artículo 42 de la Ley Sobre el Escudo, la Bandera y el Himno nacionales.
 
 Lo establecido en el párrafo anterior se aplicará sólo al inicio de las sesiones extraordinarias o solemnes.
 
-*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 8.
+
+*REFORMADO, G.O. 5 DE NOVIEMBRE DE 2026*
 
 A la apertura del Primer Periodo de Sesiones Ordinarias del Congreso podrán asistir la Gobernadora o el Gobernador del Estado y quien presida el Tribunal Superior de Justicia, conforme a lo dispuesto por esta ley y demás normatividad interior del Congreso.
 
@@ -127,9 +127,9 @@ Ninguna autoridad podrá ejecutar mandatos judiciales o administrativos sobre lo
 
 #### CAPÍTULO II · DE LA INSTALACIÓN DEL CONGRESO
 
-*REFORMADO, RPIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 12.
+
+*REFORMADO, RPIMER PÁRRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
 
 El Congreso del Estado, en el año de su renovación, celebrará la Sesión de Instalación que tendrá lugar, en su recinto oficial, a las once horas del primero de septiembre de ese año. Al efecto, las personas que ocupen la Presidencia, la Vicepresidencia y la Secretaría de la Mesa Directiva de la Diputación Permanente de la Legislatura que concluye sus funciones, previa comprobación del quórum, presidirán la sesión, para el solo efecto de declarar formalmente instalada la nueva Legislatura y, además, proveer lo necesario para que las y los Diputados electos elijan de entre sí, en escrutinio secreto y por mayoría de votos emitidos en cédulas, a las personas integrantes de la Mesa Directiva.
 
@@ -155,9 +155,9 @@ V. Publicar avisos en la Gaceta Oficial del Estado y en los medios impresos de m
 
 VI. Remitir a la Mesa Directiva de la Diputación Permanente la relación de los Diputados electos a la nueva Legislatura y un informe sobre el cumplimiento de las formalidades previstas en las fracciones anteriores.
 
-*REFORMADO, PRIMERO PARRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 14.
+
+*REFORMADO, PRIMERO PARRAFO; G.O. 5 DE NOVIEMBRE DE 2026*
 
 El día en que se instale una nueva Legislatura, las personas integrantes de la Mesa Directiva de la Diputación Permanente ocuparán su lugar en el presídium y recibirán de quien ocupe la Secretaría General del Congreso el informe sobre la documentación relativa a las y los Diputados electos, las credenciales de identificación y acceso de los mismos y la lista completa de las y los legisladores que integrarán el Congreso.
 
@@ -211,9 +211,9 @@ Los Diputados que se presenten o sean llamados al ejercicio del cargo, con poste
 
 #### CAPÍTULO III · DEL ESTATUTO DE LOS DIPUTADOS
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 17.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
 
 Los diputados, tendrán los derechos y obligaciones siguientes:
 
@@ -571,9 +571,9 @@ LVIII. Recibir los listados de postulaciones de los Poderes del Estado y remitir
 
 LIX. Las demás que le confieran la Constitución Federal, la Constitución Local, las leyes del Estado y las que sean necesarias para hacer efectivas sus atribuciones.
 
-*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2011*
-
 ###### Artículo 18 bis.
+
+*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2011*
 
 Conforme a lo establecido en los artículos 49, fracción XXI, de la Constitución Política del Estado y 18, fracción XLII, de esta Ley, el Congreso podrá solicitar al Gobernador, mediante preguntas por escrito, que amplíe la información relativa al estado que guarda la administración pública.
 
@@ -585,9 +585,9 @@ Las respuestas del Gobernador del Estado se turnarán a los Grupos Legislativos 
 
 Las preguntas por escrito que, en su caso, formule el Congreso y las respuestas que les recaigan, se publicarán en la Gaceta Legislativa y en la página electrónica del Poder Legislativo.
 
-*ADICIONADAO, G.O. 28 DE AGOSTO DE 2026*
-
 ###### Artículo 18 Ter.
+
+*ADICIONADAO, G.O. 28 DE AGOSTO DE 2026*
 
 Para el ejercicio de las atribuciones previstas en las fracciones LV a LVIII del artículo 18 de esta Ley, se observarán las reglas siguientes:
 
@@ -613,9 +613,9 @@ El Congreso del Estado, previa comprobación del quórum, elegirá a la Mesa Dir
 
 Para la elección de la Mesa Directiva, con excepción de la del primer año de ejercicio, los grupos legislativos postularán fórmulas de candidatos para su integración. Los coordinadores de los grupos legislativos no podrán formar parte de la Mesa Directiva del Congreso.
 
-*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 20.
+
+*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
 
 Los integrantes de la Mesa Directiva en sus ausencias, serán suplidos de la siguiente forma:
 
@@ -663,17 +663,17 @@ IX. Designar las Comisiones de Cortesía; y
 
 X. Las demás que expresamente señalen la Constitución del Estado, esta ley, la normatividad interior del Congreso y las leyes del Estado.
 
-*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 23.
+
+*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
 
 La Mesa Directiva se reunirá por lo menos una vez a la semana y tomará sus decisiones por la mayoría de sus integrantes y a sus reuniones asistirá el Secretario General del Congreso, con voz pero sin voto, quien preparará los documentos necesarios para dichas reuniones, levantará el acta correspondiente y llevará el registro de los acuerdos que se adopten.
 
 ##### SECCION TERCERA · DE SU PRESIDENTE
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 24.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
 
 El presidente de la Mesa Directiva, fungirá como Presidente del Congreso del Estado y tendrá las atribuciones siguientes:
 
@@ -757,9 +757,9 @@ VII. Las demás que expresamente señalen la Constitución del Estado, esta ley,
 
 #### CAPÍTULO III · DE LOS GRUPOS LEGISLATIVOS
 
-*REFORMADO, PRIMER PÁRRAFO; 30 DE ENERO DE 2008*
-
 ###### Artículo 27.
+
+*REFORMADO, PRIMER PÁRRAFO; 30 DE ENERO DE 2008*
 
 El Grupo legislativo es la asociación de Diputados que se constituye para funcionar durante una Legislatura., con el propósito de garantizar la libre expresión de las corrientes políticas representadas en el Congreso; así como participar en la toma de decisiones, coadyuvar en los trabajos legislativos y contribuir a la disciplina interna del Congreso, en los términos que señala la Ley.
 
@@ -795,9 +795,9 @@ A los Diputados que no formen, no se inscriban o dejen de pertenecer a un Grupo 
 
 ##### SECCIÓN PRIMERA · DE SU NATURALEZA E INTEGRACIÓN
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 31.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
 
 La Junta de Coordinación Política es el órgano de Gobierno del Congreso del Estado, encargado de vigilar el óptimo ejercicio de las funciones legislativas, políticas y administrativas. La Junta funcionará de manera colegiada y se integrará con los Coordinadores de los Grupos Legislativos y, en caso de no poder constituirse en Grupo Legislativo, el partido respectivo acreditará ante la Junta a un diputado con voz pero sin voto.
 
@@ -845,9 +845,9 @@ V. Asignar, en los términos de esta ley, los recursos humanos, materiales y fin
 
 VI. Las demás que señalen esta ley y demás normatividad interior.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 27 DE AGOSTO DE 2004*
-
 ###### Artículo 34.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 27 DE AGOSTO DE 2004*
 
 La Junta deberá instalarse, a más tardar, en la segunda Sesión Ordinaria que celebre el Congreso al inicio de la Legislatura. Sesionará por lo menos una vez a la semana durante los Períodos de Sesiones y con la periodicidad que acuerden durante los recesos. La Junta adoptará sus decisiones por mayoría, mediante el sistema de voto ponderado, en el cual los respectivos Coordinadores representarán tantos votos como integrantes tenga su Grupo Legislativo.
 
@@ -925,9 +925,9 @@ Es obligación de las Comisiones permanentes y especiales, publicar la lista de 
 
 Las obligaciones establecidas en los dos párrafos anteriores, deberán ser publicadas en el Portal Oficial del Congreso del Estado dentro de las cuarenta y ocho horas siguientes a la celebración de las sesiones.
 
-*REFORMADO, G.O. 2 DE DICIEMBRE DE 2020*
-
 ###### Artículo 39.
+
+*REFORMADO, G.O. 2 DE DICIEMBRE DE 2020*
 
 Serán permanentes las Comisiones siguientes:
 
@@ -1023,9 +1023,9 @@ XXXIX. Turismo; y
 
 XL. Vigilancia.
 
-*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 40.
+
+*REFORMADO, G.O. 16 DE NOVIEMBRE DE 2017*
 
 Los titulares de Dependencias y Entidades de la Administración Pública comparecerán ante las Comisiones Permanentes que correspondan, a fin de ampliar o precisar lo conducente respecto del informe anual que por escrito presente el Ejecutivo del Estado al Congreso.
 
@@ -1039,9 +1039,9 @@ En los supuestos previstos en los párrafos anteriores, los servidores públicos
 
 #### CAPÍTULO VII · DE LA DIPUTACIÓN PERMANENTE
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 41.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE FEBRERO DE 2001*
 
 La víspera del día en que concluyan los periodos de sesiones ordinarias, el Congreso del Estado, mediante votación secreta y por mayoría de los diputados presentes, elegirá una Diputación Permanente, compuesta por el cuarenta por ciento del total de los integrantes del Congreso, de los cuales la mitad actuará como propietarios y los demás como sustitutos; de entre ellos se elegirá una directiva compuesta por un presidente, un vicepresidente y un secretario.
 
@@ -1103,9 +1103,9 @@ XIII. Convocar al Congreso a las sesiones extraordinarias a que haya lugar, para
 
 XIV. Las demás que le confiera expresamente la Constitución Política del Estado.
 
-*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
-
 ###### Artículo 43.
+
+*REFORMADO, G.O. 2 DE FEBRERO DE 2001*
 
 Los integrantes de la Mesa Directiva de la Diputación Permanente conducirán los trabajos de ésta y ejercerán, en lo conducente, las atribuciones que le otorga la presente Ley a la Directiva del Pleno.
 
@@ -1117,15 +1117,15 @@ Cerrado el período ordinario de sesiones del Congreso, se declarará instalada 
 
 La Diputación Permanente sesionará al menos cada quince días; y las veces que estime conveniente previa convocatoria de su Presidente.
 
-*REFORMADO, G. O. 5 DE NOVIEMBRE DE 2026*
-
 ###### Artículo 46.
+
+*REFORMADO, G. O. 5 DE NOVIEMBRE DE 2026*
 
 La Diputación Permanente, por medio de su presidencia, preparará un informe de los asuntos que hubiere despachado en su gestión y de los que estén pendientes de resolución, con el cual dará cuenta el primer día de sesiones ordinarias, a efecto de que el Congreso proceda a su desahogo. En el segundo receso del último año de ejercicio de una Legislatura, el informe se presentará por escrito después de la última sesión de la Diputación Permanente, a efecto de que la persona titular de la Secretaría General dé cuenta con él a la nueva Legislatura, que conocerá del mismo en su primera sesión ordinaria, para los efectos legales procedentes.
 
-*REFORMADO, G.O 23 DE NOVIEMBRE DE 2010*
-
 ###### Artículo 46 Bis.
+
+*REFORMADO, G.O 23 DE NOVIEMBRE DE 2010*
 
 Las ausencias del presidente de la Diputación Permanente serán suplidas por el vicepresidente, pero si faltare por más de un mes, el vicepresidente ejercerá las atribuciones de aquél, en tanto el Pleno elige a quien concluirá el período respectivo.
 
@@ -1171,9 +1171,9 @@ VII. A la Universidad Veracruzana, en todo lo relacionado a su autonomía, organ
 
 VIII. A los ciudadanos del Estado en su número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, mediante iniciativa ciudad, en los términos que señale la ley.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE OCTUBRE DE 2004*
-
 ###### Artículo 49.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 25 DE OCTUBRE DE 2004*
 
 Las iniciativas de ley o decreto se sujetaran a los trámites siguientes:
 
@@ -1191,9 +1191,9 @@ Aprobada la ley o decreto, se turnará al Titular del Poder Ejecutivo para su pr
 
 En el caso de urgencia u obviedad, calificado por el voto de las dos terceras partes de los Diputados presentes, o cuando esté por terminar algún período de sesiones, el Congreso podrá dispensar los trámites reglamentarios.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
-
 ###### Artículo 50.
+
+*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
 Se considerará aprobado por el Ejecutivo la Ley o Decreto no devuelto con observaciones totales o parciales al Congreso dentro de diez días hábiles de su recepción.
 
@@ -1259,9 +1259,9 @@ V. No haber sido, durante el año anterior al día de la designación, miembro d
 
 VI. No haber sido condenado por delito intencional que haya ameritado pena privativa de libertad.
 
-*REFORMADO, PRIMER PÁRRAFO; G.O 2 DE FEBRERO DE 2001*
-
 ###### Artículo 57.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O 2 DE FEBRERO DE 2001*
 
 El secretario general del Congreso tiene las atribuciones siguientes:
 
@@ -1387,17 +1387,17 @@ VII. Derogada.
 
 VIII. Las demás que expresamente le confieran esta ley, la normatividad interior del Congreso y demás leyes del Estado.
 
-*ADICIONADO, G.O. 8 DE JULIO DE 2014*
-
 ###### Artículo 60 Bis.
+
+*ADICIONADO, G.O. 8 DE JULIO DE 2014*
 
 Para inducir una óptima administración de los recursos materiales y de los servicios que se requieran, así como para reducir el impacto ambiental de las actividades que llevan a cabo en el Congreso del Estado, la Secretaría de Servicios Administrativos y Financieros elaborará y difundirá un manual de manejo ambiental. Éste incorporará lineamientos que promuevan el ahorro de energía, el uso eficiente del agua, el consumo responsable y la gestión integral de los residuos.
 
 ##### SECCIÓN TERCERA · DE LA SECRETARÍA DE FISCALIZACIÓN
 
-*REFORMADO, G.O. 28 DE FEBRERO DE 2003*
-
 ###### Artículo 61.
+
+*REFORMADO, G.O. 28 DE FEBRERO DE 2003*
 
 La Secretaría de Fiscalización, cuyo titular deberá contar con título de Licenciado en Derecho o de Contador Público, tendrá a su cargo las funciones siguientes:
 
@@ -1435,15 +1435,15 @@ X. Establecer un banco de información del ámbito municipal, que sirva de base 
 
 XI. Las demás que expresamente le señalen el Congreso o la Diputación Permanente, en su caso, así como las leyes y reglamentos aplicables.
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ### TÍTULO QUINTO · DE PARLAMENTO ABIERTO, TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 #### CAPÍTULO ÚNICO
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ###### Artículo 62.
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 Toda la información del Congreso es pública y sólo podrá ser reservada temporalmente en los términos que fijan las disposiciones en la materia.
 
@@ -1455,39 +1455,39 @@ El Congreso contemplará la inclusión de principios, políticas y mecanismos de
 
 La Comisión Permanente de Transparencia, Acceso a la Información y Parlamento Abierto, vigilará el cumplimiento de los mecanismos para implementar el Parlamento Abierto.
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ###### Artículo 63.
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 La conducción de las actividades y políticas en materia del derecho de acceso a la información pública, protección de datos personales, archivo, transparencia y apertura gubernamental del Congreso, estará a cargo del Comité de Transparencia del Congreso del Estado. La Comisión Permanente de Transparencia, Acceso a la Información y Parlamento Abierto coadyuvará con el Comité de Transparencia en el correcto desempeño de sus funciones.
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ###### Artículo 64.
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 Toda la publicación de información parlamentaria se hará siguiendo los principios de datos abiertos y de cobertura de información pública, utilizando formatos que sean legibles por máquinas, reutilizables y publicables.
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ###### Artículo 65.
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 Para el correcto monitoreo y evaluación del trabajo realizado por cada legislador, se instituye la figura de Perfil Legislativo. En el Portal Oficial del Congreso del Estado se podrá acceder al Perfil Legislativo de cada uno de los legisladores, mismo que de manera ágil pondrá a disposición de la ciudadanía el listado de iniciativas, documentos y puntos de acuerdo presentados por cada legislador ante el pleno o la diputación permanente, el estado que guarda el trámite legislativo para cada documento; el registro de asistencia, tanto a las sesiones ordinarias del pleno, de la diputación permanente y de los períodos extraordinarios, como de la asistencia a las sesiones de las Comisiones, Comités y otros Órganos Administrativos y de Gobierno de los cuales forme parte.
 
-*ADICIONADO, G.O. 22 DE MARZO DE 2017*
-
 ###### Artículo 66.
+
+*ADICIONADO, G.O. 22 DE MARZO DE 2017*
 
 Para garantizar la participación directa de los ciudadanos en el proceso legislativo, a partir de la interacción con el Congreso del Estado sobre temas de su interés, se crea el Proyecto Ciudadano. Esta herramienta digital, en el portal oficial del Congreso del Estado, será la plataforma a partir de la cual el ciudadano podrá proponer, a comisiones o a legisladores en particular, a través de encuestas, foros de consulta y un buzón de sugerencias, de manera periódica, temas sobre los cuales legislar.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
-
 ### TÍTULO SEXTO
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
 
 #### CAPÍTULO ÚNICO · DE LA CONTRALORÍA INTERNA
 
-*REFORMADO, G.O. 18 DE SEPTIEMBRE DE 2026*
-
 ###### Artículo 67.
+
+*REFORMADO, G.O. 18 DE SEPTIEMBRE DE 2026*
 
 La Contraloría Interna es el órgano administrativo con autonomía técnica y de gestión, dotado de los recursos suficientes y necesarios que deberán estar etiquetados dentro del presupuesto del Congreso del Estado, para el cumplimiento de sus funciones de prevención, detección, combate y sanción de la corrupción, dependiente de la Junta de Coordinación Política.
 
@@ -1547,9 +1547,9 @@ d) Subcontraloría de Garantía de Acceso a la Información Pública y Protecci�
 
 Las Subcontralorías estarán bajo la responsabilidad de la persona Titular de la Contraloría Interna y contarán con el personal que resulte necesario para el desarrollo de sus funciones; los servidores públicos de las mismas serán designados y removidos libremente por la persona titular de la Contraloría Interna, con base en los requerimientos del servicio y en los criterios que la persona titular determine, dentro del margen de la unidad presupuestal anual solicitada y asignada. El reglamento respectivo establecerá las atribuciones que correspondan a cada Subcontraloría
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 68.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
 
 Para ocupar el cargo de contralor interno del Poder Legislativo se requiere:
 
@@ -1565,9 +1565,9 @@ IV. No haber sido miembro de la dirigencia de algún partido político ni candid
 
 La persona titular de la Contraloría Interna durará en el cargo cinco años y podrá ser reelegida por un periodo, ejercerá sus funciones con autonomía técnica y de gestión.
 
-*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
-
 ###### Artículo 69.
+
+*ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2017*
 
 Con el voto de las dos terceras partes de sus miembros presentes, la remoción del titular de la Contraloría Interna del Poder Legislativo, procederá en los siguientes casos:
 

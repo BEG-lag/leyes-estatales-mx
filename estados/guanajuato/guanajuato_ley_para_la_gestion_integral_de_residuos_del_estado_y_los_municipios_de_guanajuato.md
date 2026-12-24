@@ -19,9 +19,9 @@ congress_last_reform: '2025-06-26'
 
 #### CAPÍTULO ÚNICO · DEL OBJETO DE LA LEY
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 1.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 La presente Ley es de orden público e interés general y tiene por objeto propiciar el desarrollo sustentable por medio de la regulación de la generación, valorización y gestión integral de los residuos sólidos urbanos y de manejo especial, así como la prevención de la contaminación y la remediación de sitios contaminados con residuos.
 
@@ -213,9 +213,9 @@ XVI. Diseñar el establecimiento y aplicación de los instrumentos económicos, 
 
 XVII. Las demás que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 8.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría tendrá las siguientes facultades:
 
@@ -423,9 +423,9 @@ XI. Los demás que establezca el reglamento de esta Ley y otros ordenamientos ju
 
 Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 14.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría formulará, instrumentará y revisará el Programa para la Prevención y Gestión Integral de los Residuos de Manejo Especial.
 
@@ -491,9 +491,9 @@ II. Que se trate de residuos de alto volumen de generación, producidos por un n
 
 III. Que se trate de residuos que representen un riesgo a la población, al ambiente o a los recursos naturales.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 20.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Los grandes generadores de residuos sólidos urbanos y de manejo especial, deberán integrar una propuesta para sustentar el desarrollo de cada uno de los planes de manejo, que se entregará a la Secretaría para su validación y en la cual se asentará, entre otros, lo siguiente:
 
@@ -515,9 +515,9 @@ VII. La indicación de que parte de la información proporcionada a la Secretar�
 
 VIII. Los indicadores para evaluar el desempeño del plan de manejo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría podrá convocar conjuntamente con los ayuntamientos de manera gradual, a los productores, importadores, distribuidores y comercializadores de productos de consumo que al desecharse se conviertan en residuos sólidos urbanos y de manejo especial, susceptibles de ser objeto de planes de manejo de conformidad con las disposiciones de la Ley General, las normas oficiales mexicanas y esta Ley a fin de:
 
@@ -545,9 +545,9 @@ El Ejecutivo del Estado y los ayuntamientos deberán publicar en el Periódico O
 
 #### CAPÍTULO IV · DE LA INFORMACIÓN SOBRE RESIDUOS
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 24.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La información obtenida por la Secretaría, la Procuraduría y las autoridades municipales en el ejercicio de sus funciones, será pública en los términos de la Ley de Transparencia y Acceso a la Información Pública para el Estado de Guanajuato.
 
@@ -559,15 +559,15 @@ El Ejecutivo del Estado, en coordinación con las autoridades competentes, evalu
 
 En aquellos casos en que sea técnica y económicamente factible, se promoverá la creación de cadenas productivas y se brindarán incentivos para el establecimiento de los planes de manejo.
 
-*REFORMADA, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 26.
+
+*REFORMADA, P.O. 26 DE JUNIO DE 2025*
 
 La Secretaría y los ayuntamientos en el ámbito de sus respectivas competencias, promoverán la aplicación de incentivos para alentar la inversión del sector privado en el desarrollo tecnológico, adquisición de equipos y en la construcción de infraestructura para facilitar la reducción de la generación, la reutilización, el reciclaje, el tratamiento y el co-procesamiento para la valorización de los residuos sólidos urbanos y de manejo especial, así como de los residuos peligrosos domiciliarios y los generados por los microgeneradores.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 26 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Se consideran prioritarias, para efectos del otorgamiento de estímulos fiscales que se establezcan conforme a la Ley de Ingresos para el Estado de Guanajuato del ejercicio fiscal correspondiente, o en su caso, en las leyes de ingresos de los Municipios del ejercicio fiscal correspondiente a las actividades relacionadas con:
 
@@ -643,9 +643,9 @@ III. La eficiencia administrativa, a través del consumo racional y sustentable 
 
 Asimismo, promoverán que en sus procesos de adquisiciones de bienes para la prestación de sus servicios y cumplimiento de sus funciones, se opte por la utilización y el consumo de productos compuestos total o parcialmente de materiales valorizables.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría prestará su apoyo a los poderes del Estado, a los ayuntamientos, así como a los organismos autónomos en la formulación de los sistemas de manejo ambiental.
 
@@ -687,9 +687,9 @@ Los residuos sólidos urbanos podrán clasificarse en orgánicos e inorgánicos 
 
 La clasificación de residuos sólidos urbanos y de manejo especial sujetos a planes de manejo, se llevará a cabo de conformidad con los criterios que se establezcan en las normas oficiales mexicanas que al efecto se expidan.
 
-*ADICIONADA, P.O. 26 D EJUNIO DE 2025*
-
 ###### Artículo 34 Bis.
+
+*ADICIONADA, P.O. 26 D EJUNIO DE 2025*
 
 La Secretaría en coordinación con la Procuraduría y los Municipios, coadyuvaran en informes sobre los aspectos relevantes sobre los inventarios de generación de residuos peligrosos, residuos sólidos urbanos y residuos de manejo especial, de acuerdo con sus atribuciones respectivas, para lo cual se deben basar en los datos que les sean proporcionados por los generadores y las empresas de servicios de manejo de residuos.
 
@@ -751,9 +751,9 @@ V. Llevar a cabo el manejo integral de sus residuos, de conformidad con las disp
 
 VI. Presentar a la Secretaría un informe anual de los volúmenes de generación y formas de manejo de los residuos de manejo especial generados en grandes volúmenes.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 37 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Los pequeños generadores de residuos peligrosos están obligados a:
 
@@ -817,9 +817,9 @@ La etapa de limpia o barrido se excluye del manejo integral de residuos de manej
 
 Tratándose de los residuos sólidos urbanos, las etapas de limpia o barrido, recolección, traslado o trasportación, tratamiento y disposición final estarán a cargo de los municipios por ser un servicio público.
 
-*PÁRRAFO REFORMADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 41.
+
+*PÁRRAFO REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 Los pequeños y grandes generadores de residuos de manejo especial y los prestadores de servicios requerirán autorización de la Secretaría para llevar a cabo cualquiera de las etapas del manejo integral de residuos de manejo especial establecidas en las fracciones II, III, V, VII, VIII, IX, X, XI y XII del artículo anterior.
 
@@ -859,15 +859,15 @@ VI. Las demás que determinen el Reglamento de la presente Ley y las normas ofic
 
 El procedimiento para tramitar las autorizaciones privilegiará el uso de medios electrónicos y firma electrónica; para tal efecto, en el Reglamento se fijarán las disposiciones jurídicas correspondientes.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 43.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 Durante la vigencia de la autorización, los pequeños y grandes generadores de residuos de manejo especial y los prestadores de servicios de manejo integral de residuos deberán presentar reportes anuales acerca de los residuos generados o recibidos, según corresponda, y las formas de manejo a los que fueron sometidos dichos residuos en los términos que la autorización establezca.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 43 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Las autorizaciones para el manejo integral de residuos de manejo especial podrán ser transferidas, siempre y cuando:
 
@@ -955,41 +955,41 @@ III. Las mejores rutas de transporte, dependiendo de los lugares de salida y des
 
 Los sitios destinados al tratamiento y disposición final de residuos sólidos urbanos y de manejo especial además de cumplir con los requisitos señalados en el artículo 42 de esta Ley, deberán contar con la autorización de impacto ambiental en los términos que se establecen en la Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato y demás normatividad aplicable.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Bis.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 Tratándose de procesos de tratamiento por incineración y tratamiento térmico por termólisis, la solicitud de autorización especificará las medidas para dar cumplimiento a las normas oficiales mexicanas que se expidan de conformidad con los convenios internacionales de los que el Estado mexicano sea parte.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Ter.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 El co-procesamiento y la incineración de residuos se restringirán a las condiciones que se establezcan en el Reglamento y en las normas oficiales mexicanas correspondientes, en las cuales se estipularán los grados de eficiencia y eficacia que deberán alcanzar los procesos, y los parámetros ambientales que deberán cumplirse a fin de verificar la prevención o reducción de la liberación al ambiente de sustancias contaminantes, particularmente de aquellas que son tóxicas.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Quáter.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 Para el co-procesamiento de los residuos deberá seguirse la jerarquía de manejo de los residuos que determine la Secretaría, y considerar las mejores técnicas disponibles por razones de viabilidad técnica, económica o de protección ambiental.
 
 Los residuos que no sean susceptibles para ser reutilizados o reciclados, pero que en su caso sean aptos para el co-procesamiento en procesos de producción industrial, su manejo deberá ser acorde con el Reglamento de la presente Ley y las normas oficiales mexicanas aplicables.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Quinquies.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría diferenciará la operación de los procesos de incineración, termovalorización y co-procesamiento, cumpliendo con las normas oficiales mexicanas.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Sexies.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 La Secretaría y los Ayuntamientos, en el ámbito de sus respectivas competencias, deberán promover la reducción de la generación, valorización y gestión integral de los residuos sólidos urbanos y de manejo especial, a fin de proteger la salud y prevenir y controlar la contaminación ambiental producida por su manejo, de conformidad con lo establecido en esta Ley y la Ley General.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Septies.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 Para la prevención en la generación de residuos, es obligación de toda persona generadora de residuos sólidos urbanos y de manejo especial:
 
@@ -1007,9 +1007,9 @@ VI. Aplicar las diversas acciones en cuanto a la valorización de los residuos; 
 
 VII. Las demás que establezca la presente Ley y la normativa jurídica aplicable.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Octies.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 Los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial, deberán:
 
@@ -1025,9 +1025,9 @@ V. Al realizar campañas publicitarias, usar preferentemente materiales valoriza
 
 VI. Las demás que establezca la presente Ley y la normatividad aplicable.
 
-*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
-
 ###### Artículo 57 Nonies.
+
+*ADICIONADO, P.O. 25 DE JUNIO DE 2025*
 
 Quienes generen residuos sólidos urbanos o de manejo especial, así como los involucrados en su manejo, previo a la disposición final, deberán considerar alternativas de reutilización, reciclaje, tratamiento y co-procesamiento para su valorización.
 
@@ -1045,9 +1045,9 @@ Los productores e importadores cuyos productos generen residuos susceptibles de 
 
 Deberán privilegiar el uso de envases y embalajes que una vez utilizados sean susceptibles de valorización mediante procesos de reutilización y reciclaje.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 59.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 La Secretaría en coordinación con los ayuntamientos, de conformidad con el Programa Estatal de Residuos, instrumentarán programas para la utilización de materiales provenientes de los residuos a fin de promover mercados para su aprovechamiento, vinculando al sector privado, organizaciones sociales y otros agentes económicos.
 
@@ -1075,23 +1075,23 @@ La composta que no pueda ser aprovechada deberá ser enviada a los rellenos sani
 
 Toda persona que lleve a cabo procesos de tratamiento de residuos sólidos urbanos orgánicos para composta deberá cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas técnicas ambientales en la materia.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Bis.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Toda empresa agrícola, pecuaria, industrial o agroindustrial procesarán los residuos biodegradables generados en sus procesos productivos, utilizándolos como fuente energética, transformándolos en composta o utilizando técnicas equivalentes que no deterioren el ambiente, previa presentación del plan de manejo a la Secretaría.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Ter.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 La determinación de la conveniencia de someter a tratamiento térmico residuos sólidos urbanos o de manejo especial, deberá sustentarse en el diagnóstico básico de los residuos que se generan en la entidad, y de la disponibilidad y factibilidad técnica y económica de alternativas para su valorización o tratamiento por otros medios.
 
 Los residuos señalados, sólo podrán ser sujetos a tratamientos térmicos autorizados por la Secretaría o los Ayuntamientos, según corresponda, y cuyo desempeño ambiental sea acorde a lo dispuesto en la Ley General, las normas oficiales mexicanas y demás disposiciones jurídicas aplicables.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Quáter.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 La Secretaría y los Ayuntamientos en el ámbito de sus competencias, deberán determinar el tipo de residuos factibles para someterlos a un co-procesamiento, con la finalidad de aprovechar los residuos como sustitutos de materias primas y combustibles no renovables.
 
@@ -1099,29 +1099,29 @@ Para tal efecto, deberán distinguir los residuos que, por sus características,
 
 Dependiendo del tipo de residuos se establecerán restricciones al co-procesamiento mediante combustión de aquellos susceptibles de ser valorizados mediante otros procesos, cuando éstos estén disponibles, sean ambientalmente eficaces, tecnológica y económicamente factibles. En tales casos, se promoverán acciones que tiendan a fortalecer la infraestructura de valorización de estos residuos por otros medios.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Quinquies.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 La disposición final de residuos sólidos urbanos o de manejo especial en rellenos sanitarios, es considerada como la última opción dentro de la jerarquía de manejo integral, una vez que se hayan agotado las posibilidades de valorizar los residuos.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Sexies.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Los responsables de los sitios e instalaciones para la disposición final de los residuos sólidos urbanos y de manejo especial, deberán cumplir con la normativa ambiental aplicable para la selección del sitio, diseño, construcción, operación, monitoreo, clausura, mantenimiento de post clausura y obras complementarias.
 
 Deberán implementar infraestructura para el aprovechamiento del biogás generado en los rellenos sanitarios o sitios de disposición final, para la producción de energía eléctrica o, al menos, asegurarse del manejo debido del biogás producto de la descomposición anaerobia; así como contar con seguros o garantías financieras vigentes y suficientes en todo momento, que amparen daños ambientales, hasta que en los sitios se logre la eliminación de riesgos.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
-
 ###### Artículo 63 Septies.
+
+*ADICIONADO, P.O. 26 DE JUNIO DE 2025*
 
 Las áreas ocupadas por las celdas de confinamiento de los residuos, al igual que el resto de las instalaciones de los rellenos sanitarios, clausuradas debidamente de conformidad con la normatividad aplicable, podrán ser aprovechadas para cualquier tipo de proyecto compatible con los usos de suelo autorizados en la zona, siempre y cuando se garantice la eliminación de riesgos.
 
-*REFORMADO EN SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2025*
-
 ### TÍTULO SEXTO · PREVENCIÓN, CONTROL Y REMEDIACIÓN DEL SUELO
+
+*REFORMADO EN SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2025*
 
 #### CAPÍTULO I · DE LA PREVENCIÓN Y CONTROL DE SITIOS
 
@@ -1141,13 +1141,13 @@ I. Evitar el confinamiento de residuos líquidos o semilíquidos, sin que hayan 
 
 II. Evitar el confinamiento de residuos mezclados que sean incompatibles y que puedan provocar afectaciones al medio ambiente.
 
-*REFORMADO EN SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2025*
-
 #### CAPÍTULO II · DE LA REMEDIACIÓN DE SITIOS CONTAMINADOS
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2025*
+*REFORMADO EN SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2025*
 
 ###### Artículo 67.
+
+*REFORMADO, P.O. 26 DE JUNIO DE 2025*
 
 Quienes resulten responsables de la contaminación del sitio como resultado de la generación, manejo o liberación, descarga, infiltración o incorporación de materiales o residuos peligrosos al ambiente, así como de daños a la salud, independientemente de las sanciones penales o administrativos que procedan, estarán obligados a:
 
@@ -1155,9 +1155,9 @@ I. Llevar a cabo las acciones necesarias para remediar las condiciones del sitio
 
 II. En caso de que la remediación no fuera factible, está obligado a reparar el daño causado a terceros o al ambiente y, en su caso a la compensación correspondiente, de conformidad a lo previsto por la Ley Federal de Responsabilidad Ambiental.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 68.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 La Secretaría establecerá los lineamientos generales para la remediación de los sitios contaminados.
 
@@ -1223,9 +1223,9 @@ Se establece la responsabilidad solidaria, independiente de toda falta, de los g
 
 La exención de responsabilidad sólo se producirá acreditando que, a pesar de haberse adoptado todas las medidas destinadas a evitarlos y sin mediar culpa concurrente del generador u operador de instalaciones, los daños y perjuicios se produjeron por culpa exclusiva de la víctima o de un tercero por quien no se deba responder.
 
-*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 78.
+
+*REFORMADO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Todo servidor público está obligado a denunciar ante la Secretaría o la Procuraduría cualquier alteración al ambiente de que tenga conocimiento en razón de su cargo. Los funcionarios públicos que deban velar por el cumplimiento de lo establecido en la normatividad ambiental incurrirán en responsabilidad solidaria en caso de omisión o incumplimiento de deberes, sin perjuicio de las responsabilidades que correspondan. Además, serán proporcionalmente responsables por los daños causados al ambiente en el tanto que les sean imputables.
 
@@ -1235,9 +1235,9 @@ La prescripción de las responsabilidades establecidas en este capítulo es de c
 
 #### CAPÍTULO VI · DEL RECURSO DE REVISIÓN
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
-
 ###### Artículo 80.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2018*
 
 Las resoluciones definitivas dictadas en los procedimientos administrativos con motivo de la aplicación de esta ley, sus reglamentos y disposiciones que de ella emanen, podrán ser impugnadas por los afectados mediante el recurso de revisión, dentro de los quince días hábiles siguientes a la fecha de su notificación, directamente ante la autoridad que emitió la resolución impugnada o acudir ante el Tribunal de Justicia Administrativa.
 

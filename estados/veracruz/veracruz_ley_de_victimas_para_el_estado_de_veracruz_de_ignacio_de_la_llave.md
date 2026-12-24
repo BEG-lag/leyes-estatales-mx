@@ -279,9 +279,9 @@ XXXVII. Los demás señalados por las Constituciones Federal y Local, Tratados I
 
 #### CAPÍTULO II · DE LOS DERECHOS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
-*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 8.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE NOVIEMBRE DE 2018*
 
 Las víctimas recibirán ayuda provisional, oportuna y rápida, en un plazo no mayor a 24 horas, de los Recursos de Ayuda de la Comisión Ejecutiva Estatal, de acuerdo a las necesidades inmediatas que tengan relación directa con el hecho victimizante para atender y garantizar la satisfacción de sus necesidades de alimentación, aseo personal, manejo de abastecimientos, atención médica y psicológica de emergencia, transporte de emergencia y alojamiento transitorio en condiciones dignas y seguras, a partir del momento de la comisión del delito o de la violación de los derechos o en el momento en el que las autoridades tengan conocimiento del delito o de la violación de derechos. Las medidas de ayuda provisional se brindarán garantizando siempre un enfoque transversal de género y diferencial, y durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de necesidad inmediata.
 
@@ -847,9 +847,9 @@ Lo anterior sin perjuicio de las responsabilidades civiles, penales y administra
 
 En los casos de víctimas de delitos se estará a lo dispuesto en los montos máximos previstos en la Ley.
 
-*ADICIONADO G.O. 29 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 64 Bis.
+
+*ADICIONADO G.O. 29 DE NOVIEMBRE DE 2018*
 
 Los hijos e hijas menores de edad de las víctimas de feminicidio y/o mujeres en situación de desaparición tendrán prioridad en las medidas de reparación integral, de conformidad con lo previsto en el Artículo 4º de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, el principio del Interés Superior de la Niñez y los demás previstos en la Ley de los Derechos de Niñas, Niños y Adolescentes para el Estado.
 

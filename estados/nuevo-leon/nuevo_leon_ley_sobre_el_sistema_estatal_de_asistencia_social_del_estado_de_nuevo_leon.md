@@ -84,9 +84,9 @@ XIV.- Las niñas, niños y adolescentes, que dependen económicamente de quien s
 
 XV.- Madres adolescentes o en estado de embarazo.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2015*
-
 ###### Artículo 5o.
+
+*REFORMADO, P.O. 16 DE MARZO DE 2015*
 
 Los servicios de salud en materia de asistencia social comprenderán las medidas necesarias de prevención para evitar el aumento de los sujetos receptores de dichos servicios, así como de atención conforme a los apoyos que gestione el Organismo para las personas con padecimientos crónicos u oncológicos en los términos del artículo 13 de esta Ley.
 
@@ -114,9 +114,9 @@ II.- Definir criterios de distribución de universos de usuarios, de regionaliza
 
 III.- Establecer y llevar a cabo conjuntamente programas interinstitucionales que aseguren la atención integral de los individuos y de los grupos sociales vulnerables.
 
-*REFORMADO, P.O. 01 DE ABRIL DE 2020*
-
 ###### Artículo 9 Bis.
+
+*REFORMADO, P.O. 01 DE ABRIL DE 2020*
 
 Además de los anteriores, el Sistema Estatal de Asistencia Social, tendrá las siguientes atribuciones respecto a las personas en situación de indigencia:
 
@@ -368,9 +368,9 @@ VI. Las demás necesarias para el ejercicio de las anteriores.
 
 El Patronato celebrará dos sesiones ordinarias al año y las extraordinarias que se requieran de conformidad con el reglamento respectivo.
 
-*REFORMADA, P.O. 14 DE NOVIEMBRE DE 2018*
-
 ###### Artículo 19o.
+
+*REFORMADA, P.O. 14 DE NOVIEMBRE DE 2018*
 
 La Junta de Gobierno, estará integrada por el Gobernador del Estado quien la presidirá, así como por los titulares de la Secretaría Estatal de Salud, Secretaría General de Gobierno, Secretaría de Finanzas y Tesorería General del Estado, Secretaría de Educación, Secretaría del Trabajo, Fiscalía General de Justicia del Estado, Delegado del Instituto Mexicano del Seguro Social y Delegado del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. Los miembros de la Junta podrán ser suplidos por los representantes que al efecto ellos mismos designen y que sean aprobados por quien preside la Junta.
 
@@ -456,9 +456,9 @@ IV.Asistir a las sesiones del Patronato y de la Junta de Gobierno, y
 
 V. Las demás necesarias para el ejercicio de las anteriores.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
-
 ###### Artículo 27.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2010*
 
 Las facultades del comisario se señalan sin perjuicio de aquellas que por Ley le corresponde a la Contraloría y Transparencia Gubernamental del Estado.
 

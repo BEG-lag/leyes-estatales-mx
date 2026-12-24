@@ -99,9 +99,9 @@ XXIX. Transversalidad. Es el proceso mediante el cual se instrumentan las polít
 
 XXX. Vía pública: Los espacios terrestres de uso común, destinados al tránsito de peatones y vehículos de fuerza motriz, propulsión humana o tracción animal.
 
-*REFORMADO EN SU TOTALIDAD P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 4.
+
+*REFORMADO EN SU TOTALIDAD P.O. NO. 7483 24-MAYO-2014*
 
 La aplicación y cumplimiento de esta Ley se realizará por los sujetos obligados, invariablemente, conforme a los siguientes principios:
 
@@ -131,9 +131,9 @@ XII. La accesibilidad; y
 
 XIII. Los demás que resulten aplicables.
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 5.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 Son acciones prioritarias para el bienestar y el desarrollo de las personas con discapacidad, las siguientes:
 
@@ -159,9 +159,9 @@ VIII. Instrumentar acciones que conlleven a la obtención de recursos para su de
 
 IX. Impulsar programas para fortalecer la atención integral de las personas cuya discapacidad no les permita valerse por sí mismas ni integrarse a las actividades productivas en ninguna etapa de su vida.
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 6.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 La familia tiene una labor esencial para el logro de las acciones y objetivos establecidos en esta Ley. El Estado, de acuerdo a su capacidad presupuestal y de recursos humanos, ofrecerá apoyos económicos a las personas cuya discapacidad no les permita valerse por sí mismas; y a sus familias capacitación integral en los aspectos educativo, deportivo, de salud y de incorporación laboral, para atender la presencia de alguna discapacidad en uno o varios miembros de la familia.
 
@@ -207,9 +207,9 @@ XI. Negar la inscripción a instituciones o asociaciones públicas o privadas po
 
 XII. Las demás que afecten los derechos de las personas con discapacidad.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 10.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 Será causa de responsabilidad administrativa, los actos u omisiones de carácter discriminatorio en que incurran los servidores públicos estatales y municipales, por lo que serán sancionados en términos de la Ley General de Responsabilidades Administrativas.
 
@@ -405,11 +405,11 @@ IX. Promover que en los diferentes sectores se destinen áreas adecuadas a las n
 
 X. Las demás que resulten de la aplicación de la presente Ley, y los ordenamientos legales aplicables en la materia.
 
+###### ARTÍCULO 25.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 25.
 
 La Secretaría de Educación en coordinación con la Secretaría de Bienestar, Sustentabilidad y Cambio Climático, fomentará diversas actividades que permitan un desarrollo integral a las personas con algún tipo de discapacidad ante la familia, escuela, trabajo, así como en la recreación.
 
@@ -445,9 +445,9 @@ XII. Las demás que le encomiende el Ejecutivo del Estado.
 
 #### CAPÍTULO III · DEL DIF
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 27.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 Corresponde al DIF, además de las que señala la Ley del Sistema Estatal de Asistencia Social, el ejercicio de las siguientes atribuciones:
 
@@ -529,11 +529,11 @@ Las bases y modalidades del ejercicio coordinado de las atribuciones del Ejecuti
 
 #### CAPÍTULO ÚNICO · DEL PROGRAMA ESTATAL PARA EL DESARROLLO E INCLUSIÓN DE LAS PERSONAS CON DISCAPACIDAD
 
+###### ARTÍCULO 32.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 32.
 
 El Programa para el Desarrollo e Inclusión de las Personas con Discapacidad, se conformará con los subprogramas que elaboren tanto la Secretaría de Bienestar, Sustentabilidad y Cambio Climático, en su calidad de Secretario Ejecutivo, la Secretaría de Salud y la Secretaría para el Desarrollo Económico y la Competitividad.
 
@@ -617,9 +617,9 @@ IX. Otros bienes y servicios análogos, de conformidad con la legislación aplic
 
 #### CAPÍTULO III · DE LA HABILITACIÓN Y REHABILITACIÓN MÉDICO-FUNCIONAL
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 41.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 La habilitación y rehabilitación médico-funcional a cargo de la Secretaría de Salud y del DIF, estará dirigida a dotar de acuerdo a su capacidad presupuestal, las condiciones precisas a las personas con discapacidad, la cual deberá comenzar con la detección y diagnóstico de la misma y continuar hasta conseguir el máximo beneficio de funcionalidad.
 
@@ -643,11 +643,11 @@ La orientación y tratamiento psicológico de las personas con discapacidad, ten
 
 #### CAPÍTULO I
 
+###### ARTÍCULO 46.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 46.
 
 El Ejecutivo del Estado a través de la Secretaría de Bienestar, Sustentabilidad y Cambio Climático organizará, intensificará y ampliará servicios y programas generales para los procesos de habilitación y rehabilitación socioeconómica y laboral o profesional, comprendiendo entre otros, los siguientes:
 
@@ -671,11 +671,11 @@ La formación para el trabajo procurará la adquisición de conocimientos, habil
 
 #### CAPÍTULO II · DE LOS EQUIPOS MULTIPROFESIONALES
 
+###### ARTÍCULO 49.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 49.
 
 Corresponde al Ejecutivo del Estado a través de las Secretarías de Bienestar, Sustentabilidad y Cambio Climático, y para el Desarrollo Económico y la Competitividad, impulsar y promover entre las instituciones públicas y privadas, así como entre la propia comunidad, la creación de unidades de habilitación y rehabilitación socioeconómica y laboral con equipos multiprofesionales, que actuando en un ámbito sectorial del Estado presten la atención a las personas con discapacidad para garantizar su inclusión al entorno socioeconómico. El personal que integre los equipos multiprofesionales, deberá contar con la formación profesional y la capacidad necesaria para cumplir con la función encomendada.
 
@@ -795,11 +795,11 @@ La finalidad primordial de la política de trabajo y capacitación de las person
 
 Los poderes del Estado y los ayuntamientos deberán contratar por lo menos el dos por ciento de personas con discapacidad del total de los trabajadores al servicio que realicen la misma labor profesional, técnica o manual que cualquier otro, atendiendo al principio de progresividad.
 
+###### ARTÍCULO 65.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 65.
 
 El Ejecutivo del Estado a través de la Secretaría para el Desarrollo Económico y la Competitividad establecerá entre otras, las siguientes medidas:
 
@@ -823,19 +823,19 @@ IX. Salvaguardar el ejercicio de los derechos laborales de las personas con disc
 
 X. Las demás que el Ejecutivo del Estado determine.
 
+###### ARTÍCULO 66.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 66.
 
 El Consejo, en coordinación con la Secretaría para el Desarrollo Económico y la Competitividad, coadyuvará al fomento y desarrollo de programas de trabajo y capacitación de las personas con discapacidad, mediante el establecimiento de sistemas que faciliten su inclusión laboral; éstos podrán consistir en el cumplimiento de la presente Ley para los ajustes razonables de los centros de trabajo, la eliminación de barreras arquitectónicas que dificulten su movilidad en centros de producción y la posibilidad de establecerse como trabajadores autónomos.
 
+###### ARTÍCULO 67.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 67.
 
 La Secretaría para el Desarrollo Económico y la Competitividad incluirá a las personas con discapacidad, que lo soliciten, en programas de promoción del trabajo.
 
@@ -865,11 +865,11 @@ Las empresas, industrias, comercios y establecimientos en general cuyo capital s
 
 #### CAPÍTULO I · DE LAS ACTIVIDADES DEPORTIVAS, CULTURALES, RECREATIVAS Y TURÍSTICAS
 
+###### ARTÍCULO 73.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 73.
 
 El Ejecutivo del Estado, a través del Instituto de la Juventud y el Deporte, y los ayuntamientos en el ámbito de sus competencias, formularán y desarrollarán políticas públicas, programas y acciones para la inclusión de las personas con discapacidad a la práctica deportiva, mediante facilidades administrativas y las ayudas técnicas, humanas y financieras necesarias, así como para acceder y disfrutar de la cultura, el esparcimiento, la recreación y el deporte.
 
@@ -877,9 +877,9 @@ Se otorgarán becas para deportistas con discapacidad, con el fin de apoyar su p
 
 Así mismo, se propiciará la creación de espacios para facilitar el desarrollo de los deportes, tomando en cuenta las diferentes discapacidades que existen.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 74.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 El Ejecutivo del Estado, a través de la Secretaría de Cultura, y los ayuntamientos en el ámbito de sus competencias, fomentarán y promoverán el desarrollo de las capacidades artísticas y culturales de las personas con discapacidad, así como la protección de sus derechos de propiedad de autor. Además procurarán la definición de políticas para:
 
@@ -895,11 +895,11 @@ V. Establecer condiciones de inclusión de las personas con discapacidad para lo
 
 VI. Las demás que dispongan otros ordenamientos.
 
+###### ARTÍCULO 75.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 75.
 
 La Secretaría para el Desarrollo Económico y la Competitividad y los ayuntamientos en el ámbito de sus competencias, promoverán el derecho de las personas con discapacidad para que se les brinde preferencia y accesibilidad para el fácil desplazamiento a los servicios turísticos, recreativos o de esparcimiento.
 
@@ -957,35 +957,35 @@ Los albergues establecidos por organizaciones de la sociedad civil o por familia
 
 Sin perjuicio de lo dispuesto en otros ordenamientos legales, las personas con discapacidad tienen derecho a la accesibilidad al transporte, comunicaciones y la vialidad.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 86.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Movilidad será la encargada de supervisar que se realicen los ajustes razonables al sistema de transporte público, de acuerdo al principio de progresividad, para el acceso y uso de las personas con discapacidad en los términos de la legislación aplicable.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 87.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Movilidad vigilará que el servicio de transporte público proporcione sin costo adicional alguno para las personas con discapacidad, el transporte de los equipos biomecánicos o de cualquier otra ayuda técnica directamente relacionada con la discapacidad, así como los perros de asistencia que los acompañen, ya que serán considerados como una unidad.
 
 Asimismo, deberán reservar asientos preferenciales cercanos y accesibles para que las personas con discapacidad puedan hacer uso del servicio.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 88.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Movilidad, será la encargada de promover que los medios de comunicación implementen el uso de tecnología y, en su caso, de intérpretes de la Lengua de Señas Mexicana, que permitan a la comunidad de sordos las facilidades de comunicación y el acceso al contenido de su programación.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 89.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Movilidad, promoverá e impulsará convenios con los concesionarios del transporte público a fin de que las personas con discapacidad, gocen de descuentos en las tarifas de los servicios de transporte público.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 90.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos y los ayuntamientos en el ámbito de sus respectivas competencias, dispondrán de las medidas necesarias a efecto de facilitar el estacionamiento de vehículos de los cuales tengan que descender o ascender personas con discapacidad, tanto en la vía pública como en lugares con acceso al público, inclusive podrán aplicarse en zonas de estacionamiento restringido, siempre y cuando no se afecte gravemente el libre tránsito de vehículos y peatones.
 
@@ -997,29 +997,27 @@ Las personas con discapacidad tendrán derecho exclusivo a ocupar los espacios d
 
 Los propietarios, responsables, encargados o administradores de los inmuebles donde se ubiquen los espacios a que se refiere el párrafo anterior, deberán solicitar el apoyo y/o permitir el acceso de las autoridades de la policía estatal de caminos o de tránsito municipal cuando alguien más lo solicite, a efectos de que puedan ejercer sus atribuciones, retirar los vehículos con grúa e infraccionar a los conductores de vehículos que sin tener ninguna discapacidad los obstruyan estacionado sus vehículos en dichos lugares. El incumplimiento de las disposiciones a que se refiere este párrafo será sancionado en términos del artículo 140 de esta Ley.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 92.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos, implementará programas especiales de circulación vehicular que faciliten el libre desplazamiento de las personas con discapacidad.
 
 #### CAPÍTULO II · DE LA VIALIDAD
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos, diseñará e instrumentará programas y campañas permanentes de educación vial, cortesía urbana y respeto hacia las personas con discapacidad en su tránsito por la vía pública y en lugares de acceso al público. Estos programas y campañas se difundirán ampliamente por los medios masivos de comunicación existentes en la Entidad.
 
-*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 La Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos y los ayuntamientos en el ámbito de sus respectivas 29 competencias, supervisarán que se mantengan en óptimas condiciones de funcionalidad los señalamientos viales y mobiliarios urbanos propios de la discapacidad.
 
 ### TÍTULO XII · DE LA OBRA PÚBLICA
-
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 #### CAPÍTULO I · DE LA SECRETARÍA DE ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS
 
@@ -1027,23 +1025,25 @@ La Secretaría de Seguridad y Protección Ciudadana a través de la Dirección G
 
 ###### ARTÍCULO 95.
 
-La Secretaría de Ordenamiento Territorial y Obras Públicas vigilará que se cumplan las especificaciones que señala el presente ordenamiento en materia de obra pública para el libre desplazamiento de las personas con discapacidad, así como instrumentar las normas para que las nuevas construcciones que realice el sector público, con fines de uso comunitario, ya sea de servicios administrativos, recreativos o de cualquier otra naturaleza, cuenten con accesibilidad en los términos de la presente Ley.
-
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
+
+La Secretaría de Ordenamiento Territorial y Obras Públicas vigilará que se cumplan las especificaciones que señala el presente ordenamiento en materia de obra pública para el libre desplazamiento de las personas con discapacidad, así como instrumentar las normas para que las nuevas construcciones que realice el sector público, con fines de uso comunitario, ya sea de servicios administrativos, recreativos o de cualquier otra naturaleza, cuenten con accesibilidad en los términos de la presente Ley.
 
 ###### ARTÍCULO 96.
 
-La Secretaría de Ordenamiento Territorial y Obras Públicas coadyuvará con las autoridades federales, estatales y municipales que así lo soliciten en el ámbito de su competencia, en las acciones que emprendan tendientes a la eliminación de todo tipo de obstáculos viales para el acceso o uso en los diversos espacios urbanos en la entidad, tales como los existentes en la vía pública.
-
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
+
+La Secretaría de Ordenamiento Territorial y Obras Públicas coadyuvará con las autoridades federales, estatales y municipales que así lo soliciten en el ámbito de su competencia, en las acciones que emprendan tendientes a la eliminación de todo tipo de obstáculos viales para el acceso o uso en los diversos espacios urbanos en la entidad, tales como los existentes en la vía pública.
 
 ###### ARTÍCULO 97.
 
-La Secretaría de Ordenamiento Territorial y Obras Públicas y los ayuntamientos en el ámbito de sus respectivas competencias, en todos los planos y proyectos arquitectónicos de edificios públicos y privados con acceso al público que se sometan a su aprobación, deberán observar que en ellos se establezca la infraestructura que permita la accesibilidad de las personas con discapacidad en interiores y exteriores.
-
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
+La Secretaría de Ordenamiento Territorial y Obras Públicas y los ayuntamientos en el ámbito de sus respectivas competencias, en todos los planos y proyectos arquitectónicos de edificios públicos y privados con acceso al público que se sometan a su aprobación, deberán observar que en ellos se establezca la infraestructura que permita la accesibilidad de las personas con discapacidad en interiores y exteriores.
+
 ###### ARTÍCULO 98.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 Para los efectos del artículo anterior, la Secretaría de Ordenamiento Territorial y Obras Públicas y los ayuntamientos en el ámbito de sus respectivas competencias, establecerán las normas urbanísticas y arquitectónicas básicas a que deben ajustarse los proyectos públicos y privados de:
 
@@ -1053,9 +1053,9 @@ II. Ampliaciones, reparaciones y modificaciones de edificios existentes.
 
 #### CAPÍTULO II · DE LOS OBSTÁCULOS VIALES EN GENERAL
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 99.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 La Secretaría de Ordenamiento Territorial y Obras Públicas y los ayuntamientos en el ámbito de sus respectivas competencias se abstendrán de autorizar la construcción de todas aquellas barreras arquitectónicas que impliquen un obstáculo vial, arriesgando o poniendo en peligro la integridad física de las personas con discapacidad, así como las que dificulten, entorpezcan o impidan su accesibilidad en lugares públicos, interiores o exteriores, o el uso de las instalaciones y servicios comunitarios.
 
@@ -1111,9 +1111,9 @@ VIII. Sanitarios, elevadores, teléfonos públicos y cualquiera otra estructura 
 
 #### CAPITULO III · DE LAS MEDIDAS, FACILIDADES URBANÍSTICAS Y ARQUITECTÓNICAS
 
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ###### ARTÍCULO 102.
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 La Secretaría de Ordenamiento Territorial y Obras Públicas y los ayuntamientos en el ámbito de sus respectivas competencias, procurarán la accesibilidad de las personas con discapacidad en las aceras, esquinas, intersecciones o cruces de calles que se encuentren construidas a distintos niveles, previendo las facilidades urbanísticas y arquitectónicas adecuadas para su fácil desplazamiento de manera independiente, con un máximo de seguridad.
 
@@ -1227,13 +1227,13 @@ Las instituciones públicas de vivienda del Estado, otorgarán facilidades a las
 
 Las instituciones públicas de vivienda del Estado, procurarán otorgar a las personas con discapacidad, que así lo requieran, las viviendas ubicadas en planta baja, cuando se trate de condominios de una o más plantas, como una acción positiva.
 
-*REFORMADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
-
 ### TÍTULO XIII · DEL ACCESO A LA SEGURIDAD JURÍDICA Y A LA VIDA DEMOCRÁTICA
 
 *REFORMADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
 
 #### CAPÍTULO I · DEL ACCESO A LA SEGURIDAD JURÍDICA
+
+*REFORMADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
 
 ###### ARTÍCULO 125.
 
@@ -1247,25 +1247,25 @@ Será responsabilidad de las autoridades competentes en materia de procuración 
 
 De igual manera, establecerán políticas públicas a efecto de informar, prevenir y denunciar los casos de explotación, trata, violencia o abuso de personas con discapacidad.
 
-*ADICIONADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
-
 #### CAPÍTULO II · DEL ACCESO A LA VIDA DEMOCRÁTICA
 
 *ADICIONADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
 
 ###### ARTÍCULO 126 BIS.
 
-Las personas con discapacidad tienen derecho a la participación en la vida pública y política del Estado, sin discriminación y en igualdad de condiciones.
-
 *ADICIONADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
+
+Las personas con discapacidad tienen derecho a la participación en la vida pública y política del Estado, sin discriminación y en igualdad de condiciones.
 
 ###### ARTÍCULO 126 TER.
 
-Las personas con discapacidad podrán participar libremente en la vida pública y política del Estado, de forma independiente o a través de los partidos o agrupaciones políticas a que se refiere la Ley Electoral y de Partidos Políticos del Estado de Tabasco, así como de las agrupaciones y asociaciones no gubernamentales relacionadas con la vida pública del Estado, o bien, mediante la incorporación o constitución de organizaciones de personas con discapacidad que las representen a nivel local o regional.
-
 *ADICIONADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
 
+Las personas con discapacidad podrán participar libremente en la vida pública y política del Estado, de forma independiente o a través de los partidos o agrupaciones políticas a que se refiere la Ley Electoral y de Partidos Políticos del Estado de Tabasco, así como de las agrupaciones y asociaciones no gubernamentales relacionadas con la vida pública del Estado, o bien, mediante la incorporación o constitución de organizaciones de personas con discapacidad que las representen a nivel local o regional.
+
 ###### ARTÍCULO 126 QUÁTER.
+
+*ADICIONADO P.O. EXTRAORDINARIO 167 FECHA 26-JUNIO-2020*
 
 El Instituto Electoral y de Participación Ciudadana de Tabasco, procurará que las personas con discapacidad puedan ejercer sus derechos políticos sin discriminación.
 
@@ -1349,10 +1349,6 @@ Son responsabilidades de las personas con discapacidad acompañadas de perros de
 
 Las personas con discapacidad acompañadas de perros de asistencia deberán llevar al perro con el arnés o chaleco, según sea el caso, debidamente puesto. El dueño de un perro de asistencia será civilmente responsable por los daños frente a terceros causados por el perro. Los daños incluyen aquellos ocurridos en bienes muebles e inmuebles.
 
-*REFORMADO P.O. 7943 20-OCT-2018*
-
-*REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
 ### TÍTULO XVI · DE LOS ESTÍMULOS
 
 *REFORMADO P.O. 7943 20-OCT-2018*
@@ -1360,6 +1356,10 @@ Las personas con discapacidad acompañadas de perros de asistencia deberán llev
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 #### CAPITULO ÚNICO
+
+*REFORMADO P.O. 7943 20-OCT-2018*
+
+*REFORMADO P.O. NO. 7483 24-MAYO-2014*
 
 ###### ARTÍCULO 135.
 
@@ -1373,33 +1373,33 @@ El Ejecutivo del Estado otorgará estímulos y reconocimientos a las personas co
 
 El Ejecutivo del Estado y los ayuntamientos en el ámbito de su competencia, otorgarán estímulos fiscales a las empresas, industrias, comercios y establecimientos en general cuyo capital sea privado, de acuerdo al número de empleados con discapacidad que contraten, atendiendo al principio de progresividad y en términos de la legislación aplicable.
 
-*DEROGADO P.O. 7943 20-OCT-2018*
-
-*ADICIONADO EN SU TOTALIDAD P.O. NO. 7483 24-MAYO-2014*
-
 #### CAPITULO II · SE DEROGA
 
 *DEROGADO P.O. 7943 20-OCT-2018*
 
+*ADICIONADO EN SU TOTALIDAD P.O. NO. 7483 24-MAYO-2014*
+
 ###### ARTÍCULO 137-A.
 
-Se deroga.
-
 *DEROGADO P.O. 7943 20-OCT-2018*
+
+Se deroga.
 
 ###### ARTÍCULO 137-B.
 
-Se deroga
-
 *DEROGADO P.O. 7943 20-OCT-2018*
+
+Se deroga
 
 ###### ARTÍCULO 137-C.
 
-Se deroga.
-
 *DEROGADO P.O. 7943 20-OCT-2018*
 
+Se deroga.
+
 ###### ARTÍCULO 137-D.
+
+*DEROGADO P.O. 7943 20-OCT-2018*
 
 Se deroga.
 
@@ -1503,11 +1503,11 @@ III. Transcurrido el término antes señalado, si el presunto infractor hubiese 
 
 IV. Concluido el período probatorio o vencido el término de la fracción I de este artículo, en el supuesto de que el presunto infractor no comparezca o no ofrezca pruebas, la autoridad emitirá resolución, en un término no mayor de diez días hábiles, contados a partir del siguiente al término de su comparecencia, determinando si ha lugar o no a la aplicación de la sanción.
 
+###### ARTÍCULO 150.
+
 *REFORMADO P.O. NO. 8026 “I” 7-AGOSTO-2019*
 
 *REFORMADO P.O. NO. 7483 24-MAYO-2014*
-
-###### ARTÍCULO 150.
 
 El cobro de las multas que imponga la Dirección de Obras y Servicios Municipales, corresponderá a la Dirección de Finanzas del respectivo ayuntamiento, y las que impongan las autoridades dependientes del Ejecutivo del Estado corresponderá a la Secretaría de Finanzas, quienes para ello harán uso del procedimiento económico coactivo, previsto en la legislación fiscal que resulte aplicable
 

@@ -18,9 +18,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO ÚNICO · Disposiciones Generales
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2016*
-
 ###### Artículo 1o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2016*
 
 La presente Ley establece las bases para la organización y el funcionamiento de la Administración Pública Estatal, Centralizada y Paraestatal. Estas administrarán sus recursos con base en los principios de legalidad, honestidad, eficacia, eficiencia, economía, racionalidad, austeridad, transparencia, control y rendición de cuentas.
 
@@ -76,9 +76,9 @@ El Gobernador del Estado esta facultado para resolver las dudas que surjan sobre
 
 Asimismo, tendrá atribuciones para, en el ejercicio de sus funciones, emitir decretos administrativos tendientes a crear las dependencias y organismos auxiliares que resulten indispensables para el buen despacho del Poder Ejecutivo del Estado.
 
-*REFORMADO, P.O. 25 DE MAYO DE 2022*
-
 ###### Artículo 8o.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2022*
 
 Para el ejercicio de sus funciones, el Gobernador del Estado contará con el apoyo directo, de una Coordinación General de Asesores y Políticas Públicas del Despacho del Ejecutivo, una Coordinación General Jurídica, la Oficina del Despacho del Ejecutivo, la Secretaría Particular, la Secretaría Particular del Despacho del Ejecutivo, así como las unidades administrativas que el mismo determine, de conformidad con el presupuesto de egresos y el Reglamento Interior del Despacho del Ejecutivo.
 
@@ -88,9 +88,9 @@ El Gobernador del Estado designará a la persona titular de la Oficina del Despa
 
 Las atribuciones de estas unidades se determinarán en los acuerdos administrativos que para el efecto emita el Gobernador del Estado.
 
-*ADICIONADO, P.O. 25 DE MAYO DE 2022*
-
 ###### Artículo 8o Bis.
+
+*ADICIONADO, P.O. 25 DE MAYO DE 2022*
 
 La persona titular de la Coordinación General Jurídica será enlace institucional con el Congreso del Estado y demás dependencias, entidades e instituciones, municipales y federales que determine la persona titular del Poder Ejecutivo Estatal.
 
@@ -110,17 +110,17 @@ Al Gobernador del Estado corresponderá el mando de las corporaciones de segurid
 
 #### CAPITULO I · De las dependencias
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ENERO DE 2021*
-
 ###### Artículo 12.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ENERO DE 2021*
 
 Las Secretarías del Despacho tendrán igual jerarquía y entre ellas no habrá preeminencia alguna
 
 Cuando deba decidirse sobre la competencia de alguna de las dependencias, el Gobernador del Estado decidirá a cuál de ellas le corresponde atenderlo.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2019*
-
 ###### Artículo 13.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 2019*
 
 Corresponde al Gobernador del Estado nombrar y remover libremente a los titulares de las dependencias y de las entidades; y previo acuerdo con él, los niveles siguientes de confianza podrán ser nombrados por dichos titulares, en ambos casos se garantizará el principio de paridad de género.
 
@@ -136,25 +136,25 @@ Los titulares de las dependencias ejercerán las funciones de su competencia en 
 
 Sin perjuicio de las atribuciones que éste u otros ordenamientos confieran a las dependencias, el Gobernador del Estado intervendrá directamente en los asuntos que juzgue necesario.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 16.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2019*
 
 La función de Consejero Jurídico, estará a cargo del titular de la Consejería Jurídica del Gobernador, de quien dependerá directamente. Será nombrado y removido libremente por éste.
 
 En el reglamento interior de la Consejería se determinarán las atribuciones de las unidades administrativas, así como la forma de cubrir las ausencias y delegar facultades.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ENERO DE 2021*
-
 ###### Artículo 16 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE ENERO DE 2021*
 
 Las dependencias y entidades de la Administración Pública del Estado, enviarán a la Consejería Jurídica del Gobernador, los proyectos de iniciativas de leyes o decretos que deban ser sometidos al Congreso del Estado, así como aquellos decretos, acuerdos, reglamentos, convenios y demás instrumentos normativos o administrativos que requieran la firma del titular del Poder Ejecutivo, conforme a los plazos y procedimientos establecidos en el reglamento interior de la Consejería.
 
 Las dependencias y entidades de la Administración Pública del Estado proporcionarán oportunamente a la Consejería Jurídica del Gobernador la información y apoyo que requiera para el cumplimiento de sus funciones.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Las dependencias y entidades de la Administración Pública del Estado formularán, respecto de los asuntos de su competencia, los anteproyectos de leyes, reglamentos, decretos, convenios, acuerdos y demás disposiciones legales, mismos que deberán ser revisados y en su caso, validados por su respectiva área jurídica y previo a su remisión al Ejecutivo, recabarán y anexarán también, el escrito que contenga la opinión, informe o validación de la Secretaría General de Gobierno, y en su caso, de la Secretaría de Administración y Finanzas, cuando se adviertan implicaciones de índole financiera o presupuestal, y de la Secretaría para la Honestidad y Buena Gobernanza cuando en el ámbito de su competencia deban ser analizados por esta dependencia.
 
@@ -182,9 +182,9 @@ Corresponde originariamente a los titulares de las dependencias y entidades el t
 
 Los acuerdos por los cuales se adscriban unidades administrativas o se deleguen facultades deberán publicarse en el Periódico Oficial Órgano del Gobierno del Estado.
 
-*REFORMADO, P.O. 13 DE JUNIO DE 2022*
-
 ###### Artículo 22.
+
+*REFORMADO, P.O. 13 DE JUNIO DE 2022*
 
 Los titulares de las dependencias y entidades deberán conducir sus actividades en forma programada y con base en las políticas, prioridades y restricciones que establezca el Gobierno del Estado, para el logro de los objetivos y metas del Plan de Gobierno.
 
@@ -194,9 +194,9 @@ Promoverán y verificarán que sus planes, programas y acciones, sean realizados
 
 Para la más eficaz atención y eficiente despacho de los asuntos de su competencia, los titulares de las dependencias podrán, previo acuerdo del Gobernador del Estado, crear o suprimir órganos administrativos desconcentrados que les estarán jerárquicamente subordinados, cuyas atribuciones serán determinadas en los acuerdos administrativos que conforme a la ley se emitan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2017*
-
 ###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE MAYO DE 2017*
 
 El Gobernador del Estado expedirá los reglamentos interiores, acuerdos, circulares, órdenes y otras disposiciones que tiendan a regular el funcionamiento de las dependencias. Los titulares de cada dependencia, expedirán los manuales de organización, de procedimientos y de servicios al público necesarios para su funcionamiento, los que deberán contener información sobre la estructura orgánica de la dependencia y las funciones de sus unidades administrativas, así como sobre los sistemas de comunicación y coordinación y los principales procedimientos administrativos que se establezcan.
 
@@ -282,9 +282,9 @@ XVI.- Nombrar, designar, remover, cesar, cambiar de adscripción, comisionar y o
 
 XVII.- Otorgar poderes generales o especiales, entre ellos los que requieran autorización o cláusula especial, a los servidores públicos de las unidades administrativas a su cargo, cuando la propia Dependencia tenga el carácter de parte en cualquier asunto o procedimiento administrativo o judicial.
 
-*REFORMADO, 20 DE SEPTIEMBRE DE 2017*
-
 ###### Artículo 31.
+
+*REFORMADO, 20 DE SEPTIEMBRE DE 2017*
 
 Para el estudio, planeación, análisis, programación, ejecución, control, evaluación y despacho de los asuntos que corresponden a la Administración Pública Centralizada, el Poder Ejecutivo estatal contará con las siguientes dependencias:
 
@@ -774,9 +774,9 @@ XCIII. Facilitar el intercambio de información patrimonial, fiscal y económica
 
 XCIV. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le delegue el Gobernador del Estado.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 34.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2019*
 
 A la Secretaría de Desarrollo Sustentable corresponden las siguientes atribuciones:
 
@@ -928,9 +928,9 @@ XV. Participar en el Consejo Estatal de Ordenamiento Territorial y Desarrollo Ur
 
 XVI. Las demás que le atribuyan las leyes, reglamentos, convenios, y las que le confiera el Gobernador del Estado en materia de desarrollo urbano y ordenamiento territorial.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 35.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2019*
 
 A la Secretaría de Infraestructura le corresponden las atribuciones siguientes:
 
@@ -1042,9 +1042,9 @@ XLIII. Recibir, conservar y en su caso hacer efectivas las garantías que las pe
 
 XLIV. Las demás que le atribuyan las leyes, reglamentos y convenios, y las que le confiera el Gobernador del Estado.
 
-*REFORMADO, P.O. 17 DE DICIEMBRE DE 2011*
-
 ###### Artículo 36.
+
+*REFORMADO, P.O. 17 DE DICIEMBRE DE 2011*
 
 A la Secretaría de Educación le corresponden las siguientes atribuciones:
 
@@ -1122,9 +1122,9 @@ XXXV. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le
 
 DEROGADO, P.O. 17 DE DICIEMBRE DE 2011
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 37.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
 
 A la Secretaría para la Honestidad y Buena Gobernanza le corresponden las siguientes atribuciones:
 
@@ -1322,9 +1322,9 @@ LIX. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le 
 
 La propuesta de nombramiento de titular de la Secretaría para la Honestidad y Buena Gobernanza que el Gobernador del Estado someta a ratificación del Congreso del Estado, deberá estar acompañado de la declaración de interés de la persona propuesta, en los términos previstos en la Ley de la materia.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2017*
-
 ###### Artículo 37 bis.
+
+*ADICIONADO, P.O. 13 DE MAYO DE 2017*
 
 Los titulares de los órganos internos de control de las dependencias y entidades de la Administración Pública Estatal y de sus áreas de auditoría, quejas y responsabilidades, serán responsables de mantener el control interno de la dependencia o entidad a la que se encuentren adscritos.
 
@@ -1346,9 +1346,9 @@ Los titulares de las unidades encargadas de la función de auditoría de la Secr
 
 Con base en dichos informes, así como de las recomendaciones y las bases y principios de coordinación que emita el Comité Coordinador del Sistema Local Anticorrupción, tanto las dependencias y entidades, así como la Secretaría para la Honestidad y Buena Gobernanza, implementarán las acciones pertinentes para mejora de la gestión.
 
-*REFORMADO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 38.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2019*
 
 A la Secretaría de Desarrollo Rural le corresponden las siguientes atribuciones:
 
@@ -1424,9 +1424,9 @@ XXIII. a la XLVIII. DEROGADAS, P.O. 29 DE MAYO DE 2019
 
 XLIX. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le confiera el Gobernador del Estado.
 
-*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 38 Bis.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 A la Secretaría del Trabajo y Justicia Laboral le corresponden las atribuciones siguientes:
 
@@ -1506,9 +1506,9 @@ XXIX. Gestionar y administrar fondos estatales y programas de financiamiento que
 
 XXX. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le confiera el Gobernador del Estado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2026*
-
 ###### Artículo 39.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 2026*
 
 A la Secretaría de Desarrollo Económico y Social le corresponden las siguientes atribuciones:
 
@@ -1698,9 +1698,9 @@ LXV. Elaborar, en el ámbito de su competencia, las Reglas de Operación de los 
 
 LXVI. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le confiera el Gobernador del Estado.
 
-*ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2005*
-
 ###### Artículo 39 Bis.
+
+*ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2005*
 
 A la Secretaría de Turismo le corresponden las siguientes atribuciones:
 
@@ -1876,9 +1876,9 @@ XIX. Las demás que le atribuyan las leyes, reglamentos, convenios y las que le 
 
 DEROGADO, P.O. 16 DE ENERO DE 2026
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 40 B.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MAYO DE 2019*
 
 A la Secretaría de Seguridad y Protección Ciudadana competen, además de las atribuciones que le señalan la Constitución Política del Estado Libre y Soberano de Nayarit, las siguientes:
 
@@ -1988,9 +1988,9 @@ XXXIX.- Planear y ejecutar acciones coordinadas para prevenir, investigar y pers
 
 XL.- Las demás que le atribuyan expresamente las leyes, reglamentos, convenios y las que le confiera el Gobernador.
 
-*REFORMADO,P.O. 29 DE MAYO DE 2019, FE DE ERRATAS, 28 DE JUNIO DE 2019. NOTA DE EDITOR: PARA EFECTOS DE SU APLICACIÓN VER ARTÍCULO DÉCIMO CUARTO TRANSITORIO*
-
 ###### Artículo 41.
+
+*REFORMADO,P.O. 29 DE MAYO DE 2019, FE DE ERRATAS, 28 DE JUNIO DE 2019. NOTA DE EDITOR: PARA EFECTOS DE SU APLICACIÓN VER ARTÍCULO DÉCIMO CUARTO TRANSITORIO*
 
 A la Secretaría de Movilidad competen, además de las atribuciones que le señala la Constitución Política del Estado Libre y Soberano de Nayarit, las siguientes:
 
@@ -2042,9 +2042,9 @@ DEROGADO, P.O. 24 DE DICIEMBRE DE 2012
 
 De las Entidades
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### Artículo 42.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Son entidades de la Administración Pública Paraestatal, los organismos públicos descentralizados, las empresas de participación estatal mayoritaria, los fondos y fideicomisos Públicos Paraestatales y los demás organismos de carácter público que funcionen en el estado, creados por ley o decreto del Congreso del Estado o por decreto administrativo del Gobernador del Estado, con personalidad jurídica y patrimonio propios, cualquiera que sea la estructura legal que adopten.
 
@@ -2058,9 +2058,9 @@ La intervención a que se refiere el artículo anterior, se realizará a través
 
 Corresponde a los coordinadores de sector, coordinar la programación y presupuestación, conocer la operación, evaluar los resultados y ser el presidente en los órganos de gobierno de los organismos agrupados en el sector a su cargo, conforme a la legislación vigente.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 45.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Las relaciones entre las dependencias y las entidades de la Administración Pública Estatal, para fines de congruencia global de la administración con el Sistema Estatal de Planeación y con los lineamientos generales en materia de gasto, financiamiento, desarrollo administrativo, evaluación y control, se llevarán a cabo en la forma y términos que dispongan las leyes y demás ordenamientos, por conducto del Instituto de Planeación del Estado de Nayarit y las Secretarías de Administración y Finanzas, para la Honestidad y Buena Gobernanza y de Desarrollo Sustentable, en el ámbito de sus respectivas competencias, sin perjuicio de las atribuciones que competan a las coordinadoras de sector o que se deleguen, por sus órganos de gobierno, en la Secretaría de Administración y Finanzas.
 
@@ -2148,31 +2148,31 @@ Las empresas de participación Estatal minoritarias, serán aquellas sociedades 
 
 Las empresas a que se refiere este artículo se regirán por las normas de derecho privado en cuanto a su organización y funcionamiento.
 
-*REFORMADA SU DENOMINACION, P.O. 15 DE DICIEMBRE DE 2007*
-
 #### CAPITULO IV · De los Fideicomisos Públicos Paraestatales.
+
+*REFORMADA SU DENOMINACION, P.O. 15 DE DICIEMBRE DE 2007*
 
 ###### Artículo 59.
 
 Los Fideicomisos Públicos Paraestatales son aquellos por medio de los cuales, el Poder Ejecutivo, a través de sus dependencias o entidades, en su carácter de fideicomitente, transmite la titularidad de bienes del dominio público o privado del Estado o afecta fondos públicos en una institución fiduciaria, para realizar un fin lícito de interés público, con el propósito de auxiliarse en el cumplimiento de sus atribuciones legales para impulsar las áreas prioritarias para el desarrollo de la entidad. En los Fideicomisos Públicos Paraestatales constituidos por el Gobierno del Estado, la Secretaría de Administración y Finanzas fungirá como fideicomitente único de la Administración Pública Centralizada.
 
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
-
 ###### Artículo 60.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 Los Fideicomisos Públicos Paraestatales contarán con una estructura orgánica análoga a la de un organismo descentralizado, que permita considerar a la mayoría de su personal como servidores públicos del estado y en cuyo órgano de gobierno participen servidores públicos de dos o más dependencias, correspondiendo al titular de la dependencia coordinadora del sector la designación del Director General.
 
+###### Artículo 61.
+
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-###### Artículo 61.
-
 No tendrán carácter de fideicomisos Públicos Paraestatales, aquellos que se constituyan con la aportación por una sola vez del Gobierno del Estado o que reciban donaciones del mismo y que éste no intervenga en las funciones del Comité Técnico, salvo en la vigilancia de la correcta aplicación de los recursos y el cumplimiento de los fines del fideicomiso a través de la Secretaría para la Honestidad y Buena Gobernanza; ni los Fideicomisos de Financiamiento a que se refiere la Ley de Deuda Pública del Estado de Nayarit. En este último caso, los fideicomisos que se constituyan podrán o no tener comité técnico y se regirán en su totalidad por las disposiciones establecidas en el contrato que les de origen y por las disposiciones mercantiles y/o civiles aplicables.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 62.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Los Fideicomisos Públicos Paraestatales serán dirigidos por comités técnicos, los cuales se integrarán con los titulares de las dependencias o entidades públicas que determine el titular de la dependencia coordinadora de sector, debiendo invariablemente formar parte de ellos un representante de la Secretaría de Administración y Finanzas y uno de la Secretaría para la Honestidad y Buena Gobernanza.
 
@@ -2196,15 +2196,15 @@ Estos organismos interinstitucionales podrán crearse por ley o por decreto o ac
 
 #### CAPITULO VI · Del desarrollo, control y evaluación.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
-
 ###### Artículo 67.
+
+*REFORMADO, P.O. 9 DE OCTUBRE DE 2023*
 
 Las entidades, para su desarrollo y operación, deberán sujetarse a la Ley de la Administración Pública Paraestatal, a la Ley de Planeación, a las demás leyes y reglamentos aplicables, al Plan Estratégico, de al menos a 25 años, al Plan Estatal de Desarrollo y a los programas sectoriales y regionales que deriven de los mismos, a las directrices que en materia de programación y evaluación fijen las dependencias competentes, a los lineamientos generales que en materia de gasto y financiamiento establezcan las Secretarías de Administración y Finanzas y para la Honestidad y Buena Gobernanza, así como a las políticas que defina el coordinador de sector.
 
-*REFORMADO PÁRRAFO PRIMERO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 68.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 8 DE DICIEMBRE DE 2021*
 
 En los organismos descentralizados, empresas de participación estatal mayoritaria, fideicomisos públicos y comisiones, consejos y demás organismos de carácter público, la Secretaría para la Honestidad y Buena Gobernanza, cuando así lo estime conveniente, podrá designar a un comisario o a un titular del Órgano Interno de Control permanente o temporal para la vigilancia, control y evaluación, de dichas entidades.
 
@@ -2224,9 +2224,9 @@ Su organización, integración y atribuciones se regirán por la legislación co
 
 #### CAPÍTULO ÚNICO · Coordinación para los Procesos de Finanzas y Administración
 
-*REFORMADO, P.O. 29 DE MAYO DE 2019*
-
 ###### Artículo 70.
+
+*REFORMADO, P.O. 29 DE MAYO DE 2019*
 
 Para mejorar permanentemente la Administración Pública y compatibilizar la inversión, el gasto público y su financiamiento, la Administración Pública Estatal contará con la Comisión Intersecretarial de Gasto y Financiamiento.
 
@@ -2242,9 +2242,9 @@ DEROGADO, P.O. 29 DE MAYO DE 2019
 
 DEROGADO, P.O. 29 DE MAYO DE 2019
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 ###### Artículo 73.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 La Comisión Intersecretarial de Gasto y Financiamiento es un organismo integrado por los titulares de la Secretaría de Administración y Finanzas, quien fungirá como su Presidente, la Secretaría para la Honestidad y Buena Gobernanza, quien fungirá como Secretario Técnico, la Secretaría de Desarrollo Sustentable, así como por los demás servidores públicos que determine el Gobernador del Estado.
 

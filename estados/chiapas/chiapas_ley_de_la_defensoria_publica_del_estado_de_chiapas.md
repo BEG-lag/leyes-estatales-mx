@@ -197,9 +197,9 @@ Además, en todos los asuntos de orden penal y de justicia para adolescentes, el
 
 #### Capítulo III · De la Dirección General
 
-*REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
-
 ###### Artículo 17.
+
+*REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
 
 El Instituto estará a cargo de un Director que será nombrado por el Presidente del Tribunal Constitucional; durará en su encargo cuatro años, pudiendo ser ratificado por una sola ocasión y tendrá su sede en la capital del Estado.
 
@@ -469,9 +469,9 @@ XXVI. Derogada.
 
 XXVII. Derogada.
 
-(SE ADICIONA MEDIANTE P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).
-
 ###### Artículo 28 Bis.
+
+(SE ADICIONA MEDIANTE P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).
 
 En materia penal, tratándose del Sistema Penal Acusatorio, los defensores tendrán además las siguientes obligaciones:
 

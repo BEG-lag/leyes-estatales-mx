@@ -463,9 +463,9 @@ Para efectos de lo anterior, los entes públicos, sólo podrán destinar hasta u
 
 Cuando las obligaciones se deriven de esquemas de Asociaciones Público-Privadas, el destino podrá ser la contratación de servicios, cuyo componente de pago incluya la inversión pública productiva realizada.
 
-*REFORMADO, P.O. 30 AGOSTO DE 2018*
-
 ###### ARTÍCULO 17.
+
+*REFORMADO, P.O. 30 AGOSTO DE 2018*
 
 Lo dispuesto en este Capítulo no será aplicable a la contratación de Financiamientos en términos de programas federales o de los convenios con la Federación, los cuales se regirán por lo acordado entre las partes en el convenio correspondiente, incluyendo aquellos rubros o destinos para atender a la población afectada por desastres naturales en los términos de las leyes, reglas de operación, y lineamientos aplicables, así como por la Ley de Coordinación Fiscal.
 
@@ -529,9 +529,9 @@ La Secretaría evaluará las fuentes de financiamiento disponibles y gestionará
 
 El titular del Poder Ejecutivo, el Secretario General de Gobierno, y el Secretario de Finanzas, así como del Director General o su equivalente de la entidad, si fuera el caso, firmarán el contrato de crédito y demás documentos, cuando el Ejecutivo del Estado o alguna de sus entidades, contraten directamente el empréstito, financiamiento o emisión de valores o cuando el primero vaya de aval o deudor solidario.
 
-*REFORMADO, P.O. 17 MARZO DE 2020*
-
 ###### ARTÍCULO 21.
+
+*REFORMADO, P.O. 17 MARZO DE 2020*
 
 Para iniciar el procedimiento de contratación de deuda pública, en el caso de los ayuntamientos, entidades municipales y organismos intermunicipales, deberán presentar a la tesorería o su equivalente respectivo, lo siguiente:
 
@@ -701,9 +701,9 @@ Los recursos derivados de las obligaciones a corto plazo deberán ser destinados
 
 El Estado y los municipios presentarán en los informes periódicos a que se refiere la Ley General de Contabilidad Gubernamental, y en su respectiva cuenta pública, la información detallada de las obligaciones a corto plazo contraídas en los términos del presente Capítulo, incluyendo por lo menos importe, tasas, plazo, comisiones y cualquier costo relacionado. Adicionalmente, deberá incluir la tasa efectiva de las obligaciones a corto plazo a que hace referencia el artículo 24 fracción IV de esta Ley, calculada conforme a la metodología que para tal efecto emita la Secretaría de Hacienda y Crédito Público.
 
-*REFORMADO, P.O. 30 AGOSTO DE 2018*
-
 ###### ARTÍCULO 33.
+
+*REFORMADO, P.O. 30 AGOSTO DE 2018*
 
 Las obligaciones a corto plazo a que se refiere el presente Capítulo no podrán ser objeto de Refinanciamiento o Reestructura a plazos mayores a un año.
 
@@ -761,9 +761,9 @@ En caso de que el Estado incluya a sus municipios en el mecanismo de coordinaci�
 
 #### CAPÍTULO V · Del Sistema de Alertas
 
-*REFORMADO, P.O. 30 AGOSTO DE 2018*
-
 ###### ARTÍCULO 42.
+
+*REFORMADO, P.O. 30 AGOSTO DE 2018*
 
 Los sujetos de esta Ley que tengan contratados financiamientos y obligaciones inscritos en el Registro Público Único, cuya fuente o garantía de pago sea de Ingresos de libre disposición, se sujetarán a la evaluación de su nivel de endeudamiento, de conformidad con el Sistema de Alertas previsto en el Capítulo V del Título Tercero de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -813,9 +813,9 @@ III. Un nivel de endeudamiento elevado tendrá un techo de financiamiento neto i
 
 Para efectos de la determinación del techo de financiamiento neto de aquellos sujetos de esta Ley, que no tengan contratados financiamientos y obligaciones inscritos en el Registro Público Único, que den lugar a la evaluación que deberá realizar la Secretaría de Hacienda y Crédito Público sobre los indicadores del Sistema de Alertas de acuerdo a los artículos 42 y 43 de esta Ley, tendrán que entregar la información requerida por la misma, de acuerdo al reglamento, para la evaluación correspondiente.
 
-*REFORMADO, P.O. 30 AGOSTO DE 2018*
-
 ###### ARTÍCULO 46.
+
+*REFORMADO, P.O. 30 AGOSTO DE 2018*
 
 En caso de que las entidades del Estado y las entidades de los municipios, con excepción del Poder Ejecutivo del Estado y los Municipios, se ubiquen en un nivel de endeudamiento elevado, deberán firmar un convenio con el Estado o municipio, respectivamente, para establecer obligaciones específicas de responsabilidad hacendaria.
 
@@ -945,9 +945,9 @@ En los casos en que los mecanismos legales que implementen los municipios, como 
 
 Los sujetos de esta Ley se sujetarán a la Ley General de Contabilidad Gubernamental, para presentar la información financiera en los informes periódicos correspondientes, en su respectiva cuenta pública, y las disposiciones estatales aplicables.
 
-*REFORMADO, P.O. 01 SEPTIEMBRE DE 2023*
-
 ###### ARTÍCULO 62.
+
+*REFORMADO, P.O. 01 SEPTIEMBRE DE 2023*
 
 La fiscalización sobre el cumplimiento de lo dispuesto en esta Ley corresponderá al Instituto de Fiscalización Superior del Estado, así como a la Auditoría Superior de la Federación, conforme a lo dispuesto en el artículo 79 de la Constitución Política de los Estados Unidos Mexicanos.
 

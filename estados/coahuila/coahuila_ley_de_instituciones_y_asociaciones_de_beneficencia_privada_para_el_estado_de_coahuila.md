@@ -260,9 +260,9 @@ Los herederos darán aviso a la Junta de los bienes objeto de la sucesión que, 
 
 El albacea o ejecutor testamentario no podrá gravar, ni enajenar los bienes de la sucesión en que tenga interés la beneficencia, sin previa autorización de la Junta, la que sólo se otorgará, si se justifica que dicha operación es necesaria para consolidarla.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 34.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los Notarios deberán enviar a la Junta, en un término de quince días siguientes a la fecha de la autorización de un instrumento que se otorgue en su protocolo, el testimonio de la escritura respectiva, donde conste cualquier operación en la que intervenga alguna institución de beneficencia y vigilará que en su caso, se inscriban tales actos en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 
@@ -540,9 +540,9 @@ Las instituciones y asociaciones que pretendan fusionarse, harán del conocimien
 
 En caso que la fusión extinga alguna institución, se indicará el sistema a seguir para la liquidación de sus pasivos, cumplimiento de obligaciones y forma de no interrumpir o terminar de prestar los servicios vigentes en el momento de la fusión.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 78.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Una vez dictaminada por la Junta la documentación respectiva, el Ejecutivo del Estado remitirá su resolución dentro de los siguientes quince días hábiles, la cual se publicará en el Periódico Oficial del Estado. De aprobarse la fusión, se procederá a la protocolización de los estatutos, a su inscripción en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza y a la cancelación de las inscripciones que corresponden a las instituciones fusionadas. Si la resolución fuere negativa se procederá en los mismos términos previstos en el artículo 54.
 
@@ -692,21 +692,21 @@ Las personas designadas por la Junta para practicar visitas ó auditorías, no p
 
 Los visitadores ó auditores entregarán a la Junta su informe, haciendo las observaciones y recomendaciones que estimen convenientes para la operación de la institución.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 93.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los patronos, administradores, funcionarios o empleados de las instituciones de beneficencia privada deberán dar facilidades a los visitadores o auditores designados por la Junta y ésta dará a conocer el resultado correspondiente al Ejecutivo del Estado por conducto de la Secretaría de Inclusión y Desarrollo Social.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 94.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Fiscalización y Rendición de Cuenta del Estado, intervendrá a solicitud de la Junta, como órgano auxiliar de ésta y podrá implementar sistemas y métodos para auxiliar en el buen funcionamiento y cumplimiento adecuado del objeto de las instituciones.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 95.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría de Fiscalización y Rendición de Cuenta del Estado, en caso que la Junta se lo solicite, verificará el inventario de los bienes afectos a las Instituciones, su situación financiera y operativa.
 
@@ -786,9 +786,9 @@ Los liquidadores tendrán las siguientes facultades:
 
 6). Obtener del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza la cancelación de la inscripción de la institución una vez concluida la liquidación.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTICULO 108.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Junta por causa grave y previa aprobación del Ejecutivo, podrá remover a los liquidadores nombrados y extender nuevos nombramientos, los que se inscribirán en el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza. Los que hubieren sido removidos harán entrega a los nuevos liquidadores de toda la documentación que tuvieren y si se negaran a ello o no fuere posible hacerlo, la Junta suplirá a los primeros. Si fuere más de uno, los liquidadores obrarán conjuntamente y siempre lo harán en los términos acordados en la disolución.
 
@@ -798,9 +798,9 @@ Si fuere más de uno, los liquidadores obrarán conjuntamente y siempre lo hará
 
 Durante la liquidación, la institución conservará su personalidad jurídica. Terminada la liquidación se levantará un acta y los liquidadores entregarán a la Junta toda la documentación correspondiente, incluyendo los libros respectivos, quien los remitirá para su guarda al archivo que corresponda.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
-
 ###### ARTÍCULO 110.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 Los Notarios Públicos no autorizarán ningún documento donde se proceda a la liquidación de Instituciones cuando no se ajusten a lo dispuesto en la presente Ley. Igual obligación tendrán los Registradores Públicos y el Director del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, así como los Jueces Civiles que ordenen las inscripciones relativas.
 

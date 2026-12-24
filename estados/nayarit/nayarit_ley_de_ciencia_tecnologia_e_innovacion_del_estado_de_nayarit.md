@@ -490,9 +490,9 @@ VII. Otorgar estímulos y reconocimientos a instituciones, empresas, investigado
 
 VIII. Los demás que acuerde la Junta de Gobierno en fomento a la ciencia, la tecnología y la innovación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2020*
-
 ###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2020*
 
 En ningún caso, los recursos que constituyen el Fondo se destinarán a sufragar gastos que deriven a fines distintos a los enumerados en el artículo anterior. Se exceptúan de dicha prohibición los recursos obtenidos por la aplicación de sanciones económicas derivadas de infracciones cometidas por los sujetos del régimen sancionador, conforme a lo dispuesto por la Ley Electoral del Estado de Nayarit, los cuales podrán ser destinados también a la atención de contingencias o emergencias sanitarias declaradas por la autoridad competente.
 
@@ -612,9 +612,9 @@ XXIX. Las demás que le confieran otras disposiciones legales para el cumplimien
 
 Para el cumplimiento de sus objetivos y el desempeño de sus funciones, el COCYTEN contará con una Junta de Gobierno que será el órgano rector de su funcionamiento y un Director General.
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2020*
-
 ###### Artículo 31.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2020*
 
 La Junta de Gobierno es el órgano superior de gobierno y administración del COCYTEN.
 
@@ -874,13 +874,13 @@ El premio será concedido por un jurado expresamente constituido para tal fin, b
 
 El jurado se integrará por distinguidos investigadores y tecnólogos, propuestos por el Director General y ratificados por la Junta de Gobierno.
 
-*reformado su denominación, p.o. 17 de octubre de 2015*
-
 ### Título Séptimo · Del Apoyo y del Acceso a la Información Científica, Tecnológica y de Innovación
 
-*reformado su numeración, p.o. 17 de octubre de 2015*
+*reformado su denominación, p.o. 17 de octubre de 2015*
 
 #### Capítulo I · Investigación, Educación, Estímulos y Reconocimientos
+
+*reformado su numeración, p.o. 17 de octubre de 2015*
 
 ###### Artículo 50.
 
@@ -906,9 +906,9 @@ Los estímulos y reconocimientos que el Gobierno del Estado otorgue a los acadé
 
 El Gobierno del Estado promoverá el diseño y aplicación de métodos y programas para la enseñanza y fomento de la ciencia y la tecnología en todos los niveles de la educación, en particular para la educación básica.
 
-*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2015*
-
 #### Capítulo II · Del Acceso Abierto, Acceso a la Información Científica, Tecnológica
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 17 DE OCTUBRE DE 2015*
 
 y de Innovación y del Repositorio
 

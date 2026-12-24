@@ -17,9 +17,9 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · Objeto y fines
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2014*
-
 ###### ARTICULO 1o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2014*
 
 Es objeto del impuesto especial destinado a la Universidad Autónoma de Nayarit, el pago de impuestos, de derechos y productos establecidos y los que llegaren a establecerse en las leyes fiscales, tanto del Estado como de los Municipios.
 
@@ -39,21 +39,21 @@ a) Lo equivalente al 25% del total recaudado será para fomentar e incrementar e
 
 b) Lo equivalente al 75% del total recaudado será destinado para pago de deuda de la Universidad Autónoma de Nayarit.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE 2008*
-
 ###### ARTICULO 2o.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE 2008*
 
 Son sujetos de este impuesto, las personas físicas o morales obligadas al pago de impuestos, de derechos y productos de carácter estatal y municipal.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2014*
-
 ###### ARTICULO 3o.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2014*
 
 El impuesto especial será recaudado por las oficinas receptoras simultáneamente con el entero del gravamen principal, haciendo constar tal circunstancia en los recibos oficiales que se expidan.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2014*
-
 ###### ARTICULO 4o.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2014*
 
 El monto del impuesto especial será destinado única y exclusivamente para los siguientes fines:
 
@@ -83,9 +83,9 @@ VII.- Para cubrir los gastos de administración y funcionamiento del patronato, 
 
 VIII.- Para pago de deuda de la Universidad Autónoma de Nayarit.
 
-*REFORMADO, P.O. 26 DE JULIO DE 2014*
-
 ###### ARTICULO 5o.
+
+*REFORMADO, P.O. 26 DE JULIO DE 2014*
 
 El monto del impuesto especial, será recaudado y enterado de conformidad a las siguientes disposiciones:
 
@@ -111,15 +111,15 @@ Lo anterior, sin perjuicio de las responsabilidades políticas, administrativas 
 
 #### CAPITULO II · Del Patronato
 
-*REFORMADO, P.O. 20 DE DICIEMBRE 2008*
-
 ###### ARTICULO 6o.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE 2008*
 
 El patronato es un ente con personalidad jurídica propia, autonomía técnica y de gestión para el ejercicio de su función y cumplimiento de su objeto.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE 2008*
-
 ###### ARTÍCULO 6º BIS.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE 2008*
 
 El Patronato se integrará por los miembros siguientes:
 
@@ -155,9 +155,9 @@ V. No estar al servicio de la Federación, el Estado o los Municipios, ni ser fu
 
 VI. Gozar de buena reputación y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión, pero si se tratare de algún delito patrimonial u otro que lastime seriamente la buena fama en el concepto público universitario, inhabilitará para el cargo cualquiera que haya sido la pena.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2008*
-
 ###### ARTICULO 8o.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2008*
 
 Los integrantes del patronato funcionarán colegiadamente, celebrando cuando menos una sesión mensual ordinaria. Su domicilio social será en la ciudad de Tepic, Nayarit.
 

@@ -239,9 +239,9 @@ Los prestadores de los servicios que no se encuentren comprendidos en este artí
 
 #### CAPÍTULO II · DE LA PLANEACIÓN DE LA ACTIVIDAD TURÍSTICA
 
-*REFORMADO DECRETO 299, P.O. 22, 3 DE MAYO 2014*
-
 ###### Artículo 6.
+
+*REFORMADO DECRETO 299, P.O. 22, 3 DE MAYO 2014*
 
 La Secretaría coordinará el Programa Sectorial Turístico, que se sujetará a lo previsto en el Plan Estatal de Desarrollo y a lo que en particular disponga la Ley General de Turismo y la Ley Orgánica de la Administración Pública Estatal
 
@@ -259,15 +259,15 @@ La Secretaría promoverá ante el Ejecutivo del Estado, acuerdos de colaboració
 
 La Secretaría promoverá ante el Ejecutivo del Estado la coordinación con la Secretaría Federal de Turismo, a efecto de participar en los programas de promoción turística e inversión, que se llevaran a cabo a nivel nacional o en el extranjero, con el fin de impulsar y facilitar el intercambio y desarrollo turístico en el Estado.
 
-*REFORMADO DECRETO 299, P.O. 22, 3 DE MAYO 2014*
-
 ###### Artículo 10.
+
+*REFORMADO DECRETO 299, P.O. 22, 3 DE MAYO 2014*
 
 Con base en este capítulo, la Secretaría planeará sus actividades, de manera que se cumplan con los objetivos y deberes que le imponen la Ley General de Turismo y la Ley Orgánica de la Administración Pública Estatal. Asimismo, formulará un programa de inversiones turísticas que pondrá a consideración del ejecutivo, para su aprobación.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
-
 ###### Artículo 10 Bis.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
 
 El Estado, a través de la Secretaria y los Municipios, en el ámbito de sus respectivas competencias, estimularán y promoverán entre la iniciativa privada y el sector social la creación y fomento de cadenas productivas y redes de valor en torno a los desarrollos turísticos nuevos y existentes, con objeto de detonar el desarrollo regional.
 
@@ -275,9 +275,9 @@ El Estado, a través de la Secretaria y los Municipios, en el ámbito de sus res
 
 Lo anterior, entre otros, a través de estudios sociales y de mercado, tomando en cuenta la información disponible en el Registro Nacional de Turismo, en el Atlas Turístico de México y en el Atlas Turístico de Colima.
 
-*ADICIONADO DECRETO 111, P.O. 48, 25 JUNIO 2022*
-
 ###### Artículo 10 Ter.
+
+*ADICIONADO DECRETO 111, P.O. 48, 25 JUNIO 2022*
 
 La Secretaría promoverá el desarrollo de infraestructura y equipamiento para aquellas zonas donde se desarrolle el turismo rural, que contribuya al fomento y desarrollo de la actividad turística, sujeto a la disponibilidad de los recursos aprobados en el Presupuesto de Egresos del Gobierno del Estado.
 
@@ -285,9 +285,9 @@ En coordinación con la Oficina de Representación de la Secretaría de Agricult
 
 #### CAPITULO III · DE LOS ORGANOS MUNICIPALES DE TURISMO
 
-*REFORMADO DECRETO 111, P.O. 48, 25 DE JUNIO 2022*
-
 ###### Artículo 11.
+
+*REFORMADO DECRETO 111, P.O. 48, 25 DE JUNIO 2022*
 
 La Secretaría promoverá acuerdos de coordinación en los que los Gobiernos de los Municipios del Estado, asuman funciones turísticas para:
 
@@ -411,15 +411,15 @@ IV. Formular las recomendaciones que en su caso procedan a los Prestadores de Se
 
 V. Proponer a la autoridad competente, a los Prestadores de Servicios Turísticos y autoridades que ameriten sanciones por violación a las disposiciones legales o administrativas aplicables y proponer asimismo, a aquellos empresarios que destaquen por su impulso al turismo, la calidad y calidez de los servicios que prestan.
 
-*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 299, P.O. 22, 3 DE MAYO 2014*
-
 #### CAPITULO V · DE LA CONCURRENCIA Y COORDINACION
+
+*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 299, P.O. 22, 3 DE MAYO 2014*
 
 DE LAS AUTORIDADES DEL ESTADO
 
-*REFORMADO DECRETO 214, P.O. 121, 13 DE DICIEMBRE 2025*
-
 ###### Artículo 15 Bis.
+
+*REFORMADO DECRETO 214, P.O. 121, 13 DE DICIEMBRE 2025*
 
 Son atribuciones del Poder Ejecutivo Estatal, que se ejercerán a través de la Subsecretaría:
 
@@ -493,9 +493,9 @@ Corresponde a la Secretaría evaluar el cumplimiento de los compromisos que se a
 
 Para los efectos de lo antes dispuesto, los convenios o acuerdos de coordinación que celebre el Ejecutivo Estatal, por conducto de la Secretaría, con los gobiernos de los Municipios, deberán sujetarse a las bases previstas en el reglamento de esta Ley.
 
-*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 299, P.O. 22, 3 DE MAYO 2014*
-
 #### CAPITULO VI · DEL ATLAS TURÍSTICO DE COLIMA
+
+*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 299, P.O. 22, 3 DE MAYO 2014*
 
 ###### Artículo 15 Bis 2.
 
@@ -503,9 +503,9 @@ Para elaborar el Atlas Turístico de Colima, la Secretaría se coordinará con o
 
 El Atlas Turístico de Colima es una herramienta para la promoción de la actividad turística, teniendo carácter público.
 
-*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 214, P.O. 121, 13 DE DICIEMBRE 2025*
-
 #### CAPÍTULO VII · OBSERVATORIO TURÍSTICO DEL ESTADO DE COLIMA
+
+*ADICIONADO INCLUYE ARTÍCULOS, DECRETO 214, P.O. 121, 13 DE DICIEMBRE 2025*
 
 ###### Artículo 15 Bis 3.
 
@@ -591,9 +591,9 @@ Podrán ser consideradas como zona de desarrollo turístico prioritario, aquéll
 
 La Secretaría, cuando se trate de proyectos de inversión en zonas de desarrollo turístico prioritario, emitirá su opinión ante la instancia o dependencia competente, para que sea considerada en el otorgamiento de los permisos y estímulos correspondientes, procurando siempre la armonía con el medio ambiente.
 
-*ADICIONADO DECRETO 642, 23 SEPTIEMBRE 2009*
-
 #### CAPITULO IV · DEL PROGRAMA DE REORDENAMIENTO TURISTICO
+
+*ADICIONADO DECRETO 642, 23 SEPTIEMBRE 2009*
 
 DEL TERRITORIO DEL ESTADO
 
@@ -619,13 +619,13 @@ La Secretaría elaborará y propondrá el programa para su aprobación al Ejecut
 
 El programa será evaluado anualmente por la Secretaría, ciento ochenta días después de su publicación en el Periódico Oficial del Estado, solicitando la opinión de los señalados por el tercer párrafo del numeral 20 Bis, así como de los Órganos Municipales de Turismo, con el objeto de evaluar su correcto desempeño e instrumentar los mecanismos necesarios tendientes a su perfeccionamiento. El resultado de la evaluación será remitido al Poder Ejecutivo Estatal para las observaciones correspondientes, las cuales deberán ser atendidas por el siguiente programa anual que sea presentado por la Secretaría.
 
-*ADICIONADO DECRETO 642, P.O. NÚM. 45, 23 DE SEPTIEMBRE DE 2009*
-
 #### CAPITULO V · TURISMO ACCESIBLE.
 
-*REFORMADO DECRETO 65, P.O. 25, 19 DE MARZO DE 2022*
+*ADICIONADO DECRETO 642, P.O. NÚM. 45, 23 DE SEPTIEMBRE DE 2009*
 
 ###### Artículo 26 Bis 3.
+
+*REFORMADO DECRETO 65, P.O. 25, 19 DE MARZO DE 2022*
 
 Las personas con discapacidad tienen derecho a gozar de las oportunidades y servicios turísticos en igualdad de circunstancias y en condiciones accesibles, por lo que el Estado y los municipios adoptarán las medidas pertinentes para garantizarles el disfrute de los mismos.
 
@@ -643,9 +643,9 @@ II. Aplicación de programas de calidad turística con criterios de accesibilida
 
 III. Difusión a los destinos turísticos que faciliten el uso y disfrute de su infraestructura a personas con discapacidad.
 
-*REFORMADO DECRETO 65, P.O. 25, 19 DE MARZO DE 2022*
-
 ###### Artículo 26 Bis 4.
+
+*REFORMADO DECRETO 65, P.O. 25, 19 DE MARZO DE 2022*
 
 Los prestadores de servicios deberán proveer lo necesario para que las personas con discapacidad cuenten con accesibilidad a sus servicios en condiciones adecuadas.
 
@@ -695,9 +695,9 @@ IV. Las demás acciones que se consideren oportunas y necesarias para garantizar
 
 La Subsecretaría y los Órganos Municipales de Turismo del Estado vigilarán que las disposiciones establecidas por este capítulo se cumplan, así como las establecidas en la Ley para la Integración y Desarrollo Social de las Personas con Discapacidad del Estado de Colima y demás aplicables.
 
-*ADICIONADO INCLUYENDO ARTÍCULOS, DECRETO 598, P.O. 76, 20 OCTUBRE 2018*
-
 #### CAPITULO VI · TURISMO MÉDICO
+
+*ADICIONADO INCLUYENDO ARTÍCULOS, DECRETO 598, P.O. 76, 20 OCTUBRE 2018*
 
 ###### ARTÍCULO 26 TER.
 
@@ -765,9 +765,9 @@ La Secretaría propondrá al Ejecutivo del Estado la celebración de acuerdos co
 
 La Secretaría propondrá al Ejecutivo del Estado programas de capacitación, y se coordinará con la Secretaría de Turismo del Gobierno Federal, con otras dependencias estatales y entidades municipales, organismos de los sectores social y privado, a efecto de obtener su asistencia y colaboración para la impartición de cursos de capacitación turística, tanto a prestadores de servicios turísticos, como a servidores públicos.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
-
 #### CAPITULO III · CULTURA TURISTICA.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
 
 ###### Artículo 37 Bis.
 
@@ -781,9 +781,9 @@ En conjunto con la Secretaría de Educación del Estado, se crearán y promover�
 
 En conjunto con la Secretaría de Cultura, se establecerán programas que tengan por objeto fomentar y promover la cultura en el Estado, dichos programas deberán ser difundidos entre los prestadores de servicios turísticos.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
-
 #### CAPITULO IV · REGISTRO NACIONAL DE TURISMO.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
 
 ###### Artículo 37 Bis 3.
 
@@ -831,9 +831,9 @@ El ecoturismo es el turismo de naturaleza en donde los viajes tiene como fin, el
 
 El turismo de Aventura es el turismo de naturaleza que considera a los viajes como fin del realizar actividades recreativas asociadas a desafíos impuestos por la naturaleza. Pudiendo ser las siguientes actividades: de Tierra: caminata, espeleísmo en roca, catonismo, ciclismo en montaña, alpinismo, rappel, cabalgata, De Agua: buceo libre, espeleobuceo, descenso en ríos, kayaquismo, pesca recreativa, De Aíre: paracaidismo, vuelo en parapente, vuelo en ala delta, vuelo en globo, vuelo en ultraligero.
 
-*ADICIONADO, DECRETO 214, P.O. 121, 13 DE DICIEMBRE DE 2025*
-
 ###### Artículo 44 Bis.
+
+*ADICIONADO, DECRETO 214, P.O. 121, 13 DE DICIEMBRE DE 2025*
 
 La Subsecretaría promoverá el turismo de Naturaleza a través de la realización de actividades dentro de los Parques Turísticos del Estado, de conformidad con las características de cada uno de ellos.
 
@@ -999,9 +999,9 @@ SE ADVIERTE QUE CORRESPONDE AL ACTUAL ARTÍCULO 48.)
 
 La Secretaría orientará y protegerá al turista, brindándole información, recibiendo sus quejas, sugerencias o planteamientos; promoviendo la conciliación de sus intereses con los prestadores de servicios o alguna autoridad del orden público para lo cual turnará o atenderá en su caso los asuntos relacionados con la afectación de sus derechos, cuando por su condición de turista así lo requiera.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 49 Bis.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
 
 Corresponde a la Secretaría promover la competitividad de la actividad turística en el Estado, y en coordinación con las dependencias y entidades competentes de la administración pública del Estado, fomentar:
 
@@ -1017,15 +1017,15 @@ V. El diseño y ejecución de acciones de coordinación entre dependencias y ent
 
 VI. La realización de acciones para favorecer las inversiones y proyectos turísticos de alto impacto en el sector, así como agilizar los mecanismos y procedimientos administrativos que faciliten su desarrollo y conclusión.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 49 Bis 1.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
 
 La Secretaría, conjuntamente con la Secretaría de Educación del Estado, realizarán estudios e investigaciones en materia turística, y llevarán a cabo acciones para mejorar y complementar la enseñanza turística a nivel superior y de posgrado en el Estado, dirigida al personal de instituciones públicas, privadas y sociales vinculadas y con objeto social relativo al turismo.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
-
 ###### Artículo 49 Bis 2.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 26 SEPTIEMBRE 2009*
 
 El Estado y los Municipios promoverán el establecimiento de escuelas y centros de educación y capacitación para la formación de profesionales y técnicos en ramas de la actividad turística. Asimismo, establecerán lineamientos, contenidos y alcances a fin de promover y facilitar la certificación de competencias laborales.
 
@@ -1051,9 +1051,9 @@ Independientemente de lo estipulado en el presente capítulo, cuando el turista 
 
 En los casos en que el turista resida en el extranjero podrá presentar su queja ante dicha autoridad por correo certificado y seguir el procedimiento de conciliación o de arbitraje por ese mismo medio o por cualquier otra forma de comunicación que acuerden las partes y que permitan hacer el procedimiento más expedito.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
-
 ###### Artículo 52 Bis.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
 
 Los turistas, con independencia de los derechos que les asisten como consumidores, gozarán de los siguientes derechos:
 
@@ -1083,9 +1083,9 @@ VIII. Presentar quejas y denuncias sobre la prestación de servicios turísticos
 
 IX. Hacer uso de las demás prerrogativas que establezcan esta ley y otras disposiciones legales y reglamentarias aplicables.
 
-*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
-
 ###### Artículo 52 Bis 1.
+
+*ADICIONADO DECRETO 642, P.O. 45, SUPL. 17, 23 SEPTIEMBRE 2009*
 
 Son deberes del turista:
 
@@ -1117,9 +1117,9 @@ VII. Hacer del conocimiento a las autoridades competentes, el posible daño o pe
 
 VIII. Las demás disposiciones que establezcan esta Ley, su reglamento y demás normatividad aplicable.
 
-*ADICIONADO DECRETO 530 INCLUYENDO ARTÍCULOS, P.O. 33, 30 DE JUNIO DE 2012.*
-
 #### CAPÍTULO III · DE LA SITUACIÓN DE EMERGENCIA Y DESASTRE
+
+*ADICIONADO DECRETO 530 INCLUYENDO ARTÍCULOS, P.O. 33, 30 DE JUNIO DE 2012.*
 
 ###### Artículo 52 Bis 2.
 
@@ -1137,9 +1137,9 @@ Atendiendo a lo dispuesto en el artículo anterior, la Secretaría y los Ayuntam
 
 La Secretaría y los Ayuntamientos, en el ámbito de sus respectivas competencias, sin perjuicio de lo que disponga la ley de la materia, vigilarán que los prestadores de servicios turísticos, cumplan con las disposiciones establecidas en la Ley de Protección Civil del Estado, para la salvaguarda e integridad de las personas.
 
-*REFORMADO DECRETO 530, P.O. 33, 30 DE JUNIO DEL 2012.*
-
 #### CAPITULO IV · DE LA VERIFICACIÓN
+
+*REFORMADO DECRETO 530, P.O. 33, 30 DE JUNIO DEL 2012.*
 
 ###### Artículo 53.
 
