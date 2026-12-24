@@ -12,6 +12,15 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '24'
+  kind: invalidez
+  since: '2014-09-30'
+  note: 'La Suprema Corte declaró inválida la fracción IV, párrafo segundo: desde «Desde el inicio de las campañas electorales locales, y hasta la conclusión de la respectiva jornada electoral, deberá» hasta «o las necesarias para la protección civil en caso de emergencia» (acción de inconstitucionalidad 51/2014 y sus acumuladas 77/2014 y 79/2014, resolutivo séptimo; efectos desde el 30-09-2014).'
+- article: '31'
+  kind: invalidez
+  since: '2014-09-30'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo segundo: desde «La demarcación territorial de los veintiún distritos electorales uninominales será la que resulte de dividir la» hasta «y las variables técnicas que para tales casos deberán de observarse» (acción de inconstitucionalidad 51/2014 y sus acumuladas 77/2014 y 79/2014, resolutivo séptimo; efectos desde el 30-09-2014).'
 ---
 
 # Constitución Política del Estado de Campeche

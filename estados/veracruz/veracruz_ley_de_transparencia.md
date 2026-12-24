@@ -13,6 +13,31 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-23'
 audit_note: La Suprema Corte invalidó porciones de los artículos 2, 3, 6, 58, 61, 149 y 162 (controversia 205/2025).
+article_notes:
+- article: '2'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción I: «partidos políticos» y «o sindicato» (controversia constitucional 205/2025, resolutivo tercero; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
+- article: '3'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción XIX: «partidos políticos» y «o sindicato» (controversia constitucional 205/2025, resolutivo tercero; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
+- article: '6'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras: «partidos políticos» y «o sindicato» (controversia constitucional 205/2025, resolutivo cuarto; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
+- article: '149'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del primer párrafo: «o a las y los miembros de los sindicatos, partidos políticos» (controversia constitucional 205/2025, resolutivo tercero; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
+- article: '162'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválido el primer párrafo: desde «Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las» hasta «establecidas para los partidos políticos en las leyes aplicables» (controversia constitucional 205/2025, resolutivo tercero; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
+- article: '162'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del segundo párrafo: «sindicatos» (controversia constitucional 205/2025, resolutivo tercero; efectos desde el 22-04-2026 según la Suprema Corte, y desde el 24-11-2026 según el congreso).'
 ---
 
 # Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave

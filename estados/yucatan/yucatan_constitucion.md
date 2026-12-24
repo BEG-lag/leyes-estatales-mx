@@ -18,7 +18,7 @@ pending_reforms:
   gazette: Diario Oficial del Estado de Yucatán
   decree: 260/2026
   in_force: '2026-12-09'
-  exceptions: true
+  exceptions: 'El art. 64, párrafo noveno, entra en vigor en agosto de 2027.'
   articles:
   - '64'
   - '69'

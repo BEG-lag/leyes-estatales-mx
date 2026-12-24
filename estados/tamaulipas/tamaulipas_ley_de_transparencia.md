@@ -12,6 +12,11 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '4'
+  kind: invalidez
+  since: '2026-04-10'
+  note: 'La Suprema Corte declaró inválidas estas palabras del último párrafo: «conforme a los términos establecidos por esta Ley» (controversia constitucional 199/2025, resolutivo segundo; efectos desde el 10-04-2026).'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas

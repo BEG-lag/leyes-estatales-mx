@@ -20,6 +20,15 @@ pending_reforms:
   - '47'
   - '69'
   - '137'
+article_notes:
+- article: '7'
+  kind: invalidez
+  since: '2021-12-02'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo sexto de la fracción VII: «y no haya sido condenado por delito doloso» (acción de inconstitucionalidad 57/2021, resolutivo segundo; efectos desde el 02-12-2021).'
+- article: '28'
+  kind: invalidez
+  since: '2016-09-26'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción IV: «en el municipio al que corresponda el Distrito que vaya a representar» (acción de inconstitucionalidad 55/2016, resolutivo cuarto; sentencia del 26-09-2016).'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Nayarit

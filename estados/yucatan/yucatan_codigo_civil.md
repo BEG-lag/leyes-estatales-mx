@@ -14,6 +14,109 @@ audit: mas_reciente
 audit_date: '2026-12-19'
 congress_last_reform: '2022-06-07'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+article_notes:
+- article: '27'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '28'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '29'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '30'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '31'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '32'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '33'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '34'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '35'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '36'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '37'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '38'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '39'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '40'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '41'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '42'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '43'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '44'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '45'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '46'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '47'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '48'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '49'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '50'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '51'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '52'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '53'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '209'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '210'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '211'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '212'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '213'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '214'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '215'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo cuarto transitorio del decreto 42, D.O. del 19-02-2013) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
 ---
 
 # Código Civil del Estado de Yucatán

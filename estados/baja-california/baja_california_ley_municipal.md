@@ -12,6 +12,10 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+article_notes:
+- article: 9 TER
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (P.O. del 30-12-2025) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
 ---
 
 # Ley del Régimen Municipal para el Estado de Baja California

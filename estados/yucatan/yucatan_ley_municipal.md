@@ -29,6 +29,15 @@ pending_reforms:
   - '53'
   - 71 Ter
   - 136 Bis
+article_notes:
+- article: 70 bis
+  kind: invalidez
+  since: '2021-04-20'
+  note: 'La Suprema Corte declaró inválida la fracción V: «V.- No haber sido sentenciado por la comisión de delitos calificados como graves» (acción de inconstitucionalidad 108/2020, resolutivo segundo; efectos desde el 20-04-2021).'
+- article: 70 bis
+  kind: invalidez
+  since: '2021-04-20'
+  note: 'La Suprema Corte declaró inválida la fracción VI: «VI.- No haber sido sancionado por actos de corrupción o inhabilitado para ocupar cargos públicos, y» (acción de inconstitucionalidad 108/2020, resolutivo segundo; efectos desde el 20-04-2021).'
 ---
 
 # Ley de Gobierno de los Municipios del Estado de Yucatán

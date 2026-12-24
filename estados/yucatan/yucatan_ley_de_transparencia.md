@@ -12,6 +12,39 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '1'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del segundo párrafo: «partidos políticos» y «o sindicato» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '2'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción III: desde «el Instituto Electoral y de Participación Ciudadana de Yucatán, en cuanto a la información pública de los partidos» hasta «en cuanto al acceso a la información pública de los sindicatos» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '2'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción VII: «los partidos políticos y agrupaciones políticas estatales y nacionales con registro en el Estado» y «o sindicatos» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '7'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras: «partidos políticos» y «o sindicato» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '56'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del segundo párrafo: desde «los partidos políticos nacionales con registro en el Estado, los partidos políticos locales, las agrupaciones políticas» hasta «como candidatos independientes, la prevista en el artículo 75» y «los sindicatos que reciban y ejerzan recursos públicos, la prevista en el artículo 78» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '72'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del primer párrafo: «a las o los miembros de los sindicatos o partidos políticos» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '85'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválido el primer párrafo: desde «Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las» hasta «establecidas para los partidos políticos en las leyes aplicables» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
+- article: '85'
+  kind: invalidez
+  since: '2026-04-22'
+  note: 'La Suprema Corte declaró inválidas estas palabras del segundo párrafo: «sindicatos» (controversia constitucional 194/2025, resolutivo tercero; efectos desde el 22-04-2026).'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán

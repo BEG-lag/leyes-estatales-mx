@@ -12,6 +12,11 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: 205 Bis
+  kind: invalidez
+  since: '2021-08-01'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo penúltimo: «En caso de reincidencia, la inhabilitación será definitiva» (acción de inconstitucionalidad 130/2021, resolutivos segundo y tercero; efectos desde el 01-08-2021).'
 ---
 
 # Código Penal para el Estado Libre y Soberano de Baja California Sur

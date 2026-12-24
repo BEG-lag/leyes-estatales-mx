@@ -65,7 +65,7 @@ El resultado va en `audit`, en el encabezado de cada archivo, y en [`catalogo.js
 | `mas_reciente` | 27 | El texto ya incluye una reforma posterior a la que muestra el congreso |
 | `publicado` | 1,638 | Está en la lista del congreso, pero no hay dos fechas que comparar o no son la misma |
 | `anual` | 350 | Ley de un solo ejercicio fiscal: 338 de 2026 o 2027, y 12 de años anteriores en [`historial/anuales`](historial/anuales) |
-| `atrasado` | 267 | Falta una reforma ya publicada. Cuando se conoce por el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
+| `atrasado` | 267 | Falta una reforma ya publicada. Cuando se conoce por el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca. Si una parte se aplica después o de otra forma, `exceptions` lo explica |
 | `sin_confirmar` | 3 | No se encontró en la lista del congreso |
 | `abrogado` | 110 | Ya no rige. Se conserva porque puede aplicar a asuntos anteriores: 109 en [`historial/abrogadas`](historial/abrogadas) y 1 en su estado |
 | `invalidado` | 1 | La Suprema Corte la invalidó completa: no rige. También está en [`historial/abrogadas`](historial/abrogadas) |
@@ -85,6 +85,8 @@ Que esté en la lista de un congreso no prueba que siga vigente: 110 leyes lista
 **Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). En los de Baja California, Ciudad de México y Querétaro, `superseded_note` dice dónde se aplica ya. Antes de citar uno, confirma cuál rige.
 
 **De tres reformas fiscales que rigen a partir del 1 de enero de 2027 ya está el texto nuevo:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. Las demás que rigen ese día sólo llevan aviso. En esas tres, el texto nuevo es el principal, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial).
+
+**Avisos por artículo (`article_notes`).** 54 artículos con una parte invalidada por la Suprema Corte dicen cuál es, en qué juicio y desde cuándo (`kind: invalidez`), y uno más está invalidado completo (`kind: invalidez_total`). En otros 41, la Corte da el artículo por derogado y el congreso lo publica completo (`kind: contradiccion`): hay que confirmarlo en el periódico oficial. Que un artículo no lleve aviso no prueba que nadie lo haya invalidado.
 
 ## Qué no es
 

@@ -12,6 +12,11 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '113'
+  kind: invalidez
+  since: '2019-09-19'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo primero: «solicitar del Congreso su aprobación para» (controversia constitucional 168/2017, resolutivo segundo; efectos desde el 19-09-2019). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
 ---
 
 # Ley de Gobierno Municipal del Estado de Nuevo León

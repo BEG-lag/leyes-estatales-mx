@@ -17,7 +17,7 @@ pending_reforms:
   gazette: Periódico Oficial del Estado de Zacatecas
   decree: '443'
   in_force: '2026-11-26'
-  exceptions: true
+  exceptions: 'La Tarifa Única se aplica cuando esté en la Ley de Hacienda: lee los transitorios.'
   articles:
   - '2'
   - 2 Bis

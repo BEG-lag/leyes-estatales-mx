@@ -20,7 +20,7 @@ pending_reforms:
 - published: '2026-12-21'
   gazette: Gaceta Oficial de la Ciudad de México
   in_force: '2027-06-19'
-  exceptions: true
+  exceptions: 'Con reglas de transición para contratos y juicios anteriores: lee los transitorios Tercero y Cuarto.'
   articles:
   - '2398'
   - '2448'

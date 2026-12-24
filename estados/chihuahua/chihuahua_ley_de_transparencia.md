@@ -13,6 +13,15 @@ captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
 audit_note: 'La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
+article_notes:
+- article: 31 D
+  kind: invalidez
+  since: '2024-06-25'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo segundo: «de dos hasta diez días hábiles» (acción de inconstitucionalidad 133/2021, resolutivo tercero; efectos desde el 25-06-2024).'
+- article: 31 D
+  kind: invalidez
+  since: '2024-06-25'
+  note: 'La Suprema Corte declaró inválido el párrafo tercero: desde «Si transcurrido el plazo establecido por el Órgano Interno de Control, el área o persona servidora pública requerida» hasta «aquel procederá a fincar las responsabilidades que correspondan» (acción de inconstitucionalidad 133/2021, resolutivo tercero; efectos desde el 25-06-2024).'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua
