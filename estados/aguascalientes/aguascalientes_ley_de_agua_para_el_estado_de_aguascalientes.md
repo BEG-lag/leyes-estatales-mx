@@ -1439,9 +1439,9 @@ El concesionario deberá invitar por escrito, al Concedente a las sesiones del c
 
 En materia de concesiones, en lo no establecido por esta Ley, se aplicará supletoriamente, la Ley Municipal para el Estado de Aguascalientes, el Código de Ordenamiento Territorial, Desarrollo Urbano y Vivienda para el Estado de Aguascalientes y demás normatividad aplicable.
 
-*N. DE E. DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DE P.O. 20 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR DE ESTE PÁRRAFO CONSTABA DE CUATRO FRACCIONES.*
-
 ###### ARTICULO 60.
+
+*N. DE E. DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DE P.O. 20 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR DE ESTE PÁRRAFO CONSTABA DE CUATRO FRACCIONES.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 

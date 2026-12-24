@@ -1392,9 +1392,9 @@ Cada responsable contará con un Comité de Transparencia, el cual se integrará
 
 El Comité de Transparencia será la autoridad máxima en materia de protección de datos personales, en la organización del responsable.
 
-*[N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 5 DE DICIEMBRE DE 2017, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO, PASANDO DE IX FRACCIONES A VIII.]*
-
 ###### Artículo 116.
+
+*[N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 5 DE DICIEMBRE DE 2017, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO, PASANDO DE IX FRACCIONES A VIII.]*
 
 Atribuciones del Comité de Transparencia
 
@@ -1496,9 +1496,9 @@ Integración del Instituto
 
 En la integración, procedimiento de designación de comisionados y funcionamiento del Instituto se estará a lo dispuesto en la Ley de Transparencia.
 
-*[N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 5 DE DICIEMBRE DE 2017, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO, PASANDO DE XXVIII FRACCIONES A XVIII.]*
-
 ###### Artículo 123.
+
+*[N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 5 DE DICIEMBRE DE 2017, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE ARTÍCULO, PASANDO DE XXVIII FRACCIONES A XVIII.]*
 
 Atribuciones del Instituto
 

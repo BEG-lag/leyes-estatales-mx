@@ -989,9 +989,9 @@ V. Gozar de buena reputación, honradez, ser de probidad reconocida y no haber s
 
 VI. Tener título de licenciado en derecho y cinco años de ejercicio profesional cuando menos.
 
-*[N. DE E. (REFORMADO Y ADICIONADO EN EL P.O. DEL EDO. 05 SEPTIEMBRE 2025)]*
-
 ###### ARTICULO 63.
+
+*[N. DE E. (REFORMADO Y ADICIONADO EN EL P.O. DEL EDO. 05 SEPTIEMBRE 2025)]*
 
 La Comisión contará con Visitadurías Generales especializadas en el número y materia que se determine en el Reglamento Interno.
 

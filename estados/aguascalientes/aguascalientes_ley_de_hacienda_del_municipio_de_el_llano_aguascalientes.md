@@ -277,9 +277,9 @@ Cuando con motivo de la adquisición, el adquirente asuma la obligación de paga
 
 En la constitución, adquisición o extinción del usufructo o de la nuda propiedad y en la adquisición de bienes en remate, no se tomará en cuenta el precio que se hubiere pactado, sino el del avalúo a que se refiere este artículo.
 
-*N. DE E. DE CONFORMIDAD CON EL DECRETO NUMERO 194, SE DEROGA EL PRESENTE ARTICULO; SIN EMBARGO, ES DE OBSERVAR QUE EL PRECEPTO NO EXISTIO EN EL TEXTO ORIGINAL; MOTIVO POR EL CUAL SE DEJA A CONSIDERACIÓN DEL USUARIO.*
-
 ###### ARTICULO 22 BIS.
+
+*N. DE E. DE CONFORMIDAD CON EL DECRETO NUMERO 194, SE DEROGA EL PRESENTE ARTICULO; SIN EMBARGO, ES DE OBSERVAR QUE EL PRECEPTO NO EXISTIO EN EL TEXTO ORIGINAL; MOTIVO POR EL CUAL SE DEJA A CONSIDERACIÓN DEL USUARIO.*
 
 (DEROGADO, P.O. 4 DE JUNIO DE 1995) (sic)
 

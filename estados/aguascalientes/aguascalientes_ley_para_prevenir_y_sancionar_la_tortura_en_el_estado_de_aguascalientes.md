@@ -35,9 +35,9 @@ IV.- La profesionalización de los servidores públicos que participan en la cus
 
 V.- Difundir mediante carteles, folletos, diseños electrónicos y cualquier otro medio de publicidad, los derechos humanos del detenido, así como los procedimientos de prevención, denuncia y sanciones en caso de tortura.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 3o.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -47,9 +47,9 @@ Al responsable de Tortura se le aplicarán de 5 a 12 años de prisión y de 200 
 
 Estas mismas penas se impondrán a cualquier persona que por inducción o instigación de un servidor público, o con su consentimiento o autorización, cause a un ser humano, dolores o sufrimientos graves, sean físicos o psíquicos, con el fin de obtener del torturado o de un tercero, información, una confesión o declaraciones, o castigarla por un acto que haya cometido o se sospeche ha cometido, o coaccionarla para que realice o deje de realizar una conducta determinada, o para intimidar o coaccionar a esa persona o a otras; o de causárselos por cualquier razón basada en cualquier tipo de discriminación.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 4o.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -57,17 +57,17 @@ Se equiparará a la Tortura cuando un servidor público o cualquier persona que 
 
 Al responsable de Tortura equiparada se le aplicarán de 5 a 12 años de prisión y de 200 a 500 días multa, al pago total de la reparación de los daños y perjuicios ocasionados, y destitución e inhabilitación definitiva para el desempeño de cualquier cargo, empleo o comisión públicos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 5o.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
 No se considerará como Tortura las molestias o penalidades que sean consecuencia únicamente de sanciones legales, que sean inherentes o incidentes a éstas, o derivadas de un acto legítimo de autoridad, siempre que no incluyan la realización de los actos o la aplicación de los métodos a que se refiere esta Ley.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 6o.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -77,9 +77,9 @@ La Tortura en ningún caso se justificará ni por la peligrosidad de la persona 
 
 El ejercicio de la acción penal y la potestad de ejecutar las sanciones no prescribirán si el hecho encuadra la figura típica de Tortura.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 7o.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
 
@@ -95,9 +95,9 @@ Ninguna confesión o información que haya sido obtenida mediante tortura podrá
 
 No tendrá valor probatorio alguno la confesión rendida ante una autoridad policíaca; ni la rendida ante el Ministerio Público o autoridad judicial, sin la presencia del defensor o persona de confianza del inculpado y, en su caso, del traductor.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 10.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
 
@@ -123,9 +123,9 @@ Para fijar los montos correspondientes, el juez tomará en cuenta la magnitud de
 
 En términos de la Ley General de Víctimas, el Estado y los municipios estarán obligados a la reparación integral del daño, derivado de hechos delictivos en materia de tortura.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 11.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 

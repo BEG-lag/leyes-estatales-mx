@@ -893,17 +893,17 @@ VII. La participación ciudadana; y
 
 VIII. Las demás acciones relacionadas con las atribuciones de la Procuraduría.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
-
 ###### Artículo 64-B.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *ADICIONADO, P.O. 11 DE MAYO DE 2010*
 
 El informe que el Procurador envíe al Congreso del Estado, se hará de conocimiento del Gobernador del Estado, así como del Supremo Tribunal de Justicia del Estado, de los ayuntamientos y de los organismos autónomos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
-
 ###### Artículo 64-C.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *ADICIONADO, P.O. 11 DE MAYO DE 2010*
 

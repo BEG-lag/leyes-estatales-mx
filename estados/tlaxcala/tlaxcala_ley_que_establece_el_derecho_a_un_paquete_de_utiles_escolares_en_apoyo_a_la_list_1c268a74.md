@@ -21,9 +21,9 @@ congress_last_reform: '2010-09-01'
 
 Las disposiciones de esta ley tienen por objeto establecer el derecho a un paquete de útiles escolares, por ciclo escolar a todos los alumnos de escuelas públicas del Estado, en los niveles de preescolar, primaria y secundaria.
 
-*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
-
 ###### Artículo 2.
+
+*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
 
@@ -33,9 +33,9 @@ La Secretaría de Educación Pública del Estado y la Unidad de Servicios Educat
 
 Los alumnos inscritos en los niveles de preescolar, primaria y secundaria escolarizados en las escuelas públicas del Estado, tienen derecho a recibir gratuitamente un paquete de útiles escolares en apoyo a la lista oficial aprobada por la Secretaría de Educación Pública, en correspondencia con el ciclo escolar que inicien. La entrega del paquete de útiles escolares se realizará al momento de la entrega de los libros de texto gratuitos.
 
-*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
-
 ###### Artículo 4.
+
+*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
 
@@ -49,9 +49,9 @@ El Poder Legislativo del Estado deberá aprobar en el Presupuesto de Egresos cor
 
 En el ámbito de sus facultades el titular del Poder Ejecutivo del Estado expedirá la reglamentación del programa en el que se establezcan los requisitos y procedimientos necesarios para hacer efectivo los derechos que establece esta ley, así como los mecanismos para la evaluación y fiscalización del programa, remitiéndolos al Órgano de Fiscalización Superior del Estado.
 
-*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
-
 ###### Artículo 7.
+
+*N. DE E. EN RELACION CON LA ENTRADA EN VIGOR DEL PRESENTE ARTICULO, VEASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA LA LEY.*
 
 *REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2010*
 

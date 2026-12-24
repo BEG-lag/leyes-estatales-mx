@@ -460,9 +460,9 @@ Las declaraciones de nacimiento se harán presentando a la persona a registrar a
 
 Todos los registros de nacimiento llevados a cabo en la Oficialía del Registro Civil, serán gratuitos. El Oficial del Registro Civil expedirá sin costo la primera copia certificada del acta de registro de nacimiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 63.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3126,17 +3126,17 @@ El término para contradecir el reconocimiento será el de sesenta días, contad
 
 La madre que hubiere reconocido a su hijo podrá contradecir el reconocimiento hecho sin su consentimiento por un tercero; en tal caso quedará éste sin efecto, y la cuestión relativa a la paternidad se resolverá en el juicio contradictorio por ella iniciado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 436.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto o el reconocimiento se efectúe sucesivamente, ejercerán la patria potestad y darán cumplimiento a las obligaciones a su cargo de manera coordinada y respetuosa; en caso de que no lo hicieren, el Juez de Primera Instancia de lo Civil, oyendo a los padres, resolverá lo que creyere más conveniente a los intereses del menor.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 437.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2015)
 
@@ -3526,17 +3526,17 @@ Cuando los dos progenitores han reconocido al hijo nacido fuera de matrimonio y 
 
 Si viven separados se observará en su caso lo dispuesto en el artículo 436.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 470.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En los casos previstos en el artículo 436, cuando por cualquiera circunstancia deja de ejercer la patria potestad alguno de los padres, entrará a ejercerla el otro.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 471.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -4068,9 +4068,9 @@ Las niñas, niños y adolescentes expósitos o abandonados, se encuentran legalm
 
 La consideración de expósitos o abandonados se hará de conformidad con lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 546 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 

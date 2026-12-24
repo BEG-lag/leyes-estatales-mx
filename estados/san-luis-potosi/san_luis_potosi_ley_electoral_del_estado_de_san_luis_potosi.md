@@ -3773,9 +3773,9 @@ En todo caso, deberá garantizarse que las mujeres y los hombres indígenas ejer
 
 Salvo los casos previstos en la presente Ley, ninguna persona podrá registrarse como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral; tampoco podrá ser candidata o candidato para un cargo federal de elección popular y simultáneamente para otro del Estado, o de los municipios. Si el registro para el cargo de elección estatal ya estuviere hecho, se procederá a la cancelación automática del mismo.
 
-*[N. DE E.: EL 11 DE JULIO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VI, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 141/2022 Y SU ACUMULADA 152/2022, DECLARÓ LA INVALIDEZ EL SIGUIENTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 13 DE JULIO DE 2023]*
-
 ###### ARTÍCULO 271.
+
+*[N. DE E.: EL 11 DE JULIO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VI, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 141/2022 Y SU ACUMULADA 152/2022, DECLARÓ LA INVALIDEZ EL SIGUIENTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 13 DE JULIO DE 2023]*
 
 Los partidos políticos o coaliciones con derecho a participar en las elecciones estatales deberán registrar en por lo menos un distrito electoral con población igual o mayor al sesenta por ciento de población indígena, una fórmula de candidaturas personas indígenas para el cargo de diputaciones de mayoría relativa conformada por propietario y suplente, observando además el principio de paridad de género. Asimismo, el Consejo se encargará de vigilar el cumplimiento de la autoadscripción calificada para el registro de candidaturas de personas indígenas; y el porcentaje de población indígena requerido.
 

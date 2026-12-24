@@ -1519,9 +1519,9 @@ V. Brindar información a los profesionales, técnicos, auxiliares para la salud
 
 VI. Aprovechar todos los instrumentos y herramientas digitales para generar una cultura de salud, basada en información certera.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 28 DE JULIO DE 2025, PAGINAS DE LA 12 A LA 13.]*
-
 ###### ARTICULO 101.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 28 DE JULIO DE 2025, PAGINAS DE LA 12 A LA 13.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 28 DE JULIO DE 2025*
 

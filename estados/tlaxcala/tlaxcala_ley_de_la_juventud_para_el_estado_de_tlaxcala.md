@@ -797,9 +797,9 @@ Para el pago de un crédito económico se deberá fijar un tiempo fijo conforme 
 
 Por ningún motivo se podrá eximir la deuda del crédito económico, salvo en el supuesto en que por muerte o por resolución judicial se declare imposibilidad mental o física del deudor, o bien, según lo determine el comité técnico o su equivalente en el fideicomiso.
 
-*N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
-
 #### Capítulo III · Fideicomiso Estatal de Atención a la Juventud
+
+*N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
 
 *N. DE E. DE CONFORMIDAD CON EL DECRETO NO. 74, PUBLICADO EN EL P.O. DE 19 DE MAYO DE 2009, NO SE HACE REFERENCIA AL PRESENTE CAPITULO, MOTIVO POR EL CUAL SE DEJA A CONSIDERACION DEL USUARIO.*
 

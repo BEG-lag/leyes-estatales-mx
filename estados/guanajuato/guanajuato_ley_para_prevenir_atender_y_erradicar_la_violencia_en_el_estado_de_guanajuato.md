@@ -31,9 +31,9 @@ II. La organización y funcionamiento del Sistema Estatal para la prevención, a
 
 III. La coordinación entre el Estado y los municipios para prevenir, atender y erradicar la violencia.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 2.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 

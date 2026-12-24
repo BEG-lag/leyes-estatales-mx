@@ -419,9 +419,9 @@ nci es el número de habitantes del municipio i que haya convenido la coordinaci
 
 De darse el caso de creación de nuevos municipios, para los efectos de este artículo y como fuente de información para integrar los Componentes del monto de recaudación de impuesto predial y el número de habitantes, se considerará la información que aporte el municipio del cual se desincorpore a solicitud de la Secretaría. Lo anterior hasta en tanto no se cuente con los datos de las fuentes de información oficiales en lo referente a INEGI. Los datos que integren los montos de recaudación de impuesto predial y el número de habitantes, serán disminuidos a la información que hasta entonces formaba parte de los Componentes de los municipios a los que originalmente pertenecían.
 
-*[N. DE E. VÉASE REFORMA AL PRESENTE ARTÍCULO EN EL P.O. EDO. 25 DE SEPTIEMBRE DE 2024]*
-
 ###### Artículo 24.
+
+*[N. DE E. VÉASE REFORMA AL PRESENTE ARTÍCULO EN EL P.O. EDO. 25 DE SEPTIEMBRE DE 2024]*
 
 De la participación en la recaudación federal que le corresponda al Estado del Impuesto Especial Sobre Producción y Servicios, señalada en las fracciones I y II del artículo 4-A de la Ley de Coordinación Fiscal, referente al Impuesto a la Venta Final de Gasolinas y Diésel, los Municipios participarán del 20%, conforme a la formula siguiente:
 

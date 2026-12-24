@@ -21,9 +21,9 @@ La presente Ley es de orden público e interés social y de observancia obligato
 
 Todas las autoridades del Estado Libre y Soberano de Tlaxcala respetarán y garantizarán en todo momento el derecho de toda persona a ser protegida contra la tortura o cualquier otra conducta que afecte su integridad física o mental, a cuyo efecto adoptarán las medidas preventivas y correctivas que fueren necesarias en el ámbito de sus respectivas competencias. Ninguna actuación de los órganos del Estado deberá contravenir estas obligaciones por acción ni por omisión.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 2.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO POR ARTÍCULO CUARTO TRANSITORIO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA, P.O. 31 DE MAYO DE 2013)
 
@@ -39,9 +39,9 @@ Ninguna confesión o información que haya sido obtenida mediante tortura, podr�
 
 No tendrá valor probatorio alguno la confesión realizada ante una autoridad policíaca, ni la rendida ante el Ministerio Público, autoridad judicial o tutelar, sin la presencia del defensor o persona de confianza designada por el inculpado y, en su caso, del traductor.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 6.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO POR ARTÍCULO CUARTO TRANSITORIO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA, P.O. 31 DE MAYO DE 2013)
 

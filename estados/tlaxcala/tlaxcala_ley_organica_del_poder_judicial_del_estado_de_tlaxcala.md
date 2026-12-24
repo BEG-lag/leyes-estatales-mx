@@ -153,9 +153,9 @@ XII. Las autoridades laborales y de seguridad social, federales y estatales, y
 
 XIII. Los demás a quienes las leyes les confieran este carácter.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 2 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -181,17 +181,17 @@ El ingreso, formación, permanencia y demás aspectos inherentes a las servidora
 
 Los servidores públicos del Poder Judicial, en funciones, durante su encargo mantendrán el cumplimiento de los requisitos que se exigen para su nombramiento; asimismo, esta función es incompatible con cualquier otro empleo, cargo o comisión público o privado, hecha excepción de la actividad académica, si ésta no se contrapone con el horario normal de labores del Poder Judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 4 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 Queda prohibido a los funcionarios y empleados judiciales recibir cualquier ministración en dinero, aunque sea por concepto de gastos, así como gratificaciones, obsequios o contraprestación alguna por las diligencias que practiquen con motivo del ejercicio de su encargo, dentro o fuera de las horas de despacho.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 4 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -231,9 +231,9 @@ En materia penal, el imputado deberá ser juzgado antes de cuatro meses si se tr
 
 En caso de cumplirse con el plazo señalado en los párrafos que anteceden y que no se haya dictado sentencia, el órgano jurisdiccional que conozca del asunto deberá dar aviso inmediato al Tribunal de Disciplina Judicial y justificar las razones de dicha demora.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 6 Quáter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -303,9 +303,9 @@ En materia de administración de justicia para adolescentes los juzgados ejercer
 
 Los procedimientos relacionados con mecanismos alternativos de solución de controversias estarán a cargo del Centro Estatal de Mecanismos Alternativos de Solución de Controversias, a través de los especialistas, mediadores y conciliadores adscritos a dicho centro, conforme a lo dispuesto en la Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Tlaxcala, y en la Ley de Mecanismos Alternativos de Solución de Controversias en materia penal aplicable.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 8 Quater.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 2 DE JUNIO DE 2011*
 
@@ -463,9 +463,9 @@ Las sesiones ordinarias del Pleno se celebrarán cada quince días; las extraord
 
 Las sesiones se realizarán en el salón de plenos de la sede del Tribunal, salvo que por acuerdo del Pleno se determine otro lugar.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 23.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -473,9 +473,9 @@ Las sesiones del Pleno serán públicas, excepto cuando así lo disponga el prop
 
 Los Magistrados asistentes a cada sesión deberán firmar las actas que se levanten al efecto.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 24.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
 
@@ -497,9 +497,9 @@ Siempre que un Magistrado disintiere de la mayoría formulará voto particular, 
 
 Los Magistrados no deberán retirarse del Pleno hasta que el Presidente dé por concluida la sesión, a no ser que sobrevenga una causa justificada, calificada por el mismo Pleno.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 25.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2008*
 
@@ -797,9 +797,9 @@ II. Civil, Familiar y Mercantil.
 
 Las Salas tendrán su residencia oficial en Ciudad Judicial en la comunidad de Santa Anita Huiloac del Municipio de Apizaco.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 32.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
@@ -927,9 +927,9 @@ VIII. Las excusas y recusaciones con causa, de los jueces del ramo civil, famili
 
 IX. Las demás que determinen las Leyes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 37.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO, P.O. 21 DE AGOSTO DE 2013)
 
@@ -951,9 +951,9 @@ IX. Las demás que determinen las Leyes.
 
 En materia penal y en justicia especializada para adolescentes, para efectos del Sistema de Justicia Penal Acusatorio Oral, el recurso de apelación será conocido por la Sala Penal y Especializada en Administración de Justicia para Adolescentes, la cual actuará de forma colegiada para el conocimiento de recursos que provengan de tribunales colegiados y en el caso de aquellos que provengan de jueces unitarios será conocido por un magistrado de la propia Sala, según el tumo que corresponda.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 40.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2015*
 
@@ -1011,9 +1011,9 @@ IX. Las demás que determinen las Leyes.
 
 Las atribuciones señaladas en la fracción VIII de este artículo serán ejercidas en forma unitaria por el magistrado que se designe para tal efecto, de entre sus integrantes, conforme al artículo siguiente.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 40 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO QUINTO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2015*
 
@@ -1455,9 +1455,9 @@ III. (DEROGADA, P.O. 26 DE AGOSTO DE 2025)
 
 IV. Los demás asuntos que les encomienden las Leyes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 50 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1511,9 +1511,9 @@ Corresponde a los Jueces del Juicio Oral Penal conocer del juicio oral penal en 
 
 El Órgano de Administración Judicial, mediante acuerdos determinará la forma en que dichos jueces fungirán como titular de la Presidencia, Secretario y Vocal en las audiencias de Juicio Oral.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 50 Quáter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1533,9 +1533,9 @@ VI. Resolver sobre la admisión de las pruebas que se desahogarán en la audienc
 
 VII. Ejercer las demás atribuciones que esta Ley o las demás leyes le otorguen.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 50 Quinquies.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1545,9 +1545,9 @@ I. Los asuntos de administración de justicia para adolescentes que les sean pla
 
 II. Los demás asuntos que les encomienden las leyes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 50 Sexies.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1571,9 +1571,9 @@ VI. Las demás atribuciones que esta y otras leyes le asignen.
 
 El Centro Estatal de Mecanismos Alternativos de Solución de Controversias conocerá de los asuntos que la Ley de la materia le confiere y contará con el personal necesario para su funcionamiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 50 Octies.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1655,9 +1655,9 @@ XV. Practicar las diligencias que le correspondan conforme a la Ley, y
 
 XVI. Las demás que le confiera la Ley.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 52 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1883,9 +1883,9 @@ Los proyectistas formularán los proyectos de resoluciones que les encomiende el
 
 Las y los Proyectistas cubrirán las ausencias temporales de las y los Secretarios de Acuerdos de los Juzgados.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 #### Capítulo Sexto · De los Administradores de Oficina
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
 
@@ -1935,9 +1935,9 @@ XI. Dar seguimiento a los plazos judiciales que restrinjan la libertad personal 
 
 XII. Las demás que determine la Ley, el Pleno del Tribunal o el Órgano de Administración Judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 60 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -2365,9 +2365,9 @@ XV. Las demás que determinen las leyes, el Pleno, los reglamentos y acuerdos ge
 
 El Órgano de Administración Judicial contará con una Secretaria o Secretario Ejecutivo del Pleno, cuya estructura y atribuciones serán determinadas por el Pleno del Órgano de Administración Judicial mediante acuerdos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 73.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
@@ -2405,9 +2405,9 @@ La Secretaria o Secretario Ejecutivo del Pleno, a través de la Junta de Coordin
 
 La Secretaria o Secretario Ejecutivo del Pleno del Órgano de Administración Judicial deberá presentar quejas o denuncias ante el Tribunal de Disciplina Judicial, así como proporcionar al Tribunal de Disciplina Judicial, la información y documentación que pueda constituir indicio o medios de prueba en la investigación y determinación de responsabilidades administrativas de las personas trabajadoras del Poder Judicial del Estado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 75.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
@@ -2489,9 +2489,9 @@ La Tesorería contará con el Departamento de Contabilidad y el personal de apoy
 
 La Contraloría es un órgano auxiliar del Órgano de Administración Judicial con independencia técnica y de gestión, competente para realizar las auditorías, revisiones e inspecciones con el propósito de verificar el cumplimiento a la normativa aplicable; promover, evaluar y fortalecer el buen funcionamiento del control interno, así como para investigar hechos relacionados con los procedimientos de responsabilidad administrativa cometidos por los servidores públicos que desempeñen funciones administrativas, en los términos establecidos en las disposiciones jurídicas aplicables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 79.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -2701,25 +2701,25 @@ El Órgano de Administración Judicial emitirá un acuerdo en el que se establez
 
 El Consejo de la Judicatura emitirá un acuerdo en el que se establezcan las bases y el procedimiento para la depuración del archivo general del Poder Judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 86 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 El Tribunal remitirá al archivo los expedientes respectivos. Para su resguardo se llevará un libro en el que se hará constar, en forma de inventario, los expedientes que contenga cada remisión y al pie de este inventario pondrá su recibo correspondiente, el titular del archivo.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 86 Quáter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
 La extracción de expedientes o documentos del Archivo Judicial, sólo podrá realizarse mediante orden escrita de la autoridad que lo haya remitido al archivo o de quien legalmente la sustituya. La orden se colocará en el lugar que ocupó el expediente extraído y el documento respectivo de salida será suscrito por persona autorizada.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 86 Quinquies.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -2915,9 +2915,9 @@ El Instituto de Especialización Judicial es el órgano auxiliar del Órgano de 
 
 Para ser Director del Instituto de Especialización Judicial se requerirá cumplir con los requisitos previstos en el Artículo 73 de esta Ley, con excepción de la profesión, que deberá ser de Maestro en Derecho y preferentemente con Doctorado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 89.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -2975,9 +2975,9 @@ Los servidores públicos del Poder Judicial estarán obligados a asistir a los c
 
 El Órgano de Administración Judicial determinará los casos en los que el Instituto de Especialización Judicial llevará a cabo cursos de preparación, previos a la aplicación de los exámenes correspondientes a las distintas categorías que conforman la carrera judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 92 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3079,9 +3079,9 @@ Los miembros del jurado podrán ser recusados con causa debidamente probada, con
 
 El examen de oposición es el procedimiento cuyo objetivo será comprobar la idoneidad de los servidores públicos del Poder Judicial o quienes aspiren a ingresar a la Carrera Judicial. Será abierto a todos los abogados de la entidad sin discriminación alguna.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 97 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3617,9 +3617,9 @@ III. Los precedentes obligatorios del Tribunal se interrumpirán y dejarán de t
 
 IV. El Pleno del Tribunal Superior de Justicia resolverá las contradicciones existentes entre los precedentes obligatorios que emitan sus Salas, las cuales podrán ser denunciadas por los Magistrados, Jueces, el Procurador General de Justicia del Estado o cualquiera de las partes que hayan intervenido en los juicios respectivos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 109.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3637,9 +3637,9 @@ El Tribunal Superior de Justicia realizará la compilación, sistematización y 
 
 El Boletín Judicial es el órgano oficial de publicación de los acuerdos y resoluciones del día, edictos, convocatorias, avisos judiciales, precedentes obligatorios y las resoluciones del Tribunal de Control Constitucional que prevé la Ley, así como las demás disposiciones de interés general.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 111.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3653,9 +3653,9 @@ El titular de la oficina del Boletín Judicial será el responsable de su edici�
 
 Los servidores públicos adscritos a dicho órgano serán nombrados y removidos por el Órgano de Administración Judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE SECCIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ##### Sección Segunda · Dirección de Información y Comunicación Social
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE SECCIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3667,9 +3667,9 @@ Los servidores públicos adscritos a dicho órgano serán nombrados y removidos 
 
 La Dirección de Información y Comunicación Social es el órgano encargado de la difusión y comunicación de las actividades del Poder Judicial del Estado de Tlaxcala.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 112 Ter.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 
@@ -3703,9 +3703,9 @@ El Tribunal Superior de Justicia publicará una revista en la que se den a conoc
 
 El Instituto de Especialización se encargará de todos los trabajos concernientes a la publicación de la Revista.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 114 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 21 DE AGOSTO DE 2013*
 

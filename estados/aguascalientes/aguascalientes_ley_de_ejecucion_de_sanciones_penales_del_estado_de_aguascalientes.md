@@ -23,9 +23,9 @@ Las disposiciones de esta Ley son de orden público e interés social y tienen p
 
 En todo lo no previsto por esta Ley, se aplicará supletoriamente lo establecido en el Código Penal y el Código Procesal, siempre que no contravengan los principios que rigen a este ordenamiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 2°.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -343,9 +343,9 @@ El Magistrado Especializado en Ejecución de Penas y Medidas de Seguridad tendr�
 
 El Magistrado Especializado en Ejecución de Penas y Medidas de Seguridad, será competente para conocer el recurso de apelación que se interponga contra las resoluciones que dicten los jueces de ejecución.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 22.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -373,9 +373,9 @@ El Ministerio Público intervendrá en las actuaciones y diligencias legales que
 
 En los procedimientos de ejecución de las penas y medidas de seguridad habrá, por lo menos, un defensor de oficio o el particular que designe el sentenciado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 28.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
 
@@ -387,9 +387,9 @@ Durante la ejecución de sentencia o medida judicial el ejercicio de la defensa 
 
 El departamento técnico jurídico del Centro, coordinará sus actividades con las de los defensores nombrados, a fin de brindar asesoría legal a los detenidos, procesados y sentenciados.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 30.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE MAYO DE 2013*
 
@@ -1611,9 +1611,9 @@ Todas las cantidades que se reciban por concepto de pago de reparación de daño
 
 Estas disposiciones serán aplicables, en lo conducente, cuando se trate de ejecutar el pago de reparación de daños y perjuicios en los procedimientos especiales para inimputables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 174.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO, P.O. 20 DE MAYO DE 2013)
 

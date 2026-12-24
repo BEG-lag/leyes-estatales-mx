@@ -554,9 +554,9 @@ Cuando las autoridades del Estado de Aguascalientes o de sus Municipios, en el �
 
 Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en territorio nacional, o haya sido trasladado legalmente pero retenido ilícitamente, las autoridades del Estado de Aguascalientes, o las de sus Municipios, en el ámbito de sus respectivas competencias, estarán obligadas a coadyuvar en su localización, a través de los programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños y en la sustanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata, cuando la misma resulte procedente conforme a los tratados internacionales en materia de sustracción de menores.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 19 DE JUNIO DE 2023, PÁGINAS DE LA 3 A LA 4.]*
-
 ###### Artículo 26.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 19 DE JUNIO DE 2023, PÁGINAS DE LA 3 A LA 4.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2023*
 

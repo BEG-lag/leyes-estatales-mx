@@ -537,9 +537,9 @@ La educación especial deberá contar con el personal interdisciplinario técnic
 
 Todo personal que intervenga en la educación especial deberá poseer la especialización, experiencia y aptitudes necesarias, dará un trato humano y profesional, se procurará que en el área de elaboración de los programas correspondientes se cuente además con título profesional.
 
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO ÚNICO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
-
 ###### ARTICULO 43.
+
+*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO ÚNICO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO, P.O. 7 DE NOVIEMBRE DE 2016*
 

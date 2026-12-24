@@ -98,21 +98,21 @@ Para los efectos de esta Ley se entiende por cuota la cantidad equivalente al sa
 
 OBJETO.- La realización de actividades, por los conceptos comprendidos en los artículos 20 y 81 de la Ley Federal de Impuesto Sobre Ingresos Mercantiles, excepto los señalados en la fracción VIII de este último precepto, que se lleven a cabo o surtan sus efectos dentro del territorio del Estado. Son también objeto de este Impuesto, las actividades o la explotación previstas en las fracciones III, IV y V, del Artículo 14 de esta Ley.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 12.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 SUJETOS.- Las personas físicas, las personas morales, así como las unidades económicas sin personalidad jurídica que realicen los conceptos gravados.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 13.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 BASE.- Los ingresos totales que se obtengan por los conceptos gravados.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 14.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 CLASIFICACION SUJETOS.- Para los efectos de este impuesto, los causantes se clasifican en mayores, menores y especiales.
 
@@ -142,17 +142,17 @@ VI.- Granjas o instalaciones avícolas productoras de huevo comercial y de huevo
 
 VII.- Granjas o instalaciones avícolas productoras de pollo de engorda.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 15.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 TASA MENORES.- Los causantes menores pagarán impuestos, a cuota fija, de \$ 75.00 a \$ 400.00 mensuales, de acuerdo con el capital en giro, el volúmen de operaciones, el sector en que estén ubicados y su categoría.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 16.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 TASA MAYORES.- Los causantes mayores pagarán el impuesto, de acuerdo con la siguiente tarifa:
 
@@ -234,9 +234,9 @@ Las base, para aplicar la tabla anterior, será el ingreso total obtenido por lo
 
 En el caso de iniciación de operaciones, el impuesto será fijado con base en una estimación de los ingresos esperados para el ejercicio fiscal. Al finalizar el ejercicio, se determinará el ingreso anual proporcional y se ajustará el impuesto a cargo del causante.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 17.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 1978*
 
@@ -284,29 +284,29 @@ g).- Los comprendidos en la fracción VII liquidarán bimestralmente la cantidad
 
 Para fijar las cuotas señaladas en los incisos b), c), d), y e), el Tesorero Municipal tomará en consideración el capital invertido en los negocios, el volúmen de sus operaciones, el sector en que se encuentren ubicados y su categoría.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 18.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 DECLARACIONES.- Los causantes especiales deberán presentar una manifestación mensual de ingresos en las formas aprobadas por la Tesorería Municipal.
 
 Los causantes indicados en la Fracción VII del Artículo 81 de la Ley Federal de impuestos Sobre Ingresos Mercantiles, están obligados a presentar manifestación mensual y a liquidar el impuesto en la Tesorería correspondiente al Municipio donde se encuentren ubicados los bienes.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 19.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 El Tesorero Municipal tendrá facultad de aplicar las cuotas de los causantes mayores, menores y especiales.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 20.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 EMPADROMANIENTO.- Los sujetos de este impuesto está obligados a empadronarse, dentro de los diez días siguientes a la fecha del inicio de operaciones. Quienes estén obligados a recabar autorización previa para operar, se empadronarán dentro del mismo término, contando a partir de la fecha de autorización.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 21.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 EXENCIONES.- Están exceptuados del pago de este impuesto:
 
@@ -638,11 +638,11 @@ CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVA
 
 SE FACULTA A LOS AYUNTAMIENTOS PARA PODER OTORGAR UN SUBSIDIO DE HASTA UN 100% DEL INCREMENTO DEL IMPUESTO PREDIAL PARA EL EJERCICIO FISCAL EN EL QUE SE HAYA APROBADO UNA ACTUALIZACIÓN DE LOS VALORES UNITARIOS DE SUELO O CONSTRUCCIÓN EN LOS USOS DE SUELO DE CASA HABITACIÓN.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2005*
-
 *NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 21 Bis-12-A.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2005*
 
 Las personas físicas mayores de 70 años de edad podrán optar por pagar el impuesto predial correspondiente a su vivienda, hasta el momento en que se transmita la propiedad del inmueble, siempre y cuando no tengan en propiedad o posesión otro inmueble en el Estado, y sus ingresos mensuales no excedan de 4 cuotas elevadas al mes.
 
@@ -928,11 +928,11 @@ CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVA
 
 SE FACULTA A LOS AYUNTAMIENTOS PARA PODER OTORGAR UN SUBSIDIO POR HASTA EL 100% SOBRE EL EXCEDENTE DEL 2% DE LA TASA DEL IMPUESTO SOBRE ADQUISICIÓN DE INMUEBLES.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1981*
-
 *NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 28 Bis 2.
+
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1981*
 
 Para efectos de este impuesto se entiende por adquisición, la que se derive de:
 
@@ -1408,41 +1408,41 @@ D I V E R S O S
 
 OBJETO.- La adquisición de primera mano de productos citrícolas cultivados en el Estado.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 1.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 SUJETOS.- Son sujetos del Impuesto las personas físicas o morales que, habitual o accidentalmente adquieran los productos a que se refiere el artículo anterior.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 2.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 TASA.- Los sujetos pagarán por concepto de este Impuesto, \$ 10.00 por tonelada de productos gravados.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 3.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 CAUSACION.- El impuesto se causará al adquirirse, por cualquier título, los productos citrícolas y deberá pagarse en la Tesorería Municipal, en cuya jurisdicción se encuentre ubicado el predio productor, antes de que se extraiga del mismo o de sus bodegas o almacenes los productos gravados.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 4.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 RESPONSABILIDAD SOLIDARIA.- El poseedor por cualquier título de predios destinados a la explotación citrícola, el almacenista, los intermedios, los transportistas y las asociaciones o sociedades de productores, en su caso, deberán exigir la comprobación del pago del impuesto a que se refiere este capítulo, siendo solidariamente responsables de su pago.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 5.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
@@ -1450,9 +1450,9 @@ DECLARACIONES.- A fin de liquidar el impuesto el adquirente deberá presentar an
 
 El pago se hará constar en cada uno de los ejemplares de la declaración.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 6.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
@@ -1462,17 +1462,17 @@ Una copia de la autorización indicada en el párrafo anterior deberá entregar 
 
 Si el transporte se autoriza para una bodega, depósito o planta beneficiadora, ubicada dentro del Estado y posteriormente se envían los productos, total o parcialmente a otros lugares, deberá ampararse su transporte con una nueva guía que deberá expedir la Tesorería Municipal correspondiente, previa la comprobación de pago del impuesto por sus productos.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 7.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 Para los efectos de este impuesto se entenderá la adquisición de los productos gravados, por el hecho de que se extraigan del predio en que se produjeron.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 41 Bis 8.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
@@ -2896,9 +2896,9 @@ CEDULA DE EMPADRONAMIENTO.- La Tesorería Municipal expedirá la cédula corresp
 
 Por la expedición de la cédula de empadronamiento se cobrará una cuota de \$200.00.
 
-*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
-
 ###### Artículo 61.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 1978*
 
@@ -3300,9 +3300,9 @@ A quien se le autorice realizar un fraccionamiento funerario o cementerio ceder�
 
 Las personas físicas o morales que soliciten el trámite de relotificaciones o subdivisiones, en su caso deberán complementar proporcionalmente las áreas para equipamientos y fines públicos, o pagarlas al Municipio, cuando proceda, en los términos a que se refieren los artículos 201, 221 y 222 en correlación con el artículo 205, fracción II, de la citada Ley; tratándose de inmuebles en los que los lotes resultantes cuenten o vayan a contar con el uso habitacional unifamiliar, se deberán pagar al Municipio el equivalente del porcentaje a ceder en efectivo, según valor catastral.
 
-*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
-
 ### TITULO QUINTO · Productos
+
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
 
 *REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
 
@@ -3338,9 +3338,9 @@ VI.- Venta de impresos, formatos y papel especial.
 
 VII.- No especificados.
 
-*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
-
 ### TITULO SEXTO · Aprovechamientos
+
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
 
 *REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
 
@@ -3378,9 +3378,9 @@ Formarán parte de los Ingresos Municipales las participaciones que les concedan
 
 Las participaciones a los Municipios en los impuestos y en las participaciones del Estado, serán y se recaudarán en la forma que dispongan las Leyes de la materia.
 
-*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
-
 ### TITULO SEPTIMO
+
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
 
 *REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
 
@@ -3526,9 +3526,9 @@ No causan impuestos los bienes del dominio público de los Municipios, del Estad
 
 El C. Presidente Municipal hará las declaraciones generales o especiales que correspondan y podrán asimismo eximir de impuestos en cualquier otro caso, en que el producto de una actividad se destine a fines de interés público debidamente comprobados.
 
-*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
-
 ###### Artículo 91.
+
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 

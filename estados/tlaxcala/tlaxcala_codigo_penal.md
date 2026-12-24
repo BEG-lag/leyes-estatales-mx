@@ -3074,9 +3074,9 @@ XI. Existe odio cuando el sujeto activo lo comete por prejuicio, por uno o más 
 
 El aborto es la expulsión del producto de la preñez antes del tiempo en que el feto puede vivir.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.*
-
 ###### Artículo 242.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.*
 
 *REFORMADO, P.O. 5 DE DICIEMBRE DE 2013*
 

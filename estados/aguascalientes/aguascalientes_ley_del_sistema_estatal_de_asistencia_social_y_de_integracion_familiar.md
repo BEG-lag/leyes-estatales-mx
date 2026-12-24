@@ -39,9 +39,9 @@ Para los efectos de lo mencionado en el párrafo anterior, el Gobierno del Estad
 
 Para los efectos de esta Ley se entiende por asistencia social, al conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan al individuo, un desarrollo integral, así como a la protección física, mental y social de personas en estado de necesidad, desprotección o desventaja física, mental o por su condición migratoria tendiente a lograr su incorporación a una vida plena y productiva en sociedad, en cualquier lugar donde se encuentren.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 22 DE JULIO DE 2024, PÁGINA 7.]*
-
 ###### ARTICULO 4o.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. 22 DE JULIO DE 2024, PÁGINA 7.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE JULIO DE 2024*
 

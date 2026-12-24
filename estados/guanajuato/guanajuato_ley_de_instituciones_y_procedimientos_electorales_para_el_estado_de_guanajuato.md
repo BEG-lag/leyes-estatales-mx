@@ -2619,9 +2619,9 @@ VIII. Notificar al Congreso del Estado y a los ayuntamientos respectivos, de la 
 
 IX. Las demás funciones que le señale la Constitución del Estado y esta Ley.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 29 DE MAYO DE 2020, PÁGINA 50.]*
-
 ###### Artículo 164.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 29 DE MAYO DE 2020, PÁGINA 50.]*
 
 Corresponde al Pleno del Tribunal Estatal Electoral:
 

@@ -303,9 +303,9 @@ IV. Contar con experiencia en las materias de su área, de cuando menos tres añ
 
 V. Gozar de buena reputación y prestigio profesional.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 13.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -335,9 +335,9 @@ III. Proponer al Director General las políticas en materia de defensa penal y d
 
 IV. Las demás que sean necesarias para cumplir con los objetivos específicos del área a su cargo.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 14.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -469,9 +469,9 @@ V. Inducir a sus representados a celebrar acuerdos con la parte contraria, aprov
 
 VI. Incumplir cualquiera de las demás obligaciones que se establecen en las otras normas aplicables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 19.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -489,9 +489,9 @@ El Instituto contará con Defensores Públicos especializados en Sistema Penal A
 
 De igual manera, el Instituto contará con Defensores Públicos especializados en responsabilidades administrativas, los cuales deberán asignarse inmediatamente sin más requisitos que la solicitud formulada por el presunto responsable, la autoridad substanciadora o la resolutora, según sea el caso, conforme a la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 21.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2015*
 
@@ -523,9 +523,9 @@ III.- Interponer los recursos e incidentes que procedan y, en su caso, el juicio
 
 IV.- Las demás que determinen las leyes y el reglamento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 22 BIS.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2015*
 
@@ -553,9 +553,9 @@ Los defensores públicos deberán excusarse de aceptar o continuar la defensa de
 
 El Instituto podrá, con cargo a un fondo público que le será asignado; apoyar a los imputados de escasos recursos con el otorgamiento de cauciones y fianzas de interés social.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 23 TER.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
@@ -621,9 +621,9 @@ VI. Las personas que por cualquier razón social o económica tengan la necesida
 
 VII. En materia civil y mercantil ubicarse dentro de las cuantías que establezca el reglamento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 26.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -657,9 +657,9 @@ IV. Desaparezcan las causas socioeconómicas que dieron origen a la prestación 
 
 V. El usuario autorice en el procedimiento judicial correspondiente a un abogado particular.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 28.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -735,9 +735,9 @@ IV. Aprobar los exámenes de ingreso y oposición correspondientes.
 
 V. (DEROGADA, P.O. 1 DE JULIO DE 2024)
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 29 TER.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
@@ -763,9 +763,9 @@ IX. Consultar información en entidades públicas y privadas que manejen bases d
 
 X. Las demás que establezcan las leyes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 29 QUATER.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
@@ -831,9 +831,9 @@ V. Todos aquellos defensores particulares que ingresen a la lista, deberán pres
 
 VI. Los defensores particulares contratados por el Instituto, podrán hacer donación a éste de una parte de los honorarios que les corresponda percibir por su actuación profesional. Dichas donaciones serán deducibles de impuestos en los términos que establezcan las disposiciones fiscales.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 31.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -909,9 +909,9 @@ El ejercicio de los recursos del Instituto se ajustará siempre a los criterios 
 
 El Instituto contará con un órgano de vigilancia a través de un Comisario Público y su respectivo suplente, quienes serán designados por la persona Titular del Poder Ejecutivo, quien escuchará y analizará las propuestas que le formulen la persona titular de la Secretaría General de Gobierno y la Contraloría del Estado, para tal efecto.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 36.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -969,9 +969,9 @@ El personal del Instituto se regirá por las disposiciones del Estatuto Jurídic
 
 El personal del Instituto estará incorporado en los términos de la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTICULO 39.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 (DEROGADO, P.O. 20 DE NOVIEMBRE DE 2013)
 
@@ -1005,17 +1005,17 @@ Del Servicio Profesional de Carrera
 
 El ingreso y la promoción de los servidores públicos del Instituto de Asesoría y Defensoría se hará mediante un Sistema Profesional de Carrera, el cual se regirá por los principios de profesionalismo, objetividad, independencia, antigüedad, calidad y eficiencia.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 42 TER.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Servicio Profesional de Carrera del Instituto garantizará la igualdad de oportunidades laborales, así como la estabilidad, permanencia, remuneración adecuada, capacitación y garantías de seguridad social para los asesores y defensores públicos, investigadores, peritos y personal técnico, en los términos que señale la Ley del Servicio Civil de Carrera del Estado de Aguascalientes y demás disposiciones normativas aplicables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### ARTICULO 42 QUATER.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO SEGUNDO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 

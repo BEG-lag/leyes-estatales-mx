@@ -4658,9 +4658,9 @@ a) Camionetas o camiones por hora | \$370.00
 
 b) Canastilla hidráulica por hora | \$870.00
 
-*Nota: Estas tarifas no aplican en temporada de feria.*
-
 ###### ARTÍCULO 255.
+
+*Nota: Estas tarifas no aplican en temporada de feria.*
 
 Se deberá dejar en la Dirección de Finanzas y Administración un depósito equivalente a la tarifa establecida en el artículo 254, por el derecho del uso de bien inmueble como garantía para cubrir cualquier desperfecto ocasionado, una vez que la autoridad municipal verifique a la entrega de este que se encuentra en buenas condiciones este depósito será devuelto.
 

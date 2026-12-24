@@ -289,9 +289,9 @@ Cuando los hechos denunciados mediante queja no sean competencia de la Comisión
 
 La Comisión Estatal de Derechos Humanos, para el caso de autoridades y servidores públicos del Estado y municipios donde se haya demostrado la existencia de la conducta discriminatoria denunciada, formulará la recomendación que corresponda y procederá a presentar las quejas o denuncias ante las autoridades que resulten competentes, de acuerdo a lo establecido por la Ley General de Responsabilidades Administrativas y por la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, para los efectos de instauración de los procedimientos de responsabilidad e imposición de las sanciones respectivas. Las recomendaciones formuladas por la Comisión Estatal de Derechos Humanos constituirán la base de su acción.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### ARTÍCULO 22.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 

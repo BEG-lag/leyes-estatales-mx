@@ -369,9 +369,9 @@ VIII. Las demás atribuciones que establezca el Reglamento Interior.
 
 La Junta de Gobierno se reunirá en sesiones ordinarias una vez cada tres meses, y extraordinarias, cuantas veces sea necesario en los términos que establezca el Reglamento Interior y tomará sus decisiones por mayoría de votos de los integrantes presentes.
 
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
-
 ###### Artículo 16.
+
+*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO, P.O. 22 DE AGOSTO DE 2016*
 
@@ -397,9 +397,9 @@ La Procuraduría, dentro del ámbito de su competencia, iniciará sus actuacione
 
 Los procedimientos de la Procuraduría se regirán por los principios de simplificación, agilidad, economía, información, precisión, legalidad, transparencia e imparcialidad, salvaguardando el legítimo interés de toda persona para solicitar la defensa y protección de su derecho a gozar de un ambiente adecuado para su desarrollo, salud y bienestar.
 
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
-
 ###### Artículo 20.
+
+*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
 
@@ -431,9 +431,9 @@ Las denuncias que se tengan por no presentadas, así como los reportes de los me
 
 Las agrupaciones u organizaciones de particulares podrán presentar denuncias en los términos de esta Ley, designando un representante.
 
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
-
 ###### Artículo 23.
+
+*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE AGOSTO DE 2016*
 

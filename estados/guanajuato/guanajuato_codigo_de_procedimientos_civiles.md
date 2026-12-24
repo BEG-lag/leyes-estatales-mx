@@ -497,9 +497,9 @@ Si fuere insuficiente el apremio, se procederá contra el rebelde por el delito 
 
 Todo juez y magistrado, actuará con secretario en funciones o con el que sea habilitado en autos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 61-A.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -531,9 +531,9 @@ Los secretarios cuidarán de que los expedientes sean exactamente foliados al ag
 
 El secretario guardará, con la seguridad debida, bajo su responsabilidad, los documentos originales que presenten los interesados. Al expediente se agregarán copias cuidadosamente cotejadas y autorizadas por el mismo secretario, sin perjuicio de que, a petición verbal de cualesquiera de los interesados, se le muestren los originales.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 66.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -851,9 +851,9 @@ En caso de enfermedad debidamente comprobada del que deba declarar, el tribunal 
 
 Cuando el emplazamiento se haya hecho por edictos y el juicio se siga en rebeldía, la citación para absolver posiciones, se hará publicando la determinación por dos veces consecutivas en el Periódico Oficial del Estado y por dos veces seguidas en uno de los diarios de mayor circulación en el Partido Judicial o en uno del más próximo si no existieran diarios en aquél. En igual forma se notificará la sentencia definitiva, en cuyo caso sólo se publicarán los puntos resolutivos.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 122.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -991,9 +991,9 @@ Las partes sólo podrán objetar los documentos aportados y presentados por su c
 
 La prueba pericial tendrá lugar en las cuestiones de un negocio relativas a alguna ciencia o arte, y en los casos en que expresamente lo previene la ley.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 146-A.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2012*
 
@@ -2045,9 +2045,9 @@ Las notificaciones, citaciones y emplazamientos, se efectuarán, lo más tarde, 
 
 La resolución en que se mande hacer una notificación, citación o emplazamiento, expresará el objeto de la diligencia y los nombres de las personas con quienes ésta deba practicarse.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 314.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2055,9 +2055,9 @@ Todos los litigantes, en el primer escrito o en la primera diligencia judicial e
 
 Igualmente deben señalar el domicilio en que ha de hacerse la primera notificación a la persona o personas contra quienes promuevan o las que les interese que se notifique, por la intervención que deban tener en el asunto.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 315.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2099,9 +2099,9 @@ IV. En los casos de requerimiento, a la persona que deba cumplirlo; y
 
 V. En los demás casos en que la ley expresamente lo disponga.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 318-A.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2783,9 +2783,9 @@ Si al vencimiento del término concedido no se acredita ante el juzgador que se 
 
 En el caso de la medida autorizada en la fracción V del artículo 401, el órgano jurisdiccional, con base en las disposiciones aplicables, requerirá a las empresas de prestación de servicios en materia de medios electrónicos que realicen las acciones necesarias para su cumplimiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 411.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -5595,9 +5595,9 @@ Al inicio de las audiencias el personal judicial de apoyo del juez, hará consta
 
 Al término de las audiencias, en la actuación correspondiente, el juez asentará su firma electrónica certificada en el medio de almacenamiento electrónico, óptico o de cualquier otra tecnología.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 790.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 

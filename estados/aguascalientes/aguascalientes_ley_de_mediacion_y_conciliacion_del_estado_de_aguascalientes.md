@@ -114,9 +114,9 @@ La resolución emitida por el Director del Centro de Mediación y Conciliación 
 
 Habiéndose declarado procedente la queja sin haber sido ésta recurrida, o tras haber sido desestimado el medio de impugnación interpuesto, el mediador o conciliador responsable quedará inhabilitado para obtener la certificación y el registro del Centro de Mediación, por el término señalado en la misma resolución.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 11.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 25 DE MARZO DE 2013*
 
@@ -230,9 +230,9 @@ IX. Vigilar que los mediadores y conciliadores dependientes del Centro a su carg
 
 X. Recibir las quejas que se presenten en contra de los mediadores o conciliadores Oficiales y Privados, practicar la investigación del caso, respetando el derecho de audiencia del interesado y tomar la resolución que corresponda, debiendo levantar al efecto las actas respectivas.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 21.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 25 DE MARZO DE 2013*
 
@@ -332,9 +332,9 @@ Cuando en el convenio se imponga a una de las partes la obligación de otorgar e
 
 Tampoco podrá considerarse como reparación del daño, el apoyo psicoemocional que el Ejecutivo brinda a la víctima del delito y que disminuye el impacto de éste.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 #### CAPITULO SEXTO · De la Justicia Restaurativa
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE CAPÍTULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE MARZO DE 2013*
 
@@ -368,33 +368,33 @@ VI.- Equidad: Los Mecanismos Alternativos propiciarán condiciones de equilibrio
 
 VII.- Honestidad: Los Intervinientes y el Facilitador deberán conducir su participación durante el mecanismo alternativo con apego a la verdad.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 35.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten servicios alternativos de solución de conflictos, podrán conocer de aquellos asuntos que puedan resolverse mediante acuerdos reparatorios o suspensión condicional del procedimiento a que se refiere el Código de Procedimientos Penales para el Estado de Aguascalientes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 36.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten medios alternativos de solución de conflictos, intervendrán en aquellos asuntos en que el Ministerio Público o Juez haya ordenado la intervención de un especialista en mediación o conciliación con la finalidad de resolver el conflicto buscando un resultado restaurativo, para lo cual remitirá los antecedentes del caso.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 37.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Recibida la solicitud, se turnará a quien corresponda para que califique el conflicto, lo turne al especialista correspondiente que se ocupará del asunto, quien invitará a la víctima u ofendido y al imputado a una sesión que puede ser conjunta, o separada, que tendrá como finalidad clarificar el procedimiento y los efectos del mismo, para que una vez que hayan manifestado su voluntad de participar, puedan iniciar la búsqueda de acuerdos que permitan la elaboración del convenio.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 38.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
@@ -402,9 +402,9 @@ Si la víctima u ofendido no desea participar o decide no continuar con el proce
 
 Se entiende que hay negativa a someterse a la justicia restaurativa, cuando la víctima u ofendido o el imputado no atienden a dos invitaciones consecutivas para las sesiones de justicia restaurativa.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 39.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
@@ -412,57 +412,57 @@ En los casos que sea procedente, el especialista se encargará de realizar las s
 
 Las fechas, horarios y duración de las sesiones serán acordadas por las partes a petición del especialista, atendiendo al horario de éste y de los interesados las partes deberán conducirse con respeto y observar buen comportamiento durante el trámite de las sesiones de justicia restaurativa; en caso contrario, el especialista dará por terminado el procedimiento.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 40.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Los especialistas podrán solicitar en cualquier momento el auxilio de un asesor en psicología para que atienda el caso, cuando el conflicto emotivo impida llegar a un acuerdo, o para que sirva de especialista adjunto, a fin de facilitar la comunicación entre las partes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 41.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El Centro de Mediación del Poder Judicial y las demás dependencias e instituciones que presten medios alternativos de solución de conflictos, están obligados a remitir a la autoridad que haya turnado el caso, y a las partes que intervinieron, un tanto del convenio celebrado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 42.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 El especialista deberá registrar de un modo fidedigno o por escrito el convenio en el que se establezcan las obligaciones que se contraen, entre las cuales estarán, la reparación, restitución o resarcimiento del daño y/o perjuicios ocasionados por el hecho punible.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 43.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 Los convenios que hayan sido resultado de la aplicación de mecanismos alternativos de solución de controversia en materia penal en los cuales se establezcan obligaciones a futuro a cargo del imputado para cumplir con la reparación, restitución o resarcimiento del daño y/o perjuicios ocasionados a la víctima u ofendido, deberán ser sometidos a supervisión judicial.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 44.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 La supervisión judicial de los mecanismos alternativos de solución de controversias, tendrá como finalidad verificar que se trata de derechos susceptibles de someterse a dichos mecanismos y que se cubra la reparación del daño.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 45.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 
 La supervisión judicial estará a cargo del Juez encargado de la etapa en que se emita el convenio, para lo cual el Centro Estatal deberá remitir dentro de los dos días siguientes a la celebración del convenio respectivo, un ejemplar del mismo al Juez, quien implementará todas las medidas necesarias para verificar el cumplimiento o incumplimiento de los acuerdos tomados.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 46.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 25 DE MARZO DE 2013*
 

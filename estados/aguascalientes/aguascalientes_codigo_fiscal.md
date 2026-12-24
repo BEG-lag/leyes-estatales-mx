@@ -1704,9 +1704,9 @@ En los delitos fiscales la autoridad judicial, conforme a las leyes respectivas,
 
 Para que proceda la suspensión condicional de la condena, cuando se incurra en delitos fiscales, además de los requisitos señalados en el Código Penal para el Estado de Aguascalientes, será necesario acreditar que el interés fiscal está pagado o garantizado.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
-
 ###### Artículo 75.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 20 DE MAYO DE 2013*
 
@@ -2904,9 +2904,9 @@ Tratándose de los supuestos establecidos en el inciso b) de la Fracción I de e
 
 No satisfecho un crédito fiscal dentro del plazo que para el efecto señalen las disposiciones fiscales del Estado, se exigirá su pago mediante el procedimiento administrativo de ejecución.
 
-*N. DE E. VÉASE ARTÍCULO TERCERO TRANSITORIO DE 31 DE DICIEMBRE DE 2014.*
-
 ###### Artículo 148.
+
+*N. DE E. VÉASE ARTÍCULO TERCERO TRANSITORIO DE 31 DE DICIEMBRE DE 2014.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 

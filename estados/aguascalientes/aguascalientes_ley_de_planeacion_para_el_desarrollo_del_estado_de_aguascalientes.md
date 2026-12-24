@@ -555,9 +555,9 @@ Los Consejos Sectoriales del Gobierno del Estado se organizarán con los criteri
 
 El Titular del Poder Ejecutivo del Estado en la Iniciativa de Presupuesto de Egresos del Estado de Aguascalientes para el ejercicio fiscal correspondiente, señalará la relación que guarda con los objetivos, acciones, metas y estrategias contenidos en el PDE.
 
-*[N. DE E. SE ADVIERTE QUE LA APLICACIÓN DECRETO NÚMERO 179 , PUBLICADO EN EL P.O. DE 30 DE SEPTIEMBRE DE 2022, SE ATENDIÓ A LA LITERALIDAD DE SU PUBLICACIÓN OFICIAL, VÉASE PÁGINA 45.]*
-
 ###### Artículo 30.
+
+*[N. DE E. SE ADVIERTE QUE LA APLICACIÓN DECRETO NÚMERO 179 , PUBLICADO EN EL P.O. DE 30 DE SEPTIEMBRE DE 2022, SE ATENDIÓ A LA LITERALIDAD DE SU PUBLICACIÓN OFICIAL, VÉASE PÁGINA 45.]*
 
 El Plan de Largo Plazo para el Desarrollo del Estado es el instrumento fundamental de la planeación que contendrá las prioridades y objetivos para el desarrollo de Estado por un período de al menos veinticinco años, establecerá los lineamientos para el desarrollo estatal y sectorial; sus previsiones se referirán al conjunto de la actividad económica, social, cultural, ambiental y territorial que permita regir la orientación del Plan y los programas de gobierno.
 

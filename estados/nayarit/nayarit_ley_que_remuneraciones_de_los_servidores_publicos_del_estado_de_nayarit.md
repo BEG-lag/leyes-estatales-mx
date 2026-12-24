@@ -199,9 +199,9 @@ II. Las prestaciones de seguridad social son las expresamente establecidas en la
 
 III. La remuneración no excede a la que corresponda al Presidente de los Estados Unidos Mexicanos.
 
-(NOTA DE EDITOR: Para efectos de su aplicación, ver Artículo Segundo Transitorio de la presente Ley)
-
 ###### Artículo 12.
+
+(NOTA DE EDITOR: Para efectos de su aplicación, ver Artículo Segundo Transitorio de la presente Ley)
 
 La Remuneración Anual Máxima se podrá determinar conforme a lo siguiente:
 

@@ -2722,11 +2722,11 @@ El Gobierno del Estado, a través del Organismo a que se refiere la Ley de Asist
 
 El Organismo y el Instituto en coordinación con otras instituciones públicas, promoverán que en los lugares en que se presten servicios públicos, se dispongan facilidades para las personas con discapacidad.
 
+### TITULO SEGUNDO · (SIC)
+
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO DE REFORMAS NÚMERO 412, PUBLICADO EN EL P.O. 7 DE AGOSTO DE 2023, PÁGINA 53.]*
 
 *DEROGADO, P.O. 7 DE AGOSTO DE 2023*
-
-### TITULO SEGUNDO · (SIC)
 
 #### CAPITULO I · Programa Contra el Alcoholismo y el Abuso de Bebidas Alcohólicas
 

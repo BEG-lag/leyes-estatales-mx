@@ -669,9 +669,9 @@ XIII. Los demás aplicables que estén previstos en la legislación en materia c
 
 Para todos los efectos la persona declarada como ausente por desaparición será considerada como viva.
 
-[N. DE E. DEL ANÁLISIS AL PRESENTE ORDENAMIENTO, SE ADVIERTE QUE EL CONTENIDO DE ESTE ARTÍCULO ES SIMILAR AL DEL ÚLTIMO PARRAFO DEL ARTÍCULO 57]
-
 ###### ARTÍCULO 58.
+
+[N. DE E. DEL ANÁLISIS AL PRESENTE ORDENAMIENTO, SE ADVIERTE QUE EL CONTENIDO DE ESTE ARTÍCULO ES SIMILAR AL DEL ÚLTIMO PARRAFO DEL ARTÍCULO 57]
 
 Para todos los efectos legales la persona declarada como ausente por desaparición será considerada como viva.
 

@@ -637,9 +637,9 @@ IV. Acreditación de la integración de su comité de dirección o estructura eq
 
 El Consejo General del Instituto resolverá sobre la solicitud de acreditación de un partido político nacional, durante los quince días naturales siguientes a la fecha de su presentación, y ordenará su publicación en el Periódico Oficial del Gobierno del Estado. La acreditación tendrá vigencia a partir del primer día del mes siguiente al de su publicación.
 
-(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
-
 ###### Artículo 40.
+
+(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
 
 En el supuesto de que un partido político nacional pierda su registro, pero haya obtenido por lo menos el tres por ciento de la votación total válida en las elecciones de Gobernador, Diputados locales Y AYUNTAMIENTOS, o sólo en las dos últimas, en caso de elecciones intermedias, relativas al proceso electoral local inmediato anterior, se estará a lo dispuesto en el párrafo 5 del artículo 95 de la Ley General de Partidos Políticos.
 
@@ -1113,9 +1113,9 @@ El financiamiento público estatal estimado para actividades específicas de los
 
 El Instituto con base a los lineamientos del Instituto Nacional, emitirá la normatividad a que se sujetarán los partidos políticos para acreditar la aplicación y el destino concreto de su financiamiento en el rubro de actividades específicas a que se refiere esta Ley.
 
-(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
-
 ###### Artículo 85.
+
+(NOTA: EL 3 DE DICIEMBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE DICIEMBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).
 
 Todo partido político nacional que no obtenga por lo menos tres por ciento de la votación válida en las elecciones de Gobernador, Diputados locales Y AYUNTAMIENTOS, o sólo en las dos últimas, en caso de elecciones intermedias, relativas al proceso electoral local inmediato anterior, sólo conservará su acreditación ante la autoridad electoral estatal y no gozará de financiamiento público estatal establecido en el presente capítulo.
 

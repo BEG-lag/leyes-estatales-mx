@@ -367,9 +367,9 @@ V.- La integración y actualización del padrón de usuarios de los servicios de
 
 Para los efectos del presente artículo, los ayuntamientos respectivos promoverán la expropiación de los bienes de propiedad privada; asimismo, el Gobernador, por sí o como consecuencia de la promoción del ayuntamiento correspondiente, podrá expedir el acuerdo de expropiación, sujetándose a las disposiciones de la ley de la materia.
 
-([N. DE E.]REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997)
-
 ###### ARTICULO 14.
+
+([N. DE E.]REFORMADO PRIMER PARRAFO, P.O. 20 DE SEPTIEMBRE DE 1997)
 
 Los usuarios de los servicios públicos de agua potable y alcantarillado y de los servicios de agua para uso no doméstico participarán en la planeación, programación, administración, operación, supervisión y vigilancia de los sistemas hidráulicos, en los términos de la presente Ley, a través de organizaciones representativas dentro de la jurisdicción correspondiente, participarán tanto en los órganos consultivos como de gobierno de los organismos operadores.
 

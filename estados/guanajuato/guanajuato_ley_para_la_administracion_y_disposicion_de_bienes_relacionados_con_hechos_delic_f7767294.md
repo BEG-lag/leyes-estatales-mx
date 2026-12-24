@@ -90,9 +90,9 @@ IX. Transferencia: El procedimiento por el cual la autoridad transferente entreg
 
 X. Unidad: La unidad de la Procuraduría para la administración y disposición de bienes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 4.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
@@ -116,9 +116,9 @@ Unidad
 
 La unidad es el área técnica especializada encargada del cumplimiento de las atribuciones de administración y disposición señaladas en la presente ley y su reglamento y tendrá las demás facultades que establezcan la Ley Orgánica del Ministerio Público, su reglamento y otras disposiciones aplicables.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 7.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
@@ -152,9 +152,9 @@ Devolución
 
 La unidad entregará los bienes a la persona que la autoridad judicial o ministerial ordenó su devolución. De la entrega del bien se dejará constancia y se comunicará a la autoridad transferente.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 11.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
@@ -182,9 +182,9 @@ Las notificaciones surtirán sus efectos conforme lo dispuesto en el Código Nac
 
 Notificación de Declaración de Abandono
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 13.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2014*
 
@@ -272,9 +272,9 @@ Los depositarios, interventores y administradores designados por la unidad no po
 
 La Procuraduría hará constar en los registros públicos que correspondan el nombramiento del depositario, interventor o administrador de los bienes.
 
-*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
-
 ###### Artículo 19 Bis.
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL ARTÍCULO CUARTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
