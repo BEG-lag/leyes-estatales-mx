@@ -8,7 +8,7 @@
 |:--|:--|--:|:--|
 | [Constitución Política del Estado Libre y Soberano de Nuevo León](nl_constitucion.md) | 2026-07-06 | 215 | Coincide |
 | [Código Civil para el Estado de Nuevo León](nl_codigo_civil.md) | 2026-06-26 | 3,094 | Coincide |
-| [Código de Procedimientos Civiles del Estado de Nuevo León](nl_codigo_de_procedimientos_civiles.md) | 2022-06-10 | 1,292 | Coincide |
+| [Código de Procedimientos Civiles del Estado de Nuevo León](nl_codigo_de_procedimientos_civiles.md) | 2022-06-10 | 1,290 | Coincide |
 | [Código de Ética para el Congreso del Estado de Nuevo León](nuevo_leon_codigo_de_etica_para_el_congreso_del_estado_de_nuevo_leon.md) | 2024-10-28 | 38 | Coincide |
 | [Código Fiscal del Estado de Nuevo León](nl_codigo_fiscal.md) | 2023-01-13 | 266 | Coincide |
 | [Código Penal para el Estado de Nuevo León](nl_codigo_penal.md) | 2026-12-09 | 594 | Coincide |

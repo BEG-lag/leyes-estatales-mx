@@ -12,7 +12,7 @@
 | [Código de Procedimientos Penales para el Estado de Zacatecas](zacatecas_codigo_de_procedimientos_penales_para_el_estado_de_zacatecas.md) | 2014-11-01 | 518 | Publicada por el congreso · con aviso |
 | [Código Familiar del Estado de Zacatecas](zacatecas_codigo_familiar.md) | 2026-08-22 | 782 | Coincide |
 | [Código Fiscal del Estado de Zacatecas y Sus Municipios](zacatecas_codigo_fiscal.md) | 2025-12-31 | 355 | Coincide |
-| [Código Penal para el Estado de Zacatecas](zacatecas_codigo_penal.md) | 2026-09-16 | 478 | Coincide |
+| [Código Penal para el Estado de Zacatecas](zacatecas_codigo_penal.md) | 2026-10-24 | 478 | Coincide |
 | [Código Procesal Penal para el Estado de Zacatecas](zacatecas_codigo_procesal_penal_para_el_estado_de_zacatecas.md) | 2014-11-01 | 504 | Publicada por el congreso · con aviso |
 | [Código Territorial y Urbano para el Estado de Zacatecas y sus Municipios](zacatecas_codigo_territorial_y_urbano_para_el_estado_de_zacatecas_y_sus_municipios.md) | 2026-10-31 | 468 | Publicada por el congreso |
 | [Arancel de Honorarios de los Notarios en el Estado](zacatecas_arancel_de_honorarios_de_los_notarios_en_el_estado.md) | 1989-12-30 | 27 | Publicada por el congreso |
@@ -51,7 +51,7 @@
 | [Ley de Fomento a las Actividades Realizadas Por Organizaciones de la Sociedad Civil en el Estado de Zacatecas](zacatecas_ley_de_fomento_a_las_actividades_realizadas_por_organizaciones_de_la_sociedad_ci_c09f1927.md) | 2013-03-23 | 32 | Publicada por el congreso |
 | [Ley de Fomento para el Desarrollo Económico del Estado de Zacatecas](zacatecas_ley_de_fomento_para_el_desarrollo_economico_del_estado_de_zacatecas.md) | 2023-09-30 | 57 | Publicada por el congreso |
 | [Ley de Fraccionamientos Rurales para el Estado de Zacatecas](zacatecas_ley_de_fraccionamientos_rurales_para_el_estado_de_zacatecas.md) | 2021-02-24 | 193 | Publicada por el congreso |
-| [Ley de Hacienda del Estado de Zacatecas](zacatecas_ley_de_hacienda.md) | 2026-08-22 | 153 | Coincide |
+| [Ley de Hacienda del Estado de Zacatecas](zacatecas_ley_de_hacienda.md) | 2026-08-28 | 153 | Coincide |
 | [Ley de Hacienda Municipal para el Estado de Zacatecas](zacatecas_ley_de_hacienda_municipal.md) | 2014-12-03 | 78 | Coincide |
 | [Ley de Justicia Administrativa del Estado de Zacatecas](zacatecas_ley_de_justicia_administrativa_del_estado_de_zacatecas.md) | 2026-03-25 | 211 | Publicada por el congreso |
 | [Ley de Justicia Alternativa del Estado de Zacatecas](zacatecas_ley_de_justicia_alternativa_del_estado_de_zacatecas.md) | 2021-02-24 | 83 | Publicada por el congreso · con aviso |

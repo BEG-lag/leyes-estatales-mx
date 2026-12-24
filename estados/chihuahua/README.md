@@ -6,7 +6,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Chihuahua](chihuahua_constitucion.md) | 2026-10-17 | 220 | Más reciente que el congreso · con aviso |
+| [Constitución Política del Estado Libre y Soberano de Chihuahua](chihuahua_constitucion.md) | 2026-10-17 | 220 | Coincide |
 | [Código Administrativo del Estado](chihuahua_codigo_administrativo_del_estado.md) | 2026-08-29 | 453 | Publicada por el congreso |
 | [Código Civil del Estado de Chihuahua](chihuahua_codigo_civil.md) | 2024-08-24 | 3,004 | Más reciente que el congreso · con aviso |
 | [Código de Procedimientos Civiles del Estado de Chihuahua](chihuahua_codigo_de_procedimientos_civiles.md) | 2017-02-22 | 671 | Publicada por el congreso |
@@ -76,7 +76,7 @@
 | [Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua](chihuahua_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_chihuahua.md) | 2026-11-21 | 216 | Publicada por el congreso |
 | [Ley de Límites Intermunicipales del Estado de Chihuahua](chihuahua_ley_de_limites_intermunicipales_del_estado_de_chihuahua.md) | 2013-08-28 | 42 | Publicada por el congreso |
 | [Ley de Mejora Regulatoria del Estado de Chihuahua](chihuahua_ley_de_mejora_regulatoria_del_estado_de_chihuahua.md) | 2019-08-10 | 99 | Publicada por el congreso · con aviso |
-| [Ley de Movilidad y Seguridad Vial del Estado de Chihuahua](chihuahua_ley_de_movilidad.md) | 2026-11-21 | 118 | Más reciente que el congreso · con aviso |
+| [Ley de Movilidad y Seguridad Vial del Estado de Chihuahua](chihuahua_ley_de_movilidad.md) | 2026-11-21 | 118 | Coincide |
 | [Ley de Notariado del Estado de Chihuahua](chihuahua_ley_de_notariado_del_estado_de_chihuahua.md) | 2020-10-31 | 206 | Publicada por el congreso |
 | [Ley de Obras Públicas y Servicios Relacionados con las Mismas del Estado de Chihuahua](chihuahua_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_del_estado_de_chihuahua.md) | 2026-01-24 | 126 | Publicada por el congreso |
 | [Ley de Participación Ciudadana del Estado de Chihuahua](chihuahua_ley_de_participacion_ciudadana_del_estado_de_chihuahua.md) | 2024-08-31 | 87 | Publicada por el congreso |
@@ -94,7 +94,7 @@
 | [Ley de Sanidad e Inocuidad Vegetal del Estado de Chihuahua](chihuahua_ley_de_sanidad_e_inocuidad_vegetal_del_estado_de_chihuahua.md) | 2021-06-02 | 82 | Publicada por el congreso |
 | [Ley de Seguridad Escolar para el Estado de Chihuahua](chihuahua_ley_de_seguridad_escolar_para_el_estado_de_chihuahua.md) | 2026-05-27 | 38 | Publicada por el congreso |
 | [Ley de Seguridad Privada para el Estado de Chihuahua](chihuahua_ley_de_seguridad_privada_para_el_estado_de_chihuahua.md) | 2018-07-21 | 121 | Publicada por el congreso |
-| [Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua](chihuahua_ley_de_transparencia.md) | 2024-01-10 | 187 | Más reciente que el congreso · con aviso |
+| [Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua](chihuahua_ley_de_transparencia.md) | 2024-01-10 | 187 | Coincide · con aviso |
 | [Ley de Transporte del Estado de Chihuahua](chihuahua_ley_de_transporte_del_estado_de_chihuahua.md) | 2026-11-21 | 189 | Publicada por el congreso |
 | [Ley de Turismo del Estado de Chihuahua](chihuahua_ley_de_turismo_del_estado_de_chihuahua.md) | 2026-11-25 | 108 | Publicada por el congreso |
 | [Ley de Vialidad y Tránsito para el Estado de Chihuahua](chihuahua_ley_de_vialidad.md) | 2026-11-21 | 122 | Más reciente que el congreso · con aviso |

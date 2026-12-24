@@ -87,7 +87,7 @@
 | [Ley Número 488 de Desarrollo Forestal Sustentable del Estado de Guerrero](guerrero_ley_numero_488_de_desarrollo_forestal_sustentable_del_estado_de_guerrero.md) | 2008-02-05 | 202 | Publicada por el congreso |
 | [Ley Número 489 para la Protección de Personas en Situación de Riesgo del Estado de Guerrero](guerrero_ley_numero_489_para_la_proteccion_de_personas_en_situacion_de_riesgo_del_estado__03669fc1.md) | 2014-08-26 | 68 | Publicada por el congreso |
 | [Ley Número 491 de Bienestar Animal del Estado de Guerrero](guerrero_ley_numero_491_de_bienestar_animal_del_estado_de_guerrero.md) | 2026-05-22 | 135 | Publicada por el congreso |
-| [Ley Número 492 de Hacienda Municipal del Estado de Guerrero](guerrero_ley_de_hacienda_municipal.md) | 2019-12-13 | 101 | Coincide |
+| [Ley Número 492 de Hacienda Municipal del Estado de Guerrero](guerrero_ley_de_hacienda_municipal.md) | 2019-12-13 | 103 | Coincide |
 | [Ley Número 494 de Fomento y Desarrollo Turístico para el Estado y los Municipios de Guerrero](guerrero_ley_numero_494_de_fomento_y_desarrollo_turistico_para_el_estado_y_los_municipios_231389a4.md) | 2026-06-02 | 138 | Publicada por el congreso |
 | [Ley Número 494 para la Igualdad entre Mujeres y Hombres del Estado de Guerrero](guerrero_ley_numero_494_para_la_igualdad_entre_mujeres_y_hombres_del_estado_de_guerrero.md) | 2026-05-12 | 85 | Publicada por el congreso |
 | [Ley Número 495 del Registro Civil del Estado de Guerrero](guerrero_ley_numero_495_del_registro_civil_del_estado_de_guerrero.md) | 2026-06-12 | 143 | Publicada por el congreso |
@@ -145,7 +145,7 @@
 | [Ley Orgánica de la Administración Pública del Estado de Guerrero Número 242](guerrero_ley_organica_de_la_administracion_publica_del_estado_de_guerrero_numero_242.md) | 2025-12-30 | 58 | Publicada por el congreso |
 | [Ley Orgánica de la Fiscalía General del Estado de Guerrero. Número 500](guerrero_ley_organica_de_la_fiscalia_general_del_estado_de_guerrero_numero_500.md) | 2024-03-12 | 66 | **Atrasado** (2025-12-23) |
 | [Ley Orgánica de la Universidad Autónoma de Guerrero Número 178](guerrero_ley_organica_de_la_universidad_autonoma_de_guerrero_numero_178.md) | 2025-11-14 | 71 | Publicada por el congreso |
-| [Ley Orgánica del Municipio Libre del Estado de Guerrero](guerrero_ley_organica_municipal.md) | 2026-02-13 | 333 | **Atrasado** (2026-11-06) |
+| [Ley Orgánica del Municipio Libre del Estado de Guerrero](guerrero_ley_organica_municipal.md) | 2026-11-06 | 334 | Coincide · con aviso |
 | [Ley Orgánica del Poder Legislativo del Estado de Guerrero Número 231](guerrero_ley_organica_del_poder_legislativo_del_estado_de_guerrero_numero_231.md) | 2026-05-12 | 382 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guerrero Número 467](guerrero_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_guerrero_numero_467.md) | 2017-07-18 | 61 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal Electoral del Estado de Guerrero Número 457](guerrero_ley_organica_del_tribunal_electoral_del_estado_de_guerrero_numero_457.md) | 2017-08-29 | 74 | Publicada por el congreso |

@@ -6,12 +6,12 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Querétaro](queretaro_constitucion.md) | 2026-07-15 | 46 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de Querétaro](queretaro_constitucion.md) | 2026-07-15 | 46 | **Atrasado** (2026-12-18) |
 | [Código Ambiental del Estado de Querétaro](queretaro_codigo_ambiental_del_estado_de_queretaro.md) | 2023-12-27 | 505 | Publicada por el congreso |
 | [Código Civil del Estado de Querétaro](queretaro_codigo_civil.md) | 2025-03-07 | 2,948 | Coincide |
 | [Código de Procedimientos Civiles del Estado de Querétaro](queretaro_codigo_de_procedimientos_civiles.md) | 2024-09-20 | 1,032 | Coincide |
 | [Código de Ética del Poder Legislativo del Estado de Querétaro](queretaro_codigo_de_etica_del_poder_legislativo_del_estado_de_queretaro.md) | 2019-07-26 | 10 | Publicada por el congreso |
-| [Código Fiscal del Estado de Querétaro](queretaro_codigo_fiscal.md) | 2025-12-23 | 228 | Coincide |
+| [Código Fiscal del Estado de Querétaro](queretaro_codigo_fiscal.md) | 2025-12-23 | 228 | **Atrasado** (2026-12-21) |
 | [Código Penal para el Estado de Querétaro](queretaro_codigo_penal.md) | 2026-07-15 | 410 | Coincide |
 | [Código Urbano del Estado de Querétaro](queretaro_codigo_urbano_del_estado_de_queretaro.md) | 2023-11-17 | 550 | Publicada por el congreso |
 | [Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de servicios del Estado de Querétaro](queretaro_ley_de_adquisiciones_enajenaciones_arrendamientos_y_contratacion_de_servicios_de_5d96824e.md) | 2024-12-23 | 108 | Publicada por el congreso |
@@ -38,7 +38,7 @@
 | [Ley de Fundos Legales del Estado de Querétaro](queretaro_ley_de_fundos_legales_del_estado_de_queretaro.md) | 2009-06-17 | 13 | Publicada por el congreso |
 | [Ley de Gobierno Digital del Estado de Querétaro](queretaro_ley_de_gobierno_digital_del_estado_de_queretaro.md) | 2023-01-27 | 38 | Publicada por el congreso |
 | [Ley de Hacienda de los Municipios del Estado de Querétaro](queretaro_ley_de_hacienda_municipal.md) | 2024-09-20 | 188 | Coincide |
-| [Ley de Hacienda del Estado de Querétaro](queretaro_ley_de_hacienda.md) | 2026-07-17 | 234 | Más reciente que el congreso · con aviso |
+| [Ley de Hacienda del Estado de Querétaro](queretaro_ley_de_hacienda.md) | 2026-07-17 | 234 | **Atrasado** (2026-12-21) |
 | [Ley de Igualdad Sustantiva entre Mujeres y Hombres del Estado de Querétaro](queretaro_ley_de_igualdad_sustantiva_entre_mujeres_y_hombres_del_estado_de_queretaro.md) | 2024-09-27 | 41 | Publicada por el congreso |
 | [Ley de Instituciones de Asistencia Privada del Estado de Querétaro](queretaro_ley_de_instituciones_de_asistencia_privada_del_estado_de_queretaro.md) | 2024-09-27 | 82 | Publicada por el congreso |
 | [Ley de Juicio Político del Estado de Querétaro](queretaro_ley_de_juicio_politico_del_estado_de_queretaro.md) | 2018-10-03 | 30 | Publicada por el congreso |

@@ -54,7 +54,7 @@
 | [Ley de Fomento y Promoción al Emprendimiento del Estado de Hidalgo](hidalgo_ley_de_fomento_y_promocion_al_emprendimiento_del_estado_de_hidalgo.md) | 2026-12-03 | 20 | Coincide |
 | [Ley de Fomento y Proteccion a la Zona Tipica de Atotonilco el Chico, Hidalgo](hidalgo_ley_de_fomento_y_proteccion_a_la_zona_tipica_de_atotonilco_el_chico_hidalgo.md) | 1961-12-16 | 25 | Coincide |
 | [Ley de Fomento y Protección del Maíz Nativo del Estado de Hidalgo](hidalgo_ley_de_fomento_y_proteccion_del_maiz_nativo_del_estado_de_hidalgo.md) | 2022-10-21 | 13 | Coincide |
-| [Ley de Hacienda del Estado de Hidalgo](hidalgo_ley_de_hacienda.md) | 2025-12-31 | 137 | Coincide |
+| [Ley de Hacienda del Estado de Hidalgo](hidalgo_ley_de_hacienda.md) | 2025-12-31 | 138 | Coincide |
 | [Ley de Hacienda para los Municipios del Estado de Hidalgo](hidalgo_ley_de_hacienda_municipal.md) | 2025-12-31 | 195 | Coincide |
 | [Ley de Humanidades, Ciencias, Tecnologías e Innovación del Estado de Hidalgo](hidalgo_ley_de_humanidades_ciencias_tecnologias_e_innovacion_del_estado_de_hidalgo.md) | 2026-08-06 | 66 | Coincide |
 | [Ley de Imagen Urbana para el Estado de Hidalgo](hidalgo_ley_de_imagen_urbana_para_el_estado_de_hidalgo.md) | 2026-10-22 | 89 | Coincide |

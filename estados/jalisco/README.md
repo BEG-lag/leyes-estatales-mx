@@ -66,7 +66,7 @@
 | [Ley de Límites Territoriales de los Municipios del Estado de Jalisco](jalisco_ley_de_limites_territoriales_de_los_municipios_del_estado_de_jalisco.md) | 2020-04-24 | 21 | Coincide |
 | [Ley de Mecenazgo Cultural del Estado de Jalisco](jalisco_ley_de_mecenazgo_cultural_del_estado_de_jalisco.md) | 2020-02-11 | 10 | Coincide |
 | [Ley de Mejora Regulatoria para el Estado de Jalisco y sus Municipios](jalisco_ley_de_mejora_regulatoria_para_el_estado_de_jalisco_y_sus_municipios.md) | 2021-07-29 | 117 | Coincide · con aviso |
-| [Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco](jalisco_ley_de_movilidad.md) | 2026-10-29 | 430 | **Atrasado** (2026-12-04) |
+| [Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco](jalisco_ley_de_movilidad.md) | 2026-12-04 | 431 | Coincide |
 | [Ley de Nutrición Adecuada y Estilos de Vida Saludables del Estado de Jalisco](jalisco_ley_de_nutricion_adecuada_y_estilos_de_vida_saludables_del_estado_de_jalisco.md) | 2024-03-09 | 46 | Coincide |
 | [Ley de Obra Pública del Estado de Jalisco y sus Municipios](jalisco_ley_de_obra_publica_del_estado_de_jalisco_y_sus_municipios.md) | 2026-06-02 | 155 | Coincide |
 | [Ley de Patrimonio Cultural del Estado de Jalisco y sus Municipios](jalisco_ley_de_patrimonio_cultural_del_estado_de_jalisco_y_sus_municipios.md) | 2023-07-06 | 89 | Coincide |
